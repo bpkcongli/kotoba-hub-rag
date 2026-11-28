@@ -80,6 +80,7 @@ export function rejectPrivateKeys(value: unknown): void {
 
 const text = { type: 'string', minLength: 1, maxLength: 4096 };
 const revision = { type: 'integer', minimum: 1 };
+const nullable = { anyOf: [text, { type: 'null' }] };
 
 export const rubricBindingSchema = {
   type: 'object',
@@ -108,14 +109,14 @@ const properties = {
   source_table: { enum: ['skills', 'lesson_content_blocks', 'rubric_guidance'] },
   source_row_id: text,
   source_uri: text,
-  track_id: text,
-  track_slug: text,
-  unit_id: text,
-  unit_slug: text,
-  lesson_id: text,
-  lesson_slug: text,
-  skill_codes: { type: 'array', minItems: 1, maxItems: 64, uniqueItems: true, items: text },
-  jlpt_level: { enum: ['N5', 'N4'] },
+  track_id: nullable,
+  track_slug: nullable,
+  unit_id: nullable,
+  unit_slug: nullable,
+  lesson_id: nullable,
+  lesson_slug: nullable,
+  skill_codes: { type: 'array', minItems: 0, maxItems: 64, uniqueItems: true, items: text },
+  jlpt_level: { enum: ['N5', 'N4', null] },
   locale: { enum: ['EN', 'ID'] },
   content_type: {
     enum: [
@@ -197,23 +198,29 @@ function validateRubricSource(value: SourceDocument, binding: RubricBinding): vo
     throw new IngestionError('INTEGRITY_ERROR');
   }
 
-  if (scope.questionType !== 'FREE_RESPONSE' || scope.jlptLevel !== value.jlpt_level) {
-    throw new IngestionError('INTEGRITY_ERROR');
-  }
-
   if (
-    scope.trackSlug !== value.track_slug ||
-    scope.unitSlug !== value.unit_slug ||
-    scope.lessonSlug !== value.lesson_slug
+    scope.questionType !== 'FREE_RESPONSE' ||
+    canonical(scope.jlptLevels) !== canonical(['N5', 'N4']) ||
+    Object.keys(scope).length !== 2
   ) {
     throw new IngestionError('INTEGRITY_ERROR');
   }
 
-  if (
-    value.skill_codes.length !== 1 ||
-    scope.skillCode !== value.skill_codes[0] ||
-    value.sort_order !== undefined
-  ) {
+  const curriculum = [
+    value.track_id,
+    value.track_slug,
+    value.unit_id,
+    value.unit_slug,
+    value.lesson_id,
+    value.lesson_slug,
+    value.jlpt_level,
+  ];
+
+  if (curriculum.some((entry) => entry !== null) || value.skill_codes.length !== 0) {
+    throw new IngestionError('INTEGRITY_ERROR');
+  }
+
+  if (value.sort_order !== undefined) {
     throw new IngestionError('INTEGRITY_ERROR');
   }
 }
@@ -238,6 +245,23 @@ export function parseSource(value: unknown): SourceDocument {
 
   if (value.rubric) {
     validateRubricSource(value, value.rubric);
+  } else {
+    const curriculum = [
+      value.track_id,
+      value.track_slug,
+      value.unit_id,
+      value.unit_slug,
+      value.lesson_id,
+      value.lesson_slug,
+    ];
+
+    if (
+      curriculum.some((entry) => typeof entry !== 'string' || !entry.trim()) ||
+      value.jlpt_level === null ||
+      value.skill_codes.length === 0
+    ) {
+      throw new IngestionError('INVALID_SOURCE');
+    }
   }
 
   if (
@@ -259,7 +283,10 @@ export function parseSource(value: unknown): SourceDocument {
   if (
     value.source_id !==
       `kotobahub:${value.source_table}:${value.source_row_id}:${value.locale.toLowerCase()}` ||
-    value.parent_id !== `kotobahub:lessons:${value.lesson_id}`
+    value.parent_id !==
+      (value.content_type === 'RUBRIC'
+        ? `kotobahub:rubric_guidance:${value.source_row_id}`
+        : `kotobahub:lessons:${value.lesson_id}`)
   ) {
     throw new IngestionError('INTEGRITY_ERROR');
   }

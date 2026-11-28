@@ -91,7 +91,9 @@ export function createRetrievalStage(
       query.length > 8192 ||
       context.accounting?.phase === 'DOCUMENT_INDEXING' ||
       context.accounting?.phase === 'JUDGE' ||
-      context.accounting?.retryKind === 'SCHEMA_RETRY'
+      context.accounting?.retryKind === 'SCHEMA_RETRY' ||
+      (filter.contentType === 'EVALUATION_CONTEXT' &&
+        (config.limit < 2 || config.candidateLimit < 2))
     ) {
       throw new RetrievalError('INVALID_INPUT');
     }
@@ -102,6 +104,9 @@ export function createRetrievalStage(
       corpusVersion: filter.corpusVersion,
       targetLevel: filter.targetLevel,
       skillCodes: [...new Set(filter.skillCodes)],
+      ...(filter.language === undefined ? {} : { language: filter.language }),
+      ...(filter.contentType === undefined ? {} : { contentType: filter.contentType }),
+      ...(filter.policyRef === undefined ? {} : { policyRef: filter.policyRef }),
     };
 
     try {

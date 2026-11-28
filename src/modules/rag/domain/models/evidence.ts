@@ -22,6 +22,16 @@ export interface Evidence {
 }
 
 export interface RetrievalFilter {
+  readonly language?: 'EN' | 'ID';
+
+  readonly contentType?: 'RUBRIC' | 'EVALUATION_CONTEXT';
+
+  readonly policyRef?: {
+    readonly id: string;
+    readonly revision: number;
+    readonly contentSha256: string;
+  };
+
   readonly published: true;
 
   readonly corpusVersion: string;

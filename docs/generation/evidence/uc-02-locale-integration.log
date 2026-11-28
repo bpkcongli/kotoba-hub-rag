@@ -1,0 +1,16 @@
+
+> kotoba-hub-rag@0.1.0 test:uc02:integration
+> node tools/rag-01/run-integration.mjs --rubric
+
+✔ UC-02 Qdrant nyata: approved guidance locale/level 0, filter policy dan grade publik (1337.264667ms)
+✔ UC-02 Qdrant nyata: approved guidance locale/level 1, filter policy dan grade publik (1115.211197ms)
+✔ UC-02 Qdrant nyata: approved guidance locale/level 2, filter policy dan grade publik (1110.763882ms)
+✔ UC-02 Qdrant nyata: approved guidance locale/level 3, filter policy dan grade publik (1112.189432ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5367.261391

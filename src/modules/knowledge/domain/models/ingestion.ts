@@ -41,21 +41,21 @@ export interface SourceDocument {
 
   readonly source_uri: string;
 
-  readonly track_id: string;
+  readonly track_id: string | null;
 
-  readonly track_slug: string;
+  readonly track_slug: string | null;
 
-  readonly unit_id: string;
+  readonly unit_id: string | null;
 
-  readonly unit_slug: string;
+  readonly unit_slug: string | null;
 
-  readonly lesson_id: string;
+  readonly lesson_id: string | null;
 
-  readonly lesson_slug: string;
+  readonly lesson_slug: string | null;
 
   readonly skill_codes: readonly string[];
 
-  readonly jlpt_level: 'N5' | 'N4';
+  readonly jlpt_level: 'N5' | 'N4' | null;
 
   readonly locale: Locale;
 
@@ -190,13 +190,13 @@ export interface NormalizedLesson {
 
   readonly locale: Locale;
 
-  readonly jlptLevel: 'JLPT_N5' | 'JLPT_N4';
+  readonly jlptLevel: 'JLPT_N5' | 'JLPT_N4' | null;
 
-  readonly trackSlug: string;
+  readonly trackSlug: string | null;
 
-  readonly unitSlug: string;
+  readonly unitSlug: string | null;
 
-  readonly lessonSlug: string;
+  readonly lessonSlug: string | null;
 
   readonly normalizationVersion: string;
 
@@ -218,13 +218,13 @@ export interface PreparedChunk {
 
   readonly locale: Locale;
 
-  readonly jlptLevel: 'JLPT_N5' | 'JLPT_N4';
+  readonly jlptLevel: 'JLPT_N5' | 'JLPT_N4' | null;
 
-  readonly trackSlug: string;
+  readonly trackSlug: string | null;
 
-  readonly unitSlug: string;
+  readonly unitSlug: string | null;
 
-  readonly lessonSlug: string;
+  readonly lessonSlug: string | null;
 
   readonly skillCodes: readonly string[];
 

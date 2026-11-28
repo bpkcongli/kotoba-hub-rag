@@ -92,6 +92,9 @@ export async function prepareFromInputs(
           chunks.filter((chunk) => chunk.jlptLevel === level).length,
         ]),
       ),
+      ...(chunks.some((chunk) => chunk.jlptLevel === null)
+        ? { globalRubricChunks: chunks.filter((chunk) => chunk.jlptLevel === null).length }
+        : {}),
       minTokens: Math.min(...tokenCounts),
       maxTokens: Math.max(...tokenCounts),
       totalStoredTokensIncludingOverlapAndSpecial: tokenCounts.reduce(

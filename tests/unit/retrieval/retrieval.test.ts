@@ -94,9 +94,14 @@ await test('dense search memakai hard filter, raw rank/score dan tidak mengaktif
         must: [
           { key: 'published', match: { value: true } },
           { key: 'corpus_version', match: { value: scope.corpusVersion } },
-          { key: 'jlpt_level', match: { value: 'JLPT_N5' } },
-          { key: 'skill_codes', match: { any: ['grammar-ni'] } },
           { key: 'embedding_config_id', match: { value: config.index.embeddingConfigId } },
+          {
+            must: [
+              { key: 'jlpt_level', match: { value: 'JLPT_N5' } },
+              { key: 'skill_codes', match: { any: ['grammar-ni'] } },
+            ],
+            must_not: [{ key: 'content_type', match: { value: 'RUBRIC' } }],
+          },
         ],
       },
       limit: 20,

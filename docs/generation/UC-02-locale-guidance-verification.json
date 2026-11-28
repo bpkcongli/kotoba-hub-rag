@@ -1,0 +1,265 @@
+{
+  "task": "UC-02",
+  "change": "Locale-only FREE_RESPONSE rubric guidance",
+  "status": "DONE_IMPLEMENTATION_AND_TECHNICAL_VERIFICATION",
+  "on": "2026-11-28",
+  "verifiedAtUtc": "2026-11-28T07:42:38.957583+00:00",
+  "authorization": "Baik, tolong update agar guidance dibuat cukup per locale",
+  "bundle": "research/rubrics/uc-02-v2/bundle.json",
+  "bundleSha256": "e1d9dc9479ba22a87c28f5b062e8dd6dd870d164d0bf5d7bbec8aea7ecec9f9c",
+  "schemaVersions": {
+    "bundle": "uc-02-rubric-bundle-v2",
+    "guidance": "2.0.0",
+    "policy": "1.0.0",
+    "prompt": "uc-02-assessment-v2"
+  },
+  "coverage": {
+    "guidanceDocuments": 2,
+    "locales": [
+      "en",
+      "id"
+    ],
+    "levels": [
+      "N5",
+      "N4"
+    ],
+    "skillSpecificAuthoringRequired": false,
+    "scopeFields": [
+      "questionType",
+      "jlptLevels"
+    ],
+    "syntheticSkillLevelLocaleReuse": "VERIFIED",
+    "globalGuidanceSkillCoverageCredit": false,
+    "ragRequiresSelectedGuidanceAndTargetSkillSyllabus": true
+  },
+  "contentAuthorization": {
+    "decision": "research/rubrics/uc-02-v2/researcher-decision.json",
+    "verbatimDerivationFromApprovedBilingualPolicy": true,
+    "newRulesOrJapaneseExamplesAuthored": false,
+    "newSerializedFilesManuallyReviewed": false,
+    "independentExpertValidation": false
+  },
+  "contracts": {
+    "publicHttpDtoChanged": false,
+    "internalNullableScopeOnlyForGlobalRubric": true,
+    "ordinarySourceLevelSkillGuardsRetained": true,
+    "policyScoringUnchanged": true,
+    "oldBundleNotSilentlyMigrated": true
+  },
+  "runtime": {
+    "retrievalStageCap": 2,
+    "initialEmbeddingSharedAcrossModes": true,
+    "embeddingCallsPerRetrievalStage": 1,
+    "evaluationSearchesPerStage": {
+      "DENSE": 2,
+      "HYBRID_EXPLICIT": 4
+    },
+    "minimumEvaluationLimit": 2,
+    "minimumEvaluationCandidateLimit": 2,
+    "guidanceQuota": 1,
+    "syllabusQuota": "candidateLimit - 1",
+    "ordinaryRetrievalExcludesGlobalRubric": true,
+    "guidePinnedWithinContextAndDeepPoolCap": true,
+    "metadataScopeRetainedWhenStageSnapshotsInput": true,
+    "modelOutputSchemaAndScoreCapsUnchanged": true
+  },
+  "commands": [
+    {
+      "command": "npm run check",
+      "exitCode": 0,
+      "testsPassed": 684,
+      "evidence": "evidence/uc-02-locale-check.log",
+      "includes": [
+        "inference/data audits",
+        "contracts/OpenAPI",
+        "architecture boundaries",
+        "typecheck",
+        "lint",
+        "format",
+        "unit tests",
+        "build"
+      ]
+    },
+    {
+      "command": "npm run test:uc02",
+      "exitCode": 0,
+      "scenariosPassed": 93,
+      "evidence": "evidence/uc-02-locale-compatibility.json"
+    },
+    {
+      "command": "npm run test:uc02:integration",
+      "exitCode": 0,
+      "testsPassed": 4,
+      "temporaryQdrant": {
+        "title": "qdrant - vector search engine",
+        "version": "1.20.2",
+        "commit": "23065a0bf6857c3e5da45f6c8939cc746cc0580e"
+      },
+      "cleanupSucceeded": true,
+      "evidence": "evidence/uc-02-locale-integration.json",
+      "log": "evidence/uc-02-locale-integration.log"
+    },
+    {
+      "command": "npm run data:prepare -- --out artifacts/uc-02/preparation-locale-v2 --rubric-bundle research/rubrics/uc-02-v2/bundle.json --rubric-bundle-sha256 e1d9dc9479ba22a87c28f5b062e8dd6dd870d164d0bf5d7bbec8aea7ecec9f9c",
+      "exitCode": 0,
+      "counts": {
+        "sourceDocuments": 738,
+        "normalizedLessons": 42,
+        "pedagogicalUnits": 476,
+        "chunks": 100,
+        "byLocale": {
+          "EN": 52,
+          "ID": 48
+        },
+        "byLevel": {
+          "JLPT_N5": 78,
+          "JLPT_N4": 20
+        },
+        "globalRubricChunks": 2,
+        "minTokens": 91,
+        "maxTokens": 512,
+        "totalStoredTokensIncludingOverlapAndSpecial": 38941,
+        "overlapUnitOccurrences": 48
+      },
+      "evidence": "evidence/uc-02-locale-preparation.log"
+    },
+    {
+      "command": "Offline createIngestionPlan from actual approved bundle and rebuilt preparation",
+      "exitCode": 0,
+      "points": 100,
+      "globalRubricPoints": 2,
+      "status": "PLANNED_OFFLINE_NOT_INDEXED",
+      "evidence": "evidence/uc-02-locale-index-plan.log"
+    },
+    {
+      "command": "node tools/ref-01/smoke-dist.mjs",
+      "exitCode": 0,
+      "evidence": "evidence/uc-02-locale-dist.log"
+    }
+  ],
+  "testDetails": {
+    "newPipelineMatrixCases": 12,
+    "pipelinePaths": [
+      "SINGLE_STAGE",
+      "FAST",
+      "DEEP"
+    ],
+    "pipelineFixtures": [
+      "EN/N5",
+      "ID/N5",
+      "EN/N4",
+      "ID/N4"
+    ],
+    "additionalRetrievalTests": [
+      "DENSE guide retained despite low rank",
+      "HYBRID guide retained despite low rank",
+      "cross-branch duplicate point rejection",
+      "evaluation limit < 2 rejected before network"
+    ],
+    "negativeGlobalGuideOnlyPipeline": "INSUFFICIENT_EVIDENCE before generation; no fake skill coverage"
+  },
+  "sourceCompatibility": {
+    "auditedSourceCommit": "7cd3869d327fa89a45548c0736d3c42998bc6c03",
+    "currentSourceCommit": "a881b9708676fb12bfa60e0e0e6c4cce0efa3915",
+    "sourceFilesMatched": 24,
+    "appWorkingTreeUnchanged": true,
+    "accepted": 77,
+    "rejected": 16
+  },
+  "historicalArtifactsPreserved": [
+    "research/rubrics/uc-02-v1",
+    "docs/generation/UC-02-verification.json",
+    "docs/generation/evidence/uc-02-rubric-*",
+    "research/corpus/current.json",
+    "research/chunking/current.json"
+  ],
+  "migration": {
+    "localEnvChanged": false,
+    "requiredApiCorpusVersion": "uc-02-rubric-v2",
+    "requiredBundlePath": "research/rubrics/uc-02-v2/bundle.json",
+    "persistentIndexBuilt": false,
+    "offlineIndexRevision": "uc02_locale_v2",
+    "requiresNewPreparationPointerAndIndexManifest": true
+  },
+  "environment": {
+    "node": "24.22.1",
+    "pinnedNode": "24.22.3",
+    "pinnedNodeRetested": false,
+    "applicationImageRebuilt": false
+  },
+  "newPaidProviderCalls": 0,
+  "persistentIndexMutations": 0,
+  "siblingSourceOrDatabaseWrites": 0,
+  "publicDeployments": 0,
+  "researchExperimentRuns": 0,
+  "limitations": [
+    "Model, embedding and rerank outputs in tests are mocks; actual Qdrant proves filtering and transport, not pedagogical grading quality.",
+    "Internal guidance derives authorized existing anchors; this is not independent expert validation or pilot calibration.",
+    "HF HYBRID remains optional and not enabled automatically; HYBRID batching tested synthetically.",
+    "New corpus/index preparation and plan are offline only; current .env/pointers/index are unchanged.",
+    "Schema assessment compatibility on actual provider, semantic robustness and EN/ID-equivalent grading require authorized pilot.",
+    "Historical v1 runtime snapshots/approvals are immutable; loader v2 requires explicit configuration migration."
+  ],
+  "artifactsSha256": {
+    ".env.example": "c55ac91ad697c2c74b0bc6ce668ececb629782cc75035908082076f9e70bd99b",
+    "ARCHITECTURE.md": "8e203ccb7a8b32f8e36b1bb9bd90f982556cfeeec4624bbc2c660a26a18fd679",
+    "PRD.md": "bd9248e16e4dfbc3a372e327237807a4d27864bb34c197cdb36edcd361796bfc",
+    "README.md": "05ab4e859f9637313c9a72ccbc58421b1534c61d79b1c1b438ec21ddffa6d4d9",
+    "TASK_BREAKDOWN.md": "b6f38dab889036abb5a77675e000cc353beb8248b414717859b3bc66938e23ee",
+    "contracts/rubric/rubric.schema.json": "81b50af91e1b9b78687d93c029c0ea9282012f9ed35058a35b4becd5f98ced0e",
+    "docs/api/openapi.yaml": "3fe31a04f5675086691588f3111a2b5eb7bd90451decacbb5a51fe46c89d07f4",
+    "docs/data/DATA-01-corpus-audit.md": "080d77477cf4a84ae47720a67cce307a6e27dc9b23b4661e30fcc665030507b0",
+    "docs/generation/UC-02-free-response-evaluation.md": "1f63984be01db0697c985af748b7a81feb6d34e132246bc686d0b2cabd4679de",
+    "docs/generation/evidence/uc-02-locale-check.log": "3253050ef01e6f78033af86c3bc51676f9545736e472f73c0620cac66b93e50f",
+    "docs/generation/evidence/uc-02-locale-compatibility.json": "4ad8e585c94356f1124028c5b234bf5a4861f6108763780bcc761b0872bedfda",
+    "docs/generation/evidence/uc-02-locale-dist.log": "0f009e226e5f7440d5c1dca61c5702dc2d836a1d3e49d5dfd6e9fec20326dc0d",
+    "docs/generation/evidence/uc-02-locale-index-plan.log": "0e64e8b068a64c73cd373201a6390a218024c2115143184355f6b28f2d6e8c05",
+    "docs/generation/evidence/uc-02-locale-integration.json": "2240312cfce2c4bfb1438c8bd6792a3d1c212a214375a5d7048c0a42fe75733f",
+    "docs/generation/evidence/uc-02-locale-integration.log": "28ff384caea9e347603587150f1ab197e985fcadfc12a0877560a8f561ab22f8",
+    "docs/generation/evidence/uc-02-locale-preparation.log": "9a7e01d368d4b3f500363686f3eb20954849c70a50773eb64088ead1752c0b61",
+    "research/rubrics/uc-02-v2/bundle.json": "e1d9dc9479ba22a87c28f5b062e8dd6dd870d164d0bf5d7bbec8aea7ecec9f9c",
+    "research/rubrics/uc-02-v2/guidance-en.json": "56e110e64da85d4141352beaffb4bbded89ed61286f8d8a4e9ccd4e9de86c4f9",
+    "research/rubrics/uc-02-v2/guidance-id.json": "6d42d20f7c3b1e7f511b06bff6a3cf72c651cc5a2a8b36948308c07fb3072faf",
+    "research/rubrics/uc-02-v2/index-plan-summary.json": "8c2e6bad7f933f4df6f61881c1a935597106c26f702c835991259a17e89c49e7",
+    "research/rubrics/uc-02-v2/policy.json": "69add7820076d35c4ed7afab72a4ac6f6a3523bc0bfb4c1ae1aaaa901bfeb1eb",
+    "research/rubrics/uc-02-v2/preparation-manifest.json": "7cb21adc7bca542270195cbf23bf6274951d43edb9fb79b4f708f6680699bba5",
+    "research/rubrics/uc-02-v2/researcher-decision.json": "8d06f40e1b4e45c285c05b9359d532f9fce4283f451fd4e44d531a7645328e0d",
+    "src/modules/knowledge/application/index-scope.ts": "2bb8161878620f90f097368d671e6cf3243652fcbe6ba96e4e1c9ea11cca1343",
+    "src/modules/knowledge/application/knowledge-payload.ts": "60d445c54718496f8d8e1de51839b66d2474a254c6059d8aa7f459ebb40701b4",
+    "src/modules/knowledge/application/rubric-projection.ts": "be2179ca8b6e32f725048b04f97c94bbd645d813785acddfa737597610c5e3c9",
+    "src/modules/knowledge/application/rubric.ts": "b371a5ef8c1ec5a05c232204b9147baff668d0e32d18668195afe56b4995372d",
+    "src/modules/knowledge/application/services/preparation.ts": "5fd290ed614279a9e77e0454983f55ee3e185fab3c00c757567a844e3577e304",
+    "src/modules/knowledge/application/validation.ts": "59432fc7810044a0f125ae2be20aeb2f4357d07400f1fa56ff1d03d4e7c35d98",
+    "src/modules/knowledge/domain/models/ingestion.ts": "98fc80a38eb2d24b8429783d825832eb0312cc33b6e08d8ece1a04dddcda53d5",
+    "src/modules/knowledge/domain/models/retrieval-filter.ts": "283d602ff0353603f50b88e94cb934381b4ba0c21ac0461af7954b43b2b3cd38",
+    "src/modules/knowledge/domain/models/rubric.ts": "6a2fcdaf5199413d33648b438d7ee7ab5e290a4d8c27287a437638d83601af05",
+    "src/modules/knowledge/interface/secondary/corpus/corpus-loader.ts": "d49bbc6984bbe3478d95bac85a6e3e0bf564f19b7e5120594b0af794ca69155a",
+    "src/modules/knowledge/interface/secondary/corpus/normalize.ts": "1988f2db1e3f99a5313f21ed26f9927d6a3e3c92073c3b25c1589fcc3ff53322",
+    "src/modules/knowledge/interface/secondary/qdrant/knowledge-filter.ts": "93ecd4396e017706fcf05486b6a27fcf934bec9a2b0cc0c4e5a0eea2182f7e66",
+    "src/modules/knowledge/interface/secondary/qdrant/qdrant-index.ts": "718ee658847ef52eaa5d7d8c604f9ab5ab0cf47e41031fecb45602a69656c4c4",
+    "src/modules/observability/application/grading-event.ts": "6d2629f7858a134984d46836b057548b3389d393d7561fa90ce65c6cf3599243",
+    "src/modules/observability/application/retrieval-event.ts": "868cca54a3c5a14f93f1983fd3ee4a5da668ca2857c85cf60d89ba74f18f38a6",
+    "src/modules/rag/application/context/builder.ts": "6c73d023286be7ed74d6bf96e918cd386f9dfa7d56481473bf9a0f4eaa5793b4",
+    "src/modules/rag/application/generation/grading.ts": "6508faa52b94c01ff05be6228cd1920c16d5858c154e6e0e7d61c1a931af6eef",
+    "src/modules/rag/application/pipelines/retrieval-plan.ts": "d4053d21d2c44246609eae575ec4ebbe37543e3aae3a92343a0c1e17a77c6c5b",
+    "src/modules/rag/application/retrieval/stage.ts": "8912e44b12325c8d59c8f770f8b532047d143a99d58db4b93ad2f36eff6e1a4f",
+    "src/modules/rag/domain/models/evidence.ts": "a47f783e2f21f606b19f4c5024e5f10d32183c0131bbc40eb998d7c5606a3ff5",
+    "src/modules/rag/domain/models/retrieval.ts": "0354763171e7cd86eaaa0db5b74107e2d6f0af945e0c6e152a29ec5a5ac881a4",
+    "src/modules/rag/domain/services/candidate-scope.ts": "f6fec32b989d52e1ca0037f63de3b40f0bfa83aba078245549244c91e1c760bb",
+    "src/modules/rag/domain/services/deep-candidates.ts": "41349cbddaa07c495813118dd3e2675c42d67ced1fc034f63040871909368f3f",
+    "src/modules/rag/interface/secondary/qdrant/knowledge-filter.ts": "cdddc6d250652fbce51aae3035f6a995d0127ce4a46ad6078957ad5b6106f4d2",
+    "src/modules/rag/interface/secondary/qdrant/retriever.ts": "69bdbe0e42eb28d57999dab025a2190a28585ff4d8deb2441ed5b08cff3ed86b",
+    "tests/__fixtures__/adaptive-fixture.ts": "d0061539f05c75b5bc335554ece4211c92e51b820709dc0570658160f07b653b",
+    "tests/__fixtures__/rubric-fixture.ts": "c877d87ecb7c4fb50bce583009cfa4715d5bc32b90aab1c4df432e98ab443f69",
+    "tests/__fixtures__/single-stage-fixture.ts": "dd01d6540ccd91d586f1439d4e1b431161ee2a49dcd2f64e52d0b10a162900bb",
+    "tests/integration/retrieval/rubric.integration.ts": "e11da34c3ecabc844dfadebd8837aa79f87e2625793ea7ce8d9edb9cd332932d",
+    "tests/unit/generation/rubric.test.ts": "dd11a854b27c84f343d0b98757f0bd08b37180c490e6d41a6faf430f6a2eefee",
+    "tests/unit/ingestion/rubric-ingestion.test.ts": "12dd4d4eb4dd0f646f7c774e14b6e3b1d96ae4a08f4b478764b012ec8177c24f",
+    "tests/unit/ingestion/rubric.test.ts": "6efb954fc7f9f233d6a144baa8a7ce33774c18fbc269b9bd73a15aaf9fbd3298",
+    "tests/unit/pipelines/locale-guidance.test.ts": "3467cd34c2f6b24b4c9c62d62c402d2d744877cdeddf140abe0aade170244b37",
+    "tests/unit/retrieval/locale-guidance.test.ts": "91703f1e7a4da12b13319d776b38b00619637c009dd7dc8bc200e52b3311a02a",
+    "tests/unit/retrieval/retrieval.test.ts": "b820c7ccf7c342026f61aea9aca0659ca5a514ea7d5a7dfa3c3dbecb23f5abef",
+    "tests/unit/storage/store.test.ts": "c602ab08f2d76794393c8ab030d7fd0ac415eb4327d09119b5f31738d53e5b06",
+    "tools/boot-01/generate-openapi.mjs": "e4af33150ded80ac4fd99609f90142597e83f3ee95ee22eb7e48b8c9567686b0"
+  }
+}

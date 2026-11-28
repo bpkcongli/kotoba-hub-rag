@@ -157,6 +157,7 @@ export async function loadApprovedCorpus(repoRoot: string): Promise<ApprovedCorp
     if (
       !row ||
       seen.has(doc.source_id) ||
+      doc.lesson_id === null ||
       !approvedLessons.has(doc.lesson_id) ||
       row.ingestion_eligible !== true ||
       row.researcher_content_review !== 'approved' ||

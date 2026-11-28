@@ -26,7 +26,7 @@ export interface RubricProvenance {
 }
 
 export interface RubricDocument extends PolicyRef {
-  readonly schemaVersion: '1.0.0';
+  readonly schemaVersion: '1.0.0' | '2.0.0';
   readonly status: 'DRAFT' | 'APPROVED' | 'RETIRED';
   readonly approval: RubricApproval | null;
   readonly provenance: RubricProvenance;
@@ -38,6 +38,7 @@ export interface LocalizedAnchor {
 }
 
 export interface GradingPolicy extends RubricDocument {
+  readonly schemaVersion: '1.0.0';
   readonly kind: 'FREE_RESPONSE_GRADING_POLICY';
   readonly content: {
     readonly scope: {
@@ -104,16 +105,13 @@ export interface GradingPolicy extends RubricDocument {
 }
 
 export interface RubricGuidance extends RubricDocument {
+  readonly schemaVersion: '2.0.0';
   readonly kind: 'FREE_RESPONSE_RUBRIC_GUIDANCE';
   readonly content: {
     readonly policyRef: PolicyRef;
     readonly scope: {
       readonly questionType: 'FREE_RESPONSE';
-      readonly jlptLevel: 'N5' | 'N4';
-      readonly trackSlug: string;
-      readonly unitSlug: string;
-      readonly lessonSlug: string;
-      readonly skillCode: string;
+      readonly jlptLevels: readonly ['N5', 'N4'];
     };
     readonly locale: 'en' | 'id';
     readonly semanticChecks: readonly string[];
@@ -135,7 +133,7 @@ export interface RubricFileRef {
 }
 
 export interface RubricBundleManifest {
-  readonly schemaVersion: 'uc-02-rubric-bundle-v1';
+  readonly schemaVersion: 'uc-02-rubric-bundle-v2';
   readonly corpusVersion: string;
   readonly sourceCorpus: { readonly corpusVersion: string; readonly manifestSha256: string };
   readonly trustedReviewers: readonly { readonly id: string; readonly role: string }[];

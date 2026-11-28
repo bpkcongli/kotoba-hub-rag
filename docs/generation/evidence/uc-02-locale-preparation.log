@@ -1,0 +1,5 @@
+
+> kotoba-hub-rag@0.1.0 data:prepare
+> node --import tsx src/modules/knowledge/interface/primary/prepare-cli.ts --out artifacts/uc-02/preparation-locale-v2 --rubric-bundle research/rubrics/uc-02-v2/bundle.json --rubric-bundle-sha256 e1d9dc9479ba22a87c28f5b062e8dd6dd870d164d0bf5d7bbec8aea7ecec9f9c
+
+{"status":"PREPARED_OFFLINE_PILOT_CONFIG","counts":{"sourceDocuments":738,"normalizedLessons":42,"pedagogicalUnits":476,"chunks":100,"byLocale":{"EN":52,"ID":48},"byLevel":{"JLPT_N5":78,"JLPT_N4":20},"globalRubricChunks":2,"minTokens":91,"maxTokens":512,"totalStoredTokensIncludingOverlapAndSpecial":38941,"overlapUnitOccurrences":48}}

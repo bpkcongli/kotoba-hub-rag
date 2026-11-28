@@ -57,6 +57,10 @@ for (let fixtureIndex = 0; fixtureIndex < 4; fixtureIndex++) {
   await test(`UC-02 Qdrant nyata: approved guidance locale/level ${fixtureIndex}, filter policy dan grade publik`, async (t) => {
     const request = requestFor('evaluate', fixtureIndex);
     request.mode = 'SINGLE_STAGE';
+    const targetLevel = request.payload.context.targetLevel;
+
+    assert.ok(targetLevel === 'JLPT_N5' || targetLevel === 'JLPT_N4');
+
     const draftBundle = rubricFixture(request);
     const originalOwner = draftBundle.sourceCorpus.sources[0];
 
@@ -83,10 +87,12 @@ for (let fixtureIndex = 0; fixtureIndex < 4; fixtureIndex++) {
       ],
     };
     const policyBody = JSON.stringify(draftBundle.policy);
-    const guidanceBody = JSON.stringify(draftBundle.guidances[0]);
+    const guidanceDocuments = draftBundle.guidances.map(
+      (guidance, i) => [`guidance-${i}.json`, JSON.stringify(guidance)] as const,
+    );
     const bundle = parseRubricBundle(
       {
-        schemaVersion: 'uc-02-rubric-bundle-v1',
+        schemaVersion: 'uc-02-rubric-bundle-v2',
         corpusVersion: request.corpus_version,
         sourceCorpus: {
           corpusVersion: sourceCorpus.corpusVersion,
@@ -94,12 +100,9 @@ for (let fixtureIndex = 0; fixtureIndex < 4; fixtureIndex++) {
         },
         trustedReviewers: [{ id: 'synthetic-test-reviewer', role: 'TEST' }],
         policy: { path: 'policy.json', sha256: hash(policyBody) },
-        guidances: [{ path: 'guidance.json', sha256: hash(guidanceBody) }],
+        guidances: guidanceDocuments.map(([path, body]) => ({ path, sha256: hash(body) })),
       },
-      new Map([
-        ['policy.json', policyBody],
-        ['guidance.json', guidanceBody],
-      ]),
+      new Map([['policy.json', policyBody], ...guidanceDocuments]),
       sourceCorpus,
     );
     const corpus = projectRubricCorpus(bundle);
@@ -108,7 +111,10 @@ for (let fixtureIndex = 0; fixtureIndex < 4; fixtureIndex++) {
       { manifestSha256: hash('synthetic-preparation'), sources: corpus.sources, chunks },
       `uc02_${randomUUID().replaceAll('-', '')}`,
     );
-    const rubricPoint = plan.points.find((point) => point.payload.content_type === 'RUBRIC');
+    const rubricPoint = plan.points.find(
+      (point) =>
+        point.payload.content_type === 'RUBRIC' && point.payload.locale.toLowerCase() === locale,
+    );
     const grammarPoint = plan.points.find((point) => point.payload.content_type !== 'RUBRIC');
 
     assert.ok(rubricPoint?.payload.rubric);
@@ -129,7 +135,7 @@ for (let fixtureIndex = 0; fixtureIndex < 4; fixtureIndex++) {
       { rubric: { ...binding, policyRevision: 999 } },
       { rubric: { ...binding, policyContentSha256: '0'.repeat(64) } },
       { corpus_version: 'legacy-corpus' },
-      { jlpt_level: payload.jlpt_level === 'JLPT_N5' ? 'JLPT_N4' : 'JLPT_N5' },
+      { jlpt_level: request.payload.context.targetLevel },
       { skill_codes: ['foreign-skill'] },
       { published: false },
       { embedding_config_id: 'legacy-config' },
@@ -145,6 +151,17 @@ for (let fixtureIndex = 0; fixtureIndex < 4; fixtureIndex++) {
           vector: { dense: dense() },
           payload: { ...payload, ...override },
         })),
+        ...[
+          { locale: payload.locale === 'EN' ? 'ID' : 'EN' },
+          { skill_codes: ['foreign-skill'] },
+          { jlpt_level: request.payload.context.targetLevel === 'JLPT_N5' ? 'JLPT_N4' : 'JLPT_N5' },
+          { corpus_version: 'foreign-corpus' },
+          { published: false },
+        ].map((override, i) => ({
+          id: i + 100,
+          vector: { dense: dense() },
+          payload: { ...grammarPoint.payload, ...override },
+        })),
       ],
     });
 
@@ -155,8 +172,42 @@ for (let fixtureIndex = 0; fixtureIndex < 4; fixtureIndex++) {
       {
         published: true,
         corpusVersion: request.corpus_version,
-        targetLevel: payload.jlpt_level,
+        targetLevel,
         skillCodes: [request.payload.question.skillCode],
+        language: payload.locale === 'ID' ? 'ID' : 'EN',
+        contentType: 'EVALUATION_CONTEXT',
+        policyRef: bundle.policyRef,
+      },
+      5,
+      context(),
+    );
+
+    assert.deepEqual(
+      result.candidates.map((row) => row.pointId),
+      ['1', '2'],
+    );
+    assert.equal(result.sparse, null);
+    assert.equal(result.candidates[0]?.scoreType, 'cosine');
+    assert.ok((result.candidates[0]?.score ?? 0) > 0.99);
+    assert.deepEqual(gradingBinding(bundle, request, result.candidates), [
+      {
+        id: binding.guidanceId,
+        revision: binding.guidanceRevision,
+        contentSha256: binding.guidanceContentSha256,
+      },
+    ]);
+
+    const common = {
+      published: true,
+      corpusVersion: request.corpus_version,
+      targetLevel,
+      skillCodes: [request.payload.question.skillCode],
+      language: payload.locale === 'ID' ? 'ID' : 'EN',
+    } as const;
+    const guideOnly = await retriever.retrieve(
+      { dense: dense() },
+      {
+        ...common,
         language: payload.locale === 'ID' ? 'ID' : 'EN',
         contentType: 'RUBRIC',
         policyRef: bundle.policyRef,
@@ -166,15 +217,20 @@ for (let fixtureIndex = 0; fixtureIndex < 4; fixtureIndex++) {
     );
 
     assert.deepEqual(
-      result.candidates.map((row) => row.pointId),
+      guideOnly.candidates.map((row) => row.pointId),
       ['1'],
     );
-    assert.equal(result.sparse, null);
-    assert.equal(result.candidates[0]?.scoreType, 'cosine');
-    assert.ok((result.candidates[0]?.score ?? 0) > 0.99);
-    assert.deepEqual(gradingBinding(bundle, request, result.candidates), [
-      { id: bundle.guidances[0]?.id, revision: 1, contentSha256: binding.guidanceContentSha256 },
-    ]);
+
+    const ordinary = await retriever.retrieve({ dense: dense() }, common, 20, context());
+
+    assert.equal(
+      ordinary.candidates.some((row) => row.rubric !== undefined),
+      false,
+    );
+    assert.equal(
+      ordinary.candidates.some((row) => row.pointId === '2'),
+      true,
+    );
 
     const built = buildContext(
       readContextConfig({}, config()),
@@ -186,7 +242,22 @@ for (let fixtureIndex = 0; fixtureIndex < 4; fixtureIndex++) {
     );
 
     assert.equal(built.status, 'READY');
-    assert.deepEqual(built.sources, [{ source_id: payload.source_id, chunk_id: payload.chunk_id }]);
+    assert.deepEqual(built.sources, [
+      { source_id: payload.source_id, chunk_id: payload.chunk_id },
+      { source_id: grammarPoint.payload.source_id, chunk_id: grammarPoint.payload.chunk_id },
+    ]);
+    assert.deepEqual(built.trace.coverage.coveredSkillCodes, [request.payload.question.skillCode]);
+    assert.deepEqual(
+      buildContext(
+        readContextConfig({}, config()),
+        'evaluate',
+        request,
+        result.candidates.filter((row) => row.rubric),
+        [request.payload.question.skillCode],
+        bundle,
+      ).trace.coverage.coveredSkillCodes,
+      [],
+    );
     assert.ok(built.trace.budget.evidenceTokens > 0);
     assert.ok(built.trace.budget.totalReservedTokens <= built.trace.budget.contextWindowTokens);
 
@@ -236,7 +307,7 @@ for (let fixtureIndex = 0; fixtureIndex < 4; fixtureIndex++) {
       {
         published: true,
         corpusVersion: request.corpus_version,
-        targetLevel: payload.jlpt_level,
+        targetLevel,
         skillCodes: [request.payload.question.skillCode],
         language: payload.locale === 'ID' ? 'ID' : 'EN',
         contentType: 'RUBRIC',

@@ -30,7 +30,7 @@ const rubricScope = {
   properties: {
     ...scope.properties,
     language: { enum: ['EN', 'ID'] },
-    contentType: { const: 'RUBRIC' },
+    contentType: { enum: ['RUBRIC', 'EVALUATION_CONTEXT'] },
     policyRef,
   },
   required: [...scope.required, 'language', 'contentType', 'policyRef'],

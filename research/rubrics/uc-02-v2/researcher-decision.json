@@ -1,0 +1,25 @@
+{
+  "task": "UC-02",
+  "on": "2026-11-28",
+  "recordedAtUtc": "2026-11-28T02:37:17.745333+00:00",
+  "authorization": "Baik, tolong update agar guidance dibuat cukup per locale",
+  "scope": "Two locale-only EN/ID guidance documents across N5/N4; retain approved global policy and syllabus skill/level/locale filters.",
+  "approvalBasis": "User explicitly authorized locale-only redesign and internal implementation. Guidance text is mechanically extracted verbatim from previously approved bilingual policy anchors; no new scoring rule, translated pedagogical example, or skill-specific judgement was authored.",
+  "manualReviewOfNewSerializedFiles": false,
+  "derivedFromApprovedPolicy": {
+    "path": "research/rubrics/uc-02-v1/policy.json",
+    "sha256": "69add7820076d35c4ed7afab72a4ac6f6a3523bc0bfb4c1ae1aaaa901bfeb1eb",
+    "contentSha256": "110e52d1c27dcda70ef7cc388864b9db956602195091c174d8a43bcc25fba08a"
+  },
+  "bundleFileSha256": "e1d9dc9479ba22a87c28f5b062e8dd6dd870d164d0bf5d7bbec8aea7ecec9f9c",
+  "guidanceContentSha256": {
+    "en": "e8abfef13ebc454af418506ad33093b13d7c3aa82c23eced9d560a55ec82ba12",
+    "id": "15978bb30c016faff55ec28784eb775b6b8f52dafffb7c705c83c39aaf78de63"
+  },
+  "limits": [
+    "Internal runtime use only; no public redistribution.",
+    "Approval records express authorized derivation from approved content, not independent expert review or pilot calibration.",
+    "No paid provider calls, persistent index mutation, deployment or research freeze authorized.",
+    "Historical uc-02-v1 bundle and its approvals are unchanged."
+  ]
+}

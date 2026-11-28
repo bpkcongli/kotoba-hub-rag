@@ -2,7 +2,7 @@ import schema from '@contracts/rubric/rubric.schema.json' with { type: 'json' };
 import { Ajv2020 } from 'ajv/dist/2020.js';
 import { default as addFormats } from 'ajv-formats';
 import { canonicalRubricContent } from '@/modules/knowledge/application/rubric-canonical';
-import { canonical, hash } from '@/modules/knowledge/application/validation';
+import { hash } from '@/modules/knowledge/application/validation';
 import type { ApprovedCorpus } from '@/modules/knowledge/domain/models/ingestion';
 import type {
   GradingPolicy,
@@ -54,7 +54,7 @@ const validateManifest = ajv.compile<RubricBundleManifest>({
     'guidances',
   ],
   properties: {
-    schemaVersion: { const: 'uc-02-rubric-bundle-v1' },
+    schemaVersion: { const: 'uc-02-rubric-bundle-v2' },
     corpusVersion: text,
     sourceCorpus: {
       type: 'object',
@@ -75,7 +75,7 @@ const validateManifest = ajv.compile<RubricBundleManifest>({
       },
     },
     policy: fileRef,
-    guidances: { type: 'array', minItems: 1, maxItems: 4096, uniqueItems: true, items: fileRef },
+    guidances: { type: 'array', minItems: 2, maxItems: 2, uniqueItems: true, items: fileRef },
   },
 });
 
@@ -205,9 +205,8 @@ export function parseRubricBundle(
     approve(guidance);
 
     const identity = `${guidance.id}:${guidance.revision}`;
-    const scope = guidance.content.scope;
     const locale = guidance.content.locale.toUpperCase();
-    const scopeKey = canonical({ ...scope, locale });
+    const scopeKey = locale;
 
     if (
       identities.has(identity) ||
@@ -215,24 +214,6 @@ export function parseRubricBundle(
       !samePolicyRef(guidance.content.policyRef, policyRef)
     ) {
       throw new RubricError('RUBRIC_INTEGRITY');
-    }
-
-    if (
-      !sourceCorpus.sources.some(
-        (source) =>
-          source.published &&
-          source.ingestion_eligible &&
-          source.researcher_review === 'approved' &&
-          source.hold_reasons.length === 0 &&
-          source.jlpt_level === scope.jlptLevel &&
-          source.track_slug === scope.trackSlug &&
-          source.unit_slug === scope.unitSlug &&
-          source.lesson_slug === scope.lessonSlug &&
-          source.skill_codes.includes(scope.skillCode) &&
-          source.locale === locale,
-      )
-    ) {
-      throw new RubricError('RUBRIC_SCOPE');
     }
 
     identities.add(identity);

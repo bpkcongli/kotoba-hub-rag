@@ -11,7 +11,9 @@ import {
   requestFor,
 } from '@tests/__fixtures__/generation-fixture';
 import { dense, hit, manifest, transport } from '@tests/__fixtures__/retrieval-fixture';
+import { gradedAssessment, rubricFixture } from '@tests/__fixtures__/rubric-fixture';
 import { ObservationStore } from '@/bootstrap/observation-store';
+import type { Requests } from '@/contracts/types';
 import type { Scheduling } from '@/modules/execution/application/execution-control';
 import type { ExecutionPolicy } from '@/modules/execution/application/execution-policy';
 import type { ObservationOptions } from '@/modules/execution/application/services/execution-registry.service';
@@ -39,6 +41,7 @@ export const skill = 'synthetic_copula';
 export async function setupSingleStage(
   t: TestContext,
   options: {
+    rubric?: boolean;
     operation?: Operation;
     fixtureIndex?: number;
     points?:
@@ -70,6 +73,10 @@ export async function setupSingleStage(
   const request = requestFor(operation, options.fixtureIndex ?? 0);
   request.mode = 'SINGLE_STAGE';
   request.corpus_version = index.corpusVersion;
+  const rubric =
+    options.rubric && operation === 'evaluate'
+      ? rubricFixture(request as Requests['evaluate'])
+      : undefined;
   const requests = {
     embedding: [] as unknown[],
     search: [] as unknown[],
@@ -92,20 +99,23 @@ export async function setupSingleStage(
     },
     onAttempt: (attempt) => observations.recordHfAttempt(attempt),
   });
-  const defaultTransport = transport(index, () =>
-    Response.json({
-      result: {
-        points: (typeof options.points === 'function'
-          ? options.points(index, requests.search.length)
-          : options.points) ?? [
-          hit(index, 1, 0.8, {
-            skill_codes: [skill],
-            jlpt_level: request.payload.context.targetLevel,
-          }),
-        ],
-      },
-    }),
-  );
+  const defaultTransport = transport(index, () => {
+    const points = (typeof options.points === 'function'
+      ? options.points(index, requests.search.length)
+      : options.points) ?? [
+      hit(index, 1, 0.8, { skill_codes: [skill], jlpt_level: request.payload.context.targetLevel }),
+    ];
+
+    return Response.json({
+      result: rubric
+        ? [
+            { points: points.filter((point) => point.payload.content_type === 'RUBRIC') },
+            { points: points.filter((point) => point.payload.content_type !== 'RUBRIC') },
+          ]
+        : { points },
+    });
+  });
+
   const retriever = createQdrantRetriever(
     retrieval,
     { url: 'http://127.0.0.1:6333', timeoutMs: 5000 },
@@ -150,9 +160,12 @@ export async function setupSingleStage(
       return options.generatorFetch
         ? options.generatorFetch(url, init)
         : Promise.resolve(
-            providerResponse(outputFor(operation, options.fixtureIndex ?? 0), {
-              model: operation === 'normalize' ? 'gpt-5.6-luna' : 'gpt-5.6-terra',
-            }),
+            providerResponse(
+              rubric ? gradedAssessment() : outputFor(operation, options.fixtureIndex ?? 0),
+              {
+                model: operation === 'normalize' ? 'gpt-5.6-luna' : 'gpt-5.6-terra',
+              },
+            ),
           );
     },
     onAttempt: (attempt) => observations.recordGenerationAttempt(attempt),
@@ -163,8 +176,9 @@ export async function setupSingleStage(
     generatorConfig,
     observations,
     timer,
+    rubric,
   );
-  const generate = createOperationGenerator(generator, generatorConfig);
+  const generate = createOperationGenerator(generator, generatorConfig, rubric, observations);
   const run = createSingleStageRunner(
     index,
     stage,
@@ -175,6 +189,7 @@ export async function setupSingleStage(
     timer,
     options.executionPolicy,
     options.scheduling,
+    rubric,
   );
   t.after(async () => {
     hf.close();
@@ -186,6 +201,7 @@ export async function setupSingleStage(
 
   return {
     directory,
+    rubric,
     observations,
     index,
     requests,

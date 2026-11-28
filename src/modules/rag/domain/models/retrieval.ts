@@ -19,7 +19,7 @@ export interface RetrievedEvidence extends Omit<Evidence, 'scoreType'>, RankedHi
 
   readonly skillCodes: readonly string[];
 
-  readonly jlptLevel: 'JLPT_N5' | 'JLPT_N4';
+  readonly jlptLevel: 'JLPT_N5' | 'JLPT_N4' | null;
 
   readonly locale: 'JA' | 'EN' | 'ID';
 

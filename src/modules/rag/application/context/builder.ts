@@ -3,6 +3,7 @@ import type { Requests } from '@/contracts/types';
 import type { RubricBundle } from '@/modules/knowledge/application/public';
 import {
   gradingInstructions,
+  gradingBinding,
   assessmentSchema,
 } from '@/modules/rag/application/generation/grading';
 import { generationInput } from '@/modules/rag/application/generation/input';
@@ -40,6 +41,28 @@ export function buildContext(
 ): BuiltContext {
   const targets = [...new Set(targetSkillCodes)];
   const catalog = new Set(request.payload.context.catalog.map((skill) => skill.skillCode));
+  const globalGuidance = (row: ContextCandidate): boolean => {
+    if (operation !== 'evaluate' || !rubric || !row.rubric) {
+      return false;
+    }
+
+    if (
+      row.jlptLevel !== null ||
+      row.skillCodes.length !== 0 ||
+      row.lessonSlug !== null ||
+      row.unitSlug !== null ||
+      row.trackSlug !== null ||
+      row.locale.toLowerCase() !== request.payload.language.translationLocale
+    ) {
+      return false;
+    }
+
+    try {
+      return gradingBinding(rubric, request, [row]).length === 1;
+    } catch {
+      return false;
+    }
+  };
 
   if (
     request.mode === 'LLM_ONLY' ||
@@ -81,7 +104,7 @@ export function buildContext(
       row.text.length > 1048576 ||
       !Number.isFinite(row.score) ||
       row.contentChecksum !== hash(row.text) ||
-      !validSkills(row.skillCodes)
+      !(validSkills(row.skillCodes) || globalGuidance(row))
     ) {
       throw new ContextError('INVALID_INPUT');
     }
@@ -101,8 +124,13 @@ export function buildContext(
     chunks.set(row.chunkId, row);
 
     const reason =
-      row.jlptLevel !== request.payload.context.targetLevel ||
-      !row.skillCodes.some((skill) => targets.includes(skill))
+      !globalGuidance(row) &&
+      (row.rubric !== undefined ||
+        row.jlptLevel !== request.payload.context.targetLevel ||
+        !row.skillCodes.some((skill) => targets.includes(skill)) ||
+        (operation === 'evaluate' &&
+          rubric &&
+          row.locale.toLowerCase() !== request.payload.language.translationLocale))
         ? 'OUT_OF_SCOPE'
         : previous
           ? 'DUPLICATE_CHUNK'
@@ -145,11 +173,12 @@ export function buildContext(
   let evidenceTokens = 0;
   let serializedInputChars = baseInput.length;
 
-  // Coverage first: each pass prefers the most uncovered targets; caller ranking breaks ties.
+  // Reserve the mandatory global guide before selecting syllabus by actual skill coverage.
   // Scores from distinct retrieval/rerank stages are never compared or treated as confidence.
   while (unique.length) {
     let bestIndex = 0;
     let bestCoverage = -1;
+    const guideIndex = unique.findIndex((candidate) => globalGuidance(candidate.row));
 
     for (const [index, candidate] of unique.entries()) {
       const gain = new Set(
@@ -162,7 +191,7 @@ export function buildContext(
       }
     }
 
-    const candidate = unique.splice(bestIndex, 1)[0];
+    const candidate = unique.splice(guideIndex >= 0 ? guideIndex : bestIndex, 1)[0];
     if (!candidate) {
       throw new ContextError('INVALID_INPUT');
     }

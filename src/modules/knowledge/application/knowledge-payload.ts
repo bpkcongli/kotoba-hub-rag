@@ -29,7 +29,7 @@ export interface KnowledgePayload {
 
   readonly skill_codes: readonly string[];
 
-  readonly jlpt_level: 'JLPT_N5' | 'JLPT_N4';
+  readonly jlpt_level: 'JLPT_N5' | 'JLPT_N4' | null;
 
   readonly locale: 'JA' | 'EN' | 'ID';
 
@@ -73,8 +73,8 @@ const properties = {
   track_slug: nullable,
   unit_slug: nullable,
   lesson_slug: nullable,
-  skill_codes: { type: 'array', minItems: 1, maxItems: 64, uniqueItems: true, items: text },
-  jlpt_level: { enum: ['JLPT_N5', 'JLPT_N4'] },
+  skill_codes: { type: 'array', minItems: 0, maxItems: 64, uniqueItems: true, items: text },
+  jlpt_level: { enum: ['JLPT_N5', 'JLPT_N4', null] },
   locale: { enum: ['JA', 'EN', 'ID'] },
   content_type: text,
   rubric: rubricBindingSchema,
@@ -122,20 +122,21 @@ function validateRubricPayload(value: KnowledgePayload, binding: RubricBinding):
 
   if (
     scope.questionType !== 'FREE_RESPONSE' ||
-    `JLPT_${String(scope.jlptLevel)}` !== value.jlpt_level
+    JSON.stringify(scope.jlptLevels) !== JSON.stringify(['N5', 'N4']) ||
+    Object.keys(scope).length !== 2
   ) {
     throw new StoreError('INVALID_CONTENT');
   }
 
   if (
-    scope.trackSlug !== value.track_slug ||
-    scope.unitSlug !== value.unit_slug ||
-    scope.lessonSlug !== value.lesson_slug
+    value.jlpt_level !== null ||
+    value.track_slug !== null ||
+    value.unit_slug !== null ||
+    value.lesson_slug !== null ||
+    value.skill_codes.length !== 0 ||
+    value.parent_id !==
+      `kotobahub:rubric_guidance:${binding.guidanceId}@${binding.guidanceRevision}`
   ) {
-    throw new StoreError('INVALID_CONTENT');
-  }
-
-  if (value.skill_codes.length !== 1 || scope.skillCode !== value.skill_codes[0]) {
     throw new StoreError('INVALID_CONTENT');
   }
 
@@ -159,6 +160,8 @@ export function parseKnowledgePayload(value: unknown): KnowledgePayload {
     } catch {
       throw new StoreError('INVALID_CONTENT');
     }
+  } else if (value.jlpt_level === null || value.skill_codes.length === 0) {
+    throw new StoreError('INVALID_CONTENT');
   }
 
   return value;

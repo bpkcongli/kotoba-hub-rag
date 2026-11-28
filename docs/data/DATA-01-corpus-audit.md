@@ -120,3 +120,5 @@ DATA-02 menerima manifest/inventaris v2 untuk parser, sanitasi, normalisasi berv
 ## Handoff rubric UC-02, 28 November 2026
 
 Hasil audit historis DATA-01 tetap: snapshot silabus tidak berisi rubric FREE_RESPONSE terpisah. Sesudah audit, pengguna menyediakan rancangan dan menyetujui isi/penggunaan internal [bundle UC-02](../../research/rubrics/uc-02-v1/bundle.json). Guidance approved baru mencakup N5/ID `n5_copula_affirmative`; konten ini berasal dari authoring UC-02, bukan temuan ulang atau perubahan snapshot DATA-01. [Laporan UC-02](../generation/UC-02-free-response-evaluation.md) mencatat corpus proyeksi baru, preparation offline dan batas verifikasinya.
+
+Pembaruan UC-02 berikutnya pada tanggal yang sama mengganti skill × locale dengan [dua guidance global EN/ID](../../research/rubrics/uc-02-v2/bundle.json) lintas N5/N4 atas permintaan pengguna. Konten panduan diturunkan verbatim dari policy approved; materi silabus tetap menjadi evidence sesuai skill. Corpus proyeksi v2 memiliki 738 source/100 chunk, termasuk dua rubric global tanpa owner kurikulum; snapshot DATA-01 tetap 736 source.

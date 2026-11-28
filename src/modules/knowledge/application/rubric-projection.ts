@@ -13,46 +13,28 @@ export function projectRubricGuidance(bundle: RubricBundle): readonly ApprovedSo
   assertRubricBundle(bundle);
 
   return bundle.guidances.map((guidance): ApprovedSource => {
-    const scope = guidance.content.scope;
     const locale = guidance.content.locale === 'en' ? 'EN' : 'ID';
-    const owners = bundle.sourceCorpus.sources.filter(
-      (source) =>
-        source.source_table === 'skills' &&
-        source.published &&
-        source.ingestion_eligible &&
-        source.researcher_review === 'approved' &&
-        source.hold_reasons.length === 0 &&
-        source.jlpt_level === scope.jlptLevel &&
-        source.track_slug === scope.trackSlug &&
-        source.unit_slug === scope.unitSlug &&
-        source.lesson_slug === scope.lessonSlug &&
-        source.skill_codes.includes(scope.skillCode) &&
-        source.locale === locale,
-    );
-    const owner = owners[0];
 
-    if (owners.length !== 1 || !owner || !guidance.approval || !guidance.provenance.license) {
+    if (!guidance.approval || !guidance.provenance.license) {
       throw new IngestionError('INVALID_SOURCE');
     }
-
-    parseSource(owner);
 
     const rowId = `${guidance.id}@${guidance.revision}`;
     const content = object(JSON.parse(canonicalRubricContent(guidance.content))) as JsonObject;
     const projected: ApprovedSource = {
       source_id: `kotobahub:rubric_guidance:${rowId}:${locale.toLowerCase()}`,
-      parent_id: owner.parent_id,
+      parent_id: `kotobahub:rubric_guidance:${rowId}`,
       source_table: 'rubric_guidance',
       source_row_id: rowId,
       source_uri: `urn:kotobahub:rubric-guidance:${encodeURIComponent(guidance.id)}:${guidance.revision}`,
-      track_id: owner.track_id,
-      track_slug: owner.track_slug,
-      unit_id: owner.unit_id,
-      unit_slug: owner.unit_slug,
-      lesson_id: owner.lesson_id,
-      lesson_slug: owner.lesson_slug,
-      skill_codes: [scope.skillCode],
-      jlpt_level: owner.jlpt_level,
+      track_id: null,
+      track_slug: null,
+      unit_id: null,
+      unit_slug: null,
+      lesson_id: null,
+      lesson_slug: null,
+      skill_codes: [],
+      jlpt_level: null,
       locale,
       content_type: 'RUBRIC',
       rubric: {

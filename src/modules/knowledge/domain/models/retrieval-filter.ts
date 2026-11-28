@@ -9,7 +9,7 @@ export interface RetrievalFilter {
 
   readonly language?: 'EN' | 'ID';
 
-  readonly contentType?: 'RUBRIC';
+  readonly contentType?: 'RUBRIC' | 'EVALUATION_CONTEXT';
 
   readonly policyRef?: {
     readonly id: string;

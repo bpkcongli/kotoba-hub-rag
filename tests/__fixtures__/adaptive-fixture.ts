@@ -96,6 +96,7 @@ export async function setupAdaptive(
     options.clock ?? clock,
     options.executionPolicy,
     options.scheduling,
+    state.rubric,
   );
 
   return { ...state, adaptive, rerankWire };

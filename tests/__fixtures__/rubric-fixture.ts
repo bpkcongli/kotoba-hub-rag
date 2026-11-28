@@ -40,9 +40,11 @@ export function ungradableAssessment(
 
 // Synthetic approval and scope apply only to isolated tests; approved source files are read-only.
 export function rubricFixture(request: Requests['evaluate']): RubricBundle {
-  const readTemplate = (name: 'policy.json' | 'guidance-id-n5.json'): Record<string, unknown> => {
+  const readTemplate = (
+    name: 'policy.json' | 'guidance-id.json' | 'guidance-en.json',
+  ): Record<string, unknown> => {
     const parsed: unknown = JSON.parse(
-      readFileSync(new URL(`../../research/rubrics/uc-02-v1/${name}`, import.meta.url), 'utf8'),
+      readFileSync(new URL(`../../research/rubrics/uc-02-v2/${name}`, import.meta.url), 'utf8'),
     );
 
     return object(parsed);
@@ -72,7 +74,7 @@ export function rubricFixture(request: Requests['evaluate']): RubricBundle {
   };
   const policyTemplate = readTemplate('policy.json');
   const policy = approve(policyTemplate, object(policyTemplate.content));
-  const guidanceTemplate = readTemplate('guidance-id-n5.json');
+  const guidanceTemplates = [readTemplate('guidance-id.json'), readTemplate('guidance-en.json')];
   const skill = request.payload.context.catalog.find(
     (row) => row.skillCode === request.payload.question.skillCode,
   );
@@ -83,19 +85,13 @@ export function rubricFixture(request: Requests['evaluate']): RubricBundle {
 
   const level = request.payload.context.targetLevel === 'JLPT_N5' ? 'N5' : 'N4';
   const locale = request.payload.language.translationLocale;
-  const guidance = approve(guidanceTemplate, {
-    ...object(guidanceTemplate.content),
-    policyRef: { id: policy.id, revision: policy.revision, contentSha256: policy.contentSha256 },
-    locale,
-    scope: {
-      questionType: 'FREE_RESPONSE',
-      jlptLevel: level,
-      trackSlug: skill.trackSlug,
-      unitSlug: skill.unitSlug,
-      lessonSlug: skill.lessonSlug,
-      skillCode: skill.skillCode,
-    },
-  });
+  const guidances = guidanceTemplates.map((template) =>
+    approve(template, {
+      ...object(template.content),
+      policyRef: { id: policy.id, revision: policy.revision, contentSha256: policy.contentSha256 },
+      scope: { questionType: 'FREE_RESPONSE', jlptLevels: ['N5', 'N4'] },
+    }),
+  );
   const source: ApprovedCorpus = {
     corpusVersion: 'synthetic-source-v1',
     manifestSha256: hash('synthetic-source-manifest'),
@@ -135,27 +131,30 @@ export function rubricFixture(request: Requests['evaluate']): RubricBundle {
     ],
   };
   const policyText = JSON.stringify(policy);
-  const guidanceText = JSON.stringify(guidance);
+  const documents = new Map([
+    ['policy.json', policyText],
+    ...guidances.map((guidance, i) => [`guidance-${i}.json`, JSON.stringify(guidance)] as const),
+  ]);
 
   return parseRubricBundle(
     {
-      schemaVersion: 'uc-02-rubric-bundle-v1',
+      schemaVersion: 'uc-02-rubric-bundle-v2',
       corpusVersion: request.corpus_version,
       sourceCorpus: { corpusVersion: source.corpusVersion, manifestSha256: source.manifestSha256 },
       trustedReviewers: [{ id: 'synthetic-test-reviewer', role: 'TEST' }],
       policy: { path: 'policy.json', sha256: hash(policyText) },
-      guidances: [{ path: 'guidance.json', sha256: hash(guidanceText) }],
+      guidances: guidances.map((guidance, i) => ({
+        path: `guidance-${i}.json`,
+        sha256: hash(JSON.stringify(guidance)),
+      })),
     },
-    new Map([
-      ['policy.json', policyText],
-      ['guidance.json', guidanceText],
-    ]),
+    documents,
     source,
   );
 }
 
-export function rubricEvidence(bundle: RubricBundle) {
-  const guidance = bundle.guidances[0];
+export function rubricEvidence(bundle: RubricBundle, locale: 'en' | 'id' = 'en') {
+  const guidance = bundle.guidances.find((row) => row.content.locale === locale);
 
   if (!guidance) {
     throw new Error('Synthetic bundle requires one guidance');

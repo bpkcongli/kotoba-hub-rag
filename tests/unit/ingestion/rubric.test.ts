@@ -20,10 +20,10 @@ const sourceCorpus = await loadApprovedCorpus(process.cwd());
 async function fixture() {
   // Synthetic approval is confined to tests; approved source files remain unchanged.
   const policy = JSON.parse(
-    await readFile('research/rubrics/uc-02-v1/policy.json', 'utf8'),
+    await readFile('research/rubrics/uc-02-v2/policy.json', 'utf8'),
   ) as GradingPolicy;
   const guidance = JSON.parse(
-    await readFile('research/rubrics/uc-02-v1/guidance-id-n5.json', 'utf8'),
+    await readFile('research/rubrics/uc-02-v2/guidance-id.json', 'utf8'),
   ) as RubricGuidance;
   const approve = <T extends GradingPolicy | RubricGuidance>(document: T) => ({
     ...document,
@@ -42,12 +42,18 @@ async function fixture() {
   });
   const approvedPolicy = approve(policy);
   const approvedGuidance = approve(guidance);
+  const englishGuidance = approve(
+    JSON.parse(
+      await readFile('research/rubrics/uc-02-v2/guidance-en.json', 'utf8'),
+    ) as RubricGuidance,
+  );
   const documents = new Map([
     ['policy.json', JSON.stringify(approvedPolicy)],
     ['guidance.json', JSON.stringify(approvedGuidance)],
+    ['guidance-en.json', JSON.stringify(englishGuidance)],
   ]);
   const manifest = {
-    schemaVersion: 'uc-02-rubric-bundle-v1',
+    schemaVersion: 'uc-02-rubric-bundle-v2',
     corpusVersion: 'synthetic-rubric-fixture-v1',
     sourceCorpus: {
       corpusVersion: sourceCorpus.corpusVersion,
@@ -55,7 +61,10 @@ async function fixture() {
     },
     trustedReviewers: [{ id: 'synthetic-test-reviewer', role: 'TEST_ONLY' }],
     policy: { path: 'policy.json', sha256: hash(documents.get('policy.json') ?? '') },
-    guidances: [{ path: 'guidance.json', sha256: hash(documents.get('guidance.json') ?? '') }],
+    guidances: ['guidance.json', 'guidance-en.json'].map((path) => ({
+      path,
+      sha256: hash(documents.get(path) ?? ''),
+    })),
   };
 
   return { policy: approvedPolicy, guidance: approvedGuidance, documents, manifest };
@@ -65,7 +74,7 @@ function rejects(action: () => unknown, code: RubricError['code']) {
   assert.throws(action, (error: unknown) => error instanceof RubricError && error.code === code);
 }
 
-void test('approved rubric binds canonical actual lesson scope and immutable policy without invented attribution', async () => {
+void test('approved rubric binds two global locales and immutable policy without invented curriculum attribution', async () => {
   const { policy, documents, manifest } = await fixture();
 
   const bundle = parseRubricBundle(manifest, documents, sourceCorpus);
@@ -77,7 +86,11 @@ void test('approved rubric binds canonical actual lesson scope and immutable pol
     '110e52d1c27dcda70ef7cc388864b9db956602195091c174d8a43bcc25fba08a',
   );
   assert.equal(canonicalRubricContent({ '5': 'five', '10': 'ten' }), '{"10":"ten","5":"five"}');
-  assert.equal(bundle.guidances[0]?.content.scope.skillCode, 'n5_copula_affirmative');
+  assert.deepEqual(bundle.guidances[0]?.content.scope, {
+    questionType: 'FREE_RESPONSE',
+    jlptLevels: ['N5', 'N4'],
+  });
+  assert.deepEqual(bundle.guidances.map((row) => row.content.locale).sort(), ['en', 'id']);
   assert.equal(Object.isFrozen(bundle), true);
   assert.equal(Object.isFrozen(bundle.policy.content.criteria.meaning.anchors), true);
   assert.equal(Object.isFrozen(bundle.sourceCorpus.sources), true);
@@ -175,7 +188,7 @@ for (const scenario of [
             reviewedContentSha256: hash(canonicalRubricContent(content)),
           },
         };
-        expected = 'RUBRIC_SCOPE';
+        expected = 'INVALID_RUBRIC';
         break;
       }
       case 'source corpus mismatch':
@@ -259,4 +272,52 @@ void test('loader rejects symlink escape and loads bounded contained approved do
     await rm(root, { recursive: true, force: true });
     await rm(outside, { recursive: true, force: true });
   }
+});
+
+for (const scope of [
+  { questionType: 'FREE_RESPONSE', jlptLevels: ['N5'] },
+  { questionType: 'FREE_RESPONSE', jlptLevels: ['N5', 'N4'], skillCode: 'fabricated-skill' },
+]) {
+  void test('active guidance rejects partial levels or per-skill scope', async () => {
+    const { guidance, documents, manifest } = await fixture();
+    const content = { ...guidance.content, scope };
+    const contentSha256 = hash(canonicalRubricContent(content));
+    const changed = {
+      ...guidance,
+      content,
+      contentSha256,
+      approval: { ...guidance.approval, reviewedContentSha256: contentSha256 },
+    };
+    const body = JSON.stringify(changed);
+    documents.set('guidance.json', body);
+    const ref = manifest.guidances[0];
+
+    assert.ok(ref);
+
+    ref.sha256 = hash(body);
+
+    assert.throws(() => parseRubricBundle(manifest, documents, sourceCorpus), RubricError);
+  });
+}
+
+void test('active bundle rejects missing locale and duplicate locale guidance', async () => {
+  const { manifest, documents } = await fixture();
+
+  assert.throws(
+    () =>
+      parseRubricBundle(
+        { ...manifest, guidances: manifest.guidances.slice(0, 1) },
+        documents,
+        sourceCorpus,
+      ),
+    RubricError,
+  );
+ 
+  const first = manifest.guidances[0];
+ 
+  assert.ok(first);
+  assert.throws(
+    () => parseRubricBundle({ ...manifest, guidances: [first, first] }, documents, sourceCorpus),
+    RubricError,
+  );
 });

@@ -175,9 +175,14 @@ await test('filter menolak scope invalid dan tidak dapat dilemahkan menjadi penc
   assert.deepEqual(knowledgeFilter(valid, value).must, [
     { key: 'published', match: { value: true } },
     { key: 'corpus_version', match: { value: value.corpusVersion } },
-    { key: 'jlpt_level', match: { value: 'JLPT_N5' } },
-    { key: 'skill_codes', match: { any: ['a'] } },
     { key: 'embedding_config_id', match: { value: value.embeddingConfigId } },
+    {
+      must: [
+        { key: 'jlpt_level', match: { value: 'JLPT_N5' } },
+        { key: 'skill_codes', match: { any: ['a'] } },
+      ],
+      must_not: [{ key: 'content_type', match: { value: 'RUBRIC' } }],
+    },
   ]);
 
   assert.throws(() => knowledgeFilter({ ...valid, corpusVersion: 'other' }, value));

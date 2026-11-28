@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "urn:kotobahub:free-response-rubric:1.0.0",
+  "$id": "urn:kotobahub:free-response-rubric:2.0.0",
   "title": "KotobaHub FREE_RESPONSE runtime rubric contract",
   "description": "Versioned policy, retrieval guidance and internal assessment. Schema validation never grants approval or usage authorization; deployment trust and content integrity are checked separately.",
   "oneOf": [
@@ -39,11 +39,7 @@
           "minimum": 1
         },
         "status": {
-          "enum": [
-            "DRAFT",
-            "APPROVED",
-            "RETIRED"
-          ]
+          "enum": ["DRAFT", "APPROVED", "RETIRED"]
         },
         "contentSha256": {
           "type": "string",
@@ -64,19 +60,13 @@
                   "const": "FREE_RESPONSE"
                 },
                 "sourceLanguages": {
-                  "const": [
-                    "EN",
-                    "ID"
-                  ]
+                  "const": ["EN", "ID"]
                 },
                 "answerLanguage": {
                   "const": "JA"
                 },
                 "jlptLevels": {
-                  "const": [
-                    "N5",
-                    "N4"
-                  ]
+                  "const": ["N5", "N4"]
                 }
               },
               "required": [
@@ -119,10 +109,7 @@
                               "pattern": "\\S"
                             }
                           },
-                          "required": [
-                            "en",
-                            "id"
-                          ]
+                          "required": ["en", "id"]
                         },
                         "20": {
                           "type": "object",
@@ -141,10 +128,7 @@
                               "pattern": "\\S"
                             }
                           },
-                          "required": [
-                            "en",
-                            "id"
-                          ]
+                          "required": ["en", "id"]
                         },
                         "40": {
                           "type": "object",
@@ -163,10 +147,7 @@
                               "pattern": "\\S"
                             }
                           },
-                          "required": [
-                            "en",
-                            "id"
-                          ]
+                          "required": ["en", "id"]
                         },
                         "60": {
                           "type": "object",
@@ -185,24 +166,13 @@
                               "pattern": "\\S"
                             }
                           },
-                          "required": [
-                            "en",
-                            "id"
-                          ]
+                          "required": ["en", "id"]
                         }
                       },
-                      "required": [
-                        "0",
-                        "20",
-                        "40",
-                        "60"
-                      ]
+                      "required": ["0", "20", "40", "60"]
                     }
                   },
-                  "required": [
-                    "maxPoints",
-                    "anchors"
-                  ]
+                  "required": ["maxPoints", "anchors"]
                 },
                 "grammar": {
                   "type": "object",
@@ -232,10 +202,7 @@
                               "pattern": "\\S"
                             }
                           },
-                          "required": [
-                            "en",
-                            "id"
-                          ]
+                          "required": ["en", "id"]
                         },
                         "10": {
                           "type": "object",
@@ -254,10 +221,7 @@
                               "pattern": "\\S"
                             }
                           },
-                          "required": [
-                            "en",
-                            "id"
-                          ]
+                          "required": ["en", "id"]
                         },
                         "20": {
                           "type": "object",
@@ -276,10 +240,7 @@
                               "pattern": "\\S"
                             }
                           },
-                          "required": [
-                            "en",
-                            "id"
-                          ]
+                          "required": ["en", "id"]
                         },
                         "30": {
                           "type": "object",
@@ -298,24 +259,13 @@
                               "pattern": "\\S"
                             }
                           },
-                          "required": [
-                            "en",
-                            "id"
-                          ]
+                          "required": ["en", "id"]
                         }
                       },
-                      "required": [
-                        "0",
-                        "10",
-                        "20",
-                        "30"
-                      ]
+                      "required": ["0", "10", "20", "30"]
                     }
                   },
-                  "required": [
-                    "maxPoints",
-                    "anchors"
-                  ]
+                  "required": ["maxPoints", "anchors"]
                 },
                 "naturalness": {
                   "type": "object",
@@ -345,10 +295,7 @@
                               "pattern": "\\S"
                             }
                           },
-                          "required": [
-                            "en",
-                            "id"
-                          ]
+                          "required": ["en", "id"]
                         },
                         "5": {
                           "type": "object",
@@ -367,10 +314,7 @@
                               "pattern": "\\S"
                             }
                           },
-                          "required": [
-                            "en",
-                            "id"
-                          ]
+                          "required": ["en", "id"]
                         },
                         "10": {
                           "type": "object",
@@ -389,30 +333,16 @@
                               "pattern": "\\S"
                             }
                           },
-                          "required": [
-                            "en",
-                            "id"
-                          ]
+                          "required": ["en", "id"]
                         }
                       },
-                      "required": [
-                        "0",
-                        "5",
-                        "10"
-                      ]
+                      "required": ["0", "5", "10"]
                     }
                   },
-                  "required": [
-                    "maxPoints",
-                    "anchors"
-                  ]
+                  "required": ["maxPoints", "anchors"]
                 }
               },
-              "required": [
-                "meaning",
-                "grammar",
-                "naturalness"
-              ]
+              "required": ["meaning", "grammar", "naturalness"]
             },
             "scoring": {
               "type": "object",
@@ -447,18 +377,10 @@
                       "const": 100
                     }
                   },
-                  "required": [
-                    "0",
-                    "20",
-                    "40",
-                    "60"
-                  ]
+                  "required": ["0", "20", "40", "60"]
                 },
                 "majorGrammarScores": {
-                  "const": [
-                    0,
-                    10
-                  ]
+                  "const": [0, 10]
                 },
                 "majorGrammarCap": {
                   "const": 79
@@ -588,11 +510,7 @@
                   "const": "FAIL_WITHOUT_GRADE"
                 }
               },
-              "required": [
-                "ungradable",
-                "insufficientEvidence",
-                "providerFailure"
-              ]
+              "required": ["ungradable", "insufficientEvidence", "providerFailure"]
             }
           },
           "required": [
@@ -632,12 +550,7 @@
                   "pattern": "^[a-f0-9]{64}$"
                 }
               },
-              "required": [
-                "approvedBy",
-                "role",
-                "approvedAt",
-                "reviewedContentSha256"
-              ]
+              "required": ["approvedBy", "role", "approvedAt", "reviewedContentSha256"]
             },
             {
               "type": "null"
@@ -649,10 +562,7 @@
           "additionalProperties": false,
           "properties": {
             "authorship": {
-              "enum": [
-                "HUMAN_AUTHORED",
-                "AI_ASSISTED"
-              ]
+              "enum": ["HUMAN_AUTHORED", "AI_ASSISTED"]
             },
             "sourceRefs": {
               "type": "array",
@@ -661,10 +571,7 @@
                 "additionalProperties": false,
                 "properties": {
                   "repository": {
-                    "enum": [
-                      "kotoba-hub",
-                      "kotoba-hub-rag"
-                    ]
+                    "enum": ["kotoba-hub", "kotoba-hub-rag"]
                   },
                   "path": {
                     "type": "string",
@@ -677,19 +584,10 @@
                     "pattern": "^[a-f0-9]{64}$"
                   },
                   "role": {
-                    "enum": [
-                      "CURRENT_BEHAVIOR",
-                      "PROPOSED_POLICY",
-                      "CURRICULUM_SCOPE"
-                    ]
+                    "enum": ["CURRENT_BEHAVIOR", "PROPOSED_POLICY", "CURRICULUM_SCOPE"]
                   }
                 },
-                "required": [
-                  "repository",
-                  "path",
-                  "fileSha256",
-                  "role"
-                ]
+                "required": ["repository", "path", "fileSha256", "role"]
               },
               "minItems": 1,
               "maxItems": 32,
@@ -709,18 +607,10 @@
               ]
             },
             "usageScope": {
-              "enum": [
-                "DESIGN_REVIEW_ONLY",
-                "INTERNAL_RUNTIME"
-              ]
+              "enum": ["DESIGN_REVIEW_ONLY", "INTERNAL_RUNTIME"]
             }
           },
-          "required": [
-            "authorship",
-            "sourceRefs",
-            "license",
-            "usageScope"
-          ]
+          "required": ["authorship", "sourceRefs", "license", "usageScope"]
         }
       },
       "required": [
@@ -742,9 +632,7 @@
                 "const": "DRAFT"
               }
             },
-            "required": [
-              "status"
-            ]
+            "required": ["status"]
           },
           "then": {
             "properties": {
@@ -780,12 +668,7 @@
                     "pattern": "^[a-f0-9]{64}$"
                   }
                 },
-                "required": [
-                  "approvedBy",
-                  "role",
-                  "approvedAt",
-                  "reviewedContentSha256"
-                ]
+                "required": ["approvedBy", "role", "approvedAt", "reviewedContentSha256"]
               }
             }
           }
@@ -797,7 +680,7 @@
       "additionalProperties": false,
       "properties": {
         "schemaVersion": {
-          "const": "1.0.0"
+          "const": "2.0.0"
         },
         "kind": {
           "const": "FREE_RESPONSE_RUBRIC_GUIDANCE"
@@ -813,11 +696,7 @@
           "minimum": 1
         },
         "status": {
-          "enum": [
-            "DRAFT",
-            "APPROVED",
-            "RETIRED"
-          ]
+          "enum": ["DRAFT", "APPROVED", "RETIRED"]
         },
         "contentSha256": {
           "type": "string",
@@ -846,64 +725,23 @@
                   "pattern": "^[a-f0-9]{64}$"
                 }
               },
-              "required": [
-                "id",
-                "revision",
-                "contentSha256"
-              ]
+              "required": ["id", "revision", "contentSha256"]
             },
             "scope": {
               "type": "object",
               "additionalProperties": false,
+              "required": ["questionType", "jlptLevels"],
               "properties": {
                 "questionType": {
                   "const": "FREE_RESPONSE"
                 },
-                "jlptLevel": {
-                  "enum": [
-                    "N5",
-                    "N4"
-                  ]
-                },
-                "trackSlug": {
-                  "type": "string",
-                  "minLength": 1,
-                  "maxLength": 128,
-                  "pattern": "\\S"
-                },
-                "unitSlug": {
-                  "type": "string",
-                  "minLength": 1,
-                  "maxLength": 128,
-                  "pattern": "\\S"
-                },
-                "lessonSlug": {
-                  "type": "string",
-                  "minLength": 1,
-                  "maxLength": 128,
-                  "pattern": "\\S"
-                },
-                "skillCode": {
-                  "type": "string",
-                  "minLength": 1,
-                  "maxLength": 128,
-                  "pattern": "\\S"
+                "jlptLevels": {
+                  "const": ["N5", "N4"]
                 }
-              },
-              "required": [
-                "questionType",
-                "jlptLevel",
-                "trackSlug",
-                "unitSlug",
-                "lessonSlug",
-                "skillCode"
-              ]
+              }
             },
             "locale": {
-              "enum": [
-                "en",
-                "id"
-              ]
+              "enum": ["en", "id"]
             },
             "semanticChecks": {
               "type": "array",
@@ -948,10 +786,7 @@
                     "pattern": "\\S"
                   }
                 },
-                "required": [
-                  "code",
-                  "description"
-                ]
+                "required": ["code", "description"]
               },
               "minItems": 1,
               "maxItems": 32,
@@ -964,10 +799,7 @@
                 "additionalProperties": false,
                 "properties": {
                   "sourceLanguage": {
-                    "enum": [
-                      "EN",
-                      "ID"
-                    ]
+                    "enum": ["EN", "ID"]
                   },
                   "sourceSentence": {
                     "type": "string",
@@ -982,11 +814,511 @@
                     "pattern": "\\S"
                   },
                   "relationship": {
-                    "enum": [
-                      "EQUIVALENT",
-                      "MEANING_CHANGED",
-                      "GRAMMAR_ERROR"
-                    ]
+                    "enum": ["EQUIVALENT", "MEANING_CHANGED", "GRAMMAR_ERROR"]
+                  },
+                  "explanation": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 2000,
+                    "pattern": "\\S"
+                  }
+                },
+                "required": [
+                  "sourceLanguage",
+                  "sourceSentence",
+                  "japaneseAnswer",
+                  "relationship",
+                  "explanation"
+                ]
+              },
+              "minItems": 0,
+              "maxItems": 16,
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "policyRef",
+            "scope",
+            "locale",
+            "semanticChecks",
+            "acceptableVariations",
+            "commonErrors",
+            "illustrations"
+          ]
+        },
+        "approval": {
+          "anyOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "approvedBy": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 128,
+                  "pattern": "\\S"
+                },
+                "role": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 128,
+                  "pattern": "\\S"
+                },
+                "approvedAt": {
+                  "type": "string",
+                  "format": "date-time"
+                },
+                "reviewedContentSha256": {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{64}$"
+                }
+              },
+              "required": ["approvedBy", "role", "approvedAt", "reviewedContentSha256"]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "provenance": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "authorship": {
+              "enum": ["HUMAN_AUTHORED", "AI_ASSISTED"]
+            },
+            "sourceRefs": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "repository": {
+                    "enum": ["kotoba-hub", "kotoba-hub-rag"]
+                  },
+                  "path": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 512,
+                    "pattern": "\\S"
+                  },
+                  "fileSha256": {
+                    "type": "string",
+                    "pattern": "^[a-f0-9]{64}$"
+                  },
+                  "role": {
+                    "enum": ["CURRENT_BEHAVIOR", "PROPOSED_POLICY", "CURRICULUM_SCOPE"]
+                  }
+                },
+                "required": ["repository", "path", "fileSha256", "role"]
+              },
+              "minItems": 1,
+              "maxItems": 32,
+              "uniqueItems": true
+            },
+            "license": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512,
+                  "pattern": "\\S"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "usageScope": {
+              "enum": ["DESIGN_REVIEW_ONLY", "INTERNAL_RUNTIME"]
+            }
+          },
+          "required": ["authorship", "sourceRefs", "license", "usageScope"]
+        }
+      },
+      "required": [
+        "schemaVersion",
+        "kind",
+        "id",
+        "revision",
+        "status",
+        "contentSha256",
+        "content",
+        "approval",
+        "provenance"
+      ],
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "DRAFT"
+              }
+            },
+            "required": ["status"]
+          },
+          "then": {
+            "properties": {
+              "approval": {
+                "type": "null"
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "approval": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "approvedBy": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 128,
+                    "pattern": "\\S"
+                  },
+                  "role": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 128,
+                    "pattern": "\\S"
+                  },
+                  "approvedAt": {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  "reviewedContentSha256": {
+                    "type": "string",
+                    "pattern": "^[a-f0-9]{64}$"
+                  }
+                },
+                "required": ["approvedBy", "role", "approvedAt", "reviewedContentSha256"]
+              }
+            }
+          }
+        }
+      ]
+    },
+    "assessment": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "kind": {
+              "const": "FREE_RESPONSE_ASSESSMENT"
+            },
+            "outcome": {
+              "const": "GRADED"
+            },
+            "scores": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "meaning": {
+                  "enum": [0, 20, 40, 60]
+                },
+                "grammar": {
+                  "enum": [0, 10, 20, 30]
+                },
+                "naturalness": {
+                  "enum": [0, 5, 10]
+                }
+              },
+              "required": ["meaning", "grammar", "naturalness"]
+            },
+            "feedbackText": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 500,
+              "pattern": "\\S"
+            }
+          },
+          "required": ["kind", "outcome", "scores", "feedbackText"]
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "kind": {
+              "const": "FREE_RESPONSE_ASSESSMENT"
+            },
+            "outcome": {
+              "const": "UNGRADABLE"
+            },
+            "reason": {
+              "enum": ["SOURCE_AMBIGUOUS", "SOURCE_REFERENCE_CONFLICT", "NORMALIZATION_CONFLICT"]
+            }
+          },
+          "required": ["kind", "outcome", "reason"]
+        }
+      ]
+    },
+    "publicGrade": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "isCorrect": {
+          "type": "boolean"
+        },
+        "numericScore": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "feedbackText": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        }
+      },
+      "required": ["isCorrect", "numericScore", "feedbackText"]
+    },
+    "traceBinding": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "policyRef": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128,
+              "pattern": "\\S"
+            },
+            "revision": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "contentSha256": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            }
+          },
+          "required": ["id", "revision", "contentSha256"]
+        },
+        "guidanceRefs": {
+          "type": "array",
+          "maxItems": 64,
+          "uniqueItems": true,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 128,
+                "pattern": "\\S"
+              },
+              "revision": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "contentSha256": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              }
+            },
+            "required": ["id", "revision", "contentSha256"]
+          }
+        },
+        "corpusVersion": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "\\S"
+        },
+        "promptVersion": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "\\S"
+        },
+        "scoringAlgorithmVersion": {
+          "const": "SUM_THEN_CAP_V1"
+        }
+      },
+      "required": [
+        "policyRef",
+        "guidanceRefs",
+        "corpusVersion",
+        "promptVersion",
+        "scoringAlgorithmVersion"
+      ]
+    },
+    "guidanceV1": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "schemaVersion": {
+          "const": "1.0.0"
+        },
+        "kind": {
+          "const": "FREE_RESPONSE_RUBRIC_GUIDANCE"
+        },
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "\\S"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "status": {
+          "enum": ["DRAFT", "APPROVED", "RETIRED"]
+        },
+        "contentSha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "content": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "policyRef": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 128,
+                  "pattern": "\\S"
+                },
+                "revision": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "contentSha256": {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{64}$"
+                }
+              },
+              "required": ["id", "revision", "contentSha256"]
+            },
+            "scope": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "questionType": {
+                  "const": "FREE_RESPONSE"
+                },
+                "jlptLevel": {
+                  "enum": ["N5", "N4"]
+                },
+                "trackSlug": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 128,
+                  "pattern": "\\S"
+                },
+                "unitSlug": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 128,
+                  "pattern": "\\S"
+                },
+                "lessonSlug": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 128,
+                  "pattern": "\\S"
+                },
+                "skillCode": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 128,
+                  "pattern": "\\S"
+                }
+              },
+              "required": [
+                "questionType",
+                "jlptLevel",
+                "trackSlug",
+                "unitSlug",
+                "lessonSlug",
+                "skillCode"
+              ]
+            },
+            "locale": {
+              "enum": ["en", "id"]
+            },
+            "semanticChecks": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2000,
+                "pattern": "\\S"
+              },
+              "minItems": 1,
+              "maxItems": 32,
+              "uniqueItems": true
+            },
+            "acceptableVariations": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2000,
+                "pattern": "\\S"
+              },
+              "minItems": 1,
+              "maxItems": 32,
+              "uniqueItems": true
+            },
+            "commonErrors": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "code": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 80,
+                    "pattern": "\\S"
+                  },
+                  "description": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 2000,
+                    "pattern": "\\S"
+                  }
+                },
+                "required": ["code", "description"]
+              },
+              "minItems": 1,
+              "maxItems": 32,
+              "uniqueItems": true
+            },
+            "illustrations": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "sourceLanguage": {
+                    "enum": ["EN", "ID"]
+                  },
+                  "sourceSentence": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 2000,
+                    "pattern": "\\S"
+                  },
+                  "japaneseAnswer": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 2000,
+                    "pattern": "\\S"
+                  },
+                  "relationship": {
+                    "enum": ["EQUIVALENT", "MEANING_CHANGED", "GRAMMAR_ERROR"]
                   },
                   "explanation": {
                     "type": "string",
@@ -1045,12 +1377,7 @@
                   "pattern": "^[a-f0-9]{64}$"
                 }
               },
-              "required": [
-                "approvedBy",
-                "role",
-                "approvedAt",
-                "reviewedContentSha256"
-              ]
+              "required": ["approvedBy", "role", "approvedAt", "reviewedContentSha256"]
             },
             {
               "type": "null"
@@ -1062,10 +1389,7 @@
           "additionalProperties": false,
           "properties": {
             "authorship": {
-              "enum": [
-                "HUMAN_AUTHORED",
-                "AI_ASSISTED"
-              ]
+              "enum": ["HUMAN_AUTHORED", "AI_ASSISTED"]
             },
             "sourceRefs": {
               "type": "array",
@@ -1074,10 +1398,7 @@
                 "additionalProperties": false,
                 "properties": {
                   "repository": {
-                    "enum": [
-                      "kotoba-hub",
-                      "kotoba-hub-rag"
-                    ]
+                    "enum": ["kotoba-hub", "kotoba-hub-rag"]
                   },
                   "path": {
                     "type": "string",
@@ -1090,19 +1411,10 @@
                     "pattern": "^[a-f0-9]{64}$"
                   },
                   "role": {
-                    "enum": [
-                      "CURRENT_BEHAVIOR",
-                      "PROPOSED_POLICY",
-                      "CURRICULUM_SCOPE"
-                    ]
+                    "enum": ["CURRENT_BEHAVIOR", "PROPOSED_POLICY", "CURRICULUM_SCOPE"]
                   }
                 },
-                "required": [
-                  "repository",
-                  "path",
-                  "fileSha256",
-                  "role"
-                ]
+                "required": ["repository", "path", "fileSha256", "role"]
               },
               "minItems": 1,
               "maxItems": 32,
@@ -1122,18 +1434,10 @@
               ]
             },
             "usageScope": {
-              "enum": [
-                "DESIGN_REVIEW_ONLY",
-                "INTERNAL_RUNTIME"
-              ]
+              "enum": ["DESIGN_REVIEW_ONLY", "INTERNAL_RUNTIME"]
             }
           },
-          "required": [
-            "authorship",
-            "sourceRefs",
-            "license",
-            "usageScope"
-          ]
+          "required": ["authorship", "sourceRefs", "license", "usageScope"]
         }
       },
       "required": [
@@ -1155,9 +1459,7 @@
                 "const": "DRAFT"
               }
             },
-            "required": [
-              "status"
-            ]
+            "required": ["status"]
           },
           "then": {
             "properties": {
@@ -1193,209 +1495,11 @@
                     "pattern": "^[a-f0-9]{64}$"
                   }
                 },
-                "required": [
-                  "approvedBy",
-                  "role",
-                  "approvedAt",
-                  "reviewedContentSha256"
-                ]
+                "required": ["approvedBy", "role", "approvedAt", "reviewedContentSha256"]
               }
             }
           }
         }
-      ]
-    },
-    "assessment": {
-      "oneOf": [
-        {
-          "type": "object",
-          "additionalProperties": false,
-          "properties": {
-            "kind": {
-              "const": "FREE_RESPONSE_ASSESSMENT"
-            },
-            "outcome": {
-              "const": "GRADED"
-            },
-            "scores": {
-              "type": "object",
-              "additionalProperties": false,
-              "properties": {
-                "meaning": {
-                  "enum": [
-                    0,
-                    20,
-                    40,
-                    60
-                  ]
-                },
-                "grammar": {
-                  "enum": [
-                    0,
-                    10,
-                    20,
-                    30
-                  ]
-                },
-                "naturalness": {
-                  "enum": [
-                    0,
-                    5,
-                    10
-                  ]
-                }
-              },
-              "required": [
-                "meaning",
-                "grammar",
-                "naturalness"
-              ]
-            },
-            "feedbackText": {
-              "type": "string",
-              "minLength": 1,
-              "maxLength": 500,
-              "pattern": "\\S"
-            }
-          },
-          "required": [
-            "kind",
-            "outcome",
-            "scores",
-            "feedbackText"
-          ]
-        },
-        {
-          "type": "object",
-          "additionalProperties": false,
-          "properties": {
-            "kind": {
-              "const": "FREE_RESPONSE_ASSESSMENT"
-            },
-            "outcome": {
-              "const": "UNGRADABLE"
-            },
-            "reason": {
-              "enum": [
-                "SOURCE_AMBIGUOUS",
-                "SOURCE_REFERENCE_CONFLICT",
-                "NORMALIZATION_CONFLICT"
-              ]
-            }
-          },
-          "required": [
-            "kind",
-            "outcome",
-            "reason"
-          ]
-        }
-      ]
-    },
-    "publicGrade": {
-      "type": "object",
-      "additionalProperties": false,
-      "properties": {
-        "isCorrect": {
-          "type": "boolean"
-        },
-        "numericScore": {
-          "type": "number",
-          "minimum": 0,
-          "maximum": 100
-        },
-        "feedbackText": {
-          "type": "string",
-          "minLength": 1,
-          "maxLength": 500
-        }
-      },
-      "required": [
-        "isCorrect",
-        "numericScore",
-        "feedbackText"
-      ]
-    },
-    "traceBinding": {
-      "type": "object",
-      "additionalProperties": false,
-      "properties": {
-        "policyRef": {
-          "type": "object",
-          "additionalProperties": false,
-          "properties": {
-            "id": {
-              "type": "string",
-              "minLength": 1,
-              "maxLength": 128,
-              "pattern": "\\S"
-            },
-            "revision": {
-              "type": "integer",
-              "minimum": 1
-            },
-            "contentSha256": {
-              "type": "string",
-              "pattern": "^[a-f0-9]{64}$"
-            }
-          },
-          "required": [
-            "id",
-            "revision",
-            "contentSha256"
-          ]
-        },
-        "guidanceRefs": {
-          "type": "array",
-          "maxItems": 64,
-          "uniqueItems": true,
-          "items": {
-            "type": "object",
-            "additionalProperties": false,
-            "properties": {
-              "id": {
-                "type": "string",
-                "minLength": 1,
-                "maxLength": 128,
-                "pattern": "\\S"
-              },
-              "revision": {
-                "type": "integer",
-                "minimum": 1
-              },
-              "contentSha256": {
-                "type": "string",
-                "pattern": "^[a-f0-9]{64}$"
-              }
-            },
-            "required": [
-              "id",
-              "revision",
-              "contentSha256"
-            ]
-          }
-        },
-        "corpusVersion": {
-          "type": "string",
-          "minLength": 1,
-          "maxLength": 128,
-          "pattern": "\\S"
-        },
-        "promptVersion": {
-          "type": "string",
-          "minLength": 1,
-          "maxLength": 128,
-          "pattern": "\\S"
-        },
-        "scoringAlgorithmVersion": {
-          "const": "SUM_THEN_CAP_V1"
-        }
-      },
-      "required": [
-        "policyRef",
-        "guidanceRefs",
-        "corpusVersion",
-        "promptVersion",
-        "scoringAlgorithmVersion"
       ]
     }
   }

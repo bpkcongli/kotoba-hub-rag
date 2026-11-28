@@ -7,13 +7,16 @@ function validateRubricScope(input: RetrievalFilter): void {
     throw new StoreError('INVALID_CONTENT');
   }
 
-  if (input.contentType !== undefined && input.contentType !== 'RUBRIC') {
+  if (
+    input.contentType !== undefined &&
+    !['RUBRIC', 'EVALUATION_CONTEXT'].includes(input.contentType)
+  ) {
     throw new StoreError('INVALID_CONTENT');
   }
 
   const policy = input.policyRef;
 
-  if ((input.contentType === 'RUBRIC') !== (policy !== undefined)) {
+  if ((input.contentType !== undefined) !== (policy !== undefined)) {
     throw new StoreError('INVALID_CONTENT');
   }
 

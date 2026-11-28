@@ -10,6 +10,7 @@ import {
   setup,
   signal,
 } from '@tests/__fixtures__/generation-fixture';
+import { hit } from '@tests/__fixtures__/retrieval-fixture';
 import {
   gradedAssessment,
   grammarAnchors,
@@ -19,11 +20,12 @@ import {
   rubricFixture,
   ungradableAssessment,
 } from '@tests/__fixtures__/rubric-fixture';
-import { trace } from '@tests/__fixtures__/single-stage-fixture';
+import { setupSingleStage, trace } from '@tests/__fixtures__/single-stage-fixture';
 import Fastify from 'fastify';
 import { readConfig } from '@/bootstrap/config';
 import { ObservationStore } from '@/bootstrap/observation-store';
 import { readExecutionPolicy } from '@/modules/execution/application/public';
+import { hash } from '@/modules/knowledge/application/validation';
 import { parseTraceEvent } from '@/modules/observability/application/events';
 import { buildContext } from '@/modules/rag/application/context/builder';
 import { createBaselineRunner } from '@/modules/rag/application/generation/baseline';
@@ -376,7 +378,11 @@ await test('UC-02: context budget menghitung policy dan assessment schema; guida
   const bundle = rubricFixture(request);
   const evidence = rubricEvidence(bundle);
   const skill = request.payload.question.skillCode;
-  const row = candidate(1, [skill], evidence.text, {
+  const row = candidate(1, [], evidence.text, {
+    jlptLevel: null,
+    lessonSlug: null,
+    unitSlug: null,
+    trackSlug: null,
     sourceId: evidence.sourceId,
     chunkId: evidence.chunkId,
     score: evidence.score,
@@ -384,10 +390,22 @@ await test('UC-02: context budget menghitung policy dan assessment schema; guida
     locale: request.payload.language.translationLocale === 'id' ? 'ID' : 'EN',
   });
 
-  const result = buildContext(contextConfig(), 'evaluate', request, [row], [skill], bundle);
+  const grammarRow = candidate(2, [skill], '私は学生です。', { locale: 'EN' });
+  const result = buildContext(
+    contextConfig(),
+    'evaluate',
+    request,
+    [row, grammarRow],
+    [skill],
+    bundle,
+  );
+  const rubricOnly = buildContext(contextConfig(), 'evaluate', request, [row], [skill], bundle);
+
+  assert.deepEqual(rubricOnly.trace.coverage.coveredSkillCodes, []);
 
   assert.equal(result.status, 'READY');
-  assert.deepEqual(result.evidence, [evidence]);
+  assert.ok(result.evidence.some((item) => item.chunkId === evidence.chunkId));
+  assert.ok(result.evidence.some((item) => item.chunkId === grammarRow.chunkId));
   assert.equal(
     result.trace.budget.systemTokens,
     Buffer.byteLength(gradingInstructions(bundle), 'utf8'),
@@ -396,10 +414,12 @@ await test('UC-02: context budget menghitung policy dan assessment schema; guida
     result.trace.budget.schemaTokens,
     Buffer.byteLength(JSON.stringify(assessmentSchema), 'utf8'),
   );
-  assert.equal(result.trace.selected.length, 1);
+  assert.equal(result.trace.selected.length, 2);
   assert.deepEqual(
     gradingBinding(bundle, request, result.evidence),
-    bundle.guidances.map(({ id, revision, contentSha256 }) => ({ id, revision, contentSha256 })),
+    bundle.guidances
+      .filter((row) => row.content.locale === request.payload.language.translationLocale)
+      .map(({ id, revision, contentSha256 }) => ({ id, revision, contentSha256 })),
   );
 
   const emptyLegacy = buildContext(contextConfig(), 'evaluate', request, [], [skill]);
@@ -407,7 +427,7 @@ await test('UC-02: context budget menghitung policy dan assessment schema; guida
     contextWindowTokens: emptyLegacy.trace.budget.totalReservedTokens + 1024,
     evidenceCapTokens: 1024,
   });
-  const grammar = candidate(2, [skill], '私は学生です。');
+  const grammar = candidate(2, [skill], '私は学生です。', { locale: 'EN' });
 
   const withoutPolicy = buildContext(limited, 'evaluate', request, [grammar], [skill]);
   const withPolicy = buildContext(limited, 'evaluate', request, [grammar], [skill], bundle);
@@ -462,11 +482,13 @@ await test('UC-02: policy sama tersedia untuk tiga mode; hanya RAG memerlukan se
   const request = requestFor('evaluate');
   const bundle = rubricFixture(request);
   const evidence = rubricEvidence(bundle);
-  const expected = bundle.guidances.map(({ id, revision, contentSha256 }) => ({
-    id,
-    revision,
-    contentSha256,
-  }));
+  const expected = bundle.guidances
+    .filter((row) => row.content.locale === request.payload.language.translationLocale)
+    .map(({ id, revision, contentSha256 }) => ({
+      id,
+      revision,
+      contentSha256,
+    }));
 
   assert.deepEqual(gradingBinding(bundle, request, []), []);
   assert.throws(() => gradingBinding(bundle, request, [evidence]), { code: 'INVALID_INPUT' });
@@ -505,7 +527,7 @@ await test('UC-02: binding menolak grammar biasa, rubric spoof dan guidance sala
       },
     ],
     ['guidance-id', { ...evidence, rubric: { ...evidence.rubric, guidanceId: 'other' } }],
-    ['guidance-revision', { ...evidence, rubric: { ...evidence.rubric, guidanceRevision: 2 } }],
+    ['guidance-revision', { ...evidence, rubric: { ...evidence.rubric, guidanceRevision: 999 } }],
     [
       'guidance-hash',
       { ...evidence, rubric: { ...evidence.rubric, guidanceContentSha256: '0'.repeat(64) } },
@@ -540,11 +562,14 @@ await test('UC-02: binding menolak grammar biasa, rubric spoof dan guidance sala
 
   firstSkill.lessonSlug = 'unrelated-lesson';
 
-  for (const copy of [changedLocale, changedLevel, changedCatalog]) {
+  for (const copy of [changedLocale]) {
     assert.throws(() => gradingBinding(bundle, copy, [evidence]), {
       code: 'INSUFFICIENT_EVIDENCE',
     });
   }
+
+  assert.doesNotThrow(() => gradingBinding(bundle, changedLevel, [evidence]));
+  assert.doesNotThrow(() => gradingBinding(bundle, changedCatalog, [evidence]));
 
   const changedCorpus = { ...request, corpus_version: 'other-corpus' };
 
@@ -615,4 +640,71 @@ await test('UC-02: parser menolak spoof nilai akhir, anchor ilegal dan field di 
       assert.throws(() => parseAssessment(value), { code: 'SCHEMA_PARSE_FAILED' });
     });
   }
+});
+
+await test('UC-02: dua guidance locale digunakan ulang lintas skill dan N5/N4 tanpa authoring tambahan', () => {
+  const initial = requestFor('evaluate');
+  const bundle = rubricFixture(initial);
+
+  assert.equal(bundle.guidances.length, 2);
+
+  for (let fixtureIndex = 0; fixtureIndex < 4; fixtureIndex++) {
+    const request = requestFor('evaluate', fixtureIndex);
+    request.mode = 'SINGLE_STAGE';
+    request.corpus_version = initial.corpus_version;
+    const evidence = rubricEvidence(bundle, request.payload.language.translationLocale);
+
+    assert.deepEqual(gradingBinding(bundle, request, [evidence]), [
+      {
+        id: evidence.rubric.guidanceId,
+        revision: evidence.rubric.guidanceRevision,
+        contentSha256: evidence.rubric.guidanceContentSha256,
+      },
+    ]);
+
+    request.payload.question.skillCode = 'another_synthetic_skill';
+
+    assert.doesNotThrow(() => gradingBinding(bundle, request, [evidence]));
+  }
+});
+
+await test('UC-02: global guidance tanpa silabus target ditolak pipeline sebelum generation', async (t) => {
+  const request = requestFor('evaluate');
+  const bundle = rubricFixture(request);
+  const guide = rubricEvidence(bundle, request.payload.language.translationLocale);
+  const state = await setupSingleStage(t, {
+    operation: 'evaluate',
+    rubric: true,
+    points: (index) => [
+      hit(index, 1, 0.9, {
+        chunk_id: guide.chunkId,
+        source_id: guide.sourceId,
+        parent_id: `kotobahub:rubric_guidance:${guide.rubric.guidanceId}@${guide.rubric.guidanceRevision}`,
+        text: guide.text,
+        content_checksum: hash(guide.text),
+        rubric: guide.rubric,
+        content_type: 'RUBRIC',
+        skill_codes: [],
+        jlpt_level: null,
+        locale: 'EN',
+        lesson_slug: null,
+        unit_slug: null,
+        track_slug: null,
+      }),
+    ],
+  });
+  const id = await admit(state.observations, 'evaluate', state.request);
+
+  await assert.rejects(state.run('evaluate', state.request, id, signal), {
+    code: 'INSUFFICIENT_EVIDENCE',
+  });
+
+  assert.equal(state.requests.generation.length, 0);
+
+  const events = await trace(state.directory, id);
+  const gate = events.find((row) => row.data.kind === 'evidence_assessed');
+
+  assert.ok(gate?.data.kind === 'evidence_assessed');
+  assert.equal(gate.data.coveredSkillCount, 0);
+  assert.ok(gate.data.reasons.includes('TOO_FEW_COVERED_SKILLS'));
 });

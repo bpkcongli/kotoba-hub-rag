@@ -12,7 +12,7 @@ export interface GradingTrace {
     readonly contentSha256: string;
   }[];
   readonly corpusVersion: string;
-  readonly promptVersion: 'uc-02-assessment-v1';
+  readonly promptVersion: 'uc-02-assessment-v1' | 'uc-02-assessment-v2';
   readonly scoringAlgorithmVersion: 'SUM_THEN_CAP_V1';
   readonly outcome: 'PENDING' | 'GRADED' | 'UNGRADABLE';
   readonly scores: {
@@ -43,7 +43,7 @@ export const gradingEventSchema = object({
   policyRef: ref,
   guidanceRefs: { type: 'array', maxItems: 64, uniqueItems: true, items: ref },
   corpusVersion: { type: 'string', minLength: 1, maxLength: 128 },
-  promptVersion: { const: 'uc-02-assessment-v1' },
+  promptVersion: { enum: ['uc-02-assessment-v1', 'uc-02-assessment-v2'] },
   scoringAlgorithmVersion: { const: 'SUM_THEN_CAP_V1' },
   outcome: { enum: ['PENDING', 'GRADED', 'UNGRADABLE'] },
   scores: {

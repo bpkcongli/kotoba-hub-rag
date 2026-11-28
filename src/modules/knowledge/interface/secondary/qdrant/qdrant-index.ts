@@ -232,15 +232,28 @@ export class QdrantIndexStore {
             sample = {
               id: point.id,
               vector,
-              filter: knowledgeFilter(
-                {
-                  published: true,
-                  corpusVersion: manifest.corpusVersion,
-                  targetLevel: payload.jlpt_level,
-                  skillCodes: payload.skill_codes,
-                },
-                manifest,
-              ),
+              filter:
+                payload.rubric === undefined && payload.jlpt_level !== null
+                  ? knowledgeFilter(
+                      {
+                        published: true,
+                        corpusVersion: manifest.corpusVersion,
+                        targetLevel: payload.jlpt_level,
+                        skillCodes: payload.skill_codes,
+                      },
+                      manifest,
+                    )
+                  : {
+                      must: [
+                        { key: 'published', match: { value: true } },
+                        { key: 'corpus_version', match: { value: manifest.corpusVersion } },
+                        {
+                          key: 'embedding_config_id',
+                          match: { value: manifest.embeddingConfigId },
+                        },
+                        { key: 'chunk_id', match: { value: payload.chunk_id } },
+                      ],
+                    },
             };
           }
         }

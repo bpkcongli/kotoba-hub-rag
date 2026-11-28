@@ -80,9 +80,8 @@ export function retrievalPlan(
       !('question' in payload) ||
       !rubric.guidances.some(
         (item) =>
-          item.content.scope.skillCode === payload.question.skillCode &&
           item.content.locale === language.translationLocale &&
-          `JLPT_${item.content.scope.jlptLevel}` === context.targetLevel,
+          item.content.scope.jlptLevels.some((level) => `JLPT_${level}` === context.targetLevel),
       )
     ) {
       throw new GenerationError('INSUFFICIENT_EVIDENCE');
@@ -100,7 +99,7 @@ export function retrievalPlan(
       ...(operation === 'evaluate' && rubric
         ? {
             language: language.translationLocale === 'id' ? ('ID' as const) : ('EN' as const),
-            contentType: 'RUBRIC' as const,
+            contentType: 'EVALUATION_CONTEXT' as const,
             policyRef: rubric.policyRef,
           }
         : {}),

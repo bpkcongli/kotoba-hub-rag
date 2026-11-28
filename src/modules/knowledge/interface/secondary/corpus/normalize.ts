@@ -314,7 +314,8 @@ export function normalizeCorpus(
       parentId: first.parent_id,
       corpusVersion: corpus.corpusVersion,
       locale: first.locale,
-      jlptLevel: first.jlpt_level === 'N5' ? 'JLPT_N5' : 'JLPT_N4',
+      jlptLevel:
+        first.jlpt_level === null ? null : first.jlpt_level === 'N5' ? 'JLPT_N5' : 'JLPT_N4',
       trackSlug: first.track_slug,
       unitSlug: first.unit_slug,
       lessonSlug: first.lesson_slug,
