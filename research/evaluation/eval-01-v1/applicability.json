@@ -1,0 +1,261 @@
+{
+  "schemaVersion": "eval-01-applicability-v1",
+  "status": "SPECIFIED_HUMAN_RUBRIC_VALIDATION_EVAL02_PENDING",
+  "rows": [
+    {
+      "operation": "generate",
+      "mode": "LLM_ONLY",
+      "faithfulness": {
+        "status": "CONDITIONAL",
+        "basis": "SUPPLIED_CONTEXT",
+        "condition": "Assessable structured or textual claims; empty claim set yields NE."
+      },
+      "answer_correctness": {
+        "status": "APPLICABLE",
+        "criterion": "Answerable questions and correct keys satisfying request."
+      },
+      "target_skill_adherence": {
+        "status": "APPLICABLE",
+        "criterion": "Question targets correspond to requested catalog skills."
+      },
+      "difficulty_fit": {
+        "status": "APPLICABLE",
+        "criterion": "Question complexity matches requested difficultyBand and learner level."
+      }
+    },
+    {
+      "operation": "generate",
+      "mode": "SINGLE_STAGE",
+      "faithfulness": {
+        "status": "CONDITIONAL",
+        "basis": "SUPPLIED_CONTEXT_AND_SELECTED_EVIDENCE",
+        "condition": "Assessable structured or textual claims; empty claim set yields NE."
+      },
+      "answer_correctness": {
+        "status": "APPLICABLE",
+        "criterion": "Answerable questions and correct keys satisfying request."
+      },
+      "target_skill_adherence": {
+        "status": "APPLICABLE",
+        "criterion": "Question targets correspond to requested catalog skills."
+      },
+      "difficulty_fit": {
+        "status": "APPLICABLE",
+        "criterion": "Question complexity matches requested difficultyBand and learner level."
+      }
+    },
+    {
+      "operation": "generate",
+      "mode": "ADAPTIVE",
+      "faithfulness": {
+        "status": "CONDITIONAL",
+        "basis": "SUPPLIED_CONTEXT_AND_SELECTED_EVIDENCE",
+        "condition": "Assessable structured or textual claims; empty claim set yields NE."
+      },
+      "answer_correctness": {
+        "status": "APPLICABLE",
+        "criterion": "Answerable questions and correct keys satisfying request."
+      },
+      "target_skill_adherence": {
+        "status": "APPLICABLE",
+        "criterion": "Question targets correspond to requested catalog skills."
+      },
+      "difficulty_fit": {
+        "status": "APPLICABLE",
+        "criterion": "Question complexity matches requested difficultyBand and learner level."
+      }
+    },
+    {
+      "operation": "evaluate",
+      "mode": "LLM_ONLY",
+      "faithfulness": {
+        "status": "CONDITIONAL",
+        "basis": "SUPPLIED_CONTEXT",
+        "condition": "Assessable structured or textual claims; empty claim set yields NE."
+      },
+      "answer_correctness": {
+        "status": "APPLICABLE",
+        "criterion": "Semantic grading against approved policy; learner numericScore is not evaluator correctness."
+      },
+      "target_skill_adherence": {
+        "status": "APPLICABLE",
+        "criterion": "Feedback remains tied to question skill and source."
+      },
+      "difficulty_fit": {
+        "status": "APPLICABLE",
+        "criterion": "Explanation and correction depth fit learner/target level; not learner answer grade."
+      }
+    },
+    {
+      "operation": "evaluate",
+      "mode": "SINGLE_STAGE",
+      "faithfulness": {
+        "status": "CONDITIONAL",
+        "basis": "SUPPLIED_CONTEXT_AND_SELECTED_EVIDENCE",
+        "condition": "Assessable structured or textual claims; empty claim set yields NE."
+      },
+      "answer_correctness": {
+        "status": "APPLICABLE",
+        "criterion": "Semantic grading against approved policy; learner numericScore is not evaluator correctness."
+      },
+      "target_skill_adherence": {
+        "status": "APPLICABLE",
+        "criterion": "Feedback remains tied to question skill and source."
+      },
+      "difficulty_fit": {
+        "status": "APPLICABLE",
+        "criterion": "Explanation and correction depth fit learner/target level; not learner answer grade."
+      }
+    },
+    {
+      "operation": "evaluate",
+      "mode": "ADAPTIVE",
+      "faithfulness": {
+        "status": "CONDITIONAL",
+        "basis": "SUPPLIED_CONTEXT_AND_SELECTED_EVIDENCE",
+        "condition": "Assessable structured or textual claims; empty claim set yields NE."
+      },
+      "answer_correctness": {
+        "status": "APPLICABLE",
+        "criterion": "Semantic grading against approved policy; learner numericScore is not evaluator correctness."
+      },
+      "target_skill_adherence": {
+        "status": "APPLICABLE",
+        "criterion": "Feedback remains tied to question skill and source."
+      },
+      "difficulty_fit": {
+        "status": "APPLICABLE",
+        "criterion": "Explanation and correction depth fit learner/target level; not learner answer grade."
+      }
+    },
+    {
+      "operation": "normalize",
+      "mode": "LLM_ONLY",
+      "faithfulness": {
+        "status": "CONDITIONAL",
+        "basis": "SUPPLIED_CONTEXT",
+        "condition": "Assessable structured or textual claims; empty claim set yields NE."
+      },
+      "answer_correctness": {
+        "status": "APPLICABLE",
+        "criterion": "Positive claims supported by note; empty candidate list may be correct."
+      },
+      "target_skill_adherence": {
+        "status": "APPLICABLE",
+        "criterion": "Claim decisions map only note-supported catalog skills; no mastery confirmation."
+      },
+      "difficulty_fit": {
+        "status": "NOT_APPLICABLE",
+        "criterion": "No pedagogical difficulty output; user selected N/A."
+      }
+    },
+    {
+      "operation": "normalize",
+      "mode": "SINGLE_STAGE",
+      "faithfulness": {
+        "status": "CONDITIONAL",
+        "basis": "SUPPLIED_CONTEXT_AND_SELECTED_EVIDENCE",
+        "condition": "Assessable structured or textual claims; empty claim set yields NE."
+      },
+      "answer_correctness": {
+        "status": "APPLICABLE",
+        "criterion": "Positive claims supported by note; empty candidate list may be correct."
+      },
+      "target_skill_adherence": {
+        "status": "APPLICABLE",
+        "criterion": "Claim decisions map only note-supported catalog skills; no mastery confirmation."
+      },
+      "difficulty_fit": {
+        "status": "NOT_APPLICABLE",
+        "criterion": "No pedagogical difficulty output; user selected N/A."
+      }
+    },
+    {
+      "operation": "normalize",
+      "mode": "ADAPTIVE",
+      "faithfulness": {
+        "status": "CONDITIONAL",
+        "basis": "SUPPLIED_CONTEXT_AND_SELECTED_EVIDENCE",
+        "condition": "Assessable structured or textual claims; empty claim set yields NE."
+      },
+      "answer_correctness": {
+        "status": "APPLICABLE",
+        "criterion": "Positive claims supported by note; empty candidate list may be correct."
+      },
+      "target_skill_adherence": {
+        "status": "APPLICABLE",
+        "criterion": "Claim decisions map only note-supported catalog skills; no mastery confirmation."
+      },
+      "difficulty_fit": {
+        "status": "NOT_APPLICABLE",
+        "criterion": "No pedagogical difficulty output; user selected N/A."
+      }
+    },
+    {
+      "operation": "recommend",
+      "mode": "LLM_ONLY",
+      "faithfulness": {
+        "status": "CONDITIONAL",
+        "basis": "SUPPLIED_CONTEXT",
+        "condition": "Assessable structured or textual claims; empty claim set yields NE."
+      },
+      "answer_correctness": {
+        "status": "APPLICABLE",
+        "criterion": "Valid catalog tuple and justified initial-profile priorities."
+      },
+      "target_skill_adherence": {
+        "status": "APPLICABLE",
+        "criterion": "Targets match catalog and documented weak-skill priorities."
+      },
+      "difficulty_fit": {
+        "status": "APPLICABLE",
+        "criterion": "Recommended difficulty/material fits initial learner level and weak/mastered context."
+      }
+    },
+    {
+      "operation": "recommend",
+      "mode": "SINGLE_STAGE",
+      "faithfulness": {
+        "status": "CONDITIONAL",
+        "basis": "SUPPLIED_CONTEXT_AND_SELECTED_EVIDENCE",
+        "condition": "Assessable structured or textual claims; empty claim set yields NE."
+      },
+      "answer_correctness": {
+        "status": "APPLICABLE",
+        "criterion": "Valid catalog tuple and justified initial-profile priorities."
+      },
+      "target_skill_adherence": {
+        "status": "APPLICABLE",
+        "criterion": "Targets match catalog and documented weak-skill priorities."
+      },
+      "difficulty_fit": {
+        "status": "APPLICABLE",
+        "criterion": "Recommended difficulty/material fits initial learner level and weak/mastered context."
+      }
+    },
+    {
+      "operation": "recommend",
+      "mode": "ADAPTIVE",
+      "faithfulness": {
+        "status": "CONDITIONAL",
+        "basis": "SUPPLIED_CONTEXT_AND_SELECTED_EVIDENCE",
+        "condition": "Assessable structured or textual claims; empty claim set yields NE."
+      },
+      "answer_correctness": {
+        "status": "APPLICABLE",
+        "criterion": "Valid catalog tuple and justified initial-profile priorities."
+      },
+      "target_skill_adherence": {
+        "status": "APPLICABLE",
+        "criterion": "Targets match catalog and documented weak-skill priorities."
+      },
+      "difficulty_fit": {
+        "status": "APPLICABLE",
+        "criterion": "Recommended difficulty/material fits initial learner level and weak/mastered context."
+      }
+    }
+  ],
+  "failedOutput": "NE",
+  "expectedRejection": "NA_NO_DOMAIN_OUTPUT",
+  "onboardingQ": "NULL_NO_REWEIGHT"
+}

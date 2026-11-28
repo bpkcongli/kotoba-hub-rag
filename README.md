@@ -338,6 +338,8 @@ Spike terisolasi lulus typecheck, lint, format, build dan tiga smoke tests (Fast
 
 [DS-01](docs/research/DS-01-pilot-dataset.md) menyediakan 24 kandidat kasus pilot berversi, profil sintetis, label/reference/rubric dan audit offline. Jalankan `npm run ds:check`; report dapat diperbarui dengan `node --import tsx tools/ds-01/verify.mjs --write`. Review peneliti, qrels final, applicability EVAL, dan overlap terhadap main tetap pending; dua expected rejection tidak dihapus dari error denominator.
 
+[EVAL-01](docs/research/EVAL-01-metrics.md) menyediakan metrik offline retrieval/kualitas/routing/operasional. Jalankan `npm run eval:check`; contoh report dibuat dengan `npm run eval:run -- research/evaluation/eval-01-v1/example-input.json /tmp/eval01-report-baru.json` (output harus belum ada). Selected-source nDCG menjadi endpoint retrieval konfirmatori; Q onboarding tetap null karena difficulty normalize N/A. Fixture hitungan bukan hasil eksperimen; qrels final, judge/ICC serta freeze tetap gate terpisah.
+
 Model weights dan dataset besar kelak disimpan di luar Git; commit manifest/checksum dan lockfile. Jangan commit kredensial, data pengguna asli, atau hasil eksperimen yang belum ditinjau. Eksperimen berbayar belum dijalankan pada tahap ini.
 
 Verifikasi kontrak tanpa provider/database, dengan Node 24.22.3 dan dependency aplikasi terpasang sesuai pin runner:

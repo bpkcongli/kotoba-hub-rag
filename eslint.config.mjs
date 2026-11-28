@@ -20,14 +20,14 @@ export default tseslint.config(
     languageOptions: { globals: { structuredClone: 'readonly' } },
   },
   {
-    files: ['tools/data-01/**/*.mjs', 'tools/ds-01/**/*.mjs'],
+    files: ['tools/data-01/**/*.mjs', 'tools/ds-01/**/*.mjs', 'tools/eval-01/**/*.mjs'],
     extends: [eslint.configs.recommended],
     languageOptions: {
       globals: { Buffer: 'readonly', console: 'readonly', process: 'readonly' },
     },
   },
   {
-    files: ['src/**/*.ts', 'tests/**/*.ts'],
+    files: ['src/**/*.ts', 'tests/**/*.ts', 'tools/eval-01/**/*.ts'],
     extends: [eslint.configs.recommended, ...tseslint.configs.recommendedTypeChecked],
     languageOptions: {
       parserOptions: {
@@ -40,6 +40,7 @@ export default tseslint.config(
     files: [
       'src/**/*.ts',
       'tests/**/*.ts',
+      'tools/eval-01/**/*.ts',
       '*.config.mjs',
       'tools/boot-01/**/*.mjs',
       'tools/store-01/**/*.mjs',

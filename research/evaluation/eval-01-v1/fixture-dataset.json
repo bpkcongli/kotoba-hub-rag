@@ -1,0 +1,24 @@
+{
+  "status": "SYNTHETIC_HAND_CALCULATION_NOT_DS01_OR_MAIN",
+  "cases": [
+    {
+      "caseId": "fixture-generation",
+      "eligible": true,
+      "complexity": "COMPLEX",
+      "requiredOperations": [
+        "generate"
+      ],
+      "retrievalApplicable": true
+    },
+    {
+      "caseId": "fixture-onboarding",
+      "eligible": true,
+      "complexity": "AMBIGUOUS",
+      "requiredOperations": [
+        "normalize",
+        "recommend"
+      ],
+      "retrievalApplicable": true
+    }
+  ]
+}

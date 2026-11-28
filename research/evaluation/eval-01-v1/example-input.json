@@ -1,0 +1,1463 @@
+{
+  "schemaVersion": "eval-01-input-v1",
+  "metricPolicyId": "eval-01-v1",
+  "datasetVersion": "synthetic-evaluation-v1",
+  "datasetSha256": "b61bb5d8181ec571c8fa10be008e7b50a7845707fb69740e22662a6ce6984f6a",
+  "repetitions": 1,
+  "kSource": 4,
+  "cases": [
+    {
+      "caseId": "fixture-generation",
+      "eligible": true,
+      "complexity": "COMPLEX",
+      "requiredOperations": [
+        "generate"
+      ],
+      "retrievalApplicable": true
+    },
+    {
+      "caseId": "fixture-onboarding",
+      "eligible": true,
+      "complexity": "AMBIGUOUS",
+      "requiredOperations": [
+        "normalize",
+        "recommend"
+      ],
+      "retrievalApplicable": true
+    }
+  ],
+  "mapping": [
+    {
+      "corpusVersion": "synthetic-evaluation-v1",
+      "chunkId": "a",
+      "sourceIds": [
+        "a"
+      ],
+      "scope": "SYLLABUS"
+    },
+    {
+      "corpusVersion": "synthetic-evaluation-v1",
+      "chunkId": "b",
+      "sourceIds": [
+        "b"
+      ],
+      "scope": "SYLLABUS"
+    },
+    {
+      "corpusVersion": "synthetic-evaluation-v1",
+      "chunkId": "c",
+      "sourceIds": [
+        "c"
+      ],
+      "scope": "SYLLABUS"
+    },
+    {
+      "corpusVersion": "synthetic-evaluation-v1",
+      "chunkId": "d",
+      "sourceIds": [
+        "d"
+      ],
+      "scope": "SYLLABUS"
+    },
+    {
+      "corpusVersion": "synthetic-evaluation-v1",
+      "chunkId": "e",
+      "sourceIds": [
+        "e"
+      ],
+      "scope": "SYLLABUS"
+    }
+  ],
+  "retrieval": [
+    {
+      "caseId": "fixture-generation",
+      "repetition": 1,
+      "operation": "generate",
+      "input": {
+        "mode": "LLM_ONLY",
+        "applicable": true,
+        "corpusVersion": "synthetic-evaluation-v1",
+        "qrels": {
+          "corpusVersion": "synthetic-evaluation-v1",
+          "status": "VALIDATED",
+          "reviewer": "SYNTHETIC_FIXTURE_NOT_HUMAN_SIGNOFF",
+          "universe": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e"
+          ],
+          "judgments": [
+            {
+              "evidenceId": "a",
+              "gain": 2
+            },
+            {
+              "evidenceId": "b",
+              "gain": 1
+            },
+            {
+              "evidenceId": "c",
+              "gain": 0
+            },
+            {
+              "evidenceId": "d",
+              "gain": 0
+            },
+            {
+              "evidenceId": "e",
+              "gain": 1
+            }
+          ]
+        },
+        "initial": null,
+        "selected": null
+      }
+    },
+    {
+      "caseId": "fixture-generation",
+      "repetition": 1,
+      "operation": "generate",
+      "input": {
+        "mode": "SINGLE_STAGE",
+        "applicable": true,
+        "corpusVersion": "synthetic-evaluation-v1",
+        "qrels": {
+          "corpusVersion": "synthetic-evaluation-v1",
+          "status": "VALIDATED",
+          "reviewer": "SYNTHETIC_FIXTURE_NOT_HUMAN_SIGNOFF",
+          "universe": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e"
+          ],
+          "judgments": [
+            {
+              "evidenceId": "a",
+              "gain": 2
+            },
+            {
+              "evidenceId": "b",
+              "gain": 1
+            },
+            {
+              "evidenceId": "c",
+              "gain": 0
+            },
+            {
+              "evidenceId": "d",
+              "gain": 0
+            },
+            {
+              "evidenceId": "e",
+              "gain": 1
+            }
+          ]
+        },
+        "initial": [
+          {
+            "chunkId": "c",
+            "rank": 1
+          },
+          {
+            "chunkId": "a",
+            "rank": 2
+          },
+          {
+            "chunkId": "d",
+            "rank": 3
+          },
+          {
+            "chunkId": "b",
+            "rank": 4
+          }
+        ],
+        "selected": [
+          {
+            "chunkId": "a",
+            "rank": 1
+          },
+          {
+            "chunkId": "b",
+            "rank": 2
+          }
+        ]
+      }
+    },
+    {
+      "caseId": "fixture-generation",
+      "repetition": 1,
+      "operation": "generate",
+      "input": {
+        "mode": "ADAPTIVE",
+        "applicable": true,
+        "corpusVersion": "synthetic-evaluation-v1",
+        "qrels": {
+          "corpusVersion": "synthetic-evaluation-v1",
+          "status": "VALIDATED",
+          "reviewer": "SYNTHETIC_FIXTURE_NOT_HUMAN_SIGNOFF",
+          "universe": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e"
+          ],
+          "judgments": [
+            {
+              "evidenceId": "a",
+              "gain": 2
+            },
+            {
+              "evidenceId": "b",
+              "gain": 1
+            },
+            {
+              "evidenceId": "c",
+              "gain": 0
+            },
+            {
+              "evidenceId": "d",
+              "gain": 0
+            },
+            {
+              "evidenceId": "e",
+              "gain": 1
+            }
+          ]
+        },
+        "initial": [
+          {
+            "chunkId": "c",
+            "rank": 1
+          },
+          {
+            "chunkId": "a",
+            "rank": 2
+          },
+          {
+            "chunkId": "d",
+            "rank": 3
+          },
+          {
+            "chunkId": "b",
+            "rank": 4
+          }
+        ],
+        "selected": [
+          {
+            "chunkId": "a",
+            "rank": 1
+          },
+          {
+            "chunkId": "b",
+            "rank": 2
+          }
+        ]
+      }
+    },
+    {
+      "caseId": "fixture-onboarding",
+      "repetition": 1,
+      "operation": "normalize",
+      "input": {
+        "mode": "LLM_ONLY",
+        "applicable": true,
+        "corpusVersion": "synthetic-evaluation-v1",
+        "qrels": {
+          "corpusVersion": "synthetic-evaluation-v1",
+          "status": "VALIDATED",
+          "reviewer": "SYNTHETIC_FIXTURE_NOT_HUMAN_SIGNOFF",
+          "universe": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e"
+          ],
+          "judgments": [
+            {
+              "evidenceId": "a",
+              "gain": 2
+            },
+            {
+              "evidenceId": "b",
+              "gain": 1
+            },
+            {
+              "evidenceId": "c",
+              "gain": 0
+            },
+            {
+              "evidenceId": "d",
+              "gain": 0
+            },
+            {
+              "evidenceId": "e",
+              "gain": 1
+            }
+          ]
+        },
+        "initial": null,
+        "selected": null
+      }
+    },
+    {
+      "caseId": "fixture-onboarding",
+      "repetition": 1,
+      "operation": "recommend",
+      "input": {
+        "mode": "LLM_ONLY",
+        "applicable": true,
+        "corpusVersion": "synthetic-evaluation-v1",
+        "qrels": {
+          "corpusVersion": "synthetic-evaluation-v1",
+          "status": "VALIDATED",
+          "reviewer": "SYNTHETIC_FIXTURE_NOT_HUMAN_SIGNOFF",
+          "universe": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e"
+          ],
+          "judgments": [
+            {
+              "evidenceId": "a",
+              "gain": 2
+            },
+            {
+              "evidenceId": "b",
+              "gain": 1
+            },
+            {
+              "evidenceId": "c",
+              "gain": 0
+            },
+            {
+              "evidenceId": "d",
+              "gain": 0
+            },
+            {
+              "evidenceId": "e",
+              "gain": 1
+            }
+          ]
+        },
+        "initial": null,
+        "selected": null
+      }
+    },
+    {
+      "caseId": "fixture-onboarding",
+      "repetition": 1,
+      "operation": "normalize",
+      "input": {
+        "mode": "SINGLE_STAGE",
+        "applicable": true,
+        "corpusVersion": "synthetic-evaluation-v1",
+        "qrels": {
+          "corpusVersion": "synthetic-evaluation-v1",
+          "status": "VALIDATED",
+          "reviewer": "SYNTHETIC_FIXTURE_NOT_HUMAN_SIGNOFF",
+          "universe": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e"
+          ],
+          "judgments": [
+            {
+              "evidenceId": "a",
+              "gain": 2
+            },
+            {
+              "evidenceId": "b",
+              "gain": 1
+            },
+            {
+              "evidenceId": "c",
+              "gain": 0
+            },
+            {
+              "evidenceId": "d",
+              "gain": 0
+            },
+            {
+              "evidenceId": "e",
+              "gain": 1
+            }
+          ]
+        },
+        "initial": [
+          {
+            "chunkId": "c",
+            "rank": 1
+          },
+          {
+            "chunkId": "a",
+            "rank": 2
+          },
+          {
+            "chunkId": "d",
+            "rank": 3
+          },
+          {
+            "chunkId": "b",
+            "rank": 4
+          }
+        ],
+        "selected": [
+          {
+            "chunkId": "a",
+            "rank": 1
+          },
+          {
+            "chunkId": "b",
+            "rank": 2
+          }
+        ]
+      }
+    },
+    {
+      "caseId": "fixture-onboarding",
+      "repetition": 1,
+      "operation": "recommend",
+      "input": {
+        "mode": "SINGLE_STAGE",
+        "applicable": true,
+        "corpusVersion": "synthetic-evaluation-v1",
+        "qrels": {
+          "corpusVersion": "synthetic-evaluation-v1",
+          "status": "VALIDATED",
+          "reviewer": "SYNTHETIC_FIXTURE_NOT_HUMAN_SIGNOFF",
+          "universe": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e"
+          ],
+          "judgments": [
+            {
+              "evidenceId": "a",
+              "gain": 2
+            },
+            {
+              "evidenceId": "b",
+              "gain": 1
+            },
+            {
+              "evidenceId": "c",
+              "gain": 0
+            },
+            {
+              "evidenceId": "d",
+              "gain": 0
+            },
+            {
+              "evidenceId": "e",
+              "gain": 1
+            }
+          ]
+        },
+        "initial": [
+          {
+            "chunkId": "c",
+            "rank": 1
+          },
+          {
+            "chunkId": "a",
+            "rank": 2
+          },
+          {
+            "chunkId": "d",
+            "rank": 3
+          },
+          {
+            "chunkId": "b",
+            "rank": 4
+          }
+        ],
+        "selected": [
+          {
+            "chunkId": "a",
+            "rank": 1
+          },
+          {
+            "chunkId": "b",
+            "rank": 2
+          }
+        ]
+      }
+    },
+    {
+      "caseId": "fixture-onboarding",
+      "repetition": 1,
+      "operation": "normalize",
+      "input": {
+        "mode": "ADAPTIVE",
+        "applicable": true,
+        "corpusVersion": "synthetic-evaluation-v1",
+        "qrels": {
+          "corpusVersion": "synthetic-evaluation-v1",
+          "status": "VALIDATED",
+          "reviewer": "SYNTHETIC_FIXTURE_NOT_HUMAN_SIGNOFF",
+          "universe": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e"
+          ],
+          "judgments": [
+            {
+              "evidenceId": "a",
+              "gain": 2
+            },
+            {
+              "evidenceId": "b",
+              "gain": 1
+            },
+            {
+              "evidenceId": "c",
+              "gain": 0
+            },
+            {
+              "evidenceId": "d",
+              "gain": 0
+            },
+            {
+              "evidenceId": "e",
+              "gain": 1
+            }
+          ]
+        },
+        "initial": [
+          {
+            "chunkId": "c",
+            "rank": 1
+          },
+          {
+            "chunkId": "a",
+            "rank": 2
+          },
+          {
+            "chunkId": "d",
+            "rank": 3
+          },
+          {
+            "chunkId": "b",
+            "rank": 4
+          }
+        ],
+        "selected": [
+          {
+            "chunkId": "a",
+            "rank": 1
+          },
+          {
+            "chunkId": "b",
+            "rank": 2
+          }
+        ]
+      }
+    },
+    {
+      "caseId": "fixture-onboarding",
+      "repetition": 1,
+      "operation": "recommend",
+      "input": {
+        "mode": "ADAPTIVE",
+        "applicable": true,
+        "corpusVersion": "synthetic-evaluation-v1",
+        "qrels": {
+          "corpusVersion": "synthetic-evaluation-v1",
+          "status": "VALIDATED",
+          "reviewer": "SYNTHETIC_FIXTURE_NOT_HUMAN_SIGNOFF",
+          "universe": [
+            "a",
+            "b",
+            "c",
+            "d",
+            "e"
+          ],
+          "judgments": [
+            {
+              "evidenceId": "a",
+              "gain": 2
+            },
+            {
+              "evidenceId": "b",
+              "gain": 1
+            },
+            {
+              "evidenceId": "c",
+              "gain": 0
+            },
+            {
+              "evidenceId": "d",
+              "gain": 0
+            },
+            {
+              "evidenceId": "e",
+              "gain": 1
+            }
+          ]
+        },
+        "initial": [
+          {
+            "chunkId": "c",
+            "rank": 1
+          },
+          {
+            "chunkId": "a",
+            "rank": 2
+          },
+          {
+            "chunkId": "d",
+            "rank": 3
+          },
+          {
+            "chunkId": "b",
+            "rank": 4
+          }
+        ],
+        "selected": [
+          {
+            "chunkId": "a",
+            "rank": 1
+          },
+          {
+            "chunkId": "b",
+            "rank": 2
+          }
+        ]
+      }
+    }
+  ],
+  "quality": [
+    {
+      "caseId": "fixture-generation",
+      "repetition": 1,
+      "input": {
+        "mode": "LLM_ONLY",
+        "eligible": true,
+        "requiredOperations": [
+          "generate"
+        ],
+        "children": [
+          {
+            "operation": "generate",
+            "mode": "LLM_ONLY",
+            "outcome": "DOMAIN_VALID_SUCCESS",
+            "evidenceBasis": "SUPPLIED_CONTEXT",
+            "ratings": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 0.5,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "difficulty_fit": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "response_relevancy": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "profile_alignment": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "syllabus_compliance": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "caseId": "fixture-generation",
+      "repetition": 1,
+      "input": {
+        "mode": "SINGLE_STAGE",
+        "eligible": true,
+        "requiredOperations": [
+          "generate"
+        ],
+        "children": [
+          {
+            "operation": "generate",
+            "mode": "SINGLE_STAGE",
+            "outcome": "DOMAIN_VALID_SUCCESS",
+            "evidenceBasis": "SUPPLIED_CONTEXT_AND_RETRIEVAL",
+            "ratings": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 0.5,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "difficulty_fit": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "response_relevancy": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "profile_alignment": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "syllabus_compliance": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "caseId": "fixture-generation",
+      "repetition": 1,
+      "input": {
+        "mode": "ADAPTIVE",
+        "eligible": true,
+        "requiredOperations": [
+          "generate"
+        ],
+        "children": [
+          {
+            "operation": "generate",
+            "mode": "ADAPTIVE",
+            "outcome": "DOMAIN_VALID_SUCCESS",
+            "evidenceBasis": "SUPPLIED_CONTEXT_AND_RETRIEVAL",
+            "ratings": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 0.5,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "difficulty_fit": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "response_relevancy": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "profile_alignment": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "syllabus_compliance": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "caseId": "fixture-onboarding",
+      "repetition": 1,
+      "input": {
+        "mode": "LLM_ONLY",
+        "eligible": true,
+        "requiredOperations": [
+          "normalize",
+          "recommend"
+        ],
+        "children": [
+          {
+            "operation": "normalize",
+            "mode": "LLM_ONLY",
+            "outcome": "DOMAIN_VALID_SUCCESS",
+            "evidenceBasis": "SUPPLIED_CONTEXT",
+            "ratings": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 0.5,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "difficulty_fit": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "response_relevancy": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "profile_alignment": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "syllabus_compliance": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            }
+          },
+          {
+            "operation": "recommend",
+            "mode": "LLM_ONLY",
+            "outcome": "DOMAIN_VALID_SUCCESS",
+            "evidenceBasis": "SUPPLIED_CONTEXT",
+            "ratings": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 0.5,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "difficulty_fit": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "response_relevancy": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "profile_alignment": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "syllabus_compliance": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "caseId": "fixture-onboarding",
+      "repetition": 1,
+      "input": {
+        "mode": "SINGLE_STAGE",
+        "eligible": true,
+        "requiredOperations": [
+          "normalize",
+          "recommend"
+        ],
+        "children": [
+          {
+            "operation": "normalize",
+            "mode": "SINGLE_STAGE",
+            "outcome": "DOMAIN_VALID_SUCCESS",
+            "evidenceBasis": "SUPPLIED_CONTEXT_AND_RETRIEVAL",
+            "ratings": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 0.5,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "difficulty_fit": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "response_relevancy": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "profile_alignment": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "syllabus_compliance": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            }
+          },
+          {
+            "operation": "recommend",
+            "mode": "SINGLE_STAGE",
+            "outcome": "DOMAIN_VALID_SUCCESS",
+            "evidenceBasis": "SUPPLIED_CONTEXT_AND_RETRIEVAL",
+            "ratings": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 0.5,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "difficulty_fit": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "response_relevancy": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "profile_alignment": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "syllabus_compliance": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "caseId": "fixture-onboarding",
+      "repetition": 1,
+      "input": {
+        "mode": "ADAPTIVE",
+        "eligible": true,
+        "requiredOperations": [
+          "normalize",
+          "recommend"
+        ],
+        "children": [
+          {
+            "operation": "normalize",
+            "mode": "ADAPTIVE",
+            "outcome": "DOMAIN_VALID_SUCCESS",
+            "evidenceBasis": "SUPPLIED_CONTEXT_AND_RETRIEVAL",
+            "ratings": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 0.5,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "difficulty_fit": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "response_relevancy": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "profile_alignment": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "syllabus_compliance": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            }
+          },
+          {
+            "operation": "recommend",
+            "mode": "ADAPTIVE",
+            "outcome": "DOMAIN_VALID_SUCCESS",
+            "evidenceBasis": "SUPPLIED_CONTEXT_AND_RETRIEVAL",
+            "ratings": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 0.5,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "difficulty_fit": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "response_relevancy": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "profile_alignment": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "syllabus_compliance": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "routing": [
+    {
+      "mode": "ADAPTIVE",
+      "units": [
+        {
+          "unitId": "route-fast",
+          "expected": "FAST",
+          "initial": "FAST",
+          "finalPath": "FAST",
+          "escalatedForInsufficientEvidence": false,
+          "finalEvidenceAdequate": true,
+          "domainValid": true
+        },
+        {
+          "unitId": "route-deep",
+          "expected": "DEEP",
+          "initial": null,
+          "finalPath": null,
+          "escalatedForInsufficientEvidence": false,
+          "finalEvidenceAdequate": null,
+          "domainValid": false
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "parentId": "fixture-generation-LLM_ONLY",
+      "caseId": "fixture-generation",
+      "repetition": 1,
+      "mode": "LLM_ONLY",
+      "closed": true,
+      "requiredOperations": [
+        "generate"
+      ],
+      "children": [
+        {
+          "operation": "generate",
+          "executionId": null,
+          "outcome": "DOMAIN_VALID_SUCCESS",
+          "errorCode": null,
+          "expectedOutcome": "DOMAIN_VALID_SUCCESS",
+          "expectedErrorCode": null,
+          "schemaValid": true,
+          "domainValid": true,
+          "retryCount": 0,
+          "outOfSyllabus": false
+        }
+      ],
+      "latencyMs": 100
+    },
+    {
+      "parentId": "fixture-generation-SINGLE_STAGE",
+      "caseId": "fixture-generation",
+      "repetition": 1,
+      "mode": "SINGLE_STAGE",
+      "closed": true,
+      "requiredOperations": [
+        "generate"
+      ],
+      "children": [
+        {
+          "operation": "generate",
+          "executionId": null,
+          "outcome": "DOMAIN_VALID_SUCCESS",
+          "errorCode": null,
+          "expectedOutcome": "DOMAIN_VALID_SUCCESS",
+          "expectedErrorCode": null,
+          "schemaValid": true,
+          "domainValid": true,
+          "retryCount": 0,
+          "outOfSyllabus": false
+        }
+      ],
+      "latencyMs": 100
+    },
+    {
+      "parentId": "fixture-generation-ADAPTIVE",
+      "caseId": "fixture-generation",
+      "repetition": 1,
+      "mode": "ADAPTIVE",
+      "closed": true,
+      "requiredOperations": [
+        "generate"
+      ],
+      "children": [
+        {
+          "operation": "generate",
+          "executionId": null,
+          "outcome": "DOMAIN_VALID_SUCCESS",
+          "errorCode": null,
+          "expectedOutcome": "DOMAIN_VALID_SUCCESS",
+          "expectedErrorCode": null,
+          "schemaValid": true,
+          "domainValid": true,
+          "retryCount": 0,
+          "outOfSyllabus": false
+        }
+      ],
+      "latencyMs": 200
+    },
+    {
+      "parentId": "fixture-onboarding-LLM_ONLY",
+      "caseId": "fixture-onboarding",
+      "repetition": 1,
+      "mode": "LLM_ONLY",
+      "closed": true,
+      "requiredOperations": [
+        "normalize",
+        "recommend"
+      ],
+      "children": [
+        {
+          "operation": "normalize",
+          "executionId": null,
+          "outcome": "DOMAIN_VALID_SUCCESS",
+          "errorCode": null,
+          "expectedOutcome": "DOMAIN_VALID_SUCCESS",
+          "expectedErrorCode": null,
+          "schemaValid": true,
+          "domainValid": true,
+          "retryCount": 0,
+          "outOfSyllabus": false
+        },
+        {
+          "operation": "recommend",
+          "executionId": null,
+          "outcome": "DOMAIN_VALID_SUCCESS",
+          "errorCode": null,
+          "expectedOutcome": "DOMAIN_VALID_SUCCESS",
+          "expectedErrorCode": null,
+          "schemaValid": true,
+          "domainValid": true,
+          "retryCount": 0,
+          "outOfSyllabus": false
+        }
+      ],
+      "latencyMs": 100
+    },
+    {
+      "parentId": "fixture-onboarding-SINGLE_STAGE",
+      "caseId": "fixture-onboarding",
+      "repetition": 1,
+      "mode": "SINGLE_STAGE",
+      "closed": true,
+      "requiredOperations": [
+        "normalize",
+        "recommend"
+      ],
+      "children": [
+        {
+          "operation": "normalize",
+          "executionId": null,
+          "outcome": "DOMAIN_VALID_SUCCESS",
+          "errorCode": null,
+          "expectedOutcome": "DOMAIN_VALID_SUCCESS",
+          "expectedErrorCode": null,
+          "schemaValid": true,
+          "domainValid": true,
+          "retryCount": 0,
+          "outOfSyllabus": false
+        },
+        {
+          "operation": "recommend",
+          "executionId": null,
+          "outcome": "DOMAIN_VALID_SUCCESS",
+          "errorCode": null,
+          "expectedOutcome": "DOMAIN_VALID_SUCCESS",
+          "expectedErrorCode": null,
+          "schemaValid": true,
+          "domainValid": true,
+          "retryCount": 0,
+          "outOfSyllabus": false
+        }
+      ],
+      "latencyMs": 100
+    },
+    {
+      "parentId": "fixture-onboarding-ADAPTIVE",
+      "caseId": "fixture-onboarding",
+      "repetition": 1,
+      "mode": "ADAPTIVE",
+      "closed": true,
+      "requiredOperations": [
+        "normalize",
+        "recommend"
+      ],
+      "children": [
+        {
+          "operation": "normalize",
+          "executionId": null,
+          "outcome": "DOMAIN_VALID_SUCCESS",
+          "errorCode": null,
+          "expectedOutcome": "DOMAIN_VALID_SUCCESS",
+          "expectedErrorCode": null,
+          "schemaValid": true,
+          "domainValid": true,
+          "retryCount": 0,
+          "outOfSyllabus": false
+        },
+        {
+          "operation": "recommend",
+          "executionId": null,
+          "outcome": "DOMAIN_VALID_SUCCESS",
+          "errorCode": null,
+          "expectedOutcome": "DOMAIN_VALID_SUCCESS",
+          "expectedErrorCode": null,
+          "schemaValid": true,
+          "domainValid": true,
+          "retryCount": 0,
+          "outOfSyllabus": false
+        }
+      ],
+      "latencyMs": 200
+    }
+  ],
+  "accountingInput": {
+    "executions": [],
+    "calls": [],
+    "resources": [],
+    "resourceInventoryComplete": false,
+    "parents": [],
+    "priceSnapshots": []
+  }
+}

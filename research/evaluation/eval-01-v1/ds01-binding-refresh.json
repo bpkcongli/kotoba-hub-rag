@@ -1,0 +1,29 @@
+{
+  "task": "EVAL-01",
+  "date": "2026-11-29",
+  "scope": "PREEXISTING_COMMITTED_TOOLING_BINDING_MISMATCH",
+  "baselineCommit": "b7c4bb831363a2f7fc91bfdfadfeb2e8716eaa5b",
+  "previousManifestSha256": "6e9279f6d1e0c8a19975c5e441dc527707a58f1e49d522601ce7321d4672d2e6",
+  "files": [
+    {
+      "path": "tools/ds-01/dataset.mjs",
+      "previousPinnedSha256": "b517e830623567048a46149f1f26e2ac1af40273bbf58b51294f47d27dac29ad",
+      "observedCommittedSha256": "fefcb2c4dfa9ade062cfdc2043a90c15807d0e8b74ad6126813c15c7f399d8cb"
+    },
+    {
+      "path": "tools/ds-01/dataset.test.mjs",
+      "previousPinnedSha256": "d94b0f63ca5080e968ef2851c8a82f175b0acf13dd3c262cf301491d73844661",
+      "observedCommittedSha256": "55039849c4da4d91b0cf12233960d64850943ecc0fd97afa28d70356544676e2"
+    },
+    {
+      "path": "tools/ds-01/verify.mjs",
+      "previousPinnedSha256": "d03a20a31ffeb1dfeec118e4c685927bfe53dc08544b7f515c4a266228a53d04",
+      "observedCommittedSha256": "78226a8eba90ffd5b4f04768805a8ed573eb45e6368b95b4ab4a39c8be510767"
+    }
+  ],
+  "evidence": "10 DS-01 behavior tests pass; all non-tooling pinned files match; tooling reviewed; ds:check baseline fails stale hashes.",
+  "datasetContentChanged": false,
+  "labelsReferencesQrelsChanged": false,
+  "historicalVerificationChanged": false,
+  "refreshedManifestSha256": "f6bb3c914b7376e9111d0b075c31f7f16e8ce63c6b408196809ff42d6f9a8932"
+}

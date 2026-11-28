@@ -1,6 +1,6 @@
 # Product Requirements Document — KotobaHub RAG
 
-Versi 0.33 · 28 November 2026 · Status: desain dengan fondasi runtime BOOT-01, kontrak CON-01 dan protokol planning RES-01 yang diamendemen [v2-dense](docs/research/RES-02-dense-amendment.md). DOC-INF-03 memilih HF Serverless dan dense wajib/sparse opsional; smoke endpoint dense/pair rerank tersedia, INF-01 DONE menurut acceptance 24 November 2026, protokol belum freeze dan eksperimen belum dijalankan.
+Versi 0.34 · 29 November 2026 · Status: desain dengan fondasi runtime BOOT-01, kontrak CON-01 dan protokol planning RES-01 yang diamendemen [v2-dense](docs/research/RES-02-dense-amendment.md). DOC-INF-03 memilih HF Serverless dan dense wajib/sparse opsional; smoke endpoint dense/pair rerank tersedia, INF-01 DONE menurut acceptance 24 November 2026, protokol belum freeze dan eksperimen belum dijalankan.
 
 [REF-01](docs/architecture/REF-01-ddd-refactor.md) menyediakan boundary DDD sebelum API-01: modul knowledge/RAG/execution/observability, kontrak application service/consumer-owned ports, adapter terisolasi dan composition per modul. `RequestFingerprint` menjaga digest idempotency existing; schema trace memiliki kontrak serialisasi tersendiri agar tidak bergantung pada implementasi policy RAG. Checks dependency dan regresi menjaga perilaku, ledger serta kontrol penelitian. Endpoint operasi/auth/replay HTTP tersedia pada [API-01](docs/api/API-01-http.md); ownership profil/mastery dan grading objective tetap di KotobaHub.
 
@@ -149,13 +149,15 @@ Bekukan model/parameter generasi dan normalisasi per operasi, prompt template/sc
 
 ## 7. Metrik dan definisi
 
+[EVAL-01](docs/research/EVAL-01-metrics.md) menyediakan evaluator TypeScript offline untuk retrieval, kualitas/personalisasi, routing dan operasional, schema batch strict, adapter trace serta accounting OBS-02. Keputusan pengguna 29 November 2026 memilih selected-source nDCG@k sebagai endpoint retrieval sulit (Recall diagnostik) dan difficulty fit normalize N/A, sehingga Q parent onboarding null tanpa reweight. Matriks 12 operasi×mode serta proyeksi source dengan tie-aware ranking tersedia. Qrels DS-01 provisional tetap NE, bukan nol. Ini implementasi instrumen; human review, corpus/dataset final, primary eligibility/estimand terkait onboarding, judge/ICC, k pilot dan freeze tetap terbuka.
+
 Outcome primer mengikuti draf TA 3.10.6: `Q = (faithfulness + answer correctness + target-skill adherence + difficulty fit) / 4`, diringkas dari lima repetition per kasus/mode. Applicability rubric lintas operasi, termasuk child onboarding, ditetapkan EVAL-01/02 sebelum freeze. Komponen missing tidak diberi nol atau dibobot ulang. Analisis primer memakai pasangan kasus lengkap dengan coverage/missing dilaporkan; kebijakan konservatif RES-01 menahan klaim keseluruhan jika primary-eligible cases belum dapat dinilai lengkap.
 
 | Kriteria baseline TA 3.10.6 | Batas penelitian; bukan hasil pengukuran |
 | --- | --- |
 | Peningkatan kualitas primer | Delta Q ADAPTIVE–SINGLE_STAGE ≥0,05; Holm-adjusted p<0,05; paired Cohen's d≥0,30 atau padanan nonparametrik yang ditetapkan sebelum main |
 | Aspek kritis | Delta faithfulness/answer correctness masing-masing ≥−0,02; syllabus compliance ≥0,95; out-of-syllabus proportion ≤1% |
-| Retrieval kasus sulit | Delta Context Recall@k atau nDCG@k ≥0,05 pada COMPLEX/AMBIGUOUS/EXTREME yang applicable; satu endpoint konfirmatori dipilih sebelum main |
+| Retrieval kasus sulit | Delta selected-source nDCG@k ≥0,05 pada COMPLEX/AMBIGUOUS/EXTREME yang applicable, sesuai keputusan EVAL-01; Context Recall@k tetap diagnostik |
 | Routing | Macro-F1 FAST/DEEP ≥0,80 dan escalation success ≥0,80 |
 | Reliabilitas | Schema-parse success ≥99%, error rate ≤2% dari seluruh closed scheduled parent requests |
 | Tambahan beban | Rasio p95 latency ≤1,50, mean LLM token dan mean total online cost masing-masing ≤1,40 terhadap SINGLE_STAGE |

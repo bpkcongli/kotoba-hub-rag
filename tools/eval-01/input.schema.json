@@ -1,0 +1,666 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "enum": ["eval-01-input-v1"]
+    },
+    "metricPolicyId": {
+      "enum": ["eval-01-v1"]
+    },
+    "datasetVersion": {
+      "type": "string",
+      "minLength": 1
+    },
+    "datasetSha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "repetitions": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 100
+    },
+    "kSource": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 10000
+    },
+    "cases": {
+      "type": "array",
+      "maxItems": 100000,
+      "items": {
+        "type": "object",
+        "properties": {
+          "caseId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "eligible": {
+            "type": "boolean"
+          },
+          "complexity": {
+            "enum": ["SIMPLE", "COMPLEX", "AMBIGUOUS", "EXTREME"]
+          },
+          "requiredOperations": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "enum": ["generate", "evaluate", "normalize", "recommend"]
+            }
+          },
+          "retrievalApplicable": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "caseId",
+          "eligible",
+          "complexity",
+          "requiredOperations",
+          "retrievalApplicable"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "mapping": {
+      "type": "array",
+      "maxItems": 100000,
+      "items": {
+        "type": "object",
+        "properties": {
+          "corpusVersion": {
+            "type": "string",
+            "minLength": 1
+          },
+          "chunkId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sourceIds": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "scope": {
+            "enum": ["SYLLABUS", "OFFICIAL_GUIDANCE"]
+          }
+        },
+        "required": ["corpusVersion", "chunkId", "sourceIds", "scope"],
+        "additionalProperties": false
+      }
+    },
+    "retrieval": {
+      "type": "array",
+      "maxItems": 100000,
+      "items": {
+        "type": "object",
+        "properties": {
+          "caseId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "repetition": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "operation": {
+            "enum": ["generate", "evaluate", "normalize", "recommend"]
+          },
+          "input": {
+            "type": "object",
+            "properties": {
+              "mode": {
+                "enum": ["LLM_ONLY", "SINGLE_STAGE", "ADAPTIVE"]
+              },
+              "applicable": {
+                "type": "boolean"
+              },
+              "corpusVersion": {
+                "type": "string",
+                "minLength": 1
+              },
+              "qrels": {
+                "type": "object",
+                "properties": {
+                  "corpusVersion": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "status": {
+                    "enum": ["VALIDATED", "PROVISIONAL"]
+                  },
+                  "reviewer": {
+                    "type": ["string", "null"]
+                  },
+                  "universe": {
+                    "type": "array",
+                    "maxItems": 100000,
+                    "items": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "judgments": {
+                    "type": "array",
+                    "maxItems": 100000,
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "evidenceId": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "gain": {
+                          "enum": [0, 1, 2]
+                        }
+                      },
+                      "required": ["evidenceId", "gain"],
+                      "additionalProperties": false
+                    }
+                  }
+                },
+                "required": ["corpusVersion", "status", "reviewer", "universe", "judgments"],
+                "additionalProperties": false
+              },
+              "initial": {
+                "anyOf": [
+                  {
+                    "type": "array",
+                    "maxItems": 100000,
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "chunkId": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "rank": {
+                          "type": "integer",
+                          "minimum": 1
+                        }
+                      },
+                      "required": ["chunkId", "rank"],
+                      "additionalProperties": false
+                    }
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "selected": {
+                "anyOf": [
+                  {
+                    "type": "array",
+                    "maxItems": 100000,
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "chunkId": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "rank": {
+                          "type": "integer",
+                          "minimum": 1
+                        }
+                      },
+                      "required": ["chunkId", "rank"],
+                      "additionalProperties": false
+                    }
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "required": ["mode", "applicable", "corpusVersion", "qrels", "initial", "selected"],
+            "additionalProperties": false
+          }
+        },
+        "required": ["caseId", "repetition", "operation", "input"],
+        "additionalProperties": false
+      }
+    },
+    "quality": {
+      "type": "array",
+      "maxItems": 100000,
+      "items": {
+        "type": "object",
+        "properties": {
+          "caseId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "repetition": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "input": {
+            "type": "object",
+            "properties": {
+              "mode": {
+                "enum": ["LLM_ONLY", "SINGLE_STAGE", "ADAPTIVE"]
+              },
+              "eligible": {
+                "type": "boolean"
+              },
+              "requiredOperations": {
+                "type": "array",
+                "maxItems": 100000,
+                "items": {
+                  "enum": ["generate", "evaluate", "normalize", "recommend"]
+                }
+              },
+              "children": {
+                "type": "array",
+                "maxItems": 100000,
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "operation": {
+                      "enum": ["generate", "evaluate", "normalize", "recommend"]
+                    },
+                    "mode": {
+                      "enum": ["LLM_ONLY", "SINGLE_STAGE", "ADAPTIVE"]
+                    },
+                    "outcome": {
+                      "enum": [
+                        "DOMAIN_VALID_SUCCESS",
+                        "EXPECTED_REJECTION",
+                        "FAILED",
+                        "TIMEOUT",
+                        "UNKNOWN",
+                        "NOT_EXECUTED"
+                      ]
+                    },
+                    "evidenceBasis": {
+                      "enum": ["SUPPLIED_CONTEXT", "SUPPLIED_CONTEXT_AND_RETRIEVAL"]
+                    },
+                    "ratings": {
+                      "type": "object",
+                      "properties": {
+                        "faithfulness": {
+                          "type": "object",
+                          "properties": {
+                            "status": {
+                              "enum": ["OK", "NOT_APPLICABLE", "NOT_EVALUABLE"]
+                            },
+                            "value": {
+                              "type": ["number", "null"]
+                            },
+                            "numerator": {
+                              "type": ["number", "null"]
+                            },
+                            "denominator": {
+                              "type": ["number", "null"]
+                            },
+                            "reason": {
+                              "type": ["string", "null"]
+                            }
+                          },
+                          "required": ["status", "value", "numerator", "denominator", "reason"],
+                          "additionalProperties": false
+                        },
+                        "answer_correctness": {
+                          "type": "object",
+                          "properties": {
+                            "status": {
+                              "enum": ["OK", "NOT_APPLICABLE", "NOT_EVALUABLE"]
+                            },
+                            "value": {
+                              "type": ["number", "null"]
+                            },
+                            "numerator": {
+                              "type": ["number", "null"]
+                            },
+                            "denominator": {
+                              "type": ["number", "null"]
+                            },
+                            "reason": {
+                              "type": ["string", "null"]
+                            }
+                          },
+                          "required": ["status", "value", "numerator", "denominator", "reason"],
+                          "additionalProperties": false
+                        },
+                        "target_skill_adherence": {
+                          "type": "object",
+                          "properties": {
+                            "status": {
+                              "enum": ["OK", "NOT_APPLICABLE", "NOT_EVALUABLE"]
+                            },
+                            "value": {
+                              "type": ["number", "null"]
+                            },
+                            "numerator": {
+                              "type": ["number", "null"]
+                            },
+                            "denominator": {
+                              "type": ["number", "null"]
+                            },
+                            "reason": {
+                              "type": ["string", "null"]
+                            }
+                          },
+                          "required": ["status", "value", "numerator", "denominator", "reason"],
+                          "additionalProperties": false
+                        },
+                        "difficulty_fit": {
+                          "type": "object",
+                          "properties": {
+                            "status": {
+                              "enum": ["OK", "NOT_APPLICABLE", "NOT_EVALUABLE"]
+                            },
+                            "value": {
+                              "type": ["number", "null"]
+                            },
+                            "numerator": {
+                              "type": ["number", "null"]
+                            },
+                            "denominator": {
+                              "type": ["number", "null"]
+                            },
+                            "reason": {
+                              "type": ["string", "null"]
+                            }
+                          },
+                          "required": ["status", "value", "numerator", "denominator", "reason"],
+                          "additionalProperties": false
+                        },
+                        "response_relevancy": {
+                          "type": "object",
+                          "properties": {
+                            "status": {
+                              "enum": ["OK", "NOT_APPLICABLE", "NOT_EVALUABLE"]
+                            },
+                            "value": {
+                              "type": ["number", "null"]
+                            },
+                            "numerator": {
+                              "type": ["number", "null"]
+                            },
+                            "denominator": {
+                              "type": ["number", "null"]
+                            },
+                            "reason": {
+                              "type": ["string", "null"]
+                            }
+                          },
+                          "required": ["status", "value", "numerator", "denominator", "reason"],
+                          "additionalProperties": false
+                        },
+                        "profile_alignment": {
+                          "type": "object",
+                          "properties": {
+                            "status": {
+                              "enum": ["OK", "NOT_APPLICABLE", "NOT_EVALUABLE"]
+                            },
+                            "value": {
+                              "type": ["number", "null"]
+                            },
+                            "numerator": {
+                              "type": ["number", "null"]
+                            },
+                            "denominator": {
+                              "type": ["number", "null"]
+                            },
+                            "reason": {
+                              "type": ["string", "null"]
+                            }
+                          },
+                          "required": ["status", "value", "numerator", "denominator", "reason"],
+                          "additionalProperties": false
+                        },
+                        "syllabus_compliance": {
+                          "type": "object",
+                          "properties": {
+                            "status": {
+                              "enum": ["OK", "NOT_APPLICABLE", "NOT_EVALUABLE"]
+                            },
+                            "value": {
+                              "type": ["number", "null"]
+                            },
+                            "numerator": {
+                              "type": ["number", "null"]
+                            },
+                            "denominator": {
+                              "type": ["number", "null"]
+                            },
+                            "reason": {
+                              "type": ["string", "null"]
+                            }
+                          },
+                          "required": ["status", "value", "numerator", "denominator", "reason"],
+                          "additionalProperties": false
+                        }
+                      },
+                      "required": [
+                        "faithfulness",
+                        "answer_correctness",
+                        "target_skill_adherence",
+                        "difficulty_fit",
+                        "response_relevancy",
+                        "profile_alignment",
+                        "syllabus_compliance"
+                      ],
+                      "additionalProperties": false
+                    }
+                  },
+                  "required": ["operation", "mode", "outcome", "evidenceBasis", "ratings"],
+                  "additionalProperties": false
+                }
+              }
+            },
+            "required": ["mode", "eligible", "requiredOperations", "children"],
+            "additionalProperties": false
+          }
+        },
+        "required": ["caseId", "repetition", "input"],
+        "additionalProperties": false
+      }
+    },
+    "routing": {
+      "type": "array",
+      "maxItems": 100000,
+      "items": {
+        "type": "object",
+        "properties": {
+          "mode": {
+            "enum": ["LLM_ONLY", "SINGLE_STAGE", "ADAPTIVE"]
+          },
+          "units": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "properties": {
+                "unitId": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "expected": {
+                  "enum": ["FAST", "DEEP", "NONE"]
+                },
+                "initial": {
+                  "enum": ["FAST", "DEEP", null]
+                },
+                "finalPath": {
+                  "enum": ["FAST", "DEEP", null]
+                },
+                "escalatedForInsufficientEvidence": {
+                  "type": ["boolean", "null"]
+                },
+                "finalEvidenceAdequate": {
+                  "type": ["boolean", "null"]
+                },
+                "domainValid": {
+                  "type": "boolean"
+                }
+              },
+              "required": [
+                "unitId",
+                "expected",
+                "initial",
+                "finalPath",
+                "escalatedForInsufficientEvidence",
+                "finalEvidenceAdequate",
+                "domainValid"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": ["mode", "units"],
+        "additionalProperties": false
+      }
+    },
+    "operations": {
+      "type": "array",
+      "maxItems": 100000,
+      "items": {
+        "type": "object",
+        "properties": {
+          "parentId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "caseId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "repetition": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "mode": {
+            "enum": ["LLM_ONLY", "SINGLE_STAGE", "ADAPTIVE"]
+          },
+          "closed": {
+            "type": "boolean"
+          },
+          "requiredOperations": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "enum": ["generate", "evaluate", "normalize", "recommend"]
+            }
+          },
+          "children": {
+            "type": "array",
+            "maxItems": 100000,
+            "items": {
+              "type": "object",
+              "properties": {
+                "operation": {
+                  "enum": ["generate", "evaluate", "normalize", "recommend"]
+                },
+                "executionId": {
+                  "type": ["string", "null"]
+                },
+                "outcome": {
+                  "enum": [
+                    "DOMAIN_VALID_SUCCESS",
+                    "EXPECTED_REJECTION",
+                    "FAILED",
+                    "TIMEOUT",
+                    "UNKNOWN",
+                    "NOT_EXECUTED"
+                  ]
+                },
+                "errorCode": {
+                  "type": ["string", "null"]
+                },
+                "expectedOutcome": {
+                  "enum": ["DOMAIN_VALID_SUCCESS", "EXPECTED_REJECTION"]
+                },
+                "expectedErrorCode": {
+                  "type": ["string", "null"]
+                },
+                "schemaValid": {
+                  "type": ["boolean", "null"]
+                },
+                "domainValid": {
+                  "type": "boolean"
+                },
+                "retryCount": {
+                  "anyOf": [
+                    {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "outOfSyllabus": {
+                  "type": ["boolean", "null"]
+                }
+              },
+              "required": [
+                "operation",
+                "executionId",
+                "outcome",
+                "errorCode",
+                "expectedOutcome",
+                "expectedErrorCode",
+                "schemaValid",
+                "domainValid",
+                "retryCount",
+                "outOfSyllabus"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "latencyMs": {
+            "anyOf": [
+              {
+                "type": "number",
+                "minimum": 0
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "parentId",
+          "caseId",
+          "repetition",
+          "mode",
+          "closed",
+          "requiredOperations",
+          "children",
+          "latencyMs"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "accountingInput": {
+      "type": "object"
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "metricPolicyId",
+    "datasetVersion",
+    "datasetSha256",
+    "repetitions",
+    "kSource",
+    "cases",
+    "mapping",
+    "retrieval",
+    "quality",
+    "routing",
+    "operations",
+    "accountingInput"
+  ],
+  "additionalProperties": false
+}

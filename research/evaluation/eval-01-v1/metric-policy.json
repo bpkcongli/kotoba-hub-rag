@@ -1,0 +1,89 @@
+{
+  "schemaVersion": "eval-01-policy-v1",
+  "metricPolicyId": "eval-01-v1",
+  "status": "IMPLEMENTATION_SPEC_NOT_MAIN_FREEZE",
+  "decisionDate": "2026-11-29",
+  "decisions": [
+    {
+      "id": "HARD_RETRIEVAL_ENDPOINT",
+      "authority": "PROJECT_RESEARCHER_USER",
+      "decision": "nDCG@k confirmatory; Context Recall@k diagnostic",
+      "evidence": "User response in EVAL-01 session 29 November 2026"
+    },
+    {
+      "id": "NORMALIZE_DIFFICULTY",
+      "authority": "PROJECT_RESEARCHER_USER",
+      "decision": "N/A for normalize; parent onboarding Q null without reweight",
+      "evidence": "User response in EVAL-01 session 29 November 2026"
+    }
+  ],
+  "retrieval": {
+    "evidenceUnit": "DATA01_SOURCE_DOCUMENT",
+    "kUnit": "UNIQUE_SOURCE_DOCUMENT",
+    "kSource": null,
+    "primaryStage": "FINAL_SELECTED_CONTEXT",
+    "primaryMetric": "EXPECTED_TIE_AWARE_NDCG",
+    "hardSubset": [
+      "COMPLEX",
+      "AMBIGUOUS",
+      "EXTREME"
+    ],
+    "gain": {
+      "0": "nonrelevant",
+      "1": "supporting",
+      "2": "primary"
+    },
+    "binaryRelevance": "gain>0",
+    "gainFunction": "2^gain-1",
+    "mapping": "first occurrence per corpus/source_id; all newly observed sources in one chunk share rank",
+    "tiePolicy": "UNIFORM_EXPECTATION_INCLUDING_PARTIAL_TIE_AT_K",
+    "rankAwareContextPrecision": "E[sum(P@i*rel_i)/sum(rel_i)] at top k; no hits => 0",
+    "judgmentGate": "VALIDATED reviewer + all eligible universe judgments; unjudged/provisional => NOT_EVALUABLE",
+    "mrr": "exactly one gain2 evidence in full universe",
+    "guidance": "OFFICIAL_GUIDANCE excluded from syllabus retrieval denominator; assessed separately for evidence gates",
+    "scopeLimitation": "Source provenance retrieval, not proof relevant source fragment was delivered."
+  },
+  "quality": {
+    "primaryComponents": [
+      "faithfulness",
+      "answer_correctness",
+      "target_skill_adherence",
+      "difficulty_fit"
+    ],
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25
+    ],
+    "noReweight": true,
+    "noClaims": "NOT_EVALUABLE_NO_AUTOMATIC_ONE",
+    "baselineFaithfulness": "SUPPLIED_CONTEXT_ONLY",
+    "onboarding": "EQUAL_MEAN_PER_COMPONENT_ALL_REQUIRED_CHILDREN; Q NULL_WITH_NORMALIZE_NA",
+    "conditionalPairRule": "all scheduled repetitions scorable in both modes, then one case mean",
+    "mainRepetitions": 5,
+    "hypothesisFamilySize": 3
+  },
+  "operational": {
+    "latencyQuantile": "HYNDMAN_FAN_TYPE_7",
+    "latencyUnit": "MILLISECONDS_END_TO_END_PARENT",
+    "schemaSuccess": "DOMAIN_PAYLOAD_SCHEMA_PARSE_FINAL_NOT_ERROR_ENVELOPE",
+    "domainSuccess": "ALL_REQUIRED_CHILDREN_DOMAIN_VALID",
+    "errorDenominator": "ALL_CLOSED_SCHEDULED_PARENTS_EXPECTED_REJECTIONS_INCLUDED",
+    "incompleteSchedule": "coverage explicit; ratios/overall readiness withheld",
+    "retry": "ACTUAL_ONLINE_PROVIDER_OR_SCHEMA_RETRY_NOT_ESCALATION_OR_REPLAY",
+    "llmTokens": "INPUT_PLUS_OUTPUT_CACHE_AND_REASONING_ALREADY_SUBSETS",
+    "accounting": "OBS02_RAW_CALLS_SNAPSHOTS_RESOURCES_ONCE",
+    "unknownUsageCost": "NULL_WITH_COVERAGE_KNOWN_SUBTOTAL_SEPARATE",
+    "costStatistics": "USD number for descriptive statistics; exact decimal ledger retained"
+  },
+  "overallEffectivenessClaimAllowed": false,
+  "pending": [
+    "Final corpus/index and source-to-chunk mapping",
+    "Human qrels review",
+    "EVAL02 rubric/judge/ICC validation",
+    "k chosen on pilot",
+    "Pre-main primary eligibility/estimand for onboarding Q N/A",
+    "EXP02 model/analysis/environment/accounting freeze"
+  ]
+}

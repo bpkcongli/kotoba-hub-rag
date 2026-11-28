@@ -6,7 +6,9 @@
     "paths": {
       "@/*": ["./src/*.ts"],
       "@tests/*": ["./tests/*.ts"],
-      "@contracts/*": ["./contracts/*"]
+      "@contracts/*": ["./contracts/*"],
+      "@eval/*": ["./tools/eval-01/*.ts"],
+      "@eval/input.schema.json": ["./tools/eval-01/input.schema.json"]
     },
     "resolveJsonModule": true,
     "strict": true,
@@ -21,5 +23,5 @@
     "types": ["node"],
     "noEmit": true
   },
-  "include": ["src/**/*.ts", "tests/**/*.ts"]
+  "include": ["src/**/*.ts", "tests/**/*.ts", "tools/eval-01/**/*.ts"]
 }
