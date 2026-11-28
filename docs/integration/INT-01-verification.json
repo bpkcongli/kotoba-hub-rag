@@ -1,0 +1,563 @@
+{
+  "task": "INT-01",
+  "date": "2026-11-28",
+  "status": "DONE_TECHNICAL",
+  "applicationCheckout": "/home/user/Testing/kotoba-hub",
+  "applicationFiles": {
+    ".env.example": "755e7d88c05f8f1cd09cac5e37f7c3c3a2d9b4127a5edbda58ce7e85fc855544",
+    "ARCHITECTURE.md": "3b42b0ea0e1366743252c07fb249e00ce30afc62d9b68aa8155b1780449c79c2",
+    "PRD.md": "c9f96ba1577c647b52ec4289064f738557938a956d3cc982b9166d6e9a02a770",
+    "compose.yaml": "9580199d92f3c10609475401ee4b3b99376ae3943a410bc00567ab55a3f64f00",
+    "docs/ai-integration.md": "32117478d59ffc328bfb1e6a20f2d1e92a445271e2521f9041cbeb0ff1c202ac",
+    "docs/int-01-rag-integration.md": "ce8fc54c8260237a73a2e251a06132a469c016fdc1e2173e27499822007443a6",
+    "docs/task-breakdown.md": "71289850a4b752e31b27b636fa97c1c1b685297e8f0b58cffd55fb91ec12a757",
+    "src/backend/personalization/application/services/assessment.service.ts": "06b335852b0f293f68682d96345cfb0c2f47f6851c122711b326e5fe14502012",
+    "src/backend/personalization/application/services/impl/assessment.service.impl.ts": "8a12bafddf8e5fd746e5f282d1bea23d126e4550d4d0178aeac9f7ddaf0c1963",
+    "src/backend/personalization/interface/primary/rest/personalization.controller.ts": "89c6c154fba9240e7cb721c1af9eff2bd444ca2a68b122d437659e026a6ed25d",
+    "src/backend/practice/application/services/impl/practice.service.impl.ts": "f074f52d772277d65e6a728346c309461f46d3460b9b6a13e240f59d30f1311c",
+    "src/backend/practice/application/services/practice.service.ts": "084665ab4db5b69b17a730fa6ddcf18e85b2780a44f1f6455345b0d76db59d11",
+    "src/backend/practice/interface/primary/rest/practice.controller.ts": "6c06896cdeb4ca48ae7dd9a1534edc0c45f8de6097fe1664f9b4780c2207053e",
+    "src/backend/shared/application/helpers/ai-validation.ts": "386f8c562699417cdc6c1c0b5e56c46c0fba5aec327eb761090d53b8d64b0581",
+    "src/backend/shared/application/ports/rag-execution.port.ts": "41ae4e04c9d31efd79198087c11cd1edbe4505e0953cfe40ff445cf206f2b836",
+    "src/backend/shared/application/services/impl/ai.service.impl.ts": "7bb2860469d0437c909ca5cbc0743ce363d16dfa2678c469b75343ec485d6616",
+    "src/backend/shared/application/services/impl/rag-ai.service.impl.ts": "48d922e6f274e5ef062cf423573465e6247a001da384e14bd66871ceed88d04e",
+    "src/backend/shared/application/services/requests/ai-request.ts": "73d9fdba9bdb245c995a571a84d378415dde18066c62f74364f2db5e17faad4f",
+    "src/backend/shared/domain/exceptions/rag-failure.ts": "992da3daa2c8441ea6fac08f0ecf0603f637c303d61a514a2571e665363a8cc8",
+    "src/backend/shared/domain/repositories/ai-request-log.repository.ts": "80de654c78c37e03c914d605153d1e57c28e4585a89a3daca7a8b24df628ae67",
+    "src/backend/shared/infrastructure/config/rag-env.ts": "558394167cee03d74ca4a6d5954eaa6d3cf105118140a36f460fd5faac2a80d9",
+    "src/backend/shared/infrastructure/di/index.ts": "b25e7e251d8af17750570129b61e6bcdc3a6a03898029bdde66af5344feac0b1",
+    "src/backend/shared/interface/secondary/ai/rag-contract/domain.schema.json": "dd30836f920f73d62e65621569ec5162acef00a5d5fc03e5494c43b76dc64e6c",
+    "src/backend/shared/interface/secondary/ai/rag-contract/http.schema.json": "ded8cb3f4c97b546561eba07497160d40f3f23b44c723674e2c0aecb117f9f86",
+    "src/backend/shared/interface/secondary/ai/rag-contract/provenance.json": "8b920a9adfd09e595ad5a27d3146aee4ec8343f29f3e97692838bdbe8d096ae6",
+    "src/backend/shared/interface/secondary/ai/rag-http.adapter.ts": "2020192f607647b79bcdf84ea188706124cc2a919d1fd228cc629c9377a989c5",
+    "tests/unit/ai/rag-service.test.ts": "826aea5447c2a640efcfdeb8ac524231081ba499e51cc0660ab6681172acd30e",
+    "tests/unit/practice/practice-routes.test.ts": "c9d8d7ee99618b1064419c36b3a385897c67de3e48d1f5c190837a64222a89ed",
+    ".prettierignore": "5d9c85c0dd48b3a09fa27bf54123c1ce80b1d512dbebe3150e837edefb67e51a"
+  },
+  "verification": {
+    "targeted": {
+      "command": "bun run test:ci -- tests/unit/ai tests/unit/practice tests/unit/personalization",
+      "checkout": "application actual, after install",
+      "suitesPassed": 14,
+      "testsPassed": 312,
+      "failed": 0
+    },
+    "fullSuite": {
+      "command": "node node_modules/jest/bin/jest.js --ci --runInBand --cacheDirectory=/tmp/int01-installed-jest-cache",
+      "checkout": "application actual, after final install",
+      "suitesPassed": 75,
+      "suitesFailed": 1,
+      "testsPassed": 906,
+      "testsFailed": 1,
+      "totalTests": 907
+    },
+    "baselineFailure": {
+      "file": "tests/unit/flashcards/vocabulary-draft-batch.test.ts:220",
+      "expectedItems": 639,
+      "actualItems": 680,
+      "expectedMappedItems": 632,
+      "actualMappedItems": 673,
+      "pendingItems": 7,
+      "reproducedBeforeInstall": true,
+      "changedByTask": false
+    },
+    "lint": {
+      "command": "bun run lint",
+      "result": "PASS"
+    },
+    "typecheck": {
+      "command": "bun run typecheck",
+      "result": "PASS; next typegen and tsc --noEmit"
+    },
+    "format": {
+      "command": "bun run format:check",
+      "result": "PASS; byte-exact contract schemas excluded from formatting"
+    },
+    "release": {
+      "command": "node --test tests/release/*.test.mjs",
+      "result": "PASS",
+      "tests": 4
+    },
+    "crossRepository": {
+      "task": "INT-01",
+      "cases": 48,
+      "transportRequests": 176,
+      "terminalFailureReplays": 16,
+      "provider": "fixture",
+      "retrieval": "fixture",
+      "database": "in-memory log repository",
+      "realHttp": "Fastify loopback",
+      "paidCalls": 0,
+      "rows": [
+        {
+          "operation": "generate",
+          "mode": "LLM_ONLY",
+          "level": "JLPT_N5",
+          "locale": "en",
+          "path": "LLM_ONLY",
+          "replay": "same-execution-no-new-call",
+          "conflict": "no-new-call"
+        },
+        {
+          "operation": "generate",
+          "mode": "SINGLE_STAGE",
+          "level": "JLPT_N5",
+          "locale": "en",
+          "path": "SINGLE_STAGE",
+          "replay": "same-execution-no-new-call",
+          "conflict": "no-new-call"
+        },
+        {
+          "operation": "generate",
+          "mode": "ADAPTIVE",
+          "level": "JLPT_N5",
+          "locale": "en",
+          "path": "DEEP",
+          "replay": "same-execution-no-new-call",
+          "conflict": "no-new-call"
+        },
+        {
+          "operation": "generate",
+          "mode": "LLM_ONLY",
+          "level": "JLPT_N5",
+          "locale": "id",
+          "path": "LLM_ONLY",
+          "replay": "same-execution-no-new-call",
+          "conflict": "no-new-call"
+        },
+        {
+          "operation": "generate",
+          "mode": "SINGLE_STAGE",
+          "level": "JLPT_N5",
+          "locale": "id",
+          "path": "SINGLE_STAGE",
+          "replay": "same-execution-no-new-call",
+          "conflict": "no-new-call"
+        },
+        {
+          "operation": "generate",
+          "mode": "ADAPTIVE",
+          "level": "JLPT_N5",
+          "locale": "id",
+          "path": "FAST",
+          "replay": "same-execution-no-new-call",
+          "conflict": "no-new-call"
+        },
+        {
+          "operation": "generate",
+          "mode": "LLM_ONLY",
+          "level": "JLPT_N4",
+          "locale": "en",
+          "path": "LLM_ONLY",
+          "replay": "same-execution-no-new-call",
+          "conflict": "no-new-call"
+        },
+        {
+          "operation": "generate",
+          "mode": "SINGLE_STAGE",
+          "level": "JLPT_N4",
+          "locale": "en",
+          "path": "SINGLE_STAGE",
+          "replay": "same-execution-no-new-call",
+          "conflict": "no-new-call"
+        },
+        {
+          "operation": "generate",
+          "mode": "ADAPTIVE",
+          "level": "JLPT_N4",
+          "locale": "en",
+          "path": "DEEP",
+          "replay": "same-execution-no-new-call",
+          "conflict": "no-new-call"
+        },
+        {
+          "operation": "generate",
+          "mode": "LLM_ONLY",
+          "level": "JLPT_N4",
+          "locale": "id",
+          "path": "LLM_ONLY",
+          "replay": "same-execution-no-new-call",
+          "conflict": "no-new-call"
+        },
+        {
+          "operation": "generate",
+          "mode": "SINGLE_STAGE",
+          "level": "JLPT_N4",
+          "locale": "id",
+          "path": "SINGLE_STAGE",
+          "replay": "same-execution-no-new-call",
+          "conflict": "no-new-call"
+        },
+        {
+          "operation": "generate",
+          "mode": "ADAPTIVE",
+          "level": "JLPT_N4",
+          "locale": "id",
+          "path": "FAST",
+          "replay": "same-execution-no-new-call",
+          "conflict": "no-new-call"
+        },
+        {
+          "operation": "evaluate",
+          "mode": "LLM_ONLY",
+          "level": "JLPT_N5",
+          "locale": "en",
+          "path": "LLM_ONLY",
+          "replay": "same-execution-no-new-call",
+          "conflict": "no-new-call"
+        },
+        {
+          "operation": "evaluate",
+          "mode": "SINGLE_STAGE",
+          "level": "JLPT_N5",
+          "locale": "en",
+          "path": "SINGLE_STAGE",
+          "replay": "same-execution-no-new-call",
+          "conflict": "no-new-call"
+        },
+        {
+          "operation": "evaluate",
+          "mode": "ADAPTIVE",
+          "level": "JLPT_N5",
+          "locale": "en",
+          "path": "DEEP",
+          "replay": "same-execution-no-new-call",
+          "conflict": "no-new-call"
+        },
+        {
+          "operation": "evaluate",
+          "mode": "LLM_ONLY",
+          "level": "JLPT_N5",
+          "locale": "id",
+          "path": "LLM_ONLY",
+          "replay": "same-execution-no-new-call",
+          "conflict": "no-new-call"
+        },
+        {
+          "operation": "evaluate",
+          "mode": "SINGLE_STAGE",
+          "level": "JLPT_N5",
+          "locale": "id",
+          "path": "SINGLE_STAGE",
+          "replay": "same-execution-no-new-call",
+          "conflict": "no-new-call"
+        },
+        {
+          "operation": "evaluate",
+          "mode": "ADAPTIVE",
+          "level": "JLPT_N5",
+          "locale": "id",
+          "path": "FAST",
+          "replay": "same-execution-no-new-call",
+          "conflict": "no-new-call"
+        },
+        {
+          "operation": "evaluate",
+          "mode": "LLM_ONLY",
+          "level": "JLPT_N4",
+          "locale": "en",
+          "path": "LLM_ONLY",
+          "replay": "same-execution-no-new-call",
+          "conflict": "no-new-call"
+        },
+        {
+          "operation": "evaluate",
+          "mode": "SINGLE_STAGE",
+          "level": "JLPT_N4",
+          "locale": "en",
+          "path": "SINGLE_STAGE",
+          "replay": "same-execution-no-new-call",
+          "conflict": "no-new-call"
+        },
+        {
+          "operation": "evaluate",
+          "mode": "ADAPTIVE",
+          "level": "JLPT_N4",
+          "locale": "en",
+          "path": "DEEP",
+          "replay": "same-execution-no-new-call",
+          "conflict": "no-new-call"
+        },
+        {
+          "operation": "evaluate",
+          "mode": "LLM_ONLY",
+          "level": "JLPT_N4",
+          "locale": "id",
+          "path": "LLM_ONLY",
+          "replay": "same-execution-no-new-call",
+          "conflict": "no-new-call"
+        },
+        {
+          "operation": "evaluate",
+          "mode": "SINGLE_STAGE",
+          "level": "JLPT_N4",
+          "locale": "id",
+          "path": "SINGLE_STAGE",
+          "replay": "same-execution-no-new-call",
+          "conflict": "no-new-call"
+        },
+        {
+          "operation": "evaluate",
+          "mode": "ADAPTIVE",
+          "level": "JLPT_N4",
+          "locale": "id",
+          "path": "FAST",
+          "replay": "same-execution-no-new-call",
+          "conflict": "no-new-call"
+        },
+        {
+          "operation": "normalize",
+          "mode": "LLM_ONLY",
+          "level": "JLPT_N5",
+          "locale": "en",
+          "path": "LLM_ONLY",
+          "replay": "same-execution-no-new-call",
+          "conflict": "no-new-call"
+        },
+        {
+          "operation": "normalize",
+          "mode": "SINGLE_STAGE",
+          "level": "JLPT_N5",
+          "locale": "en",
+          "path": "SINGLE_STAGE",
+          "replay": "same-execution-no-new-call",
+          "conflict": "no-new-call"
+        },
+        {
+          "operation": "normalize",
+          "mode": "ADAPTIVE",
+          "level": "JLPT_N5",
+          "locale": "en",
+          "path": "DEEP",
+          "replay": "same-execution-no-new-call",
+          "conflict": "no-new-call"
+        },
+        {
+          "operation": "normalize",
+          "mode": "LLM_ONLY",
+          "level": "JLPT_N5",
+          "locale": "id",
+          "path": "LLM_ONLY",
+          "replay": "same-execution-no-new-call",
+          "conflict": "no-new-call"
+        },
+        {
+          "operation": "normalize",
+          "mode": "SINGLE_STAGE",
+          "level": "JLPT_N5",
+          "locale": "id",
+          "path": "SINGLE_STAGE",
+          "replay": "same-execution-no-new-call",
+          "conflict": "no-new-call"
+        },
+        {
+          "operation": "normalize",
+          "mode": "ADAPTIVE",
+          "level": "JLPT_N5",
+          "locale": "id",
+          "path": "FAST",
+          "replay": "same-execution-no-new-call",
+          "conflict": "no-new-call"
+        },
+        {
+          "operation": "normalize",
+          "mode": "LLM_ONLY",
+          "level": "JLPT_N4",
+          "locale": "en",
+          "path": "LLM_ONLY",
+          "replay": "same-execution-no-new-call",
+          "conflict": "no-new-call"
+        },
+        {
+          "operation": "normalize",
+          "mode": "SINGLE_STAGE",
+          "level": "JLPT_N4",
+          "locale": "en",
+          "path": "SINGLE_STAGE",
+          "replay": "same-execution-no-new-call",
+          "conflict": "no-new-call"
+        },
+        {
+          "operation": "normalize",
+          "mode": "ADAPTIVE",
+          "level": "JLPT_N4",
+          "locale": "en",
+          "path": "DEEP",
+          "replay": "same-execution-no-new-call",
+          "conflict": "no-new-call"
+        },
+        {
+          "operation": "normalize",
+          "mode": "LLM_ONLY",
+          "level": "JLPT_N4",
+          "locale": "id",
+          "path": "LLM_ONLY",
+          "replay": "same-execution-no-new-call",
+          "conflict": "no-new-call"
+        },
+        {
+          "operation": "normalize",
+          "mode": "SINGLE_STAGE",
+          "level": "JLPT_N4",
+          "locale": "id",
+          "path": "SINGLE_STAGE",
+          "replay": "same-execution-no-new-call",
+          "conflict": "no-new-call"
+        },
+        {
+          "operation": "normalize",
+          "mode": "ADAPTIVE",
+          "level": "JLPT_N4",
+          "locale": "id",
+          "path": "FAST",
+          "replay": "same-execution-no-new-call",
+          "conflict": "no-new-call"
+        },
+        {
+          "operation": "recommend",
+          "mode": "LLM_ONLY",
+          "level": "JLPT_N5",
+          "locale": "en",
+          "path": "LLM_ONLY",
+          "replay": "same-execution-no-new-call",
+          "conflict": "no-new-call"
+        },
+        {
+          "operation": "recommend",
+          "mode": "SINGLE_STAGE",
+          "level": "JLPT_N5",
+          "locale": "en",
+          "path": "SINGLE_STAGE",
+          "replay": "same-execution-no-new-call",
+          "conflict": "no-new-call"
+        },
+        {
+          "operation": "recommend",
+          "mode": "ADAPTIVE",
+          "level": "JLPT_N5",
+          "locale": "en",
+          "path": "DEEP",
+          "replay": "same-execution-no-new-call",
+          "conflict": "no-new-call"
+        },
+        {
+          "operation": "recommend",
+          "mode": "LLM_ONLY",
+          "level": "JLPT_N5",
+          "locale": "id",
+          "path": "LLM_ONLY",
+          "replay": "same-execution-no-new-call",
+          "conflict": "no-new-call"
+        },
+        {
+          "operation": "recommend",
+          "mode": "SINGLE_STAGE",
+          "level": "JLPT_N5",
+          "locale": "id",
+          "path": "SINGLE_STAGE",
+          "replay": "same-execution-no-new-call",
+          "conflict": "no-new-call"
+        },
+        {
+          "operation": "recommend",
+          "mode": "ADAPTIVE",
+          "level": "JLPT_N5",
+          "locale": "id",
+          "path": "FAST",
+          "replay": "same-execution-no-new-call",
+          "conflict": "no-new-call"
+        },
+        {
+          "operation": "recommend",
+          "mode": "LLM_ONLY",
+          "level": "JLPT_N4",
+          "locale": "en",
+          "path": "LLM_ONLY",
+          "replay": "same-execution-no-new-call",
+          "conflict": "no-new-call"
+        },
+        {
+          "operation": "recommend",
+          "mode": "SINGLE_STAGE",
+          "level": "JLPT_N4",
+          "locale": "en",
+          "path": "SINGLE_STAGE",
+          "replay": "same-execution-no-new-call",
+          "conflict": "no-new-call"
+        },
+        {
+          "operation": "recommend",
+          "mode": "ADAPTIVE",
+          "level": "JLPT_N4",
+          "locale": "en",
+          "path": "DEEP",
+          "replay": "same-execution-no-new-call",
+          "conflict": "no-new-call"
+        },
+        {
+          "operation": "recommend",
+          "mode": "LLM_ONLY",
+          "level": "JLPT_N4",
+          "locale": "id",
+          "path": "LLM_ONLY",
+          "replay": "same-execution-no-new-call",
+          "conflict": "no-new-call"
+        },
+        {
+          "operation": "recommend",
+          "mode": "SINGLE_STAGE",
+          "level": "JLPT_N4",
+          "locale": "id",
+          "path": "SINGLE_STAGE",
+          "replay": "same-execution-no-new-call",
+          "conflict": "no-new-call"
+        },
+        {
+          "operation": "recommend",
+          "mode": "ADAPTIVE",
+          "level": "JLPT_N4",
+          "locale": "id",
+          "path": "FAST",
+          "replay": "same-execution-no-new-call",
+          "conflict": "no-new-call"
+        }
+      ]
+    },
+    "ragChecks": {
+      "contracts:check": "PASS: six OpenAPI paths, 23 schemas, 125 examples; no drift",
+      "architecture:check": "PASS: 153 TypeScript files; no implementation cycles",
+      "typecheck": "PASS",
+      "lint": "PASS",
+      "format:check": "PASS",
+      "git diff --check": "PASS for both checkouts"
+    }
+  },
+  "environment": {
+    "applicationNode": "20.20.0",
+    "bun": "1.3.9",
+    "ragNode": "24.22.1",
+    "ragPinnedNode": "24.22.3",
+    "pinnedNodeRetested": false
+  },
+  "scope": {
+    "paidCalls": 0,
+    "applicationDatabaseWrites": false,
+    "persistentIndexMutation": false,
+    "deploymentChanged": false,
+    "providerOrModelChanged": false,
+    "userUntrackedDocumentsPreserved": true,
+    "runtimeDefaultTransport": "OPENAI"
+  },
+  "review": {
+    "mode": "main agent source/diff review; subagent excerpt-only review",
+    "subagentFilesystemAvailable": false,
+    "independentFullSourceReviewClaimed": false
+  },
+  "limitations": [
+    "Satu failure vocabulary baseline tetap terbuka di luar INT-01.",
+    "Provider/retrieval dan repository log memakai fixture; tidak membuktikan kualitas semantik, billing, TLS deployment atau persistence MySQL jalur baru.",
+    "Pin Node RAG 24.22.3 dan runtime aplikasi Node22/image belum diuji ulang.",
+    "Abort tidak membuktikan inference remote berhenti; write database tidak dapat dibatalkan atomik.",
+    "Pilot, freeze, deployment dan IMP-17 tetap terpisah."
+  ]
+}

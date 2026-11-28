@@ -361,3 +361,13 @@ Checker memeriksa kuota 24/120/5/3, 1.800 parent outcomes, rencana review 360 un
 - [Source KotobaHub](https://github.com/bpkcongli/kotoba-hub), diperiksa dari checkout lokal `/home/user/Testing/kotoba-hub` pada 21 November 2026. Temuan kontrak dicatat di [ARCHITECTURE.md](ARCHITECTURE.md); checkout lokal dapat berbeda dari GitHub.
 
 Status membedakan fondasi runtime yang tersedia dari pipeline, integrasi dan eksperimen yang belum selesai.
+
+## Integrasi aplikasi INT-01
+
+Adapter service-level HTTP tersedia pada checkout `../kotoba-hub`, dengan default transport OpenAI langsung dan aktivasi RAG lewat konfigurasi server-only eksplisit. [Laporan INT-01](docs/integration/INT-01-kotobahub.md) memuat mapping operasi, deadline/replay dan ownership biaya; [bukti verifikasi](docs/integration/INT-01-verification.json) mencatat checks serta satu failure vocabulary baseline aplikasi.
+
+```bash
+npm run test:int01
+```
+
+Runner opt-in memerlukan checkout/dependency aplikasi; `KOTOBA_APP` dapat menunjuk checkout lain. Snapshot kontrak dicek sebelum adapter dibundle ke direktori sementara. Server Fastify loopback dan runner RAG menggunakan provider/retrieval fixture serta log in-memory; tidak ada paid call atau penulisan database/index aplikasi. 48 kombinasi, replay sukses/konflik dan 16 replay failure terminal memakai 176 HTTP request. Aktivasi deployment, pilot/freeze dan E2E produk tetap terpisah.
