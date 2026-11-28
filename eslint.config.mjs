@@ -44,6 +44,7 @@ export default tseslint.config(
       'tools/ref-01/**/*.mjs',
       'tools/uc-01/**/*.mjs',
       'tools/uc-02/**/*.mjs',
+      'tools/uc-03/**/*.mjs',
     ],
     // Plugin 2.32 uses SourceCode APIs removed in ESLint 10.
     plugins: { import: fixupPluginRules(importPlugin) },

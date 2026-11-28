@@ -27,6 +27,13 @@ export {
 export { type TraceSink } from '@/modules/observability/application/ports/trace-sink';
 
 export {
+  projectOnboardingParent,
+  type OnboardingPlan,
+  type OnboardingExecution,
+  type OnboardingParent,
+} from '@/modules/observability/application/onboarding-parent';
+
+export {
   accountCall,
   normalizeResponseUsage,
   priceSnapshotHash,

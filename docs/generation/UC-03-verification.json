@@ -1,0 +1,132 @@
+{
+  "task": "UC-03",
+  "status": "DONE_IMPLEMENTATION_AND_TECHNICAL_VERIFICATION",
+  "completedOn": "2026-11-28",
+  "verifiedAtUtc": "2026-11-28T09:55:58.841361+00:00",
+  "scope": "Verifikasi endpoint/validator onboarding yang tersedia; proyeksi parent observability read-only, test, probe dan dokumentasi.",
+  "environment": {
+    "node": "24.22.1",
+    "npm": "11.19.1",
+    "pinnedNode": "24.22.3",
+    "pinnedNodeRetested": false,
+    "applicationImageRebuilt": false,
+    "sandboxSubprocessRestriction": "Checks/probe dijalankan dengan eskalasi setelah sandbox menolak subprocess Git/test.",
+    "independentAgentReviewCompleted": false,
+    "independentAgentReviewLimitation": "Kedua sesi subagent tidak mendapat tool filesystem/exec; review dilakukan agent utama."
+  },
+  "commands": [
+    {
+      "command": "npm run check",
+      "exitCode": 0,
+      "runtimeTestsPassed": 838,
+      "uc03TestsIncluded": 154,
+      "evidence": "evidence/uc-03-check.log"
+    },
+    {
+      "command": "npm run test:uc03",
+      "exitCode": 0,
+      "scenariosPassed": 112,
+      "accepted": 28,
+      "rejected": 84,
+      "evidence": "evidence/uc-03-compatibility.json"
+    },
+    {
+      "command": "git diff --check",
+      "exitCode": 0
+    }
+  ],
+  "coverage": {
+    "locales": [
+      "en",
+      "id"
+    ],
+    "levels": [
+      "JLPT_N5",
+      "JLPT_N4"
+    ],
+    "modes": [
+      "LLM_ONLY",
+      "SINGLE_STAGE",
+      "ADAPTIVE"
+    ],
+    "structuralScenarios": 112,
+    "validWorkflowParents": 12,
+    "validWorkflowChildren": 24,
+    "invalidHttpChildrenWithReplay": 18,
+    "failedWorkflowParents": 3,
+    "candidateConfirmationFieldsRejected": true,
+    "recommendationCatalogRelationsValidated": true,
+    "contextNotChainedFromCandidateClaims": true,
+    "metadataExcludedFromModelInput": true,
+    "parentProjection": [
+      "same tuple, distinct child IDs",
+      "stable key and replay deduplication",
+      "missing/in-flight/unknown/invalid trace",
+      "UNKNOWN then TIMEOUT then FAILED priority",
+      "failed children retained",
+      "raw-attempt accounting without double-count",
+      "unknown cost remains null",
+      "cross-case/mode/repetition and conflicting executions rejected"
+    ],
+    "parentProjectionIntegration": "Dipanggil pada inspection rows registry nyata dalam HTTP tests; facade tersedia untuk pemanggil. Tidak dipasang sebagai endpoint parent atau scheduler otomatis."
+  },
+  "compatibility": {
+    "auditedSourceCommit": "7cd3869d327fa89a45548c0736d3c42998bc6c03",
+    "currentSourceCommit": "a881b9708676fb12bfa60e0e0e6c4cce0efa3915",
+    "sourceFilesMatched": 24,
+    "appWorkingTreeUnchanged": true,
+    "runtimeArtifactsUnchangedFromHead": [
+      "src/modules/rag/application/generation/schema.ts",
+      "src/modules/rag/application/generation/prompt.ts",
+      "src/modules/rag/application/generation/generator.ts",
+      "contracts/v1/domain.schema.json",
+      "contracts/v1/http.schema.json",
+      "contracts/v1/source-manifest.json",
+      "contracts/v1/fixtures.json"
+    ]
+  },
+  "incidentalChanges": [
+    "Tipe executionId helper fixture accounting dibuat eksplisit string untuk ID hasil proyeksi.",
+    "Dua baris kosong bertanda spasi pada tests/unit/ingestion/rubric.test.ts dirapikan agar format check baseline lulus."
+  ],
+  "externalActions": {
+    "paidCalls": 0,
+    "databaseWrites": 0,
+    "siblingRepositoryWrites": 0,
+    "persistentIndexMutations": 0,
+    "deployments": 0
+  },
+  "limitations": [
+    "Provider dan Qdrant transport dimock; integrasi filter/index nyata tidak diulang karena retrieval tidak berubah.",
+    "Proyeksi memakai admitted executions; schedule/persistensi ekspor/pre-admission reject/no-call evidence/expected rejection dan latency parent tetap EXP-00/EVAL/INT.",
+    "SUCCESS proyeksi adalah status teknis; tidak menggantikan expected outcome atau penilaian semantik penelitian.",
+    "Tidak ada evaluasi provider nyata, validasi manusia independen, perubahan dataset/metric/threshold atau freeze."
+  ],
+  "sha256": {
+    "src/modules/observability/application/onboarding-parent.ts": "bc7e36af98337ae9f0adf4832b02308f477c9e87fad6312ecc167b73bb6ef656",
+    "src/modules/observability/application/public.ts": "f08f8878879a4073f82476ed90076f98b728c16d4fceaadc025c432d9326b4e2",
+    "src/modules/rag/application/generation/schema.ts": "13e5a80275530dfcf9885f56f59144382b8f0fde3fb604b67672bcb6ed9cd59b",
+    "src/modules/rag/application/generation/prompt.ts": "5b6124bd4da35d57183f513c4a85e36f875fb7d699ec309e301399c095c06f16",
+    "src/modules/rag/application/generation/generator.ts": "a11093c54ad64398367b613e4b794bd676df6264ddca3594862e729a4b13c9c2",
+    "contracts/v1/domain.schema.json": "dd30836f920f73d62e65621569ec5162acef00a5d5fc03e5494c43b76dc64e6c",
+    "contracts/v1/http.schema.json": "ded8cb3f4c97b546561eba07497160d40f3f23b44c723674e2c0aecb117f9f86",
+    "contracts/v1/source-manifest.json": "ec5f3f3fd719f4a8ac57f9eee82c12ba12a0459ee5c882cf4fa9065d0816e7a5",
+    "contracts/v1/fixtures.json": "c492946b7b042ea8880b5a14a4b9ccb3f5aac180f18e92fa954d59d921c1e999",
+    "package.json": "8787d91e5845021b17c32057110a9a6a84a4acaad435f4c7fee314bf48bd32e9",
+    "eslint.config.mjs": "1bc30a2a48de9dd1cf5bccf2d61485be33d5de85b915bdff50fe9ec95d2b4ba3",
+    "docs/generation/UC-03-onboarding.md": "d6054f4168971e138205ab164f88ebc40d94cd114377ddf774d6d047b936b281",
+    "docs/generation/evidence/uc-03-check.log": "43ea46fa84b1b12888877e2d3211e03921e67a8151f4b694779887048f891afe",
+    "docs/generation/evidence/uc-03-compatibility.json": "b78aa16e2d8e431dd06ba915f69627ad2350b94db81c8f692bd32b8e5dd8dfef",
+    "PRD.md": "cbdb4d0c2d8def7972ed36a9a5f18b5452d77e8124d5e356b0e98d0ba3eadc01",
+    "ARCHITECTURE.md": "ec7cc95034b721e516bfe063307026a7120110d595464238ce1b58e13fdd2cf1",
+    "TASK_BREAKDOWN.md": "7c2029dd2b640a12351f1f49cda289319386c6b0c42212c767d00e9d2621f733",
+    "README.md": "a987e45404b5f0a7a62b15d70e10c187f902d260d2f3914690d87598ab1aad61",
+    "tests/__fixtures__/onboarding-fixture.ts": "896aacfd6dd7339830af6d14d73c1aeed9ec3e9433d097dd8c025cb2f4f1103b",
+    "tests/__fixtures__/accounting-fixture.ts": "5e29aa97282a78124e9569c49d226b4601f9688b061ba196e658bfae7f402c0d",
+    "tests/unit/generation/onboarding.test.ts": "69bf3710de91c1d2d548170d990f5c499df9a75cc99759194356875b70785d10",
+    "tests/unit/observability/onboarding-parent.test.ts": "60df9180c19aa2754376e56910f826aa6c9169a54f13f73c0faa20b1611ffd9e",
+    "tests/unit/app/onboarding.test.ts": "28926495573e365951f4d2155243921f12a64af4570bf47fcceca2c979a913e6",
+    "tests/unit/ingestion/rubric.test.ts": "a333af627feaefb1d76e6d92633d4eeabf379efb8bb53a5a0c54adecd9e18aea",
+    "tools/uc-03/verify.mjs": "84c7c53ba9e0fd35bc39094b876d126abe91b0447540d4cac4224d92c0d311c4"
+  }
+}

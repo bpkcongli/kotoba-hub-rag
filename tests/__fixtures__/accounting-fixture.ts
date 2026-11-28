@@ -83,7 +83,7 @@ export function callRow(executionId: string, overrides: Partial<CallMeasurement>
 }
 
 export function execution(
-  executionId = randomUUID(),
+  executionId: string = randomUUID(),
   overrides: Partial<ExecutionSpec> = {},
 ): ExecutionSpec {
   return { executionId, mode: 'ADAPTIVE', closed: true, traceComplete: true, ...overrides };

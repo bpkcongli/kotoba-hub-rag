@@ -312,9 +312,9 @@ void test('active bundle rejects missing locale and duplicate locale guidance', 
       ),
     RubricError,
   );
- 
+
   const first = manifest.guidances[0];
- 
+
   assert.ok(first);
   assert.throws(
     () => parseRubricBundle({ ...manifest, guidances: [first, first] }, documents, sourceCorpus),

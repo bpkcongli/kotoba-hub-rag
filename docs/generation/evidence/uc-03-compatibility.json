@@ -1,0 +1,583 @@
+{
+  "task": "UC-03",
+  "verifiedAtUtc": "2026-11-28T09:51:45.492Z",
+  "node": "v24.22.1",
+  "auditedSourceCommit": "7cd3869d327fa89a45548c0736d3c42998bc6c03",
+  "currentSourceCommit": "a881b9708676fb12bfa60e0e0e6c4cce0efa3915",
+  "sourceFilesMatched": 24,
+  "appWorkingTreeUnchanged": true,
+  "passed": 112,
+  "failed": 0,
+  "accepted": 28,
+  "rejected": 84,
+  "networkCalls": 0,
+  "paidCalls": 0,
+  "databaseWrites": 0,
+  "checks": [
+    {
+      "name": "claims/JLPT_N5/en",
+      "accepted": true,
+      "ragFailure": null
+    },
+    {
+      "name": "no-inferred-skills/JLPT_N5/en",
+      "accepted": true,
+      "ragFailure": null
+    },
+    {
+      "name": "confidence-0/JLPT_N5/en",
+      "accepted": true,
+      "ragFailure": null
+    },
+    {
+      "name": "confidence-1/JLPT_N5/en",
+      "accepted": true,
+      "ragFailure": null
+    },
+    {
+      "name": "invalid-confidence--0.01/JLPT_N5/en",
+      "accepted": false,
+      "ragFailure": "SCHEMA_PARSE_FAILED"
+    },
+    {
+      "name": "invalid-confidence-1.01/JLPT_N5/en",
+      "accepted": false,
+      "ragFailure": "SCHEMA_PARSE_FAILED"
+    },
+    {
+      "name": "invalid-confidence-0.9/JLPT_N5/en",
+      "accepted": false,
+      "ragFailure": "SCHEMA_PARSE_FAILED"
+    },
+    {
+      "name": "invalid-confidence-null/JLPT_N5/en",
+      "accepted": false,
+      "ragFailure": "SCHEMA_PARSE_FAILED"
+    },
+    {
+      "name": "foreign-claim/JLPT_N5/en",
+      "accepted": false,
+      "ragFailure": "POST_VALIDATION_FAILED"
+    },
+    {
+      "name": "duplicate-claim/JLPT_N5/en",
+      "accepted": false,
+      "ragFailure": "POST_VALIDATION_FAILED"
+    },
+    {
+      "name": "claims-cannot-confirm-mastery/JLPT_N5/en",
+      "accepted": false,
+      "ragFailure": "SCHEMA_PARSE_FAILED"
+    },
+    {
+      "name": "claims-cannot-write-profile/JLPT_N5/en",
+      "accepted": false,
+      "ragFailure": "SCHEMA_PARSE_FAILED"
+    },
+    {
+      "name": "recommendation/JLPT_N5/en",
+      "accepted": true,
+      "ragFailure": null
+    },
+    {
+      "name": "foreign-recommendedTrackSlug/JLPT_N5/en",
+      "accepted": false,
+      "ragFailure": "POST_VALIDATION_FAILED"
+    },
+    {
+      "name": "foreign-recommendedUnitSlug/JLPT_N5/en",
+      "accepted": false,
+      "ragFailure": "POST_VALIDATION_FAILED"
+    },
+    {
+      "name": "foreign-nextLessonSlug/JLPT_N5/en",
+      "accepted": false,
+      "ragFailure": "POST_VALIDATION_FAILED"
+    },
+    {
+      "name": "foreign-target/JLPT_N5/en",
+      "accepted": false,
+      "ragFailure": "POST_VALIDATION_FAILED"
+    },
+    {
+      "name": "duplicate-target/JLPT_N5/en",
+      "accepted": false,
+      "ragFailure": "POST_VALIDATION_FAILED"
+    },
+    {
+      "name": "empty-target/JLPT_N5/en",
+      "accepted": false,
+      "ragFailure": "SCHEMA_PARSE_FAILED"
+    },
+    {
+      "name": "duplicate-types/JLPT_N5/en",
+      "accepted": false,
+      "ragFailure": "POST_VALIDATION_FAILED"
+    },
+    {
+      "name": "empty-types/JLPT_N5/en",
+      "accepted": false,
+      "ragFailure": "SCHEMA_PARSE_FAILED"
+    },
+    {
+      "name": "invalid-difficulty/JLPT_N5/en",
+      "accepted": false,
+      "ragFailure": "SCHEMA_PARSE_FAILED"
+    },
+    {
+      "name": "recommendation-cannot-write-profile/JLPT_N5/en",
+      "accepted": false,
+      "ragFailure": "SCHEMA_PARSE_FAILED"
+    },
+    {
+      "name": "empty-type-allowlist-default/JLPT_N5/en",
+      "accepted": true,
+      "ragFailure": null
+    },
+    {
+      "name": "empty-type-allowlist-rejects-free/JLPT_N5/en",
+      "accepted": false,
+      "ragFailure": "POST_VALIDATION_FAILED"
+    },
+    {
+      "name": "valid-other-path/JLPT_N5/en",
+      "accepted": true,
+      "ragFailure": null
+    },
+    {
+      "name": "known-but-mixed-path/JLPT_N5/en",
+      "accepted": false,
+      "ragFailure": "POST_VALIDATION_FAILED"
+    },
+    {
+      "name": "known-skill-wrong-lesson/JLPT_N5/en",
+      "accepted": false,
+      "ragFailure": "POST_VALIDATION_FAILED"
+    },
+    {
+      "name": "claims/JLPT_N5/id",
+      "accepted": true,
+      "ragFailure": null
+    },
+    {
+      "name": "no-inferred-skills/JLPT_N5/id",
+      "accepted": true,
+      "ragFailure": null
+    },
+    {
+      "name": "confidence-0/JLPT_N5/id",
+      "accepted": true,
+      "ragFailure": null
+    },
+    {
+      "name": "confidence-1/JLPT_N5/id",
+      "accepted": true,
+      "ragFailure": null
+    },
+    {
+      "name": "invalid-confidence--0.01/JLPT_N5/id",
+      "accepted": false,
+      "ragFailure": "SCHEMA_PARSE_FAILED"
+    },
+    {
+      "name": "invalid-confidence-1.01/JLPT_N5/id",
+      "accepted": false,
+      "ragFailure": "SCHEMA_PARSE_FAILED"
+    },
+    {
+      "name": "invalid-confidence-0.9/JLPT_N5/id",
+      "accepted": false,
+      "ragFailure": "SCHEMA_PARSE_FAILED"
+    },
+    {
+      "name": "invalid-confidence-null/JLPT_N5/id",
+      "accepted": false,
+      "ragFailure": "SCHEMA_PARSE_FAILED"
+    },
+    {
+      "name": "foreign-claim/JLPT_N5/id",
+      "accepted": false,
+      "ragFailure": "POST_VALIDATION_FAILED"
+    },
+    {
+      "name": "duplicate-claim/JLPT_N5/id",
+      "accepted": false,
+      "ragFailure": "POST_VALIDATION_FAILED"
+    },
+    {
+      "name": "claims-cannot-confirm-mastery/JLPT_N5/id",
+      "accepted": false,
+      "ragFailure": "SCHEMA_PARSE_FAILED"
+    },
+    {
+      "name": "claims-cannot-write-profile/JLPT_N5/id",
+      "accepted": false,
+      "ragFailure": "SCHEMA_PARSE_FAILED"
+    },
+    {
+      "name": "recommendation/JLPT_N5/id",
+      "accepted": true,
+      "ragFailure": null
+    },
+    {
+      "name": "foreign-recommendedTrackSlug/JLPT_N5/id",
+      "accepted": false,
+      "ragFailure": "POST_VALIDATION_FAILED"
+    },
+    {
+      "name": "foreign-recommendedUnitSlug/JLPT_N5/id",
+      "accepted": false,
+      "ragFailure": "POST_VALIDATION_FAILED"
+    },
+    {
+      "name": "foreign-nextLessonSlug/JLPT_N5/id",
+      "accepted": false,
+      "ragFailure": "POST_VALIDATION_FAILED"
+    },
+    {
+      "name": "foreign-target/JLPT_N5/id",
+      "accepted": false,
+      "ragFailure": "POST_VALIDATION_FAILED"
+    },
+    {
+      "name": "duplicate-target/JLPT_N5/id",
+      "accepted": false,
+      "ragFailure": "POST_VALIDATION_FAILED"
+    },
+    {
+      "name": "empty-target/JLPT_N5/id",
+      "accepted": false,
+      "ragFailure": "SCHEMA_PARSE_FAILED"
+    },
+    {
+      "name": "duplicate-types/JLPT_N5/id",
+      "accepted": false,
+      "ragFailure": "POST_VALIDATION_FAILED"
+    },
+    {
+      "name": "empty-types/JLPT_N5/id",
+      "accepted": false,
+      "ragFailure": "SCHEMA_PARSE_FAILED"
+    },
+    {
+      "name": "invalid-difficulty/JLPT_N5/id",
+      "accepted": false,
+      "ragFailure": "SCHEMA_PARSE_FAILED"
+    },
+    {
+      "name": "recommendation-cannot-write-profile/JLPT_N5/id",
+      "accepted": false,
+      "ragFailure": "SCHEMA_PARSE_FAILED"
+    },
+    {
+      "name": "empty-type-allowlist-default/JLPT_N5/id",
+      "accepted": true,
+      "ragFailure": null
+    },
+    {
+      "name": "empty-type-allowlist-rejects-free/JLPT_N5/id",
+      "accepted": false,
+      "ragFailure": "POST_VALIDATION_FAILED"
+    },
+    {
+      "name": "valid-other-path/JLPT_N5/id",
+      "accepted": true,
+      "ragFailure": null
+    },
+    {
+      "name": "known-but-mixed-path/JLPT_N5/id",
+      "accepted": false,
+      "ragFailure": "POST_VALIDATION_FAILED"
+    },
+    {
+      "name": "known-skill-wrong-lesson/JLPT_N5/id",
+      "accepted": false,
+      "ragFailure": "POST_VALIDATION_FAILED"
+    },
+    {
+      "name": "claims/JLPT_N4/en",
+      "accepted": true,
+      "ragFailure": null
+    },
+    {
+      "name": "no-inferred-skills/JLPT_N4/en",
+      "accepted": true,
+      "ragFailure": null
+    },
+    {
+      "name": "confidence-0/JLPT_N4/en",
+      "accepted": true,
+      "ragFailure": null
+    },
+    {
+      "name": "confidence-1/JLPT_N4/en",
+      "accepted": true,
+      "ragFailure": null
+    },
+    {
+      "name": "invalid-confidence--0.01/JLPT_N4/en",
+      "accepted": false,
+      "ragFailure": "SCHEMA_PARSE_FAILED"
+    },
+    {
+      "name": "invalid-confidence-1.01/JLPT_N4/en",
+      "accepted": false,
+      "ragFailure": "SCHEMA_PARSE_FAILED"
+    },
+    {
+      "name": "invalid-confidence-0.9/JLPT_N4/en",
+      "accepted": false,
+      "ragFailure": "SCHEMA_PARSE_FAILED"
+    },
+    {
+      "name": "invalid-confidence-null/JLPT_N4/en",
+      "accepted": false,
+      "ragFailure": "SCHEMA_PARSE_FAILED"
+    },
+    {
+      "name": "foreign-claim/JLPT_N4/en",
+      "accepted": false,
+      "ragFailure": "POST_VALIDATION_FAILED"
+    },
+    {
+      "name": "duplicate-claim/JLPT_N4/en",
+      "accepted": false,
+      "ragFailure": "POST_VALIDATION_FAILED"
+    },
+    {
+      "name": "claims-cannot-confirm-mastery/JLPT_N4/en",
+      "accepted": false,
+      "ragFailure": "SCHEMA_PARSE_FAILED"
+    },
+    {
+      "name": "claims-cannot-write-profile/JLPT_N4/en",
+      "accepted": false,
+      "ragFailure": "SCHEMA_PARSE_FAILED"
+    },
+    {
+      "name": "recommendation/JLPT_N4/en",
+      "accepted": true,
+      "ragFailure": null
+    },
+    {
+      "name": "foreign-recommendedTrackSlug/JLPT_N4/en",
+      "accepted": false,
+      "ragFailure": "POST_VALIDATION_FAILED"
+    },
+    {
+      "name": "foreign-recommendedUnitSlug/JLPT_N4/en",
+      "accepted": false,
+      "ragFailure": "POST_VALIDATION_FAILED"
+    },
+    {
+      "name": "foreign-nextLessonSlug/JLPT_N4/en",
+      "accepted": false,
+      "ragFailure": "POST_VALIDATION_FAILED"
+    },
+    {
+      "name": "foreign-target/JLPT_N4/en",
+      "accepted": false,
+      "ragFailure": "POST_VALIDATION_FAILED"
+    },
+    {
+      "name": "duplicate-target/JLPT_N4/en",
+      "accepted": false,
+      "ragFailure": "POST_VALIDATION_FAILED"
+    },
+    {
+      "name": "empty-target/JLPT_N4/en",
+      "accepted": false,
+      "ragFailure": "SCHEMA_PARSE_FAILED"
+    },
+    {
+      "name": "duplicate-types/JLPT_N4/en",
+      "accepted": false,
+      "ragFailure": "POST_VALIDATION_FAILED"
+    },
+    {
+      "name": "empty-types/JLPT_N4/en",
+      "accepted": false,
+      "ragFailure": "SCHEMA_PARSE_FAILED"
+    },
+    {
+      "name": "invalid-difficulty/JLPT_N4/en",
+      "accepted": false,
+      "ragFailure": "SCHEMA_PARSE_FAILED"
+    },
+    {
+      "name": "recommendation-cannot-write-profile/JLPT_N4/en",
+      "accepted": false,
+      "ragFailure": "SCHEMA_PARSE_FAILED"
+    },
+    {
+      "name": "empty-type-allowlist-default/JLPT_N4/en",
+      "accepted": true,
+      "ragFailure": null
+    },
+    {
+      "name": "empty-type-allowlist-rejects-free/JLPT_N4/en",
+      "accepted": false,
+      "ragFailure": "POST_VALIDATION_FAILED"
+    },
+    {
+      "name": "valid-other-path/JLPT_N4/en",
+      "accepted": true,
+      "ragFailure": null
+    },
+    {
+      "name": "known-but-mixed-path/JLPT_N4/en",
+      "accepted": false,
+      "ragFailure": "POST_VALIDATION_FAILED"
+    },
+    {
+      "name": "known-skill-wrong-lesson/JLPT_N4/en",
+      "accepted": false,
+      "ragFailure": "POST_VALIDATION_FAILED"
+    },
+    {
+      "name": "claims/JLPT_N4/id",
+      "accepted": true,
+      "ragFailure": null
+    },
+    {
+      "name": "no-inferred-skills/JLPT_N4/id",
+      "accepted": true,
+      "ragFailure": null
+    },
+    {
+      "name": "confidence-0/JLPT_N4/id",
+      "accepted": true,
+      "ragFailure": null
+    },
+    {
+      "name": "confidence-1/JLPT_N4/id",
+      "accepted": true,
+      "ragFailure": null
+    },
+    {
+      "name": "invalid-confidence--0.01/JLPT_N4/id",
+      "accepted": false,
+      "ragFailure": "SCHEMA_PARSE_FAILED"
+    },
+    {
+      "name": "invalid-confidence-1.01/JLPT_N4/id",
+      "accepted": false,
+      "ragFailure": "SCHEMA_PARSE_FAILED"
+    },
+    {
+      "name": "invalid-confidence-0.9/JLPT_N4/id",
+      "accepted": false,
+      "ragFailure": "SCHEMA_PARSE_FAILED"
+    },
+    {
+      "name": "invalid-confidence-null/JLPT_N4/id",
+      "accepted": false,
+      "ragFailure": "SCHEMA_PARSE_FAILED"
+    },
+    {
+      "name": "foreign-claim/JLPT_N4/id",
+      "accepted": false,
+      "ragFailure": "POST_VALIDATION_FAILED"
+    },
+    {
+      "name": "duplicate-claim/JLPT_N4/id",
+      "accepted": false,
+      "ragFailure": "POST_VALIDATION_FAILED"
+    },
+    {
+      "name": "claims-cannot-confirm-mastery/JLPT_N4/id",
+      "accepted": false,
+      "ragFailure": "SCHEMA_PARSE_FAILED"
+    },
+    {
+      "name": "claims-cannot-write-profile/JLPT_N4/id",
+      "accepted": false,
+      "ragFailure": "SCHEMA_PARSE_FAILED"
+    },
+    {
+      "name": "recommendation/JLPT_N4/id",
+      "accepted": true,
+      "ragFailure": null
+    },
+    {
+      "name": "foreign-recommendedTrackSlug/JLPT_N4/id",
+      "accepted": false,
+      "ragFailure": "POST_VALIDATION_FAILED"
+    },
+    {
+      "name": "foreign-recommendedUnitSlug/JLPT_N4/id",
+      "accepted": false,
+      "ragFailure": "POST_VALIDATION_FAILED"
+    },
+    {
+      "name": "foreign-nextLessonSlug/JLPT_N4/id",
+      "accepted": false,
+      "ragFailure": "POST_VALIDATION_FAILED"
+    },
+    {
+      "name": "foreign-target/JLPT_N4/id",
+      "accepted": false,
+      "ragFailure": "POST_VALIDATION_FAILED"
+    },
+    {
+      "name": "duplicate-target/JLPT_N4/id",
+      "accepted": false,
+      "ragFailure": "POST_VALIDATION_FAILED"
+    },
+    {
+      "name": "empty-target/JLPT_N4/id",
+      "accepted": false,
+      "ragFailure": "SCHEMA_PARSE_FAILED"
+    },
+    {
+      "name": "duplicate-types/JLPT_N4/id",
+      "accepted": false,
+      "ragFailure": "POST_VALIDATION_FAILED"
+    },
+    {
+      "name": "empty-types/JLPT_N4/id",
+      "accepted": false,
+      "ragFailure": "SCHEMA_PARSE_FAILED"
+    },
+    {
+      "name": "invalid-difficulty/JLPT_N4/id",
+      "accepted": false,
+      "ragFailure": "SCHEMA_PARSE_FAILED"
+    },
+    {
+      "name": "recommendation-cannot-write-profile/JLPT_N4/id",
+      "accepted": false,
+      "ragFailure": "SCHEMA_PARSE_FAILED"
+    },
+    {
+      "name": "empty-type-allowlist-default/JLPT_N4/id",
+      "accepted": true,
+      "ragFailure": null
+    },
+    {
+      "name": "empty-type-allowlist-rejects-free/JLPT_N4/id",
+      "accepted": false,
+      "ragFailure": "POST_VALIDATION_FAILED"
+    },
+    {
+      "name": "valid-other-path/JLPT_N4/id",
+      "accepted": true,
+      "ragFailure": null
+    },
+    {
+      "name": "known-but-mixed-path/JLPT_N4/id",
+      "accepted": false,
+      "ragFailure": "POST_VALIDATION_FAILED"
+    },
+    {
+      "name": "known-skill-wrong-lesson/JLPT_N4/id",
+      "accepted": false,
+      "ragFailure": "POST_VALIDATION_FAILED"
+    }
+  ],
+  "limitations": [
+    "AiServiceImpl aktual dipanggil dengan mock provider/log; bukan adapter HTTP KotobaHub INT-01.",
+    "Fixture sintetis membuktikan invariant struktural; kualitas klaim dan rekomendasi belum dinilai manusia.",
+    "Konfirmasi klaim dan policy rekomendasi deterministik tetap milik KotobaHub; probe tidak menulis profil/mastery."
+  ]
+}

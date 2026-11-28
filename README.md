@@ -1,6 +1,6 @@
 # KotobaHub RAG Service
 
-Status 28 November 2026: bootstrap BOOT-01, adapter HTTP HF INF-02, Compose/lifecycle Qdrant STORE-01, tooling, kontrak v1 dan protokol penelitian tersedia. Preparation corpus DATA-02 dan ingestion DATA-03 selesai; index candidate penuh 98 point tersimpan pada Qdrant lokal. BASE-01 menyediakan generator OpenAI dan baseline internal LLM_ONLY opt-in, dengan empat smoke nyata berizin berhasil. RAG-01 menyediakan retrieval internal DENSE terfilter dan trace rank/score. RAG-02 menyediakan context builder bersama dengan dedup, coverage, budget dan selected sources. RAG-03 menyediakan runner SINGLE_STAGE internal untuk empat operasi dengan gate evidence dan terminal trace. ADP-01 menyediakan router deterministik; ADP-02 menyediakan runner ADAPTIVE internal FAST/DEEP dengan rewrite opsional, stage 2, merge/dedup, BGE rerank dan gate/terminal. ADP-03 menyediakan lifecycle/deadline/cancellation dan budget provider/schema retry bersama, default nol retry. REF-01 memisahkan runtime ke modul DDD dengan kontrak aplikasi dan pemeriksaan dependency. API-01 menyediakan empat endpoint operasi terautentikasi dengan body camelCase, batas kapasitas/deadline dan replay durable. UC-01 memverifikasi generator/validator soal bersama dan penolakan hasil invalid melalui HTTP serta validator aplikasi aktual. UC-02 menyediakan grading FREE_RESPONSE dengan rubrik approved, retrieval guidance terikat policy, perhitungan skor oleh server dan error UNGRADABLE; dua guidance locale EN/ID lintas skill N5/N4. Hasil eksperimen belum tersedia. Adapter HF opt-in, protokol belum freeze.
+Status 28 November 2026: bootstrap BOOT-01, adapter HTTP HF INF-02, Compose/lifecycle Qdrant STORE-01, tooling, kontrak v1 dan protokol penelitian tersedia. Preparation corpus DATA-02 dan ingestion DATA-03 selesai; index candidate penuh 98 point tersimpan pada Qdrant lokal. BASE-01 menyediakan generator OpenAI dan baseline internal LLM_ONLY opt-in, dengan empat smoke nyata berizin berhasil. RAG-01 menyediakan retrieval internal DENSE terfilter dan trace rank/score. RAG-02 menyediakan context builder bersama dengan dedup, coverage, budget dan selected sources. RAG-03 menyediakan runner SINGLE_STAGE internal untuk empat operasi dengan gate evidence dan terminal trace. ADP-01 menyediakan router deterministik; ADP-02 menyediakan runner ADAPTIVE internal FAST/DEEP dengan rewrite opsional, stage 2, merge/dedup, BGE rerank dan gate/terminal. ADP-03 menyediakan lifecycle/deadline/cancellation dan budget provider/schema retry bersama, default nol retry. REF-01 memisahkan runtime ke modul DDD dengan kontrak aplikasi dan pemeriksaan dependency. API-01 menyediakan empat endpoint operasi terautentikasi dengan body camelCase, batas kapasitas/deadline dan replay durable. UC-01 memverifikasi generator/validator soal bersama dan penolakan hasil invalid melalui HTTP serta validator aplikasi aktual. UC-02 menyediakan grading FREE_RESPONSE dengan rubrik approved, retrieval guidance terikat policy, perhitungan skor oleh server dan error UNGRADABLE; dua guidance locale EN/ID lintas skill N5/N4. UC-03 memverifikasi kandidat klaim/rekomendasi dan menyediakan proyeksi parent onboarding read-only dengan accounting tanpa penghitungan ganda. Hasil eksperimen belum tersedia. Adapter HF opt-in, protokol belum freeze.
 
 Repository ini membangun layanan AI/RAG bagi KotobaHub dan subjek eksperimen tugas akhir **Penerapan Retrieval-Augmented Generation untuk Adaptive Question Generation dan Answer Evaluation pada Aplikasi Adaptive Learning Bahasa Jepang**. KotobaHub menjadi lingkungan integrasi dan pengujian; penelitian membandingkan pipeline, bukan mengukur hasil belajar pengguna.
 
@@ -28,6 +28,7 @@ Repository ini membangun layanan AI/RAG bagi KotobaHub dan subjek eksperimen tug
 | [API-01](docs/api/API-01-http.md) | Empat endpoint v1 dengan body camelCase, Bearer service auth, batas kapasitas/deadline, replay dan rekonsiliasi envelope; [OpenAPI YAML](docs/api/openapi.yaml) |
 | [UC-01](docs/generation/UC-01-practice-generation.md) | Validator empat tipe soal, arah EN/ID↔JA, failure/replay dan probe kompatibilitas source KotobaHub dengan mock |
 | [UC-02](docs/generation/UC-02-free-response-evaluation.md) | Grading assessment dengan policy/guidance approved, server score/cap/threshold, UNGRADABLE 422 dan retrieval rubric; dua guidance locale EN/ID lintas skill N5/N4, kualitas semantik menunggu pilot |
+| [UC-03](docs/generation/UC-03-onboarding.md) | Kandidat klaim dan relasi katalog rekomendasi, parent/child trace, replay/accounting serta probe kompatibilitas aplikasi aktual |
 | [ADP-03](docs/adaptive/ADP-03-execution-policy.md) | Lifecycle tiga mode, deadline/cancellation, shared retry/call budget, terminal dan accounting seluruh attempts |
 | [REF-01](docs/architecture/REF-01-ddd-refactor.md) | Implementasi boundary DDD, pemetaan source dan bukti regresi; rencana awal tetap tersedia pada laporan |
 | [TASK_BREAKDOWN.md](TASK_BREAKDOWN.md) | Urutan pekerjaan, dependensi, owner, deliverable, dan definition of done |
@@ -143,6 +144,18 @@ node --import tsx --test tests/unit/generation/practice.test.ts
 # Opt-in; memerlukan checkout aplikasi/dependency audit, tanpa provider/database.
 npm run test:uc01
 ```
+
+## Onboarding UC-03
+
+`POST /v1/onboarding/normalize` mengembalikan kandidat skill yang memerlukan konfirmasi; `POST /v1/onboarding/recommend` mengembalikan saran lesson/unit/track dan skill yang sah. Output normalisasi tidak otomatis mengubah mastery atau context rekomendasi. Kedua operasi memakai model/prompt/schema bersama pada tiga mode.
+
+Facade observability menyediakan `projectOnboardingParent` untuk menghubungkan admitted child executions pada experiment/case/mode/repetition sama. Required operations eksplisit, missing/UNKNOWN tetap terlihat, dan ParentSpec memakai accounting raw attempts OBS-02 sekali. Penyimpanan ekspor/schedule penelitian tetap EXP-00 dan HTTP adapter aplikasi tetap INT-01. [Laporan UC-03](docs/generation/UC-03-onboarding.md) memuat cara pakai, outcome teknis dan batas verifikasi.
+
+```bash
+npm run test:uc03
+```
+
+Probe opt-in memerlukan checkout aplikasi dan dependency audit, memakai provider/log mock serta memeriksa checksum dan working tree. Hasilnya 112 skenario kompatibel, tanpa paid call atau penulisan repo/database aplikasi.
 
 ## Evaluasi jawaban UC-02
 
