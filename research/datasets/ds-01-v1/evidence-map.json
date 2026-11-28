@@ -1,0 +1,2993 @@
+{
+  "schema_version": "ds-01-evidence-v1",
+  "evidence_unit": "DATA01_SOURCE_DOCUMENT",
+  "universe_source": "research/corpus/data-01-v2/source-inventory.jsonl",
+  "unlisted_gain": null,
+  "unlisted_status": "UNJUDGED",
+  "gain_definition": {
+    "0": "Tidak relevan dengan skill/locale kasus dalam universe terpin.",
+    "1": "Evidence pendukung lesson/grammar.",
+    "2": "Definisi skill target utama."
+  },
+  "qrels_status": "AI_AUTHORED_PENDING_RESEARCHER_REVIEW",
+  "guidance_role": "RUNTIME_OFFICIAL_GUIDANCE_NOT_DATASET_ANSWER_KEY; terpisah dari denominator retrieval silabus.",
+  "chunks": [
+    {
+      "chunk_id": "chunk_d4887df3354143c4824eff0756a5a2eba96e524c7d050c0329d77add6962d0c3",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:33671d1f-f695-5afd-87bf-ef8df28685c7:en",
+        "kotobahub:lesson_content_blocks:4ecb698d-ab15-5fdf-ae5a-6d30b90d953e:en",
+        "kotobahub:lesson_content_blocks:5e4d488a-776c-5c3e-b825-541834f5e98a:en",
+        "kotobahub:lesson_content_blocks:672030fa-a596-5d30-9bb6-ce04a809b0bc:en",
+        "kotobahub:lesson_content_blocks:6be2cd2a-8305-5c7e-b4e5-d72a2bb81f33:en",
+        "kotobahub:lesson_content_blocks:8c09a6ba-4f5c-5587-ae21-64525cb31699:en",
+        "kotobahub:lesson_content_blocks:a89a3f9e-d52f-53b2-a4b5-4b47284a7d25:en",
+        "kotobahub:lesson_content_blocks:f3d42626-9306-5f54-8067-eec0e57c1a78:en",
+        "kotobahub:skills:1e5d9da3-83f4-5d29-8bcc-025e2ee4c2eb:en",
+        "kotobahub:skills:8464261b-ab0e-5e46-a617-0c05dd46538d:en"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "60e6edced39b004930efa58c66217985c6040b825584e327894825cc6e6c33cf"
+    },
+    {
+      "chunk_id": "chunk_cb164b1359746993cae7a3774376b2f57345d0e8356e0a4cb2c0e513e1fb6e96",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:087c83cd-1edd-5146-a830-20616520e63f:en",
+        "kotobahub:lesson_content_blocks:0ba82002-6deb-5fc4-a31e-4502df9d3345:en",
+        "kotobahub:lesson_content_blocks:15383b4c-d18e-5234-a00a-f1b825120da3:en",
+        "kotobahub:lesson_content_blocks:33671d1f-f695-5afd-87bf-ef8df28685c7:en",
+        "kotobahub:lesson_content_blocks:3d6c0f57-6aac-5a02-8be7-aa217c7e123e:en",
+        "kotobahub:lesson_content_blocks:d9514ace-6468-5ce8-9e02-52e75f834c62:en",
+        "kotobahub:lesson_content_blocks:dc5835f3-7751-5c83-868f-6d5700d3a994:en",
+        "kotobahub:lesson_content_blocks:f694f283-6453-5c0d-9b32-ee819c19a89a:en",
+        "kotobahub:skills:11c4bf7a-5a2e-5679-8974-854f35390ab9:en",
+        "kotobahub:skills:3f0bc2fe-3f26-5734-9555-15eccf11edf2:en"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "901e462d6048f9a5cf19fb00428b136f529a959ba2852395f8d6d4cce1846445"
+    },
+    {
+      "chunk_id": "chunk_d5a527cbe6b5ef5dc2bfe85afce70a7169f529eb807eeb3ccb0dc9d92dd3f128",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:087c83cd-1edd-5146-a830-20616520e63f:id",
+        "kotobahub:lesson_content_blocks:33671d1f-f695-5afd-87bf-ef8df28685c7:id",
+        "kotobahub:lesson_content_blocks:3d6c0f57-6aac-5a02-8be7-aa217c7e123e:id",
+        "kotobahub:lesson_content_blocks:4ecb698d-ab15-5fdf-ae5a-6d30b90d953e:id",
+        "kotobahub:lesson_content_blocks:5e4d488a-776c-5c3e-b825-541834f5e98a:id",
+        "kotobahub:lesson_content_blocks:672030fa-a596-5d30-9bb6-ce04a809b0bc:id",
+        "kotobahub:lesson_content_blocks:6be2cd2a-8305-5c7e-b4e5-d72a2bb81f33:id",
+        "kotobahub:lesson_content_blocks:8c09a6ba-4f5c-5587-ae21-64525cb31699:id",
+        "kotobahub:lesson_content_blocks:a89a3f9e-d52f-53b2-a4b5-4b47284a7d25:id",
+        "kotobahub:lesson_content_blocks:f3d42626-9306-5f54-8067-eec0e57c1a78:id",
+        "kotobahub:skills:1e5d9da3-83f4-5d29-8bcc-025e2ee4c2eb:id",
+        "kotobahub:skills:3f0bc2fe-3f26-5734-9555-15eccf11edf2:id",
+        "kotobahub:skills:8464261b-ab0e-5e46-a617-0c05dd46538d:id"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "f4020cd98e8c235cdb7817c7e9d4b8d20680688899c14d07fa437a06df37b6e4"
+    },
+    {
+      "chunk_id": "chunk_6bf759c02d6e144c68bf4060fd05244a14c1ee1b05cb6d9e9f98eacad4d6f15e",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:087c83cd-1edd-5146-a830-20616520e63f:id",
+        "kotobahub:lesson_content_blocks:0ba82002-6deb-5fc4-a31e-4502df9d3345:id",
+        "kotobahub:lesson_content_blocks:15383b4c-d18e-5234-a00a-f1b825120da3:id",
+        "kotobahub:lesson_content_blocks:3d6c0f57-6aac-5a02-8be7-aa217c7e123e:id",
+        "kotobahub:lesson_content_blocks:d9514ace-6468-5ce8-9e02-52e75f834c62:id",
+        "kotobahub:lesson_content_blocks:dc5835f3-7751-5c83-868f-6d5700d3a994:id",
+        "kotobahub:lesson_content_blocks:f694f283-6453-5c0d-9b32-ee819c19a89a:id",
+        "kotobahub:skills:11c4bf7a-5a2e-5679-8974-854f35390ab9:id",
+        "kotobahub:skills:3f0bc2fe-3f26-5734-9555-15eccf11edf2:id"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "3a7ec2d5ad2a1a74159eea01ba4a571d3c6d0bafc803e5ab28f75ee3356b9976"
+    },
+    {
+      "chunk_id": "chunk_47ab75930e9670fd71e6b17d58819512828c83dccca56cc7f4d517d18b36f574",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:0901d0c5-a286-545a-af2b-7248541b180d:en",
+        "kotobahub:lesson_content_blocks:16d057b5-7561-51e7-877b-2430ef2ecfbc:en",
+        "kotobahub:lesson_content_blocks:1bef38e2-3be1-518d-953c-12cc346144b3:en",
+        "kotobahub:lesson_content_blocks:25fd3921-42bc-5ea8-b676-a4a55c41dfa3:en",
+        "kotobahub:lesson_content_blocks:5138069d-736b-533b-a636-dd3b165d4ae6:en",
+        "kotobahub:lesson_content_blocks:6d32b78e-1b18-5630-a0ca-fbd5c0cd9bc1:en",
+        "kotobahub:lesson_content_blocks:766d066d-49a9-52f5-9455-8869f0e7e052:en",
+        "kotobahub:lesson_content_blocks:9b3e0dba-2ec0-5f58-bd37-e4576938346d:en",
+        "kotobahub:lesson_content_blocks:c00c027a-94d4-5422-9c96-3937de68e8b5:en",
+        "kotobahub:lesson_content_blocks:ca886539-cc24-5ea4-8e6b-6e794f4db360:en"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "9e16ab0572b09ab0ebaa6b649a5753365f06556a611dbdd2f27ff23380a546fc"
+    },
+    {
+      "chunk_id": "chunk_b7a508d89994709a0a593c785173bc82c9f2f619bc3013c73a31c15cf8f289ae",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:766d066d-49a9-52f5-9455-8869f0e7e052:en",
+        "kotobahub:skills:35703e65-7a7c-5f23-9798-8381100fc253:en",
+        "kotobahub:skills:7f48b92c-0bde-59f6-b677-bb0269177a4c:en",
+        "kotobahub:skills:8257f11e-e97f-5c8a-aaa1-8761b38bd992:en",
+        "kotobahub:skills:9631e65b-095e-52ae-ac43-01f03ba2a768:en",
+        "kotobahub:skills:9d33f850-ccf4-537a-be72-1dbe5ab986dc:en",
+        "kotobahub:skills:aac87131-86c0-51aa-bcb7-a2f14c6ae8fb:en",
+        "kotobahub:skills:c3141a4e-ee2d-5a00-807c-c8c331209c6b:en",
+        "kotobahub:skills:e484cd12-332e-55de-a4cd-834137de56f0:en",
+        "kotobahub:skills:e5448b51-2f46-5000-8ff1-8080e2807888:en"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "3f243fd392882fc83b8202d2d91541ced2d420160e636e3fdc4783622270d5a4"
+    },
+    {
+      "chunk_id": "chunk_423a2c6c438291b3f353a627a7ff94eac60e1dcb9f9b4ceccc87899d2b3e7583",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:0901d0c5-a286-545a-af2b-7248541b180d:id",
+        "kotobahub:lesson_content_blocks:16d057b5-7561-51e7-877b-2430ef2ecfbc:id",
+        "kotobahub:lesson_content_blocks:1bef38e2-3be1-518d-953c-12cc346144b3:id",
+        "kotobahub:lesson_content_blocks:25fd3921-42bc-5ea8-b676-a4a55c41dfa3:id",
+        "kotobahub:lesson_content_blocks:5138069d-736b-533b-a636-dd3b165d4ae6:id",
+        "kotobahub:lesson_content_blocks:6d32b78e-1b18-5630-a0ca-fbd5c0cd9bc1:id",
+        "kotobahub:lesson_content_blocks:766d066d-49a9-52f5-9455-8869f0e7e052:id",
+        "kotobahub:lesson_content_blocks:9b3e0dba-2ec0-5f58-bd37-e4576938346d:id",
+        "kotobahub:lesson_content_blocks:c00c027a-94d4-5422-9c96-3937de68e8b5:id",
+        "kotobahub:lesson_content_blocks:ca886539-cc24-5ea4-8e6b-6e794f4db360:id",
+        "kotobahub:skills:35703e65-7a7c-5f23-9798-8381100fc253:id",
+        "kotobahub:skills:7f48b92c-0bde-59f6-b677-bb0269177a4c:id"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "5d5019074735ba43ea54080304294d25064b2db019fabeb9e23a6eadca9f1cb9"
+    },
+    {
+      "chunk_id": "chunk_f983be8933648e36ec073d88238623ff4b8ad4abdd71505a2f0e094743470bff",
+      "source_ids": [
+        "kotobahub:skills:35703e65-7a7c-5f23-9798-8381100fc253:id",
+        "kotobahub:skills:7f48b92c-0bde-59f6-b677-bb0269177a4c:id",
+        "kotobahub:skills:8257f11e-e97f-5c8a-aaa1-8761b38bd992:id",
+        "kotobahub:skills:9631e65b-095e-52ae-ac43-01f03ba2a768:id",
+        "kotobahub:skills:9d33f850-ccf4-537a-be72-1dbe5ab986dc:id",
+        "kotobahub:skills:aac87131-86c0-51aa-bcb7-a2f14c6ae8fb:id",
+        "kotobahub:skills:c3141a4e-ee2d-5a00-807c-c8c331209c6b:id",
+        "kotobahub:skills:e484cd12-332e-55de-a4cd-834137de56f0:id",
+        "kotobahub:skills:e5448b51-2f46-5000-8ff1-8080e2807888:id"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "0e025de2c983374dad5ee0113e50bac6ba772f2f9df065433396cbd7537ad728"
+    },
+    {
+      "chunk_id": "chunk_7c6c427ad0113bbc72f427c7800f181528f31748fa8beacf49d701dc5c577079",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:0b529d0c-2294-5029-b14e-594d66e70007:en",
+        "kotobahub:lesson_content_blocks:529ca944-22c5-50b6-b967-8407dd4be622:en",
+        "kotobahub:lesson_content_blocks:a1835fee-2298-50e3-b26a-301d07797ba8:en",
+        "kotobahub:lesson_content_blocks:bd6ce5f8-dd53-5d9e-baaf-0602a3f4e098:en",
+        "kotobahub:lesson_content_blocks:eae23c79-b86a-54b8-ac7f-da5cc6e9e553:en",
+        "kotobahub:lesson_content_blocks:f3856631-0dcc-529f-b873-9ac3580ad2f2:en",
+        "kotobahub:lesson_content_blocks:f6941c84-fa07-50e7-afd0-fb785247595e:en",
+        "kotobahub:skills:fa5e0d44-c645-5141-949b-3e94e35b0c71:en"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "618d2807da16b6827be814ff08837f561eb1d9275be8747992274eff8dea3403"
+    },
+    {
+      "chunk_id": "chunk_d1ed99542cf286e9b6f64599585eeb3992ca40be9535fcbb15a9935794bbb0e6",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:34d97aba-2d61-5a32-b7af-add240aa713b:en",
+        "kotobahub:lesson_content_blocks:529ca944-22c5-50b6-b967-8407dd4be622:en",
+        "kotobahub:lesson_content_blocks:a68b8ad8-f52f-5eb1-8b3f-ae518965d34c:en",
+        "kotobahub:lesson_content_blocks:b01c8819-d134-5dff-ab27-e202ba35852c:en",
+        "kotobahub:lesson_content_blocks:bb8c29e3-48b9-5a27-b49f-99d1a103e7d7:en",
+        "kotobahub:lesson_content_blocks:d15ddde4-015b-5186-b823-37742b26cd76:en",
+        "kotobahub:skills:2cbb87e4-b7f1-518a-82d3-67b47c145e5f:en",
+        "kotobahub:skills:332acfdd-dd59-5833-aa74-56f5a4da9934:en",
+        "kotobahub:skills:4d80a5c7-176a-52d3-bf1e-24cf21fb298a:en",
+        "kotobahub:skills:c7581009-fcf7-57d4-aced-a463547236b4:en"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "51276402858643101934d5b85776e19feff27720498a60c740f105c286cfb0aa"
+    },
+    {
+      "chunk_id": "chunk_0ad4db5a7195b15143a22de035fdaafe835e0604fc9435e38a845e6f28c6990b",
+      "source_ids": [
+        "kotobahub:skills:332acfdd-dd59-5833-aa74-56f5a4da9934:en",
+        "kotobahub:skills:4d80a5c7-176a-52d3-bf1e-24cf21fb298a:en",
+        "kotobahub:skills:79da3855-4e33-5d55-8425-18d5383c4cc2:en",
+        "kotobahub:skills:80573c5e-31e2-5a19-8533-023706905429:en",
+        "kotobahub:skills:8566cab4-3e07-53ed-ba65-c7768303ed6c:en",
+        "kotobahub:skills:9b959965-80f0-571e-a4e4-c3f34a618d0c:en",
+        "kotobahub:skills:d52e906f-c268-5e84-818d-5909c18c516a:en",
+        "kotobahub:skills:fcf12888-7498-5b27-b068-e2c621ac25df:en"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "8ffa4c62e8100ec95affb8fe20e7f90d8093d9b897217c599f473d08e87826d5"
+    },
+    {
+      "chunk_id": "chunk_7b9e42545b71062b2722b7ade55dde0c7b5c653e832b31bc2b6581849f744b20",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:0b529d0c-2294-5029-b14e-594d66e70007:id",
+        "kotobahub:lesson_content_blocks:34d97aba-2d61-5a32-b7af-add240aa713b:id",
+        "kotobahub:lesson_content_blocks:529ca944-22c5-50b6-b967-8407dd4be622:id",
+        "kotobahub:lesson_content_blocks:a1835fee-2298-50e3-b26a-301d07797ba8:id",
+        "kotobahub:lesson_content_blocks:bd6ce5f8-dd53-5d9e-baaf-0602a3f4e098:id",
+        "kotobahub:lesson_content_blocks:eae23c79-b86a-54b8-ac7f-da5cc6e9e553:id",
+        "kotobahub:lesson_content_blocks:f3856631-0dcc-529f-b873-9ac3580ad2f2:id",
+        "kotobahub:lesson_content_blocks:f6941c84-fa07-50e7-afd0-fb785247595e:id",
+        "kotobahub:skills:c7581009-fcf7-57d4-aced-a463547236b4:id",
+        "kotobahub:skills:fa5e0d44-c645-5141-949b-3e94e35b0c71:id"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "887703beb758a8ebea6f6762ac76254009c74e1f8066fa2574c5869fa14cdd5c"
+    },
+    {
+      "chunk_id": "chunk_fd09146b3f0ef07799473d1ff969a24b5f8f2a49606011c7c3760dd52fa4715b",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:34d97aba-2d61-5a32-b7af-add240aa713b:id",
+        "kotobahub:lesson_content_blocks:a68b8ad8-f52f-5eb1-8b3f-ae518965d34c:id",
+        "kotobahub:lesson_content_blocks:b01c8819-d134-5dff-ab27-e202ba35852c:id",
+        "kotobahub:lesson_content_blocks:bb8c29e3-48b9-5a27-b49f-99d1a103e7d7:id",
+        "kotobahub:lesson_content_blocks:d15ddde4-015b-5186-b823-37742b26cd76:id",
+        "kotobahub:skills:2cbb87e4-b7f1-518a-82d3-67b47c145e5f:id",
+        "kotobahub:skills:332acfdd-dd59-5833-aa74-56f5a4da9934:id",
+        "kotobahub:skills:4d80a5c7-176a-52d3-bf1e-24cf21fb298a:id",
+        "kotobahub:skills:79da3855-4e33-5d55-8425-18d5383c4cc2:id",
+        "kotobahub:skills:80573c5e-31e2-5a19-8533-023706905429:id",
+        "kotobahub:skills:8566cab4-3e07-53ed-ba65-c7768303ed6c:id",
+        "kotobahub:skills:9b959965-80f0-571e-a4e4-c3f34a618d0c:id",
+        "kotobahub:skills:c7581009-fcf7-57d4-aced-a463547236b4:id"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "65177ee3e17fa49fd39e6af634e09d8b9bf26aee81f928ae0408b970b6d3263a"
+    },
+    {
+      "chunk_id": "chunk_da0b362e1fe402193339997b8044d6dd7f9d4b2390ced4ac3fabe3a35834166d",
+      "source_ids": [
+        "kotobahub:skills:8566cab4-3e07-53ed-ba65-c7768303ed6c:id",
+        "kotobahub:skills:9b959965-80f0-571e-a4e4-c3f34a618d0c:id",
+        "kotobahub:skills:d52e906f-c268-5e84-818d-5909c18c516a:id",
+        "kotobahub:skills:fcf12888-7498-5b27-b068-e2c621ac25df:id"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "63bef092d955be32934cd1282d76b5b5bcd66f83a24a538c128438e544babd6d"
+    },
+    {
+      "chunk_id": "chunk_f4a26c2161d84a28362b00440b424d22bd7f5b7edeccd25b664643c9e1c86d45",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:31c79fcc-f22c-5ffc-ac38-71e6ee039f0b:en",
+        "kotobahub:lesson_content_blocks:4fd90279-6789-5ff1-9cd2-d83cc1f5cb6b:en",
+        "kotobahub:lesson_content_blocks:5977e548-d115-5f91-b45d-20e7991fa633:en",
+        "kotobahub:lesson_content_blocks:9102abe7-d2fe-5624-a220-e7be4e41772d:en",
+        "kotobahub:lesson_content_blocks:c1d5a067-1c88-5896-94b3-55fdf0e409bb:en",
+        "kotobahub:lesson_content_blocks:d7d5999b-c9b7-526e-8c3d-e9e26bfde678:en",
+        "kotobahub:skills:0546fd3e-692c-5682-8b57-886546622dcf:en"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "4b531685ab6e6ef3255941944ec479df16ca00e83b0b9048855240f1fe96289e"
+    },
+    {
+      "chunk_id": "chunk_7e4f5908fb81dcf55e19ecc8e62234dea0fab9c77d3b27f88bf8c69595862443",
+      "source_ids": [
+        "kotobahub:skills:0546fd3e-692c-5682-8b57-886546622dcf:en",
+        "kotobahub:skills:2c6fad33-3797-56c8-874f-c422187975a9:en",
+        "kotobahub:skills:374869ae-bdeb-58bb-a282-73e6f13564d0:en",
+        "kotobahub:skills:5d3d7c5b-52e1-54f4-89af-5890c624cc0e:en",
+        "kotobahub:skills:611cbcd9-612c-52ad-95f7-1920874b1ba8:en",
+        "kotobahub:skills:67b53897-c194-5ae2-9296-5d3f7a34d755:en",
+        "kotobahub:skills:88b30324-45f3-58a8-8cbb-f6710a14cdab:en",
+        "kotobahub:skills:926b9ec4-896f-51c0-b6b8-c82966e68963:en",
+        "kotobahub:skills:ceb169b6-e4e4-5f1b-a23c-ec72d2b0ae26:en",
+        "kotobahub:skills:dc0a3126-35d3-5fea-941c-427baafd4b5c:en"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "c3acee77ee6df36c9082a800948414551ce54996aea4cbab86c35de6f5b3f697"
+    },
+    {
+      "chunk_id": "chunk_1d7ff96d41068a67794fbbdcce6746b3bf04c6f71baad1c2b1fab0f483e82e29",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:31c79fcc-f22c-5ffc-ac38-71e6ee039f0b:id",
+        "kotobahub:lesson_content_blocks:4fd90279-6789-5ff1-9cd2-d83cc1f5cb6b:id",
+        "kotobahub:lesson_content_blocks:5977e548-d115-5f91-b45d-20e7991fa633:id",
+        "kotobahub:lesson_content_blocks:9102abe7-d2fe-5624-a220-e7be4e41772d:id",
+        "kotobahub:lesson_content_blocks:c1d5a067-1c88-5896-94b3-55fdf0e409bb:id",
+        "kotobahub:lesson_content_blocks:d7d5999b-c9b7-526e-8c3d-e9e26bfde678:id",
+        "kotobahub:skills:0546fd3e-692c-5682-8b57-886546622dcf:id",
+        "kotobahub:skills:2c6fad33-3797-56c8-874f-c422187975a9:id",
+        "kotobahub:skills:374869ae-bdeb-58bb-a282-73e6f13564d0:id"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "86e141e2eec43db432626f823bebfe4d26ba75fb42ee82becd51ebdaafcde154"
+    },
+    {
+      "chunk_id": "chunk_2256def3d961628581b56398f1483fce59c80c804be7c8fa3d02a261d32786f6",
+      "source_ids": [
+        "kotobahub:skills:2c6fad33-3797-56c8-874f-c422187975a9:id",
+        "kotobahub:skills:374869ae-bdeb-58bb-a282-73e6f13564d0:id",
+        "kotobahub:skills:5d3d7c5b-52e1-54f4-89af-5890c624cc0e:id",
+        "kotobahub:skills:611cbcd9-612c-52ad-95f7-1920874b1ba8:id",
+        "kotobahub:skills:67b53897-c194-5ae2-9296-5d3f7a34d755:id",
+        "kotobahub:skills:88b30324-45f3-58a8-8cbb-f6710a14cdab:id",
+        "kotobahub:skills:926b9ec4-896f-51c0-b6b8-c82966e68963:id",
+        "kotobahub:skills:ceb169b6-e4e4-5f1b-a23c-ec72d2b0ae26:id",
+        "kotobahub:skills:dc0a3126-35d3-5fea-941c-427baafd4b5c:id"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "6ad3e2e808da665842638beac12ee54ff8c9b01ee8f4640fa7263109ebd30a76"
+    },
+    {
+      "chunk_id": "chunk_2db93e385df0fe2c4e1c9115a35a85420fe674434b7d2dcbe1352dbc24e397a6",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:6cbf19ad-a664-5bbd-831b-5996c159f022:en",
+        "kotobahub:lesson_content_blocks:a7786f1f-5af4-5c93-886e-f1d21322e53d:en",
+        "kotobahub:lesson_content_blocks:dff03454-8493-5d04-aa67-b6e8efbcfbb7:en",
+        "kotobahub:lesson_content_blocks:e0d34f5e-4c93-56fb-aac8-839a10a4fece:en",
+        "kotobahub:skills:44adac5b-a95a-5881-a11b-b2667fd03de4:en"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "6c53527ddc917db520222f3e7ed05cf369d28a88f36219aefeaf50ab9b82c444"
+    },
+    {
+      "chunk_id": "chunk_8b8dc912553cd8faa4b3480913e67dc5f46a033278e672e3279abb66cfa727fc",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:86578aad-d2e2-59eb-851b-e6f882113107:en",
+        "kotobahub:lesson_content_blocks:98492db0-0e94-5a6f-a640-98a461be1572:en",
+        "kotobahub:lesson_content_blocks:d65fcbfe-f544-5f48-92fd-25db06339f8e:en",
+        "kotobahub:lesson_content_blocks:dff03454-8493-5d04-aa67-b6e8efbcfbb7:en",
+        "kotobahub:skills:dbeaf1a0-34f6-53ca-92a4-674a9c1fa28c:en"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "68ddbc33bee9261b556b032751ab3d2f35e07c5afccb96d4725aa96568cfcc5b"
+    },
+    {
+      "chunk_id": "chunk_5a370a5aab84550c3f0fca270d520a42d5ea615b2b6c95f1affb2b567334f773",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:01b1bc7b-569c-5ecf-827b-92eead5535d7:en",
+        "kotobahub:lesson_content_blocks:d7f4d309-82f5-5f1d-aa6e-456bca395351:en",
+        "kotobahub:lesson_content_blocks:d90f68ef-e4b3-54f6-81ba-6299c9bf1432:en",
+        "kotobahub:lesson_content_blocks:ecbdbda9-a029-5a60-8cbf-c09d8232a001:en",
+        "kotobahub:skills:8d5aee12-f033-5e94-a8d5-3905f5b1b4e2:en"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "f1d4e56eefa2ecb2da8c100b160b9f748f338b7342d9152ef41ef248b98e7f8c"
+    },
+    {
+      "chunk_id": "chunk_1ce32720e9f47ef9d7388a26dfc2c9bf33a037c6667fb7e3d64b0deefaeddafa",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:6cbf19ad-a664-5bbd-831b-5996c159f022:id",
+        "kotobahub:lesson_content_blocks:a7786f1f-5af4-5c93-886e-f1d21322e53d:id",
+        "kotobahub:lesson_content_blocks:dff03454-8493-5d04-aa67-b6e8efbcfbb7:id",
+        "kotobahub:lesson_content_blocks:e0d34f5e-4c93-56fb-aac8-839a10a4fece:id",
+        "kotobahub:skills:44adac5b-a95a-5881-a11b-b2667fd03de4:id"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "db40c9b12b4d42b283a65fe025bd9768dff62397034949ac93582f78f35bd1af"
+    },
+    {
+      "chunk_id": "chunk_31a809b8c3108164f0c9e1d99ef8526b295d06a1642887243392f5421b5f7c57",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:86578aad-d2e2-59eb-851b-e6f882113107:id",
+        "kotobahub:lesson_content_blocks:98492db0-0e94-5a6f-a640-98a461be1572:id",
+        "kotobahub:lesson_content_blocks:d65fcbfe-f544-5f48-92fd-25db06339f8e:id",
+        "kotobahub:lesson_content_blocks:dff03454-8493-5d04-aa67-b6e8efbcfbb7:id",
+        "kotobahub:skills:dbeaf1a0-34f6-53ca-92a4-674a9c1fa28c:id"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "3e0f3d192eb82db2ea172e301a5adb4ba96eca51fbbbfdbb36e244ed459f7330"
+    },
+    {
+      "chunk_id": "chunk_b188b870faf49849b31df95b3d91908ea6da8fa01663c08d6c18a46f359d05b6",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:01b1bc7b-569c-5ecf-827b-92eead5535d7:id",
+        "kotobahub:lesson_content_blocks:d7f4d309-82f5-5f1d-aa6e-456bca395351:id",
+        "kotobahub:lesson_content_blocks:d90f68ef-e4b3-54f6-81ba-6299c9bf1432:id",
+        "kotobahub:lesson_content_blocks:ecbdbda9-a029-5a60-8cbf-c09d8232a001:id",
+        "kotobahub:skills:8d5aee12-f033-5e94-a8d5-3905f5b1b4e2:id"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "3fd35ad25d675da82d576a1d17ae0db1effc3e7e367a97b141c0167639625b08"
+    },
+    {
+      "chunk_id": "chunk_20cd042dcc92b17567a86042383ac310651d608cf4ac94272cfdf37aad78bbce",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:23c17763-779c-5daf-8ee8-ea31d983f0e9:en",
+        "kotobahub:lesson_content_blocks:40ac51d2-a20e-5d94-a911-1f7267f209ec:en",
+        "kotobahub:lesson_content_blocks:4fc6c322-211a-5c82-af98-c7fbb62a10ee:en",
+        "kotobahub:lesson_content_blocks:54ab769d-3d99-5dc0-a8be-d0823c224401:en",
+        "kotobahub:lesson_content_blocks:559ac299-5712-543a-9b10-1d04dcf3c7dc:en",
+        "kotobahub:lesson_content_blocks:b26a24fa-32f3-5393-bb5b-421c00f61128:en",
+        "kotobahub:lesson_content_blocks:b5776d1c-dc96-568d-8d39-900958497441:en",
+        "kotobahub:skills:295bdcf2-cd69-59e3-bf2e-1c8b88825568:en"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "b2fbcf0b9036ca7bcdb0944149dadf59c8986ecb9394f5fd1bc11fd32f47cf89"
+    },
+    {
+      "chunk_id": "chunk_12b07bf516a484a46a9b3cb7e20e69f1f4ac64940d252637d0b727ebc0071b52",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:33f03f1f-9885-520c-9529-d308b0bb3db2:en",
+        "kotobahub:lesson_content_blocks:367436a7-256a-5f53-9fa0-189d8664ca33:en",
+        "kotobahub:lesson_content_blocks:4c4263d2-1cc0-54a8-8409-a139e9aa146c:en",
+        "kotobahub:lesson_content_blocks:709ef8d2-5ca4-5d79-88f4-58cc9a45e505:en",
+        "kotobahub:lesson_content_blocks:8672e20a-1240-5500-a79c-c98c2f5d05c2:en",
+        "kotobahub:lesson_content_blocks:b26a24fa-32f3-5393-bb5b-421c00f61128:en",
+        "kotobahub:lesson_content_blocks:c31a10be-72b7-5a64-951f-10846928da4a:en",
+        "kotobahub:lesson_content_blocks:ea8791fc-bca0-57a0-852b-ea1e3ad82a01:en",
+        "kotobahub:lesson_content_blocks:f58477cc-2ce6-55d8-9071-0187b9601415:en",
+        "kotobahub:skills:1e2667d2-a774-5f97-8ef1-ee03540b2f17:en",
+        "kotobahub:skills:388beda6-7be4-5591-b1b8-609722df4929:en",
+        "kotobahub:skills:874a4671-2dce-5657-b1e2-ca283a621458:en"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "563ff9aa98ad7d8e4a9f997fa22c61b69de72fed46ffac61a1c0f07bbc6437be"
+    },
+    {
+      "chunk_id": "chunk_85b2111c87daf685c747b664b62684870ce3e7b4df29d3aefefd8e9225d33b97",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:10db246b-9a13-54a1-b63d-63c744e36993:en",
+        "kotobahub:lesson_content_blocks:17006910-0371-5d5e-bb45-1ac5645fd707:en",
+        "kotobahub:lesson_content_blocks:20b75852-f58a-5028-8eae-bfae23bef8d6:en",
+        "kotobahub:lesson_content_blocks:bf6183af-4883-556f-acb9-d886d45d2e65:en",
+        "kotobahub:lesson_content_blocks:e3e0a700-ee36-5c79-992e-347788e0c491:en",
+        "kotobahub:skills:6e7ec03f-206e-5f13-a9e2-2db71a4a29ee:en"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "3ba429da5eceda77442808366589f520354e8abb2eda9c379c7422602c649447"
+    },
+    {
+      "chunk_id": "chunk_3f35bfefa0e5617a1ee1eede27dfe5bb1f6a864352b1c5a14149251967fd376f",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:23c17763-779c-5daf-8ee8-ea31d983f0e9:id",
+        "kotobahub:lesson_content_blocks:367436a7-256a-5f53-9fa0-189d8664ca33:id",
+        "kotobahub:lesson_content_blocks:40ac51d2-a20e-5d94-a911-1f7267f209ec:id",
+        "kotobahub:lesson_content_blocks:4fc6c322-211a-5c82-af98-c7fbb62a10ee:id",
+        "kotobahub:lesson_content_blocks:54ab769d-3d99-5dc0-a8be-d0823c224401:id",
+        "kotobahub:lesson_content_blocks:559ac299-5712-543a-9b10-1d04dcf3c7dc:id",
+        "kotobahub:lesson_content_blocks:8672e20a-1240-5500-a79c-c98c2f5d05c2:id",
+        "kotobahub:lesson_content_blocks:b26a24fa-32f3-5393-bb5b-421c00f61128:id",
+        "kotobahub:lesson_content_blocks:b5776d1c-dc96-568d-8d39-900958497441:id",
+        "kotobahub:skills:295bdcf2-cd69-59e3-bf2e-1c8b88825568:id",
+        "kotobahub:skills:874a4671-2dce-5657-b1e2-ca283a621458:id"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "20304437e80eb1f11a4666f8fdcae031f97cdc99eef37fb2d6c4564fb3b6dd7a"
+    },
+    {
+      "chunk_id": "chunk_33cd33b9bd50cd025786e038ad4118759315ae7c18aa3d3b85a6473eb79df725",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:10db246b-9a13-54a1-b63d-63c744e36993:id",
+        "kotobahub:lesson_content_blocks:20b75852-f58a-5028-8eae-bfae23bef8d6:id",
+        "kotobahub:lesson_content_blocks:33f03f1f-9885-520c-9529-d308b0bb3db2:id",
+        "kotobahub:lesson_content_blocks:4c4263d2-1cc0-54a8-8409-a139e9aa146c:id",
+        "kotobahub:lesson_content_blocks:709ef8d2-5ca4-5d79-88f4-58cc9a45e505:id",
+        "kotobahub:lesson_content_blocks:c31a10be-72b7-5a64-951f-10846928da4a:id",
+        "kotobahub:lesson_content_blocks:ea8791fc-bca0-57a0-852b-ea1e3ad82a01:id",
+        "kotobahub:lesson_content_blocks:f58477cc-2ce6-55d8-9071-0187b9601415:id",
+        "kotobahub:skills:1e2667d2-a774-5f97-8ef1-ee03540b2f17:id",
+        "kotobahub:skills:388beda6-7be4-5591-b1b8-609722df4929:id"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "faeef0540916233069ca463eed78d1e7688973a48ebc3dfc4471726bd67584ad"
+    },
+    {
+      "chunk_id": "chunk_0122043eb4eddc6afaebd5b11b5a2ed9b320b1fba5f168c0cec4ef5bc0643d8b",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:17006910-0371-5d5e-bb45-1ac5645fd707:id",
+        "kotobahub:lesson_content_blocks:20b75852-f58a-5028-8eae-bfae23bef8d6:id",
+        "kotobahub:lesson_content_blocks:bf6183af-4883-556f-acb9-d886d45d2e65:id",
+        "kotobahub:lesson_content_blocks:e3e0a700-ee36-5c79-992e-347788e0c491:id",
+        "kotobahub:skills:6e7ec03f-206e-5f13-a9e2-2db71a4a29ee:id"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "0695c6032d04947dcdd0f23f0a619a65774e656af1cac82c5859429282068b03"
+    },
+    {
+      "chunk_id": "chunk_8eeb7c4d69897030e875f88f62ed8610121b80a5bebcc4d658a5db6628887dc5",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:29982598-ccd5-5d15-a5b6-62c35fb9b82a:en",
+        "kotobahub:lesson_content_blocks:4035c45f-bd20-5029-800a-f79c8783f7c9:en",
+        "kotobahub:lesson_content_blocks:63952e04-0b5e-5dc9-8927-1af9ac0f1c66:en",
+        "kotobahub:lesson_content_blocks:84bfa89c-142f-5463-a2fc-41631ab44dae:en",
+        "kotobahub:lesson_content_blocks:b162511d-d609-595b-ab50-b78c5e6958bc:en",
+        "kotobahub:lesson_content_blocks:f0e42685-c089-5a9e-b587-3af8f36d5c33:en",
+        "kotobahub:skills:fa218f16-24de-5ef8-8de9-b37e0ed4f436:en"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "8ebf1af4bbbae219b2ec45aa10cffaeb42fcd9fb439da5584446a361d0fe53c5"
+    },
+    {
+      "chunk_id": "chunk_2d8ca300e8e0c2ca692c3e0da7e644858d7a057f5dc8d97bacfb76c9a08c0e53",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:0de8d48d-ace9-52cc-915e-075a62af308a:en",
+        "kotobahub:lesson_content_blocks:1bbc246b-bac6-536d-ba33-b9968688fc77:en",
+        "kotobahub:lesson_content_blocks:50d64363-ac88-58ed-a2ff-c5379b63e140:en",
+        "kotobahub:lesson_content_blocks:5535b98c-839f-505f-ad56-e8e241624405:en",
+        "kotobahub:lesson_content_blocks:7868b173-af10-54af-9761-35c9fe048e94:en",
+        "kotobahub:lesson_content_blocks:b162511d-d609-595b-ab50-b78c5e6958bc:en",
+        "kotobahub:lesson_content_blocks:c1df85cc-a298-5149-b03e-a1439f33bd97:en",
+        "kotobahub:skills:64444ab2-e5a1-53a5-9fe5-814d72ccdd27:en",
+        "kotobahub:skills:7a4429db-c5f2-50a1-a54d-a0db30993a21:en",
+        "kotobahub:skills:d86c252d-b71c-581c-ac32-f661a34c4a3e:en"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "0ac32dd28b3e334d0a7d7b2f66ac70e93ff8efdee8b195b29298863328ba1d37"
+    },
+    {
+      "chunk_id": "chunk_9fdd360e764fe947716cadfd3f94b19ff7f08516554c951a0ac1182d15e0b3a6",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:5e8251e5-cc69-50a3-88de-4877451e7e05:en",
+        "kotobahub:lesson_content_blocks:7359c406-ddf0-530f-b980-1baec6792495:en",
+        "kotobahub:lesson_content_blocks:9e9441e5-8ff1-5df1-b530-ec233fb1981c:en",
+        "kotobahub:lesson_content_blocks:de547e1a-d31b-5186-9123-59cadffd2b0f:en",
+        "kotobahub:lesson_content_blocks:f1927fba-60bd-543d-ab3e-4d49f5c5ceb0:en",
+        "kotobahub:skills:00717101-aff1-5baa-b271-257f8920a136:en",
+        "kotobahub:skills:dfa8d540-1fd9-57bb-9702-a7894c9205f4:en"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "c8e61f30de05ce63af4c386f3811081f80dbd639a51db2e03b6683c9fb77f915"
+    },
+    {
+      "chunk_id": "chunk_8889e4d4b12ea048264d60b8cbdaf3bc6b4e818b5fbe5d4d052bc8791cf5c096",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:7d352b3b-9f48-53ce-a6a8-c042119625e4:en",
+        "kotobahub:lesson_content_blocks:eacf2108-8aab-5c6b-a161-43fc4887013c:en",
+        "kotobahub:lesson_content_blocks:f1927fba-60bd-543d-ab3e-4d49f5c5ceb0:en"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "e93ac71a3c56d6b55f68e620af461e16480587d3c18c7901a299f0cc6344884b"
+    },
+    {
+      "chunk_id": "chunk_546310fa92594aac90051578c46e80f7d5f528dbd1db043f26bbcfa89dadabd5",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:29982598-ccd5-5d15-a5b6-62c35fb9b82a:id",
+        "kotobahub:lesson_content_blocks:4035c45f-bd20-5029-800a-f79c8783f7c9:id",
+        "kotobahub:lesson_content_blocks:50d64363-ac88-58ed-a2ff-c5379b63e140:id",
+        "kotobahub:lesson_content_blocks:63952e04-0b5e-5dc9-8927-1af9ac0f1c66:id",
+        "kotobahub:lesson_content_blocks:84bfa89c-142f-5463-a2fc-41631ab44dae:id",
+        "kotobahub:lesson_content_blocks:b162511d-d609-595b-ab50-b78c5e6958bc:id",
+        "kotobahub:lesson_content_blocks:c1df85cc-a298-5149-b03e-a1439f33bd97:id",
+        "kotobahub:lesson_content_blocks:f0e42685-c089-5a9e-b587-3af8f36d5c33:id",
+        "kotobahub:skills:64444ab2-e5a1-53a5-9fe5-814d72ccdd27:id",
+        "kotobahub:skills:fa218f16-24de-5ef8-8de9-b37e0ed4f436:id"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "3e828d31db166f78181798754f762e3c415e1d12ca7d49edb9e6476fc6d26716"
+    },
+    {
+      "chunk_id": "chunk_db43903ae3288b29193904137dc2eea04749111fd1f6a1adca3adac8d8ad61a2",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:0de8d48d-ace9-52cc-915e-075a62af308a:id",
+        "kotobahub:lesson_content_blocks:1bbc246b-bac6-536d-ba33-b9968688fc77:id",
+        "kotobahub:lesson_content_blocks:5535b98c-839f-505f-ad56-e8e241624405:id",
+        "kotobahub:lesson_content_blocks:7868b173-af10-54af-9761-35c9fe048e94:id",
+        "kotobahub:lesson_content_blocks:9e9441e5-8ff1-5df1-b530-ec233fb1981c:id",
+        "kotobahub:lesson_content_blocks:de547e1a-d31b-5186-9123-59cadffd2b0f:id",
+        "kotobahub:skills:7a4429db-c5f2-50a1-a54d-a0db30993a21:id",
+        "kotobahub:skills:d86c252d-b71c-581c-ac32-f661a34c4a3e:id",
+        "kotobahub:skills:dfa8d540-1fd9-57bb-9702-a7894c9205f4:id"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "ed0fdf0100aacb597059027feca2b2befe6c0815b7a39274da5b37b8da86c067"
+    },
+    {
+      "chunk_id": "chunk_d466d585ba88b84619d54f809001a4b3631258b923698bebd5c2edc59cf81048",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:5e8251e5-cc69-50a3-88de-4877451e7e05:id",
+        "kotobahub:lesson_content_blocks:7359c406-ddf0-530f-b980-1baec6792495:id",
+        "kotobahub:lesson_content_blocks:7d352b3b-9f48-53ce-a6a8-c042119625e4:id",
+        "kotobahub:lesson_content_blocks:eacf2108-8aab-5c6b-a161-43fc4887013c:id",
+        "kotobahub:lesson_content_blocks:f1927fba-60bd-543d-ab3e-4d49f5c5ceb0:id",
+        "kotobahub:skills:00717101-aff1-5baa-b271-257f8920a136:id"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "63e4aa5ffb5f000182c263f1a85cb4415ac0fe62c9b9414f751be0d1e79fbf7e"
+    },
+    {
+      "chunk_id": "chunk_cd99a9415a3b6a10fc462636550bc61ff2468fd0a2f265ef976972d71a83901c",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:4133f29f-c96b-510c-a9c5-84b777868460:en",
+        "kotobahub:lesson_content_blocks:42f68dfa-d99f-5bc5-8d3c-cc84113485d0:en",
+        "kotobahub:lesson_content_blocks:6a661297-679e-5d65-a9f9-8d2f32f29edf:en",
+        "kotobahub:lesson_content_blocks:8090e234-f316-575e-ba39-57a59cccdddc:en",
+        "kotobahub:lesson_content_blocks:8297b567-49b5-5505-a168-18d41d3ffd75:en",
+        "kotobahub:lesson_content_blocks:87eba7a4-20a5-5b86-88bb-73801a250b09:en",
+        "kotobahub:lesson_content_blocks:973640e6-0a51-54e9-8181-471aa4b1e73c:en",
+        "kotobahub:lesson_content_blocks:c341e4de-3c54-5ab6-8e4b-8987bdb67c0e:en",
+        "kotobahub:lesson_content_blocks:eb25e125-685b-5e97-981a-09f701dae782:en"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "f5acaea56521ec3a9f4e0ed17ee959a45e7318261fdefb64d1abbc6e81384e61"
+    },
+    {
+      "chunk_id": "chunk_e27b7fc47bcefd76e2013bc38ee67f550f753d9c35aa28773e011458cace6c25",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:48049fcd-18eb-5408-96b4-3fe0d7c5b157:en",
+        "kotobahub:lesson_content_blocks:4f8f86d5-96d7-58ba-a703-1f873c28bffb:en",
+        "kotobahub:lesson_content_blocks:56d57584-eef5-5ced-adfe-28b363091915:en",
+        "kotobahub:lesson_content_blocks:8297b567-49b5-5505-a168-18d41d3ffd75:en",
+        "kotobahub:lesson_content_blocks:87eba7a4-20a5-5b86-88bb-73801a250b09:en",
+        "kotobahub:lesson_content_blocks:dfa29085-7639-5aca-8a6f-b297b16ff7b2:en",
+        "kotobahub:skills:03858242-993f-57cf-b6db-5b08826aeeff:en",
+        "kotobahub:skills:058b3044-83d7-5fe5-bcd3-3b648b2b9a34:en",
+        "kotobahub:skills:566f065e-b13d-522e-8109-f8a0f1f863ff:en",
+        "kotobahub:skills:c78756f2-6935-57a1-81c1-0061ca5aa199:en"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "6f668bdfbccd8290dffde499f080c9d51dec621258fa294f8ef87dcab3f16c81"
+    },
+    {
+      "chunk_id": "chunk_453cc85d28d9473516d5e3cf22829546813ea2c7861d84e7991af1df70976f75",
+      "source_ids": [
+        "kotobahub:skills:566f065e-b13d-522e-8109-f8a0f1f863ff:en",
+        "kotobahub:skills:c78756f2-6935-57a1-81c1-0061ca5aa199:en",
+        "kotobahub:skills:ce806477-8abe-56fe-9a6e-a1f11abfc8e1:en",
+        "kotobahub:skills:e4256c2b-c985-5367-b8f3-4ff25bee3365:en",
+        "kotobahub:skills:ff6cbeaa-0691-5b81-b0b8-294042eb24f5:en"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "50baaa7d8bd00a438cca060616a9248f71be4cb87a20581c5e653485b578fc69"
+    },
+    {
+      "chunk_id": "chunk_86fb0714602442a136eaf0b3fd02b8bad24988e232b3868ed15a60ae780b74a5",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:4133f29f-c96b-510c-a9c5-84b777868460:id",
+        "kotobahub:lesson_content_blocks:42f68dfa-d99f-5bc5-8d3c-cc84113485d0:id",
+        "kotobahub:lesson_content_blocks:56d57584-eef5-5ced-adfe-28b363091915:id",
+        "kotobahub:lesson_content_blocks:6a661297-679e-5d65-a9f9-8d2f32f29edf:id",
+        "kotobahub:lesson_content_blocks:8090e234-f316-575e-ba39-57a59cccdddc:id",
+        "kotobahub:lesson_content_blocks:8297b567-49b5-5505-a168-18d41d3ffd75:id",
+        "kotobahub:lesson_content_blocks:87eba7a4-20a5-5b86-88bb-73801a250b09:id",
+        "kotobahub:lesson_content_blocks:973640e6-0a51-54e9-8181-471aa4b1e73c:id",
+        "kotobahub:lesson_content_blocks:c341e4de-3c54-5ab6-8e4b-8987bdb67c0e:id",
+        "kotobahub:lesson_content_blocks:eb25e125-685b-5e97-981a-09f701dae782:id"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "2a3247dba7157b01c7cb8390b6fae77d31a637eae0325d0a8f2f45f17d7a6af8"
+    },
+    {
+      "chunk_id": "chunk_2fb45f1121809df524e36f173029bc6b3af3c5e3c4b9e9189e19ac6f2664db09",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:48049fcd-18eb-5408-96b4-3fe0d7c5b157:id",
+        "kotobahub:lesson_content_blocks:4f8f86d5-96d7-58ba-a703-1f873c28bffb:id",
+        "kotobahub:lesson_content_blocks:56d57584-eef5-5ced-adfe-28b363091915:id",
+        "kotobahub:lesson_content_blocks:dfa29085-7639-5aca-8a6f-b297b16ff7b2:id",
+        "kotobahub:skills:03858242-993f-57cf-b6db-5b08826aeeff:id",
+        "kotobahub:skills:058b3044-83d7-5fe5-bcd3-3b648b2b9a34:id",
+        "kotobahub:skills:566f065e-b13d-522e-8109-f8a0f1f863ff:id",
+        "kotobahub:skills:c78756f2-6935-57a1-81c1-0061ca5aa199:id",
+        "kotobahub:skills:ce806477-8abe-56fe-9a6e-a1f11abfc8e1:id",
+        "kotobahub:skills:e4256c2b-c985-5367-b8f3-4ff25bee3365:id",
+        "kotobahub:skills:ff6cbeaa-0691-5b81-b0b8-294042eb24f5:id"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "7a6a5e12686ac40665c61146c6cb50b74abde061c0f9f9e301b290540c1335a2"
+    },
+    {
+      "chunk_id": "chunk_4e1972b920cec14901fd43151bcfb9051e246d28705a917ab80bde0ae72869b5",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:1bf1cdb6-3d24-52bc-8137-833a7ddf478b:en",
+        "kotobahub:lesson_content_blocks:2d993530-0991-5719-b3e0-0d444233841d:en",
+        "kotobahub:lesson_content_blocks:449f5b38-734e-5008-a294-f3566a0b536f:en",
+        "kotobahub:lesson_content_blocks:61fd1c4f-044f-5295-97e7-7509b2a84aaa:en",
+        "kotobahub:lesson_content_blocks:6c940faf-ffeb-59e4-9241-d8ce95c00d84:en",
+        "kotobahub:lesson_content_blocks:8fb016d5-d838-5476-a62c-f8d0185511fe:en",
+        "kotobahub:lesson_content_blocks:c84b678a-a719-560e-8979-84c03e778d5b:en",
+        "kotobahub:lesson_content_blocks:fcdcb903-d761-5d89-8110-150eca156b32:en",
+        "kotobahub:skills:3c9f0699-7dd9-5166-b85e-a8a08a6c5810:en",
+        "kotobahub:skills:b4100ac7-f7a4-5412-9f43-1a3f5e05ab8f:en"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "d34bfec703a5bb2125ebd163140d7b347d52af7fae4ebae77e8fe7fbba08686e"
+    },
+    {
+      "chunk_id": "chunk_7e2bb51d334f4697a412bfe146544ef345e8c8e4950d219e0226fd7131296c4a",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:7334a89c-ab92-5891-84e2-15440de24b52:en",
+        "kotobahub:lesson_content_blocks:8c5857ce-52f6-5c49-bb83-e1a575a5dedd:en",
+        "kotobahub:lesson_content_blocks:92eea960-5d7d-5db1-94ad-97a767afccca:en",
+        "kotobahub:lesson_content_blocks:9d5be090-c49c-5bd6-8d58-b8fdc65d8c7d:en",
+        "kotobahub:lesson_content_blocks:c84b678a-a719-560e-8979-84c03e778d5b:en",
+        "kotobahub:skills:b033b2e3-3bd5-5eb0-9d7d-8f1ba7968097:en"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "e86f1012afea2a9a407e0b71839decf6bbb7cf796862edec4448562b0c2958e2"
+    },
+    {
+      "chunk_id": "chunk_207249490d818c706a78df4fb24992f227be897ba88ace66f848e22c3f41607a",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:1bf1cdb6-3d24-52bc-8137-833a7ddf478b:id",
+        "kotobahub:lesson_content_blocks:2d993530-0991-5719-b3e0-0d444233841d:id",
+        "kotobahub:lesson_content_blocks:449f5b38-734e-5008-a294-f3566a0b536f:id",
+        "kotobahub:lesson_content_blocks:61fd1c4f-044f-5295-97e7-7509b2a84aaa:id",
+        "kotobahub:lesson_content_blocks:6c940faf-ffeb-59e4-9241-d8ce95c00d84:id",
+        "kotobahub:lesson_content_blocks:8fb016d5-d838-5476-a62c-f8d0185511fe:id",
+        "kotobahub:lesson_content_blocks:9d5be090-c49c-5bd6-8d58-b8fdc65d8c7d:id",
+        "kotobahub:lesson_content_blocks:c84b678a-a719-560e-8979-84c03e778d5b:id",
+        "kotobahub:lesson_content_blocks:fcdcb903-d761-5d89-8110-150eca156b32:id",
+        "kotobahub:skills:3c9f0699-7dd9-5166-b85e-a8a08a6c5810:id",
+        "kotobahub:skills:b4100ac7-f7a4-5412-9f43-1a3f5e05ab8f:id"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "5a46d1e039bc13b8da83bbb188af0536699ba96954af75f30aef804c5a1dc25c"
+    },
+    {
+      "chunk_id": "chunk_f75a1c4c4f00f3b8b24de14d6c65a015285c225db0e8ab2a4d9c5ac1bf88e3e3",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:7334a89c-ab92-5891-84e2-15440de24b52:id",
+        "kotobahub:lesson_content_blocks:8c5857ce-52f6-5c49-bb83-e1a575a5dedd:id",
+        "kotobahub:lesson_content_blocks:92eea960-5d7d-5db1-94ad-97a767afccca:id",
+        "kotobahub:lesson_content_blocks:9d5be090-c49c-5bd6-8d58-b8fdc65d8c7d:id",
+        "kotobahub:skills:b033b2e3-3bd5-5eb0-9d7d-8f1ba7968097:id"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "a00f62df7f1288f0e28c1fcca5fc36816f53e93f8c60d76f9d4afd88d3acacf0"
+    },
+    {
+      "chunk_id": "chunk_d5f328f3b353cf5d59b8f8c1c738d5ad714951c509d9b018d7b7b9669f6ad914",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:408cabb8-f98b-5790-b148-a63105959acc:en",
+        "kotobahub:lesson_content_blocks:4f29fe3c-f9a9-55dc-9f8a-23ad72bbd103:en",
+        "kotobahub:lesson_content_blocks:614f3ca8-f6a7-56dd-a7db-b3fc9a7fd421:en",
+        "kotobahub:lesson_content_blocks:84f674bd-0a0f-510c-8d79-b37a6f9e93f9:en",
+        "kotobahub:lesson_content_blocks:98d37403-db42-5a93-ae32-5b0c83488981:en",
+        "kotobahub:lesson_content_blocks:af5c109e-694a-5641-943c-b273df623f6b:en",
+        "kotobahub:lesson_content_blocks:d902f1f1-f3b2-56a3-a17e-ecc62ec82dec:en",
+        "kotobahub:lesson_content_blocks:f3d8665c-0c60-5962-b901-264d3515b47a:en",
+        "kotobahub:lesson_content_blocks:fad6a8ce-5096-5358-87f4-29c9b4082d2f:en",
+        "kotobahub:skills:b595dbd4-0d74-5f48-bede-ebb9c84e82e0:en",
+        "kotobahub:skills:ffbabe49-ec2b-509c-b432-0364601dd856:en"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "de8f330a8221bc14d09d86efbb664a9931df6d707dd9ebfda28181edd51451a5"
+    },
+    {
+      "chunk_id": "chunk_1857c7b14f02c60de1cee28353d0507c83b5a8f2a702dfbba4df4242a9354c32",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:4f29fe3c-f9a9-55dc-9f8a-23ad72bbd103:en",
+        "kotobahub:lesson_content_blocks:a2889bcb-75fb-5760-9fff-3d35399e0be0:en",
+        "kotobahub:lesson_content_blocks:e491e20b-98da-56af-a6fd-2e6fcbf8dce8:en",
+        "kotobahub:lesson_content_blocks:f384ff22-134b-5542-9be0-db7b543225eb:en",
+        "kotobahub:lesson_content_blocks:f7ff8159-de6a-5615-b679-03f9e42dd6a1:en",
+        "kotobahub:lesson_content_blocks:fad6a8ce-5096-5358-87f4-29c9b4082d2f:en",
+        "kotobahub:skills:f3518262-9667-5170-b5d2-4eb1ec9b7ecf:en",
+        "kotobahub:skills:ffbabe49-ec2b-509c-b432-0364601dd856:en"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "def568b42d3bcb9b6ef3e3d659f282aa2f86f28e6da27731c8b3922743c2d8dc"
+    },
+    {
+      "chunk_id": "chunk_4041d58f8fcd68f1ec289e6dd06e8c27debc32e41cb83f88da8dc85da53abaaf",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:408cabb8-f98b-5790-b148-a63105959acc:id",
+        "kotobahub:lesson_content_blocks:4f29fe3c-f9a9-55dc-9f8a-23ad72bbd103:id",
+        "kotobahub:lesson_content_blocks:614f3ca8-f6a7-56dd-a7db-b3fc9a7fd421:id",
+        "kotobahub:lesson_content_blocks:84f674bd-0a0f-510c-8d79-b37a6f9e93f9:id",
+        "kotobahub:lesson_content_blocks:98d37403-db42-5a93-ae32-5b0c83488981:id",
+        "kotobahub:lesson_content_blocks:af5c109e-694a-5641-943c-b273df623f6b:id",
+        "kotobahub:lesson_content_blocks:d902f1f1-f3b2-56a3-a17e-ecc62ec82dec:id",
+        "kotobahub:lesson_content_blocks:e491e20b-98da-56af-a6fd-2e6fcbf8dce8:id",
+        "kotobahub:lesson_content_blocks:f3d8665c-0c60-5962-b901-264d3515b47a:id",
+        "kotobahub:lesson_content_blocks:fad6a8ce-5096-5358-87f4-29c9b4082d2f:id",
+        "kotobahub:skills:b595dbd4-0d74-5f48-bede-ebb9c84e82e0:id",
+        "kotobahub:skills:ffbabe49-ec2b-509c-b432-0364601dd856:id"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "190c0d3074f714390a7777439fd324e8c6012226866452b08150003237ed95e6"
+    },
+    {
+      "chunk_id": "chunk_dff590c73b7bdb721dd241e1e6697865885c927550d175465a969d63f3367e68",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:a2889bcb-75fb-5760-9fff-3d35399e0be0:id",
+        "kotobahub:lesson_content_blocks:e491e20b-98da-56af-a6fd-2e6fcbf8dce8:id",
+        "kotobahub:lesson_content_blocks:f384ff22-134b-5542-9be0-db7b543225eb:id",
+        "kotobahub:lesson_content_blocks:f7ff8159-de6a-5615-b679-03f9e42dd6a1:id",
+        "kotobahub:skills:f3518262-9667-5170-b5d2-4eb1ec9b7ecf:id"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "fc71abf402f05487bae8c3b0746216545c8cf36b570934ccced37cac058d2294"
+    },
+    {
+      "chunk_id": "chunk_a8c9a95b75a517241a14e02898a4d78e40ef65e2b3934ab0f9791df2d8d62b10",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:00750a25-8e60-5559-9a40-8c23a95ff629:en",
+        "kotobahub:lesson_content_blocks:0ecf2c1b-cf4d-5360-9439-c70dca77c65f:en",
+        "kotobahub:lesson_content_blocks:2d909926-aa52-5f24-bcdc-7f6ae8ab81fd:en",
+        "kotobahub:lesson_content_blocks:2e5dece7-867e-5d92-adb7-df7c88ad9d98:en",
+        "kotobahub:lesson_content_blocks:3140428f-17c8-5125-8eaa-576afdca065c:en",
+        "kotobahub:lesson_content_blocks:40a4806b-8415-5f3d-8510-193c10715420:en",
+        "kotobahub:lesson_content_blocks:7a5a2b4d-68ec-54a3-8319-96d81e6d964c:en",
+        "kotobahub:lesson_content_blocks:c9ea96d9-616d-5d94-983e-39c2f893693a:en",
+        "kotobahub:lesson_content_blocks:f34d44aa-668e-5541-8bc9-5f5fc325a7c6:en"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "c529de6c174dccc2993dca9d86c57f1cfc5b978faf51e6eb1321b780b591adda"
+    },
+    {
+      "chunk_id": "chunk_4020bad7afa233e798c8957e34820599d0106ac47dbfe19a8ba3bfd0cc7a80f7",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:00750a25-8e60-5559-9a40-8c23a95ff629:en",
+        "kotobahub:lesson_content_blocks:fb17073f-0cc6-5830-9d0e-0befd268e58b:en",
+        "kotobahub:skills:1bd56728-c982-562c-8279-2da37ab72c48:en",
+        "kotobahub:skills:4900642e-6413-527c-8cd7-4b83af2c744f:en",
+        "kotobahub:skills:5262ef12-7e48-5ebb-abe8-803bd706b954:en",
+        "kotobahub:skills:612f3982-ca87-5890-9b1b-1586a85dedfe:en",
+        "kotobahub:skills:6752d3ab-3d0e-5fec-9b74-6d63610bbb25:en",
+        "kotobahub:skills:7459f876-8411-5e28-92fc-bbd5c923241a:en",
+        "kotobahub:skills:9b7b18db-1bb4-51cf-821a-7d278089a448:en",
+        "kotobahub:skills:9d27f6f4-c171-5e43-af28-d54b95b17343:en",
+        "kotobahub:skills:afcf7fbf-dd1b-5558-ad47-f5147f08e599:en"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "f286c4a859bae12a08901b78465c563d730c93a32f6c8e33d7808653923923df"
+    },
+    {
+      "chunk_id": "chunk_e885a825ccb3ae1e6b799fb327ccb7416fdec5e19d9eeee60513123b2c159bf9",
+      "source_ids": [
+        "kotobahub:skills:9d27f6f4-c171-5e43-af28-d54b95b17343:en",
+        "kotobahub:skills:afcf7fbf-dd1b-5558-ad47-f5147f08e599:en",
+        "kotobahub:skills:b0f75d08-7d3c-5f76-85b6-b4f38ab15752:en"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "860054d5c1f86040dc14717fb66e12bedb80286cfb6723197b92d49c6be0f73d"
+    },
+    {
+      "chunk_id": "chunk_66b891f0dc96c578715fca8bb32518b578a512a87b3ddc57b94663ab6657865c",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:00750a25-8e60-5559-9a40-8c23a95ff629:id",
+        "kotobahub:lesson_content_blocks:0ecf2c1b-cf4d-5360-9439-c70dca77c65f:id",
+        "kotobahub:lesson_content_blocks:2d909926-aa52-5f24-bcdc-7f6ae8ab81fd:id",
+        "kotobahub:lesson_content_blocks:2e5dece7-867e-5d92-adb7-df7c88ad9d98:id",
+        "kotobahub:lesson_content_blocks:3140428f-17c8-5125-8eaa-576afdca065c:id",
+        "kotobahub:lesson_content_blocks:40a4806b-8415-5f3d-8510-193c10715420:id",
+        "kotobahub:lesson_content_blocks:7a5a2b4d-68ec-54a3-8319-96d81e6d964c:id",
+        "kotobahub:lesson_content_blocks:c9ea96d9-616d-5d94-983e-39c2f893693a:id",
+        "kotobahub:lesson_content_blocks:f34d44aa-668e-5541-8bc9-5f5fc325a7c6:id",
+        "kotobahub:lesson_content_blocks:fb17073f-0cc6-5830-9d0e-0befd268e58b:id"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "1320085c407e98a08f1612e581cdb9eec20c272c3d47a122e380643facc6898e"
+    },
+    {
+      "chunk_id": "chunk_40574d1a6774a54dc28301b891f0a185154eaf5fc598a9bbd1eccaf000a5120c",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:fb17073f-0cc6-5830-9d0e-0befd268e58b:id",
+        "kotobahub:skills:1bd56728-c982-562c-8279-2da37ab72c48:id",
+        "kotobahub:skills:4900642e-6413-527c-8cd7-4b83af2c744f:id",
+        "kotobahub:skills:5262ef12-7e48-5ebb-abe8-803bd706b954:id",
+        "kotobahub:skills:612f3982-ca87-5890-9b1b-1586a85dedfe:id",
+        "kotobahub:skills:6752d3ab-3d0e-5fec-9b74-6d63610bbb25:id",
+        "kotobahub:skills:7459f876-8411-5e28-92fc-bbd5c923241a:id",
+        "kotobahub:skills:9b7b18db-1bb4-51cf-821a-7d278089a448:id",
+        "kotobahub:skills:9d27f6f4-c171-5e43-af28-d54b95b17343:id",
+        "kotobahub:skills:afcf7fbf-dd1b-5558-ad47-f5147f08e599:id",
+        "kotobahub:skills:b0f75d08-7d3c-5f76-85b6-b4f38ab15752:id"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "16ad74fe604bcd44471b2167923b8b58758a84c7055c7f01c0658d3ed9aefb6e"
+    },
+    {
+      "chunk_id": "chunk_0c13151760719743a0c52824e3a9685301b48f860a31ae6d7c5bd29734600783",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:0029e27a-0239-5367-b210-e9ccb6002810:en",
+        "kotobahub:lesson_content_blocks:03e50c24-709e-5aea-abd2-635ceeb73181:en",
+        "kotobahub:lesson_content_blocks:69081dd1-ca8e-575a-947b-831f734032b7:en",
+        "kotobahub:lesson_content_blocks:8d2a8ce7-9933-5d47-b92e-3f8aac73af14:en",
+        "kotobahub:lesson_content_blocks:98ffd66a-f9e8-55b3-ab83-bf05d67abc64:en",
+        "kotobahub:lesson_content_blocks:a2cd6319-a76e-5eac-af30-acb82354b3ff:en",
+        "kotobahub:lesson_content_blocks:ba64ccf8-4721-5449-a138-0fc4bb67baed:en",
+        "kotobahub:lesson_content_blocks:c2627f8c-174e-5cc4-95b6-6d0e6080cff3:en",
+        "kotobahub:lesson_content_blocks:d4f99443-ef21-545c-bd05-829f91385478:en",
+        "kotobahub:skills:147ff50a-ec09-5e8a-9021-662d8dfde637:en",
+        "kotobahub:skills:7a9abccf-7cf8-58c5-b7a4-4d9902a038c4:en"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "d958df71a93ff11d0afd4f8d0f416830aff72e9bbcc9faa698c39a5b72f65dfd"
+    },
+    {
+      "chunk_id": "chunk_fb31c44672ee0ffb12b3dff41d534762a3fabd205afce839902a9820f011281a",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:69081dd1-ca8e-575a-947b-831f734032b7:en",
+        "kotobahub:lesson_content_blocks:8a84db50-f059-558c-b396-80b218a6234e:en",
+        "kotobahub:lesson_content_blocks:a55955fa-f5dd-5dc4-b3cb-3630be89b549:en",
+        "kotobahub:lesson_content_blocks:ceb3b9d9-3bae-544a-9267-0e644ed18140:en",
+        "kotobahub:skills:513ca7d0-7579-53f1-b3fd-d4f064337f60:en"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "77336c9e395c3ffb6c5271a0eee7e15cab28a7faa2d21b649c5eae064437dd52"
+    },
+    {
+      "chunk_id": "chunk_4c8f8a0727b6066596ec982e615e60ae3c56da377f0f2d5ddcf9e5a07ed81307",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:0029e27a-0239-5367-b210-e9ccb6002810:id",
+        "kotobahub:lesson_content_blocks:03e50c24-709e-5aea-abd2-635ceeb73181:id",
+        "kotobahub:lesson_content_blocks:69081dd1-ca8e-575a-947b-831f734032b7:id",
+        "kotobahub:lesson_content_blocks:8d2a8ce7-9933-5d47-b92e-3f8aac73af14:id",
+        "kotobahub:lesson_content_blocks:98ffd66a-f9e8-55b3-ab83-bf05d67abc64:id",
+        "kotobahub:lesson_content_blocks:a2cd6319-a76e-5eac-af30-acb82354b3ff:id",
+        "kotobahub:lesson_content_blocks:ba64ccf8-4721-5449-a138-0fc4bb67baed:id",
+        "kotobahub:lesson_content_blocks:c2627f8c-174e-5cc4-95b6-6d0e6080cff3:id",
+        "kotobahub:lesson_content_blocks:d4f99443-ef21-545c-bd05-829f91385478:id",
+        "kotobahub:skills:147ff50a-ec09-5e8a-9021-662d8dfde637:id",
+        "kotobahub:skills:7a9abccf-7cf8-58c5-b7a4-4d9902a038c4:id"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "c927fef8e372482358869780f9b94dfd1d27400abf1907d5e1ad9b175f5e822a"
+    },
+    {
+      "chunk_id": "chunk_9260c6d9d195ecbbe4d54dc9a892056bd0e71ffeadc0b51053f089b820d81d93",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:69081dd1-ca8e-575a-947b-831f734032b7:id",
+        "kotobahub:lesson_content_blocks:8a84db50-f059-558c-b396-80b218a6234e:id",
+        "kotobahub:lesson_content_blocks:a55955fa-f5dd-5dc4-b3cb-3630be89b549:id",
+        "kotobahub:lesson_content_blocks:ceb3b9d9-3bae-544a-9267-0e644ed18140:id",
+        "kotobahub:skills:513ca7d0-7579-53f1-b3fd-d4f064337f60:id"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "1fb87d4edcb03b2f49cfdfae95de37a7334b563603d25baf6cf41e1e32b43c8a"
+    },
+    {
+      "chunk_id": "chunk_b69437143f2e3023aa9cabbe0250953faebd4924d4b45f430b3317c7408cfd08",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:0acabb48-553f-5fa2-94e8-ed985f84a5a2:en",
+        "kotobahub:lesson_content_blocks:5df4167d-cdcc-56ae-bffe-822ace3f713e:en",
+        "kotobahub:lesson_content_blocks:6f922a9f-9906-56a8-9494-340b72ce17dc:en",
+        "kotobahub:lesson_content_blocks:7538bc66-2b57-5df0-a35f-ef1ed663fd45:en",
+        "kotobahub:lesson_content_blocks:bcbcc850-11dc-5808-922e-551b3f308e48:en",
+        "kotobahub:lesson_content_blocks:e75f3400-8cd1-52c1-8bc7-4c2d30c16cfa:en",
+        "kotobahub:lesson_content_blocks:fb10b09b-faa8-5abe-997f-7ce46da6a81d:en"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "3cb2671bd1cf9cdd262aad49c365041fdb35b70ed73a112d51c77e590e76b469"
+    },
+    {
+      "chunk_id": "chunk_0a9d842480d36d5887257d304a2c14519dba285e1cc7345dc5e3e01532a43e0d",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:6f922a9f-9906-56a8-9494-340b72ce17dc:en",
+        "kotobahub:lesson_content_blocks:76f96f2e-f535-582c-8698-1ffbe8070482:en",
+        "kotobahub:lesson_content_blocks:774e80b2-9712-53f8-b7d8-782894807039:en",
+        "kotobahub:lesson_content_blocks:b9598674-f52c-5116-869b-95c8687ae16d:en",
+        "kotobahub:lesson_content_blocks:e75f3400-8cd1-52c1-8bc7-4c2d30c16cfa:en",
+        "kotobahub:skills:080b4f0e-f614-5d27-92cd-5153668cf7c4:en",
+        "kotobahub:skills:0bb89782-a7ac-58c0-8461-5b24070b2b5a:en",
+        "kotobahub:skills:110f3b70-54fa-57d5-bcb0-4dc6d6f3a051:en",
+        "kotobahub:skills:6b073d44-450f-5477-a85b-50c815e39a8e:en",
+        "kotobahub:skills:8a02b482-cd48-5c07-9eab-2c836d7fc208:en",
+        "kotobahub:skills:c69201b0-a1aa-55e9-85d4-acc40300a365:en",
+        "kotobahub:skills:cf3391b8-1fa7-5622-a193-c192731e93bf:en"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "74ab47c99e7f74ff4d8577c4a9a359bc916649acac8304ea372c531d08774000"
+    },
+    {
+      "chunk_id": "chunk_b2bf74952bb6058a90eca4b975df95b33709c8bbaa55d3750e63eba5e24a2d1d",
+      "source_ids": [
+        "kotobahub:skills:c69201b0-a1aa-55e9-85d4-acc40300a365:en",
+        "kotobahub:skills:cf3391b8-1fa7-5622-a193-c192731e93bf:en",
+        "kotobahub:skills:d462d224-7999-5e7c-b4ac-e31e4a9bc5e8:en",
+        "kotobahub:skills:d9bcbedd-ed21-553f-9594-903f0555ac27:en"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "6519bb39f269390a01b54ea09bf6d86e8bc416ef673f9d1c635465ac69189c0c"
+    },
+    {
+      "chunk_id": "chunk_563636c371c97650758af8abc436f5e25ffb502a99fd959ebd1029d8c3065f34",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:0acabb48-553f-5fa2-94e8-ed985f84a5a2:id",
+        "kotobahub:lesson_content_blocks:5df4167d-cdcc-56ae-bffe-822ace3f713e:id",
+        "kotobahub:lesson_content_blocks:6f922a9f-9906-56a8-9494-340b72ce17dc:id",
+        "kotobahub:lesson_content_blocks:7538bc66-2b57-5df0-a35f-ef1ed663fd45:id",
+        "kotobahub:lesson_content_blocks:774e80b2-9712-53f8-b7d8-782894807039:id",
+        "kotobahub:lesson_content_blocks:b9598674-f52c-5116-869b-95c8687ae16d:id",
+        "kotobahub:lesson_content_blocks:bcbcc850-11dc-5808-922e-551b3f308e48:id",
+        "kotobahub:lesson_content_blocks:e75f3400-8cd1-52c1-8bc7-4c2d30c16cfa:id",
+        "kotobahub:lesson_content_blocks:fb10b09b-faa8-5abe-997f-7ce46da6a81d:id"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "25e74ca894e899130bf099a8d4a73d270d6a3015719e43383db1558c99f5a45f"
+    },
+    {
+      "chunk_id": "chunk_a9519fcc1fa67e42fb732318d7363610b25481fbf06b82e801e7a41cba03bed5",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:76f96f2e-f535-582c-8698-1ffbe8070482:id",
+        "kotobahub:skills:080b4f0e-f614-5d27-92cd-5153668cf7c4:id",
+        "kotobahub:skills:0bb89782-a7ac-58c0-8461-5b24070b2b5a:id",
+        "kotobahub:skills:110f3b70-54fa-57d5-bcb0-4dc6d6f3a051:id",
+        "kotobahub:skills:6b073d44-450f-5477-a85b-50c815e39a8e:id",
+        "kotobahub:skills:8a02b482-cd48-5c07-9eab-2c836d7fc208:id",
+        "kotobahub:skills:c69201b0-a1aa-55e9-85d4-acc40300a365:id",
+        "kotobahub:skills:cf3391b8-1fa7-5622-a193-c192731e93bf:id",
+        "kotobahub:skills:d462d224-7999-5e7c-b4ac-e31e4a9bc5e8:id",
+        "kotobahub:skills:d9bcbedd-ed21-553f-9594-903f0555ac27:id"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "2df7a6beb07eeea7b4ec04e57cab6a4e4e98f5c2f657282e5f0c59462e83a1bc"
+    },
+    {
+      "chunk_id": "chunk_f56006b6c6c551582cf6258a66139d80346125caebc4d69b7fec270a9569506f",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:5aa61d57-4089-5699-9d7b-87abd24a04fa:en",
+        "kotobahub:lesson_content_blocks:d422d202-e6ec-5a60-a935-28b21512e1b3:en",
+        "kotobahub:lesson_content_blocks:f9a516ba-30b2-5057-b9d3-495c287595dd:en",
+        "kotobahub:lesson_content_blocks:fe2fcf6b-4df2-5218-b6d6-baafde53b3b2:en",
+        "kotobahub:skills:dc1313a9-05be-5de6-8b5b-77333c55970a:en"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "e5d74ed39ba633f11a4b2e6686d397d962275e55012c04a425bf12aaee3b8a0d"
+    },
+    {
+      "chunk_id": "chunk_775edb79004eef5eaa40cf060ae94664736dde4b992376227062c00486c6da70",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:17b5556c-7a93-598e-9188-258c28c55cce:en",
+        "kotobahub:lesson_content_blocks:1d700fea-bc6c-59e1-8cb7-61554436aef7:en",
+        "kotobahub:lesson_content_blocks:a22e1c52-f059-5404-b5dd-8b8434d1f4ef:en",
+        "kotobahub:skills:339e3572-7e44-5321-b448-7bf2d1c13d86:en"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "b7e09dff38505fc1e0a811ba6db3e2fc574ab25d24a1c5fd5d38649a4389805c"
+    },
+    {
+      "chunk_id": "chunk_129015b20bdba22ea837ec731b90195f8c1ebc467c3be64a9a43769447e5aeb3",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:0bc35291-4fb2-59aa-837b-8951a62c49e9:en",
+        "kotobahub:lesson_content_blocks:19be5ef0-9c2d-5225-985c-0a61ce8e0b31:en",
+        "kotobahub:lesson_content_blocks:1cd4d194-aabc-5f79-8a6b-ab99bca54ab0:en",
+        "kotobahub:lesson_content_blocks:2721768a-be80-54b6-a578-5dd059a26df1:en",
+        "kotobahub:lesson_content_blocks:8caf485b-556a-5c2a-a5a6-0c38609f6a54:en",
+        "kotobahub:skills:95730e7b-690c-5bcf-9352-b4dac49e0894:en"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "f9c0bda12871ed63f66543a6366e034d539f148661bd1333cea1396df5d6e222"
+    },
+    {
+      "chunk_id": "chunk_5094233d8826e229d127fca6f22b8b4205a427a575e93807f592e4edb9862a63",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:5aa61d57-4089-5699-9d7b-87abd24a04fa:id",
+        "kotobahub:lesson_content_blocks:d422d202-e6ec-5a60-a935-28b21512e1b3:id",
+        "kotobahub:lesson_content_blocks:f9a516ba-30b2-5057-b9d3-495c287595dd:id",
+        "kotobahub:lesson_content_blocks:fe2fcf6b-4df2-5218-b6d6-baafde53b3b2:id",
+        "kotobahub:skills:dc1313a9-05be-5de6-8b5b-77333c55970a:id"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "98b35651f0e8339f8cfef7924f9dc9c00e5e6e092d0b730949d5de7ff3c6a00f"
+    },
+    {
+      "chunk_id": "chunk_056ecfe808d70c2d82db4b03c289e5a6b5b3be3223c29c9a5fc1244f72a5b7db",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:17b5556c-7a93-598e-9188-258c28c55cce:id",
+        "kotobahub:lesson_content_blocks:1d700fea-bc6c-59e1-8cb7-61554436aef7:id",
+        "kotobahub:lesson_content_blocks:a22e1c52-f059-5404-b5dd-8b8434d1f4ef:id",
+        "kotobahub:skills:339e3572-7e44-5321-b448-7bf2d1c13d86:id"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "2f5d8453cdf3b1952d1fb0c77254cc78a5c1387c5158b96123c266aaac27a761"
+    },
+    {
+      "chunk_id": "chunk_2b85607477b32ffa59f4ce258b52dffb8ccf9a8e959c98db279741f315b7f633",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:0bc35291-4fb2-59aa-837b-8951a62c49e9:id",
+        "kotobahub:lesson_content_blocks:19be5ef0-9c2d-5225-985c-0a61ce8e0b31:id",
+        "kotobahub:lesson_content_blocks:1cd4d194-aabc-5f79-8a6b-ab99bca54ab0:id",
+        "kotobahub:lesson_content_blocks:2721768a-be80-54b6-a578-5dd059a26df1:id",
+        "kotobahub:lesson_content_blocks:8caf485b-556a-5c2a-a5a6-0c38609f6a54:id",
+        "kotobahub:skills:95730e7b-690c-5bcf-9352-b4dac49e0894:id"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "724e630b175d2847f27d3eb2a3da5ef079d2a8ad35938513220504315695c234"
+    },
+    {
+      "chunk_id": "chunk_8ec191d4eb3b4c13485ac96680799126a0b9365cb5fd9c9f4bcbf6e609168723",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:3790b866-9adc-5f02-8d0b-1766795cd7b6:en",
+        "kotobahub:lesson_content_blocks:92ca36e6-8a28-535c-a836-3ce07d009983:en",
+        "kotobahub:lesson_content_blocks:a37fc206-6110-5c5e-909e-fbfb2772d97f:en",
+        "kotobahub:lesson_content_blocks:a9cca674-78aa-51ba-abac-2a1a9c2e01af:en",
+        "kotobahub:lesson_content_blocks:afb996eb-5d70-59ae-ab61-e03fd38a04cc:en",
+        "kotobahub:lesson_content_blocks:cd0a4775-51d7-5eb4-b67f-d17fadf151c0:en",
+        "kotobahub:lesson_content_blocks:f735b3a5-5c48-51ec-b56f-7372d30df451:en",
+        "kotobahub:skills:11435ab2-297f-5dff-afe5-8e864891a64e:en"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "62d59e30ac70657a854ef77a6064b4d2daf3bd2c471dd1734c3c122182eb0936"
+    },
+    {
+      "chunk_id": "chunk_69418f1fcc594fa1e817a4aa3ebf9e32342e26ea383cc524abf2210be34285d1",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:491c4e4c-f6e0-5e70-a398-ccc787fc1da2:en",
+        "kotobahub:lesson_content_blocks:74917130-c00d-557c-bd19-db328f58a939:en",
+        "kotobahub:lesson_content_blocks:b5ac9c2a-c1ff-576a-ac56-3b53f9c101a8:en",
+        "kotobahub:lesson_content_blocks:ce258ffc-6a16-5a5c-8a5d-09174aafd7e3:en",
+        "kotobahub:skills:162d5cac-0c45-5a09-8a1c-f9d8c3533cc9:en",
+        "kotobahub:skills:4398dad5-6597-5f38-a951-78c8650f36be:en",
+        "kotobahub:skills:5c7cc2d1-116c-583f-96a6-b206c1bbdd86:en",
+        "kotobahub:skills:782a2608-b858-5fe5-9b88-6e97d061c6b8:en",
+        "kotobahub:skills:90b5552d-f65e-5a13-ba16-cf7653c5bba5:en",
+        "kotobahub:skills:a0f0e73a-118f-588e-9991-2dacdf24ec1e:en",
+        "kotobahub:skills:e1e43e93-2fee-511b-b257-735daea9b302:en"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "7377c08bed9c740c1db290701fc78ed2dffd301bd07adca97b77b431f41627a1"
+    },
+    {
+      "chunk_id": "chunk_6289ebd1e7fb04bc9f51751783ac321e32e12f76ae7a4964022a43b9d754efb2",
+      "source_ids": [
+        "kotobahub:skills:a0f0e73a-118f-588e-9991-2dacdf24ec1e:en",
+        "kotobahub:skills:e1e43e93-2fee-511b-b257-735daea9b302:en",
+        "kotobahub:skills:ed5b818c-54b7-51f1-8255-02099d7c256b:en"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "a35dcd615b1a5bbe66c1ae54b3b20c8c5cf5ef78671907abaf7ac15a499c37c1"
+    },
+    {
+      "chunk_id": "chunk_e082381c03d2324fe091f61bfb55de94e1815152e18576d33906ed7563c5825a",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:3790b866-9adc-5f02-8d0b-1766795cd7b6:id",
+        "kotobahub:lesson_content_blocks:92ca36e6-8a28-535c-a836-3ce07d009983:id",
+        "kotobahub:lesson_content_blocks:a37fc206-6110-5c5e-909e-fbfb2772d97f:id",
+        "kotobahub:lesson_content_blocks:a9cca674-78aa-51ba-abac-2a1a9c2e01af:id",
+        "kotobahub:lesson_content_blocks:afb996eb-5d70-59ae-ab61-e03fd38a04cc:id",
+        "kotobahub:lesson_content_blocks:cd0a4775-51d7-5eb4-b67f-d17fadf151c0:id",
+        "kotobahub:lesson_content_blocks:f735b3a5-5c48-51ec-b56f-7372d30df451:id",
+        "kotobahub:skills:11435ab2-297f-5dff-afe5-8e864891a64e:id"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "feceed36f3547a407bff5d5bac1f58a7830ae14dfc2d4b7c975293d670dcd950"
+    },
+    {
+      "chunk_id": "chunk_466d271f6bf1fd736ceadcdcd87a894ce44d8182a8c32de1fca1401b74d432a6",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:491c4e4c-f6e0-5e70-a398-ccc787fc1da2:id",
+        "kotobahub:lesson_content_blocks:74917130-c00d-557c-bd19-db328f58a939:id",
+        "kotobahub:lesson_content_blocks:afb996eb-5d70-59ae-ab61-e03fd38a04cc:id",
+        "kotobahub:lesson_content_blocks:b5ac9c2a-c1ff-576a-ac56-3b53f9c101a8:id",
+        "kotobahub:lesson_content_blocks:ce258ffc-6a16-5a5c-8a5d-09174aafd7e3:id",
+        "kotobahub:skills:162d5cac-0c45-5a09-8a1c-f9d8c3533cc9:id",
+        "kotobahub:skills:4398dad5-6597-5f38-a951-78c8650f36be:id",
+        "kotobahub:skills:5c7cc2d1-116c-583f-96a6-b206c1bbdd86:id",
+        "kotobahub:skills:782a2608-b858-5fe5-9b88-6e97d061c6b8:id",
+        "kotobahub:skills:90b5552d-f65e-5a13-ba16-cf7653c5bba5:id",
+        "kotobahub:skills:a0f0e73a-118f-588e-9991-2dacdf24ec1e:id",
+        "kotobahub:skills:e1e43e93-2fee-511b-b257-735daea9b302:id"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "e4b14dd45a514c141e0de341123bc7e42a8304b59ed940e8b42acfe72c95109d"
+    },
+    {
+      "chunk_id": "chunk_f1edd2f2f85553c60c2bec12cb4589eb39c5f4b4640d63132a85359dcd0b3729",
+      "source_ids": [
+        "kotobahub:skills:a0f0e73a-118f-588e-9991-2dacdf24ec1e:id",
+        "kotobahub:skills:e1e43e93-2fee-511b-b257-735daea9b302:id",
+        "kotobahub:skills:ed5b818c-54b7-51f1-8255-02099d7c256b:id"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "c85f45bc9212591deba9860183e06c2f4ce4561a7f062632bf5e2e97889c224a"
+    },
+    {
+      "chunk_id": "chunk_d142c0bead72f00fcb5e47f6e8c816bed4c8f4b93ad0d12773a710d1d49d9267",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:170438df-1ec0-56ab-b32f-e4a9c95d274d:en",
+        "kotobahub:lesson_content_blocks:5af9a8ca-05fc-5dc8-af89-61b67aac77ef:en",
+        "kotobahub:lesson_content_blocks:71108416-db6e-50e3-a7cb-e21b608c0deb:en",
+        "kotobahub:lesson_content_blocks:771968d4-5001-5531-a031-7cf18de0b8f5:en",
+        "kotobahub:lesson_content_blocks:e55d56d2-053c-52cb-86f5-f1cf1f533da0:en",
+        "kotobahub:skills:8fb31a8f-f8f2-5bdf-8f73-b46d4bf53d0d:en",
+        "kotobahub:skills:a08c3153-03c4-5064-88f9-ad8df281ebe3:en"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "83c46070eb51032c26157caeb987acae0b78f8bde8a01d4e5bbc0293ac4b1b6b"
+    },
+    {
+      "chunk_id": "chunk_b7badf992ac9e74c9084b21e2687f6b87d558e41f95c53a0c8dff0b50651bc54",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:015b683b-8775-583d-8c0d-005e54b403f5:en",
+        "kotobahub:lesson_content_blocks:240f8188-4d2f-5ce5-9483-190544ea7faf:en",
+        "kotobahub:lesson_content_blocks:803ff582-82e9-53f6-beea-63f94682b2b3:en",
+        "kotobahub:lesson_content_blocks:8937e3e9-9723-531a-932c-2edfdb466533:en",
+        "kotobahub:lesson_content_blocks:a4bad87d-89dd-52c0-b3f9-c7d690c62807:en",
+        "kotobahub:lesson_content_blocks:d2e20a05-4d7b-5707-b3d8-867621e2979c:en",
+        "kotobahub:skills:08650ecf-8e31-5393-81ed-f40e094da873:en",
+        "kotobahub:skills:d7eec3ac-b757-51aa-9cfe-8d84fc55e888:en"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "9d2135332b08c754f3abc966dad55704e7c1ea077ff156d8f0c33df63bd59200"
+    },
+    {
+      "chunk_id": "chunk_9973605001dbf459bebe3e610f1d22b6cbb7e514e78710287b53353af968e689",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:170438df-1ec0-56ab-b32f-e4a9c95d274d:id",
+        "kotobahub:lesson_content_blocks:5af9a8ca-05fc-5dc8-af89-61b67aac77ef:id",
+        "kotobahub:lesson_content_blocks:71108416-db6e-50e3-a7cb-e21b608c0deb:id",
+        "kotobahub:lesson_content_blocks:771968d4-5001-5531-a031-7cf18de0b8f5:id",
+        "kotobahub:lesson_content_blocks:e55d56d2-053c-52cb-86f5-f1cf1f533da0:id",
+        "kotobahub:skills:8fb31a8f-f8f2-5bdf-8f73-b46d4bf53d0d:id",
+        "kotobahub:skills:a08c3153-03c4-5064-88f9-ad8df281ebe3:id"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "2bc630ee63a2deeb14724144b75e8a72fdd72e57c8c6a339aa422152c9a20475"
+    },
+    {
+      "chunk_id": "chunk_c818a93d0741ee35f933435b3c867207a4b76cc886a406535c2fe4e177412c39",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:015b683b-8775-583d-8c0d-005e54b403f5:id",
+        "kotobahub:lesson_content_blocks:240f8188-4d2f-5ce5-9483-190544ea7faf:id",
+        "kotobahub:lesson_content_blocks:803ff582-82e9-53f6-beea-63f94682b2b3:id",
+        "kotobahub:lesson_content_blocks:8937e3e9-9723-531a-932c-2edfdb466533:id",
+        "kotobahub:lesson_content_blocks:a4bad87d-89dd-52c0-b3f9-c7d690c62807:id",
+        "kotobahub:lesson_content_blocks:d2e20a05-4d7b-5707-b3d8-867621e2979c:id",
+        "kotobahub:skills:08650ecf-8e31-5393-81ed-f40e094da873:id",
+        "kotobahub:skills:d7eec3ac-b757-51aa-9cfe-8d84fc55e888:id"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "b9ecbfdc29acc71b0ca067b53d62f77ec9602109138debc01544d2ed69722a74"
+    },
+    {
+      "chunk_id": "chunk_89c8f426ee26b6f3db94ba658be14a6cac60ba4b34cbd23eb580de292e00286f",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:15d463e4-8d4d-5e51-821a-dd9ad650098a:en",
+        "kotobahub:lesson_content_blocks:2257fcb4-83fd-5326-a5be-0d1c988b7306:en",
+        "kotobahub:lesson_content_blocks:47bc22a8-8f95-52f0-9028-eb9ba51f478d:en",
+        "kotobahub:lesson_content_blocks:63723133-c268-5289-8ffb-e8abe39184ca:en",
+        "kotobahub:lesson_content_blocks:7bfaa284-b9ac-5bc5-8de3-dbd30ecd6431:en",
+        "kotobahub:lesson_content_blocks:7d20b9e5-2c07-5f1d-bd7a-319c5fd502be:en",
+        "kotobahub:lesson_content_blocks:82c0e793-6d45-5fc8-9604-440b12c2cd58:en",
+        "kotobahub:lesson_content_blocks:a5a95bf6-e74c-5448-a52f-27dad9888f31:en",
+        "kotobahub:lesson_content_blocks:e6a222cb-deb2-5b40-a94a-9daa1e58756d:en",
+        "kotobahub:lesson_content_blocks:f1784d77-e8ca-5306-bf09-167adeda2bd5:en",
+        "kotobahub:skills:1e07f655-263a-588a-b451-e34322335955:en",
+        "kotobahub:skills:7cec9926-324c-56f2-9d9f-0ec5eb6e70e8:en",
+        "kotobahub:skills:f534c8d7-443b-5c71-adaa-ef43a932ec54:en"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "171c31a88fa139a8a9381765153b90d8a7a0ebbaf7ce5463d301c945a90d57de"
+    },
+    {
+      "chunk_id": "chunk_e69a40578cce47c1061a10e150eefe9064d3973ed862d0176933de8ebe7ab074",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:1bb10357-14f6-535f-a8ff-ff2f6101cf45:en",
+        "kotobahub:lesson_content_blocks:7c67e9cd-1f9d-51d8-b669-8e9c5ad0022b:en",
+        "kotobahub:lesson_content_blocks:7d20b9e5-2c07-5f1d-bd7a-319c5fd502be:en",
+        "kotobahub:lesson_content_blocks:7ecb8372-9d91-50fd-92aa-d94de01b055f:en",
+        "kotobahub:lesson_content_blocks:8aeb4e72-17fb-5cd2-b297-337c353724d1:en",
+        "kotobahub:lesson_content_blocks:c6848be2-c2ee-55d4-8246-7a002403cede:en",
+        "kotobahub:lesson_content_blocks:cdd5bba0-aaeb-5bd2-b9c0-c5a811757b49:en",
+        "kotobahub:lesson_content_blocks:f1784d77-e8ca-5306-bf09-167adeda2bd5:en",
+        "kotobahub:lesson_content_blocks:fa15a858-ab03-5438-8e0b-aaf142a0444d:en",
+        "kotobahub:skills:9a3b814a-f2c2-5998-8b7a-cd6c97a743bd:en",
+        "kotobahub:skills:c174c736-dd24-5274-876d-f5a2de40864a:en",
+        "kotobahub:skills:f534c8d7-443b-5c71-adaa-ef43a932ec54:en"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "7938dc86642bb3d0423f968ac18529a7f5a8bd82dbe1cba5f07755dd3e199581"
+    },
+    {
+      "chunk_id": "chunk_98da5adb29f63bb3e796f2cafa8add19187bb23ec8026608dbf36aca8fc40407",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:15d463e4-8d4d-5e51-821a-dd9ad650098a:id",
+        "kotobahub:lesson_content_blocks:2257fcb4-83fd-5326-a5be-0d1c988b7306:id",
+        "kotobahub:lesson_content_blocks:47bc22a8-8f95-52f0-9028-eb9ba51f478d:id",
+        "kotobahub:lesson_content_blocks:63723133-c268-5289-8ffb-e8abe39184ca:id",
+        "kotobahub:lesson_content_blocks:7bfaa284-b9ac-5bc5-8de3-dbd30ecd6431:id",
+        "kotobahub:lesson_content_blocks:7d20b9e5-2c07-5f1d-bd7a-319c5fd502be:id",
+        "kotobahub:lesson_content_blocks:82c0e793-6d45-5fc8-9604-440b12c2cd58:id",
+        "kotobahub:lesson_content_blocks:a5a95bf6-e74c-5448-a52f-27dad9888f31:id",
+        "kotobahub:lesson_content_blocks:e6a222cb-deb2-5b40-a94a-9daa1e58756d:id",
+        "kotobahub:lesson_content_blocks:f1784d77-e8ca-5306-bf09-167adeda2bd5:id",
+        "kotobahub:lesson_content_blocks:fa15a858-ab03-5438-8e0b-aaf142a0444d:id",
+        "kotobahub:skills:1e07f655-263a-588a-b451-e34322335955:id",
+        "kotobahub:skills:7cec9926-324c-56f2-9d9f-0ec5eb6e70e8:id",
+        "kotobahub:skills:f534c8d7-443b-5c71-adaa-ef43a932ec54:id"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "f522495dc8033c0a85735dd75980cb3873ee4e2ebf0fb35dd35cb66fb0947c53"
+    },
+    {
+      "chunk_id": "chunk_cc73d3332a1f71871813981b935cb4defc19514553241752475d89edb26f7db5",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:1bb10357-14f6-535f-a8ff-ff2f6101cf45:id",
+        "kotobahub:lesson_content_blocks:7c67e9cd-1f9d-51d8-b669-8e9c5ad0022b:id",
+        "kotobahub:lesson_content_blocks:7ecb8372-9d91-50fd-92aa-d94de01b055f:id",
+        "kotobahub:lesson_content_blocks:8aeb4e72-17fb-5cd2-b297-337c353724d1:id",
+        "kotobahub:lesson_content_blocks:c6848be2-c2ee-55d4-8246-7a002403cede:id",
+        "kotobahub:lesson_content_blocks:cdd5bba0-aaeb-5bd2-b9c0-c5a811757b49:id",
+        "kotobahub:lesson_content_blocks:fa15a858-ab03-5438-8e0b-aaf142a0444d:id",
+        "kotobahub:skills:9a3b814a-f2c2-5998-8b7a-cd6c97a743bd:id",
+        "kotobahub:skills:c174c736-dd24-5274-876d-f5a2de40864a:id"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "95e6b6b692497e5cbd79f3eaaf2e6c53733ed4afdc1255c1c55e70ad9e3b5400"
+    },
+    {
+      "chunk_id": "chunk_3ef234cade39245baf819cdb87649c55c099cbbdd2010157cff4971f59242ee8",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:43067444-704c-56c7-89ff-e6d58989a96d:en",
+        "kotobahub:lesson_content_blocks:49d1fa11-040e-5cff-8cc6-4673c975a744:en",
+        "kotobahub:lesson_content_blocks:4f388c43-39fa-5811-b9da-d3aa0f8ba0dc:en",
+        "kotobahub:lesson_content_blocks:66b4afbf-34f8-578e-a7d0-a6305a313876:en",
+        "kotobahub:lesson_content_blocks:ac704bb1-017e-5c8e-b022-d21c42a42caf:en",
+        "kotobahub:lesson_content_blocks:ae0ae5c9-3298-54b3-866e-4dde4a2242bc:en",
+        "kotobahub:lesson_content_blocks:cc5b6a64-fa43-5de7-aaa8-dda8b76bafe0:en",
+        "kotobahub:skills:1766c4a7-1129-50ef-8ace-862a592d2a42:en",
+        "kotobahub:skills:1766cbf5-5683-5544-95b6-e58135774040:en"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "4e90a03f249111e97657f582b7092f72a5a2d30d8b00d956cdb157e1ab62063a"
+    },
+    {
+      "chunk_id": "chunk_479ce15b1a9d265a2e0e8b247a70f33846fe69ebe8932838189996a4d1ebae9d",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:7de0939b-df10-5827-967a-ca30a6dc1382:en",
+        "kotobahub:lesson_content_blocks:945a7d1c-33ce-5e72-9f82-1c0c81408692:en",
+        "kotobahub:lesson_content_blocks:cd5edb59-3bd2-53dc-ae32-ad1e2a6d22fe:en",
+        "kotobahub:lesson_content_blocks:d3723bf2-4df3-5ce0-b087-0235fa1bb592:en",
+        "kotobahub:skills:44df40e9-9775-5827-b853-5cde5202e800:en",
+        "kotobahub:skills:77c4e6ce-bab9-566a-94bd-4896ac82daff:en"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "be0488aea01b31cfe3a22b5facba11881db1c5ce256d9039317ddaabcd7c567f"
+    },
+    {
+      "chunk_id": "chunk_c0afdd954a34a3596b0fa2a1307db7e8fdf874e21a837930d0e5f4d7b44c0674",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:43067444-704c-56c7-89ff-e6d58989a96d:id",
+        "kotobahub:lesson_content_blocks:49d1fa11-040e-5cff-8cc6-4673c975a744:id",
+        "kotobahub:lesson_content_blocks:4f388c43-39fa-5811-b9da-d3aa0f8ba0dc:id",
+        "kotobahub:lesson_content_blocks:66b4afbf-34f8-578e-a7d0-a6305a313876:id",
+        "kotobahub:lesson_content_blocks:ac704bb1-017e-5c8e-b022-d21c42a42caf:id",
+        "kotobahub:lesson_content_blocks:ae0ae5c9-3298-54b3-866e-4dde4a2242bc:id",
+        "kotobahub:lesson_content_blocks:cc5b6a64-fa43-5de7-aaa8-dda8b76bafe0:id",
+        "kotobahub:skills:1766c4a7-1129-50ef-8ace-862a592d2a42:id",
+        "kotobahub:skills:1766cbf5-5683-5544-95b6-e58135774040:id"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "a95a4876b0c09b6855903c4809a429e41a58025557e493be00bbd529abc0e918"
+    },
+    {
+      "chunk_id": "chunk_e8726474c8f99ec41740a73c9499775281b44b25aa2d09900f8e0c2635d3078e",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:7de0939b-df10-5827-967a-ca30a6dc1382:id",
+        "kotobahub:lesson_content_blocks:945a7d1c-33ce-5e72-9f82-1c0c81408692:id",
+        "kotobahub:lesson_content_blocks:cd5edb59-3bd2-53dc-ae32-ad1e2a6d22fe:id",
+        "kotobahub:lesson_content_blocks:d3723bf2-4df3-5ce0-b087-0235fa1bb592:id",
+        "kotobahub:skills:44df40e9-9775-5827-b853-5cde5202e800:id",
+        "kotobahub:skills:77c4e6ce-bab9-566a-94bd-4896ac82daff:id"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "c3d67771ac35dcc5ce7ea68f2a5ce7a13ea5e32e0ed5d7b3a1c9574bac798740"
+    },
+    {
+      "chunk_id": "chunk_0ac6fb6d754e4384aaba82e028b3e3a1daaf29ddfc7f116c75fc42c9142558b4",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:87d205d0-267d-50e8-bfb7-ef5ebf7e1820:en",
+        "kotobahub:lesson_content_blocks:8f549612-9fe3-5d94-9b7c-e0b9b1283c42:en",
+        "kotobahub:lesson_content_blocks:981f78d7-229e-5163-bc1c-bb3792bc745d:en",
+        "kotobahub:lesson_content_blocks:c868a5d2-42e5-5815-a0e0-41a3ccb46c15:en",
+        "kotobahub:lesson_content_blocks:d902db4f-6b6a-57e8-bc38-f36f71f2f89f:en",
+        "kotobahub:lesson_content_blocks:e019bceb-5d12-57de-bafa-d5d2afb3b11a:en",
+        "kotobahub:lesson_content_blocks:fbc2c1d3-c6bf-5883-8bdc-74cac39b0729:en",
+        "kotobahub:skills:e7a38223-e9a8-5c81-a20b-09424e23bae9:en"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "41170c7e466716052dc7af798ed1a98f939e6fb219a6413f57b192b926cfeb03"
+    },
+    {
+      "chunk_id": "chunk_11483b5709818e4d9a0322381cf22f1d056de10f1ee4ffc9165214cd900c7dc2",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:66b5a9f1-9329-5014-b24a-3fbb74f80f6d:en",
+        "kotobahub:lesson_content_blocks:74756339-7631-5a36-be7b-07dc7e9d9b0d:en",
+        "kotobahub:lesson_content_blocks:8f549612-9fe3-5d94-9b7c-e0b9b1283c42:en",
+        "kotobahub:lesson_content_blocks:c6344167-bd32-5a52-a481-d0c0b661a7ee:en",
+        "kotobahub:lesson_content_blocks:c8703307-f177-5e92-a273-5ba14c7f93df:en",
+        "kotobahub:lesson_content_blocks:f11468e6-ef16-5576-91b8-910a5cc9b168:en",
+        "kotobahub:skills:9b994bd7-6ad7-5690-b9e6-978363aee555:en",
+        "kotobahub:skills:c3501773-5a77-5e42-b5fe-5bebd662dc76:en"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "670d165b3bf843849c2fdb6643d78f8616fb552c0f86b2c2e7bc58137a23fd5c"
+    },
+    {
+      "chunk_id": "chunk_628379220d795822ab02d243c4203a1b123726c59f032fe7a62c30e484a23c01",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:01d8cbcb-28b6-521a-b5a6-581261a396fc:en",
+        "kotobahub:lesson_content_blocks:8c36d0e6-c7c0-5289-9913-c4ff44096ac1:en",
+        "kotobahub:lesson_content_blocks:90800fac-6831-558f-9aca-32b1250379eb:en",
+        "kotobahub:lesson_content_blocks:e0b3557b-c56d-5848-a81a-922e6873af90:en"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "32aaf29e7e30583c62313fc917692429abfa5368d5a6d92f4a3e58ac3cb64150"
+    },
+    {
+      "chunk_id": "chunk_cc35059778db25a1df207beb162d6362e1648018b2aa9f91431c7429b2b048ee",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:87d205d0-267d-50e8-bfb7-ef5ebf7e1820:id",
+        "kotobahub:lesson_content_blocks:8f549612-9fe3-5d94-9b7c-e0b9b1283c42:id",
+        "kotobahub:lesson_content_blocks:981f78d7-229e-5163-bc1c-bb3792bc745d:id",
+        "kotobahub:lesson_content_blocks:c868a5d2-42e5-5815-a0e0-41a3ccb46c15:id",
+        "kotobahub:lesson_content_blocks:d902db4f-6b6a-57e8-bc38-f36f71f2f89f:id",
+        "kotobahub:lesson_content_blocks:e019bceb-5d12-57de-bafa-d5d2afb3b11a:id",
+        "kotobahub:lesson_content_blocks:fbc2c1d3-c6bf-5883-8bdc-74cac39b0729:id",
+        "kotobahub:skills:e7a38223-e9a8-5c81-a20b-09424e23bae9:id"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "5200b2ab894d716edc99982ce6782aceebd3fc5589f99b1a67e51e8ab6fcbb9b"
+    },
+    {
+      "chunk_id": "chunk_a14613f7d6775316d9f93f984f53be0b25637a21deed0c6be7ce55c05cb3e14d",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:66b5a9f1-9329-5014-b24a-3fbb74f80f6d:id",
+        "kotobahub:lesson_content_blocks:74756339-7631-5a36-be7b-07dc7e9d9b0d:id",
+        "kotobahub:lesson_content_blocks:8f549612-9fe3-5d94-9b7c-e0b9b1283c42:id",
+        "kotobahub:lesson_content_blocks:c6344167-bd32-5a52-a481-d0c0b661a7ee:id",
+        "kotobahub:lesson_content_blocks:c8703307-f177-5e92-a273-5ba14c7f93df:id",
+        "kotobahub:lesson_content_blocks:f11468e6-ef16-5576-91b8-910a5cc9b168:id",
+        "kotobahub:skills:9b994bd7-6ad7-5690-b9e6-978363aee555:id",
+        "kotobahub:skills:c3501773-5a77-5e42-b5fe-5bebd662dc76:id"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "49196168726108ca80cddc7330cac5a7580cb74820328e5ee01e85a3646bf345"
+    },
+    {
+      "chunk_id": "chunk_39b6cc1383af8c0ae37f6223ac6e25442893d58dcd9a25e39f20abef1075fb19",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:01d8cbcb-28b6-521a-b5a6-581261a396fc:id",
+        "kotobahub:lesson_content_blocks:8c36d0e6-c7c0-5289-9913-c4ff44096ac1:id",
+        "kotobahub:lesson_content_blocks:90800fac-6831-558f-9aca-32b1250379eb:id",
+        "kotobahub:lesson_content_blocks:e0b3557b-c56d-5848-a81a-922e6873af90:id"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "4e46107b15872bb87ddb28f3b0c23cec7847fd6ecc71fd85ba04073db651da2d"
+    },
+    {
+      "chunk_id": "chunk_8776ab6a68328ac6751d89385e885d75679d3a5f02ea26933cf17aa62733a558",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:43c6f1bd-0db3-51c2-8ec8-8fa6ded0aef9:en",
+        "kotobahub:lesson_content_blocks:74cb00d8-d995-5a5b-ac1f-c1a7187d217d:en",
+        "kotobahub:lesson_content_blocks:866140b5-2268-5421-a669-0d1b81af3f6a:en",
+        "kotobahub:lesson_content_blocks:88b34431-6d8f-556b-8caa-dcc9a6ff799e:en",
+        "kotobahub:lesson_content_blocks:c03e3a18-503b-596a-a0a2-5781cdb3dac4:en",
+        "kotobahub:lesson_content_blocks:de99ebbc-69da-57e9-ae51-9b5f99b6fe15:en",
+        "kotobahub:lesson_content_blocks:eadb546c-bf96-57cc-9e5d-9601df4f3f15:en",
+        "kotobahub:lesson_content_blocks:f4df75da-d001-5ed8-b049-a5a65f2e4cea:en",
+        "kotobahub:skills:26753c98-5d41-5efe-964a-a82ff71667c2:en",
+        "kotobahub:skills:3ddf9fb6-f4de-5a7e-a7fe-ccb68fed6638:en"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "c4c38ca4ee5ef300bfdc8a76bb1ad152f79833931135ec35d1ad7f24aec83e74"
+    },
+    {
+      "chunk_id": "chunk_187214461946d948ca0ed1a3001ee7a31644dab0cdd2be8735bb07033cf9a95d",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:545c8da1-9f84-5e29-8e4f-475d48282f12:en",
+        "kotobahub:lesson_content_blocks:5fef4268-8e02-576b-961c-84994d5c1cf4:en",
+        "kotobahub:lesson_content_blocks:70637376-ebdb-56a1-91fc-e1ce1bf0b4ef:en",
+        "kotobahub:lesson_content_blocks:7d255ff9-8214-500a-b34b-c2084ae86ac7:en",
+        "kotobahub:lesson_content_blocks:eadb546c-bf96-57cc-9e5d-9601df4f3f15:en",
+        "kotobahub:lesson_content_blocks:fc54099c-cfb6-50f7-b2de-8ccfddf7d4b2:en",
+        "kotobahub:skills:ab919658-6193-5ca2-b64d-861bd9b4cb31:en"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "0d60f4c435ce46aa9bd64a1ca74010656db8cf50582da63e93b0d13e921fd53f"
+    },
+    {
+      "chunk_id": "chunk_a30f26abfec7a04ca13b31105321486ff09d27cb7917ac2506c1e64f07155093",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:43c6f1bd-0db3-51c2-8ec8-8fa6ded0aef9:id",
+        "kotobahub:lesson_content_blocks:545c8da1-9f84-5e29-8e4f-475d48282f12:id",
+        "kotobahub:lesson_content_blocks:74cb00d8-d995-5a5b-ac1f-c1a7187d217d:id",
+        "kotobahub:lesson_content_blocks:866140b5-2268-5421-a669-0d1b81af3f6a:id",
+        "kotobahub:lesson_content_blocks:88b34431-6d8f-556b-8caa-dcc9a6ff799e:id",
+        "kotobahub:lesson_content_blocks:c03e3a18-503b-596a-a0a2-5781cdb3dac4:id",
+        "kotobahub:lesson_content_blocks:de99ebbc-69da-57e9-ae51-9b5f99b6fe15:id",
+        "kotobahub:lesson_content_blocks:eadb546c-bf96-57cc-9e5d-9601df4f3f15:id",
+        "kotobahub:lesson_content_blocks:f4df75da-d001-5ed8-b049-a5a65f2e4cea:id",
+        "kotobahub:skills:26753c98-5d41-5efe-964a-a82ff71667c2:id",
+        "kotobahub:skills:3ddf9fb6-f4de-5a7e-a7fe-ccb68fed6638:id"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "898b694724295d1b8239a1f051ffa3e07c9824ff236b9aeec16c2fcd1b6daf8f"
+    },
+    {
+      "chunk_id": "chunk_8cb756270db7d67fd0fb9becbb13e2288b32bf38906599c69f7d27fcdaaee15e",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:545c8da1-9f84-5e29-8e4f-475d48282f12:id",
+        "kotobahub:lesson_content_blocks:5fef4268-8e02-576b-961c-84994d5c1cf4:id",
+        "kotobahub:lesson_content_blocks:70637376-ebdb-56a1-91fc-e1ce1bf0b4ef:id",
+        "kotobahub:lesson_content_blocks:7d255ff9-8214-500a-b34b-c2084ae86ac7:id",
+        "kotobahub:lesson_content_blocks:fc54099c-cfb6-50f7-b2de-8ccfddf7d4b2:id",
+        "kotobahub:skills:ab919658-6193-5ca2-b64d-861bd9b4cb31:id"
+      ],
+      "corpus_version": "kotobahub-n5n4-data01-20261124-v2",
+      "content_checksum": "36f74d8b13fc223281f7332e23ccb0a8ba8924d0b0dd1a8f40d25cb6cbde14cc"
+    },
+    {
+      "chunk_id": "chunk_ab631fba83fc4d08bca1ea93d9af7a995352fe2a0200b08257f06f36c9a00d41",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:33671d1f-f695-5afd-87bf-ef8df28685c7:en",
+        "kotobahub:lesson_content_blocks:4ecb698d-ab15-5fdf-ae5a-6d30b90d953e:en",
+        "kotobahub:lesson_content_blocks:5e4d488a-776c-5c3e-b825-541834f5e98a:en",
+        "kotobahub:lesson_content_blocks:672030fa-a596-5d30-9bb6-ce04a809b0bc:en",
+        "kotobahub:lesson_content_blocks:6be2cd2a-8305-5c7e-b4e5-d72a2bb81f33:en",
+        "kotobahub:lesson_content_blocks:8c09a6ba-4f5c-5587-ae21-64525cb31699:en",
+        "kotobahub:lesson_content_blocks:a89a3f9e-d52f-53b2-a4b5-4b47284a7d25:en",
+        "kotobahub:lesson_content_blocks:f3d42626-9306-5f54-8067-eec0e57c1a78:en",
+        "kotobahub:skills:1e5d9da3-83f4-5d29-8bcc-025e2ee4c2eb:en",
+        "kotobahub:skills:8464261b-ab0e-5e46-a617-0c05dd46538d:en"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "60e6edced39b004930efa58c66217985c6040b825584e327894825cc6e6c33cf"
+    },
+    {
+      "chunk_id": "chunk_b6c03eaa1b4f83f367361eb62197228d3035af816cb723103d43b12caf9c2f61",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:087c83cd-1edd-5146-a830-20616520e63f:en",
+        "kotobahub:lesson_content_blocks:0ba82002-6deb-5fc4-a31e-4502df9d3345:en",
+        "kotobahub:lesson_content_blocks:15383b4c-d18e-5234-a00a-f1b825120da3:en",
+        "kotobahub:lesson_content_blocks:33671d1f-f695-5afd-87bf-ef8df28685c7:en",
+        "kotobahub:lesson_content_blocks:3d6c0f57-6aac-5a02-8be7-aa217c7e123e:en",
+        "kotobahub:lesson_content_blocks:d9514ace-6468-5ce8-9e02-52e75f834c62:en",
+        "kotobahub:lesson_content_blocks:dc5835f3-7751-5c83-868f-6d5700d3a994:en",
+        "kotobahub:lesson_content_blocks:f694f283-6453-5c0d-9b32-ee819c19a89a:en",
+        "kotobahub:skills:11c4bf7a-5a2e-5679-8974-854f35390ab9:en",
+        "kotobahub:skills:3f0bc2fe-3f26-5734-9555-15eccf11edf2:en"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "901e462d6048f9a5cf19fb00428b136f529a959ba2852395f8d6d4cce1846445"
+    },
+    {
+      "chunk_id": "chunk_65da89d018897ac077cfa9f54ca732076d910cd3274fd969c39a794f184cf24d",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:087c83cd-1edd-5146-a830-20616520e63f:id",
+        "kotobahub:lesson_content_blocks:33671d1f-f695-5afd-87bf-ef8df28685c7:id",
+        "kotobahub:lesson_content_blocks:3d6c0f57-6aac-5a02-8be7-aa217c7e123e:id",
+        "kotobahub:lesson_content_blocks:4ecb698d-ab15-5fdf-ae5a-6d30b90d953e:id",
+        "kotobahub:lesson_content_blocks:5e4d488a-776c-5c3e-b825-541834f5e98a:id",
+        "kotobahub:lesson_content_blocks:672030fa-a596-5d30-9bb6-ce04a809b0bc:id",
+        "kotobahub:lesson_content_blocks:6be2cd2a-8305-5c7e-b4e5-d72a2bb81f33:id",
+        "kotobahub:lesson_content_blocks:8c09a6ba-4f5c-5587-ae21-64525cb31699:id",
+        "kotobahub:lesson_content_blocks:a89a3f9e-d52f-53b2-a4b5-4b47284a7d25:id",
+        "kotobahub:lesson_content_blocks:f3d42626-9306-5f54-8067-eec0e57c1a78:id",
+        "kotobahub:skills:1e5d9da3-83f4-5d29-8bcc-025e2ee4c2eb:id",
+        "kotobahub:skills:3f0bc2fe-3f26-5734-9555-15eccf11edf2:id",
+        "kotobahub:skills:8464261b-ab0e-5e46-a617-0c05dd46538d:id"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "f4020cd98e8c235cdb7817c7e9d4b8d20680688899c14d07fa437a06df37b6e4"
+    },
+    {
+      "chunk_id": "chunk_e252bb287fbaad6016541011efdba5f3b5aa1a211717094062da42f0627352ea",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:087c83cd-1edd-5146-a830-20616520e63f:id",
+        "kotobahub:lesson_content_blocks:0ba82002-6deb-5fc4-a31e-4502df9d3345:id",
+        "kotobahub:lesson_content_blocks:15383b4c-d18e-5234-a00a-f1b825120da3:id",
+        "kotobahub:lesson_content_blocks:3d6c0f57-6aac-5a02-8be7-aa217c7e123e:id",
+        "kotobahub:lesson_content_blocks:d9514ace-6468-5ce8-9e02-52e75f834c62:id",
+        "kotobahub:lesson_content_blocks:dc5835f3-7751-5c83-868f-6d5700d3a994:id",
+        "kotobahub:lesson_content_blocks:f694f283-6453-5c0d-9b32-ee819c19a89a:id",
+        "kotobahub:skills:11c4bf7a-5a2e-5679-8974-854f35390ab9:id",
+        "kotobahub:skills:3f0bc2fe-3f26-5734-9555-15eccf11edf2:id"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "3a7ec2d5ad2a1a74159eea01ba4a571d3c6d0bafc803e5ab28f75ee3356b9976"
+    },
+    {
+      "chunk_id": "chunk_059b4ab74a63017bb1366e0da498a8248279b4263861f5ae667de3741e54a3f6",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:0901d0c5-a286-545a-af2b-7248541b180d:en",
+        "kotobahub:lesson_content_blocks:16d057b5-7561-51e7-877b-2430ef2ecfbc:en",
+        "kotobahub:lesson_content_blocks:1bef38e2-3be1-518d-953c-12cc346144b3:en",
+        "kotobahub:lesson_content_blocks:25fd3921-42bc-5ea8-b676-a4a55c41dfa3:en",
+        "kotobahub:lesson_content_blocks:5138069d-736b-533b-a636-dd3b165d4ae6:en",
+        "kotobahub:lesson_content_blocks:6d32b78e-1b18-5630-a0ca-fbd5c0cd9bc1:en",
+        "kotobahub:lesson_content_blocks:766d066d-49a9-52f5-9455-8869f0e7e052:en",
+        "kotobahub:lesson_content_blocks:9b3e0dba-2ec0-5f58-bd37-e4576938346d:en",
+        "kotobahub:lesson_content_blocks:c00c027a-94d4-5422-9c96-3937de68e8b5:en",
+        "kotobahub:lesson_content_blocks:ca886539-cc24-5ea4-8e6b-6e794f4db360:en"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "9e16ab0572b09ab0ebaa6b649a5753365f06556a611dbdd2f27ff23380a546fc"
+    },
+    {
+      "chunk_id": "chunk_5d0d90dce3f2b80bf7f25733aadc2e6417cbf6beaa542427050e57f1a5ac27e5",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:766d066d-49a9-52f5-9455-8869f0e7e052:en",
+        "kotobahub:skills:35703e65-7a7c-5f23-9798-8381100fc253:en",
+        "kotobahub:skills:7f48b92c-0bde-59f6-b677-bb0269177a4c:en",
+        "kotobahub:skills:8257f11e-e97f-5c8a-aaa1-8761b38bd992:en",
+        "kotobahub:skills:9631e65b-095e-52ae-ac43-01f03ba2a768:en",
+        "kotobahub:skills:9d33f850-ccf4-537a-be72-1dbe5ab986dc:en",
+        "kotobahub:skills:aac87131-86c0-51aa-bcb7-a2f14c6ae8fb:en",
+        "kotobahub:skills:c3141a4e-ee2d-5a00-807c-c8c331209c6b:en",
+        "kotobahub:skills:e484cd12-332e-55de-a4cd-834137de56f0:en",
+        "kotobahub:skills:e5448b51-2f46-5000-8ff1-8080e2807888:en"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "3f243fd392882fc83b8202d2d91541ced2d420160e636e3fdc4783622270d5a4"
+    },
+    {
+      "chunk_id": "chunk_6fa0bbf44f3c91aeca1befc604e464ab6643993e2d7b7c989a45e319c2c5a9d6",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:0901d0c5-a286-545a-af2b-7248541b180d:id",
+        "kotobahub:lesson_content_blocks:16d057b5-7561-51e7-877b-2430ef2ecfbc:id",
+        "kotobahub:lesson_content_blocks:1bef38e2-3be1-518d-953c-12cc346144b3:id",
+        "kotobahub:lesson_content_blocks:25fd3921-42bc-5ea8-b676-a4a55c41dfa3:id",
+        "kotobahub:lesson_content_blocks:5138069d-736b-533b-a636-dd3b165d4ae6:id",
+        "kotobahub:lesson_content_blocks:6d32b78e-1b18-5630-a0ca-fbd5c0cd9bc1:id",
+        "kotobahub:lesson_content_blocks:766d066d-49a9-52f5-9455-8869f0e7e052:id",
+        "kotobahub:lesson_content_blocks:9b3e0dba-2ec0-5f58-bd37-e4576938346d:id",
+        "kotobahub:lesson_content_blocks:c00c027a-94d4-5422-9c96-3937de68e8b5:id",
+        "kotobahub:lesson_content_blocks:ca886539-cc24-5ea4-8e6b-6e794f4db360:id",
+        "kotobahub:skills:35703e65-7a7c-5f23-9798-8381100fc253:id",
+        "kotobahub:skills:7f48b92c-0bde-59f6-b677-bb0269177a4c:id"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "5d5019074735ba43ea54080304294d25064b2db019fabeb9e23a6eadca9f1cb9"
+    },
+    {
+      "chunk_id": "chunk_4755ddf1965e95ee06443948c778ba2ce7cd31c0cad5b4dfb1e5ac70486234cf",
+      "source_ids": [
+        "kotobahub:skills:35703e65-7a7c-5f23-9798-8381100fc253:id",
+        "kotobahub:skills:7f48b92c-0bde-59f6-b677-bb0269177a4c:id",
+        "kotobahub:skills:8257f11e-e97f-5c8a-aaa1-8761b38bd992:id",
+        "kotobahub:skills:9631e65b-095e-52ae-ac43-01f03ba2a768:id",
+        "kotobahub:skills:9d33f850-ccf4-537a-be72-1dbe5ab986dc:id",
+        "kotobahub:skills:aac87131-86c0-51aa-bcb7-a2f14c6ae8fb:id",
+        "kotobahub:skills:c3141a4e-ee2d-5a00-807c-c8c331209c6b:id",
+        "kotobahub:skills:e484cd12-332e-55de-a4cd-834137de56f0:id",
+        "kotobahub:skills:e5448b51-2f46-5000-8ff1-8080e2807888:id"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "0e025de2c983374dad5ee0113e50bac6ba772f2f9df065433396cbd7537ad728"
+    },
+    {
+      "chunk_id": "chunk_908dae21f347afe94b9e46d5b9a91631b97d36a24fdf8edc64f4e4060dcad7a3",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:0b529d0c-2294-5029-b14e-594d66e70007:en",
+        "kotobahub:lesson_content_blocks:529ca944-22c5-50b6-b967-8407dd4be622:en",
+        "kotobahub:lesson_content_blocks:a1835fee-2298-50e3-b26a-301d07797ba8:en",
+        "kotobahub:lesson_content_blocks:bd6ce5f8-dd53-5d9e-baaf-0602a3f4e098:en",
+        "kotobahub:lesson_content_blocks:eae23c79-b86a-54b8-ac7f-da5cc6e9e553:en",
+        "kotobahub:lesson_content_blocks:f3856631-0dcc-529f-b873-9ac3580ad2f2:en",
+        "kotobahub:lesson_content_blocks:f6941c84-fa07-50e7-afd0-fb785247595e:en",
+        "kotobahub:skills:fa5e0d44-c645-5141-949b-3e94e35b0c71:en"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "618d2807da16b6827be814ff08837f561eb1d9275be8747992274eff8dea3403"
+    },
+    {
+      "chunk_id": "chunk_cfc05e4a9d3790106ee8f4c1c7314083af93d03db51dac6b50bf65518457d70d",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:34d97aba-2d61-5a32-b7af-add240aa713b:en",
+        "kotobahub:lesson_content_blocks:529ca944-22c5-50b6-b967-8407dd4be622:en",
+        "kotobahub:lesson_content_blocks:a68b8ad8-f52f-5eb1-8b3f-ae518965d34c:en",
+        "kotobahub:lesson_content_blocks:b01c8819-d134-5dff-ab27-e202ba35852c:en",
+        "kotobahub:lesson_content_blocks:bb8c29e3-48b9-5a27-b49f-99d1a103e7d7:en",
+        "kotobahub:lesson_content_blocks:d15ddde4-015b-5186-b823-37742b26cd76:en",
+        "kotobahub:skills:2cbb87e4-b7f1-518a-82d3-67b47c145e5f:en",
+        "kotobahub:skills:332acfdd-dd59-5833-aa74-56f5a4da9934:en",
+        "kotobahub:skills:4d80a5c7-176a-52d3-bf1e-24cf21fb298a:en",
+        "kotobahub:skills:c7581009-fcf7-57d4-aced-a463547236b4:en"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "51276402858643101934d5b85776e19feff27720498a60c740f105c286cfb0aa"
+    },
+    {
+      "chunk_id": "chunk_46c3cce8cfa52bdb1423de7f8057433bd66441ad28246253207fba5caabc2561",
+      "source_ids": [
+        "kotobahub:skills:332acfdd-dd59-5833-aa74-56f5a4da9934:en",
+        "kotobahub:skills:4d80a5c7-176a-52d3-bf1e-24cf21fb298a:en",
+        "kotobahub:skills:79da3855-4e33-5d55-8425-18d5383c4cc2:en",
+        "kotobahub:skills:80573c5e-31e2-5a19-8533-023706905429:en",
+        "kotobahub:skills:8566cab4-3e07-53ed-ba65-c7768303ed6c:en",
+        "kotobahub:skills:9b959965-80f0-571e-a4e4-c3f34a618d0c:en",
+        "kotobahub:skills:d52e906f-c268-5e84-818d-5909c18c516a:en",
+        "kotobahub:skills:fcf12888-7498-5b27-b068-e2c621ac25df:en"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "8ffa4c62e8100ec95affb8fe20e7f90d8093d9b897217c599f473d08e87826d5"
+    },
+    {
+      "chunk_id": "chunk_2a5ba5067ed2b0db9bfbbedb54babecbe796eefaff33bd586bb397b09a383347",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:0b529d0c-2294-5029-b14e-594d66e70007:id",
+        "kotobahub:lesson_content_blocks:34d97aba-2d61-5a32-b7af-add240aa713b:id",
+        "kotobahub:lesson_content_blocks:529ca944-22c5-50b6-b967-8407dd4be622:id",
+        "kotobahub:lesson_content_blocks:a1835fee-2298-50e3-b26a-301d07797ba8:id",
+        "kotobahub:lesson_content_blocks:bd6ce5f8-dd53-5d9e-baaf-0602a3f4e098:id",
+        "kotobahub:lesson_content_blocks:eae23c79-b86a-54b8-ac7f-da5cc6e9e553:id",
+        "kotobahub:lesson_content_blocks:f3856631-0dcc-529f-b873-9ac3580ad2f2:id",
+        "kotobahub:lesson_content_blocks:f6941c84-fa07-50e7-afd0-fb785247595e:id",
+        "kotobahub:skills:c7581009-fcf7-57d4-aced-a463547236b4:id",
+        "kotobahub:skills:fa5e0d44-c645-5141-949b-3e94e35b0c71:id"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "887703beb758a8ebea6f6762ac76254009c74e1f8066fa2574c5869fa14cdd5c"
+    },
+    {
+      "chunk_id": "chunk_f010499e6dfbde60f7862a91c6ea592b1183c2a806dd8b581ebd2e87320e4a45",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:34d97aba-2d61-5a32-b7af-add240aa713b:id",
+        "kotobahub:lesson_content_blocks:a68b8ad8-f52f-5eb1-8b3f-ae518965d34c:id",
+        "kotobahub:lesson_content_blocks:b01c8819-d134-5dff-ab27-e202ba35852c:id",
+        "kotobahub:lesson_content_blocks:bb8c29e3-48b9-5a27-b49f-99d1a103e7d7:id",
+        "kotobahub:lesson_content_blocks:d15ddde4-015b-5186-b823-37742b26cd76:id",
+        "kotobahub:skills:2cbb87e4-b7f1-518a-82d3-67b47c145e5f:id",
+        "kotobahub:skills:332acfdd-dd59-5833-aa74-56f5a4da9934:id",
+        "kotobahub:skills:4d80a5c7-176a-52d3-bf1e-24cf21fb298a:id",
+        "kotobahub:skills:79da3855-4e33-5d55-8425-18d5383c4cc2:id",
+        "kotobahub:skills:80573c5e-31e2-5a19-8533-023706905429:id",
+        "kotobahub:skills:8566cab4-3e07-53ed-ba65-c7768303ed6c:id",
+        "kotobahub:skills:9b959965-80f0-571e-a4e4-c3f34a618d0c:id",
+        "kotobahub:skills:c7581009-fcf7-57d4-aced-a463547236b4:id"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "65177ee3e17fa49fd39e6af634e09d8b9bf26aee81f928ae0408b970b6d3263a"
+    },
+    {
+      "chunk_id": "chunk_7e14aae6e0261a583c979b2c15ae32d534f3dee5e456e173b0485488f55ad9b5",
+      "source_ids": [
+        "kotobahub:skills:8566cab4-3e07-53ed-ba65-c7768303ed6c:id",
+        "kotobahub:skills:9b959965-80f0-571e-a4e4-c3f34a618d0c:id",
+        "kotobahub:skills:d52e906f-c268-5e84-818d-5909c18c516a:id",
+        "kotobahub:skills:fcf12888-7498-5b27-b068-e2c621ac25df:id"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "63bef092d955be32934cd1282d76b5b5bcd66f83a24a538c128438e544babd6d"
+    },
+    {
+      "chunk_id": "chunk_d6a8cf46ad3164eaa21eee27805a71c7c7419ead2085c73860a09b507604379b",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:31c79fcc-f22c-5ffc-ac38-71e6ee039f0b:en",
+        "kotobahub:lesson_content_blocks:4fd90279-6789-5ff1-9cd2-d83cc1f5cb6b:en",
+        "kotobahub:lesson_content_blocks:5977e548-d115-5f91-b45d-20e7991fa633:en",
+        "kotobahub:lesson_content_blocks:9102abe7-d2fe-5624-a220-e7be4e41772d:en",
+        "kotobahub:lesson_content_blocks:c1d5a067-1c88-5896-94b3-55fdf0e409bb:en",
+        "kotobahub:lesson_content_blocks:d7d5999b-c9b7-526e-8c3d-e9e26bfde678:en",
+        "kotobahub:skills:0546fd3e-692c-5682-8b57-886546622dcf:en"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "4b531685ab6e6ef3255941944ec479df16ca00e83b0b9048855240f1fe96289e"
+    },
+    {
+      "chunk_id": "chunk_7d016d19745e42f2d27fb3ccea082287d13db31c049cf656a58e7cc7f9dac351",
+      "source_ids": [
+        "kotobahub:skills:0546fd3e-692c-5682-8b57-886546622dcf:en",
+        "kotobahub:skills:2c6fad33-3797-56c8-874f-c422187975a9:en",
+        "kotobahub:skills:374869ae-bdeb-58bb-a282-73e6f13564d0:en",
+        "kotobahub:skills:5d3d7c5b-52e1-54f4-89af-5890c624cc0e:en",
+        "kotobahub:skills:611cbcd9-612c-52ad-95f7-1920874b1ba8:en",
+        "kotobahub:skills:67b53897-c194-5ae2-9296-5d3f7a34d755:en",
+        "kotobahub:skills:88b30324-45f3-58a8-8cbb-f6710a14cdab:en",
+        "kotobahub:skills:926b9ec4-896f-51c0-b6b8-c82966e68963:en",
+        "kotobahub:skills:ceb169b6-e4e4-5f1b-a23c-ec72d2b0ae26:en",
+        "kotobahub:skills:dc0a3126-35d3-5fea-941c-427baafd4b5c:en"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "c3acee77ee6df36c9082a800948414551ce54996aea4cbab86c35de6f5b3f697"
+    },
+    {
+      "chunk_id": "chunk_02a8eb9e7526cad45bc26133b6fc501dce638c95ca1223466f046cfe4baa5d41",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:31c79fcc-f22c-5ffc-ac38-71e6ee039f0b:id",
+        "kotobahub:lesson_content_blocks:4fd90279-6789-5ff1-9cd2-d83cc1f5cb6b:id",
+        "kotobahub:lesson_content_blocks:5977e548-d115-5f91-b45d-20e7991fa633:id",
+        "kotobahub:lesson_content_blocks:9102abe7-d2fe-5624-a220-e7be4e41772d:id",
+        "kotobahub:lesson_content_blocks:c1d5a067-1c88-5896-94b3-55fdf0e409bb:id",
+        "kotobahub:lesson_content_blocks:d7d5999b-c9b7-526e-8c3d-e9e26bfde678:id",
+        "kotobahub:skills:0546fd3e-692c-5682-8b57-886546622dcf:id",
+        "kotobahub:skills:2c6fad33-3797-56c8-874f-c422187975a9:id",
+        "kotobahub:skills:374869ae-bdeb-58bb-a282-73e6f13564d0:id"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "86e141e2eec43db432626f823bebfe4d26ba75fb42ee82becd51ebdaafcde154"
+    },
+    {
+      "chunk_id": "chunk_d51eb46bb671c98bce7ad62b66c2b9beb49881a6c2b400803a8c4b0e245a862c",
+      "source_ids": [
+        "kotobahub:skills:2c6fad33-3797-56c8-874f-c422187975a9:id",
+        "kotobahub:skills:374869ae-bdeb-58bb-a282-73e6f13564d0:id",
+        "kotobahub:skills:5d3d7c5b-52e1-54f4-89af-5890c624cc0e:id",
+        "kotobahub:skills:611cbcd9-612c-52ad-95f7-1920874b1ba8:id",
+        "kotobahub:skills:67b53897-c194-5ae2-9296-5d3f7a34d755:id",
+        "kotobahub:skills:88b30324-45f3-58a8-8cbb-f6710a14cdab:id",
+        "kotobahub:skills:926b9ec4-896f-51c0-b6b8-c82966e68963:id",
+        "kotobahub:skills:ceb169b6-e4e4-5f1b-a23c-ec72d2b0ae26:id",
+        "kotobahub:skills:dc0a3126-35d3-5fea-941c-427baafd4b5c:id"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "6ad3e2e808da665842638beac12ee54ff8c9b01ee8f4640fa7263109ebd30a76"
+    },
+    {
+      "chunk_id": "chunk_9d81941ec2af6fbcbc69129ed537b66e33112404e812bd0dbdb70b1185337d41",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:6cbf19ad-a664-5bbd-831b-5996c159f022:en",
+        "kotobahub:lesson_content_blocks:a7786f1f-5af4-5c93-886e-f1d21322e53d:en",
+        "kotobahub:lesson_content_blocks:dff03454-8493-5d04-aa67-b6e8efbcfbb7:en",
+        "kotobahub:lesson_content_blocks:e0d34f5e-4c93-56fb-aac8-839a10a4fece:en",
+        "kotobahub:skills:44adac5b-a95a-5881-a11b-b2667fd03de4:en"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "6c53527ddc917db520222f3e7ed05cf369d28a88f36219aefeaf50ab9b82c444"
+    },
+    {
+      "chunk_id": "chunk_23a2ada581a3109faba18ac5be470176a170a01e61c59d7e4a222fbbbedddb4c",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:86578aad-d2e2-59eb-851b-e6f882113107:en",
+        "kotobahub:lesson_content_blocks:98492db0-0e94-5a6f-a640-98a461be1572:en",
+        "kotobahub:lesson_content_blocks:d65fcbfe-f544-5f48-92fd-25db06339f8e:en",
+        "kotobahub:lesson_content_blocks:dff03454-8493-5d04-aa67-b6e8efbcfbb7:en",
+        "kotobahub:skills:dbeaf1a0-34f6-53ca-92a4-674a9c1fa28c:en"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "68ddbc33bee9261b556b032751ab3d2f35e07c5afccb96d4725aa96568cfcc5b"
+    },
+    {
+      "chunk_id": "chunk_1bae3520bfe905df1a1de541869d6a0cb1c5cebaee5e64b7e72cd8d7023e781e",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:01b1bc7b-569c-5ecf-827b-92eead5535d7:en",
+        "kotobahub:lesson_content_blocks:d7f4d309-82f5-5f1d-aa6e-456bca395351:en",
+        "kotobahub:lesson_content_blocks:d90f68ef-e4b3-54f6-81ba-6299c9bf1432:en",
+        "kotobahub:lesson_content_blocks:ecbdbda9-a029-5a60-8cbf-c09d8232a001:en",
+        "kotobahub:skills:8d5aee12-f033-5e94-a8d5-3905f5b1b4e2:en"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "f1d4e56eefa2ecb2da8c100b160b9f748f338b7342d9152ef41ef248b98e7f8c"
+    },
+    {
+      "chunk_id": "chunk_704216071679b1e591f9606eb1f21bef62abb205bf8640faf4a9d0d264f2f1bc",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:6cbf19ad-a664-5bbd-831b-5996c159f022:id",
+        "kotobahub:lesson_content_blocks:a7786f1f-5af4-5c93-886e-f1d21322e53d:id",
+        "kotobahub:lesson_content_blocks:dff03454-8493-5d04-aa67-b6e8efbcfbb7:id",
+        "kotobahub:lesson_content_blocks:e0d34f5e-4c93-56fb-aac8-839a10a4fece:id",
+        "kotobahub:skills:44adac5b-a95a-5881-a11b-b2667fd03de4:id"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "db40c9b12b4d42b283a65fe025bd9768dff62397034949ac93582f78f35bd1af"
+    },
+    {
+      "chunk_id": "chunk_18f75a77bf3ff2280b34afde91c1de2b42fd918ac2f7f78af2ab77641cb6ac97",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:86578aad-d2e2-59eb-851b-e6f882113107:id",
+        "kotobahub:lesson_content_blocks:98492db0-0e94-5a6f-a640-98a461be1572:id",
+        "kotobahub:lesson_content_blocks:d65fcbfe-f544-5f48-92fd-25db06339f8e:id",
+        "kotobahub:lesson_content_blocks:dff03454-8493-5d04-aa67-b6e8efbcfbb7:id",
+        "kotobahub:skills:dbeaf1a0-34f6-53ca-92a4-674a9c1fa28c:id"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "3e0f3d192eb82db2ea172e301a5adb4ba96eca51fbbbfdbb36e244ed459f7330"
+    },
+    {
+      "chunk_id": "chunk_c3074e9093444c6734842d29434ab999f6548fbf6792acd6b8066ec7b699ec74",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:01b1bc7b-569c-5ecf-827b-92eead5535d7:id",
+        "kotobahub:lesson_content_blocks:d7f4d309-82f5-5f1d-aa6e-456bca395351:id",
+        "kotobahub:lesson_content_blocks:d90f68ef-e4b3-54f6-81ba-6299c9bf1432:id",
+        "kotobahub:lesson_content_blocks:ecbdbda9-a029-5a60-8cbf-c09d8232a001:id",
+        "kotobahub:skills:8d5aee12-f033-5e94-a8d5-3905f5b1b4e2:id"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "3fd35ad25d675da82d576a1d17ae0db1effc3e7e367a97b141c0167639625b08"
+    },
+    {
+      "chunk_id": "chunk_3bae65adacea86268c7328e18d9cbdcaa8907c26362f892283f9d543da66ac67",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:23c17763-779c-5daf-8ee8-ea31d983f0e9:en",
+        "kotobahub:lesson_content_blocks:40ac51d2-a20e-5d94-a911-1f7267f209ec:en",
+        "kotobahub:lesson_content_blocks:4fc6c322-211a-5c82-af98-c7fbb62a10ee:en",
+        "kotobahub:lesson_content_blocks:54ab769d-3d99-5dc0-a8be-d0823c224401:en",
+        "kotobahub:lesson_content_blocks:559ac299-5712-543a-9b10-1d04dcf3c7dc:en",
+        "kotobahub:lesson_content_blocks:b26a24fa-32f3-5393-bb5b-421c00f61128:en",
+        "kotobahub:lesson_content_blocks:b5776d1c-dc96-568d-8d39-900958497441:en",
+        "kotobahub:skills:295bdcf2-cd69-59e3-bf2e-1c8b88825568:en"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "b2fbcf0b9036ca7bcdb0944149dadf59c8986ecb9394f5fd1bc11fd32f47cf89"
+    },
+    {
+      "chunk_id": "chunk_83bb4cee6a3c35e0b41be7f6de8d4b55d15194edf5d4b1abfc9f27e7d5e7b421",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:33f03f1f-9885-520c-9529-d308b0bb3db2:en",
+        "kotobahub:lesson_content_blocks:367436a7-256a-5f53-9fa0-189d8664ca33:en",
+        "kotobahub:lesson_content_blocks:4c4263d2-1cc0-54a8-8409-a139e9aa146c:en",
+        "kotobahub:lesson_content_blocks:709ef8d2-5ca4-5d79-88f4-58cc9a45e505:en",
+        "kotobahub:lesson_content_blocks:8672e20a-1240-5500-a79c-c98c2f5d05c2:en",
+        "kotobahub:lesson_content_blocks:b26a24fa-32f3-5393-bb5b-421c00f61128:en",
+        "kotobahub:lesson_content_blocks:c31a10be-72b7-5a64-951f-10846928da4a:en",
+        "kotobahub:lesson_content_blocks:ea8791fc-bca0-57a0-852b-ea1e3ad82a01:en",
+        "kotobahub:lesson_content_blocks:f58477cc-2ce6-55d8-9071-0187b9601415:en",
+        "kotobahub:skills:1e2667d2-a774-5f97-8ef1-ee03540b2f17:en",
+        "kotobahub:skills:388beda6-7be4-5591-b1b8-609722df4929:en",
+        "kotobahub:skills:874a4671-2dce-5657-b1e2-ca283a621458:en"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "563ff9aa98ad7d8e4a9f997fa22c61b69de72fed46ffac61a1c0f07bbc6437be"
+    },
+    {
+      "chunk_id": "chunk_bb05a14e163d6ea8273e59cc240385f486db1138ab5a5548136728629aa94f36",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:10db246b-9a13-54a1-b63d-63c744e36993:en",
+        "kotobahub:lesson_content_blocks:17006910-0371-5d5e-bb45-1ac5645fd707:en",
+        "kotobahub:lesson_content_blocks:20b75852-f58a-5028-8eae-bfae23bef8d6:en",
+        "kotobahub:lesson_content_blocks:bf6183af-4883-556f-acb9-d886d45d2e65:en",
+        "kotobahub:lesson_content_blocks:e3e0a700-ee36-5c79-992e-347788e0c491:en",
+        "kotobahub:skills:6e7ec03f-206e-5f13-a9e2-2db71a4a29ee:en"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "3ba429da5eceda77442808366589f520354e8abb2eda9c379c7422602c649447"
+    },
+    {
+      "chunk_id": "chunk_64136a1dd17d51a7b7ec557289b7bfacd2ebc654bf9ccdee0fd4bdd3c924657b",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:23c17763-779c-5daf-8ee8-ea31d983f0e9:id",
+        "kotobahub:lesson_content_blocks:367436a7-256a-5f53-9fa0-189d8664ca33:id",
+        "kotobahub:lesson_content_blocks:40ac51d2-a20e-5d94-a911-1f7267f209ec:id",
+        "kotobahub:lesson_content_blocks:4fc6c322-211a-5c82-af98-c7fbb62a10ee:id",
+        "kotobahub:lesson_content_blocks:54ab769d-3d99-5dc0-a8be-d0823c224401:id",
+        "kotobahub:lesson_content_blocks:559ac299-5712-543a-9b10-1d04dcf3c7dc:id",
+        "kotobahub:lesson_content_blocks:8672e20a-1240-5500-a79c-c98c2f5d05c2:id",
+        "kotobahub:lesson_content_blocks:b26a24fa-32f3-5393-bb5b-421c00f61128:id",
+        "kotobahub:lesson_content_blocks:b5776d1c-dc96-568d-8d39-900958497441:id",
+        "kotobahub:skills:295bdcf2-cd69-59e3-bf2e-1c8b88825568:id",
+        "kotobahub:skills:874a4671-2dce-5657-b1e2-ca283a621458:id"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "20304437e80eb1f11a4666f8fdcae031f97cdc99eef37fb2d6c4564fb3b6dd7a"
+    },
+    {
+      "chunk_id": "chunk_bc2162037ae3b8c4cd51a755d68addd4fbc345208ec47210a65a88125a850278",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:10db246b-9a13-54a1-b63d-63c744e36993:id",
+        "kotobahub:lesson_content_blocks:20b75852-f58a-5028-8eae-bfae23bef8d6:id",
+        "kotobahub:lesson_content_blocks:33f03f1f-9885-520c-9529-d308b0bb3db2:id",
+        "kotobahub:lesson_content_blocks:4c4263d2-1cc0-54a8-8409-a139e9aa146c:id",
+        "kotobahub:lesson_content_blocks:709ef8d2-5ca4-5d79-88f4-58cc9a45e505:id",
+        "kotobahub:lesson_content_blocks:c31a10be-72b7-5a64-951f-10846928da4a:id",
+        "kotobahub:lesson_content_blocks:ea8791fc-bca0-57a0-852b-ea1e3ad82a01:id",
+        "kotobahub:lesson_content_blocks:f58477cc-2ce6-55d8-9071-0187b9601415:id",
+        "kotobahub:skills:1e2667d2-a774-5f97-8ef1-ee03540b2f17:id",
+        "kotobahub:skills:388beda6-7be4-5591-b1b8-609722df4929:id"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "faeef0540916233069ca463eed78d1e7688973a48ebc3dfc4471726bd67584ad"
+    },
+    {
+      "chunk_id": "chunk_5e722b472e2acc8911cf33d1e0de0f91d0e7b26bfeccfbd9ee7b5a6b6f36e4fc",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:17006910-0371-5d5e-bb45-1ac5645fd707:id",
+        "kotobahub:lesson_content_blocks:20b75852-f58a-5028-8eae-bfae23bef8d6:id",
+        "kotobahub:lesson_content_blocks:bf6183af-4883-556f-acb9-d886d45d2e65:id",
+        "kotobahub:lesson_content_blocks:e3e0a700-ee36-5c79-992e-347788e0c491:id",
+        "kotobahub:skills:6e7ec03f-206e-5f13-a9e2-2db71a4a29ee:id"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "0695c6032d04947dcdd0f23f0a619a65774e656af1cac82c5859429282068b03"
+    },
+    {
+      "chunk_id": "chunk_9ff2047ea94fafee9f0afd0d6c8046931cbedd55659d18ef3d6214e85c7e9f45",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:29982598-ccd5-5d15-a5b6-62c35fb9b82a:en",
+        "kotobahub:lesson_content_blocks:4035c45f-bd20-5029-800a-f79c8783f7c9:en",
+        "kotobahub:lesson_content_blocks:63952e04-0b5e-5dc9-8927-1af9ac0f1c66:en",
+        "kotobahub:lesson_content_blocks:84bfa89c-142f-5463-a2fc-41631ab44dae:en",
+        "kotobahub:lesson_content_blocks:b162511d-d609-595b-ab50-b78c5e6958bc:en",
+        "kotobahub:lesson_content_blocks:f0e42685-c089-5a9e-b587-3af8f36d5c33:en",
+        "kotobahub:skills:fa218f16-24de-5ef8-8de9-b37e0ed4f436:en"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "8ebf1af4bbbae219b2ec45aa10cffaeb42fcd9fb439da5584446a361d0fe53c5"
+    },
+    {
+      "chunk_id": "chunk_f9116459735824d5970376f7bd946b072a3721bb3c852406502a0c149b66a0bb",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:0de8d48d-ace9-52cc-915e-075a62af308a:en",
+        "kotobahub:lesson_content_blocks:1bbc246b-bac6-536d-ba33-b9968688fc77:en",
+        "kotobahub:lesson_content_blocks:50d64363-ac88-58ed-a2ff-c5379b63e140:en",
+        "kotobahub:lesson_content_blocks:5535b98c-839f-505f-ad56-e8e241624405:en",
+        "kotobahub:lesson_content_blocks:7868b173-af10-54af-9761-35c9fe048e94:en",
+        "kotobahub:lesson_content_blocks:b162511d-d609-595b-ab50-b78c5e6958bc:en",
+        "kotobahub:lesson_content_blocks:c1df85cc-a298-5149-b03e-a1439f33bd97:en",
+        "kotobahub:skills:64444ab2-e5a1-53a5-9fe5-814d72ccdd27:en",
+        "kotobahub:skills:7a4429db-c5f2-50a1-a54d-a0db30993a21:en",
+        "kotobahub:skills:d86c252d-b71c-581c-ac32-f661a34c4a3e:en"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "0ac32dd28b3e334d0a7d7b2f66ac70e93ff8efdee8b195b29298863328ba1d37"
+    },
+    {
+      "chunk_id": "chunk_966f91b8c2319c6d5b540feddc85cde5d3effb16a6a42081382c79281d76fd0c",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:5e8251e5-cc69-50a3-88de-4877451e7e05:en",
+        "kotobahub:lesson_content_blocks:7359c406-ddf0-530f-b980-1baec6792495:en",
+        "kotobahub:lesson_content_blocks:9e9441e5-8ff1-5df1-b530-ec233fb1981c:en",
+        "kotobahub:lesson_content_blocks:de547e1a-d31b-5186-9123-59cadffd2b0f:en",
+        "kotobahub:lesson_content_blocks:f1927fba-60bd-543d-ab3e-4d49f5c5ceb0:en",
+        "kotobahub:skills:00717101-aff1-5baa-b271-257f8920a136:en",
+        "kotobahub:skills:dfa8d540-1fd9-57bb-9702-a7894c9205f4:en"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "c8e61f30de05ce63af4c386f3811081f80dbd639a51db2e03b6683c9fb77f915"
+    },
+    {
+      "chunk_id": "chunk_454bcbcc13b35bedaad98f03070c70cc7dd8838aae2f17faea12711c0cb30ffa",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:7d352b3b-9f48-53ce-a6a8-c042119625e4:en",
+        "kotobahub:lesson_content_blocks:eacf2108-8aab-5c6b-a161-43fc4887013c:en",
+        "kotobahub:lesson_content_blocks:f1927fba-60bd-543d-ab3e-4d49f5c5ceb0:en"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "e93ac71a3c56d6b55f68e620af461e16480587d3c18c7901a299f0cc6344884b"
+    },
+    {
+      "chunk_id": "chunk_6c344bdcd09749328cab01e7b42b7ba3d967ee26af03dec53e725d0f938e5b4c",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:29982598-ccd5-5d15-a5b6-62c35fb9b82a:id",
+        "kotobahub:lesson_content_blocks:4035c45f-bd20-5029-800a-f79c8783f7c9:id",
+        "kotobahub:lesson_content_blocks:50d64363-ac88-58ed-a2ff-c5379b63e140:id",
+        "kotobahub:lesson_content_blocks:63952e04-0b5e-5dc9-8927-1af9ac0f1c66:id",
+        "kotobahub:lesson_content_blocks:84bfa89c-142f-5463-a2fc-41631ab44dae:id",
+        "kotobahub:lesson_content_blocks:b162511d-d609-595b-ab50-b78c5e6958bc:id",
+        "kotobahub:lesson_content_blocks:c1df85cc-a298-5149-b03e-a1439f33bd97:id",
+        "kotobahub:lesson_content_blocks:f0e42685-c089-5a9e-b587-3af8f36d5c33:id",
+        "kotobahub:skills:64444ab2-e5a1-53a5-9fe5-814d72ccdd27:id",
+        "kotobahub:skills:fa218f16-24de-5ef8-8de9-b37e0ed4f436:id"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "3e828d31db166f78181798754f762e3c415e1d12ca7d49edb9e6476fc6d26716"
+    },
+    {
+      "chunk_id": "chunk_d8cce9826696cd43ba13ccfba90ea72acb135f873a00a908991664e98fe1e1bb",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:0de8d48d-ace9-52cc-915e-075a62af308a:id",
+        "kotobahub:lesson_content_blocks:1bbc246b-bac6-536d-ba33-b9968688fc77:id",
+        "kotobahub:lesson_content_blocks:5535b98c-839f-505f-ad56-e8e241624405:id",
+        "kotobahub:lesson_content_blocks:7868b173-af10-54af-9761-35c9fe048e94:id",
+        "kotobahub:lesson_content_blocks:9e9441e5-8ff1-5df1-b530-ec233fb1981c:id",
+        "kotobahub:lesson_content_blocks:de547e1a-d31b-5186-9123-59cadffd2b0f:id",
+        "kotobahub:skills:7a4429db-c5f2-50a1-a54d-a0db30993a21:id",
+        "kotobahub:skills:d86c252d-b71c-581c-ac32-f661a34c4a3e:id",
+        "kotobahub:skills:dfa8d540-1fd9-57bb-9702-a7894c9205f4:id"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "ed0fdf0100aacb597059027feca2b2befe6c0815b7a39274da5b37b8da86c067"
+    },
+    {
+      "chunk_id": "chunk_deedc2420e7dedae0ecaa886ce5c72666cbb59a1006004400040cbe419535ab6",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:5e8251e5-cc69-50a3-88de-4877451e7e05:id",
+        "kotobahub:lesson_content_blocks:7359c406-ddf0-530f-b980-1baec6792495:id",
+        "kotobahub:lesson_content_blocks:7d352b3b-9f48-53ce-a6a8-c042119625e4:id",
+        "kotobahub:lesson_content_blocks:eacf2108-8aab-5c6b-a161-43fc4887013c:id",
+        "kotobahub:lesson_content_blocks:f1927fba-60bd-543d-ab3e-4d49f5c5ceb0:id",
+        "kotobahub:skills:00717101-aff1-5baa-b271-257f8920a136:id"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "63e4aa5ffb5f000182c263f1a85cb4415ac0fe62c9b9414f751be0d1e79fbf7e"
+    },
+    {
+      "chunk_id": "chunk_41cabf71c5e700711b00812656ecc99d0145010abdae3e350681ed9e6c1c1807",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:4133f29f-c96b-510c-a9c5-84b777868460:en",
+        "kotobahub:lesson_content_blocks:42f68dfa-d99f-5bc5-8d3c-cc84113485d0:en",
+        "kotobahub:lesson_content_blocks:6a661297-679e-5d65-a9f9-8d2f32f29edf:en",
+        "kotobahub:lesson_content_blocks:8090e234-f316-575e-ba39-57a59cccdddc:en",
+        "kotobahub:lesson_content_blocks:8297b567-49b5-5505-a168-18d41d3ffd75:en",
+        "kotobahub:lesson_content_blocks:87eba7a4-20a5-5b86-88bb-73801a250b09:en",
+        "kotobahub:lesson_content_blocks:973640e6-0a51-54e9-8181-471aa4b1e73c:en",
+        "kotobahub:lesson_content_blocks:c341e4de-3c54-5ab6-8e4b-8987bdb67c0e:en",
+        "kotobahub:lesson_content_blocks:eb25e125-685b-5e97-981a-09f701dae782:en"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "f5acaea56521ec3a9f4e0ed17ee959a45e7318261fdefb64d1abbc6e81384e61"
+    },
+    {
+      "chunk_id": "chunk_123a4bf19c33a37046a27b17f869e03f81c3250e961e542337dd4be7e0343c09",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:48049fcd-18eb-5408-96b4-3fe0d7c5b157:en",
+        "kotobahub:lesson_content_blocks:4f8f86d5-96d7-58ba-a703-1f873c28bffb:en",
+        "kotobahub:lesson_content_blocks:56d57584-eef5-5ced-adfe-28b363091915:en",
+        "kotobahub:lesson_content_blocks:8297b567-49b5-5505-a168-18d41d3ffd75:en",
+        "kotobahub:lesson_content_blocks:87eba7a4-20a5-5b86-88bb-73801a250b09:en",
+        "kotobahub:lesson_content_blocks:dfa29085-7639-5aca-8a6f-b297b16ff7b2:en",
+        "kotobahub:skills:03858242-993f-57cf-b6db-5b08826aeeff:en",
+        "kotobahub:skills:058b3044-83d7-5fe5-bcd3-3b648b2b9a34:en",
+        "kotobahub:skills:566f065e-b13d-522e-8109-f8a0f1f863ff:en",
+        "kotobahub:skills:c78756f2-6935-57a1-81c1-0061ca5aa199:en"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "6f668bdfbccd8290dffde499f080c9d51dec621258fa294f8ef87dcab3f16c81"
+    },
+    {
+      "chunk_id": "chunk_dcfcbd8fbca06e9cc7157508f449a8b4b6a7528f71f9db22785930503789d33f",
+      "source_ids": [
+        "kotobahub:skills:566f065e-b13d-522e-8109-f8a0f1f863ff:en",
+        "kotobahub:skills:c78756f2-6935-57a1-81c1-0061ca5aa199:en",
+        "kotobahub:skills:ce806477-8abe-56fe-9a6e-a1f11abfc8e1:en",
+        "kotobahub:skills:e4256c2b-c985-5367-b8f3-4ff25bee3365:en",
+        "kotobahub:skills:ff6cbeaa-0691-5b81-b0b8-294042eb24f5:en"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "50baaa7d8bd00a438cca060616a9248f71be4cb87a20581c5e653485b578fc69"
+    },
+    {
+      "chunk_id": "chunk_27708a5962a05208eb1cfa05b57ad3c01a143d5c77025ecf99642e4176d804e1",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:4133f29f-c96b-510c-a9c5-84b777868460:id",
+        "kotobahub:lesson_content_blocks:42f68dfa-d99f-5bc5-8d3c-cc84113485d0:id",
+        "kotobahub:lesson_content_blocks:56d57584-eef5-5ced-adfe-28b363091915:id",
+        "kotobahub:lesson_content_blocks:6a661297-679e-5d65-a9f9-8d2f32f29edf:id",
+        "kotobahub:lesson_content_blocks:8090e234-f316-575e-ba39-57a59cccdddc:id",
+        "kotobahub:lesson_content_blocks:8297b567-49b5-5505-a168-18d41d3ffd75:id",
+        "kotobahub:lesson_content_blocks:87eba7a4-20a5-5b86-88bb-73801a250b09:id",
+        "kotobahub:lesson_content_blocks:973640e6-0a51-54e9-8181-471aa4b1e73c:id",
+        "kotobahub:lesson_content_blocks:c341e4de-3c54-5ab6-8e4b-8987bdb67c0e:id",
+        "kotobahub:lesson_content_blocks:eb25e125-685b-5e97-981a-09f701dae782:id"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "2a3247dba7157b01c7cb8390b6fae77d31a637eae0325d0a8f2f45f17d7a6af8"
+    },
+    {
+      "chunk_id": "chunk_bf08b63929287b6698a51a41b9ccd9025989162c197f7eaef90264f0346dce2a",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:48049fcd-18eb-5408-96b4-3fe0d7c5b157:id",
+        "kotobahub:lesson_content_blocks:4f8f86d5-96d7-58ba-a703-1f873c28bffb:id",
+        "kotobahub:lesson_content_blocks:56d57584-eef5-5ced-adfe-28b363091915:id",
+        "kotobahub:lesson_content_blocks:dfa29085-7639-5aca-8a6f-b297b16ff7b2:id",
+        "kotobahub:skills:03858242-993f-57cf-b6db-5b08826aeeff:id",
+        "kotobahub:skills:058b3044-83d7-5fe5-bcd3-3b648b2b9a34:id",
+        "kotobahub:skills:566f065e-b13d-522e-8109-f8a0f1f863ff:id",
+        "kotobahub:skills:c78756f2-6935-57a1-81c1-0061ca5aa199:id",
+        "kotobahub:skills:ce806477-8abe-56fe-9a6e-a1f11abfc8e1:id",
+        "kotobahub:skills:e4256c2b-c985-5367-b8f3-4ff25bee3365:id",
+        "kotobahub:skills:ff6cbeaa-0691-5b81-b0b8-294042eb24f5:id"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "7a6a5e12686ac40665c61146c6cb50b74abde061c0f9f9e301b290540c1335a2"
+    },
+    {
+      "chunk_id": "chunk_97ac3b9b88e94ba992c2f1d7a02e94db1d6f8cc2fc5558b87c75f8ab43a753a3",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:1bf1cdb6-3d24-52bc-8137-833a7ddf478b:en",
+        "kotobahub:lesson_content_blocks:2d993530-0991-5719-b3e0-0d444233841d:en",
+        "kotobahub:lesson_content_blocks:449f5b38-734e-5008-a294-f3566a0b536f:en",
+        "kotobahub:lesson_content_blocks:61fd1c4f-044f-5295-97e7-7509b2a84aaa:en",
+        "kotobahub:lesson_content_blocks:6c940faf-ffeb-59e4-9241-d8ce95c00d84:en",
+        "kotobahub:lesson_content_blocks:8fb016d5-d838-5476-a62c-f8d0185511fe:en",
+        "kotobahub:lesson_content_blocks:c84b678a-a719-560e-8979-84c03e778d5b:en",
+        "kotobahub:lesson_content_blocks:fcdcb903-d761-5d89-8110-150eca156b32:en",
+        "kotobahub:skills:3c9f0699-7dd9-5166-b85e-a8a08a6c5810:en",
+        "kotobahub:skills:b4100ac7-f7a4-5412-9f43-1a3f5e05ab8f:en"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "d34bfec703a5bb2125ebd163140d7b347d52af7fae4ebae77e8fe7fbba08686e"
+    },
+    {
+      "chunk_id": "chunk_7114b57418d42aaf1addd983afe4861ac0a78454e255a707896bfae51a246066",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:7334a89c-ab92-5891-84e2-15440de24b52:en",
+        "kotobahub:lesson_content_blocks:8c5857ce-52f6-5c49-bb83-e1a575a5dedd:en",
+        "kotobahub:lesson_content_blocks:92eea960-5d7d-5db1-94ad-97a767afccca:en",
+        "kotobahub:lesson_content_blocks:9d5be090-c49c-5bd6-8d58-b8fdc65d8c7d:en",
+        "kotobahub:lesson_content_blocks:c84b678a-a719-560e-8979-84c03e778d5b:en",
+        "kotobahub:skills:b033b2e3-3bd5-5eb0-9d7d-8f1ba7968097:en"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "e86f1012afea2a9a407e0b71839decf6bbb7cf796862edec4448562b0c2958e2"
+    },
+    {
+      "chunk_id": "chunk_24b66026224ab8cea92884ad8d05c3e95a4b04fe3fc39cd891c8e9a20481f9b3",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:1bf1cdb6-3d24-52bc-8137-833a7ddf478b:id",
+        "kotobahub:lesson_content_blocks:2d993530-0991-5719-b3e0-0d444233841d:id",
+        "kotobahub:lesson_content_blocks:449f5b38-734e-5008-a294-f3566a0b536f:id",
+        "kotobahub:lesson_content_blocks:61fd1c4f-044f-5295-97e7-7509b2a84aaa:id",
+        "kotobahub:lesson_content_blocks:6c940faf-ffeb-59e4-9241-d8ce95c00d84:id",
+        "kotobahub:lesson_content_blocks:8fb016d5-d838-5476-a62c-f8d0185511fe:id",
+        "kotobahub:lesson_content_blocks:9d5be090-c49c-5bd6-8d58-b8fdc65d8c7d:id",
+        "kotobahub:lesson_content_blocks:c84b678a-a719-560e-8979-84c03e778d5b:id",
+        "kotobahub:lesson_content_blocks:fcdcb903-d761-5d89-8110-150eca156b32:id",
+        "kotobahub:skills:3c9f0699-7dd9-5166-b85e-a8a08a6c5810:id",
+        "kotobahub:skills:b4100ac7-f7a4-5412-9f43-1a3f5e05ab8f:id"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "5a46d1e039bc13b8da83bbb188af0536699ba96954af75f30aef804c5a1dc25c"
+    },
+    {
+      "chunk_id": "chunk_6bcd876009870a294ce53794ab614a753c5f873d3ade0b3176976316b274e791",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:7334a89c-ab92-5891-84e2-15440de24b52:id",
+        "kotobahub:lesson_content_blocks:8c5857ce-52f6-5c49-bb83-e1a575a5dedd:id",
+        "kotobahub:lesson_content_blocks:92eea960-5d7d-5db1-94ad-97a767afccca:id",
+        "kotobahub:lesson_content_blocks:9d5be090-c49c-5bd6-8d58-b8fdc65d8c7d:id",
+        "kotobahub:skills:b033b2e3-3bd5-5eb0-9d7d-8f1ba7968097:id"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "a00f62df7f1288f0e28c1fcca5fc36816f53e93f8c60d76f9d4afd88d3acacf0"
+    },
+    {
+      "chunk_id": "chunk_9f5f13ed3798e192387475b8943a7a3282cd5f864c10645c512224d183db456c",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:408cabb8-f98b-5790-b148-a63105959acc:en",
+        "kotobahub:lesson_content_blocks:4f29fe3c-f9a9-55dc-9f8a-23ad72bbd103:en",
+        "kotobahub:lesson_content_blocks:614f3ca8-f6a7-56dd-a7db-b3fc9a7fd421:en",
+        "kotobahub:lesson_content_blocks:84f674bd-0a0f-510c-8d79-b37a6f9e93f9:en",
+        "kotobahub:lesson_content_blocks:98d37403-db42-5a93-ae32-5b0c83488981:en",
+        "kotobahub:lesson_content_blocks:af5c109e-694a-5641-943c-b273df623f6b:en",
+        "kotobahub:lesson_content_blocks:d902f1f1-f3b2-56a3-a17e-ecc62ec82dec:en",
+        "kotobahub:lesson_content_blocks:f3d8665c-0c60-5962-b901-264d3515b47a:en",
+        "kotobahub:lesson_content_blocks:fad6a8ce-5096-5358-87f4-29c9b4082d2f:en",
+        "kotobahub:skills:b595dbd4-0d74-5f48-bede-ebb9c84e82e0:en",
+        "kotobahub:skills:ffbabe49-ec2b-509c-b432-0364601dd856:en"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "de8f330a8221bc14d09d86efbb664a9931df6d707dd9ebfda28181edd51451a5"
+    },
+    {
+      "chunk_id": "chunk_73289ee958c95ce6a122a5199656f7fabd4bcb50d2215feb3b2ac79d0dad1af8",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:4f29fe3c-f9a9-55dc-9f8a-23ad72bbd103:en",
+        "kotobahub:lesson_content_blocks:a2889bcb-75fb-5760-9fff-3d35399e0be0:en",
+        "kotobahub:lesson_content_blocks:e491e20b-98da-56af-a6fd-2e6fcbf8dce8:en",
+        "kotobahub:lesson_content_blocks:f384ff22-134b-5542-9be0-db7b543225eb:en",
+        "kotobahub:lesson_content_blocks:f7ff8159-de6a-5615-b679-03f9e42dd6a1:en",
+        "kotobahub:lesson_content_blocks:fad6a8ce-5096-5358-87f4-29c9b4082d2f:en",
+        "kotobahub:skills:f3518262-9667-5170-b5d2-4eb1ec9b7ecf:en",
+        "kotobahub:skills:ffbabe49-ec2b-509c-b432-0364601dd856:en"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "def568b42d3bcb9b6ef3e3d659f282aa2f86f28e6da27731c8b3922743c2d8dc"
+    },
+    {
+      "chunk_id": "chunk_df3a89a5082d95e0799e0e099f5179f79d9af13f7ea49e2f3771a1770e041454",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:408cabb8-f98b-5790-b148-a63105959acc:id",
+        "kotobahub:lesson_content_blocks:4f29fe3c-f9a9-55dc-9f8a-23ad72bbd103:id",
+        "kotobahub:lesson_content_blocks:614f3ca8-f6a7-56dd-a7db-b3fc9a7fd421:id",
+        "kotobahub:lesson_content_blocks:84f674bd-0a0f-510c-8d79-b37a6f9e93f9:id",
+        "kotobahub:lesson_content_blocks:98d37403-db42-5a93-ae32-5b0c83488981:id",
+        "kotobahub:lesson_content_blocks:af5c109e-694a-5641-943c-b273df623f6b:id",
+        "kotobahub:lesson_content_blocks:d902f1f1-f3b2-56a3-a17e-ecc62ec82dec:id",
+        "kotobahub:lesson_content_blocks:e491e20b-98da-56af-a6fd-2e6fcbf8dce8:id",
+        "kotobahub:lesson_content_blocks:f3d8665c-0c60-5962-b901-264d3515b47a:id",
+        "kotobahub:lesson_content_blocks:fad6a8ce-5096-5358-87f4-29c9b4082d2f:id",
+        "kotobahub:skills:b595dbd4-0d74-5f48-bede-ebb9c84e82e0:id",
+        "kotobahub:skills:ffbabe49-ec2b-509c-b432-0364601dd856:id"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "190c0d3074f714390a7777439fd324e8c6012226866452b08150003237ed95e6"
+    },
+    {
+      "chunk_id": "chunk_d88e0583a710eff5beab82b9cd650b5a514227c5961240dfef156f35ab1c9c47",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:a2889bcb-75fb-5760-9fff-3d35399e0be0:id",
+        "kotobahub:lesson_content_blocks:e491e20b-98da-56af-a6fd-2e6fcbf8dce8:id",
+        "kotobahub:lesson_content_blocks:f384ff22-134b-5542-9be0-db7b543225eb:id",
+        "kotobahub:lesson_content_blocks:f7ff8159-de6a-5615-b679-03f9e42dd6a1:id",
+        "kotobahub:skills:f3518262-9667-5170-b5d2-4eb1ec9b7ecf:id"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "fc71abf402f05487bae8c3b0746216545c8cf36b570934ccced37cac058d2294"
+    },
+    {
+      "chunk_id": "chunk_81bc324e50daff4dffc4d46123c3c1a5ad05edda3b9a55cb6d9d18a8197f19de",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:00750a25-8e60-5559-9a40-8c23a95ff629:en",
+        "kotobahub:lesson_content_blocks:0ecf2c1b-cf4d-5360-9439-c70dca77c65f:en",
+        "kotobahub:lesson_content_blocks:2d909926-aa52-5f24-bcdc-7f6ae8ab81fd:en",
+        "kotobahub:lesson_content_blocks:2e5dece7-867e-5d92-adb7-df7c88ad9d98:en",
+        "kotobahub:lesson_content_blocks:3140428f-17c8-5125-8eaa-576afdca065c:en",
+        "kotobahub:lesson_content_blocks:40a4806b-8415-5f3d-8510-193c10715420:en",
+        "kotobahub:lesson_content_blocks:7a5a2b4d-68ec-54a3-8319-96d81e6d964c:en",
+        "kotobahub:lesson_content_blocks:c9ea96d9-616d-5d94-983e-39c2f893693a:en",
+        "kotobahub:lesson_content_blocks:f34d44aa-668e-5541-8bc9-5f5fc325a7c6:en"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "c529de6c174dccc2993dca9d86c57f1cfc5b978faf51e6eb1321b780b591adda"
+    },
+    {
+      "chunk_id": "chunk_751f5359ff1c8022ab825936fddb8f0e470e410ac32338448faa04195c79c4e8",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:00750a25-8e60-5559-9a40-8c23a95ff629:en",
+        "kotobahub:lesson_content_blocks:fb17073f-0cc6-5830-9d0e-0befd268e58b:en",
+        "kotobahub:skills:1bd56728-c982-562c-8279-2da37ab72c48:en",
+        "kotobahub:skills:4900642e-6413-527c-8cd7-4b83af2c744f:en",
+        "kotobahub:skills:5262ef12-7e48-5ebb-abe8-803bd706b954:en",
+        "kotobahub:skills:612f3982-ca87-5890-9b1b-1586a85dedfe:en",
+        "kotobahub:skills:6752d3ab-3d0e-5fec-9b74-6d63610bbb25:en",
+        "kotobahub:skills:7459f876-8411-5e28-92fc-bbd5c923241a:en",
+        "kotobahub:skills:9b7b18db-1bb4-51cf-821a-7d278089a448:en",
+        "kotobahub:skills:9d27f6f4-c171-5e43-af28-d54b95b17343:en",
+        "kotobahub:skills:afcf7fbf-dd1b-5558-ad47-f5147f08e599:en"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "f286c4a859bae12a08901b78465c563d730c93a32f6c8e33d7808653923923df"
+    },
+    {
+      "chunk_id": "chunk_728b2b880d1f3a087f97e4142d346f355f15844bda3606aaa9c23f1a17e44db3",
+      "source_ids": [
+        "kotobahub:skills:9d27f6f4-c171-5e43-af28-d54b95b17343:en",
+        "kotobahub:skills:afcf7fbf-dd1b-5558-ad47-f5147f08e599:en",
+        "kotobahub:skills:b0f75d08-7d3c-5f76-85b6-b4f38ab15752:en"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "860054d5c1f86040dc14717fb66e12bedb80286cfb6723197b92d49c6be0f73d"
+    },
+    {
+      "chunk_id": "chunk_fc8953809aa27190fff3713dffdd2e63a636cb2c279c543d9b5ebfc3d8986907",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:00750a25-8e60-5559-9a40-8c23a95ff629:id",
+        "kotobahub:lesson_content_blocks:0ecf2c1b-cf4d-5360-9439-c70dca77c65f:id",
+        "kotobahub:lesson_content_blocks:2d909926-aa52-5f24-bcdc-7f6ae8ab81fd:id",
+        "kotobahub:lesson_content_blocks:2e5dece7-867e-5d92-adb7-df7c88ad9d98:id",
+        "kotobahub:lesson_content_blocks:3140428f-17c8-5125-8eaa-576afdca065c:id",
+        "kotobahub:lesson_content_blocks:40a4806b-8415-5f3d-8510-193c10715420:id",
+        "kotobahub:lesson_content_blocks:7a5a2b4d-68ec-54a3-8319-96d81e6d964c:id",
+        "kotobahub:lesson_content_blocks:c9ea96d9-616d-5d94-983e-39c2f893693a:id",
+        "kotobahub:lesson_content_blocks:f34d44aa-668e-5541-8bc9-5f5fc325a7c6:id",
+        "kotobahub:lesson_content_blocks:fb17073f-0cc6-5830-9d0e-0befd268e58b:id"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "1320085c407e98a08f1612e581cdb9eec20c272c3d47a122e380643facc6898e"
+    },
+    {
+      "chunk_id": "chunk_1a6079db6546e1673c4fc3e07fcdff153f85a000d9d0539cde82edb0f6ab5600",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:fb17073f-0cc6-5830-9d0e-0befd268e58b:id",
+        "kotobahub:skills:1bd56728-c982-562c-8279-2da37ab72c48:id",
+        "kotobahub:skills:4900642e-6413-527c-8cd7-4b83af2c744f:id",
+        "kotobahub:skills:5262ef12-7e48-5ebb-abe8-803bd706b954:id",
+        "kotobahub:skills:612f3982-ca87-5890-9b1b-1586a85dedfe:id",
+        "kotobahub:skills:6752d3ab-3d0e-5fec-9b74-6d63610bbb25:id",
+        "kotobahub:skills:7459f876-8411-5e28-92fc-bbd5c923241a:id",
+        "kotobahub:skills:9b7b18db-1bb4-51cf-821a-7d278089a448:id",
+        "kotobahub:skills:9d27f6f4-c171-5e43-af28-d54b95b17343:id",
+        "kotobahub:skills:afcf7fbf-dd1b-5558-ad47-f5147f08e599:id",
+        "kotobahub:skills:b0f75d08-7d3c-5f76-85b6-b4f38ab15752:id"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "16ad74fe604bcd44471b2167923b8b58758a84c7055c7f01c0658d3ed9aefb6e"
+    },
+    {
+      "chunk_id": "chunk_f73f88f639a78d1f6f7c2b47dd20519190fd114595d63cbf4b52d2c6c1796e85",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:0029e27a-0239-5367-b210-e9ccb6002810:en",
+        "kotobahub:lesson_content_blocks:03e50c24-709e-5aea-abd2-635ceeb73181:en",
+        "kotobahub:lesson_content_blocks:69081dd1-ca8e-575a-947b-831f734032b7:en",
+        "kotobahub:lesson_content_blocks:8d2a8ce7-9933-5d47-b92e-3f8aac73af14:en",
+        "kotobahub:lesson_content_blocks:98ffd66a-f9e8-55b3-ab83-bf05d67abc64:en",
+        "kotobahub:lesson_content_blocks:a2cd6319-a76e-5eac-af30-acb82354b3ff:en",
+        "kotobahub:lesson_content_blocks:ba64ccf8-4721-5449-a138-0fc4bb67baed:en",
+        "kotobahub:lesson_content_blocks:c2627f8c-174e-5cc4-95b6-6d0e6080cff3:en",
+        "kotobahub:lesson_content_blocks:d4f99443-ef21-545c-bd05-829f91385478:en",
+        "kotobahub:skills:147ff50a-ec09-5e8a-9021-662d8dfde637:en",
+        "kotobahub:skills:7a9abccf-7cf8-58c5-b7a4-4d9902a038c4:en"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "d958df71a93ff11d0afd4f8d0f416830aff72e9bbcc9faa698c39a5b72f65dfd"
+    },
+    {
+      "chunk_id": "chunk_94bf1d5a33147c5ab44cbdd00fcdc1c7dbe65e3abb95d40604ff4728729bcfd4",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:69081dd1-ca8e-575a-947b-831f734032b7:en",
+        "kotobahub:lesson_content_blocks:8a84db50-f059-558c-b396-80b218a6234e:en",
+        "kotobahub:lesson_content_blocks:a55955fa-f5dd-5dc4-b3cb-3630be89b549:en",
+        "kotobahub:lesson_content_blocks:ceb3b9d9-3bae-544a-9267-0e644ed18140:en",
+        "kotobahub:skills:513ca7d0-7579-53f1-b3fd-d4f064337f60:en"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "77336c9e395c3ffb6c5271a0eee7e15cab28a7faa2d21b649c5eae064437dd52"
+    },
+    {
+      "chunk_id": "chunk_43c40bfb32ec2861147261b0f7e1cb820505fd8530bb059d28e4b7e3aa17ff7b",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:0029e27a-0239-5367-b210-e9ccb6002810:id",
+        "kotobahub:lesson_content_blocks:03e50c24-709e-5aea-abd2-635ceeb73181:id",
+        "kotobahub:lesson_content_blocks:69081dd1-ca8e-575a-947b-831f734032b7:id",
+        "kotobahub:lesson_content_blocks:8d2a8ce7-9933-5d47-b92e-3f8aac73af14:id",
+        "kotobahub:lesson_content_blocks:98ffd66a-f9e8-55b3-ab83-bf05d67abc64:id",
+        "kotobahub:lesson_content_blocks:a2cd6319-a76e-5eac-af30-acb82354b3ff:id",
+        "kotobahub:lesson_content_blocks:ba64ccf8-4721-5449-a138-0fc4bb67baed:id",
+        "kotobahub:lesson_content_blocks:c2627f8c-174e-5cc4-95b6-6d0e6080cff3:id",
+        "kotobahub:lesson_content_blocks:d4f99443-ef21-545c-bd05-829f91385478:id",
+        "kotobahub:skills:147ff50a-ec09-5e8a-9021-662d8dfde637:id",
+        "kotobahub:skills:7a9abccf-7cf8-58c5-b7a4-4d9902a038c4:id"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "c927fef8e372482358869780f9b94dfd1d27400abf1907d5e1ad9b175f5e822a"
+    },
+    {
+      "chunk_id": "chunk_3d9eebb62e7282c56bce1915e40bb3738db6cb3844d916bbd9b9d3535647528c",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:69081dd1-ca8e-575a-947b-831f734032b7:id",
+        "kotobahub:lesson_content_blocks:8a84db50-f059-558c-b396-80b218a6234e:id",
+        "kotobahub:lesson_content_blocks:a55955fa-f5dd-5dc4-b3cb-3630be89b549:id",
+        "kotobahub:lesson_content_blocks:ceb3b9d9-3bae-544a-9267-0e644ed18140:id",
+        "kotobahub:skills:513ca7d0-7579-53f1-b3fd-d4f064337f60:id"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "1fb87d4edcb03b2f49cfdfae95de37a7334b563603d25baf6cf41e1e32b43c8a"
+    },
+    {
+      "chunk_id": "chunk_d79ab315ed4e6c2d8afcef7636e72f7738277e741f629aaab73e3f41ffaf5042",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:0acabb48-553f-5fa2-94e8-ed985f84a5a2:en",
+        "kotobahub:lesson_content_blocks:5df4167d-cdcc-56ae-bffe-822ace3f713e:en",
+        "kotobahub:lesson_content_blocks:6f922a9f-9906-56a8-9494-340b72ce17dc:en",
+        "kotobahub:lesson_content_blocks:7538bc66-2b57-5df0-a35f-ef1ed663fd45:en",
+        "kotobahub:lesson_content_blocks:bcbcc850-11dc-5808-922e-551b3f308e48:en",
+        "kotobahub:lesson_content_blocks:e75f3400-8cd1-52c1-8bc7-4c2d30c16cfa:en",
+        "kotobahub:lesson_content_blocks:fb10b09b-faa8-5abe-997f-7ce46da6a81d:en"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "3cb2671bd1cf9cdd262aad49c365041fdb35b70ed73a112d51c77e590e76b469"
+    },
+    {
+      "chunk_id": "chunk_5ecb127eaaad226fd8e9eeb2edc07d6764fa5208ac288df04758c0534eaf6941",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:6f922a9f-9906-56a8-9494-340b72ce17dc:en",
+        "kotobahub:lesson_content_blocks:76f96f2e-f535-582c-8698-1ffbe8070482:en",
+        "kotobahub:lesson_content_blocks:774e80b2-9712-53f8-b7d8-782894807039:en",
+        "kotobahub:lesson_content_blocks:b9598674-f52c-5116-869b-95c8687ae16d:en",
+        "kotobahub:lesson_content_blocks:e75f3400-8cd1-52c1-8bc7-4c2d30c16cfa:en",
+        "kotobahub:skills:080b4f0e-f614-5d27-92cd-5153668cf7c4:en",
+        "kotobahub:skills:0bb89782-a7ac-58c0-8461-5b24070b2b5a:en",
+        "kotobahub:skills:110f3b70-54fa-57d5-bcb0-4dc6d6f3a051:en",
+        "kotobahub:skills:6b073d44-450f-5477-a85b-50c815e39a8e:en",
+        "kotobahub:skills:8a02b482-cd48-5c07-9eab-2c836d7fc208:en",
+        "kotobahub:skills:c69201b0-a1aa-55e9-85d4-acc40300a365:en",
+        "kotobahub:skills:cf3391b8-1fa7-5622-a193-c192731e93bf:en"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "74ab47c99e7f74ff4d8577c4a9a359bc916649acac8304ea372c531d08774000"
+    },
+    {
+      "chunk_id": "chunk_7c868a1f89cdbfd99c3375d109cb7323b648861918143dbb6dc3bfcb9a6abe15",
+      "source_ids": [
+        "kotobahub:skills:c69201b0-a1aa-55e9-85d4-acc40300a365:en",
+        "kotobahub:skills:cf3391b8-1fa7-5622-a193-c192731e93bf:en",
+        "kotobahub:skills:d462d224-7999-5e7c-b4ac-e31e4a9bc5e8:en",
+        "kotobahub:skills:d9bcbedd-ed21-553f-9594-903f0555ac27:en"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "6519bb39f269390a01b54ea09bf6d86e8bc416ef673f9d1c635465ac69189c0c"
+    },
+    {
+      "chunk_id": "chunk_ed4ec3282dea54b7cbf77aa3d8c2652475e7f8ffc5563d71fa50bc8d1307292b",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:0acabb48-553f-5fa2-94e8-ed985f84a5a2:id",
+        "kotobahub:lesson_content_blocks:5df4167d-cdcc-56ae-bffe-822ace3f713e:id",
+        "kotobahub:lesson_content_blocks:6f922a9f-9906-56a8-9494-340b72ce17dc:id",
+        "kotobahub:lesson_content_blocks:7538bc66-2b57-5df0-a35f-ef1ed663fd45:id",
+        "kotobahub:lesson_content_blocks:774e80b2-9712-53f8-b7d8-782894807039:id",
+        "kotobahub:lesson_content_blocks:b9598674-f52c-5116-869b-95c8687ae16d:id",
+        "kotobahub:lesson_content_blocks:bcbcc850-11dc-5808-922e-551b3f308e48:id",
+        "kotobahub:lesson_content_blocks:e75f3400-8cd1-52c1-8bc7-4c2d30c16cfa:id",
+        "kotobahub:lesson_content_blocks:fb10b09b-faa8-5abe-997f-7ce46da6a81d:id"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "25e74ca894e899130bf099a8d4a73d270d6a3015719e43383db1558c99f5a45f"
+    },
+    {
+      "chunk_id": "chunk_5203d998db60f13b95f42051bc108e3708fad5f19e1f0553f7c8bd12d5187a5e",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:76f96f2e-f535-582c-8698-1ffbe8070482:id",
+        "kotobahub:skills:080b4f0e-f614-5d27-92cd-5153668cf7c4:id",
+        "kotobahub:skills:0bb89782-a7ac-58c0-8461-5b24070b2b5a:id",
+        "kotobahub:skills:110f3b70-54fa-57d5-bcb0-4dc6d6f3a051:id",
+        "kotobahub:skills:6b073d44-450f-5477-a85b-50c815e39a8e:id",
+        "kotobahub:skills:8a02b482-cd48-5c07-9eab-2c836d7fc208:id",
+        "kotobahub:skills:c69201b0-a1aa-55e9-85d4-acc40300a365:id",
+        "kotobahub:skills:cf3391b8-1fa7-5622-a193-c192731e93bf:id",
+        "kotobahub:skills:d462d224-7999-5e7c-b4ac-e31e4a9bc5e8:id",
+        "kotobahub:skills:d9bcbedd-ed21-553f-9594-903f0555ac27:id"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "2df7a6beb07eeea7b4ec04e57cab6a4e4e98f5c2f657282e5f0c59462e83a1bc"
+    },
+    {
+      "chunk_id": "chunk_2b9c934e187ed3a64868187529b84ce9a306f1260a08a6199cb9aada94e3f76b",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:5aa61d57-4089-5699-9d7b-87abd24a04fa:en",
+        "kotobahub:lesson_content_blocks:d422d202-e6ec-5a60-a935-28b21512e1b3:en",
+        "kotobahub:lesson_content_blocks:f9a516ba-30b2-5057-b9d3-495c287595dd:en",
+        "kotobahub:lesson_content_blocks:fe2fcf6b-4df2-5218-b6d6-baafde53b3b2:en",
+        "kotobahub:skills:dc1313a9-05be-5de6-8b5b-77333c55970a:en"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "e5d74ed39ba633f11a4b2e6686d397d962275e55012c04a425bf12aaee3b8a0d"
+    },
+    {
+      "chunk_id": "chunk_461f26e3ae7b1ca69f8fc3820f4e215b86582e5e1a7a7c31e94b4c8ec1994b41",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:17b5556c-7a93-598e-9188-258c28c55cce:en",
+        "kotobahub:lesson_content_blocks:1d700fea-bc6c-59e1-8cb7-61554436aef7:en",
+        "kotobahub:lesson_content_blocks:a22e1c52-f059-5404-b5dd-8b8434d1f4ef:en",
+        "kotobahub:skills:339e3572-7e44-5321-b448-7bf2d1c13d86:en"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "b7e09dff38505fc1e0a811ba6db3e2fc574ab25d24a1c5fd5d38649a4389805c"
+    },
+    {
+      "chunk_id": "chunk_882a9f80c0a377ef552c73c4a73de03587a7a7b4b4f1af0b737c40ebd94c28b7",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:0bc35291-4fb2-59aa-837b-8951a62c49e9:en",
+        "kotobahub:lesson_content_blocks:19be5ef0-9c2d-5225-985c-0a61ce8e0b31:en",
+        "kotobahub:lesson_content_blocks:1cd4d194-aabc-5f79-8a6b-ab99bca54ab0:en",
+        "kotobahub:lesson_content_blocks:2721768a-be80-54b6-a578-5dd059a26df1:en",
+        "kotobahub:lesson_content_blocks:8caf485b-556a-5c2a-a5a6-0c38609f6a54:en",
+        "kotobahub:skills:95730e7b-690c-5bcf-9352-b4dac49e0894:en"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "f9c0bda12871ed63f66543a6366e034d539f148661bd1333cea1396df5d6e222"
+    },
+    {
+      "chunk_id": "chunk_2de5a5c4b41f5795df83ebde3e594e32be0a1ec30fdbdbf4e796deddf1aed246",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:5aa61d57-4089-5699-9d7b-87abd24a04fa:id",
+        "kotobahub:lesson_content_blocks:d422d202-e6ec-5a60-a935-28b21512e1b3:id",
+        "kotobahub:lesson_content_blocks:f9a516ba-30b2-5057-b9d3-495c287595dd:id",
+        "kotobahub:lesson_content_blocks:fe2fcf6b-4df2-5218-b6d6-baafde53b3b2:id",
+        "kotobahub:skills:dc1313a9-05be-5de6-8b5b-77333c55970a:id"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "98b35651f0e8339f8cfef7924f9dc9c00e5e6e092d0b730949d5de7ff3c6a00f"
+    },
+    {
+      "chunk_id": "chunk_1486cb2c371186c1540aa663bb53c0a5be0971e0027f845df26c763fcd661d98",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:17b5556c-7a93-598e-9188-258c28c55cce:id",
+        "kotobahub:lesson_content_blocks:1d700fea-bc6c-59e1-8cb7-61554436aef7:id",
+        "kotobahub:lesson_content_blocks:a22e1c52-f059-5404-b5dd-8b8434d1f4ef:id",
+        "kotobahub:skills:339e3572-7e44-5321-b448-7bf2d1c13d86:id"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "2f5d8453cdf3b1952d1fb0c77254cc78a5c1387c5158b96123c266aaac27a761"
+    },
+    {
+      "chunk_id": "chunk_bbabd8eed793289c130bef1275f64ce6cf64a57ab15783373145f79d5f1bd2e0",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:0bc35291-4fb2-59aa-837b-8951a62c49e9:id",
+        "kotobahub:lesson_content_blocks:19be5ef0-9c2d-5225-985c-0a61ce8e0b31:id",
+        "kotobahub:lesson_content_blocks:1cd4d194-aabc-5f79-8a6b-ab99bca54ab0:id",
+        "kotobahub:lesson_content_blocks:2721768a-be80-54b6-a578-5dd059a26df1:id",
+        "kotobahub:lesson_content_blocks:8caf485b-556a-5c2a-a5a6-0c38609f6a54:id",
+        "kotobahub:skills:95730e7b-690c-5bcf-9352-b4dac49e0894:id"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "724e630b175d2847f27d3eb2a3da5ef079d2a8ad35938513220504315695c234"
+    },
+    {
+      "chunk_id": "chunk_b8615660d1ae3ca55813ee3bbe05bdfd8f53c77373a0390cc0ebce84217b061c",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:3790b866-9adc-5f02-8d0b-1766795cd7b6:en",
+        "kotobahub:lesson_content_blocks:92ca36e6-8a28-535c-a836-3ce07d009983:en",
+        "kotobahub:lesson_content_blocks:a37fc206-6110-5c5e-909e-fbfb2772d97f:en",
+        "kotobahub:lesson_content_blocks:a9cca674-78aa-51ba-abac-2a1a9c2e01af:en",
+        "kotobahub:lesson_content_blocks:afb996eb-5d70-59ae-ab61-e03fd38a04cc:en",
+        "kotobahub:lesson_content_blocks:cd0a4775-51d7-5eb4-b67f-d17fadf151c0:en",
+        "kotobahub:lesson_content_blocks:f735b3a5-5c48-51ec-b56f-7372d30df451:en",
+        "kotobahub:skills:11435ab2-297f-5dff-afe5-8e864891a64e:en"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "62d59e30ac70657a854ef77a6064b4d2daf3bd2c471dd1734c3c122182eb0936"
+    },
+    {
+      "chunk_id": "chunk_fdba43a2c52ff79416ae6ede0de41a2706730aa2815ed90471155c54c6679035",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:491c4e4c-f6e0-5e70-a398-ccc787fc1da2:en",
+        "kotobahub:lesson_content_blocks:74917130-c00d-557c-bd19-db328f58a939:en",
+        "kotobahub:lesson_content_blocks:b5ac9c2a-c1ff-576a-ac56-3b53f9c101a8:en",
+        "kotobahub:lesson_content_blocks:ce258ffc-6a16-5a5c-8a5d-09174aafd7e3:en",
+        "kotobahub:skills:162d5cac-0c45-5a09-8a1c-f9d8c3533cc9:en",
+        "kotobahub:skills:4398dad5-6597-5f38-a951-78c8650f36be:en",
+        "kotobahub:skills:5c7cc2d1-116c-583f-96a6-b206c1bbdd86:en",
+        "kotobahub:skills:782a2608-b858-5fe5-9b88-6e97d061c6b8:en",
+        "kotobahub:skills:90b5552d-f65e-5a13-ba16-cf7653c5bba5:en",
+        "kotobahub:skills:a0f0e73a-118f-588e-9991-2dacdf24ec1e:en",
+        "kotobahub:skills:e1e43e93-2fee-511b-b257-735daea9b302:en"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "7377c08bed9c740c1db290701fc78ed2dffd301bd07adca97b77b431f41627a1"
+    },
+    {
+      "chunk_id": "chunk_bbcd5c23a5a66d59462231cd776883d24cb1abb61a3ecc4ce99b377a0027be6d",
+      "source_ids": [
+        "kotobahub:skills:a0f0e73a-118f-588e-9991-2dacdf24ec1e:en",
+        "kotobahub:skills:e1e43e93-2fee-511b-b257-735daea9b302:en",
+        "kotobahub:skills:ed5b818c-54b7-51f1-8255-02099d7c256b:en"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "a35dcd615b1a5bbe66c1ae54b3b20c8c5cf5ef78671907abaf7ac15a499c37c1"
+    },
+    {
+      "chunk_id": "chunk_b07baed167511161ac4e74d2bb3807aa55ac25b97b9bdba440059f37b9e6a584",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:3790b866-9adc-5f02-8d0b-1766795cd7b6:id",
+        "kotobahub:lesson_content_blocks:92ca36e6-8a28-535c-a836-3ce07d009983:id",
+        "kotobahub:lesson_content_blocks:a37fc206-6110-5c5e-909e-fbfb2772d97f:id",
+        "kotobahub:lesson_content_blocks:a9cca674-78aa-51ba-abac-2a1a9c2e01af:id",
+        "kotobahub:lesson_content_blocks:afb996eb-5d70-59ae-ab61-e03fd38a04cc:id",
+        "kotobahub:lesson_content_blocks:cd0a4775-51d7-5eb4-b67f-d17fadf151c0:id",
+        "kotobahub:lesson_content_blocks:f735b3a5-5c48-51ec-b56f-7372d30df451:id",
+        "kotobahub:skills:11435ab2-297f-5dff-afe5-8e864891a64e:id"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "feceed36f3547a407bff5d5bac1f58a7830ae14dfc2d4b7c975293d670dcd950"
+    },
+    {
+      "chunk_id": "chunk_804a6032d9da60297a83af20ef0373804421595bcc86f4e70e63e2ee8c41bf3e",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:491c4e4c-f6e0-5e70-a398-ccc787fc1da2:id",
+        "kotobahub:lesson_content_blocks:74917130-c00d-557c-bd19-db328f58a939:id",
+        "kotobahub:lesson_content_blocks:afb996eb-5d70-59ae-ab61-e03fd38a04cc:id",
+        "kotobahub:lesson_content_blocks:b5ac9c2a-c1ff-576a-ac56-3b53f9c101a8:id",
+        "kotobahub:lesson_content_blocks:ce258ffc-6a16-5a5c-8a5d-09174aafd7e3:id",
+        "kotobahub:skills:162d5cac-0c45-5a09-8a1c-f9d8c3533cc9:id",
+        "kotobahub:skills:4398dad5-6597-5f38-a951-78c8650f36be:id",
+        "kotobahub:skills:5c7cc2d1-116c-583f-96a6-b206c1bbdd86:id",
+        "kotobahub:skills:782a2608-b858-5fe5-9b88-6e97d061c6b8:id",
+        "kotobahub:skills:90b5552d-f65e-5a13-ba16-cf7653c5bba5:id",
+        "kotobahub:skills:a0f0e73a-118f-588e-9991-2dacdf24ec1e:id",
+        "kotobahub:skills:e1e43e93-2fee-511b-b257-735daea9b302:id"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "e4b14dd45a514c141e0de341123bc7e42a8304b59ed940e8b42acfe72c95109d"
+    },
+    {
+      "chunk_id": "chunk_387b7e3c6219cc5ec61b08272ff6fa005abba0e4f3af0dee68bac42747a6aa6b",
+      "source_ids": [
+        "kotobahub:skills:a0f0e73a-118f-588e-9991-2dacdf24ec1e:id",
+        "kotobahub:skills:e1e43e93-2fee-511b-b257-735daea9b302:id",
+        "kotobahub:skills:ed5b818c-54b7-51f1-8255-02099d7c256b:id"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "c85f45bc9212591deba9860183e06c2f4ce4561a7f062632bf5e2e97889c224a"
+    },
+    {
+      "chunk_id": "chunk_d52b3cd2dc887baefa197d5587e48b78f534644d83f51f08f9412e3843d6b810",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:170438df-1ec0-56ab-b32f-e4a9c95d274d:en",
+        "kotobahub:lesson_content_blocks:5af9a8ca-05fc-5dc8-af89-61b67aac77ef:en",
+        "kotobahub:lesson_content_blocks:71108416-db6e-50e3-a7cb-e21b608c0deb:en",
+        "kotobahub:lesson_content_blocks:771968d4-5001-5531-a031-7cf18de0b8f5:en",
+        "kotobahub:lesson_content_blocks:e55d56d2-053c-52cb-86f5-f1cf1f533da0:en",
+        "kotobahub:skills:8fb31a8f-f8f2-5bdf-8f73-b46d4bf53d0d:en",
+        "kotobahub:skills:a08c3153-03c4-5064-88f9-ad8df281ebe3:en"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "83c46070eb51032c26157caeb987acae0b78f8bde8a01d4e5bbc0293ac4b1b6b"
+    },
+    {
+      "chunk_id": "chunk_3a125a6c5cc40f12824271da82b2fa1d0f6186d64ae1eaa6dd9ee5b6e6d7df63",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:015b683b-8775-583d-8c0d-005e54b403f5:en",
+        "kotobahub:lesson_content_blocks:240f8188-4d2f-5ce5-9483-190544ea7faf:en",
+        "kotobahub:lesson_content_blocks:803ff582-82e9-53f6-beea-63f94682b2b3:en",
+        "kotobahub:lesson_content_blocks:8937e3e9-9723-531a-932c-2edfdb466533:en",
+        "kotobahub:lesson_content_blocks:a4bad87d-89dd-52c0-b3f9-c7d690c62807:en",
+        "kotobahub:lesson_content_blocks:d2e20a05-4d7b-5707-b3d8-867621e2979c:en",
+        "kotobahub:skills:08650ecf-8e31-5393-81ed-f40e094da873:en",
+        "kotobahub:skills:d7eec3ac-b757-51aa-9cfe-8d84fc55e888:en"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "9d2135332b08c754f3abc966dad55704e7c1ea077ff156d8f0c33df63bd59200"
+    },
+    {
+      "chunk_id": "chunk_ee70711da56a952a423121417ee983b5ead6055e510eefd6976ceb564b4ba036",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:170438df-1ec0-56ab-b32f-e4a9c95d274d:id",
+        "kotobahub:lesson_content_blocks:5af9a8ca-05fc-5dc8-af89-61b67aac77ef:id",
+        "kotobahub:lesson_content_blocks:71108416-db6e-50e3-a7cb-e21b608c0deb:id",
+        "kotobahub:lesson_content_blocks:771968d4-5001-5531-a031-7cf18de0b8f5:id",
+        "kotobahub:lesson_content_blocks:e55d56d2-053c-52cb-86f5-f1cf1f533da0:id",
+        "kotobahub:skills:8fb31a8f-f8f2-5bdf-8f73-b46d4bf53d0d:id",
+        "kotobahub:skills:a08c3153-03c4-5064-88f9-ad8df281ebe3:id"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "2bc630ee63a2deeb14724144b75e8a72fdd72e57c8c6a339aa422152c9a20475"
+    },
+    {
+      "chunk_id": "chunk_04126350d248d394e05947ddc510809945c8f113196cc2dcd52af5de02d77fee",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:015b683b-8775-583d-8c0d-005e54b403f5:id",
+        "kotobahub:lesson_content_blocks:240f8188-4d2f-5ce5-9483-190544ea7faf:id",
+        "kotobahub:lesson_content_blocks:803ff582-82e9-53f6-beea-63f94682b2b3:id",
+        "kotobahub:lesson_content_blocks:8937e3e9-9723-531a-932c-2edfdb466533:id",
+        "kotobahub:lesson_content_blocks:a4bad87d-89dd-52c0-b3f9-c7d690c62807:id",
+        "kotobahub:lesson_content_blocks:d2e20a05-4d7b-5707-b3d8-867621e2979c:id",
+        "kotobahub:skills:08650ecf-8e31-5393-81ed-f40e094da873:id",
+        "kotobahub:skills:d7eec3ac-b757-51aa-9cfe-8d84fc55e888:id"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "b9ecbfdc29acc71b0ca067b53d62f77ec9602109138debc01544d2ed69722a74"
+    },
+    {
+      "chunk_id": "chunk_bb561c14e591d3c3563f75f66aa5a343593c76c2245ac87b0352c02ae8f13cff",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:15d463e4-8d4d-5e51-821a-dd9ad650098a:en",
+        "kotobahub:lesson_content_blocks:2257fcb4-83fd-5326-a5be-0d1c988b7306:en",
+        "kotobahub:lesson_content_blocks:47bc22a8-8f95-52f0-9028-eb9ba51f478d:en",
+        "kotobahub:lesson_content_blocks:63723133-c268-5289-8ffb-e8abe39184ca:en",
+        "kotobahub:lesson_content_blocks:7bfaa284-b9ac-5bc5-8de3-dbd30ecd6431:en",
+        "kotobahub:lesson_content_blocks:7d20b9e5-2c07-5f1d-bd7a-319c5fd502be:en",
+        "kotobahub:lesson_content_blocks:82c0e793-6d45-5fc8-9604-440b12c2cd58:en",
+        "kotobahub:lesson_content_blocks:a5a95bf6-e74c-5448-a52f-27dad9888f31:en",
+        "kotobahub:lesson_content_blocks:e6a222cb-deb2-5b40-a94a-9daa1e58756d:en",
+        "kotobahub:lesson_content_blocks:f1784d77-e8ca-5306-bf09-167adeda2bd5:en",
+        "kotobahub:skills:1e07f655-263a-588a-b451-e34322335955:en",
+        "kotobahub:skills:7cec9926-324c-56f2-9d9f-0ec5eb6e70e8:en",
+        "kotobahub:skills:f534c8d7-443b-5c71-adaa-ef43a932ec54:en"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "171c31a88fa139a8a9381765153b90d8a7a0ebbaf7ce5463d301c945a90d57de"
+    },
+    {
+      "chunk_id": "chunk_1cc8d3c912ba79cdd26ed5a001eaf0f0c64a8862acbe77e84820e42245f066d1",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:1bb10357-14f6-535f-a8ff-ff2f6101cf45:en",
+        "kotobahub:lesson_content_blocks:7c67e9cd-1f9d-51d8-b669-8e9c5ad0022b:en",
+        "kotobahub:lesson_content_blocks:7d20b9e5-2c07-5f1d-bd7a-319c5fd502be:en",
+        "kotobahub:lesson_content_blocks:7ecb8372-9d91-50fd-92aa-d94de01b055f:en",
+        "kotobahub:lesson_content_blocks:8aeb4e72-17fb-5cd2-b297-337c353724d1:en",
+        "kotobahub:lesson_content_blocks:c6848be2-c2ee-55d4-8246-7a002403cede:en",
+        "kotobahub:lesson_content_blocks:cdd5bba0-aaeb-5bd2-b9c0-c5a811757b49:en",
+        "kotobahub:lesson_content_blocks:f1784d77-e8ca-5306-bf09-167adeda2bd5:en",
+        "kotobahub:lesson_content_blocks:fa15a858-ab03-5438-8e0b-aaf142a0444d:en",
+        "kotobahub:skills:9a3b814a-f2c2-5998-8b7a-cd6c97a743bd:en",
+        "kotobahub:skills:c174c736-dd24-5274-876d-f5a2de40864a:en",
+        "kotobahub:skills:f534c8d7-443b-5c71-adaa-ef43a932ec54:en"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "7938dc86642bb3d0423f968ac18529a7f5a8bd82dbe1cba5f07755dd3e199581"
+    },
+    {
+      "chunk_id": "chunk_fc87811faf360d16d6195239d94827019f57a2ab46907d260c24b24bfcbb3ef6",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:15d463e4-8d4d-5e51-821a-dd9ad650098a:id",
+        "kotobahub:lesson_content_blocks:2257fcb4-83fd-5326-a5be-0d1c988b7306:id",
+        "kotobahub:lesson_content_blocks:47bc22a8-8f95-52f0-9028-eb9ba51f478d:id",
+        "kotobahub:lesson_content_blocks:63723133-c268-5289-8ffb-e8abe39184ca:id",
+        "kotobahub:lesson_content_blocks:7bfaa284-b9ac-5bc5-8de3-dbd30ecd6431:id",
+        "kotobahub:lesson_content_blocks:7d20b9e5-2c07-5f1d-bd7a-319c5fd502be:id",
+        "kotobahub:lesson_content_blocks:82c0e793-6d45-5fc8-9604-440b12c2cd58:id",
+        "kotobahub:lesson_content_blocks:a5a95bf6-e74c-5448-a52f-27dad9888f31:id",
+        "kotobahub:lesson_content_blocks:e6a222cb-deb2-5b40-a94a-9daa1e58756d:id",
+        "kotobahub:lesson_content_blocks:f1784d77-e8ca-5306-bf09-167adeda2bd5:id",
+        "kotobahub:lesson_content_blocks:fa15a858-ab03-5438-8e0b-aaf142a0444d:id",
+        "kotobahub:skills:1e07f655-263a-588a-b451-e34322335955:id",
+        "kotobahub:skills:7cec9926-324c-56f2-9d9f-0ec5eb6e70e8:id",
+        "kotobahub:skills:f534c8d7-443b-5c71-adaa-ef43a932ec54:id"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "f522495dc8033c0a85735dd75980cb3873ee4e2ebf0fb35dd35cb66fb0947c53"
+    },
+    {
+      "chunk_id": "chunk_484c8b7162aedd912f12850cd75217cbf1726365a3baf5dec3b23218d748d081",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:1bb10357-14f6-535f-a8ff-ff2f6101cf45:id",
+        "kotobahub:lesson_content_blocks:7c67e9cd-1f9d-51d8-b669-8e9c5ad0022b:id",
+        "kotobahub:lesson_content_blocks:7ecb8372-9d91-50fd-92aa-d94de01b055f:id",
+        "kotobahub:lesson_content_blocks:8aeb4e72-17fb-5cd2-b297-337c353724d1:id",
+        "kotobahub:lesson_content_blocks:c6848be2-c2ee-55d4-8246-7a002403cede:id",
+        "kotobahub:lesson_content_blocks:cdd5bba0-aaeb-5bd2-b9c0-c5a811757b49:id",
+        "kotobahub:lesson_content_blocks:fa15a858-ab03-5438-8e0b-aaf142a0444d:id",
+        "kotobahub:skills:9a3b814a-f2c2-5998-8b7a-cd6c97a743bd:id",
+        "kotobahub:skills:c174c736-dd24-5274-876d-f5a2de40864a:id"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "95e6b6b692497e5cbd79f3eaaf2e6c53733ed4afdc1255c1c55e70ad9e3b5400"
+    },
+    {
+      "chunk_id": "chunk_28510fd12537c52bdd347567d249b0125ad894bd6508f30946b1db268db388c0",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:43067444-704c-56c7-89ff-e6d58989a96d:en",
+        "kotobahub:lesson_content_blocks:49d1fa11-040e-5cff-8cc6-4673c975a744:en",
+        "kotobahub:lesson_content_blocks:4f388c43-39fa-5811-b9da-d3aa0f8ba0dc:en",
+        "kotobahub:lesson_content_blocks:66b4afbf-34f8-578e-a7d0-a6305a313876:en",
+        "kotobahub:lesson_content_blocks:ac704bb1-017e-5c8e-b022-d21c42a42caf:en",
+        "kotobahub:lesson_content_blocks:ae0ae5c9-3298-54b3-866e-4dde4a2242bc:en",
+        "kotobahub:lesson_content_blocks:cc5b6a64-fa43-5de7-aaa8-dda8b76bafe0:en",
+        "kotobahub:skills:1766c4a7-1129-50ef-8ace-862a592d2a42:en",
+        "kotobahub:skills:1766cbf5-5683-5544-95b6-e58135774040:en"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "4e90a03f249111e97657f582b7092f72a5a2d30d8b00d956cdb157e1ab62063a"
+    },
+    {
+      "chunk_id": "chunk_95154c601be49d93a6854f30e8c912fb667e7fef468fd25a2ea93590334d41b6",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:7de0939b-df10-5827-967a-ca30a6dc1382:en",
+        "kotobahub:lesson_content_blocks:945a7d1c-33ce-5e72-9f82-1c0c81408692:en",
+        "kotobahub:lesson_content_blocks:cd5edb59-3bd2-53dc-ae32-ad1e2a6d22fe:en",
+        "kotobahub:lesson_content_blocks:d3723bf2-4df3-5ce0-b087-0235fa1bb592:en",
+        "kotobahub:skills:44df40e9-9775-5827-b853-5cde5202e800:en",
+        "kotobahub:skills:77c4e6ce-bab9-566a-94bd-4896ac82daff:en"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "be0488aea01b31cfe3a22b5facba11881db1c5ce256d9039317ddaabcd7c567f"
+    },
+    {
+      "chunk_id": "chunk_68e7b52e06e35d91e27e617dd8048a1b071aecc8798eb1649d4a772e316d7a73",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:43067444-704c-56c7-89ff-e6d58989a96d:id",
+        "kotobahub:lesson_content_blocks:49d1fa11-040e-5cff-8cc6-4673c975a744:id",
+        "kotobahub:lesson_content_blocks:4f388c43-39fa-5811-b9da-d3aa0f8ba0dc:id",
+        "kotobahub:lesson_content_blocks:66b4afbf-34f8-578e-a7d0-a6305a313876:id",
+        "kotobahub:lesson_content_blocks:ac704bb1-017e-5c8e-b022-d21c42a42caf:id",
+        "kotobahub:lesson_content_blocks:ae0ae5c9-3298-54b3-866e-4dde4a2242bc:id",
+        "kotobahub:lesson_content_blocks:cc5b6a64-fa43-5de7-aaa8-dda8b76bafe0:id",
+        "kotobahub:skills:1766c4a7-1129-50ef-8ace-862a592d2a42:id",
+        "kotobahub:skills:1766cbf5-5683-5544-95b6-e58135774040:id"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "a95a4876b0c09b6855903c4809a429e41a58025557e493be00bbd529abc0e918"
+    },
+    {
+      "chunk_id": "chunk_35b768ac071f9d50babf75fb1adedf57e31c490f7c8aa06c1c154350d31960a9",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:7de0939b-df10-5827-967a-ca30a6dc1382:id",
+        "kotobahub:lesson_content_blocks:945a7d1c-33ce-5e72-9f82-1c0c81408692:id",
+        "kotobahub:lesson_content_blocks:cd5edb59-3bd2-53dc-ae32-ad1e2a6d22fe:id",
+        "kotobahub:lesson_content_blocks:d3723bf2-4df3-5ce0-b087-0235fa1bb592:id",
+        "kotobahub:skills:44df40e9-9775-5827-b853-5cde5202e800:id",
+        "kotobahub:skills:77c4e6ce-bab9-566a-94bd-4896ac82daff:id"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "c3d67771ac35dcc5ce7ea68f2a5ce7a13ea5e32e0ed5d7b3a1c9574bac798740"
+    },
+    {
+      "chunk_id": "chunk_ed4655735423fadbd90d63b8e5215bbb1124dd13831d3b9ada3c198ba7673b8a",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:87d205d0-267d-50e8-bfb7-ef5ebf7e1820:en",
+        "kotobahub:lesson_content_blocks:8f549612-9fe3-5d94-9b7c-e0b9b1283c42:en",
+        "kotobahub:lesson_content_blocks:981f78d7-229e-5163-bc1c-bb3792bc745d:en",
+        "kotobahub:lesson_content_blocks:c868a5d2-42e5-5815-a0e0-41a3ccb46c15:en",
+        "kotobahub:lesson_content_blocks:d902db4f-6b6a-57e8-bc38-f36f71f2f89f:en",
+        "kotobahub:lesson_content_blocks:e019bceb-5d12-57de-bafa-d5d2afb3b11a:en",
+        "kotobahub:lesson_content_blocks:fbc2c1d3-c6bf-5883-8bdc-74cac39b0729:en",
+        "kotobahub:skills:e7a38223-e9a8-5c81-a20b-09424e23bae9:en"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "41170c7e466716052dc7af798ed1a98f939e6fb219a6413f57b192b926cfeb03"
+    },
+    {
+      "chunk_id": "chunk_c595c6db4e71b9ca7eb692a12fd5ee426267aacaa8347ccbe24f6644e4979866",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:66b5a9f1-9329-5014-b24a-3fbb74f80f6d:en",
+        "kotobahub:lesson_content_blocks:74756339-7631-5a36-be7b-07dc7e9d9b0d:en",
+        "kotobahub:lesson_content_blocks:8f549612-9fe3-5d94-9b7c-e0b9b1283c42:en",
+        "kotobahub:lesson_content_blocks:c6344167-bd32-5a52-a481-d0c0b661a7ee:en",
+        "kotobahub:lesson_content_blocks:c8703307-f177-5e92-a273-5ba14c7f93df:en",
+        "kotobahub:lesson_content_blocks:f11468e6-ef16-5576-91b8-910a5cc9b168:en",
+        "kotobahub:skills:9b994bd7-6ad7-5690-b9e6-978363aee555:en",
+        "kotobahub:skills:c3501773-5a77-5e42-b5fe-5bebd662dc76:en"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "670d165b3bf843849c2fdb6643d78f8616fb552c0f86b2c2e7bc58137a23fd5c"
+    },
+    {
+      "chunk_id": "chunk_0fc3591477920c8f077129d6c63eba52ac5088bb383dd06c8da298d44c6bdd67",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:01d8cbcb-28b6-521a-b5a6-581261a396fc:en",
+        "kotobahub:lesson_content_blocks:8c36d0e6-c7c0-5289-9913-c4ff44096ac1:en",
+        "kotobahub:lesson_content_blocks:90800fac-6831-558f-9aca-32b1250379eb:en",
+        "kotobahub:lesson_content_blocks:e0b3557b-c56d-5848-a81a-922e6873af90:en"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "32aaf29e7e30583c62313fc917692429abfa5368d5a6d92f4a3e58ac3cb64150"
+    },
+    {
+      "chunk_id": "chunk_72c7386cfc295a3fb0d893bdfeb8d761aafe3c23cb664ca9c9391ff55c6100cf",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:87d205d0-267d-50e8-bfb7-ef5ebf7e1820:id",
+        "kotobahub:lesson_content_blocks:8f549612-9fe3-5d94-9b7c-e0b9b1283c42:id",
+        "kotobahub:lesson_content_blocks:981f78d7-229e-5163-bc1c-bb3792bc745d:id",
+        "kotobahub:lesson_content_blocks:c868a5d2-42e5-5815-a0e0-41a3ccb46c15:id",
+        "kotobahub:lesson_content_blocks:d902db4f-6b6a-57e8-bc38-f36f71f2f89f:id",
+        "kotobahub:lesson_content_blocks:e019bceb-5d12-57de-bafa-d5d2afb3b11a:id",
+        "kotobahub:lesson_content_blocks:fbc2c1d3-c6bf-5883-8bdc-74cac39b0729:id",
+        "kotobahub:skills:e7a38223-e9a8-5c81-a20b-09424e23bae9:id"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "5200b2ab894d716edc99982ce6782aceebd3fc5589f99b1a67e51e8ab6fcbb9b"
+    },
+    {
+      "chunk_id": "chunk_685f3145e1d26f93c12b6360e08ee189682645287040856d049dec5c304fc12d",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:66b5a9f1-9329-5014-b24a-3fbb74f80f6d:id",
+        "kotobahub:lesson_content_blocks:74756339-7631-5a36-be7b-07dc7e9d9b0d:id",
+        "kotobahub:lesson_content_blocks:8f549612-9fe3-5d94-9b7c-e0b9b1283c42:id",
+        "kotobahub:lesson_content_blocks:c6344167-bd32-5a52-a481-d0c0b661a7ee:id",
+        "kotobahub:lesson_content_blocks:c8703307-f177-5e92-a273-5ba14c7f93df:id",
+        "kotobahub:lesson_content_blocks:f11468e6-ef16-5576-91b8-910a5cc9b168:id",
+        "kotobahub:skills:9b994bd7-6ad7-5690-b9e6-978363aee555:id",
+        "kotobahub:skills:c3501773-5a77-5e42-b5fe-5bebd662dc76:id"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "49196168726108ca80cddc7330cac5a7580cb74820328e5ee01e85a3646bf345"
+    },
+    {
+      "chunk_id": "chunk_c429ebe3f3fa073cd24dd5d634609cba2cc3949e9b2729390ac3049ca9c60657",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:01d8cbcb-28b6-521a-b5a6-581261a396fc:id",
+        "kotobahub:lesson_content_blocks:8c36d0e6-c7c0-5289-9913-c4ff44096ac1:id",
+        "kotobahub:lesson_content_blocks:90800fac-6831-558f-9aca-32b1250379eb:id",
+        "kotobahub:lesson_content_blocks:e0b3557b-c56d-5848-a81a-922e6873af90:id"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "4e46107b15872bb87ddb28f3b0c23cec7847fd6ecc71fd85ba04073db651da2d"
+    },
+    {
+      "chunk_id": "chunk_040d8b144dd74e5562b3ebc858cbe56eace883c21aaf7523730049158d31165d",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:43c6f1bd-0db3-51c2-8ec8-8fa6ded0aef9:en",
+        "kotobahub:lesson_content_blocks:74cb00d8-d995-5a5b-ac1f-c1a7187d217d:en",
+        "kotobahub:lesson_content_blocks:866140b5-2268-5421-a669-0d1b81af3f6a:en",
+        "kotobahub:lesson_content_blocks:88b34431-6d8f-556b-8caa-dcc9a6ff799e:en",
+        "kotobahub:lesson_content_blocks:c03e3a18-503b-596a-a0a2-5781cdb3dac4:en",
+        "kotobahub:lesson_content_blocks:de99ebbc-69da-57e9-ae51-9b5f99b6fe15:en",
+        "kotobahub:lesson_content_blocks:eadb546c-bf96-57cc-9e5d-9601df4f3f15:en",
+        "kotobahub:lesson_content_blocks:f4df75da-d001-5ed8-b049-a5a65f2e4cea:en",
+        "kotobahub:skills:26753c98-5d41-5efe-964a-a82ff71667c2:en",
+        "kotobahub:skills:3ddf9fb6-f4de-5a7e-a7fe-ccb68fed6638:en"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "c4c38ca4ee5ef300bfdc8a76bb1ad152f79833931135ec35d1ad7f24aec83e74"
+    },
+    {
+      "chunk_id": "chunk_365580e504eed0a3ba0807613a5f0a6bf83c5647ae80157c57356dd7b29e4e6c",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:545c8da1-9f84-5e29-8e4f-475d48282f12:en",
+        "kotobahub:lesson_content_blocks:5fef4268-8e02-576b-961c-84994d5c1cf4:en",
+        "kotobahub:lesson_content_blocks:70637376-ebdb-56a1-91fc-e1ce1bf0b4ef:en",
+        "kotobahub:lesson_content_blocks:7d255ff9-8214-500a-b34b-c2084ae86ac7:en",
+        "kotobahub:lesson_content_blocks:eadb546c-bf96-57cc-9e5d-9601df4f3f15:en",
+        "kotobahub:lesson_content_blocks:fc54099c-cfb6-50f7-b2de-8ccfddf7d4b2:en",
+        "kotobahub:skills:ab919658-6193-5ca2-b64d-861bd9b4cb31:en"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "0d60f4c435ce46aa9bd64a1ca74010656db8cf50582da63e93b0d13e921fd53f"
+    },
+    {
+      "chunk_id": "chunk_8c91f6f80d807044c71f9e90c85e6298bcc729d1ceba423d4d4aa658dff3affc",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:43c6f1bd-0db3-51c2-8ec8-8fa6ded0aef9:id",
+        "kotobahub:lesson_content_blocks:545c8da1-9f84-5e29-8e4f-475d48282f12:id",
+        "kotobahub:lesson_content_blocks:74cb00d8-d995-5a5b-ac1f-c1a7187d217d:id",
+        "kotobahub:lesson_content_blocks:866140b5-2268-5421-a669-0d1b81af3f6a:id",
+        "kotobahub:lesson_content_blocks:88b34431-6d8f-556b-8caa-dcc9a6ff799e:id",
+        "kotobahub:lesson_content_blocks:c03e3a18-503b-596a-a0a2-5781cdb3dac4:id",
+        "kotobahub:lesson_content_blocks:de99ebbc-69da-57e9-ae51-9b5f99b6fe15:id",
+        "kotobahub:lesson_content_blocks:eadb546c-bf96-57cc-9e5d-9601df4f3f15:id",
+        "kotobahub:lesson_content_blocks:f4df75da-d001-5ed8-b049-a5a65f2e4cea:id",
+        "kotobahub:skills:26753c98-5d41-5efe-964a-a82ff71667c2:id",
+        "kotobahub:skills:3ddf9fb6-f4de-5a7e-a7fe-ccb68fed6638:id"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "898b694724295d1b8239a1f051ffa3e07c9824ff236b9aeec16c2fcd1b6daf8f"
+    },
+    {
+      "chunk_id": "chunk_3406155837f503c4c164954a9b0fdca53aca05454042f4034b388002d3110e8e",
+      "source_ids": [
+        "kotobahub:lesson_content_blocks:545c8da1-9f84-5e29-8e4f-475d48282f12:id",
+        "kotobahub:lesson_content_blocks:5fef4268-8e02-576b-961c-84994d5c1cf4:id",
+        "kotobahub:lesson_content_blocks:70637376-ebdb-56a1-91fc-e1ce1bf0b4ef:id",
+        "kotobahub:lesson_content_blocks:7d255ff9-8214-500a-b34b-c2084ae86ac7:id",
+        "kotobahub:lesson_content_blocks:fc54099c-cfb6-50f7-b2de-8ccfddf7d4b2:id",
+        "kotobahub:skills:ab919658-6193-5ca2-b64d-861bd9b4cb31:id"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "36f74d8b13fc223281f7332e23ccb0a8ba8924d0b0dd1a8f40d25cb6cbde14cc"
+    }
+  ],
+  "official_guidance_chunks": [
+    {
+      "chunk_id": "chunk_1705ef86404b2d0a931c7997e11ad383d6a3f1304ec065aff52f904763f416b8",
+      "source_ids": [
+        "kotobahub:rubric_guidance:free-response-general-en@1:en"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "e8abfef13ebc454af418506ad33093b13d7c3aa82c23eced9d560a55ec82ba12"
+    },
+    {
+      "chunk_id": "chunk_5c99f6a9a23f46cae29224e0aec49d7c20c8de34b6305927156d9583e8d5722c",
+      "source_ids": [
+        "kotobahub:rubric_guidance:free-response-general-id@1:id"
+      ],
+      "corpus_version": "uc-02-rubric-v2",
+      "content_checksum": "15978bb30c016faff55ec28784eb775b6b8f52dafffb7c705c83c39aaf78de63"
+    }
+  ],
+  "projection_status": "SOURCE_IDS_AND_CHUNK_IDS_PINNED; metric rank/dedup aggregation pending EVAL-01"
+}

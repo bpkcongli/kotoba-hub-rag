@@ -336,6 +336,8 @@ Manifest/lock runtime root, `.env.example`, health endpoint dan perintah start t
 
 Spike terisolasi lulus typecheck, lint, format, build dan tiga smoke tests (Fastify schema, import SDK OpenAI tanpa call, Qdrant dense+sparse RRF nyata). Container berlimit 2 vCPU/4 GiB mencatat peak memory sekitar 640 MiB pada workload kecil ini; ukuran awal app/Qdrant dipilih 2 vCPU/4 GiB tanpa GPU. Ini bukan kapasitas produksi. [Evidence](spikes/dec-01/evidence.json) dan petunjuk reproduksi pada ADR memuat batas pengukuran; kapasitas corpus dan hardware endpoint remote tetap diuji kemudian.
 
+[DS-01](docs/research/DS-01-pilot-dataset.md) menyediakan 24 kandidat kasus pilot berversi, profil sintetis, label/reference/rubric dan audit offline. Jalankan `npm run ds:check`; report dapat diperbarui dengan `node --import tsx tools/ds-01/verify.mjs --write`. Review peneliti, qrels final, applicability EVAL, dan overlap terhadap main tetap pending; dua expected rejection tidak dihapus dari error denominator.
+
 Model weights dan dataset besar kelak disimpan di luar Git; commit manifest/checksum dan lockfile. Jangan commit kredensial, data pengguna asli, atau hasil eksperimen yang belum ditinjau. Eksperimen berbayar belum dijalankan pada tahap ini.
 
 Verifikasi kontrak tanpa provider/database, dengan Node 24.22.3 dan dependency aplikasi terpasang sesuai pin runner:

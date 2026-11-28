@@ -1,0 +1,809 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://kotobahub.invalid/research/ds-01/dataset.schema.json",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "enum": [
+        "ds-01-dataset-v1"
+      ]
+    },
+    "dataset_version": {
+      "type": "string",
+      "enum": [
+        "ds-01-pilot-v1"
+      ]
+    },
+    "cases": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "case_id": {
+            "type": "string",
+            "pattern": "^pilot-[0-9]{3}$"
+          },
+          "split": {
+            "type": "string",
+            "enum": [
+              "pilot"
+            ]
+          },
+          "profile_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "family_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "semantic_signature": {
+            "type": "string",
+            "minLength": 1
+          },
+          "provenance": {
+            "type": "object",
+            "properties": {
+              "authorship": {
+                "type": "string",
+                "enum": [
+                  "AI_ASSISTED"
+                ]
+              },
+              "source": {
+                "type": "string",
+                "minLength": 1
+              },
+              "personal_data": {
+                "const": false
+              }
+            },
+            "required": [
+              "authorship",
+              "source",
+              "personal_data"
+            ],
+            "additionalProperties": false
+          },
+          "runtime_input": {
+            "type": "object",
+            "properties": {
+              "operations": {
+                "type": "array",
+                "items": {
+                  "oneOf": [
+                    {
+                      "type": "object",
+                      "properties": {
+                        "child_id": {
+                          "type": "string",
+                          "enum": [
+                            "generate"
+                          ]
+                        },
+                        "operation": {
+                          "type": "string",
+                          "enum": [
+                            "generate"
+                          ]
+                        },
+                        "corpus_version": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "payload": {
+                          "$ref": "https://kotobahub.invalid/contracts/v1/contract.schema.json#/definitions/GeneratePayload"
+                        }
+                      },
+                      "required": [
+                        "child_id",
+                        "operation",
+                        "corpus_version",
+                        "payload"
+                      ],
+                      "additionalProperties": false
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "child_id": {
+                          "type": "string",
+                          "enum": [
+                            "evaluate"
+                          ]
+                        },
+                        "operation": {
+                          "type": "string",
+                          "enum": [
+                            "evaluate"
+                          ]
+                        },
+                        "corpus_version": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "payload": {
+                          "$ref": "https://kotobahub.invalid/contracts/v1/contract.schema.json#/definitions/EvaluatePayload"
+                        }
+                      },
+                      "required": [
+                        "child_id",
+                        "operation",
+                        "corpus_version",
+                        "payload"
+                      ],
+                      "additionalProperties": false
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "child_id": {
+                          "type": "string",
+                          "enum": [
+                            "normalize"
+                          ]
+                        },
+                        "operation": {
+                          "type": "string",
+                          "enum": [
+                            "normalize"
+                          ]
+                        },
+                        "corpus_version": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "payload": {
+                          "$ref": "https://kotobahub.invalid/contracts/v1/contract.schema.json#/definitions/NormalizePayload"
+                        }
+                      },
+                      "required": [
+                        "child_id",
+                        "operation",
+                        "corpus_version",
+                        "payload"
+                      ],
+                      "additionalProperties": false
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "child_id": {
+                          "type": "string",
+                          "enum": [
+                            "recommend"
+                          ]
+                        },
+                        "operation": {
+                          "type": "string",
+                          "enum": [
+                            "recommend"
+                          ]
+                        },
+                        "corpus_version": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "payload": {
+                          "$ref": "https://kotobahub.invalid/contracts/v1/contract.schema.json#/definitions/RecommendPayload"
+                        }
+                      },
+                      "required": [
+                        "child_id",
+                        "operation",
+                        "corpus_version",
+                        "payload"
+                      ],
+                      "additionalProperties": false
+                    }
+                  ]
+                },
+                "minItems": 1
+              }
+            },
+            "required": [
+              "operations"
+            ],
+            "additionalProperties": false
+          },
+          "evaluation": {
+            "type": "object",
+            "properties": {
+              "use_case": {
+                "type": "string",
+                "enum": [
+                  "PRACTICE_GENERATION",
+                  "ANSWER_EVALUATION",
+                  "ONBOARDING"
+                ]
+              },
+              "complexity": {
+                "type": "string",
+                "enum": [
+                  "SIMPLE",
+                  "COMPLEX",
+                  "AMBIGUOUS",
+                  "EXTREME"
+                ]
+              },
+              "complexity_rationale": {
+                "type": "string",
+                "minLength": 1
+              },
+              "level": {
+                "type": "string",
+                "enum": [
+                  "JLPT_N5",
+                  "JLPT_N4"
+                ]
+              },
+              "locale": {
+                "type": "string",
+                "enum": [
+                  "en",
+                  "id"
+                ]
+              },
+              "pedagogical_difficulty": {
+                "type": "string",
+                "enum": [
+                  "REMEDIAL",
+                  "STANDARD",
+                  "STRETCH"
+                ]
+              },
+              "expected_parent_outcome": {
+                "type": "string",
+                "enum": [
+                  "DOMAIN_VALID_SUCCESS",
+                  "EXPECTED_REJECTION"
+                ]
+              },
+              "required_operations": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "enum": [
+                    "generate",
+                    "evaluate",
+                    "normalize",
+                    "recommend"
+                  ]
+                },
+                "minItems": 1
+              },
+              "dependency_plan": {
+                "type": "object",
+                "properties": {
+                  "order": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "enum": [
+                        "generate",
+                        "evaluate",
+                        "normalize",
+                        "recommend"
+                      ]
+                    },
+                    "minItems": 1
+                  },
+                  "execution": {
+                    "type": "string",
+                    "enum": [
+                      "SEQUENTIAL_ALWAYS"
+                    ]
+                  },
+                  "input_binding": {
+                    "type": "string",
+                    "enum": [
+                      "FIXED_INPUTS_NO_CHAINING"
+                    ]
+                  },
+                  "continue_after_expected_rejection": {
+                    "const": true
+                  },
+                  "parent_rule": {
+                    "type": "string",
+                    "enum": [
+                      "ALL_CHILDREN_MATCH_EXPECTATIONS"
+                    ]
+                  }
+                },
+                "required": [
+                  "order",
+                  "execution",
+                  "input_binding",
+                  "continue_after_expected_rejection",
+                  "parent_rule"
+                ],
+                "additionalProperties": false
+              },
+              "primary_eligible": {
+                "type": "boolean"
+              },
+              "primary_eligibility_status": {
+                "type": "string",
+                "enum": [
+                  "CANDIDATE_PENDING_EVAL_APPLICABILITY"
+                ]
+              },
+              "operations": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "child_id": {
+                      "type": "string",
+                      "enum": [
+                        "generate",
+                        "evaluate",
+                        "normalize",
+                        "recommend"
+                      ]
+                    },
+                    "expected_outcome": {
+                      "type": "string",
+                      "enum": [
+                        "DOMAIN_VALID_SUCCESS",
+                        "EXPECTED_REJECTION"
+                      ]
+                    },
+                    "error_code": {
+                      "enum": [
+                        null,
+                        "INVALID_INPUT"
+                      ]
+                    },
+                    "expected_route": {
+                      "type": "string",
+                      "enum": [
+                        "FAST",
+                        "DEEP",
+                        "NONE"
+                      ]
+                    },
+                    "route_rationale": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "primary_eligible": {
+                      "type": "boolean"
+                    },
+                    "primary_eligibility_reason": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "retrieval_applicable": {
+                      "type": "boolean"
+                    },
+                    "qrels": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "evidence_id": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "gain": {
+                            "type": "integer",
+                            "minimum": 1,
+                            "maximum": 2
+                          },
+                          "reason": {
+                            "type": "string",
+                            "minLength": 1
+                          }
+                        },
+                        "required": [
+                          "evidence_id",
+                          "gain",
+                          "reason"
+                        ],
+                        "additionalProperties": false
+                      },
+                      "minItems": 0
+                    },
+                    "guidance_ref": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "child_id",
+                    "expected_outcome",
+                    "error_code",
+                    "expected_route",
+                    "route_rationale",
+                    "primary_eligible",
+                    "primary_eligibility_reason",
+                    "retrieval_applicable",
+                    "qrels",
+                    "guidance_ref"
+                  ],
+                  "additionalProperties": false
+                },
+                "minItems": 1
+              },
+              "references": {
+                "type": "array",
+                "items": {
+                  "oneOf": [
+                    {
+                      "type": "object",
+                      "properties": {
+                        "operation": {
+                          "type": "string",
+                          "enum": [
+                            "generate"
+                          ]
+                        },
+                        "requirements": {
+                          "type": "array",
+                          "items": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "minItems": 1
+                        },
+                        "reference": {
+                          "type": "object",
+                          "properties": {
+                            "question_count": {
+                              "type": "integer",
+                              "minimum": 1,
+                              "maximum": 20
+                            },
+                            "difficulty_band": {
+                              "type": "string",
+                              "enum": [
+                                "REMEDIAL",
+                                "STANDARD",
+                                "STRETCH"
+                              ]
+                            },
+                            "allowed_skill_codes": {
+                              "type": "array",
+                              "items": {
+                                "type": "string",
+                                "minLength": 1
+                              },
+                              "minItems": 1
+                            },
+                            "answer_key_policy": {
+                              "type": "string",
+                              "minLength": 1
+                            }
+                          },
+                          "required": [
+                            "question_count",
+                            "difficulty_band",
+                            "allowed_skill_codes",
+                            "answer_key_policy"
+                          ],
+                          "additionalProperties": false
+                        },
+                        "rubric_id": {
+                          "type": "string",
+                          "enum": [
+                            "generate-v1"
+                          ]
+                        }
+                      },
+                      "required": [
+                        "operation",
+                        "requirements",
+                        "reference",
+                        "rubric_id"
+                      ],
+                      "additionalProperties": false
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "operation": {
+                          "type": "string",
+                          "enum": [
+                            "evaluate"
+                          ]
+                        },
+                        "requirements": {
+                          "type": "array",
+                          "items": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "minItems": 1
+                        },
+                        "reference": {
+                          "type": "object",
+                          "properties": {
+                            "expected_numeric_score": {
+                              "type": "integer",
+                              "minimum": 0,
+                              "maximum": 100
+                            },
+                            "expected_is_correct": {
+                              "type": "boolean"
+                            },
+                            "assessment": {
+                              "type": "object",
+                              "properties": {
+                                "meaning": {
+                                  "enum": [
+                                    0,
+                                    20,
+                                    40,
+                                    60
+                                  ]
+                                },
+                                "grammar": {
+                                  "enum": [
+                                    0,
+                                    10,
+                                    20,
+                                    30
+                                  ]
+                                },
+                                "naturalness": {
+                                  "enum": [
+                                    0,
+                                    5,
+                                    10
+                                  ]
+                                }
+                              },
+                              "required": [
+                                "meaning",
+                                "grammar",
+                                "naturalness"
+                              ],
+                              "additionalProperties": false
+                            },
+                            "equivalent_submitted_answers": {
+                              "type": "array",
+                              "items": {
+                                "type": "string",
+                                "minLength": 1
+                              },
+                              "minItems": 1
+                            },
+                            "reference_answer_role": {
+                              "type": "string",
+                              "enum": [
+                                "NON_EXHAUSTIVE_EXAMPLE"
+                              ]
+                            }
+                          },
+                          "required": [
+                            "expected_numeric_score",
+                            "expected_is_correct",
+                            "assessment",
+                            "equivalent_submitted_answers",
+                            "reference_answer_role"
+                          ],
+                          "additionalProperties": false
+                        },
+                        "rubric_id": {
+                          "type": "string",
+                          "enum": [
+                            "evaluate-v1"
+                          ]
+                        }
+                      },
+                      "required": [
+                        "operation",
+                        "requirements",
+                        "reference",
+                        "rubric_id"
+                      ],
+                      "additionalProperties": false
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "operation": {
+                          "type": "string",
+                          "enum": [
+                            "normalize"
+                          ]
+                        },
+                        "requirements": {
+                          "type": "array",
+                          "items": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "minItems": 1
+                        },
+                        "reference": {
+                          "type": "object",
+                          "properties": {
+                            "expected_claim_skill_codes": {
+                              "type": "array",
+                              "items": {
+                                "type": "string",
+                                "minLength": 1
+                              },
+                              "minItems": 0
+                            },
+                            "confidence_rule": {
+                              "type": "string",
+                              "minLength": 1
+                            },
+                            "allow_additional_claims": {
+                              "type": "boolean"
+                            }
+                          },
+                          "required": [
+                            "expected_claim_skill_codes",
+                            "confidence_rule",
+                            "allow_additional_claims"
+                          ],
+                          "additionalProperties": false
+                        },
+                        "rubric_id": {
+                          "type": "string",
+                          "enum": [
+                            "normalize-v1"
+                          ]
+                        }
+                      },
+                      "required": [
+                        "operation",
+                        "requirements",
+                        "reference",
+                        "rubric_id"
+                      ],
+                      "additionalProperties": false
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "operation": {
+                          "type": "string",
+                          "enum": [
+                            "recommend"
+                          ]
+                        },
+                        "requirements": {
+                          "type": "array",
+                          "items": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "minItems": 1
+                        },
+                        "reference": {
+                          "type": "object",
+                          "properties": {
+                            "allowed_lesson_slugs": {
+                              "type": "array",
+                              "items": {
+                                "type": "string",
+                                "minLength": 1
+                              },
+                              "minItems": 1
+                            },
+                            "target_skill_codes": {
+                              "type": "array",
+                              "items": {
+                                "type": "string",
+                                "minLength": 1
+                              },
+                              "minItems": 1
+                            },
+                            "difficulty_band": {
+                              "type": "string",
+                              "enum": [
+                                "REMEDIAL",
+                                "STANDARD",
+                                "STRETCH"
+                              ]
+                            },
+                            "difficulty_role": {
+                              "type": "string",
+                              "minLength": 1
+                            },
+                            "recommendation_policy": {
+                              "type": "string",
+                              "minLength": 1
+                            }
+                          },
+                          "required": [
+                            "allowed_lesson_slugs",
+                            "target_skill_codes",
+                            "difficulty_band",
+                            "difficulty_role",
+                            "recommendation_policy"
+                          ],
+                          "additionalProperties": false
+                        },
+                        "rubric_id": {
+                          "type": "string",
+                          "enum": [
+                            "recommend-v1"
+                          ]
+                        }
+                      },
+                      "required": [
+                        "operation",
+                        "requirements",
+                        "reference",
+                        "rubric_id"
+                      ],
+                      "additionalProperties": false
+                    }
+                  ]
+                },
+                "minItems": 1
+              },
+              "human_review": {
+                "type": "object",
+                "properties": {
+                  "status": {
+                    "type": "string",
+                    "enum": [
+                      "PENDING"
+                    ]
+                  },
+                  "reviewer": {
+                    "type": "null"
+                  },
+                  "reviewed_at": {
+                    "type": "null"
+                  }
+                },
+                "required": [
+                  "status",
+                  "reviewer",
+                  "reviewed_at"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "use_case",
+              "complexity",
+              "complexity_rationale",
+              "level",
+              "locale",
+              "pedagogical_difficulty",
+              "expected_parent_outcome",
+              "required_operations",
+              "dependency_plan",
+              "primary_eligible",
+              "primary_eligibility_status",
+              "operations",
+              "references",
+              "human_review"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "case_id",
+          "split",
+          "profile_id",
+          "family_id",
+          "semantic_signature",
+          "provenance",
+          "runtime_input",
+          "evaluation"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 24
+    }
+  },
+  "required": [
+    "schema_version",
+    "dataset_version",
+    "cases"
+  ],
+  "additionalProperties": false
+}
