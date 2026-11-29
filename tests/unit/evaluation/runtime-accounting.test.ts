@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { test } from 'node:test'
+import { test } from 'node:test';
 import { evaluateOperations } from '@eval/operational';
 import { retrievalFromTrace } from '@eval/trace';
 import { setupAdaptive } from '@tests/__fixtures__/adaptive-fixture';

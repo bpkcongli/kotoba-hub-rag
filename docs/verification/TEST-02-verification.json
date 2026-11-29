@@ -1,0 +1,432 @@
+{
+  "task": "TEST-02",
+  "status": "DONE_FAILURE_AND_SECURITY_BOUNDARIES_VERIFIED_NOT_MODEL_SEMANTIC_AUDIT",
+  "date": "2026-11-29",
+  "command": "npm run test:test02",
+  "artifact": "artifacts/test-02/2026-11-29T01-17-54-686Z-88ccda6c/verification.json",
+  "artifactSha256": "101cb14dca6a69be9585239bf6a23b2dce6e6eaf73668a8e56b7b2b4aa8e101a",
+  "runId": "2026-11-29T01-17-54-686Z-88ccda6c",
+  "startedAtUtc": "2026-11-29T01:17:54.686Z",
+  "completedAtUtc": "2026-11-29T01:20:02.340Z",
+  "exitCode": 0,
+  "fullAcceptanceRun": true,
+  "runtime": {
+    "node": "v24.22.1",
+    "npm": "11.19.1",
+    "pinnedNode": "24.22.3",
+    "pinnedNodePatchVerified": false
+  },
+  "results": {
+    "runtimeUnitTests": 921,
+    "newSecurityUnitTests": 27,
+    "qdrantIntegrationTests": 31,
+    "newSecurityQdrantTests": 2,
+    "appValidatorScenarios": 313,
+    "httpCombinations": 48,
+    "httpTransportRequests": 176,
+    "terminalFailureReplays": 16,
+    "failed": 0,
+    "skipped": 0,
+    "cancelled": 0,
+    "generatedContractsPassed": true,
+    "architectureCheckPassed": true,
+    "typecheckPassed": true,
+    "lintPassed": true,
+    "formatCheckPassed": true,
+    "buildPassed": true
+  },
+  "app": {
+    "path": "/home/user/Testing/kotoba-hub",
+    "commit": "0d2c74dd421f5964d3b4547f08c242296aeb9fa7",
+    "auditedSourceCommit": "6be2bd24aca48198f989d19bd8eb470bb07a5fb4",
+    "sourceManifestSha256": "c20cbace47994e854e321447f1d7977d1310599134a9b65178a07d3b9c5a5967",
+    "sourceFileCount": 32,
+    "workingTreeUnchanged": true
+  },
+  "contractScenarios": {
+    "uc-01": {
+      "passed": 108,
+      "failed": 0,
+      "accepted": 41,
+      "rejected": 67
+    },
+    "uc-02": {
+      "passed": 93,
+      "failed": 0,
+      "accepted": 77,
+      "rejected": 16
+    },
+    "uc-03": {
+      "passed": 112,
+      "failed": 0,
+      "accepted": 28,
+      "rejected": 84
+    },
+    "int-01": {
+      "cases": 48,
+      "transportRequests": 176,
+      "terminalFailureReplays": 16
+    }
+  },
+  "qdrant": {
+    "regression": {
+      "project": "test01-180506-cc180452",
+      "cleanupSucceeded": true,
+      "loopbackOnly": true,
+      "server": {
+        "title": "qdrant - vector search engine",
+        "version": "1.20.2",
+        "commit": "23065a0bf6857c3e5da45f6c8939cc746cc0580e"
+      },
+      "image": "qdrant/qdrant:v1.20.2@sha256:c5e32ee251293d2e1f4dd34890ad75eeee5a4f3821a121d6d8b7e4323448b386",
+      "clientVersion": "1.20.0"
+    },
+    "security": {
+      "task": "TEST-02",
+      "startedAt": "2026-11-29T01:19:57.446Z",
+      "project": "test02-181513-df218f60",
+      "server": {
+        "title": "qdrant - vector search engine",
+        "version": "1.20.2",
+        "commit": "23065a0bf6857c3e5da45f6c8939cc746cc0580e"
+      },
+      "clientVersion": "1.20.0",
+      "completedAt": "2026-11-29T01:20:02.330Z",
+      "exitCode": 0,
+      "cleanupSucceeded": true,
+      "image": "qdrant/qdrant:v1.20.2@sha256:c5e32ee251293d2e1f4dd34890ad75eeee5a4f3821a121d6d8b7e4323448b386",
+      "platform": "linux/amd64",
+      "loopbackOnly": true,
+      "newProviderCalls": 0
+    }
+  },
+  "steps": [
+    {
+      "name": "check",
+      "command": ["npm", "run", "check"],
+      "exitCode": 0,
+      "signal": null,
+      "error": null,
+      "timedOut": false,
+      "log": "check.log",
+      "logSha256": "64f534b14f569e4ad0fbc34adc100c66dcd7505d984873a55545c8c23d5f2c72",
+      "testSummaries": [
+        {
+          "name": "tests",
+          "count": 8
+        },
+        {
+          "name": "pass",
+          "count": 8
+        },
+        {
+          "name": "fail",
+          "count": 0
+        },
+        {
+          "name": "cancelled",
+          "count": 0
+        },
+        {
+          "name": "skipped",
+          "count": 0
+        },
+        {
+          "name": "tests",
+          "count": 7
+        },
+        {
+          "name": "pass",
+          "count": 7
+        },
+        {
+          "name": "fail",
+          "count": 0
+        },
+        {
+          "name": "cancelled",
+          "count": 0
+        },
+        {
+          "name": "skipped",
+          "count": 0
+        },
+        {
+          "name": "tests",
+          "count": 8
+        },
+        {
+          "name": "pass",
+          "count": 8
+        },
+        {
+          "name": "fail",
+          "count": 0
+        },
+        {
+          "name": "cancelled",
+          "count": 0
+        },
+        {
+          "name": "skipped",
+          "count": 0
+        },
+        {
+          "name": "tests",
+          "count": 3
+        },
+        {
+          "name": "pass",
+          "count": 3
+        },
+        {
+          "name": "fail",
+          "count": 0
+        },
+        {
+          "name": "cancelled",
+          "count": 0
+        },
+        {
+          "name": "skipped",
+          "count": 0
+        },
+        {
+          "name": "tests",
+          "count": 10
+        },
+        {
+          "name": "pass",
+          "count": 10
+        },
+        {
+          "name": "fail",
+          "count": 0
+        },
+        {
+          "name": "cancelled",
+          "count": 0
+        },
+        {
+          "name": "skipped",
+          "count": 0
+        },
+        {
+          "name": "tests",
+          "count": 9
+        },
+        {
+          "name": "pass",
+          "count": 9
+        },
+        {
+          "name": "fail",
+          "count": 0
+        },
+        {
+          "name": "cancelled",
+          "count": 0
+        },
+        {
+          "name": "skipped",
+          "count": 0
+        },
+        {
+          "name": "tests",
+          "count": 21
+        },
+        {
+          "name": "pass",
+          "count": 21
+        },
+        {
+          "name": "fail",
+          "count": 0
+        },
+        {
+          "name": "cancelled",
+          "count": 0
+        },
+        {
+          "name": "skipped",
+          "count": 0
+        },
+        {
+          "name": "tests",
+          "count": 10
+        },
+        {
+          "name": "pass",
+          "count": 10
+        },
+        {
+          "name": "fail",
+          "count": 0
+        },
+        {
+          "name": "cancelled",
+          "count": 0
+        },
+        {
+          "name": "skipped",
+          "count": 0
+        },
+        {
+          "name": "tests",
+          "count": 4
+        },
+        {
+          "name": "pass",
+          "count": 4
+        },
+        {
+          "name": "fail",
+          "count": 0
+        },
+        {
+          "name": "cancelled",
+          "count": 0
+        },
+        {
+          "name": "skipped",
+          "count": 0
+        },
+        {
+          "name": "tests",
+          "count": 921
+        },
+        {
+          "name": "pass",
+          "count": 921
+        },
+        {
+          "name": "fail",
+          "count": 0
+        },
+        {
+          "name": "cancelled",
+          "count": 0
+        },
+        {
+          "name": "skipped",
+          "count": 0
+        }
+      ]
+    },
+    {
+      "name": "contracts",
+      "command": ["node", "tools/test-01/run.mjs", "--contracts"],
+      "exitCode": 0,
+      "signal": null,
+      "error": null,
+      "timedOut": false,
+      "log": "contracts.log",
+      "logSha256": "93f001871ebdbb0b331b4fea7aeb448747e024703e7e30ac24101aff1d3302b8",
+      "testSummaries": [],
+      "childArtifact": "/home/user/Testing/kotoba-hub-rag/artifacts/test-01/2026-11-29T01-18-58-476Z-b7c66a9d/verification.json",
+      "childArtifactSha256": "ef9d50797aab8684895bf3cc4fb4d564c314dc24567645118f52ba79580c6898"
+    },
+    {
+      "name": "qdrant-regression",
+      "command": ["node", "tools/test-01/run.mjs", "--integration"],
+      "exitCode": 0,
+      "signal": null,
+      "error": null,
+      "timedOut": false,
+      "log": "qdrant-regression.log",
+      "logSha256": "a9bb2a7dba2f8250853b2be148f6c741d5098b9288197d478177797507de1140",
+      "testSummaries": [],
+      "childArtifact": "/home/user/Testing/kotoba-hub-rag/artifacts/test-01/2026-11-29T01-19-18-661Z-ba8fa711/verification.json",
+      "childArtifactSha256": "6403f2429cfc5777b0c8df3fdd0d400d2d24791bf87861280d0753e63999a8ca"
+    },
+    {
+      "name": "qdrant-security",
+      "command": ["node", "tools/rag-01/run-integration.mjs", "--security"],
+      "exitCode": 0,
+      "signal": null,
+      "error": null,
+      "timedOut": false,
+      "log": "qdrant-security.log",
+      "logSha256": "049676765e6aa1dd80e1650fa1bb36bdc0ffc66433514689fc5495e18e348ddc",
+      "testSummaries": [
+        {
+          "name": "tests",
+          "count": 2
+        },
+        {
+          "name": "pass",
+          "count": 2
+        },
+        {
+          "name": "fail",
+          "count": 0
+        },
+        {
+          "name": "cancelled",
+          "count": 0
+        },
+        {
+          "name": "skipped",
+          "count": 0
+        }
+      ],
+      "integration": {
+        "task": "TEST-02",
+        "startedAt": "2026-11-29T01:19:57.446Z",
+        "project": "test02-181513-df218f60",
+        "server": {
+          "title": "qdrant - vector search engine",
+          "version": "1.20.2",
+          "commit": "23065a0bf6857c3e5da45f6c8939cc746cc0580e"
+        },
+        "clientVersion": "1.20.0",
+        "completedAt": "2026-11-29T01:20:02.330Z",
+        "exitCode": 0,
+        "cleanupSucceeded": true,
+        "image": "qdrant/qdrant:v1.20.2@sha256:c5e32ee251293d2e1f4dd34890ad75eeee5a4f3821a121d6d8b7e4323448b386",
+        "platform": "linux/amd64",
+        "loopbackOnly": true,
+        "newProviderCalls": 0
+      }
+    }
+  ],
+  "sourceBindings": {
+    "package.json": "b1deb3d418df392c76dc329ecf2b2ff7912a89727a4175b37e0b1acca65527a3",
+    "eslint.config.mjs": "ec75bde4ebae459738574129efb1a72a6f1a1510499d33df63921b4582fc187b",
+    "tools/test-02/verify.mjs": "7d27d6e0518819897c5d8ad2321af1170dd545f93b0788f9da31a251d2892f1b",
+    "tools/rag-01/run-integration.mjs": "e1e9489802f4c202fae49f757f0af5c73817f48ac886d0154c57c288a9c10e6b",
+    "tests/__fixtures__/security-fixture.ts": "b4be850d1fe2de0fefa9d31c884e5bd5f2f019557c1f76a2614e0b561337e202",
+    "tests/__fixtures__/single-stage-fixture.ts": "77e7fe977bc8abdbd14e8922ff7c8df461cfb43974543a26b29e36ca4c340fb9",
+    "tests/unit/security/http-boundaries.test.ts": "78aaff107b6d1eb90fbb66ede0d14a224b8478e82823ad09ebf73cc79d4f8f2a",
+    "tests/unit/security/failures.test.ts": "d18a6c99b1220cb4be06afc91f5ac0de011d3b5f979952b7ceae54e63d7942aa",
+    "tests/unit/security/injection-isolation.test.ts": "6ff75e41a84c22d03094e9e10b5f00e43c82d39d351097a41b7e0307e78e1b9d",
+    "tests/unit/evaluation/runtime-accounting.test.ts": "b3b0eff94b9a972136ff39eae1c00538c2e8c32f32bae0cc09e3ae0cac3a355d",
+    "tests/integration/security/dependency-outage.integration.ts": "71633b7487e055d8dbfc80e95535593932047c1519059822a365a78418647d12",
+    "src/modules/rag/interface/primary/rest/controller.ts": "c86fa1a3d9bb3d546436f24984948eab5abe84e37673602bc6b745ebd002a94a",
+    "src/modules/rag/application/generation/prompt.ts": "5b6124bd4da35d57183f513c4a85e36f875fb7d699ec309e301399c095c06f16"
+  },
+  "baselineFormattingRepair": {
+    "path": "tests/unit/evaluation/runtime-accounting.test.ts",
+    "baselineCommit": "1dee479f84a51e2d8c0489bcda0b10a63e9d8aaf",
+    "previousSha256": "d8a6de04e9560781b740fed60aa17232cfaaccafa35305324ae1c436b65db2af",
+    "currentSha256": "b3b0eff94b9a972136ff39eae1c00538c2e8c32f32bae0cc09e3ae0cac3a355d",
+    "change": "Satu semicolon pada import node:test; tidak mengubah perilaku test/evaluator."
+  },
+  "paidProviderCalls": 0,
+  "judgeCalls": 0,
+  "smokeExecuted": false,
+  "applicationDatabaseWrites": 0,
+  "disposableQdrantWrites": true,
+  "persistentCorpusIndexMutations": 0,
+  "sourceRuntimeChanged": false,
+  "datasetMetricPolicyRubricQrelsChanged": false,
+  "mainFreezeReady": false,
+  "limitations": [
+    "Provider memakai fixture; pemisahan instruksi/input, schema/post-validation, scope dan redaction diuji, bukan ketahanan semantik model nyata terhadap semua injection.",
+    "Auth adalah service-to-service; ACL learner/progres dan mastery milik KotobaHub.",
+    "Tidak ada domain writer dalam composition yang diuji; knowledge writes hanya pada Qdrant disposable.",
+    "Node aktual 24.22.1; pin 24.22.3 belum diuji.",
+    "Billing/served revision, TLS/egress/retensi deployment dan kapasitas produksi belum dibuktikan.",
+    "Assignment audit subagent tidak memiliki tool filesystem; tidak ada klaim independent review dari assignment tersebut."
+  ]
+}

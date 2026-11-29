@@ -29,6 +29,7 @@ import { createRetrievalStage } from '@/modules/rag/application/retrieval/stage'
 import type { ContextConfig } from '@/modules/rag/domain/models/context';
 import { readContextConfig } from '@/modules/rag/infrastructure/config/context';
 import { readHfConfig } from '@/modules/rag/infrastructure/config/hf-config';
+import type { OpenAiConfig } from '@/modules/rag/infrastructure/config/openai-config';
 import { retrievalConfig } from '@/modules/rag/infrastructure/config/retrieval';
 import { createHfInference } from '@/modules/rag/interface/secondary/inference/hf-inference';
 import { createOpenAiGenerator } from '@/modules/rag/interface/secondary/inference/openai-responses';
@@ -50,6 +51,7 @@ export async function setupSingleStage(
     hfFetch?: typeof fetch;
     qdrantFetch?: typeof fetch;
     generatorFetch?: typeof fetch;
+    generatorConfig?: OpenAiConfig;
     context?: Partial<ContextConfig>;
     policy?: EvidencePolicy;
     executionPolicy?: ExecutionPolicy;
@@ -149,7 +151,7 @@ export async function setupSingleStage(
     timer,
   );
 
-  const generatorConfig = config();
+  const generatorConfig = options.generatorConfig ?? config();
   const generator = createOpenAiGenerator(generatorConfig, {
     clock: timer,
     fetch: (url, init) => {

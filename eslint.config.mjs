@@ -16,7 +16,7 @@ const importOrder = [
 
 export default tseslint.config(
   {
-    files: ['tools/test-01/**/*.mjs'],
+    files: ['tools/test-01/**/*.mjs', 'tools/test-02/**/*.mjs'],
     languageOptions: {
       globals: {
         setTimeout: 'readonly',
@@ -36,6 +36,7 @@ export default tseslint.config(
       'tools/ds-01/**/*.mjs',
       'tools/eval-01/**/*.mjs',
       'tools/test-01/**/*.mjs',
+      'tools/test-02/**/*.mjs',
     ],
     extends: [eslint.configs.recommended],
     languageOptions: {
