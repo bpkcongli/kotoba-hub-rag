@@ -13,7 +13,6 @@ import {
   auditDataset,
   auditSplit,
   datasetValidator,
-  directory,
   inspectInput,
   loadArtifacts,
   materialize,
@@ -23,7 +22,7 @@ import {
 
 const original = await loadArtifacts();
 const validate = await datasetValidator();
-const inventory = (await readFile('research/corpus/data-01-v2/source-inventory.jsonl', 'utf8'))
+const inventory = (await readFile('research/corpus/data-01-v3/source-inventory.jsonl', 'utf8'))
   .trim()
   .split('\n')
   .map((line) => JSON.parse(line));
@@ -51,6 +50,24 @@ test('24 cases retain 32 children, quota, rejected requests and candidate eligib
   assert.equal(report.rejectionChildren, 3);
   assert.equal(report.primaryCandidates, 22);
   assert.equal(report.plannedAllRequestErrorFloor, 2 / 24);
+});
+
+test('corpus refresh preserves every domain input, judgment and reference from v1', async () => {
+  const previous = JSON.parse(await readFile('research/datasets/ds-01-v1/pilot.json', 'utf8'));
+  const rebound = structuredClone(original.pilot);
+
+  rebound.dataset_version = previous.dataset_version;
+
+  for (const [index, item] of rebound.cases.entries()) {
+    for (const [childIndex, child] of item.runtime_input.operations.entries()) {
+      child.corpus_version =
+        previous.cases[index].runtime_input.operations[childIndex].corpus_version;
+    }
+  }
+
+  assert.deepEqual(rebound, previous);
+  assert.equal(original['evidence-map'].chunks.length, 784);
+  assert.equal(original['evidence-map'].official_guidance_chunks.length, 2);
 });
 
 test('strict dataset schema rejects labels inserted into runtime payload and unknown evaluator fields', () => {
@@ -194,7 +211,6 @@ test('scores inconsistent with approved policy and unjudged evidence silently ze
 
   assert.throws(() => auditDataset(wrongScore, inventory));
   assert.throws(() => auditDataset(zeroed, inventory));
-  assert.equal(directory, 'research/datasets/ds-01-v1');
 });
 
 test('actual API rejects all three invalid children in every mode before entering RAG service', async (t) => {
@@ -205,7 +221,7 @@ test('actual API rejects all three invalid children in every mode before enterin
   const token = 'ds01-offline-fixture-token';
   const config = readConfig({
     API_SERVICE_TOKEN: token,
-    API_CORPUS_VERSION: 'kotobahub-n5n4-data01-20261124-v2',
+    API_CORPUS_VERSION: original.manifest.corpus_bindings.syllabus,
   }).api;
   const paths = {
     generate: '/v1/practice/generate',

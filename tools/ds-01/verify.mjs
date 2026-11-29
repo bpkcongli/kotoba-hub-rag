@@ -22,7 +22,7 @@ for (const [path, expected] of Object.entries(artifacts.manifest.files)) {
   );
 }
 
-const inventory = (await readFile('research/corpus/data-01-v2/source-inventory.jsonl', 'utf8'))
+const inventory = (await readFile('research/corpus/data-01-v3/source-inventory.jsonl', 'utf8'))
   .trim()
   .split('\n')
   .map((line) => JSON.parse(line));
@@ -55,7 +55,7 @@ const report = {
 const encoded = JSON.stringify(report, null, 2) + '\n';
 
 if (process.argv.includes('--write')) {
-  await writeFile('docs/research/DS-01-verification.json', encoded);
+  await writeFile('docs/research/DS-01-verification-v2.json', encoded);
 }
 
 console.log(encoded);

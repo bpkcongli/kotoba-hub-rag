@@ -2,6 +2,8 @@
 
 Status 28 November 2026: bootstrap BOOT-01, adapter HTTP HF INF-02, Compose/lifecycle Qdrant STORE-01, tooling, kontrak v1 dan protokol penelitian tersedia. Preparation corpus DATA-02 dan ingestion DATA-03 selesai; index candidate penuh 98 point tersimpan pada Qdrant lokal. BASE-01 menyediakan generator OpenAI dan baseline internal LLM_ONLY opt-in, dengan empat smoke nyata berizin berhasil. RAG-01 menyediakan retrieval internal DENSE terfilter dan trace rank/score. RAG-02 menyediakan context builder bersama dengan dedup, coverage, budget dan selected sources. RAG-03 menyediakan runner SINGLE_STAGE internal untuk empat operasi dengan gate evidence dan terminal trace. ADP-01 menyediakan router deterministik; ADP-02 menyediakan runner ADAPTIVE internal FAST/DEEP dengan rewrite opsional, stage 2, merge/dedup, BGE rerank dan gate/terminal. ADP-03 menyediakan lifecycle/deadline/cancellation dan budget provider/schema retry bersama, default nol retry. REF-01 memisahkan runtime ke modul DDD dengan kontrak aplikasi dan pemeriksaan dependency. API-01 menyediakan empat endpoint operasi terautentikasi dengan body camelCase, batas kapasitas/deadline dan replay durable. UC-01 memverifikasi generator/validator soal bersama dan penolakan hasil invalid melalui HTTP serta validator aplikasi aktual. UC-02 menyediakan grading FREE_RESPONSE dengan rubrik approved, retrieval guidance terikat policy, perhitungan skor oleh server dan error UNGRADABLE; dua guidance locale EN/ID lintas skill N5/N4. UC-03 memverifikasi kandidat klaim/rekomendasi dan menyediakan proyeksi parent onboarding read-only dengan accounting tanpa penghitungan ganda. Hasil eksperimen belum tersedia. Adapter HF opt-in, protokol belum freeze.
 
+[Refresh silabus 29 November 2026](docs/data/syllabus-refresh-20261129.md) memperbarui corpus menjadi 76 lesson (36 N5/40 N4), 2.986 dokumen dan 392 chunk, serta corpus evaluasi 394 chunk. Parser mendukung KANJI; DS-01 v2 mempertahankan 24 kasus/32 operasi dan label/reference dengan universe/mapping terbaru. Kedua index candidate 392/394 point telah diisi dan tervalidasi melalui tepat 786 POST HF sesuai budget pengguna; replay menambah nol call. Index lama 98 point dipertahankan; tanpa alias promotion, freeze atau hasil pilot.
+
 Repository ini membangun layanan AI/RAG bagi KotobaHub dan subjek eksperimen tugas akhir **Penerapan Retrieval-Augmented Generation untuk Adaptive Question Generation dan Answer Evaluation pada Aplikasi Adaptive Learning Bahasa Jepang**. KotobaHub menjadi lingkungan integrasi dan pengujian; penelitian membandingkan pipeline, bukan mengukur hasil belajar pengguna.
 
 ## Peta dokumentasi
@@ -16,9 +18,9 @@ Repository ini membangun layanan AI/RAG bagi KotobaHub dan subjek eksperimen tug
 | [BOOT-01](docs/BOOT-01-bootstrap.md) | Runtime health-only, konfigurasi, port, tipe/validator kontrak, pin image dan bukti verifikasi |
 | [INF-02](docs/inference/INF-02-adapter.md) | Adapter HTTP HF, capability lokal, batas klien, attempt metadata dan verifikasi offline/loopback |
 | [STORE-01](docs/storage/STORE-01-qdrant.md) | Compose Qdrant, manifest/lifecycle index dan bukti filter/persistensi pada server nyata |
-| [DATA-01](docs/data/DATA-01-corpus-audit.md) | Audit read-only 20 lesson N5/N4, manifest 736 dokumen dan persetujuan penggunaan penelitian internal |
-| [DATA-02](docs/data/DATA-02-chunking.md) | Parser/normalizer/chunker offline, tokenizer BGE-M3 terpin dan manifest 98 chunk N5/N4 EN/ID |
-| [DATA-03](docs/data/DATA-03-ingestion.md) | DONE; CLI ingestion batch/resume, accounting dan lifecycle; index candidate penuh 98 point tervalidasi |
+| [DATA-01](docs/data/DATA-01-corpus-audit.md) | Snapshot aktif 76 lesson N5/N4, manifest 2.986 dokumen dan persetujuan penggunaan penelitian internal |
+| [DATA-02](docs/data/DATA-02-chunking.md) | Parser/normalizer/chunker termasuk KANJI, tokenizer BGE-M3 terpin dan 392 chunk silabus N5/N4 EN/ID |
+| [DATA-03](docs/data/DATA-03-ingestion.md) | CLI ingestion/resume; index terbaru 392/394 point tervalidasi, replay nol call tambahan |
 | [BASE-01](docs/generation/BASE-01-baseline.md) | Adapter Responses API, generator/validator bersama dan baseline internal tanpa retrieval; empat smoke nyata berhasil dalam budget USD 0,10 |
 | [RAG-01](docs/retrieval/RAG-01-retrieval.md) | Retrieval DENSE terfilter, HYBRID RRF eksplisit dan trace skor mentah; verifikasi Qdrant sementara tanpa paid call |
 | [RAG-02](docs/retrieval/RAG-02-context.md) | Context builder bersama, chunk utuh, budget konservatif, selected/dropped sources dan trace; konfigurasi dan batas verifikasi |
@@ -125,7 +127,7 @@ CLI admin `npm run store -- prepare path/manifest.json` membuat collection/index
 
 ## Preparation corpus DATA-02
 
-Snapshot DATA-01 yang disetujui diproses offline menjadi 98 chunk dari 736 dokumen N5/N4 EN/ID. [Laporan DATA-02](docs/data/DATA-02-chunking.md) menjelaskan unit grammar/contoh yang tetap utuh, normalisasi, provenance, offsets dan [manifest preparation](research/chunking/data-02-v1/preparation-manifest.json). Snapshot dan output teks berada di `artifacts/` lokal, diabaikan Git; penggunaan tetap penelitian internal dengan atribusi, tanpa izin redistribusi publik.
+Snapshot DATA-01 v3 yang disetujui diproses offline menjadi 392 chunk dari 2.986 dokumen N5/N4 EN/ID. [Laporan DATA-02](docs/data/DATA-02-chunking.md) menjelaskan unit grammar/contoh yang tetap utuh, normalisasi, provenance, offsets dan [manifest preparation aktif](research/chunking/data-02-v2/preparation-manifest.json). Snapshot dan output teks berada di `artifacts/` lokal, diabaikan Git; penggunaan tetap penelitian internal dengan atribusi, tanpa izin redistribusi publik.
 
 Dengan snapshot DATA-01 lokal yang cocok dengan manifest:
 
@@ -135,7 +137,7 @@ npm run data:prepare
 npm run test:data02
 ```
 
-`data:tokenizer` mengambil dua file publik tokenizer BGE-M3 terpin dan memeriksa hash, tanpa inference atau model weights. `data:prepare` membaca snapshot lokal, tanpa database/jaringan, lalu menulis `artifacts/data-02/preparation-v2/`; direktori existing ditolak. Gunakan `-- --out artifacts/data-02/reproduction-01` untuk output baru, atau `--config` untuk konfigurasi pilot lain. `test:data02` terpisah dari check standar karena memerlukan snapshot/tokenizer lokal.
+`data:tokenizer` mengambil dua file publik tokenizer BGE-M3 terpin dan memeriksa hash, tanpa inference atau model weights. `data:prepare` membaca snapshot lokal, tanpa database/jaringan, lalu menulis `artifacts/data-02/preparation-20261129-v3/`; direktori existing ditolak. Gunakan `-- --out artifacts/data-02/reproduction-01` untuk output baru, atau `--config` untuk konfigurasi pilot lain. `test:data02` terpisah dari check standar karena memerlukan snapshot/tokenizer lokal.
 
 Batas awal 512 token termasuk dua special tokens, overlap maksimal 96 content tokens/dua unit, belum dituning pada pilot. Tokenizer native lokal lulus 15 golden samples JA/EN/ID/Unicode; pin lokal tidak mengonfirmasi served revision HF atau billing. Embedding, pengisian index dan retrieval smoke tetap DATA-03; penelitian belum freeze.
 
@@ -168,11 +170,11 @@ Probe opt-in memerlukan checkout aplikasi dan dependency audit, memakai provider
 Operator perlu memasang kedua env berikut; tanpa bundle evaluate menghasilkan 503 sebelum inference. `.env` belum diubah.
 
 ```dotenv
-UC02_RUBRIC_BUNDLE=research/rubrics/uc-02-v2/bundle.json
-UC02_RUBRIC_BUNDLE_SHA256=e1d9dc9479ba22a87c28f5b062e8dd6dd870d164d0bf5d7bbec8aea7ecec9f9c
+UC02_RUBRIC_BUNDLE=research/rubrics/uc-02-v3/bundle.json
+UC02_RUBRIC_BUNDLE_SHA256=e437414b83779a496a2f937174db96f199c1e1b84cfe77dace94e4e618d02adf
 ```
 
-Bundle v2 menyediakan **dua guidance umum EN dan ID** untuk seluruh skill N5/N4. Materi silabus tetap difilter skill/level/locale. Satu retrieval stage mengambil guidance dan silabus melalui batch terpisah; guidance tidak dihitung sebagai coverage skill. Mode RAG membutuhkan keduanya dalam selected context. `API_CORPUS_VERSION` dan corpus/index harus memakai `uc-02-rubric-v2`; index DATA-03 lama belum memuat guidance global. Preparation offline menghasilkan 738 source/100 chunk, tetapi pointer dan index persistent tidak diubah. Untuk container, pasang audit/snapshot DATA-01 yang diverifikasi saat startup. [Laporan UC-02](docs/generation/UC-02-free-response-evaluation.md) memerinci migrasi v1 ke v2, file mount dan guard index.
+Bundle v3 mempertahankan **dua guidance umum EN dan ID** dari v2 untuk seluruh skill N5/N4. Materi silabus tetap difilter skill/level/locale. Satu retrieval stage mengambil guidance dan silabus melalui batch terpisah; guidance tidak dihitung sebagai coverage skill. Mode RAG membutuhkan keduanya dalam selected context. `API_CORPUS_VERSION` dan corpus/index harus memakai `uc-02-rubric-v3`; index DATA-03 lama belum memuat guidance global. Preparation terbaru menghasilkan 2.988 source/394 chunk. Index persistent terbaru 394 point telah tervalidasi; [laporan refresh](docs/data/syllabus-refresh-20261129.md) memuat pasangan bundle/corpus/index dan command eksplisit. Untuk container, pasang audit/snapshot DATA-01 yang diverifikasi saat startup. [Laporan UC-02](docs/generation/UC-02-free-response-evaluation.md) memerinci migrasi v1 ke v2, file mount dan guard index.
 
 ```bash
 node --import tsx --test tests/unit/generation/rubric.test.ts
@@ -188,7 +190,7 @@ Verifikasi v2 lulus 684 test, 93 skenario validator aplikasi dan 4 test Qdrant s
 
 DATA-03 **DONE** pada 25 November 2026 sesuai perubahan acceptance pengguna: tidak perlu menunggu served model/tokenizer/processing revision. Nilai yang belum terkonfirmasi tetap null/unverified; guard promosi dan freeze penelitian tetap berlaku.
 
-CLI memverifikasi preparation, membuat plan index fisik, lalu menjalankan embedding batch HF dan upsert idempoten dengan journal/cache untuk resume. [Laporan DATA-03](docs/data/DATA-03-ingestion.md) memuat command, batas biaya dan strategi reindex/retire. Seluruh 98 chunk sudah di-embed melalui 98 POST HF HTTP 200 dan tersimpan pada collection fisik `kotoba_data03_full_v1` di `http://127.0.0.1:6333`. Hasil JSON pengujian yang disimpan adalah run penuh 98 chunk; JSON sampel awal telah dihapus sesuai permintaan pengguna. Volume ingestion penuh dipertahankan. Index tetap 98 point setelah restart dan replay tanpa call tambahan. [Manifest index](research/indexing/data-03-v1/index-manifest.json) serta [state candidate](research/indexing/data-03-v1/index-state.json) tersedia; biaya unknown dan served revisions null tetap dicatat.
+CLI memverifikasi preparation, membuat plan index fisik, lalu menjalankan embedding batch HF dan upsert idempoten dengan journal/cache untuk resume. [Laporan DATA-03](docs/data/DATA-03-ingestion.md) memuat command, batas biaya dan strategi reindex/retire. Refresh 29 November mengisi candidate silabus 392 point dan evaluasi 394 point melalui total 786 POST HF HTTP 200; kedua replay menambah nol call. [Bukti lengkap refresh](docs/data/runs/2026-11-29-syllabus-refresh/manifest.json) mengikat validation, attempts dan checksum cache lokal. Kedua index belum dipromosikan, served revisions dan biaya masih unknown. Pada ingestion historis 25 November, seluruh 98 chunk sudah di-embed melalui 98 POST HF HTTP 200 dan tersimpan pada collection fisik `kotoba_data03_full_v1` di `http://127.0.0.1:6333`. Hasil JSON pengujian yang disimpan adalah run penuh 98 chunk; JSON sampel awal telah dihapus sesuai permintaan pengguna. Volume ingestion penuh dipertahankan. Index tetap 98 point setelah restart dan replay tanpa call tambahan. [Manifest index](research/indexing/data-03-v1/index-manifest.json) serta [state candidate](research/indexing/data-03-v1/index-state.json) tersedia; biaya unknown dan served revisions null tetap dicatat.
 
 ```bash
 # Offline; pilih direktori/revision baru.
@@ -335,7 +337,7 @@ Manifest/lock runtime root, `.env.example`, health endpoint dan perintah start t
 
 1. Mulai sesi Codex baru untuk menggunakan tooling; instalasi dan discovery `INIT-02` sudah terverifikasi.
 2. `DEC-01` dan `CON-01` selesai untuk desain/spike dan kontrak v1. [CON-01](docs/contracts/CON-01.md) mencatat 127 pemeriksaan, 16 pasangan fixture melalui wire dan domain validator aplikasi. [RES-01](docs/research/RES-01-protocol.md) menyusun protokol dan matriks requirement; baseline komposit/angka keberhasilan TA diselaraskan, bukan hasil eksperimen. BOOT-01 menyediakan fondasi runtime; lanjutkan task corpus/dataset sesuai dependensi; provider aktual dan pilot tetap gate terpisah.
-3. INF-01/02, STORE-01 dan DATA-01 selesai: audit 20 lesson N5/N4 menyediakan 368 owner / 736 dokumen bilingual dengan persetujuan isi serta penerimaan keterbatasan sumber untuk penelitian internal. DATA-02 juga selesai: [preparation offline](docs/data/DATA-02-chunking.md) menghasilkan 98 chunk dengan source mapping dan tokenizer terpin. Gunakan [manifest preparation](research/chunking/data-02-v1/preparation-manifest.json) untuk DATA-03. Unknown lisensi tetap dicatat, tanpa izin redistribusi publik; metadata provider dan parameter pilot masih gate freeze.
+3. INF-01/02, STORE-01 dan DATA-01 selesai: audit terbaru 76 lesson N5/N4 menyediakan 1.493 owner / 2.986 dokumen bilingual dengan persetujuan isi serta penerimaan keterbatasan sumber untuk penelitian internal. DATA-02 juga selesai: [preparation offline](docs/data/DATA-02-chunking.md) menghasilkan 392 chunk dengan source mapping dan tokenizer terpin. Gunakan [manifest preparation aktif](research/chunking/data-02-v2/preparation-manifest.json) untuk DATA-03. Unknown lisensi tetap dicatat, tanpa izin redistribusi publik; metadata provider dan parameter pilot masih gate freeze.
 4. DATA-03, BASE-01, RAG-01/02/03 selesai. Lanjutkan adaptive, integrasi dan harness sesuai [TASK_BREAKDOWN.md](TASK_BREAKDOWN.md).
 
 Spike terisolasi lulus typecheck, lint, format, build dan tiga smoke tests (Fastify schema, import SDK OpenAI tanpa call, Qdrant dense+sparse RRF nyata). Container berlimit 2 vCPU/4 GiB mencatat peak memory sekitar 640 MiB pada workload kecil ini; ukuran awal app/Qdrant dipilih 2 vCPU/4 GiB tanpa GPU. Ini bukan kapasitas produksi. [Evidence](spikes/dec-01/evidence.json) dan petunjuk reproduksi pada ADR memuat batas pengukuran; kapasitas corpus dan hardware endpoint remote tetap diuji kemudian.

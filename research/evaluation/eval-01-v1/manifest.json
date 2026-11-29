@@ -23,10 +23,10 @@
   "files": {
     "docs/research/RES-01-protocol.md": "5a46c8ab75d7006fec980c977244f46f4ea023cf93fbedffb9a503a2b0827cf9",
     "docs/research/RES-02-dense-amendment.md": "7d9b8f6b0c0e4befcfdb8cdca27cce7ce7f04d9e75a316c3d78d9c7730bfa111",
-    "research/datasets/ds-01-v1/evidence-map.json": "a4fffe8c3704a62f611740b00e20fd971c0ca4ac4b8211c0679a22d218e296a6",
-    "research/datasets/ds-01-v1/manifest.json": "f6bb3c914b7376e9111d0b075c31f7f16e8ce63c6b408196809ff42d6f9a8932",
-    "research/datasets/ds-01-v1/pilot.json": "74ddd83fec11c3edad97d0744d1c5aee94d01bc746e702158809bdf16355ebd5",
-    "research/datasets/ds-01-v1/rubric.json": "5bca9533a34760d29cabfe87ac05f9fc4e9f0bc1842936340afb147585100a81",
+    "research/datasets/ds-01-v2/evidence-map.json": "6ce42798608cc14bc4f41b2c6cdc87d2fa4c3442c0008bb44b3c56265bec32d3",
+    "research/datasets/ds-01-v2/manifest.json": "ddccf61c67be51eb49f0445447ca3aa9e58f91604e59b4d4ef3c22c2118f425d",
+    "research/datasets/ds-01-v2/pilot.json": "63ccdf9973d2b8d7ec02d7f493d0dd2daa17093fd600b75aecd3a389d93547e8",
+    "research/datasets/ds-01-v2/rubric.json": "5bca9533a34760d29cabfe87ac05f9fc4e9f0bc1842936340afb147585100a81",
     "research/evaluation/eval-01-v1/applicability.json": "5cb30876a8f16f00d753d0c712993f6779b76d165f49bc540407d38bf1a509a9",
     "research/evaluation/eval-01-v1/ds01-binding-refresh.json": "f4ee41b881d70b79791b6df3e1c2b33eb346f1a551a1641ebf1d8ae1bae3fc5b",
     "research/evaluation/eval-01-v1/example-input.json": "3a5774b719c780f2cf210cf85d9405ba985e9ffaf62efff9abb519e13a5266f0",
@@ -49,6 +49,8 @@
     "tools/eval-01/retrieval.ts": "e4e91624e0dbad5090bc55db3906c57c23dfd57baf18611a9c8583da771d80a4",
     "tools/eval-01/routing.ts": "64f4559e0c84eb4c2ed08da0777c6e023e0fa5482d958fd72d48d72d61204ef9",
     "tools/eval-01/trace.ts": "a36cf604b587d4f97cbaacac67a192dff54fe3518725c4a17ede055af84fb7da",
-    "tools/eval-01/verify.mjs": "ad97615c9bc6cd2f44650d1531ccbd472240efdbc7a33d6efdfd7dfb67595464"
-  }
+    "tools/eval-01/verify.mjs": "baeaa039886c79d75a7b5c9a65b44d28008e3f073bf4ad5ee898a3009ca1ea94",
+    "research/evaluation/eval-01-v1/corpus-refresh-binding.json": "4432bf93c094a7328b91973549ad44bbe3cf4c1f1d4ff8984613c8516ada2100"
+  },
+  "corpusRefreshBinding": "research/evaluation/eval-01-v1/corpus-refresh-binding.json"
 }

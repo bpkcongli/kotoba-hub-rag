@@ -1,0 +1,2819 @@
+{
+  "schemaVersion": "data-03-plan-summary-v1",
+  "status": "VALIDATED_CANDIDATE_NOT_PROMOTED",
+  "task": "DATA-01/02/03 refresh",
+  "localJobDirectory": "artifacts/data-03/rubric-20261129-v3",
+  "planSha256": "53da6b607b9515a5099fbcc6fd92b9016d831ddc1b85bc79382d2c9c7d26de9c",
+  "preparationManifestSha256": "dfeb702a110450258ee90d8890843fb762426e4e9a90d7a7536dfa4c0e999294",
+  "selection": {
+    "kind": "ALL",
+    "sampleSize": null,
+    "sourceChunkCount": 394
+  },
+  "batchSize": 1,
+  "embeddingConfiguration": {
+    "dimensions": 1024,
+    "documentPurpose": "document",
+    "identity": {
+      "configVersion": "hf-inf-02-v1",
+      "embeddingEndpoint": "https://router.huggingface.co/hf-inference/models/BAAI/bge-m3/pipeline/feature-extraction",
+      "embeddingModel": "BAAI/bge-m3",
+      "processingRevision": null,
+      "provider": "hf-inference",
+      "region": null,
+      "rerankerEndpoint": "https://router.huggingface.co/hf-inference/models/BAAI/bge-reranker-v2-m3",
+      "rerankerModel": "BAAI/bge-reranker-v2-m3",
+      "servedModelRevision": null,
+      "tokenizerRevision": null
+    },
+    "inferencePrecision": null,
+    "instructionPrefix": null,
+    "normalize": true,
+    "profile": "DENSE",
+    "queryPurpose": "query",
+    "sparseEnabled": false,
+    "truncate": false,
+    "usageScope": "document_indexing_separate_from_online_requests"
+  },
+  "index": {
+    "contentDigest": "3e9d4be2fc42cde975c8e87751d5a64cc02984f124736a1491afa5fcdfb90618",
+    "corpusVersion": "uc-02-rubric-v3",
+    "embeddingConfigId": "bge-m3-f1f90a1a509991ff2a7cff668817f3fa",
+    "embeddingModelRevision": null,
+    "expectedPointCount": 394,
+    "indexRevision": "uc02_full_20261129_v3",
+    "physicalCollection": "kotoba_uc02_full_20261129_v3",
+    "processingRevision": null,
+    "retrievalProfile": "DENSE",
+    "schemaVersion": "qdrant-store-01-v1",
+    "sparseCapabilityVerified": false,
+    "sparseTokenMappingId": null,
+    "tokenizerRevision": null
+  },
+  "providerCallsRequired": 394,
+  "providerCallsMade": 394,
+  "indexingCostUsd": null,
+  "experimentFrozen": false,
+  "publicRedistributionAuthorized": false,
+  "points": [
+    {
+      "pointId": "61b689d2-d6a6-5e2d-9dc1-74adb433a62f",
+      "chunkId": "chunk_ef446dd5c7aa1214d2687d6d3b2dcec211f328902bceee3d15ab39204b4b350a",
+      "checksum": "4c4a76a5305f25c892acc244b7af95082b95f673b82dfe687deb47bbba802577",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "86ae7f12-b953-5516-a6e3-cd231785b573",
+      "chunkId": "chunk_a37e47da6068eae6e50c5e9af612fccf9b0831ff78ae5d22824dc29a329c3575",
+      "checksum": "b170ab2d8b3fc75257c3c6117845ea59f1a99242819444473364f1ffeb3ead4a",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "668149aa-d82c-5fc1-b104-f6f03b70e36e",
+      "chunkId": "chunk_f6677662b520978de1ce8b541847d941eb6f7aa76453868c9c3b76af557ebb05",
+      "checksum": "06c69db2badc7184e4f7515202207ca5fb99aa56213aadbda228d27eaa20d40d",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "a4c727f7-8de1-5c83-be66-b3615505df17",
+      "chunkId": "chunk_726e343e0bba38b8dc71b7cf92c1b2cefd713344ff2e764312d1e7b6eef3119e",
+      "checksum": "65ecc2e363ce2f841b1113de51d48e5ceafeb732193d1a3917cf4d8659617834",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "703c7823-e9fd-582f-85c2-564fb35df321",
+      "chunkId": "chunk_f5df7f02c6ed2caf0046843ef157174ee10eb171aa9b6e15d1c7d33ae38bfb9f",
+      "checksum": "b0b578b6df4d97ba8f1b9abb86100aecb5e492a5efe25aadf21cbf1984794fb8",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "dae6c2eb-ba97-5fc3-85dc-c14a84c92afc",
+      "chunkId": "chunk_94475a427282513178f844344fb2e9844423d075a73e2f135ea02f3f49ddd58b",
+      "checksum": "0432b9f3ad3c33b2559404994798e3ddc55355f1c93e20d070347b6958419794",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "97f01f0f-d3b1-5f63-9b35-2d81a23c0f41",
+      "chunkId": "chunk_8a25c888ff34ec5295b1d0084a8f61252d268964ec799a608e371a761a8f0046",
+      "checksum": "4bb157196d07c873722ceaf72c6bce5d840d77e2b4eb6b4c35e265a96c37823b",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "c0eca376-1c14-5405-bb9b-ca8d21ccbeb5",
+      "chunkId": "chunk_99f59e9254d2603ad6bf7c9e6f9b79154545603b43115c2d8cb7e41f0252c1cd",
+      "checksum": "eccad10630ab3b431a1c2106b3a632bd6b09a02e4cc4f11f3f170f6399d3615f",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "bc66e204-52dd-5f92-804c-86b9d561eeb2",
+      "chunkId": "chunk_e4f88805a13e3d781b2710885f5d99ab65d6cbc712be7a6114de5724cef8ab39",
+      "checksum": "55999e02b49a0986351f4e59266dcc529261eb32e41c165977f5557ef5fc1efb",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "43c369bf-9964-5d0f-bd62-387609ad773a",
+      "chunkId": "chunk_88f6748b9f10258ba3ed2ac8109d3c25d91dd98be07653fc70abcca7d731cc76",
+      "checksum": "56d2549fdab3476acc3ede0061fc7606760758c79a46e578c8d1e9743f091863",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "378dc352-6edd-51e8-af7b-bdaea49077d5",
+      "chunkId": "chunk_3c2d0dfbb61f7635f9e2fb8cc8117814425ea097c84699db9378a844ceca3114",
+      "checksum": "60e6edced39b004930efa58c66217985c6040b825584e327894825cc6e6c33cf",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "3b480f07-4fd9-589d-a7d6-b373ae4cf13e",
+      "chunkId": "chunk_3294d5d574033400876f9ccde2ac3239ea124b787b128b6915e564b555676962",
+      "checksum": "901e462d6048f9a5cf19fb00428b136f529a959ba2852395f8d6d4cce1846445",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "00fbcfb3-63a0-5dfc-8b42-5d9d6b4faddc",
+      "chunkId": "chunk_41000649a4a9d8cf34795b45aa9e92ef7c008806005be5db276005acdd9fd769",
+      "checksum": "f4020cd98e8c235cdb7817c7e9d4b8d20680688899c14d07fa437a06df37b6e4",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "9479978c-d861-5066-8d2c-acefd25a6c22",
+      "chunkId": "chunk_6cbcc7a36ad367652a392ad6620f2f53c3309cd43ee19584795ac796f2b627e5",
+      "checksum": "3a7ec2d5ad2a1a74159eea01ba4a571d3c6d0bafc803e5ab28f75ee3356b9976",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "daf7aab3-7cb5-5d02-94f4-77a5d1ec8edf",
+      "chunkId": "chunk_1b3274dff6f81b43f41909fa35a7d64dfc7dbddc498db3d4fe92294bc3a4e830",
+      "checksum": "5fd74363119a12d530e89a5af420d60a4ee694125a3eb791e0d3a0a31e0eb88e",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "f82945b7-a15c-50b3-bb07-b5beea998161",
+      "chunkId": "chunk_261465aee18dfeed3efdd66e7354fa2a217d7b4ba5da2b2a71a67b7953c0d361",
+      "checksum": "b976eaeef5b2f3e9396b58482af6605356644e6b0a4fc0c6f9b9c4f756168c30",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "27d9aed0-6dcc-562f-9f1c-36168dbd7e5b",
+      "chunkId": "chunk_9de2255206bf9550b4558aaf9c7b8f78416fe3dfe6b867b7a0a598378e0072ed",
+      "checksum": "a79561b01c65378ca2cd62ff36d11fabfa33b75ee2db6451880e646ed75a4094",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "af62f7e0-cb77-56f0-b22a-8d13001858b9",
+      "chunkId": "chunk_d0603da1e73f21522528cd2c01da20a3ca85744a7cd48b110515ebd2f6e71123",
+      "checksum": "97eac1c4585fcd201ff05cc445eeb53b1c508e8354b6fff13453824e288ae26c",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "20559018-ddb7-59e6-9c88-5e1f8c9b36b7",
+      "chunkId": "chunk_32c6dd01e23420d2e3f0eba28df9ddd13a06f58518223568638fc8eff13ca57a",
+      "checksum": "46b2be05f87603781543dfeac01873f3368258da689a7da31eb877119990d6cc",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "1e9440ab-c3ef-5d75-8f43-2a3f1d8943b7",
+      "chunkId": "chunk_2429d29e26be552d1d2abc06deb6b75e8ac50d6f9b3ec8410c7b6eb79de55a08",
+      "checksum": "cf8b7928cab1e587e47fb96563837b5f260db1711af87d7c93bf3b0b793c4f89",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "98eab3d5-4698-5f21-bb08-49e1129c07ae",
+      "chunkId": "chunk_23b952ad2cd06e770704b853e3a6ea4116d79e607a56961ee0e0dcfc7aa9f61d",
+      "checksum": "17ce5bf452ad21d9365388444f5edf1e6d5aa2f7fe093159450e26322cb65c11",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "4dc0105f-930d-5c68-bcb6-4c0ee390fb7e",
+      "chunkId": "chunk_c0a2a2d05e600e636af4399ae83d650d2f313cfca72de81b5b1435fc55398dc3",
+      "checksum": "d0846fae5f89a3628d4a0c240f5fdefe3f9aea0aca365045c73dcb06a67ad931",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "bcc7a7e4-6719-5ac6-8675-dddcecec3707",
+      "chunkId": "chunk_7e6bcc98b29b00c5a430c4161d77113f08009f2cfff5070b372f4afdd50610b3",
+      "checksum": "eb6e1307a6111eddd57d220df23fe83c6d81e29c0a50350560c22872955446e8",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "f292a99a-23eb-5f23-ae26-b5702a7b84c8",
+      "chunkId": "chunk_56e27492ba152e10f53df7971a49dd363967a17153865ad1faae980c385815dd",
+      "checksum": "4a4198f66a40d0fdd0e43a96f78c660b9d91701dd31eaffa460dfcb3a33c9a36",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "91b53fc6-4233-53f2-9f69-cfb82ff30c12",
+      "chunkId": "chunk_70094a662155c28d7bf61ea1369899746fb11a0715ef3f9a8782d0b700754ddb",
+      "checksum": "7d5ccbffbeee2df10a0af5c097df860de6c6cfdfcb66308a5a149802124abe96",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "878ede09-7a0c-502f-8adc-7609582e1b01",
+      "chunkId": "chunk_9f53eaa687ba0705941cdcd74db224991e62f2776d2dfcb476186c58e7bb0ae4",
+      "checksum": "61225b10b899be4b659f60e9fdcb47f99e2009d486a37846adf6478a1e6e372c",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "a6112bb3-f69c-5667-8a0f-07c9b7dee7ec",
+      "chunkId": "chunk_c33f7abc8b851d19cce38e1d5cf9beb8e6e69ed9c8320acb6e0b5148a0dc2b59",
+      "checksum": "5096fd8b2852b7506c686cbf6859b2caa43db3a711ceb20c8e8547177f99f632",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "0a252027-2d7c-51f9-8122-481e594d1b1b",
+      "chunkId": "chunk_033df313312194b06763c20df630f89e3f860d77afa2d8ee7d181e2a61ceb8b7",
+      "checksum": "cac9e6728b0b3d7bfe52ba764b5dcb5600d8fc6ae8088d1b8a5c93124aeb3395",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "33669491-85f8-572e-926d-9f6cda6c3cff",
+      "chunkId": "chunk_1864c9eca253f9d81d367c43c84cc6f920bf7985ec055df036806fff614e89f8",
+      "checksum": "9261a8dab36c5ebaa5a7d46694e7180b8104351e452fb770666b12ce949e3453",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "1a7f4cd6-f08b-5a23-b721-a2caca7324ce",
+      "chunkId": "chunk_e94bb8c74289123c596d46f720deadb94d65f6cf8290cfd0bf86168e7218ab70",
+      "checksum": "7da6744d6961ae5b354143746b6e1675a011694eb8ad0b0f7e3c67374f9982bd",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "105e436c-bc82-586d-bb06-bd39d4609dca",
+      "chunkId": "chunk_9f43989c20eed2e59f9a2c9eb76d13ed06a12ffc31effc9ad2adae2d6de44037",
+      "checksum": "e3f21f811442c9bd5a5ef96e2e9d3ac7d683b9298c13828ef3da713a499f1627",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "8c397ec2-4e21-5ce7-8551-a98450b06f84",
+      "chunkId": "chunk_69f9b67af06ec56cdbc9c3c6ffc3916449328861c46348a000e581eeabe2492a",
+      "checksum": "3b73597445899475394d7628b53e325477e86034e5ff6d5f19a55a778ac688ce",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "7342f856-2f78-5bb9-a3d5-7e4ccc2afec5",
+      "chunkId": "chunk_80dcb6fc3037bc080b1864420f82993c7bd4a0769ed0afa670e23710a2a819f7",
+      "checksum": "362de4dbfd449a3666149f2f1598b9dbb78b665a55f8841d2c78c00e23002211",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "f2fe4665-3a54-56f8-b474-4071a136755b",
+      "chunkId": "chunk_7182624c8f6d13b99884f7c15a687826c6504fcdc12ace3f756a5b3acec3b150",
+      "checksum": "3ec13eb474056a3199db43b118d172dcd63fbda866d40d0b0322bba4b4d11322",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "fd284813-9cc3-5794-8def-1fc6e0a4e259",
+      "chunkId": "chunk_9790f1620d5997ef1f5f0f7ae5e46487b9dc895b8b3449574c0384a00dc8f304",
+      "checksum": "daae2dc0e6b813ae192c5a8dbbe4a0c442bb261684eaadea80fe382e0684f4de",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "3f6c88b5-1c00-5393-a243-ea20c0c5d81b",
+      "chunkId": "chunk_e41e512fe342c4364e414ca8e71d71ae821e039fbd6515a514109d1ff6bb975c",
+      "checksum": "bfd8b0fe693ce4f0667f9cc98189cb99d52cd0d64584f267fc071059ad313cee",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "ada846f2-8c9c-5c79-a87f-ff513376869a",
+      "chunkId": "chunk_78c3151eaa0cd5263e2eb0a15c305b8f22c3b2a04cb8533b451b57602cd1113b",
+      "checksum": "20a6643812b9fc5b01c0df256b239000231aa9511d09d47dcce9da648229f879",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "c2559ca2-0ffb-58a0-89cb-34b597b89a49",
+      "chunkId": "chunk_93fee2138b423d15c7b9fdef1a2ac6f9e875bce0e1d9f01e83dd32162a4f5b9e",
+      "checksum": "8c32f08e0a2a6b6358dfc39cf14800e9687e69e1110d250c96a700f51f264922",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "fcc768d1-a8ba-5485-a027-fe24ff39bc40",
+      "chunkId": "chunk_9b017f2d587d62da3f3be1a789dbdc7a5f2c0744c7a7588e423fe23c04026eda",
+      "checksum": "9e16ab0572b09ab0ebaa6b649a5753365f06556a611dbdd2f27ff23380a546fc",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "926e9a26-9256-5299-88ad-298f32af600b",
+      "chunkId": "chunk_68c8087249038d1e02c17be3b75ef1a160a3bd4e8dcf0c83f8d1fb79ce51cd5c",
+      "checksum": "3f243fd392882fc83b8202d2d91541ced2d420160e636e3fdc4783622270d5a4",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "a8e91d7b-e3c9-581d-b391-e2526f603099",
+      "chunkId": "chunk_a559d31704da80ba469120ff290fe3b42332028ef5b26bd36c058b96468587cd",
+      "checksum": "5d5019074735ba43ea54080304294d25064b2db019fabeb9e23a6eadca9f1cb9",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "a5c9bcc7-5c8a-5ea4-9b58-b2eed46ae50f",
+      "chunkId": "chunk_5b9bb43cd6b1c6fe36225cde648288f5351d67ad0c4bd3880fd0e0e9373007fe",
+      "checksum": "0e025de2c983374dad5ee0113e50bac6ba772f2f9df065433396cbd7537ad728",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "bc6af767-49cd-5561-bbcf-a4c221fe2181",
+      "chunkId": "chunk_2c6bbcd23fa61be31caf345ba2a9b8a4b143a23aa3501327fa0adbda2f42421b",
+      "checksum": "bbdf43c1f079f58bc9bc004fa0d3da81f303fd437324918125884ab7fab8ba9a",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "092dfa8c-a6d5-5bee-87d1-c538f1cc345b",
+      "chunkId": "chunk_6120d0e0f04656d3557b857a08b75a8c9a078402f6880931a6df6fca8b305c2e",
+      "checksum": "4af833804642e5e7fd50da3e35b19561f6dc5df1a61c34e22849d156a1adadaa",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "7347258f-4b25-5b6d-b35a-4a6c3260ae96",
+      "chunkId": "chunk_73a933b9e3b20da91c7392fe3a7420bf34f63d66edf6c612d08dd70e14151a0b",
+      "checksum": "550b3a25c09480f91739d83e312c8e436c94370bd75d5658a6ec48cc26419109",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "47a599fd-a80c-55be-a671-9b86f4bb591c",
+      "chunkId": "chunk_cb4bab174e1249d398d3c0adb8de19ab7ba143654f2c919a9b6082f6266ee42c",
+      "checksum": "1c01d4478085e5e59d53f2bdbbf7e1af3dfe82872def1c2986e6138b3556476b",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "1289c556-39ed-5d0f-81ca-7bad5f5d34cc",
+      "chunkId": "chunk_5db7976b138cde171fc41cefd453445db8a092c6ef52a304c8885d32174ee477",
+      "checksum": "618d2807da16b6827be814ff08837f561eb1d9275be8747992274eff8dea3403",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "5789209e-1e92-517e-aaf8-fb16bcda6ded",
+      "chunkId": "chunk_89403e8da89cf015aa81e910110ccef06ca1a95d1caf6b7438310820cb14105d",
+      "checksum": "51276402858643101934d5b85776e19feff27720498a60c740f105c286cfb0aa",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "23da9841-eae1-5af5-83ab-6cff0c0d60e8",
+      "chunkId": "chunk_22a4d3c4eac625350925961c8e8d5170f631cd07815658fd7069b6ffb2bb11ce",
+      "checksum": "8ffa4c62e8100ec95affb8fe20e7f90d8093d9b897217c599f473d08e87826d5",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "a7d0f4d8-8627-5693-a4f4-93389178583a",
+      "chunkId": "chunk_27009745f8e62524fa8defc7a8219e279a4be243ab9e4003added71235a38213",
+      "checksum": "887703beb758a8ebea6f6762ac76254009c74e1f8066fa2574c5869fa14cdd5c",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "a377f836-fa81-570e-acd1-7bf7ec535db5",
+      "chunkId": "chunk_19166df05c2766dde065faf60b758b9997965b071d3e4f903bcbbae40724d767",
+      "checksum": "65177ee3e17fa49fd39e6af634e09d8b9bf26aee81f928ae0408b970b6d3263a",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "753dc052-b61f-595e-8242-5101b590449a",
+      "chunkId": "chunk_18f847a1a9491c6706c07574bfe9deb183b6721a40bdd19e62ad7511e3677908",
+      "checksum": "63bef092d955be32934cd1282d76b5b5bcd66f83a24a538c128438e544babd6d",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "3d37fcf7-db90-5897-8649-feb567f45f21",
+      "chunkId": "chunk_d8f909024346c4ddb2304171a201bdebf6453ea2310bc68c8cc58b48b8ad7634",
+      "checksum": "6e75889149ab822725d2ece8879b4d5be1f6bc12582b4912c211c289cc7632a1",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "fac4fe12-6742-5306-b676-b6c80864a02c",
+      "chunkId": "chunk_349384e5f323f2541ef009930a8c5fa06d188e4c42b23e8f836012f4d3cae7bc",
+      "checksum": "e83e2a66092338e76162f3a4ed455b762e3f7bcd8bb8c438e2f7ef9326ad64bf",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "81d3b347-c794-5703-9977-ec822af9738f",
+      "chunkId": "chunk_e99b0bfa9e5cd505ca4e9a1c6b8a2998a4da2af7fc820ad08501cef0aaa9d7e8",
+      "checksum": "6b86e4e4ece92719d3862f94a60f1c73a7377c610ec249ed4fa437bac927affa",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "74eaa778-6c6f-5954-9b75-3c804ea1d15b",
+      "chunkId": "chunk_29b46da7ec1ffc15ae6be2f3fa7ee8bf00a3e85963aecfa1fd5782882533d802",
+      "checksum": "707c7f3db22bb3443094a2b0fa2759ad17d912de7fdba6bef15cc6be5ff2c6e9",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "d1e0129d-35b1-5c48-9236-dc0a30eb8c49",
+      "chunkId": "chunk_d17fa58fe2f3f28a5468bc7a43486ee17fdc965385e893ad2a3b877a5dca2fbb",
+      "checksum": "112d8564486804f2f6f3947a43742a0124d0f19fb89b1b00e15a4a4cdf651f53",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "cf8f8079-62d1-5764-b752-92fc6eef862e",
+      "chunkId": "chunk_5f55a1c107ce6a398a9d20e87391eba01fec2e532f2971823c1230b8d6e78151",
+      "checksum": "f9a58ead262f42ecda0807ede883a248edc15b0ccb8e07f4a33c5a655fc37765",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "9167d46b-da44-538a-bf58-82a7f1226758",
+      "chunkId": "chunk_0483c806083ecfa1bd9ea99358c849cc9a177e42aa857fbe2689461ef7c06590",
+      "checksum": "e80cfceb60d9e40d85ff2dcedb36a976043e91fd6ca761cb265d57f02d1e214f",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "66e20285-6e7d-5bf5-8a66-eba30f435fb1",
+      "chunkId": "chunk_1458bd530dc8827d567e2741941bf92a99c5475a5ccdf5150999e43e7501567b",
+      "checksum": "768f318d5767bce6c1337b8e11eefef05845b42ead458ca58d1fc23d5c059e5d",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "f7c03cbd-5ea0-5401-9964-74f1a6bdb2eb",
+      "chunkId": "chunk_b50684f8f5136b29f490024499de77516f06c71648fb5f91f6590c3cb6ce4bc0",
+      "checksum": "d2c0803ad00a2bc8272bb682fd7730c0db4d897ba1e1f5eb4050fe7c8a04d78c",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "829e9759-d8cf-5ff1-a90b-d267e6bc4437",
+      "chunkId": "chunk_5f8161c4309ae6bed46dcd7f8be79a3f681aa55215e5950a32eae9a4858b2daf",
+      "checksum": "bca01824e7bb19fec5f94f5b7b2a4c1303d4b562ec70c7b5fef21544a157e151",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "a650b489-7d98-54e2-8ff7-689a9deefaa4",
+      "chunkId": "chunk_75fa2d0aa7cf365ecdd0923837fa6d82e671a0d164f941bf7488010673d985bd",
+      "checksum": "1a4c8bf4b50db36ced9138d32080a596e8f8ded1b013d648c37d701fc60005c7",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "a44dcc60-1a65-594a-83c6-2f2c7e6885c3",
+      "chunkId": "chunk_c6b441c3dd52d85e5c0567ed9fab23ff40beb5d74688b02dfef8fb72fa8befec",
+      "checksum": "8dc16d167fd80945713a6a3e1cc9b5c578e5d230fd263c7d04a683dee8928d52",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "32745859-04eb-5e73-b980-af0aa1f63ca9",
+      "chunkId": "chunk_95bf6653478ddfae344b3bbeea434572f4e6e69895c7cb9d2eb69ae04f1a4f3d",
+      "checksum": "9bf27f3d5f6b427ff11970b37e0bdba990ee970bcc073ef16363cf29a14e9b8d",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "2b3e916d-c424-55c7-942f-ccf6f629caa0",
+      "chunkId": "chunk_b563a1997ad5c9f5485df66e469b184868427a6c49b43f2de129dd2a9b7a241d",
+      "checksum": "68854a24920736156f450113affd3675ac2841294389992038338ce6487b8f6a",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "1f18ea22-1dd8-5c46-8b2e-654dd8c98dbf",
+      "chunkId": "chunk_fc17bf8333364945ae7f2f3e6aa83cdf77828e22def173c49340d9ec6bb49329",
+      "checksum": "d48acec6e5474b9609eed79a8f8bc00383e033df233d28a586ee5cf2f8f57e1e",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "07c4d61b-3662-5646-9324-92e0d037c176",
+      "chunkId": "chunk_ff1c34bd68c743781cf416a3db724c1052e59446e6cf8bd0d14bf745d8ffc2d2",
+      "checksum": "feafc4bcbcbf58e9a61a64cb091012e988453825968cbaf35ad796bb71d5a122",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "ade9a08b-4bc0-56cf-a7bd-e1e7bad13b19",
+      "chunkId": "chunk_c77362f2536bb1838d4c01da0b8566a7cb3a3a7d6b3e3f56d58033e7672ddf24",
+      "checksum": "94d1d3207ceb7370b613c6ab1162d2cbea0e41fd37283dcd35b8ff5d90cb75ec",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "56c66d64-c1ed-5172-8daa-2754f5b53232",
+      "chunkId": "chunk_eaf5a46fe8ca4565085afa021cdbf9e25c62db58cd9d5d091e44c8e59a3c6753",
+      "checksum": "207887a66d0742c40bab85c869637267da9f6820ad722442e918b3143d50ccb1",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "0a020463-6e0d-5e3d-85d4-2285243b5dcd",
+      "chunkId": "chunk_47a1f58ec03c27578cb15748cfc130c4fd77b9437ba4c5cae988bcfab2a62727",
+      "checksum": "06a567eaa01d4e8306e41959df8be8645b72b56d7309e6909ea6fed7d84458e8",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "c0c8d470-0e1b-52f2-9d36-c43b50dfaa05",
+      "chunkId": "chunk_01291990cafec2c5ab30c47fcda8e146a2481033cb09e8de66e66224e0fb68ea",
+      "checksum": "f9623dbe9dbb150e3074285f1517490bc1aca0b2b5d6abf573a71860fc011ce4",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "2c3b381f-2580-50ea-aef2-3675edc3244a",
+      "chunkId": "chunk_09c96c635210beb8c5ef48d26594d55b95c5b4fa66808532adcb0e8234e8f1f8",
+      "checksum": "ec920392fc3d2b66ffc8a2f9065867c2db0da769feae7a077e066c2136314752",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "9185d229-e7cb-568f-98b5-26e06c9a3854",
+      "chunkId": "chunk_78d172a7f1641ce04e5ea71a62e303f08eb70258e9d6ff6bdf6ab71d2563ea66",
+      "checksum": "e7fc6927595cfeb9e6092b94c10052a4aebfa184e0bdd3ac663ed168718d3052",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "db2062bf-0422-51f6-a6ca-25bbaf8ded70",
+      "chunkId": "chunk_0f2cab33cb3c5a406e3fea17aa85c230a45d0846d3fbd48e770ffa5ef379a3be",
+      "checksum": "7480653b9deeb47f2f17ffdeef4e184021fc9fd4d88eb5218e00f152f2c83bb7",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "ef060b33-30ab-5f8d-95d1-a519c0bc2b7f",
+      "chunkId": "chunk_f0e1b45f91b60f3cc4aada2b7be495ea33e2deade3f5a87924c0c888afbcaf9e",
+      "checksum": "77ac1c089c9cf2a5ee87f806473589464b6d0bae59ce70472a04da6be0b998f5",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "cccc0fa3-0a7f-5886-a831-c3cbe29dcaeb",
+      "chunkId": "chunk_8e2f025b6a12318a6c673a6f548c1e60b213382a5f7ada0fd1c6cb45d9c9faba",
+      "checksum": "03ae3996cfeb1f1f49d4b09bdfaf31abd986a162e028de692e492f73f2de7d9d",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "27214dc5-a03c-5768-99f1-b38d4a303ad4",
+      "chunkId": "chunk_c4fd7fcfa7a1ff91a91d33c338fa68163078fb45ff23fd29e71a3a4cf66884c6",
+      "checksum": "426086824484dd541d4daaa0efcb94ae667151075960a0ab8973471f21f95b40",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "75ec4a4e-af33-5e95-a130-1d15ddb5d3f7",
+      "chunkId": "chunk_feb2fbf484a2e74807ba9bb62c37afa1c98d7f0cb09016669375a98dce1adeb6",
+      "checksum": "070abae7e51605f67b9cde1927bbdd041cb0520f025267884fb26b6e7c3b331b",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "273e82ab-3604-5988-933b-462ca60755ca",
+      "chunkId": "chunk_3e387662545f9c09f38e6074d2a625ebf769bc263cbe1bae39eb91b230d20c16",
+      "checksum": "4b531685ab6e6ef3255941944ec479df16ca00e83b0b9048855240f1fe96289e",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "de7897ed-5bee-5be8-8450-f4b0e71e2c90",
+      "chunkId": "chunk_d48de2c3e232095576ff2e0e43ac38e679de1cf87ae544f41811c9d61ad21999",
+      "checksum": "c3acee77ee6df36c9082a800948414551ce54996aea4cbab86c35de6f5b3f697",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "4384b2bc-dda2-51a5-a9f2-397983d56773",
+      "chunkId": "chunk_35808f9ef336111b178b826f8d27df8fda02696e8568e68807b00f9172e474df",
+      "checksum": "86e141e2eec43db432626f823bebfe4d26ba75fb42ee82becd51ebdaafcde154",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "049e824f-cdeb-5ab6-a125-53e727b62d15",
+      "chunkId": "chunk_10f72ed9ed3f9f26b5966f611bdda93e61f3c5d7eafb15210d4847faa5ae82b6",
+      "checksum": "6ad3e2e808da665842638beac12ee54ff8c9b01ee8f4640fa7263109ebd30a76",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "616e9da9-eb01-5ca2-a758-a137f420f264",
+      "chunkId": "chunk_da8a28f3e96b31d46967807738487f0ad900f58142eac0525668fc337b6788d6",
+      "checksum": "e8836676bfa6132ba00a046efc2ed5d2c5afaa0c5aa4ffb84de671f9badb1bd4",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "4c752f98-306f-59af-bd5a-e95c3d036b0c",
+      "chunkId": "chunk_68a3827541cc86ca6e242a098f5fc5e4ba78bddada64ff99816a6e8abe4a8939",
+      "checksum": "a8611b0b8d84fb70bd3fdcc2ce8efbd46cc0c2fbd329417e09a19cf787c3651d",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "f1066f90-19c6-59de-b0a5-d5c087a28dc7",
+      "chunkId": "chunk_ed3c1f158ccf8f253623630fb45087a2216ab1fc1f46bb9df8b95ced5bd15fb8",
+      "checksum": "93a14ad8fb21f1ec69ee309684cb6a9ad9c39b48b1bd568ba1a523c0567dd0b5",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "e6a7c9ff-2a92-5834-a152-9cbb08c4d8bc",
+      "chunkId": "chunk_1c7d50f7f0f1619ecfffefeb35e19743d51862b68237d86291726790a24043c2",
+      "checksum": "2f07e47d0f833e9b516301ba1858c09e4d29ab64a0cdac09eccc579ea2a60022",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "794b267f-a85d-53f8-957c-20f6af1c1856",
+      "chunkId": "chunk_71012b9d030ea121865925f974eb5f8fd59ead44fab14a9b17858dc6590029c8",
+      "checksum": "c765c77fa3dbe1de5cf541a7133bbdad6fbf343a3d06d0c9f7d77f63850b474a",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "ef93ce14-5460-5475-8c47-c9cd4c40fb82",
+      "chunkId": "chunk_41a55c74cdbe47361f3151f160e084c50cea0bad3d34b5bf3966733c32fe8af0",
+      "checksum": "b19b7c86a0dded4c7bd1b9461e856bb73952bc1391fcf923ee4be01b280352db",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "7a338804-a4f6-512f-8838-a009f5a814e1",
+      "chunkId": "chunk_e3c444774d4d1b2aa69b31879569f0a0d3afb20aed7cd20458688d34227d9823",
+      "checksum": "c74e9876893197931e7ac432d288b657753fc32301cb1204ea285d5e7a2d0265",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "87e6175f-6b20-5c84-a02b-c1408aadbe38",
+      "chunkId": "chunk_5da97361ed2179346b9ad1bb6eca347128445dfd1a8cdd4734797a7bee2b19cb",
+      "checksum": "d813f1a61224f2ceeb303ed321e7e0e884463993a57651670b9e45806593dd3e",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "8d4a116e-2226-5f97-8210-7a502974831d",
+      "chunkId": "chunk_95a99002b9b4795dbd2cd28bc38ea80aa77e808b40f21796af83c4692d954c2b",
+      "checksum": "155ba442ec692b4071382c7b6e419b95f418dba309c75295026eb8e9c964bd54",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "64e45678-302e-5c47-9a79-25866ae21ca9",
+      "chunkId": "chunk_fd983b70f787d1508e890d66dc2b514489205178fdcc29ebec767cd4140d2be8",
+      "checksum": "b10e83eb2c0d3db2be5ab989dbec70c2d97fb67db08eba1786e58afde7251407",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "1974a4a3-ee33-52b0-8038-18859b54a7ba",
+      "chunkId": "chunk_a464475a3bd480e6c511d7b33927d811f10801013410a13397af40ca387238cb",
+      "checksum": "cbd7e5591a8dc0f10a968fa6e50979333e1898dd92937f754e9099d350713f27",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "131dc435-4acb-555b-9015-25a45d53bc68",
+      "chunkId": "chunk_c9ab758af5f7f0d5b5faf4dc0dc296cc81ce5c0200bae999fa3bd06349826d15",
+      "checksum": "23461dd088c57411c50bbc1ab1a427df9808c3e8a8c69eb5bc6ababa8469e492",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "bb73ed10-0945-5bb0-88fa-15e490fc8854",
+      "chunkId": "chunk_701846f18a6a26d0a9b87f207833321b907248e8d41c54f392143bd5c4812ef6",
+      "checksum": "bafe7b0f606980d3ae1486956a5e065c5f1958fd58c69524c42104332cc940d5",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "7881f9a5-946c-5387-890d-3542560019ec",
+      "chunkId": "chunk_37c40531fba67cc42fceb219aaaa133eb50f8b2af7c70eb39cd35456deb7654f",
+      "checksum": "4baf9a823b4db90fb0d2dea135719d584f928b134956f88431c4380b88dd4498",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "3fe2add7-25b7-58ab-9bbf-fff0dfc5ce9a",
+      "chunkId": "chunk_242edb47d292617d9fc8f20e994262f276ebf8476eecafd65da6e7dd12a27a90",
+      "checksum": "20b90780a93d1475033fb5b10e2f11a9c9c14cffe7eda4b8b9b8e4b9eb23b941",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "380e9ae8-d1ca-5ac5-a132-97ae085922cc",
+      "chunkId": "chunk_f7e74a167cb04de6e7456c7d5e3a226dd930f12d9aa4e12c77068556a2fa1245",
+      "checksum": "7e6b3d38af2125a187267ff03e6e7f7ccca73145f0fe9c86d6c8423a626ebee6",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "8c2a8de8-06eb-5be7-ba34-717542e72f7b",
+      "chunkId": "chunk_7b75e2f2e5d36f5603f84460330569f212661a60e898a2c765175f3909efce1d",
+      "checksum": "cf7560166cc583e324d941f7f9dd17247afb74b50e75ccf2fe837440c92c9420",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "7c7941f9-0381-58e4-8a9b-825e560df683",
+      "chunkId": "chunk_f1d4691d25f839ae873a306a714d0f2e926ae0484fce21843435b8e4693c9d1a",
+      "checksum": "141b8c86de09b406d3f7b6aaab2040932b9af44c869a1ce226aa34a9d5e046fe",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "e702361a-1cc3-56bf-bd4a-0ebf8a1fd282",
+      "chunkId": "chunk_b6be37f2b7a94ea15d21c9f7920a3332abc4cb2473286b25394bc956c16cafb5",
+      "checksum": "a01fe14ab42d389323aac9d5b1b79d30c1312b72e08d4c2a9beee67fc979406f",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "2904ac29-cf67-56db-9589-5151b9dfec53",
+      "chunkId": "chunk_8a448d38702450727a261326ca09c0ff2b0f35c6baa2976b94505dd082c44d80",
+      "checksum": "26c87e9d5c76541b0c09398db05435a4bef37482e74c6c1372edd885ea560e4d",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "ef3d6cac-be9b-5664-8c83-98085578e39a",
+      "chunkId": "chunk_bb028dfc838456c2a87adf80101b531243319b5373dcf8e543d382b7f3272f67",
+      "checksum": "030279d5782ae29c002d7f75c8d1f410af6af5f35dd58aa0e389032a6a20427e",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "e39ebf7b-52c1-59d0-a16a-237a8e279076",
+      "chunkId": "chunk_4f9798693e73a45b93ffe8b4784b78c44563b0af1c9ce3732626660108bb4f52",
+      "checksum": "f115c4c77d1e58913defa81bf7fd391f3da326cf2e44c79aa09d79d1e92b001c",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "ec0d6589-ca86-55d1-b6cb-bb50e99072e6",
+      "chunkId": "chunk_40f71d6932fa4fbab667fae5c44748505c02e0ac57ea6589b2ed67d72de69e6c",
+      "checksum": "774efac78ca9cdb27bfd2654a4f201a1f88b7a780508f3cdca5f91ebc9d56138",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "64f4e502-cf36-5851-ab62-0968ad56df46",
+      "chunkId": "chunk_4f54a2e86af0edbf0c918b15bfe33963f8d8751e70b66e179bfc99675e6881c8",
+      "checksum": "23f191fd9a556df8b2d0392a935af39bdc5e8508c85356c6960d06589109ad70",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "e31d5506-10d8-568e-ba40-f0004f5ce38c",
+      "chunkId": "chunk_06e2c210fe855a57cde4aeb63c1ff639e46c79b1ddb8304e22555b244ea5aa2f",
+      "checksum": "066df491eb3d1364b01a2efa0caa6e196c1ee606a00d3d18aefe4b1778072ba2",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "b7780bd3-a656-5fba-8d29-1094d1c16457",
+      "chunkId": "chunk_c37a8d27772d7566f433555114416d42a6c705d7a5bf8f809ec2528191c50e47",
+      "checksum": "dfd1e805e8e784106b4b79ca5a2f58b8ffa10c5437219bd2a87220e86fb12308",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "1826c0d6-42d3-5a1b-aa9f-f3946e3ecf31",
+      "chunkId": "chunk_70f0a5c14fa2b4c9172cb3dc337eda1a2b19f750bf340bf7d62eb044c8b93503",
+      "checksum": "4333deff0e7751d14db70d24e023d2b2849bbe9a641fc342e42ed52c420dd073",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "c2fe6994-5289-58dd-93ea-3ed99c44d44e",
+      "chunkId": "chunk_46a0b1fdb8feeea71fcc0b63bda48fce61e5d78a09ea92a140ab0a8f09f2e9b4",
+      "checksum": "8ef5b30aa928548fe8fb08cebd44dea13e1d348e6b3bfa03920f5664c4392fb3",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "2befdca1-34e9-5d7a-a607-09735fe65761",
+      "chunkId": "chunk_635938b9978fe0851b3a170a40106ad54d7fd341d8dfdb0ee6891f72a35a5ad3",
+      "checksum": "a4a1e24fdea335c56b93dea5821754fdb2b809a96339758fe47893832203d3dd",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "1849e59f-8cfb-5c71-9525-9d8c5f5f5103",
+      "chunkId": "chunk_5b1a7dc41f444b8af19ca86d8417194d4b6e7d72d9d556e1bcce1922ed7cafc7",
+      "checksum": "4bc9d647c098949e974dbd4b892f7a96a8b96e456a38ac50984a824db7d67b0d",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "24200361-9dfe-5000-970b-05ebcde4334c",
+      "chunkId": "chunk_fcdaf20c14c9408698e20a756de84fed69a1a2ccfb15eab54dc5ce0cbcd9e4ab",
+      "checksum": "21487f163594d28f02b841a4eba0f780d4b542f1f61c557d7a3fddb8a8e61766",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "f2cacbcf-d2c5-5e0f-b9b6-384b5412827b",
+      "chunkId": "chunk_80757584f56f1c319084469c9d5f159076d454d39a1da723d26a38818b104b87",
+      "checksum": "f16a26751c9780e9cde7653b0a551bcd8fe3abe41ca47da388c039d5a519c994",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "9e6a6938-b1a5-58fa-b4f1-92bbeb27fc83",
+      "chunkId": "chunk_78d8672570e64a5d2ecf87ea6535b4505bc6d4da2ddaf07add96b5b0f8edc06f",
+      "checksum": "243fdf0649bacea9c121060a65e1ac0f0d0cfbe4a7c667ff84b39700a96f21dc",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "96ef3775-ec0f-54db-990f-d19387e6aadf",
+      "chunkId": "chunk_50074a06e7092d0f25a0b1f7be822969996c63884b5775765c9aedb88651cf06",
+      "checksum": "32d315a1fdb9b0477fb0b78fc30431217b67bba08d22c495e8e6b1bbf066a3e0",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "0d8b90fd-f0ca-5a19-ba28-210eca22b771",
+      "chunkId": "chunk_04fe22132cd01b0a1ed3ed624bddc5d443f4cb2f1f4035b78a50afcd25356e9d",
+      "checksum": "46efbfc73d2bdd9a071e4559ac73a9a56169983326411a65687049007c63e686",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "5d3bc063-ac30-5460-86fa-09030cda953b",
+      "chunkId": "chunk_6861e941c6229853e9fbf0199d6ec04f7d418ea7d5e6d56cededee847015a373",
+      "checksum": "39a342dc42681e4f1612a4d9e68fe939421b55c60a07bde2f6a28f47dc4824e2",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "57ab9e39-6fb2-5f73-b128-ab0939fb9f4f",
+      "chunkId": "chunk_3f707d74bb242604f64f62e20c3c3424e80e280e88ef2930094d17c146d4d668",
+      "checksum": "100930c4d000bd3b1251aa538b84fc684ed6f2673278fa56f67c3bce42e8c497",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "96d7eb59-dc60-50e7-bc35-7a777886c32e",
+      "chunkId": "chunk_b07a8a8b7992a7a745ff84fca6ef95e71db11ded10dc8d60d30ddd54c5cb4352",
+      "checksum": "17c8901e6486921353b84277b4445b6b13446637e5217777d2ad55c7a1258a74",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "489aa0d5-2cc5-582a-aec9-ee51b60d85b4",
+      "chunkId": "chunk_5cc1e8ea10b21c83c1e3138f5536285f6e8bc39079bee396b8a8e358a6bdc69b",
+      "checksum": "b982618534df71a333dc98f7d59192e70e3adfb502d18c13a1c944eb46134663",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "ee808720-db6d-59df-a7ef-f81974909ff5",
+      "chunkId": "chunk_cddccd1a334b5f3a94890d7370e17064e20870e4830b71cb99180120ecfd1cdc",
+      "checksum": "d4e7a35058bf4c7c918c2562169672be0068f4e3b8ef32eb9758fc8952e3d83e",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "7524e800-0844-5508-8ade-f9ae269ecaac",
+      "chunkId": "chunk_5803ee5a138f81a72c17e005ac6786c173fe6bb1c54db7200177c9d339cbdc66",
+      "checksum": "f03b7bc95ef42b09344445af845b5d92e708b62fd320d117e3805ef26dafa722",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "d060df0c-78b4-536d-8fae-27d28cb2a7c8",
+      "chunkId": "chunk_87aa65383e05fdc2ab0833c97e86c7c6da0b887cedb0b98b994940d2c8b087dc",
+      "checksum": "e46fc541059ef41fcf802c095d0219d2d7d1ad3d6bae60a71de4c1396eb66574",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "742ad881-b7b8-5b1f-ab36-41e2389a4d96",
+      "chunkId": "chunk_4fa0796f50e9ed41cb2df86256d9fc81ed47cfc40060e7f9245e718e01dff671",
+      "checksum": "ecc86f4204e3ed9bc72d6d8288a9bd61edbdd0068332905a9e53bdda6802d256",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "00d7015b-4e1b-501b-b589-1e4ef297f8b5",
+      "chunkId": "chunk_ab38e0aa7bd47bedeabac6934126886195b9024a77f018e0f6ae9d1d06415f57",
+      "checksum": "5543987971041828f2d7bea4f4e95cac2e5a5b95193d7cb43eb50c6c25064867",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "17c938db-dc30-5192-816c-bca4f227aa97",
+      "chunkId": "chunk_0e1fd64b5ad1d61e1ccaab06922f6b417c74aa4543344906b035a57840b5a15a",
+      "checksum": "0da2b64c443eacbed3fef325171fe6c834193b9eaa21869e75e9112e2a3eb072",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "a2c05263-5225-5fb9-a4b6-f711e6b7482f",
+      "chunkId": "chunk_0768b767a1478afd8f6ac5c369c4944639610a6e2c445cec9fdc7ea85abb3f3f",
+      "checksum": "3791134abf836e465a4c30cfbbf9d4d0b592545d393a6e03d14a4e97a1dbb7d1",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "e5502c61-97ad-5262-b7ab-26f6c1155e69",
+      "chunkId": "chunk_edf924b132643f878df9cda9d759443e0ada499b776e2e85bb7c07bf9f2f38e8",
+      "checksum": "a7c5378fb4dfc2c3764e5ef32af66c8b299cd9afd24a597a456035d41b5fc5f2",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "f9bfe722-28c0-59e3-87f2-44863acc6499",
+      "chunkId": "chunk_3f93b17b750426482d2b405ee50bf0f48eb32ad464ed0eb94fd99f3ca9526bc5",
+      "checksum": "157e04bf6a77118ad95326b9da06a37a57a6007c8495e220c5508f9611c59f8d",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "58a3fcd9-2b95-5990-96c0-6f0848f23068",
+      "chunkId": "chunk_09030ce30f01f01e4370b046b02968f9b6a6d5affe525be42264786015a7c219",
+      "checksum": "ae8de3f2dfa840609a31c17b5fe54aeea3867f3e92e4aedd67714271f40b3f42",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "87e4bd36-7d2d-5c03-b8bc-5ac016c8e914",
+      "chunkId": "chunk_5471cc4b8231fc55e49b6e440d9ac35e4e06f52a80d9cbbaab194088b0c735c3",
+      "checksum": "d29457c197137c52729e820f4a9d5bca1424f0368b4496726021034c8d13b17b",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "15895d15-0c90-570a-96a6-4ffff4c79af7",
+      "chunkId": "chunk_5cb7d7908073caffbd18ff2a41096f1d64f37a53ecf750f635b0ca80242b3444",
+      "checksum": "e55621c10fd73d6f4d693974bbd7561f75b94bd9921076787426c0d3e2406b56",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "05c1d0f7-4a55-5f1c-b894-53e3912049ae",
+      "chunkId": "chunk_fd2c6fb80b9140a0f6074ace1a8885b6949aab9e58f8a4140b6218a1f0e4d841",
+      "checksum": "d86cc8c37017089fa364a71aa90395ca8aebdc161deb6761e2582d0651be2662",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "47561fe1-51c0-5109-8421-69122d8eb8bb",
+      "chunkId": "chunk_76c773b2fa87de714561e1df8a5f9b66c0bdf2a18484d17da6c7114ec71cd37b",
+      "checksum": "39992549039a6420cff96bf82a3198a24fffe98880c3920ba672a61e96877b04",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "b7d7b6e5-9dbf-518f-a46b-d9ebd6c51e52",
+      "chunkId": "chunk_0b0bca9d6cc3fbaf1cd4688f8be6ece76f888bf2c9a257d617435cf3e5c35d3d",
+      "checksum": "69594741b92d5a4f37966be59d33db9f1e1b548ac51a59b4bf1679256ba6f500",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "1ff8e5f8-2fb1-5574-8617-2e9204efe7ff",
+      "chunkId": "chunk_049884a338095bf1a64971cc5dbc6303a1668aa986903db6b27f3f70058a9b2d",
+      "checksum": "6c53527ddc917db520222f3e7ed05cf369d28a88f36219aefeaf50ab9b82c444",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "5e6fb255-5cdc-50bb-9d41-4ad48c0d54ba",
+      "chunkId": "chunk_193df4c2f1001300d62223bde0ce473d4b05301af4c48121380836ac11adb8bf",
+      "checksum": "68ddbc33bee9261b556b032751ab3d2f35e07c5afccb96d4725aa96568cfcc5b",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "a1f7e8d5-a40a-51bd-8a92-f1018391cf1e",
+      "chunkId": "chunk_c18b08ee15fb784df1bcb0deeddbcdc9a1c866596425683c1ed4092428584d72",
+      "checksum": "f1d4e56eefa2ecb2da8c100b160b9f748f338b7342d9152ef41ef248b98e7f8c",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "ed7cf06a-a653-566a-b117-ef1012305259",
+      "chunkId": "chunk_45a65932f6b7d44fd23244647c1a4aaa88ff1aecb66507abe3db0b9f8d0a7c8c",
+      "checksum": "db40c9b12b4d42b283a65fe025bd9768dff62397034949ac93582f78f35bd1af",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "e402fe20-26b8-5c4d-b706-0ba9781a42d4",
+      "chunkId": "chunk_da8ddfa80fb011df1134a7e6155f07bd98edd5c6de53d58f9fc4fe9bb80acfe1",
+      "checksum": "3e0f3d192eb82db2ea172e301a5adb4ba96eca51fbbbfdbb36e244ed459f7330",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "67c39aff-da9a-5ef7-a8d3-1dc2aeaf237b",
+      "chunkId": "chunk_fe947b7b0c952e1b384940e8ac55a2c1c88285ad2566e4b5953e6e29e3b41b7d",
+      "checksum": "3fd35ad25d675da82d576a1d17ae0db1effc3e7e367a97b141c0167639625b08",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "754e83b7-41a9-54ff-a700-297860b985bf",
+      "chunkId": "chunk_4f551433dcd82e9a0d28793aee13a6fc8bd4f11b09e2c659dffdbde27253e414",
+      "checksum": "3c950c9c8db91e8f80f867c6b421a7bebc1698a760c8681ef329e2b0bebea7ca",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "ce17268c-751f-5d04-a032-ad6ffa692653",
+      "chunkId": "chunk_4ac54299a09fa253a577b31207765081c688777f2c8840b4c346655edf8c1320",
+      "checksum": "6dca714762a8c340131f3c438be1d38fad79842779161bbc7ba51d07e6fc0682",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "f2c9ba35-e441-562b-bb12-9081613bef9e",
+      "chunkId": "chunk_10e90bc6323c76b1a2311496013d30ba6505e5a068799cd7fd83499087401542",
+      "checksum": "c3b9866607e21f9c247ec5714392b09fba0d4aed2903eb9a56a8810fcd987b8e",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "61a66b43-b929-5fd3-90f0-fc127923f5e1",
+      "chunkId": "chunk_4d85c2589e9c31eb73823403bcfa47a447cf030ed9401b3a945713ef96c07e2d",
+      "checksum": "b53dbc71779090730a3214c212733054c652ae616e9f3e645123498882b909f0",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "8e8085c0-730f-501b-80ee-ba0a82ec2b4a",
+      "chunkId": "chunk_bb7afd86172627c1d80c822814cab8a9941ab3a9e6ba0d53a022b9ca88750e27",
+      "checksum": "938a00f88e28e20038cb4ff10e201ab2eb51c91ce7864a4ba61702fa909a85e3",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "fa7626d1-4368-5570-a76c-f9a89aab970a",
+      "chunkId": "chunk_46b99165a161c4a7fe9c3fb2fa31a93cb259941180a5cabe4d90c7363114c941",
+      "checksum": "c4a503c673163b47cf90ab5cec1d600e89c6ed887396a7734d6542b3c3523a00",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "879743ca-95c6-5c10-a198-b7f4a30dd984",
+      "chunkId": "chunk_271da723d2a6e9ed1466de5d5253c25b4e61c13004150c8c926c20703b9a4ebd",
+      "checksum": "d2ec7a2f64e2c793f7f583286b8fd4ad5474b6262fb679bf8a869d290a3fe0ec",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "435a04a9-9c76-51e3-aeef-8479a020349a",
+      "chunkId": "chunk_258e08c1adfbb99ecd83d506c13439a133bff0e720c0ca86dd140efb61316ce7",
+      "checksum": "2f4cdf1e91cad082ff25e609ccf32ee49489b780e348a48d525214cdbbe65c36",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "601cafaa-4785-5a25-a0d5-82adec0bc3a9",
+      "chunkId": "chunk_2c2ba094e4539a4eb867452a3f012ca4565285ec121c24ffe3ebf5deaf6ec6f1",
+      "checksum": "e1e558da4b6b4ae984fd5e36f6bfe796857fd3f0ad174bc258ce8c2f19b70f86",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "baabf686-1a71-5d47-a335-93143879b9fc",
+      "chunkId": "chunk_dd67f3440552c1b976cb524fba4870634a4de45b6c708dc1c85d7e36a660ec60",
+      "checksum": "b2fbcf0b9036ca7bcdb0944149dadf59c8986ecb9394f5fd1bc11fd32f47cf89",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "dd7313b6-5b25-599b-86ba-3eaab23ad0e6",
+      "chunkId": "chunk_9d3a0cc83bf0d1410ba33f730563e6271389f1ef378f9de35a22a4bd3eef7506",
+      "checksum": "563ff9aa98ad7d8e4a9f997fa22c61b69de72fed46ffac61a1c0f07bbc6437be",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "1de41b27-a3d4-53a0-a26b-5bef028cde86",
+      "chunkId": "chunk_9a9a79b6b2004d4ffdee3b473f2dc0030a1a0e24ed6369a78a79587012b3fdf6",
+      "checksum": "3ba429da5eceda77442808366589f520354e8abb2eda9c379c7422602c649447",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "af6224e0-6050-5c7e-9bb7-8aeca5d00bc6",
+      "chunkId": "chunk_04db9bc8cdef221157a77ead566ef2eba7203859e7d313829c4bfcd0fecd28da",
+      "checksum": "20304437e80eb1f11a4666f8fdcae031f97cdc99eef37fb2d6c4564fb3b6dd7a",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "c54a23a4-26a3-5be2-9168-a24aec2ef314",
+      "chunkId": "chunk_ce90c551a14abceee0fe3a1ed9bd766cb9391a6b4ebac9fdbb3c798fa919352a",
+      "checksum": "faeef0540916233069ca463eed78d1e7688973a48ebc3dfc4471726bd67584ad",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "774463d3-c15f-5e08-b1ad-fc61bc79f49e",
+      "chunkId": "chunk_9514f4302fe8e31aa0c48700c9db1bf2aa5dbc6fab4de20077dc6ba76c37a543",
+      "checksum": "0695c6032d04947dcdd0f23f0a619a65774e656af1cac82c5859429282068b03",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "ff5243a1-644b-5d8b-86e4-498f811385cb",
+      "chunkId": "chunk_073819fadffc3bff31b500a5f6b558ba3fd4847e8bc78120490275b9576c61db",
+      "checksum": "8ebf1af4bbbae219b2ec45aa10cffaeb42fcd9fb439da5584446a361d0fe53c5",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "7ef1fd3a-a1d6-52f0-959b-6e9ed1aa1d4a",
+      "chunkId": "chunk_5122bd0436b432d7eeb901c7c1d77f540adc4d0e06eeb0feba31d3a5ef3a33a9",
+      "checksum": "0ac32dd28b3e334d0a7d7b2f66ac70e93ff8efdee8b195b29298863328ba1d37",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "3e792655-4280-517a-b1f4-f0f68dc7d54d",
+      "chunkId": "chunk_655cf114629b283d842693c1b8b3f1016098312861133c85e2419be51dc92fa2",
+      "checksum": "c8e61f30de05ce63af4c386f3811081f80dbd639a51db2e03b6683c9fb77f915",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "4f929af2-f9c0-5156-96bb-abd721f1fc9f",
+      "chunkId": "chunk_2dacfb344807e10174dd957221237f30d3280a720b8c5b4dcdb337f52fed2286",
+      "checksum": "e93ac71a3c56d6b55f68e620af461e16480587d3c18c7901a299f0cc6344884b",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "36463501-9374-5aff-936b-46bc4d8fecee",
+      "chunkId": "chunk_28496adbfa1c4b1644aa5d327b72f1bce07efd6da7ec8f4d1c09c8c247f2c207",
+      "checksum": "3e828d31db166f78181798754f762e3c415e1d12ca7d49edb9e6476fc6d26716",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "326da4f6-d391-5aa2-b5b8-578483b20666",
+      "chunkId": "chunk_a78c7fa745a959ee90c20dc4784a34492d13e2fa898887c1c871c912e7334030",
+      "checksum": "ed0fdf0100aacb597059027feca2b2befe6c0815b7a39274da5b37b8da86c067",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "9450fbc4-183a-5277-9218-9c7df7e82ca9",
+      "chunkId": "chunk_4e55c968d7f83f6473ccacafbcdf5c245f3b9765a732ee02e99163640d7e814f",
+      "checksum": "63e4aa5ffb5f000182c263f1a85cb4415ac0fe62c9b9414f751be0d1e79fbf7e",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "b50eb5aa-0f26-570f-87e3-d292dca3a2a9",
+      "chunkId": "chunk_ff972aebbc681086886cc6da126329579e398bcfde0348af2cf3520031d87113",
+      "checksum": "f5acaea56521ec3a9f4e0ed17ee959a45e7318261fdefb64d1abbc6e81384e61",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "569fbba1-5673-5de0-8b20-f39a956fad6d",
+      "chunkId": "chunk_9883126e7dbd11b2a061f35222b7c4b10989bd25d4b39b8037237d3d7a546451",
+      "checksum": "6f668bdfbccd8290dffde499f080c9d51dec621258fa294f8ef87dcab3f16c81",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "6e0957f7-1ce8-5ee1-8cd0-92ad79a54cef",
+      "chunkId": "chunk_d2ca40088acff00ea0d6e50ff119f25ff6e5548296a94cc60f0c6c763c5fa65c",
+      "checksum": "50baaa7d8bd00a438cca060616a9248f71be4cb87a20581c5e653485b578fc69",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "f0bda16e-2d8e-5f9a-a669-c6596412967b",
+      "chunkId": "chunk_a7fb306bff81fdc5cda19bd41fe51e37b712921967bbbaeccaa248cc78c341d2",
+      "checksum": "2a3247dba7157b01c7cb8390b6fae77d31a637eae0325d0a8f2f45f17d7a6af8",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "c6c4b876-4a74-5141-bcb1-a8e730470580",
+      "chunkId": "chunk_93cb09af63d98b0f488e6039827e307e884646480d68d1bbb68b983d31920bc0",
+      "checksum": "7a6a5e12686ac40665c61146c6cb50b74abde061c0f9f9e301b290540c1335a2",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "9a34d13e-0184-59ed-9e8a-77bc2e1a1d1e",
+      "chunkId": "chunk_ab84c61e6be6fb8781598dda1ca1ae4a52897b4cddae096046cda13fd461f4e6",
+      "checksum": "d34bfec703a5bb2125ebd163140d7b347d52af7fae4ebae77e8fe7fbba08686e",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "8aca85bd-b53e-557b-8123-ef0ab782028d",
+      "chunkId": "chunk_7d8ff9869dc6cf275fdd908d9d4c019469a5f13dc3724c79fe806ad7c7e930f0",
+      "checksum": "e86f1012afea2a9a407e0b71839decf6bbb7cf796862edec4448562b0c2958e2",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "bb00b778-4a97-5028-ab9d-effae5096207",
+      "chunkId": "chunk_fba8fd5ab63df5b1f906a71acdf3d15d9e857022bc9891af490b2fd42de5e21a",
+      "checksum": "5a46d1e039bc13b8da83bbb188af0536699ba96954af75f30aef804c5a1dc25c",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "2535e535-40d1-57e4-ab47-3d6ce30562be",
+      "chunkId": "chunk_a34591ff03fca4f8591ed434b1c065cdd79aaf149831896c92aec8a58a5215d5",
+      "checksum": "a00f62df7f1288f0e28c1fcca5fc36816f53e93f8c60d76f9d4afd88d3acacf0",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "a0bdf4ae-0559-5841-97f9-cbbd7d63b3d0",
+      "chunkId": "chunk_2e42d5274458462f774dd12f74b39288c54a6b4b014faa90c92d644033135c26",
+      "checksum": "18336223caac17d61a1b39eb4f3ca62c5109e4fc40ba6b527a18a577664aac90",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "41d80613-97f8-5408-8a2d-ff47ed40afcf",
+      "chunkId": "chunk_7dfdb920b9d7b301c5767c24930aff8b452130d3466ec9369a706ecdbbf5d17c",
+      "checksum": "318350d6b181b007b24f3cab0eb2fe2745ed2cb4bfe3767ca8db76389e1c9909",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "056d2697-f8a3-5f2d-a7b2-fe0b0a65ff43",
+      "chunkId": "chunk_c4ae65b1a04d6aca82f004650e381b633ecb7f95a1f151c409747f8c4da29388",
+      "checksum": "1172f0d0865bbc0b7b87602f52fe6717da92a690ca41e5610666c303d365a774",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "0394c7db-37e5-5735-860e-1f5c363a521a",
+      "chunkId": "chunk_246db506a2d480245f3b0edf88fb7107f02c152b52023ac554d9442dcd2926c8",
+      "checksum": "e8bc3343cec7336c037cd7368c184a712171e95be66bba1db68a01b4ec0d401d",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "afc697b4-6de3-5c20-b38b-53c7a10f8d33",
+      "chunkId": "chunk_cab54ed200b97cd0db8d3b3ef2631ff0079d22225e2e193f2b8bb02ca5170222",
+      "checksum": "5ab3e5a05c85d0c2af916e651efc8871f688974b7b0dbc812171207efdb8e83d",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "24ffab8a-9f2f-5ae6-a2a9-9988e3eea09c",
+      "chunkId": "chunk_bed040829fd0d736bc162bb8b9871c9310834954a3fb771bbf932e83907fa511",
+      "checksum": "4f1bcd920b28b97d1b718b477d3cc3f0e5e7073a595eef3de20b223103ed3d82",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "7f7b6bf5-8709-58c2-be1c-2bd3508769a2",
+      "chunkId": "chunk_a7181762b7470a1af3eecc355a4d31c2978e5bc181895c60736465d6fd31daba",
+      "checksum": "e2fcfc5545c06cdfa9c83db0c1545dd6c85c6b2437756fe095f57f965e17054e",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "924e2a76-29bd-590b-914e-1e3981aaf771",
+      "chunkId": "chunk_bc65f0e79f42b2637cad2d8b8012ede91e36cefb0f0df3f2ef2053d67a5b9e8b",
+      "checksum": "0e70d45ef00c9c275bc8bc48eabdca9ab2192f285b731e87b0a1b914ce04fc27",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "c4849478-b104-527e-837a-f8de410dcaa6",
+      "chunkId": "chunk_e94e46bda328135837f5bca8cb217376f7ea8691b4ea6533aec09eff1c935e38",
+      "checksum": "f5bd054d5d6318a022d5c50aea34c4a33df0783e2880085590c25743b04c9152",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "7c6a3ed2-559a-54a6-852f-09034a8ea5f5",
+      "chunkId": "chunk_83ee9a8012efbc0a561cd9b34cf6b255b7c32ec5e19cb7879d124bc211fbc752",
+      "checksum": "81e2287d10f9d6185923ef72cce87de03d8749afd11b6b8f1cc1ae2b3a0d9cc0",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "535e4370-8e2e-5e36-8a29-6db5de732174",
+      "chunkId": "chunk_7d09bf0c2caad6f011497f7805468fd865474fa9b89856780467e15c53e67ede",
+      "checksum": "fb34fd10b05e26cd8f127115e1d472477c209910305af5d9bec589b3fc7a8ded",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "14093a50-896d-53a9-b1a8-69f089c38e24",
+      "chunkId": "chunk_0250853aff06a829caacfe28c87689b479047fb69beb050551e8d9e828a52a98",
+      "checksum": "bdac04298ed194e97d71d6942a8e3cf874576fb5bfb5328e27ba54b7a8262ac0",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "c33a3c6d-fa2a-5f9b-b640-4a60de854af4",
+      "chunkId": "chunk_fe264bd3b25571544769c48cc0aa125401521f7e34ede3c92e492251e579596a",
+      "checksum": "de8f330a8221bc14d09d86efbb664a9931df6d707dd9ebfda28181edd51451a5",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "54952191-142f-5b0f-8947-617c1cc74024",
+      "chunkId": "chunk_05b3101c61c136a3c2a58c702fc49ae23de9e2d8e01e919789f9692d78a7343b",
+      "checksum": "def568b42d3bcb9b6ef3e3d659f282aa2f86f28e6da27731c8b3922743c2d8dc",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "dcf5a3fe-37a4-5cc4-97af-91e62ed597b6",
+      "chunkId": "chunk_02fb588fded8fdba28845c5b15ddfdea553dfb9ed94d2e2eb12a72409903abb4",
+      "checksum": "190c0d3074f714390a7777439fd324e8c6012226866452b08150003237ed95e6",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "bf80ebc2-c234-5ee1-b61d-f0b08d2698b0",
+      "chunkId": "chunk_af2a8f411d01c2d5d3a0c68770c979024039ae6624e68e384692cd48b24a5531",
+      "checksum": "fc71abf402f05487bae8c3b0746216545c8cf36b570934ccced37cac058d2294",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "0bda3cef-ac68-51ba-b684-ad5c9c704bab",
+      "chunkId": "chunk_8c4eacc823b375ebee278b59909f54f1a4d19a7d9d17f337f864f934374aef6a",
+      "checksum": "970114c632cabba06373c0887f752913ff363e95964e7274b5d77e6615f46f0d",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "c315c140-dc19-53fe-863b-85c95e35de17",
+      "chunkId": "chunk_c7a70d8baad2fa259060e75aa982f6ad27a03c42d0c2ce6d6997f79e377018f2",
+      "checksum": "0fd7ec14c04c5fcd047bf78a1a9675274e0002133751767f7d35738228e25541",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "bc9f24c9-24fe-5290-a98b-b713a8ecad33",
+      "chunkId": "chunk_7db4b3f5643285a8c34346f124200abf70f371114a3b2826b89ad616c19d035a",
+      "checksum": "8377f5cd77aeb578bd5ce74f900004afcec6147c7af8de3989dddcb0817c47cb",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "459698fe-88ae-56a1-bd91-99710aeb53dc",
+      "chunkId": "chunk_2f245f3fa62d454f239552be4bad1c11ca28e15f880859fde07521e784096ecf",
+      "checksum": "1831d57889311f6d7bfa22909774a19edf7a7da4a23d7c801bea06758a17fe0e",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "08642a49-be9d-5fa7-a17c-8f6d2eff2010",
+      "chunkId": "chunk_a90bc331b6d3014c8b0a0e0dc98bac5b0cfd048b3410aaec9ef6c39c32636fc6",
+      "checksum": "563486d34dc9f66c81f3cbb11e3d7b174fc59974c58e18a52f6a91895c48b363",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "8ecde607-46db-583a-8145-88e06d8895b7",
+      "chunkId": "chunk_6125584cbca6f0e7116a3379ecbdeba782bde0638230c0fe202097345b2bce5d",
+      "checksum": "ab4d1bf5a1eb7be90e15be14a9a2d32e99185ccdf307cb5aa5d77e7a99407f42",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "1bbbf0f2-3210-5d62-b092-f9293a4fd18a",
+      "chunkId": "chunk_564fecfe340e5e301c9a6a5ea36366cffcb88d47ce24c4214974bfea5b5460c0",
+      "checksum": "d604d6d30adeccee1d43698a817c134b006c3d3da8f643e8f7736df7ddc0a45a",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "e84d4611-857a-51bf-aff9-87c1a92c9532",
+      "chunkId": "chunk_a04c294a9292f58f9bc5c0c7dd017753651d497c13654719b04ccb2d8673da15",
+      "checksum": "62c85c2609fddfba88d87cfe8cfe54ef3cd53cde6cbd1665caf14a35fc226a98",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "310d6724-7b66-51c8-a444-0e10766209b6",
+      "chunkId": "chunk_5649b5c752b3f3537b65351495b061c7ca6cb6f04d2f604212a85dd843fb1f65",
+      "checksum": "2365ba74bfc03f1de2a30df46fdecd648658286134c52aff387be4422ab5d3de",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "211c8ac9-3db5-536f-b426-4a19e7097e3b",
+      "chunkId": "chunk_e6a77a0aab9fef6aa64e2160dd0476914ca0fc52fd803df35635f1be62e0e91f",
+      "checksum": "14eb0397cb0ccfba81200d902bd29f78cede9558065922242fa9fcdaa52dab1b",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "e4d6a86e-666b-503e-9b07-2f67d391955c",
+      "chunkId": "chunk_9ed998a1ad040662b1b3d899276a5b1e5781d02ccdfee321f1a8d78422a62dcc",
+      "checksum": "22c3527c4f69740f2b2bf03532301ba22e380ef541dad8f9f7a0b4dd77889f85",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "f83594dd-a5af-51e4-a518-46810d11f5c3",
+      "chunkId": "chunk_b58a6ed63e7c53da5fdfb137d3665f831442658f4ff23a9d3e7fd290f275537f",
+      "checksum": "5d828e75f64f488e4670d4f1785bb4ded7563e0e90a4ea818c9f5372c9d313dd",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "f44e6da5-8c41-51b5-9790-3f6f0f6541d4",
+      "chunkId": "chunk_4af9135806e1caea98c26ed95c2044e4ed1a707497ee1b32213f3079246cd726",
+      "checksum": "8a8f1bfff535c94633810da89a1531cc76bfae2e29b2af29866216354fb119a5",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "504cb9f2-6ee2-51a2-b005-eb2f057c6d02",
+      "chunkId": "chunk_ff087f2a7be8736988c3b1ba45acccc288615af845203189b2acb723ff4d8513",
+      "checksum": "65dd1efa0b53228b8131ee00d99fb218b4240de38f9b0348cddbf864ff6931ad",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "6be812c6-a374-5099-9522-a05b17693307",
+      "chunkId": "chunk_7a9897296ce7b8bc007f22e915a3c6dc731397ea8e26ea49af205a962a2e7f83",
+      "checksum": "c529de6c174dccc2993dca9d86c57f1cfc5b978faf51e6eb1321b780b591adda",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "c186dbc4-b57c-54b9-9693-3eb16f0c3be0",
+      "chunkId": "chunk_28e2db484729e1e4c7de5d9c38cc26ff2512ebb68d3a7f6f655f51e87b8defd5",
+      "checksum": "f286c4a859bae12a08901b78465c563d730c93a32f6c8e33d7808653923923df",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "f783ca7a-ac94-5d66-a1d3-dc6053ec32c3",
+      "chunkId": "chunk_304ad54db4f0a99e5aa210c31208b16a75b6f1684b6513d2124929dad3c33851",
+      "checksum": "860054d5c1f86040dc14717fb66e12bedb80286cfb6723197b92d49c6be0f73d",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "a0d71dfd-1e6d-5c18-a737-957dbc60b36a",
+      "chunkId": "chunk_123861c4c41b33d54198f00fc708d7eb2920b57b81db32290e4fc274dbef35c0",
+      "checksum": "1320085c407e98a08f1612e581cdb9eec20c272c3d47a122e380643facc6898e",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "fd38f8f7-e46f-579b-b9d1-03296487837c",
+      "chunkId": "chunk_fc2faddb8e56808d6a6b927b3cf610bb8330a800a4991fae6b31fa7b411cc2bd",
+      "checksum": "16ad74fe604bcd44471b2167923b8b58758a84c7055c7f01c0658d3ed9aefb6e",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "e1ad5f8c-edeb-5886-9e70-fa48d1965702",
+      "chunkId": "chunk_ac274dcb276818b5dcf8bcbc6261a7194612fc603125502f24cb7aa1e72b4659",
+      "checksum": "abadfaba5fdd99cfaa0ae0d8ca19d69c3e42320a7703ee6d0ae20a8144d62a05",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "9147a509-1ac6-5776-ba29-a6d6cb7b63a2",
+      "chunkId": "chunk_0b2a68cfd752cbf2acae13173db137dedeed81f615ff944ab89ec778efc3f424",
+      "checksum": "4a11f7facf5cdb29b6ede3a779f793e3316876a97e0677ac78f0414cbc08980c",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "026be147-50ea-533c-8629-4981636f0814",
+      "chunkId": "chunk_9d66245d405ea2142137fc6c9860e722bdeb84510e5f14baedc744c496fee4c7",
+      "checksum": "c6678acb34bb583258eb2333b423c7f638f775377ff6cc9b97ae60a969d9c681",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "1721f11b-d3ba-5bf2-89ab-76439dcb1693",
+      "chunkId": "chunk_092393e0c6e43690754ca4dc0f8ff5ce5551738376deba9ac478223d7f6ccadd",
+      "checksum": "831c6cf497b135e43f5e20c7379f0bc10f7c4c2e314fac6c0067b0279a722bd0",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "63db82bb-ddb7-5d35-8c70-ef4245e46ca4",
+      "chunkId": "chunk_ecd52deef1017376a0065a5e6b046085b6d01e7090c9f1f256c35e131170f1f7",
+      "checksum": "fac29ea647721264dc305b30e079c13daf4a23072fba51e5ad4e9f7ae16481e3",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "8f8deb9f-49c1-5513-8790-7ce599bdac3c",
+      "chunkId": "chunk_7ba37f53976d7c9a1c0ae3a55ca1faa7ecbc0623ec859872c8bcabb51c9dee16",
+      "checksum": "4dde7cf3d5143098fd6715666859c24c4838d50a093f534ea45ceea4a3335a3c",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "2776977b-83a7-5f37-b5d2-39c60756855a",
+      "chunkId": "chunk_df534afb0c4359d586e0d5c7170855e3cc22e8b65346da9a8fdc11286e0340e5",
+      "checksum": "9a84461f63fcbc8dc51216f9086a33fd8aaeeb662987b945ea1ff131ada53fb2",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "52d76272-8509-56cd-a7de-3357b9466cb7",
+      "chunkId": "chunk_0d99729f3c940d9db2d57c0d8c51100614faa3b1d5fb6eae82bd02a36e1c1693",
+      "checksum": "0f5c68df55045550530eced3822d88e2c02688b2b6cb8b5f7ba530500411746f",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "8918897d-7244-55e2-83f4-e6260cc8463e",
+      "chunkId": "chunk_8ecd36079f77b3582a2442ccbd34f6344c5b77cf6714f93644a43a244cf93d4c",
+      "checksum": "78c20573f2d94fc5e7f2512b9a4301eb2935076ddae3f7d0f980e742d61136e1",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "07a4c910-09e6-5b23-94ba-d4ddc0933aaa",
+      "chunkId": "chunk_ac2e820c8d14823582195cd6ecc8a51a4e8f39ae5d9e299197e201d03d51e6dc",
+      "checksum": "e656a3f08b228226b855da497ae8e0bba83a1edb0d2d96d9cc4fa2cdfb8f9b88",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "bb3fe203-c0a1-574d-a5ab-1ae4229d4fba",
+      "chunkId": "chunk_d217e2d36915cfb9e81e9057c1b5f555a7f750bb9845102aa25c7f5e1a1151d4",
+      "checksum": "d953beda782c07a249edc0f384711f184644eb106fd5a6c19527a41ff2bf099c",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "c23facd5-c6c3-5c12-ac6a-f5402c2f11f1",
+      "chunkId": "chunk_ce4cc5ef787e27813234ffef334f7fd921f187256d039e6dd260514f077d934e",
+      "checksum": "51b81f3613dfc36e28d3f65d6f7e7d5bcf2317205ae2c362d62a3a4ef880e9d9",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "8e9663ea-9ed2-58fa-8f47-49afc8700ac3",
+      "chunkId": "chunk_f14076d88b44e56908e98606b2c54ced847eedda19d418d70be7b67e375ad201",
+      "checksum": "9c822b71edc56b214ce74a637a5c2fc80c5833382b14ac62dd5f528c08367279",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "7f04264c-bc25-5418-af9b-53df4dd87ae0",
+      "chunkId": "chunk_d775547ca50218e7fac6d9e8991ca31fb360f52ad4c56223dac27147d36e30c9",
+      "checksum": "5114b20d7e90eb08eca1e1a1b710fd80cd2527829187336440bb93136950e64f",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "08905505-8c61-50b2-bb45-342d728f24ef",
+      "chunkId": "chunk_48a3ea765fa8fbdaee1fccc4546f6601977d615814e20cab8f4eafebb67cb2f5",
+      "checksum": "291f6fc54277ac7d345fecf222599e69efa150647fe42904c11d987d8e60c022",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "a5e65783-19a9-55cf-af8e-b424a335e299",
+      "chunkId": "chunk_78a26b2f904f0f2f195e03e718d8e7fd3c15ccafb41671809f78fe860bbc66d0",
+      "checksum": "36ef5bfc1fbacb7920e47da190e9207c7635eb5888de76b7aa268ea054c92ce3",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "ae80ec7b-abc6-570c-97ef-e4a6535b7d2c",
+      "chunkId": "chunk_c45fb4d5bdc4762c5b9a41d25c1293521a41e0c91b61066ae2a5b219abf0be43",
+      "checksum": "f965f5c447a5e3befb13383b7081f25b17dd58f29f0c84f6a181c30dfe9ffd56",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "cf5a50cb-9702-50d0-94d2-6d0c3bde8ec1",
+      "chunkId": "chunk_984d805c56e69cf53703d4f9a7f2e8232c10ea87e3c8a65babe97be2c174632c",
+      "checksum": "b88ff031dccfee56e743117d60c5ceb92ce6952b302c0a20fb32edb32a2c6684",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "60b2f3b9-4996-59cf-90fb-c520912171bd",
+      "chunkId": "chunk_f2e86b33b86ce77edafb1011494a408982afdc83dcf333c62ab6464639e5e2b9",
+      "checksum": "ef7583589e3de18464b1780f167f16752b590cad2910ed7f7a010831e99997b2",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "e4fbca0f-1a1f-5456-99c1-8a643862f0e5",
+      "chunkId": "chunk_cdd0e7d09b6d77d401761c883692ae24ef82f165305eb3dccb1a6d615a6396cd",
+      "checksum": "dcc70ff546181de7be1bff3f75aa970aca6d821c716fb9b57c9bd6d9d686c3bb",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "3f9eeab7-64be-56b4-85f9-c2853ee4601e",
+      "chunkId": "chunk_4f7707d9665bf9eb96a3b2065d4ad19b47aa5ce940facf7c4e7d76cc0acd1b39",
+      "checksum": "ddc3844add4e3ec6519884ac6cc42e4295930a6491afb3c9fb67c564c8a60c02",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "6d28077e-89c7-555f-ba3b-daf078c35de8",
+      "chunkId": "chunk_c5f78b523f718938e8d71ecf66f12e8ca2b3dce714f18df277e7aafd2570826e",
+      "checksum": "de853ba2bafc1a1cb4554f337fff4344a3494fbe7790686b1a13f042ccee71ca",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "94f67562-dbee-5236-a251-811c8fc071b4",
+      "chunkId": "chunk_c93bc67f13ac066a8834ddab5d0a19e39703d1d95f84e8ece78943975bd2339c",
+      "checksum": "64f1c16a62539c17d7fd4ff1e34b70d2d68d44e6130b655f9ab9fb7f369d915d",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "00dbe92f-aa29-5ac6-b3b2-7d6423362705",
+      "chunkId": "chunk_78f8fdb2f29ab61e685fc1d0bd46d10f2c357ae7dab0a0c11bfa2ab5960698b8",
+      "checksum": "91863f4860e57f2145249d58357b7532d99e2f9aaaac6b09caa6c484a9d5fd24",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "c7fdab23-794a-5d59-8cb7-749de5fd3927",
+      "chunkId": "chunk_84dbbc6d474dae99e242c779d9a4b51183a6df294b2a673eb30b85954209b77c",
+      "checksum": "fa8e673646c61608b66df5d42f41aa138b9c0944d06c2436d7ca8fbe0e5078a1",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "071522fa-c4be-5e3d-a2e1-d8e502758a1c",
+      "chunkId": "chunk_603d4f52e695d245a3ae58e6e8ce5c7350d0652c4f15fc720a74895c6903d2df",
+      "checksum": "51d9dedc60d24a494426bfb03843766ab544767f997966a59fa3187707e1d027",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "7795d018-8c0b-5d92-83df-9ee21494a499",
+      "chunkId": "chunk_62aa249bf963e82265d5e8db089a64b48a762126055da193607d6fec0a6c00af",
+      "checksum": "a0e4319d6bd6b83a1c7f62289f597a34a4d384f6c704708a8d9261b803b28405",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "49732de0-70b1-5d1f-b6f9-9689f55ba8e0",
+      "chunkId": "chunk_e74ac1ed6bfeb720eb36d9e5bcc7dc88942cbc7563707093075a5749da83971d",
+      "checksum": "026fbe2178e587cb10fa771f244df221fc778632d9cd191dc6965277ce8b1c83",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "fca5fba4-db93-540e-9b17-4deefb1b3624",
+      "chunkId": "chunk_e0fb359e2957875a5f49bfd6ba6e3b611700051c6cd1b36a5ca87033115def66",
+      "checksum": "c7a72baeec6cc27648c23a36431402cce55645ed2d63a56cf8306bd96c38ae69",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "6352dfc3-ff59-5fa4-871b-89d2a3366641",
+      "chunkId": "chunk_10fc893edaeeb66aaedd57fce408dcd6a507d1e316477ee1d5cb25e58092a917",
+      "checksum": "ce55ae244ec6292821d4d7247920c7dca8bd6ea36226259701e73c4260d19b47",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "e39504ee-173f-5ee5-a075-e0497c72174e",
+      "chunkId": "chunk_568fb15a935f106f36dfbff200119575308b2fd5a6431d989ee5e7aa708770d0",
+      "checksum": "d958df71a93ff11d0afd4f8d0f416830aff72e9bbcc9faa698c39a5b72f65dfd",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "4701c228-6c9b-50df-95c2-af2006ea3d7b",
+      "chunkId": "chunk_6d059386d46ae6dc8ad37439b26af4ac8dc2ed716a53c8c9218644b268e9a7b7",
+      "checksum": "77336c9e395c3ffb6c5271a0eee7e15cab28a7faa2d21b649c5eae064437dd52",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "d05b6336-537b-58bf-b6ab-b982f279c80c",
+      "chunkId": "chunk_f08f19fac671c7931b0152c3137e3e291d20136515996751e844c6909f33782b",
+      "checksum": "c927fef8e372482358869780f9b94dfd1d27400abf1907d5e1ad9b175f5e822a",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "f4c40b61-dade-5dc4-865c-9604e28e9ffe",
+      "chunkId": "chunk_4e31959022917566d8df8112e3078fba9222c430f48196f602e3718851237bdc",
+      "checksum": "1fb87d4edcb03b2f49cfdfae95de37a7334b563603d25baf6cf41e1e32b43c8a",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "d497ee11-fc31-541c-8c42-4acc83a84780",
+      "chunkId": "chunk_c72fec8c9eb79830f118c03453f60184c6539f7245109354558d3ab0f07850a1",
+      "checksum": "8f9f8e44fa29dc05c3d706334c852da75414e45ce0155d227763bea4a755747e",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "e08e2030-fc8f-53eb-8f96-e18e373b0290",
+      "chunkId": "chunk_bea121e7a17dbd22c56cdf9dc5da713e53b97cdea2f11b44ea32ffda9595716f",
+      "checksum": "8a0ed030651041987bba2f2f8e60cd0f1e6225600feca9f869595c8ac6cefc63",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "78de8a41-42c8-54e7-9145-86e8ab0d4439",
+      "chunkId": "chunk_2533760e0b241b9c05d0bb4360ee2c1ee812e050a2fdbd949e0fe8efe7befd9a",
+      "checksum": "e8a05d11c13115cb0dae4080125f7fcaa4b82be3f00b9003fa4d53bed6497b68",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "3f5c4bc6-665d-588c-a6b1-33990042d272",
+      "chunkId": "chunk_fc202d1c39cf6cd55686ff7f7a7ed9f54ce653f8c7aa7f00b211293c135101c7",
+      "checksum": "d796e1914911a03e78083b5e3919e7fe11b52fe5c4a5ff8431e3cc1da42cde71",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "a45a9e69-c757-57f7-832d-e771fa4d4860",
+      "chunkId": "chunk_9bcf3b3da76a76c700ebeb2879e7dfd22b2ac211a4d78262d63e5da80269f112",
+      "checksum": "4db6a8447a67a819a99ebbef13eb76b2b01bd743840aeec394de25d1d3750662",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "5c9794f2-fcbc-5664-b675-043872437bc2",
+      "chunkId": "chunk_6521a14e83e55aa6f3a15430318c07b059b5cbca4a269518b77b1230d198e4f2",
+      "checksum": "3cb2671bd1cf9cdd262aad49c365041fdb35b70ed73a112d51c77e590e76b469",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "49b00d03-9249-5811-ad4b-992b042ac78a",
+      "chunkId": "chunk_999fd2585da2f6c8a4c9e4d25131f051200809712b67e2536ca8bcb966e88550",
+      "checksum": "74ab47c99e7f74ff4d8577c4a9a359bc916649acac8304ea372c531d08774000",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "767c6549-eca1-53b3-a3ac-c9fed35f797a",
+      "chunkId": "chunk_1fbb139b248f12d2fd8312d4da7c66e4574da86e158305fed04bba0951ab42b1",
+      "checksum": "6519bb39f269390a01b54ea09bf6d86e8bc416ef673f9d1c635465ac69189c0c",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "6fb2f38a-0955-5ea4-b277-b487ff48e76d",
+      "chunkId": "chunk_70012a420848985a41cb81f3aeee9cad03e0cb67384dc13adad00605d5e2cc7c",
+      "checksum": "25e74ca894e899130bf099a8d4a73d270d6a3015719e43383db1558c99f5a45f",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "f4fa5bf7-33b2-51c6-825c-f04c42a2ed70",
+      "chunkId": "chunk_471c31b949e56ccdc68019bffae5d8ce7d8f71adab8b1c5b10b2eabeaf5f1d86",
+      "checksum": "2df7a6beb07eeea7b4ec04e57cab6a4e4e98f5c2f657282e5f0c59462e83a1bc",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "88516db4-6786-51e1-9230-29967380a03c",
+      "chunkId": "chunk_9e9aaacac706d417a1a8da927b070c0672a6734ec25347cc0a621d8891a13620",
+      "checksum": "0ef908d6286c05c06a39f3cdfc7ddabafbfd27197e49cefa665e247a2ec87a19",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "d1fd0851-952e-552a-8fab-12918563ff61",
+      "chunkId": "chunk_ef9dc334b874d65bf4ac9cd70d204678249e7466580f1545c537331135ed4c45",
+      "checksum": "a1dd9ac4d9cde6c2ea52356290f3cc00ef4a2a1e86762f253cb6870396d979c2",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "1e6be267-5c24-5356-bb90-e4a0e8025f68",
+      "chunkId": "chunk_dda8cb936eef294751d61da00df135c939521a21d84eb5d797474921a3356a5b",
+      "checksum": "947363e282c0db1f0ea5d551db47402762793a469ba55f854ac3fe159c7752b5",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "339c68f9-d84a-5423-a6ca-59fca2259d3a",
+      "chunkId": "chunk_dec5b9c1d28265d87935efe2f3d304e2314dbd40e1e51d4cd94151772029fa6f",
+      "checksum": "1c48a6e172f323c2c313200a9d89481df680f7d266a24153443171d07b8f06cd",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "4832a3e6-0c15-55fe-a81d-e53062daeb1f",
+      "chunkId": "chunk_abc3384f3325933826d46edaea544692a91c3afa07d112674f01b389665208fa",
+      "checksum": "6dec3b9e4c61fa75934567dbd73e3b6eb579c3c3b627cb528c3a014f1fed6537",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "f2c10583-2050-575a-a595-a1d53d4a1fb4",
+      "chunkId": "chunk_c8a6859903fb4682163472017c9388e47678ab661a75f19015e48f5b00d5a9fb",
+      "checksum": "479c4b3303d72924795721d038888403ee93e839fb37bfd00656b4d36ac26b7d",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "8e22cd6e-f6bd-553f-a163-3500fb70dfb0",
+      "chunkId": "chunk_59ab0bea3459b39232c9fccd42afe62c3aee5ccd6fd507b90a93afef99c30787",
+      "checksum": "36a6fa4063ec01254819425170c338be71a5d1e0a0135033e70353a5fe1635d4",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "c97362e9-73da-5afa-8507-52bb1e68f87a",
+      "chunkId": "chunk_3e4b3d7baa63b9a0cf6537d35d947b427f2b8a7cdd2949c92cc2f9af96429f70",
+      "checksum": "02a8a866987da7f299de787b31fcde7be85fff46d7cc13c04ed1d13c93b59571",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "fd818d3d-2919-5d0f-914a-cb6d0c5df563",
+      "chunkId": "chunk_482edb7225706ba9be4f5abd361393b5a4850850e39957d37f3289bb28cd49ef",
+      "checksum": "af9da238eafbc15b5ec7bfa3f90d69e11784c7d7506945e5997a5c5b0dfa4a2c",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "19430ffe-b5be-5056-9691-c9dd4dbf090e",
+      "chunkId": "chunk_d23cfec1f09dd4473b88937d1a5960b536671969f9b49b3d1295145652197693",
+      "checksum": "99f6da72e4dec5824be5f28ebe2378f5bd7b91029e77c672fb6db192952962eb",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "16c95370-027f-5583-aef6-b17efb699b8b",
+      "chunkId": "chunk_3ee130a47680cf6962a1122dd4112bc67e9f56de3ac8a25874415658995e613e",
+      "checksum": "55702bbe2a748e1526d5fc36ee8762607ae1fea8d01d713d5b471a84d0a24a76",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "6ddb5572-3b6c-5de2-8638-8e9f059bac6e",
+      "chunkId": "chunk_49e059d5bb323ad1308548583c878340bef11e072fff2a268db16a737aaa62c6",
+      "checksum": "b9e562864c9148dd3a40b3631f213da2d7017510f317ba24e06849c823b40b77",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "4369607d-f6b2-5a5a-89a5-c00547946ed5",
+      "chunkId": "chunk_8988fc57c2f92e3d5c285c2d7cb5570c36406d2179dd58071837d4c908d932aa",
+      "checksum": "9d245bc99622a7cb36cb5aef670b4a406d300d5e08f49c67cb1b55f87367f09b",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "8b46a94b-3d04-5b3d-a2ca-528c31d1b651",
+      "chunkId": "chunk_a6c249d3f0e3c2c5e179c9b9596cc2e0a724f1cbfe678871c3f8d9f3c8a5c138",
+      "checksum": "d97eddb2c4dab563f7e651d46c66ef2fa887a57cc05f494dc3f536b461909c71",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "2a07c21a-92e9-5311-aaf0-910fd15d8465",
+      "chunkId": "chunk_5d6a15501114c57217f2854815273129df2188a40c18f0b75168e6bc1b63049b",
+      "checksum": "319a4a0fa8f7f51020876567e840fad41ebe23ab452e9a18a830166a70a0a132",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "8e62bc9a-19a1-5cd6-9d82-a2f4ca86a27a",
+      "chunkId": "chunk_405501b5012be17432fdd409f72d3ef44877735cc43981394bb3c024c43c6f74",
+      "checksum": "09ec79abcaa1d1d16ec344de6f5263313296b80d4b3aa90b89021db4b635f299",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "b7407274-83cf-5bc4-93de-04405e913487",
+      "chunkId": "chunk_b41ce547e9ce7aab3e429c6e9d2eb12c4ffead013ecea282bdfa29b900e60f6d",
+      "checksum": "2937b6d02726e676c615065f931d2258772cbe0ea30827ce8eb8accb9fb48e95",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "6063baa2-1ac8-53fa-8095-027a3163efdb",
+      "chunkId": "chunk_51bd61ab8daccf9c603b2943619b1523db269cdf0ed939310e61a12d9556d5fe",
+      "checksum": "d1d1ec43e192221f4e845b4bd6ccf29612f6d608e8aa55c5271d827dfab76d94",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "0bd195f4-9701-54da-8500-329ef84e69ba",
+      "chunkId": "chunk_1266a3dafe2082c2a8e687b0abe226083953e0759cfaac764e3a5889154c6664",
+      "checksum": "70a33a627b9e4d629606802c0af610a2a2769e69b85f2bd14669645df4f0759f",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "bede966d-1e68-541c-b201-341729085f64",
+      "chunkId": "chunk_656823d23e9dc48961c2e70fb7ee2975862623bba149ecd9f31b7075cfa7cfa0",
+      "checksum": "8a2d9e8b3978d88b2ecf812c8fe6b06535c027b4a146176586d2a9c1bca44832",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "360dfb8f-4242-5487-aef7-1885a5cbf662",
+      "chunkId": "chunk_c155686fbbd27b3d97d28d09c10603c72a72d2e376172e7231d1da415cc5aed4",
+      "checksum": "0a5031deb026934d0e2396d685862d431a4b797e2a6e99c96683a16215a28c03",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "5e270fb4-a8f4-51eb-b624-be34673541d1",
+      "chunkId": "chunk_a8a65a5e833a389b52183c1d7d302e62ee4b181abaf68a224cdcc7be08e4c177",
+      "checksum": "b2e41035aa513ce6009484d0c90aa248bb4b33da0015a7e849897cb7775331d1",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "c997624a-c745-5e2d-844b-b2b3f89da0a1",
+      "chunkId": "chunk_e15e398e194cddb4ccb2f374c4b65e30d4b29b3fd6d5bd99d07406ec0412fed9",
+      "checksum": "8175baaa396134d3fe487c04db4532d94bd3dda15fc619cc3d4a190c85c46ef0",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "e0bc2e7a-29e0-5ea1-ad1b-bea9fa061229",
+      "chunkId": "chunk_85efa01de90bab4a47670655446a45b3c484ef3a319e288bfc801e11a5b8cb36",
+      "checksum": "eb54a95a9806084bb640d56307f4fd378885f0e0d60629786dcb5a18cf4bf0c0",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "ad28b7f2-87e5-5858-9b72-a20feb7feda7",
+      "chunkId": "chunk_9156411c35bebf3a89134543cb3b3277f8629b623e6bb4c40f9640e4a174bbab",
+      "checksum": "c43ad09ba17bc5123b84d2ab827c3480f634b405e1d90ff652224957b2dfe2d0",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "e9890977-69a1-50df-8816-3ee2bc363878",
+      "chunkId": "chunk_01bd6d9634f7319d523411fa243327f3c6cea2eb7ee19abecd3e499964cc06ec",
+      "checksum": "f3345ed2493214ff20e16f450417086da55d5319188db9a2a85f6b2643751f67",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "bb0c7226-ad13-5858-899e-3a602983e585",
+      "chunkId": "chunk_7ed2a7d5e178893f5b737187b23d498553fa5af4366aed49706e9dbaedd7562f",
+      "checksum": "bfca9a5b4e6afef842627243ea0856d8033df85e875354aa4646b5ebfcc03585",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "7ed3dd39-2983-5365-9c13-f5dbca32d3c6",
+      "chunkId": "chunk_da265ea0ad9ad025b145156ed056103da5cf70106601100b812a94433e2c4839",
+      "checksum": "e5d74ed39ba633f11a4b2e6686d397d962275e55012c04a425bf12aaee3b8a0d",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "958067d4-b4b7-5cdb-baad-4e73e2e0a0cd",
+      "chunkId": "chunk_7f521cf24cc8423f96d6db4acb8f83c5031157f2fb6d4cc15ac651a234e76eb5",
+      "checksum": "b7e09dff38505fc1e0a811ba6db3e2fc574ab25d24a1c5fd5d38649a4389805c",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "72c1ede6-c5a2-5271-9541-0c9eb5de35c1",
+      "chunkId": "chunk_a9cac15c4d4544c895a564db708cfb3d0ff4c0cce91b1b4baab50728064da9d7",
+      "checksum": "f9c0bda12871ed63f66543a6366e034d539f148661bd1333cea1396df5d6e222",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "769cbc1e-ec70-5def-8a04-67210358357d",
+      "chunkId": "chunk_31f42f51fdd55b724f82b175d8b320521a818b0958ce810d76c7210da6672016",
+      "checksum": "98b35651f0e8339f8cfef7924f9dc9c00e5e6e092d0b730949d5de7ff3c6a00f",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "d3023124-8d36-5281-a5ff-7f4cdae5ec29",
+      "chunkId": "chunk_305c999ca69e64cce7f7f93abe3d3dbe1ebc66f3bfeaedc4e51c726b46a399dd",
+      "checksum": "2f5d8453cdf3b1952d1fb0c77254cc78a5c1387c5158b96123c266aaac27a761",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "5712b609-ff33-5559-9a21-d99248280f37",
+      "chunkId": "chunk_960d8885ab3202161cc1fcae2fcecc4e1adaad362fc69a397ab2908e31793e14",
+      "checksum": "724e630b175d2847f27d3eb2a3da5ef079d2a8ad35938513220504315695c234",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "c365fd5d-7a89-5c94-bf92-88bbfdec7cc3",
+      "chunkId": "chunk_5b81d35a745bea59f50684794aa6ad221704201dbf20a05b8b033b672994c5e4",
+      "checksum": "0f6f2b5377423f9d6aa76f23f7de2b44cefd6c50ae8f358618abee55f604b7b0",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "159c3c68-8699-5efb-b001-3e4b8b37d7ee",
+      "chunkId": "chunk_42f49940aeb30939f9f27acb37060d1680f6d043c7bfff4590173b5c174c730f",
+      "checksum": "1ed49e5ca5dccab38ce578d3ea0cb997f3117f9063ac95e0db6d2377915d59f8",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "748cc50a-c0d4-5382-8201-364ebaed52ed",
+      "chunkId": "chunk_4c00e8f8cd528033a780c80171c6d1afa394ad3d8603117edc1b5c9a23426757",
+      "checksum": "c7046a48b8b71c0e6049f408f97625c4ba8031fbac051f0536cf2a0c030fe580",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "e0a023fa-b90e-5967-94fb-7a200bbd4bff",
+      "chunkId": "chunk_fba3573945347382ad787d625e50013dd4b2902f7e5a24c80a6c6039a9b22002",
+      "checksum": "fc62bed3de0f7354a93da6c85d0108440d7562b67ca33ba6ca51906730ed65b4",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "548b0909-182a-505b-9ef2-8a60d27f9548",
+      "chunkId": "chunk_9febd2f016afa01e9dd09e2c38fbfbd33346ea69cff3c53af2446c408d4181ad",
+      "checksum": "da52aaf127df14823367edc733d2ba6c3ed947acfba7c4e3f49031a2e6645c0f",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "9e88e5b8-dec6-56df-a035-d0ae0fe01df3",
+      "chunkId": "chunk_8a70fd9b5ebfd2c917f49c0d5ed5bf83220d0cd69e66015deb71ddce15a8e2eb",
+      "checksum": "62d59e30ac70657a854ef77a6064b4d2daf3bd2c471dd1734c3c122182eb0936",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "1aded9fd-7acd-52b0-a90a-7d9c78de0639",
+      "chunkId": "chunk_b02ae5754747b02d15d713cb22c97870857f80fca58616bf94a3cca3fb948e05",
+      "checksum": "7377c08bed9c740c1db290701fc78ed2dffd301bd07adca97b77b431f41627a1",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "590567ee-ceda-58e9-91a3-412329e57f39",
+      "chunkId": "chunk_afe9d7befaece1e6d83b7e7c993cfd589a8bf3de070016cb17780194563b1e08",
+      "checksum": "a35dcd615b1a5bbe66c1ae54b3b20c8c5cf5ef78671907abaf7ac15a499c37c1",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "2a559712-179a-5601-abf3-8446dad0b962",
+      "chunkId": "chunk_77779f914a0a0c1668d3d85f32f484ef336e1e601ffcdf549f5ed8ef45f66656",
+      "checksum": "feceed36f3547a407bff5d5bac1f58a7830ae14dfc2d4b7c975293d670dcd950",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "ea646dd4-a2aa-518e-bce0-df3b3dd8abee",
+      "chunkId": "chunk_2f02af490460c0d4f4613649bbf45a97c1afde4c20a0ff800cac25078485fa3f",
+      "checksum": "e4b14dd45a514c141e0de341123bc7e42a8304b59ed940e8b42acfe72c95109d",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "bd80cc10-1717-588b-a45f-b99054bcf5b3",
+      "chunkId": "chunk_95a96fe697ccb530fdc07b84242dbdcf5c1e0a76c3e83a2070e6020c17427a0e",
+      "checksum": "c85f45bc9212591deba9860183e06c2f4ce4561a7f062632bf5e2e97889c224a",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "2af8c128-d9a0-5a2a-bae1-7d5208f278b6",
+      "chunkId": "chunk_5667da179023a8a598494c0187c12da92b82cf416bc85c11bd841e3cd682c715",
+      "checksum": "4c794dfb7f6f48ef8f3dce9483cced2b19c9f5d1a87fd76d818f43c958168102",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "2a99d513-7ebb-57ae-8fb3-c077c38c4cbe",
+      "chunkId": "chunk_179a31f606a7fbbdfaf996cba468766715d29d5fefcda436b9b7972d6d6e7861",
+      "checksum": "3861bd0fbe800b7c62a0a31d45b22d56faa8efc538cb0d904cbaaba347fd97a9",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "c96ae7a5-5039-5e0e-a4b8-e14875ea2a51",
+      "chunkId": "chunk_4a05f62161ade1d13227686fc07c6dcc4deacae9383ff4b6cd2d1cdb8a53447d",
+      "checksum": "caf2f2139dc945de14bf671bbfd2200873b7deb472ad4bf452fcbdf3754e1a38",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "7e618d68-a979-572b-9595-0081d04140b5",
+      "chunkId": "chunk_a873c4109b1dc1d29cf79f9678d5c1bfb9f153a16ed3b9caecaee24826f2eaf0",
+      "checksum": "9bf61236ebffd2b6dedd9177b22a3bd95ef472eaf8051eb3e217ddf7d83f572a",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "114a3eb7-49bc-5a6d-a188-e08b09d10ca5",
+      "chunkId": "chunk_d038afd1c2f0f725a6e0fe1e1e1f0f9e563288ee137748f9c1834d05cc3464ac",
+      "checksum": "a1f6f40f2aeebf7cc2110cdd933bc76b77264bcdfa28d214f3f67329b353eae2",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "9c618bec-ce6b-55ff-bdf2-4246df9511e2",
+      "chunkId": "chunk_f5b5efb04e782e70e04f535aead675beb3cd0fc9ff8896ba19fa233a6dff9a2b",
+      "checksum": "6fe43512ae6411882c7842b56dc894af656f78d875a86e86eafbfe17efb25fcd",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "e71a7c3f-728b-57aa-9f70-b86ba8045292",
+      "chunkId": "chunk_f38161f7fce923bee9de66bd66671ffd3498eafc3d49de62c27744c87ea32ae9",
+      "checksum": "d8593c61bfd9398c3a1c67df2c50459d12e253d50e02de01a6e40e59a39bf783",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "80648e1a-b696-5c6f-b711-d58f4f013ad4",
+      "chunkId": "chunk_5f9a6491fdd013b279a2745d34111df24102e14369eaba7023dc9f2627b9cb63",
+      "checksum": "83dc2b61707f660f7c44e16df45ebcb9d0db29de3462fe4c0989cb69e3123f2c",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "1eafabaf-7145-569f-abc6-350a81ebfcbb",
+      "chunkId": "chunk_a1af728e32b19175946794d21e6f6689461d591408e4d22c42844a1a97eca7cc",
+      "checksum": "80937450a9a6581367f4894366ff2b39e5cee34f14a939b35fc54ffb93452a34",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "9d9aa631-e3ef-52a2-a61b-c6ca490433b6",
+      "chunkId": "chunk_590994e115e03e382e964dbbca15c12ed2862488a569c70137053d24a6686665",
+      "checksum": "d23d1b9d47382dabc28cebb1ff8b75e16dc071e7b65572df2bb59e655e94bdad",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "81017de5-61eb-50bd-b8a9-b069a402bad3",
+      "chunkId": "chunk_620835498dd82690d1cb9c6e03953d80fe7e4675e336169cf4a2af0553d08a59",
+      "checksum": "8bdfbf802d744b48c1e33987781bdae2188b155278672fadd5e4960940d134b2",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "b7259091-b169-58d3-babb-11a5eb16f56c",
+      "chunkId": "chunk_04643b2491f6db9ab1b9058713a1a5613d9aee9a1090f92a6ec5468ccdc9a267",
+      "checksum": "a877b6ceecdd50e7f7c94e036b1bc90b6e81b96a129ea243a4ad4af5fee8b341",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "2e0c5dd6-4528-5a97-8461-118d2cd0759d",
+      "chunkId": "chunk_43b34e3b9ad289481d11ddc3381c1c2fd9f2a2735e0bef76c32b6cb7e56886f1",
+      "checksum": "28089c26eb4cf4fde42ed676ec166b011d975a567a76c77d5ee9543ab4a8241b",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "2ae8111d-93b7-5364-b8d9-f49077bca6a4",
+      "chunkId": "chunk_5d87910e8c6dae59b53903510030e07ff56851c234df1ca058e10fdacefe701e",
+      "checksum": "fe94f90f11bb37236777085d323b99676227ec1589d0f58ad5ff4a92bafdb1aa",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "d6ed22ea-d867-5f4a-829c-7bafa88122e6",
+      "chunkId": "chunk_6acba9f7eaa1ee786f0bca45e060fc32a6e73874c462598b3d581ef7c593ac38",
+      "checksum": "fc531073923b3f24974fc71bb222d8a055f26ff4ca3d89d8995293c48db2efc5",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "4b7d5e87-b639-5162-b8be-438730d5e322",
+      "chunkId": "chunk_59623fa7b635f9af6706f2809bee489d9a7ccccdc0f5f552f86ba48bbc6f0a68",
+      "checksum": "eac491e223a7996845f5632e4e07c5e199b8ae0b940c8c97946582ea9362f5d1",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "cc2d3b49-1108-5ec9-8156-6cf5d6eb2bd2",
+      "chunkId": "chunk_89e82e8d4c9b99fc7ecfedb99135cae1f88b71758fb490614f1a4aed0b18e9c5",
+      "checksum": "83c46070eb51032c26157caeb987acae0b78f8bde8a01d4e5bbc0293ac4b1b6b",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "b42acf84-b4fd-5187-9e70-021d2227e0e7",
+      "chunkId": "chunk_761dc0d928480ac5e6e933ef11b05720ea574a68db2a22b1f59d2d9479a08136",
+      "checksum": "9d2135332b08c754f3abc966dad55704e7c1ea077ff156d8f0c33df63bd59200",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "940cd225-7a35-5ccf-91da-c20b2249731b",
+      "chunkId": "chunk_b13e3d188c61d89e59e64cb5e00de17bb6fc627834ef1fd7e43cede684849552",
+      "checksum": "2bc630ee63a2deeb14724144b75e8a72fdd72e57c8c6a339aa422152c9a20475",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "41584f26-6970-577d-8f02-b795a7a931a6",
+      "chunkId": "chunk_6c73957ba846172e6f92c4b236e33f592ee2fed85a30832a7d3706cf8d3eea36",
+      "checksum": "b9ecbfdc29acc71b0ca067b53d62f77ec9602109138debc01544d2ed69722a74",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "b1f55573-0ce2-5576-916e-e6fa8330a41f",
+      "chunkId": "chunk_35b63606f425b0fae7635ee3162539f92c02c7a3f24eaff90c61114afbe2807b",
+      "checksum": "14c9126a9d33709d099218ce06fb1c74cc9a8286d366022fa9d9adc211fdafac",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "0b6254cf-3225-5cfa-a225-e756288c6b18",
+      "chunkId": "chunk_0d41563a36cfd574e39927e8d844fa1b4896ade8f47ba327a7dab19320ba9139",
+      "checksum": "79a3407ca6ea0d67418add713ea2b0ea906e3de462d912b68caa313910059808",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "332e4c38-7c2a-5a1c-b9e5-d74497c85994",
+      "chunkId": "chunk_eeeeefad8d0d5f0b83a2d69a90e6efe1e6eba3550f7159c218d968a4950cb888",
+      "checksum": "47422f174f0a7d7f1061c1fa98ab25741433335add591996b5113bd22f6f5e4c",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "bfe16f5f-7eb1-5dce-9f4f-8427148d29ea",
+      "chunkId": "chunk_b30b02020ea72a54d60113bd9880899be9c699cdd1e44ff642811371ebe0e716",
+      "checksum": "40be1f3191f6b4d02d89064cb87f97ff63e5c5ddbc0e76e85b9e6ebd36ba5848",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "7533b1bd-e8ce-5588-a4d2-0fafdae93f37",
+      "chunkId": "chunk_a83f83045735da90c2f8f944cb655e4babe14d63e28c29800993e76a9085844a",
+      "checksum": "a04bf5256c500c168191bae010dbee541b5d5d677efb75e4a8f3440005f9397b",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "a8a0f27a-930b-5cd1-8ab4-5448004c78f7",
+      "chunkId": "chunk_8095a28fc66bcb2d3905a1558b09e1272e77d3305179ddb54d590f0f95f411fc",
+      "checksum": "28c6d2c971e74eae084f05b7d6255622a4600ac94a063c3018ff62fb7f61ece2",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "499e09db-b378-5d95-9cbb-e295ea981372",
+      "chunkId": "chunk_221733485ab8ea276c49e6f5010e367c4f6e858afdfad26fff76ae49147ccc29",
+      "checksum": "171c31a88fa139a8a9381765153b90d8a7a0ebbaf7ce5463d301c945a90d57de",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "17b486c0-f1ff-53c7-b7dc-4df793571ed3",
+      "chunkId": "chunk_da30575c2319f7cd2a74f9af5cabca28bbd03a5c2491b3dfaca9b637f0766c05",
+      "checksum": "7938dc86642bb3d0423f968ac18529a7f5a8bd82dbe1cba5f07755dd3e199581",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "352262cd-ae7c-5c13-b5dc-448caa373f33",
+      "chunkId": "chunk_029bb16428a4e69333cbc1b02680ba18e1601d45d864d8e452821083afb5f937",
+      "checksum": "f522495dc8033c0a85735dd75980cb3873ee4e2ebf0fb35dd35cb66fb0947c53",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "536216ad-e56b-50ba-8118-8e2f96e536f1",
+      "chunkId": "chunk_a963012e3707cbfa64188c7d1ea2cb40aac7dd00201bba021a818e5722f1adb9",
+      "checksum": "95e6b6b692497e5cbd79f3eaaf2e6c53733ed4afdc1255c1c55e70ad9e3b5400",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "cad7a86d-1a85-5bc0-926d-159f5e69de61",
+      "chunkId": "chunk_15a27d4e262469514714d9489d026d3dac257d86542da1653c22e65bc8d00b34",
+      "checksum": "7283c8b2adcdb5915f0529981202b19e7f3b9c87f1e13027f9d72f36427d0b1d",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "1487844c-6607-5bf1-a3f5-6622ea50e38c",
+      "chunkId": "chunk_91f89042b98985c5ef7bc28574ad88acdee678b5ef5432daa08cc50a687800ea",
+      "checksum": "b2a452095268a1bbc782dbf4907ec98ff130af2022dcf81bbfdde8cba76f17b8",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "a25df133-4b0f-5c06-b507-42c5cfdfa8b7",
+      "chunkId": "chunk_5eaff43ece450991c8203b412b3cb28b2012eb2730c7e11f4692756752438bb9",
+      "checksum": "76f18b62bcec0775a717b824a558636741ea430dd59aa6bab422a488c18cd785",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "669e335a-484c-5aa5-83f8-7038d637eb64",
+      "chunkId": "chunk_4f9be11514baee5a01037fd877f726228db4986e00f2f2f1d2ac6e93b0991416",
+      "checksum": "98207b06995b8364482d8d57687f6f420886901321cfaa406ac6d9b331a215f7",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "fd6f7e4a-92bc-5f02-ac54-520eed125070",
+      "chunkId": "chunk_9be1bed8f68a92f8a69ebb237421542a30ceff626b5389863f145dfa37a9ef1d",
+      "checksum": "70dfe032a15c822935c99b97032a1081abeda8d12c17064ebf339ba3e946eb7e",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "07215126-3293-55e8-abf0-d5275474d880",
+      "chunkId": "chunk_5d6e20387e2d279f23e3e7cdee73f8acde9be06d2ed1a3592caf465805c27e1f",
+      "checksum": "f2a0ef1d7a3cbc7c0d666fb53b7cd1f85f483b2dd22061f8f778c236cf2f0d27",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "b36e6cba-8329-5c96-943c-82a276b3daef",
+      "chunkId": "chunk_7e7b6ea8cb5f30bd489015db76816d44213835c6dd7938335916b35a5398625c",
+      "checksum": "abef71950ee53c3881506ef5564c8b0e3c258457c7a8d715b8a454475011d55b",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "4ea251aa-0146-5d24-acc9-6ad10f599920",
+      "chunkId": "chunk_91487fa5e8ab64aabd68d8cabbaae45996a845c6153619a62e2dd00efcfccda2",
+      "checksum": "47d9f952c18d65e1234d0b58540931b6653f22b15038318a57f1a658d79b96ff",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "f43637ec-70eb-52b2-b321-3d59b082ca05",
+      "chunkId": "chunk_4a99ad550304aafc71fef06b7b8dc5a2e4163fe366ab98cd335f2c3e3e74494c",
+      "checksum": "8008d00f51120f64701cc6c9086067a92477c909fe7d669120f92d122c6b71bf",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "12681d3d-2ad4-54fe-88f7-452b3a51f099",
+      "chunkId": "chunk_8f217d6b1f7f5fedd435db777829a6d7bd041500bb1c413d47011299b80403a4",
+      "checksum": "7347c99037ab57f9c6add772b4ece9f18740a35846d664d8238df40aa98fec16",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "ac86947b-d035-5f93-bc20-6de424ebd87c",
+      "chunkId": "chunk_fcc614bd2cef47821cc4fe42d21d569dbc9524e5e4bdc7f6406b76b563533e69",
+      "checksum": "8dceca02f165b00788c6d8beeea9ebf84d0e5b724b02be2288f81f253e759992",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "d5271439-80cf-5f4b-a031-de8cb1f0c784",
+      "chunkId": "chunk_872adc16ac60b4579d1c4d72f743add764741f766ef1e1ee50236979b3a70beb",
+      "checksum": "83a458be58473e8a132c85f0b8214f22468e295ee2107d5e2fb8fbe382e89cf8",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "95b0f7ad-828d-5b36-8551-180aa67fb1c4",
+      "chunkId": "chunk_7e3ac402313ddd7a0989b4477b2a1ee07f7e08c643165aa3456cabd0c81744cc",
+      "checksum": "f684c9932f380a7b97de43d932ccaba5ef1c8d0efb4e4c66d3840567160c0cb4",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "e5a099d2-082a-5eb0-a287-14d0b3923abd",
+      "chunkId": "chunk_d5d7f43c40c71a7f8f40e8886d3c848fcfdf91cf6c64dc58dccfd3d5b847626f",
+      "checksum": "e48285e819a02620deb5951768ba9a3329c62bfe2645d4a3a5f079db162be34b",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "e666dea8-cfb7-593a-8ce4-23589ea50bba",
+      "chunkId": "chunk_26761ecf796df63c54833d439026306c39ca5eedfa3dc70b04706beb04fa798f",
+      "checksum": "e9717ee23b90b05e7a49856fd1d8c79e8b2d01af6bcfda10c35e3b1a103dd646",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "3f87d6d9-77d3-5876-ba25-76a13b44570f",
+      "chunkId": "chunk_3a531cd51e93e6f749ba16fcc3a4549710489d44b10a2c179f7ce90fe1f4b4e1",
+      "checksum": "e53c5b3b602ebd9343f2303520f9f3f57541c6876a82849a5987be133df9a77d",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "374c759b-a4bd-57f6-a146-038e37878199",
+      "chunkId": "chunk_017204bd1e62b7d46fae3e04576e430d443569a90d995852c15e120cf4c69b50",
+      "checksum": "f6125fbe959745a4c9bf7b9619b5f125d7ba9649759d2bdb71da2ffc65b02956",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "c5971544-cea4-54ac-b3c3-5d60e99ccea3",
+      "chunkId": "chunk_14ec739f00c11b29577f56d776a3bd7079ece113012f898e1a63945d70058506",
+      "checksum": "fe3551725f40b87c98202726ee65d614049c46ab077695873cf652fc2d14936a",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "a06b9d8c-2b47-5301-8cac-ab1e2f9be1fa",
+      "chunkId": "chunk_9a29dc2f9d2c1f84bce116d0ddeebfdc262c7651ac20b6d0c874c5f9b134ddb7",
+      "checksum": "ed2f2bc10165ffe6f9af996f74c421e93e3f5cb66204740f3e3fcefe7c1202e2",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "39cda7c4-6d12-5184-bd96-1c9e486a226e",
+      "chunkId": "chunk_9cf7c4756d288c59b8de5fcf17f816d6bc50b5a3cf725f4faf5676b7383c38e9",
+      "checksum": "9041a85e5fc736a4854e6e6ff79328370ca5370696be1197607c45ad3a1d8d97",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "15e50883-93c1-5ef0-ab85-5e5936e410e5",
+      "chunkId": "chunk_ef57ecb1dc0bffdde50a442b7c34a2d748c002774d965bca751f2fac4d0d21a5",
+      "checksum": "3137be4a844b0dc1bf39ce3bd7d32f7dce7a79cfd992af56633d1dd7164152cf",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "20b67f48-2354-536f-8709-22d5b8ca440a",
+      "chunkId": "chunk_fff1413f21dfef1d1958b2a36816dab6a54cf7bbb937422c34404be2153a8be0",
+      "checksum": "832f5ea426d8152db37e62d12f3115a8fe72710437411b75415755610ab57ffd",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "437330b9-b021-56a4-90f1-55b4c0ac4b57",
+      "chunkId": "chunk_161e38c89871c20a85d527046252ccbdbf0016c6786c2d500f248c934b240ef8",
+      "checksum": "759d48c12c18532794bdc833f3da83727daa9ce1efbcc3d737a857eee94fb2e6",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "a6ddad65-9cfe-51ac-b1ee-11745ac794a8",
+      "chunkId": "chunk_5be17f6f0ce597107acfd9fd76a1d989776e6b1ffc8e82eaa9a925f54fd4150f",
+      "checksum": "772949e55ee5420f7a9a495b8b505a7630f3c5fae65bb9382cdf3d8fb3fcd0e9",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "9d9103cd-689c-5c74-b0fb-61a905961fc7",
+      "chunkId": "chunk_d134113457733955ad035e2be5ab5e35813593d5cff470427ee8eb0ae363bdc9",
+      "checksum": "e3050e8763b977a80e2faef28dd83a9d2dcec4a502fa1f0e240e8cfee69d17e2",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "c4ba2fa7-7411-51d7-984e-1fe14276643d",
+      "chunkId": "chunk_36e03e35605a50aa4a42e70804df5a55a5bf8b3cd3cbeea641b8d65d8dedbd43",
+      "checksum": "e0c4c878ccb1371ab4d41dc12b9329f4993c72c012d00f5ba574811f7a4c4f28",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "06be4cf0-3e6d-5de5-a350-51b1d8ab7f51",
+      "chunkId": "chunk_c9ca1bf21551628b100bc2c79221b19be224fef27ec75824fece739e74f31fb0",
+      "checksum": "2d5b7246410ea4f541336a64e4dae22898c7fd03a3da75a8d8c1bc9d472dc5cb",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "b37c4b5b-f986-53d3-a1e0-77df6e3dc71f",
+      "chunkId": "chunk_dcf9355b45e170b5f531417635e6d969cd39bd580bbc5e1af68daf77ef2e420b",
+      "checksum": "552990366853a8459802e7f56ee8169f9684bed756237b4cc7d123c19aca8f8d",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "61674865-f835-5b7f-9c3f-79f95c142085",
+      "chunkId": "chunk_3bd75e34a3d4e88c506275137e8544a519bf58907e0b6f43b9a39893eff10802",
+      "checksum": "49ce5fe266fa9ae7b0cab3018dd70da4a7e142e9a0f3fe296215fa8920f1c463",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "6bd294b5-e2d1-5a1b-ab34-c9d8f8c25d07",
+      "chunkId": "chunk_cab373382c8af00ce6e5fa7b06f064c558f47c9829d9e902e28a50b343b381c3",
+      "checksum": "d2a01c873d5c933ce11270b6a52c280c30e9edea539ba4b27116e14a7c7d1c53",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "ef36d68f-faac-5b55-b5d1-8187270909cd",
+      "chunkId": "chunk_6d5f3aa2e2c424d0914c1d2b1846f4d2b762202d8658cb1a08a6584d63b3f27e",
+      "checksum": "3ede683a8b7402a82a20e6a6a5d008dc5242bb6dda1027e9dabeacf89cdfdf58",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "fcc58988-1fc7-5564-8f97-9c95b13cbcd6",
+      "chunkId": "chunk_d3b9cd83aee9285f0b900a3cf5d37821946989d8e51853618b9a8480d373eb1a",
+      "checksum": "5892a34cdaef5004dad82302116b23667f30bb8e33598b6ae66402fab625aef4",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "146d693f-c45a-5ee5-b7a6-3d89a04c9479",
+      "chunkId": "chunk_6d43b3476ee924cf9081cfce31ff0861a37d2c417ede14a6e708fc44ba62617b",
+      "checksum": "4e90a03f249111e97657f582b7092f72a5a2d30d8b00d956cdb157e1ab62063a",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "2cda874f-3ecf-53fa-8ab6-4592be52bac0",
+      "chunkId": "chunk_bce0ec53a450fa9c99ae8cd742c90386ea453a984315d8ad6398d484a592fe5e",
+      "checksum": "be0488aea01b31cfe3a22b5facba11881db1c5ce256d9039317ddaabcd7c567f",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "c399ce23-0139-5b68-b6e3-d97a2b27d181",
+      "chunkId": "chunk_edac4bd0223efe61413044b52b62e03e2b30c49f9dcd5e05412683b027c39092",
+      "checksum": "a95a4876b0c09b6855903c4809a429e41a58025557e493be00bbd529abc0e918",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "9d869679-f367-5320-9c85-ef4f39112d3f",
+      "chunkId": "chunk_832faa7cff7769d37898e842c29c198d91384dc6d3231e6e1f5cae1d3e1d2fa3",
+      "checksum": "c3d67771ac35dcc5ce7ea68f2a5ce7a13ea5e32e0ed5d7b3a1c9574bac798740",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "f65e17e7-e793-5fa4-988d-bfbbdbbc9f78",
+      "chunkId": "chunk_47a835b788027d0bea359c382c867859696406c5c15af680f3bdba9248199d75",
+      "checksum": "a7443611570d13b4c32260f934015a749cf8c6c71c66660757176b8087ddebc5",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "25b91b49-4883-5d4e-bcb0-9b1a7e5d14e4",
+      "chunkId": "chunk_5cf6d14eaa91cffc989b8b18877255af1503df1d2cf34d83e031f5ec66f5d568",
+      "checksum": "e508f10d7abc0b8af9c13b7f0a338c4976988940bc48488362dd2958a8bda374",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "2f498aaa-ea31-55d1-bf34-3c59dea388b4",
+      "chunkId": "chunk_72c814dbcc0cbda8501392d2b222fa1eaa9d74d7333b9722331ce4105665ad75",
+      "checksum": "8ed89490cae5b3fbed311fc76d860961d797b3601f84317488589be2337d2a67",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "7fff3cc6-a01c-5901-ab5d-ac1562990adf",
+      "chunkId": "chunk_afae2aa1b1a5802163596e38555344b8e4052535e020cf6c43dcfd8fa640ab56",
+      "checksum": "d241b1384ab99536dd67905a9813a027b324af98217be5c2629cb118d4c35fa6",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "7be9e6ff-2d50-5dc7-abb7-d1275ead7b07",
+      "chunkId": "chunk_8167e44960f5d510352f152bcc82f8271a8459a83cd8094d9047d4a0395831e6",
+      "checksum": "e4c80b368f02cdc95e873024c8de5e9570725e5cda162061b3de9755a6009103",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "248df279-d477-579a-91cb-26d44279118b",
+      "chunkId": "chunk_f2cd1749d056723c97076568c88b9b30f88d5119893c1bbefe3b09decf090c00",
+      "checksum": "8b22f2e1fd0e20fe9018c19811b931da71f3870dc2e76f1d334605a81b37087b",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "7781f58a-50ec-59a2-84f1-c83e7fe672e9",
+      "chunkId": "chunk_372791059aa2908a3617fef1743ea3d0725246d3d5b568b857abb9ec7ca04c58",
+      "checksum": "41170c7e466716052dc7af798ed1a98f939e6fb219a6413f57b192b926cfeb03",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "51413758-d3dd-5318-9b38-92c592cafba6",
+      "chunkId": "chunk_13e0a671ebed019036283b6b073d6a6a00cbf23647a12de94e0f733ea6086e06",
+      "checksum": "670d165b3bf843849c2fdb6643d78f8616fb552c0f86b2c2e7bc58137a23fd5c",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "ffc01526-f2aa-582e-90e6-08bceadeae97",
+      "chunkId": "chunk_40fb26931264678cf426d1ebace49fa1354d51b9b4cc9742be457fd79d662c48",
+      "checksum": "32aaf29e7e30583c62313fc917692429abfa5368d5a6d92f4a3e58ac3cb64150",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "6413d25e-2ea6-533f-b25e-678a2b710da7",
+      "chunkId": "chunk_a06d26fa6c1673a6bc8b84feb1c83e31061addfdb0ab76e1e528d9f1f7c1b3f3",
+      "checksum": "5200b2ab894d716edc99982ce6782aceebd3fc5589f99b1a67e51e8ab6fcbb9b",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "90d8aeda-b11f-5b05-b6db-78e731fc55be",
+      "chunkId": "chunk_bea1232d55ed84eb210a59d25048738d6f0e4f350b0aef5b410a696a71ac3111",
+      "checksum": "49196168726108ca80cddc7330cac5a7580cb74820328e5ee01e85a3646bf345",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "9192414f-4ae4-5a5a-a6d0-534574cdef10",
+      "chunkId": "chunk_d2726d6186b1fc0d5af05aab4dcdb743643db6f967708b7f2a760e62436850f2",
+      "checksum": "4e46107b15872bb87ddb28f3b0c23cec7847fd6ecc71fd85ba04073db651da2d",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "cb5326dc-6b8d-542a-b021-dff1fbd7f757",
+      "chunkId": "chunk_0f24665fe42b28329423fa5f5442f1c1654d2bda328d7f30b580dcadbef447dd",
+      "checksum": "c4c38ca4ee5ef300bfdc8a76bb1ad152f79833931135ec35d1ad7f24aec83e74",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "80e79bfc-5f87-595e-9557-9cfd72207cf6",
+      "chunkId": "chunk_b1e1d222dce18a5f2d81222fcaa0ac1d81517911e7bb742aa7a4efb338098b06",
+      "checksum": "0d60f4c435ce46aa9bd64a1ca74010656db8cf50582da63e93b0d13e921fd53f",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "198a9b3f-5b7e-5a02-8dcb-20d95f4af99a",
+      "chunkId": "chunk_9e669ecf39e77a285d7239d1bb644610a369c092784616c11ac08477e9f63180",
+      "checksum": "898b694724295d1b8239a1f051ffa3e07c9824ff236b9aeec16c2fcd1b6daf8f",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "9e9cb6c3-20fb-5472-952e-11bb3a624304",
+      "chunkId": "chunk_154f3390a27e159b649e6c1b24278c257f43d39b9b7c531ce183a6952034b177",
+      "checksum": "36f74d8b13fc223281f7332e23ccb0a8ba8924d0b0dd1a8f40d25cb6cbde14cc",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "db56f144-7807-553a-a842-6eda71c1ac20",
+      "chunkId": "chunk_7a9b81075a2a8c3508404ea302a318e0f590be1c500cdba1c056ca1c3620f51f",
+      "checksum": "31c450d699c4cb304e1597f96d625087d402c4a2b66179913b8b5d7bffb07b6b",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "708e846e-9aaa-55d2-8d98-230393a2c64a",
+      "chunkId": "chunk_be1280a50c42226269d657b53da269487b3149e6866209e0f5b16744895c5257",
+      "checksum": "93bfbf246f11c9534a371e5ba5e808155bcefd6acc4686c312ae4dc5e95170e8",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "6dc25519-9d73-54dd-9795-d7c89a40c42e",
+      "chunkId": "chunk_6b77e73e694feff5792af48acf32132ee2e5cc33eb7892d86272bf280d60d857",
+      "checksum": "1d5621ff2291658192c87d3804c3b2c8f512e44fedc2c2c515b4b3886e69b9a4",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "366b0869-61b7-553d-9227-586f5ab21b13",
+      "chunkId": "chunk_d59f0ca9dfa871351fe3e84d34cb43d4900c28991de9a6bdc10f1b3f0109d7f6",
+      "checksum": "8393883bb93689bc742741890042ab7e179e222a8cc2d311dc7432affa1fb23b",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "b2fc0b02-a6cf-58f6-83f1-538fe143bfcf",
+      "chunkId": "chunk_c27c7cadb30a6da6dac22becdd8a6faeb402ed71c8a3cd06d3be28e966554a30",
+      "checksum": "0ce67eea13ad67aafdd7e6d48f7e8d31f53139eddfffa5e08102d521efddf1bb",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "77e21eca-af2d-5fcf-b151-bfa3460faa7f",
+      "chunkId": "chunk_70eff78d27b0669a43045ea9abe6f997899af1624b80cfc1659388f1f138d857",
+      "checksum": "dce95ec71bf0e939c14450c030b6412795881c064d515ffc79dd727af434ab20",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "84b7f965-81e9-536a-a08f-e61683df02aa",
+      "chunkId": "chunk_193e18b1bcd1d828bc1c187f2b72ce14e1901b1f68db791af69fe214435f0ec4",
+      "checksum": "281e42f98dc42794d486a92860d595f35dd1d6a1658a2178acfb8d76f748ca04",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "db95eca6-d836-5668-b865-ff0762bf052b",
+      "chunkId": "chunk_2c0f592a0d2e4262b70c8dac8bbe625cb6451a3346cb91cd7369dfe2d305c327",
+      "checksum": "c953451c519e8b7357bda32ab7ed2983ce057c44c34bf8554787f7cb854c8a66",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "d29c5d45-ad75-5cc9-a3d4-fd2c4ea953f3",
+      "chunkId": "chunk_f24bc3612703cb3e128f5b622bd6a07a23c4963fde5fdc88c1f558f6800a70bd",
+      "checksum": "88de17103decdbd45affcf766a47add09d01f13f18db56411d55158999b38341",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N4"
+    },
+    {
+      "pointId": "c2e021eb-fa71-5b98-9e5b-968c3081b097",
+      "chunkId": "chunk_bea69d25e6ac1ae8f9651bb5499fade3749220bcb622c466009362a88b80cd11",
+      "checksum": "65595e1f6d469e2d9e400f0142e250509881dad245511a08dc6faa1880a2c806",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "3ee239c4-8f7d-5bec-84ac-fbf62dfd1fd9",
+      "chunkId": "chunk_5df7cea74d814274fa2fd9899a7988c38024e78c0a2902db7b9dc951fa957243",
+      "checksum": "9777598f0923d28aabc0b842491c97a4b41e181455be61eac667a06838631195",
+      "locale": "EN",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "2a5e5b23-9b0f-5d8b-97dd-dc950d82a132",
+      "chunkId": "chunk_788f7e8a8fe8560c26429a48902e5daa0290f660e7167a65683327b2ece90760",
+      "checksum": "1435140f5b12ce29372a02a1527bca8f2716bc37deb69badedcacb7258f2b43b",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "e08397ef-6385-52df-b214-9cfcbb72f274",
+      "chunkId": "chunk_e766892818cb4cdca8af2418a96a19d70c0cf60fd8fa9cee6d771f4d16e6051c",
+      "checksum": "3b568be76d69de5499c7263dd15662b682e0a9bad0b81b1123d0780833c452f8",
+      "locale": "ID",
+      "jlptLevel": "JLPT_N5"
+    },
+    {
+      "pointId": "0a01d1c6-5b8d-5718-8f32-befa16cf6d23",
+      "chunkId": "chunk_bc05d62d52c711fbb8bbcbc0c02f4632c8098e65a3f3e2d4982b0de29d4802be",
+      "checksum": "e8abfef13ebc454af418506ad33093b13d7c3aa82c23eced9d560a55ec82ba12",
+      "locale": "EN",
+      "jlptLevel": null
+    },
+    {
+      "pointId": "07f45874-4d1b-5b1f-8c08-b11b86695fb1",
+      "chunkId": "chunk_2479f50328297cc593d2c6ad40cd7752b13932ddbab6b980f1f0109dde87e102",
+      "checksum": "15978bb30c016faff55ec28784eb775b6b8f52dafffb7c705c83c39aaf78de63",
+      "locale": "ID",
+      "jlptLevel": null
+    }
+  ],
+  "executionEvidence": "docs/data/runs/2026-11-29-syllabus-refresh/manifest.json"
+}

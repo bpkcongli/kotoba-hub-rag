@@ -62,6 +62,7 @@ export interface SourceDocument {
   readonly content_type:
     | 'GRAMMAR'
     | 'VOCABULARY'
+    | 'KANJI'
     | 'READING'
     | 'PARAGRAPH'
     | 'EXAMPLE_SENTENCE'

@@ -43,11 +43,11 @@ async function main(): Promise<void> {
   const manifest = await prepareCorpus({
     ...(rubricBundle ? { rubricBundle } : {}),
     repoRoot: resolve('.'),
-    configPath: resolve(options.get('--config') ?? 'research/chunking/data-02-v1/config.json'),
+    configPath: resolve(options.get('--config') ?? 'research/chunking/data-02-v2/config.json'),
     tokenizerDirectory: resolve(
       options.get('--tokenizer') ?? `artifacts/tokenizers/bge-m3/${BGE_TOKENIZER.revision}`,
     ),
-    outputDirectory: resolve(options.get('--out') ?? 'artifacts/data-02/preparation-v2'),
+    outputDirectory: resolve(options.get('--out') ?? 'artifacts/data-02/preparation-20261129-v3'),
   });
 
   process.stdout.write(JSON.stringify({ status: manifest.status, counts: manifest.counts }) + '\n');

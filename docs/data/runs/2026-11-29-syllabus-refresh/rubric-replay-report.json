@@ -1,0 +1,73 @@
+{
+  "accountingScope": "document_indexing_only_excludes_query_rerank_judge_hosting",
+  "completedPoints": 394,
+  "embeddingConfiguration": {
+    "dimensions": 1024,
+    "documentPurpose": "document",
+    "identity": {
+      "configVersion": "hf-inf-02-v1",
+      "embeddingEndpoint": "https://router.huggingface.co/hf-inference/models/BAAI/bge-m3/pipeline/feature-extraction",
+      "embeddingModel": "BAAI/bge-m3",
+      "processingRevision": null,
+      "provider": "hf-inference",
+      "region": null,
+      "rerankerEndpoint": "https://router.huggingface.co/hf-inference/models/BAAI/bge-reranker-v2-m3",
+      "rerankerModel": "BAAI/bge-reranker-v2-m3",
+      "servedModelRevision": null,
+      "tokenizerRevision": null
+    },
+    "inferencePrecision": null,
+    "instructionPrefix": null,
+    "normalize": true,
+    "profile": "DENSE",
+    "queryPurpose": "query",
+    "sparseEnabled": false,
+    "truncate": false,
+    "usageScope": "document_indexing_separate_from_online_requests"
+  },
+  "executionId": "52729e64-a200-4602-9781-37b2d5f82aa5",
+  "experimentFrozen": false,
+  "index": {
+    "contentDigest": "3e9d4be2fc42cde975c8e87751d5a64cc02984f124736a1491afa5fcdfb90618",
+    "corpusVersion": "uc-02-rubric-v3",
+    "embeddingConfigId": "bge-m3-f1f90a1a509991ff2a7cff668817f3fa",
+    "embeddingModelRevision": null,
+    "expectedPointCount": 394,
+    "indexRevision": "uc02_full_20261129_v3",
+    "physicalCollection": "kotoba_uc02_full_20261129_v3",
+    "processingRevision": null,
+    "retrievalProfile": "DENSE",
+    "schemaVersion": "qdrant-store-01-v1",
+    "sparseCapabilityVerified": false,
+    "sparseTokenMappingId": null,
+    "tokenizerRevision": null
+  },
+  "indexingCostUsd": null,
+  "knownCostCoverage": 0,
+  "newBatches": 0,
+  "outcome": "VALIDATED_CANDIDATE",
+  "physicalCollection": "kotoba_uc02_full_20261129_v3",
+  "planHash": "22b807da147dba1fbef23cd8ca0cb5f73318d9e4766bbbea2ef3817ced7874cc",
+  "preparationManifestSha256": "dfeb702a110450258ee90d8890843fb762426e4e9a90d7a7536dfa4c0e999294",
+  "promotionEligible": false,
+  "providerAttemptCount": 394,
+  "providerUsage": null,
+  "schemaVersion": "data-03-report-v1",
+  "selection": {
+    "kind": "ALL",
+    "sampleSize": null,
+    "sourceChunkCount": 394
+  },
+  "totalEmbeddingBatchIntents": 394,
+  "unresolvedBatchResults": 0,
+  "validation": {
+    "contentDigest": "3e9d4be2fc42cde975c8e87751d5a64cc02984f124736a1491afa5fcdfb90618",
+    "fingerprint": "303d26a3982191be257ebc188ea8efa2566c7bd93710c837bf6910f41c33af9e",
+    "indexRevision": "uc02_full_20261129_v3",
+    "modelRevisionsRecorded": false,
+    "physicalCollection": "kotoba_uc02_full_20261129_v3",
+    "pointCount": 394,
+    "retrievalProfile": "DENSE",
+    "searchSmokePassed": true
+  }
+}

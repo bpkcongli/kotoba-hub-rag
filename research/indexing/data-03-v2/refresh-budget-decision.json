@@ -1,0 +1,22 @@
+{
+  "task": "DATA-01/02/03 + DS-01 syllabus refresh",
+  "date": "2026-11-29",
+  "authority": "researcher_repository_owner",
+  "researcher_statement": "Ya, izinkan maksimal total 786 POST untuk kedua indeks",
+  "provider": "hf-inference",
+  "model": "BAAI/bge-m3",
+  "operations": [
+    "document_embedding"
+  ],
+  "max_total_new_post": 786,
+  "jobs": {
+    "artifacts/data-03/full-20261129-v2": 392,
+    "artifacts/data-03/rubric-20261129-v3": 394
+  },
+  "automatic_retry": false,
+  "exact_cost_usd": null,
+  "unknown_cost_is_zero": false,
+  "preserve_existing_index": true,
+  "alias_promotion_authorized": false,
+  "main_experiment_authorized": false
+}

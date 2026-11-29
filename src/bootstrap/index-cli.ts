@@ -22,7 +22,7 @@ import { InferenceError } from '@/shared/errors/inference-error';
 
 async function main(): Promise<void> {
   const [action, ...args] = process.argv.slice(2);
-  const rubricFlags = ['--rubric-bundle', '--rubric-bundle-sha256'];
+  const rubricFlags = ['--rubric-bundle', '--rubric-bundle-sha256', '--preparation-pointer'];
   const allowed: Readonly<Record<string, readonly string[]>> = {
     plan: ['--job', '--revision', '--batch-size', '--sample-size', ...rubricFlags],
     run: ['--job', '--max-new-calls', ...rubricFlags],
@@ -82,6 +82,7 @@ async function main(): Promise<void> {
       options.has('--sample-size') ? integer(options.get('--sample-size')) : null,
       rubricBundle,
       rubricHash,
+      options.get('--preparation-pointer'),
     );
 
     await createIndexJob(directory, plan);
@@ -113,6 +114,7 @@ async function main(): Promise<void> {
     selection.sampleSize,
     rubricBundle,
     rubricHash,
+    options.get('--preparation-pointer'),
   );
 
   if (canonical(raw) !== canonical(plan)) {

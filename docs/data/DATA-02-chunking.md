@@ -1,5 +1,7 @@
 # DATA-02 — Parser, normalisasi dan chunking pedagogis
 
+Pembaruan 29 November 2026: lihat [refresh silabus DATA-01/02/03 dan DS-01](syllabus-refresh-20261129.md) untuk corpus/preparation terbaru, persetujuan 76 lesson dan status rencana index. Laporan berikut mempertahankan bukti milestone historis.
+
 DATA-02 selesai pada 24 November 2026. Pemrosesan offline atas snapshot DATA-01 yang disetujui menghasilkan 40 teks lesson menurut locale, 474 unit pedagogis dan 98 chunk dari seluruh 736 dokumen sumber. Tidak ada akses database, inference berbayar atau penulisan Qdrant pada task ini. Embedding dan ingestion index tetap DATA-03.
 
 Dependensi DATA-01 dan INF-01 sudah selesai. Implementasi berada pada [src/ingestion](../../src/ingestion/), dengan [konfigurasi awal](../../research/chunking/data-02-v1/config.json), [manifest preparation](../../research/chunking/data-02-v1/preparation-manifest.json), [pointer aktif](../../research/chunking/current.json) dan [bukti verifikasi](DATA-02-verification.json). Angka preparation menggambarkan corpus ini, bukan hasil evaluasi retrieval atau konfigurasi yang sudah dituning.

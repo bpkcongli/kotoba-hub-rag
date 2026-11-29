@@ -1,0 +1,717 @@
+{
+  "schema_version": "data-01-audit-v1",
+  "captured_at_utc": "2026-11-29 12:03:02.455666",
+  "node_version": "v20.20.0",
+  "mysql2_version": "3.24.5",
+  "app_source": {
+    "commit": "40a2dbb98c09313764fcc1d1f2c5000469a63a4e",
+    "status_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "app_source_unchanged": true,
+  "transaction": {
+    "isolation": "REPEATABLE READ",
+    "start": "WITH CONSISTENT SNAPSHOT, READ ONLY",
+    "end": "ROLLBACK",
+    "table_engines": "InnoDB",
+    "session_default_read_only": 0,
+    "account_grants_audited": false
+  },
+  "read_tables": [
+    "tracks",
+    "units",
+    "lessons",
+    "skills",
+    "lesson_content_blocks",
+    "unit_skill_mappings",
+    "track_translations",
+    "unit_translations",
+    "lesson_translations",
+    "skill_translations",
+    "lesson_content_block_translations",
+    "lesson_post_study_questions (aggregate only)"
+  ],
+  "source_counts": {
+    "tracks": 2,
+    "units": 20,
+    "lessons": 82,
+    "skills": 594,
+    "lesson_content_blocks": 1073,
+    "unit_skill_mappings": 420,
+    "track_translations": 4,
+    "unit_translations": 38,
+    "lesson_translations": 152,
+    "skill_translations": 1146,
+    "lesson_content_block_translations": 2146
+  },
+  "track_scope": [
+    {
+      "id": "49161dc8-308e-5a05-bf35-c51c897e926c",
+      "slug": "jlpt-n4-expansion",
+      "curriculum_level": "N4",
+      "is_published": 1
+    },
+    {
+      "id": "fd542c28-34ff-5ef3-a069-c9b193d38bb1",
+      "slug": "jlpt-n5-foundation",
+      "curriculum_level": "N5",
+      "is_published": 1
+    }
+  ],
+  "bank_summary": [
+    {
+      "lesson_id": "07619386-ac6c-523a-a49d-d7fd4610ef77",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "0f7a0e42-7f6a-5ae4-b208-a6a39770281f",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "114cf2e3-5ce3-57f4-885c-c11c288337fd",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "14c9dee3-c51f-55ed-8a1f-0a4475170edc",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "15dc9472-fce2-56f5-85e6-381f656cda63",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "1f8700c0-da85-5b40-8015-f9fec36b5e4a",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "226b9a47-6b8f-5d4c-92e4-90bf4cab3d17",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "24009d46-a270-5706-82e0-7c1cdbd920e7",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "255477d1-54f7-5e1e-ab36-2cc944d879e0",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "267a011e-b87b-5252-98bb-121374301385",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "269c40ae-f2ea-5dcf-8eed-9dfb39d9da39",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "294fe9a4-77fe-57c6-9591-f6915e8d045a",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "372868de-e360-5085-b97f-0014c8efa3a1",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "3fc11a6e-6b1f-5f27-8ea0-c44aedc03510",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "43f6c037-ced2-5761-b160-98908fd74ec9",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "4b14c9cc-ca61-5a32-8bf8-bddf625e5266",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "4b8887aa-f92f-5f67-9b22-e0bfb86bdc6d",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "510e3567-3302-5e5e-b32c-3c0447f88839",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "55d578c7-ce36-5a94-8485-1486778f2cdc",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "5946b8da-5dd2-5514-9b96-aba0810c0a02",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "5aae9d26-12fb-58e8-b632-a7da43876db7",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "5ee1952c-fb8b-5eb3-ac61-846f6a134f48",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "623e42b3-2715-59d8-bdad-6dfef65df623",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "6443ef0e-3601-5e84-b167-e51265baa66d",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "65c49c33-6324-5269-a12e-5ab4221d2ec5",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "678a82bb-af5f-51db-b259-fb44123b666b",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "6a4c9c6c-2e0a-5d72-9bf8-1e631ec227e8",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "6ac4252d-a629-5aa8-bdd9-89b88d12ad96",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "6ac70d48-33b4-50c7-a3e4-9dcf3ff9312e",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "72e2ef5e-525f-5661-9da0-fb86987cb972",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "74ba7e47-177e-56ac-b418-f76f1d707ccb",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "7bbfb649-309e-50c2-b7e8-304ddf0bf6b7",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "801e4c0c-d7e2-52ca-91c3-46e501d3f09c",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "83cd2691-217b-5346-b4a1-1ae1350bab0d",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "86e7168a-ef45-5550-a44e-18574971067a",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "887bcb46-ceb7-527a-aee5-95987f90e563",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "8a477c31-7fd3-5cc7-8005-a7f9d46edd38",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "965304fb-00c0-5a07-ad24-26cc0003b223",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "977e1f71-901a-5f3a-8302-b16a7e0c0f0f",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "9967af0e-7072-54d1-b799-a75a14f3b43e",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "9a08f843-e1af-5619-83c4-5526cc7146b0",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "9b34dc39-114e-5682-82f9-21da6847e6b2",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "9eedfd8d-0343-5ecc-9294-dec2d93ff721",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "a4eb09e2-c74e-5e0e-898a-6e451c019f34",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "a63bc2ff-6180-54a1-b6d3-ef3d43058e98",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "a70098e3-d6ce-5a24-9849-5c3cda2ec8d2",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "a95dfe8b-b59e-5f22-b6df-8bba0be8315c",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "ad778c87-dbea-5110-b93d-1c804d910844",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "ae296331-0e1f-5d3b-a590-b751967a3e34",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "b1796c17-c40d-5a81-aceb-a9258bf250e6",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "b307e631-b196-5069-a2ce-8838b2067613",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "baeece1e-b660-5152-b8f9-9624057332b0",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "bb205e3e-900d-528d-a970-946b5c171e35",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "bd4dbd78-6b32-5f87-9d7c-e182e60cdcee",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "c0521d8d-4053-5c0b-a313-d4f4b066459a",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "c1250489-d165-554b-ad10-98fe63bfb017",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "c44f7800-6bbc-50d5-8b9c-28430c1d7485",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "c5fe5697-ce27-5e6d-9e4f-5e0a9e9626bd",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "c7a0c601-9347-577d-af6b-9d7647055a48",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "ca06e68f-2bb4-5486-ad54-39a25eba3517",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "d0c9c3f2-2f29-53a4-b36b-37a80e6ca98c",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "d68e9146-6c64-580f-8efc-82afc25b075a",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "dbdca014-7aab-5738-81bc-b97b1e0a6a75",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "de5c0a61-5c39-55a7-b305-a94963fc72ee",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "e50f74a8-ef3a-57b6-87ee-f702cc628eae",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "e5d1aaff-e6bb-552b-89ff-4f5a8320d59e",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "e5de095a-f14b-5ff4-8c4f-c83effa2483f",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "e5f9c668-33fd-58f4-ab52-a04519a63564",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "e68b9764-17ec-5687-a2c0-b2043cab2597",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "e79dcb47-bc59-57f4-8e5b-815496a6a0fc",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "e84b86c3-11f7-597c-b44f-5e43aad163c4",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "ef97d0ae-8847-5506-a417-ce4cd8b5c40e",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "f4f4e241-3feb-5f98-89af-037872a2ac1f",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "f5b41839-3ea0-5898-a82d-7bd3c3518c51",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "fb4117b1-031f-5750-9512-baa2d1f9a879",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    },
+    {
+      "lesson_id": "fc23eed3-e877-519c-ac56-4d3424fd761f",
+      "question_count": 10,
+      "published_count": "10",
+      "published_difficulties": 10,
+      "min_difficulty": 1,
+      "max_difficulty": 10
+    }
+  ],
+  "candidate_documents": 2986,
+  "by_level": {
+    "N5": 1396,
+    "N4": 1590
+  },
+  "by_locale": {
+    "EN": 1493,
+    "ID": 1493
+  },
+  "by_type": {
+    "EXAMPLE_SENTENCE": 806,
+    "GRAMMAR": 446,
+    "GRAMMAR_STRUCTURE": 458,
+    "KANJI": 40,
+    "PARAGRAPH": 882,
+    "READING": 16,
+    "VOCABULARY": 338
+  },
+  "published_lessons_with_current_locales": 76,
+  "ingestion_eligible_documents": 0,
+  "researcher_review": "not_recorded",
+  "source_ref_providers": [
+    "BUNPRO",
+    "JMDICT",
+    "KANJIDIC2",
+    "KOTOBAHUB_INTERNAL",
+    "TAE_KIM",
+    "YOMITAN_JLPT_VOCAB"
+  ],
+  "artifacts": {
+    "candidates.jsonl": {
+      "sha256": "51458a3e8b921d9f362a76c289a7128e672f2952de2352926c1249f01ab42be4",
+      "bytes": 9205209
+    },
+    "catalog.json": {
+      "sha256": "8c115fefe27988c3d14ae4abdc581912e5d9bc09164789b2e2cbc8df05327a02",
+      "bytes": 87160
+    },
+    "exclusions.json": {
+      "sha256": "76c9a0c9dcab0889b58252fe1b5328f49d0b7ff7a94ab442f7b0106743970fe0",
+      "bytes": 26348
+    },
+    "schema.json": {
+      "sha256": "8c56159308f2e643efa923c75f3682bc719942126bf5a69c0d15e9b808d05042",
+      "bytes": 16343
+    }
+  }
+}

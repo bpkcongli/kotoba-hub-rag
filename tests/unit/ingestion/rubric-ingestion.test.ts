@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { mkdir, mkdtemp, rm, writeFile } from 'node:fs/promises';
+import { mkdir, mkdtemp, rm, symlink, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { resolve } from 'node:path';
 import { test } from 'node:test';
@@ -466,6 +466,19 @@ await test('UC-02: prepared corpus pointer must pin the same explicitly supplied
     await assert.rejects(loadPreparedCorpus(root), { code: 'INTEGRITY_ERROR' });
     await assert.rejects(loadPreparedCorpus(root, bundle), { code: 'INTEGRITY_ERROR' });
     await assert.rejects(loadPreparedCorpus(root, bundle, hash('other-bundle')), {
+      code: 'INTEGRITY_ERROR',
+    });
+    await assert.rejects(loadPreparedCorpus(root, bundle, pinnedHash, '../current.json'), {
+      code: 'INTEGRITY_ERROR',
+    });
+    await assert.rejects(loadPreparedCorpus(root, bundle, pinnedHash, '/tmp/current.json'), {
+      code: 'INTEGRITY_ERROR',
+    });
+
+    await writeFile(resolve(root, 'outside.json'), '{}');
+    await symlink(resolve(root, 'outside.json'), resolve(directory, '../escape.json'));
+
+    await assert.rejects(loadPreparedCorpus(root, bundle, pinnedHash, 'escape.json'), {
       code: 'INTEGRITY_ERROR',
     });
   } finally {

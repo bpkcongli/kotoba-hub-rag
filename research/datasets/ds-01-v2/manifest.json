@@ -1,0 +1,92 @@
+{
+  "schema_version": "ds-01-manifest-v1",
+  "dataset_version": "ds-01-pilot-v2",
+  "task": "DS-01",
+  "status": "AUTHORED_CANDIDATE_PENDING_RESEARCHER",
+  "created_date": "2026-11-29",
+  "experiment_frozen": false,
+  "main_split_status": "NOT_AUTHORED_DS02",
+  "quota_decision": {
+    "status": "PROPOSED_AUTHORING_CHOICE_PENDING_RESEARCHER",
+    "pilot": {
+      "N5": 18,
+      "N4": 6,
+      "en": 12,
+      "id": 12
+    },
+    "rationale": "Kuota kandidat DS-01 v1 dipertahankan: 18 N5/6 N4 dan 12 EN/12 ID. Corpus baru 36 N5/40 N4 tidak dipakai untuk mengubah desain kasus otomatis. Persetujuan kuota dan representativitas pada corpus yang lebih luas tetap menunggu peneliti.",
+    "main": null
+  },
+  "qrels_status": "PROVISIONAL_POSITIVES_UNLISTED_UNJUDGED",
+  "final_retrieval_metrics_allowed": false,
+  "primary_eligibility": "22_CANDIDATES_PENDING_EVAL_APPLICABILITY",
+  "onboarding": {
+    "required_operations": [
+      "normalize",
+      "recommend"
+    ],
+    "order": "SEQUENTIAL_ALWAYS",
+    "inputs": "FIXED_NO_CHAINING",
+    "parent_count": 8
+  },
+  "runtime_input_format": "Internal CON-01 payload; materialize envelope lalu mapper HTTP API-01 camelCase. Tidak membaca evaluation/profiles/review.",
+  "researcher_signoff": "PENDING",
+  "pilot_run_authorized": false,
+  "paid_calls": 0,
+  "database_writes": 0,
+  "files": {
+    "contracts/v1/contract.schema.json": "2152875519f305a92a60a72f6468e6d20d87a9c77590ba396eba4e34bc4803ee",
+    "contracts/v1/domain.schema.json": "dd30836f920f73d62e65621569ec5162acef00a5d5fc03e5494c43b76dc64e6c",
+    "contracts/v1/http.schema.json": "ded8cb3f4c97b546561eba07497160d40f3f23b44c723674e2c0aecb117f9f86",
+    "docs/research/RES-01-protocol.md": "5a46c8ab75d7006fec980c977244f46f4ea023cf93fbedffb9a503a2b0827cf9",
+    "docs/research/RES-02-dense-amendment.md": "7d9b8f6b0c0e4befcfdb8cdca27cce7ce7f04d9e75a316c3d78d9c7730bfa111",
+    "research/chunking/data-02-v2/preparation-manifest.json": "e7d34c6557792b13a2a152eb931c07ffcef6b1b556406731d0bb7ac6f8db0c76",
+    "research/chunking/data-02-v2/rubric-preparation-manifest.json": "dfeb702a110450258ee90d8890843fb762426e4e9a90d7a7536dfa4c0e999294",
+    "research/corpus/data-01-v3/catalog.json": "8c115fefe27988c3d14ae4abdc581912e5d9bc09164789b2e2cbc8df05327a02",
+    "research/corpus/data-01-v3/manifest.json": "8cc56cc1d9819a2d153e92b3f1307126bf037493e9cd943497cbc826ba1f8dbc",
+    "research/corpus/data-01-v3/source-inventory.jsonl": "7742a69c8680b563127b2ce797acaeca2f732218ab325a8458ae59beecd96c95",
+    "research/datasets/ds-01-v2/dataset.schema.json": "2c438771222201a56d2c7a609f716c30d6d888d8b4b1f178ebf9f145f7680667",
+    "research/datasets/ds-01-v2/evidence-map.json": "6ce42798608cc14bc4f41b2c6cdc87d2fa4c3442c0008bb44b3c56265bec32d3",
+    "research/datasets/ds-01-v2/pilot.json": "63ccdf9973d2b8d7ec02d7f493d0dd2daa17093fd600b75aecd3a389d93547e8",
+    "research/datasets/ds-01-v2/profiles.json": "9a5553bf168d4f9f716b7db149a32d4dd40f518db4cc64313e51a30513fce1de",
+    "research/datasets/ds-01-v2/review.json": "af927b2eb5095213bdff19206592517da4056c7ac59c33ff13db1f119c8c42b1",
+    "research/datasets/ds-01-v2/rubric.json": "5bca9533a34760d29cabfe87ac05f9fc4e9f0bc1842936340afb147585100a81",
+    "research/rubrics/uc-02-v3/bundle.json": "e437414b83779a496a2f937174db96f199c1e1b84cfe77dace94e4e618d02adf",
+    "research/rubrics/uc-02-v3/guidance-en.json": "56e110e64da85d4141352beaffb4bbded89ed61286f8d8a4e9ccd4e9de86c4f9",
+    "research/rubrics/uc-02-v3/guidance-id.json": "6d42d20f7c3b1e7f511b06bff6a3cf72c651cc5a2a8b36948308c07fb3072faf",
+    "research/rubrics/uc-02-v3/policy.json": "69add7820076d35c4ed7afab72a4ac6f6a3523bc0bfb4c1ae1aaaa901bfeb1eb",
+    "research/rubrics/uc-02-v3/preparation-manifest.json": "dfeb702a110450258ee90d8890843fb762426e4e9a90d7a7536dfa4c0e999294",
+    "src/modules/rag/application/generation/schema.ts": "13e5a80275530dfcf9885f56f59144382b8f0fde3fb604b67672bcb6ed9cd59b",
+    "src/modules/rag/application/validation.ts": "44d4aafe2ad62ea85d2a44d02856ef77825ef223ccdda4e51066c3ec82684732",
+    "src/modules/rag/interface/primary/rest/controller.ts": "c86fa1a3d9bb3d546436f24984948eab5abe84e37673602bc6b745ebd002a94a",
+    "src/modules/rag/interface/primary/rest/http-contract.ts": "a15bc44e9934ad694d49b2ae047880f728746be66b62eb95f225f26e87ab8138",
+    "tools/ds-01/dataset.mjs": "16b308492cf7fff00f210f1d8b94fe8a45b964e1338779497e4718728cf8d42e",
+    "tools/ds-01/dataset.test.mjs": "da33c3304f31d559c35891f66bf0f40bca3d7d5faf3d88f3e77571fee250c630",
+    "tools/ds-01/refresh.mjs": "8e2b58ea8acb131b3c1323360842dbdba74b1942d9819809479d1a5fcebbc3fb",
+    "tools/ds-01/verify.mjs": "e214760f929d0ca996e9a1d063572d4942f16260974a0ffd2f7b15325fb60279"
+  },
+  "reference_sources": {
+    "thesis_path": "docs/Andrian_41522120004_TA_Draft.docx",
+    "thesis_sha256": "e571ce70d04e0ee8aa175ab8ffff884633f37a64752c5585c6de5d17ad864ba6",
+    "sections": [
+      "3.4.1",
+      "3.4.2",
+      "3.10"
+    ],
+    "availability": "LOCAL_UNTRACKED_SOURCE_NOT_REQUIRED_BY_OFFLINE_CHECKER"
+  },
+  "supersedes": "../ds-01-v1/manifest.json",
+  "corpus_bindings": {
+    "syllabus": "kotobahub-n5n4-data01-20261129-v3",
+    "evaluation": "uc-02-rubric-v3"
+  },
+  "refresh": {
+    "date": "2026-11-29",
+    "prior_manifest_sha256": "f6bb3c914b7376e9111d0b075c31f7f16e8ce63c6b408196809ff42d6f9a8932",
+    "scope": "Corpus binding, source universe dan mapping chunk diperbarui. ID, payload domain, profil, family, reference, route, outcome dan provisional qrels dipertahankan.",
+    "unchanged_prior_sources": 736,
+    "source_universe": 2986,
+    "corpus_content_approval_is_not_dataset_signoff": true,
+    "final_qrels_require_expanded_universe_review": true
+  }
+}

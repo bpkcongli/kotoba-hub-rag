@@ -45,7 +45,7 @@ function source(
   order?: number,
   locale: 'EN' | 'ID' = 'EN',
 ): ApprovedSource {
-  const table = ['GRAMMAR', 'VOCABULARY', 'READING'].includes(type)
+  const table = ['GRAMMAR', 'VOCABULARY', 'KANJI', 'READING'].includes(type)
     ? 'skills'
     : 'lesson_content_blocks';
 
@@ -135,6 +135,51 @@ function unitLesson(): NormalizedLesson {
     })),
   };
 }
+
+await test('KANJI preserves literal, readings, localized meanings and field offsets without indexing catalog signals', async () => {
+  const input = corpus();
+  const kanji = source(
+    'k',
+    'KANJI',
+    {
+      canonical: {
+        kanji: { literal: '客', onyomi: ['キャク', 'カク'], kunyomi: [], legacyJlptLevel: 2 },
+      },
+      localized: { title: '客', description: 'Tamu.', kanji: { meanings: ['tamu', 'pelanggan'] } },
+    },
+    undefined,
+    'ID',
+  );
+  parseSource(kanji);
+
+  const english = source('k-en', 'KANJI', {
+    canonical: {
+      kanji: { literal: '生', onyomi: ['セイ', 'ショウ'], kunyomi: ['い.きる', 'う.まれる'] },
+    },
+    localized: { title: '生', description: 'Life.', kanji: { meanings: ['life', 'birth'] } },
+  });
+  const extended = { ...input, sources: [kanji, english] };
+
+  const lessons = normalizeCorpus(extended, config);
+  const chunks = await chunkLessons(lessons, config, counter);
+  const lesson = lessons.find((row) => row.locale === 'ID');
+  const enLesson = lessons.find((row) => row.locale === 'EN');
+
+  assert.ok(lesson);
+  assert.equal(lesson.text, '客\nTamu.\n客\nキャク\nカク\ntamu\npelanggan');
+  assert.equal(lesson.units[0]?.kind, 'lexical');
+  assert.equal(chunks.length, 2);
+  assert.deepEqual(chunks.find((row) => row.locale === 'ID')?.sourceIds, [kanji.source_id]);
+  assert.equal(enLesson?.text, '生\nLife.\n生\nセイ\nショウ\nい.きる\nう.まれる\nlife\nbirth');
+  assert.ok(
+    lesson.units[0]?.spans.some((span) => span.jsonPath === '$.content.canonical.kanji.literal'),
+  );
+  assert.ok(!lesson.text.includes('legacyJlptLevel'));
+  assert.throws(
+    () => parseSource({ ...kanji, source_table: 'lesson_content_blocks', sort_order: 1 }),
+    IngestionError,
+  );
+});
 
 await test('HTML conversion preserves entities, ruby, line structure and Japanese while excluding executable content', () => {
   const raw =

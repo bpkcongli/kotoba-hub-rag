@@ -1,5 +1,7 @@
 # DATA-03 — Ingestion batch dan lifecycle candidate
 
+Pembaruan 29 November 2026: lihat [refresh silabus DATA-01/02/03 dan DS-01](syllabus-refresh-20261129.md) untuk corpus/preparation terbaru, persetujuan 76 lesson dan status rencana index. Laporan berikut mempertahankan bukti milestone historis.
+
 Tanggal awal: 24 November 2026; pembaruan: 25 November 2026. Status: **DONE** sesuai perubahan acceptance pengguna 25 November 2026. CLI, pengujian lokal dan bukti ingestion penuh 98 chunk HF tersedia. Index penuh tersimpan sebagai candidate tervalidasi; promosi belum dilakukan karena served revisions masih unknown. Dependensi DATA-02, INF-02 dan STORE-01 sudah selesai. [Plan awal 98 point](../../research/indexing/data-03-v1/plan-summary.json), [manifest index penuh](../../research/indexing/data-03-v1/index-manifest.json) serta [bukti verifikasi](DATA-03-verification.json) memisahkan rencana dari hasil nyata.
 
 ## Plan dan payload

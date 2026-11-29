@@ -1,5 +1,7 @@
 # DS-01 — Dataset pilot berversi
 
+Versi aktif kini [DS-01 v2](../../research/datasets/ds-01-v2/manifest.json), dengan corpus binding dan mapping evidence untuk 76 lesson terbaru. Kuota/kasus/reference/label tetap; qrels dan sign-off penelitian tetap pending. Lihat [laporan refresh](../data/syllabus-refresh-20261129.md) dan [verifikasi v2](DS-01-verification-v2.json). Isi berikut adalah laporan authoring v1 historis; alasan rasio corpus 16/4 bukan alasan kuota aktif yang baru.
+
 Tanggal: 28 November 2026. Status: **artefak kandidat tersedia dan diverifikasi offline; review peneliti belum dilakukan**. Dependensi RES-01, DATA-01, dan CON-01 terpenuhi. Input mengikuti kontrak internal CON-01 dan mapper HTTP camelCase API-01. Policy grading mengikuti UC-02 yang telah disetujui. Dataset belum dipakai untuk tuning atau inference; penelitian belum freeze.
 
 ## Artefak dan batas penggunaan

@@ -1,0 +1,44 @@
+{
+  "date": "2026-11-29",
+  "validations": [
+    {
+      "path": "research/indexing/data-03-v1/index-manifest.json",
+      "physicalCollection": "kotoba_data03_full_v1",
+      "indexRevision": "data03_full_v1",
+      "fingerprint": "b00f70985f7b23883a8c593a761b93a6e1ef8a113d65b45d1ab87991a8df5c6b",
+      "pointCount": 98,
+      "contentDigest": "369c2a21554c71844b1acaa89b8adffb4f954b4d07a125b53bdd220be048d9d9",
+      "retrievalProfile": "DENSE",
+      "modelRevisionsRecorded": false,
+      "searchSmokePassed": true
+    },
+    {
+      "path": "research/indexing/data-03-v2/index-manifest.json",
+      "physicalCollection": "kotoba_data03_full_20261129_v2",
+      "indexRevision": "data03_full_20261129_v2",
+      "fingerprint": "9569f4a7777f19529d5b7e100bef2c7645a0b06eef6b35a55d92ff39b5435cf4",
+      "pointCount": 392,
+      "contentDigest": "d1d2b06a1ff3e6c82dcda402e118fba96070bd2786e5cf723a9e16c536716a66",
+      "retrievalProfile": "DENSE",
+      "modelRevisionsRecorded": false,
+      "searchSmokePassed": true
+    },
+    {
+      "path": "research/rubrics/uc-02-v3/index-manifest.json",
+      "physicalCollection": "kotoba_uc02_full_20261129_v3",
+      "indexRevision": "uc02_full_20261129_v3",
+      "fingerprint": "303d26a3982191be257ebc188ea8efa2566c7bd93710c837bf6910f41c33af9e",
+      "pointCount": 394,
+      "contentDigest": "3e9d4be2fc42cde975c8e87751d5a64cc02984f124736a1491afa5fcdfb90618",
+      "retrievalProfile": "DENSE",
+      "modelRevisionsRecorded": false,
+      "searchSmokePassed": true
+    }
+  ],
+  "aliases": {
+    "aliases": []
+  },
+  "providerCalls": 0,
+  "restartPerformed": false,
+  "existing98PointIndexValidated": true
+}

@@ -52,12 +52,12 @@ await test('approved corpus preparation is reproducible, complete, budgeted and 
     assert.deepEqual(first, second);
 
     const recorded = JSON.parse(
-      await readFile('research/chunking/data-02-v1/preparation-manifest.json', 'utf8'),
+      await readFile('research/chunking/data-02-v2/preparation-manifest.json', 'utf8'),
     ) as unknown;
 
     assert.deepEqual(first, recorded);
-    assert.equal(first.counts.sourceDocuments, 736);
-    assert.equal(first.counts.normalizedLessons, 40);
+    assert.equal(first.counts.sourceDocuments, 2986);
+    assert.equal(first.counts.normalizedLessons, 152);
 
     const readLines = async (name: string) =>
       (await readFile(resolve(options.outputDirectory, name), 'utf8'))

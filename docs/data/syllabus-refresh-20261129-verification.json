@@ -1,0 +1,233 @@
+{
+  "task": "DATA-01/02/03 + DS-01 syllabus refresh",
+  "date": "2026-11-29",
+  "status": "SNAPSHOT_CHUNKING_BOTH_INDEXES_AND_DS01_REFRESH_VERIFIED",
+  "node": "v24.22.1",
+  "projectNodePin": "24.22.3",
+  "snapshot": {
+    "directory": "artifacts/data-01/snapshot-20261129-v3",
+    "capturedAtUtc": "2026-11-29 12:03:02.455666",
+    "readOnlyTransaction": true,
+    "appSourceUnchangedDuringExport": true,
+    "candidateDocuments": 2986,
+    "eligibleLessons": 76,
+    "levels": {
+      "N5": 36,
+      "N4": 40
+    },
+    "excludedKanaLessons": 6,
+    "priorDocumentsContentUnchanged": 736,
+    "seedProjectionMismatches": 0
+  },
+  "preparation": {
+    "syllabus": {
+      "sources": 2986,
+      "parents": 152,
+      "units": 1734,
+      "chunks": 392
+    },
+    "evaluation": {
+      "sources": 2988,
+      "parents": 154,
+      "units": 1736,
+      "chunks": 394
+    },
+    "maxTokens": 512,
+    "overlapTokens": 96,
+    "overlapUnits": 2,
+    "pilotTuned": false
+  },
+  "dataset": {
+    "version": "ds-01-pilot-v2",
+    "cases": 24,
+    "operations": 32,
+    "domainPayloadsReferencesLabelsQrelsUnchanged": true,
+    "sourceUniverse": 2986,
+    "syllabusChunkMappings": 784,
+    "officialGuidanceMappings": 2,
+    "qrels": "PROVISIONAL_POSITIVES_UNLISTED_UNJUDGED",
+    "humanReview": "PENDING",
+    "mainOverlap": "DEFERRED_MAIN_ABSENT"
+  },
+  "checks": [
+    {
+      "command": "npm run data:verify",
+      "exitCode": 0,
+      "checks": 27,
+      "behaviorTests": 11
+    },
+    {
+      "command": "npm run ds:check",
+      "exitCode": 0,
+      "tests": 11,
+      "runtimeCombinations": 96
+    },
+    {
+      "command": "npm run check",
+      "exitCode": 0,
+      "unitTests": 922,
+      "evalTests": 44,
+      "includes": [
+        "inference/data/dataset/evaluator audit",
+        "contract/OpenAPI generation drift",
+        "153-file architecture guard",
+        "typecheck",
+        "lint",
+        "format:check",
+        "build"
+      ]
+    },
+    {
+      "command": "npm run test:data02",
+      "exitCode": 0,
+      "tests": 2,
+      "scope": "15 tokenizer reference samples; full latest corpus deterministic preparation, all field offsets/token counts/source coverage"
+    },
+    {
+      "command": "npm run test:data03",
+      "exitCode": 0,
+      "tests": 2,
+      "scope": "392/394 point plans, explicit rubric pointer and bundle mismatch rejection, all source coverage, deterministic IDs"
+    },
+    {
+      "command": "npm run test:store",
+      "exitCode": 0,
+      "tests": 10,
+      "qdrantVersion": "1.20.2",
+      "clientVersion": "1.20.0",
+      "cleanupSucceeded": true,
+      "newProviderCalls": 0
+    },
+    {
+      "command": "node --import tsx --test tests/unit/ingestion/ingestion.test.ts tests/unit/ingestion/rubric-ingestion.test.ts",
+      "exitCode": 0,
+      "tests": 19,
+      "afterFullSuite": true,
+      "scope": "additional kunyomi/locale assertions and symlink containment"
+    },
+    {
+      "command": "npm run typecheck && npm run lint",
+      "exitCode": 0,
+      "afterFinalTestEdits": true
+    }
+  ],
+  "evaluatorProbe": {
+    "cases": 24,
+    "operationModeChecks": 96,
+    "sourceJudgmentGate": {
+      "OK": 0,
+      "NOT_APPLICABLE": 38,
+      "NOT_EVALUABLE": 58
+    },
+    "finalRetrievalScoresProduced": 0,
+    "note": "k=4 hanya fixture gate, bukan hasil pemilihan pilot. Isi kasus/qrels DS01 tetap provisional dan tidak dimutasi; binding tooling diperbaiki dengan audit terpisah."
+  },
+  "indexing": {
+    "status": "BOTH_VALIDATED_CANDIDATES_NOT_PROMOTED",
+    "provider": "hf-inference",
+    "model": "BAAI/bge-m3",
+    "profile": "DENSE",
+    "batchSize": 1,
+    "syllabusCallsRequired": 392,
+    "evaluationCallsRequired": 394,
+    "initialMaxCallsRequired": 786,
+    "providerCallsMade": 786,
+    "indexingCostUsd": null,
+    "aliasPromotion": false,
+    "existingValidatedIndexPreserved": true,
+    "servedModelRevision": null,
+    "tokenizerRevision": null,
+    "processingRevision": null,
+    "authorizedMaxTotalPost": 786,
+    "budgetDecision": "research/indexing/data-03-v2/refresh-budget-decision.json",
+    "syllabusCalls": 392,
+    "evaluationCalls": 394,
+    "retryPost": 0,
+    "replayAdditionalCalls": 0,
+    "indexedUniquePoints": 786,
+    "persistentQdrantUpsertPointOperations": 1572,
+    "persistentQdrantMutated": true,
+    "validation": [
+      {
+        "corpusVersion": "kotobahub-n5n4-data01-20261129-v3",
+        "contentDigest": "d1d2b06a1ff3e6c82dcda402e118fba96070bd2786e5cf723a9e16c536716a66",
+        "fingerprint": "9569f4a7777f19529d5b7e100bef2c7645a0b06eef6b35a55d92ff39b5435cf4",
+        "indexRevision": "data03_full_20261129_v2",
+        "modelRevisionsRecorded": false,
+        "physicalCollection": "kotoba_data03_full_20261129_v2",
+        "pointCount": 392,
+        "retrievalProfile": "DENSE",
+        "searchSmokePassed": true
+      },
+      {
+        "corpusVersion": "uc-02-rubric-v3",
+        "contentDigest": "3e9d4be2fc42cde975c8e87751d5a64cc02984f124736a1491afa5fcdfb90618",
+        "fingerprint": "303d26a3982191be257ebc188ea8efa2566c7bd93710c837bf6910f41c33af9e",
+        "indexRevision": "uc02_full_20261129_v3",
+        "modelRevisionsRecorded": false,
+        "physicalCollection": "kotoba_uc02_full_20261129_v3",
+        "pointCount": 394,
+        "retrievalProfile": "DENSE",
+        "searchSmokePassed": true
+      }
+    ],
+    "evidenceManifest": "docs/data/runs/2026-11-29-syllabus-refresh/manifest.json",
+    "evidenceManifestSha256": "88dc8c4fab42a423412c2335908effd1aeae86765b6d5173543f81db34f8d1f7",
+    "actualQueryEmbeddingSmokeRun": false,
+    "storedVectorSearchSmokePassed": true,
+    "persistenceAfterRestartTested": false
+  },
+  "databaseWrites": 0,
+  "externalRepoWrites": 0,
+  "publicRedistributionAuthorized": false,
+  "experimentFrozen": false,
+  "review": {
+    "independentFileReviewAvailable": false,
+    "textOnlyAgentReview": "No definite defect from supplied snippets; test coverage recommendations considered. Agent had no filesystem tools.",
+    "humanExpertValidationClaimed": false
+  },
+  "logs": "artifacts/data-refresh/20261129",
+  "hashes": {
+    "research/corpus/data-01-v3/manifest.json": "8cc56cc1d9819a2d153e92b3f1307126bf037493e9cd943497cbc826ba1f8dbc",
+    "research/corpus/data-01-v3/researcher-decision.json": "39c92e86178f76eac576997826c4650a0a22414ecab78c2d0066b2c556803385",
+    "research/corpus/data-01-v3/verification.json": "f43278f32242d6bc1dfc06f1d9b0e045858c081960b5212997654d9aad7579fb",
+    "research/corpus/current.json": "3e54ccb255c4bfeb4f8bf106f6158fd22df36ca111d911de8b1d24f6d8462728",
+    "research/chunking/current.json": "f2ef91b723b11ecadf0284596edd61c25e3a66518d94a32997de5b5528b28623",
+    "research/chunking/rubric-current.json": "5e1a0f55d9038359cb809b5e635760691d1e831646ca9e3d83c6bc53b2011a43",
+    "research/chunking/data-02-v2/preparation-manifest.json": "e7d34c6557792b13a2a152eb931c07ffcef6b1b556406731d0bb7ac6f8db0c76",
+    "research/chunking/data-02-v2/rubric-preparation-manifest.json": "dfeb702a110450258ee90d8890843fb762426e4e9a90d7a7536dfa4c0e999294",
+    "research/indexing/data-03-v2/index-manifest.json": "f22aa6aa7f589c1b1c622aae4b407a42c5040d4d48efe833bb30ff7c74b52ffc",
+    "research/indexing/data-03-v2/plan-summary.json": "38dee85438ca4112b2eee5bbdb82728bc40e8277132c1cdb72ff127a1957128f",
+    "research/rubrics/uc-02-v3/bundle.json": "e437414b83779a496a2f937174db96f199c1e1b84cfe77dace94e4e618d02adf",
+    "research/rubrics/uc-02-v3/plan-summary.json": "061ab0e99e7e720b9db232cefd9a4e30b5ec6a1ad0b5960c0292ba767ce6899d",
+    "research/datasets/ds-01-v2/manifest.json": "ddccf61c67be51eb49f0445447ca3aa9e58f91604e59b4d4ef3c22c2118f425d",
+    "research/evaluation/eval-01-v1/manifest.json": "322415b1ae0daef2e0d693927e6f9acdd72e1e2d78883f5903b2d4891a096eaf",
+    "research/evaluation/eval-01-v1/corpus-refresh-binding.json": "4432bf93c094a7328b91973549ad44bbe3cf4c1f1d4ff8984613c8516ada2100",
+    "src/modules/knowledge/application/validation.ts": "f30e87e78f23f10cc0de0645298b165f36de6913d0b00a808349773071cf653e",
+    "src/modules/knowledge/domain/models/ingestion.ts": "ca57cfa5fc731483192be1400cadecbe20fcf67959bb543ea2eb31c2f99f7b4f",
+    "src/modules/knowledge/interface/secondary/corpus/normalize.ts": "a69575f5153d15924183bf6f6eadf8920b123a29a98e862e06ffd029ada77fd4",
+    "src/modules/knowledge/interface/secondary/corpus/index-plan.ts": "e02b489b56991cd7cd8c293162f0d4d9a3e84e9abb58a5bc1c9e88697eaadf77",
+    "src/bootstrap/index-cli.ts": "65ff7051db23c5cd5b7d987afbd881927013164c66f5fec6427ff4ced4225f81",
+    "tools/data-01/provenance.mjs": "81fece6620009568b23bce77ebcfacf485ac402892fe188d127bb47bf89ab530",
+    "tools/data-01/verify.mjs": "eca3be6332fd5ae5414ac45e7ac14cc64f4c3c68db9d07c1bf1fc5f0ec367241",
+    "tools/ds-01/dataset.mjs": "16b308492cf7fff00f210f1d8b94fe8a45b964e1338779497e4718728cf8d42e",
+    "tools/ds-01/refresh.mjs": "8e2b58ea8acb131b3c1323360842dbdba74b1942d9819809479d1a5fcebbc3fb",
+    "tools/ds-01/verify.mjs": "e214760f929d0ca996e9a1d063572d4942f16260974a0ffd2f7b15325fb60279",
+    "tools/eval-01/verify.mjs": "baeaa039886c79d75a7b5c9a65b44d28008e3f073bf4ad5ee898a3009ca1ea94",
+    "tests/unit/ingestion/ingestion.test.ts": "56db6f3240f8197e7b59ac81f0f3b29d361a2930fe1251e69fa79251759c0503",
+    "tests/unit/ingestion/rubric-ingestion.test.ts": "06f31b0c07b42d7dfe5f3e20c7143566d19a0c6c0ddb4894586ff99d1faee9ca",
+    "tests/integration/ingestion/ingestion.integration.ts": "7b78146907fff7585039bc32f5a7923f389e4dd67a1ba97a41cda51e2f7913d0",
+    "tests/integration/ingestion/indexing-corpus.integration.ts": "1958cc5957ea0483b5a46fd96cd99c3fd20b6ae80084d6e6ad5fa8bb024630c2",
+    "research/indexing/current.json": "5811829f4ac570b46a1c5c58732e0875c7e340426408a3656fe849ffb4d8e0da",
+    "research/indexing/rubric-current.json": "d6f2268741d24d7f36e3ec4ea57044a53e28f8f474b193bf24e8a0ed3263f02e",
+    "research/indexing/data-03-v2/index-state.json": "8350c99b521d09826c26569a7ff0689beeb9dcec23a72c7a1e08ad47f352279d",
+    "research/rubrics/uc-02-v3/index-state.json": "11216a5a9e3ad1c88f1d2493f1159fc2fb41baae2dd559b2624d8413c8727847",
+    "research/indexing/data-03-v2/refresh-budget-decision.json": "5196603173cfea0c6e285609d70a37701aa080b1330a4a04a862a398fcbabffc"
+  },
+  "limitations": [
+    "Search smoke uses stored dense vectors; no extra paid query-embedding/rerank/generation/judge call. Existing Qdrant was not restarted.",
+    "Unknown served revisions still block promotion/freeze.",
+    "Corpus approval does not approve dataset quota/qrels/reference; expanded universe needs adjudication.",
+    "Technical fixture tests do not measure semantic quality, ICC or actual provider billing."
+  ]
+}

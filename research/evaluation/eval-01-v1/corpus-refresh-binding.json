@@ -1,0 +1,39 @@
+{
+  "task": "DATA-01/02/03 + DS-01 refresh",
+  "date": "2026-11-29",
+  "priorManifestSha256": "85fea403cda194c4c41bb337da478dfc6fc2782605b400b9b05559d7d4d90f97",
+  "changes": [
+    {
+      "priorPath": "research/datasets/ds-01-v1/evidence-map.json",
+      "path": "research/datasets/ds-01-v2/evidence-map.json",
+      "priorSha256": "a4fffe8c3704a62f611740b00e20fd971c0ca4ac4b8211c0679a22d218e296a6",
+      "sha256": "6ce42798608cc14bc4f41b2c6cdc87d2fa4c3442c0008bb44b3c56265bec32d3"
+    },
+    {
+      "priorPath": "research/datasets/ds-01-v1/manifest.json",
+      "path": "research/datasets/ds-01-v2/manifest.json",
+      "priorSha256": "f6bb3c914b7376e9111d0b075c31f7f16e8ce63c6b408196809ff42d6f9a8932",
+      "sha256": "ddccf61c67be51eb49f0445447ca3aa9e58f91604e59b4d4ef3c22c2118f425d"
+    },
+    {
+      "priorPath": "research/datasets/ds-01-v1/pilot.json",
+      "path": "research/datasets/ds-01-v2/pilot.json",
+      "priorSha256": "74ddd83fec11c3edad97d0744d1c5aee94d01bc746e702158809bdf16355ebd5",
+      "sha256": "63ccdf9973d2b8d7ec02d7f493d0dd2daa17093fd600b75aecd3a389d93547e8"
+    },
+    {
+      "priorPath": "research/datasets/ds-01-v1/rubric.json",
+      "path": "research/datasets/ds-01-v2/rubric.json",
+      "priorSha256": "5bca9533a34760d29cabfe87ac05f9fc4e9f0bc1842936340afb147585100a81",
+      "sha256": "5bca9533a34760d29cabfe87ac05f9fc4e9f0bc1842936340afb147585100a81"
+    },
+    {
+      "priorPath": "tools/eval-01/verify.mjs",
+      "path": "tools/eval-01/verify.mjs",
+      "priorSha256": "ad97615c9bc6cd2f44650d1531ccbd472240efdbc7a33d6efdfd7dfb67595464",
+      "sha256": "baeaa039886c79d75a7b5c9a65b44d28008e3f073bf4ad5ee898a3009ca1ea94"
+    }
+  ],
+  "scope": "Rebind DS-01 v2 dan verifier ke universe corpus terbaru; metric policy/applicability/formula, fixture dan hasil historis tidak berubah.",
+  "experimentFrozen": false
+}

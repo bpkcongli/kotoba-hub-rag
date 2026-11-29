@@ -60,7 +60,7 @@ const validate = await datasetValidator();
 assert.ok(validate(ds.pilot), JSON.stringify(validate.errors));
 
 const sourceInventory = (
-  await readFile('research/corpus/data-01-v2/source-inventory.jsonl', 'utf8')
+  await readFile('research/corpus/data-01-v3/source-inventory.jsonl', 'utf8')
 )
   .trim()
   .split('\n')

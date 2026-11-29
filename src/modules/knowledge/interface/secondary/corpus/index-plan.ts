@@ -39,9 +39,12 @@ export async function loadPreparedCorpus(
   repoRoot: string,
   rubricBundle?: RubricBundle,
   rubricBundleManifestSha256?: string,
+  preparationPointer = 'current.json',
 ) {
   const root = await contained(repoRoot, 'research/chunking');
-  const pointer = object(JSON.parse(await readBounded(resolve(root, 'current.json'), 16384)));
+  const pointer = object(
+    JSON.parse(await readBounded(await contained(root, preparationPointer), 16384)),
+  );
   const manifestPath = await contained(root, string(pointer.preparationManifest));
   const body = await readBounded(manifestPath);
 
@@ -95,8 +98,14 @@ export async function currentIngestionPlan(
   sampleSize: number | null = null,
   rubricBundle?: RubricBundle,
   rubricBundleManifestSha256?: string,
+  preparationPointer = 'current.json',
 ) {
-  const prepared = await loadPreparedCorpus(repoRoot, rubricBundle, rubricBundleManifestSha256);
+  const prepared = await loadPreparedCorpus(
+    repoRoot,
+    rubricBundle,
+    rubricBundleManifestSha256,
+    preparationPointer,
+  );
 
   return createIngestionPlan(
     {

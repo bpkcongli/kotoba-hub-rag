@@ -98,6 +98,13 @@ function pieces(source: ApprovedSource): Piece[] {
       list('canonical.vocabulary.alternateSpellings', vocabulary.alternateSpellings);
       list('canonical.vocabulary.readings', vocabulary.readings);
       list('localized.vocabulary.glosses', jsonObject(localized.vocabulary).glosses);
+    } else if (source.content_type === 'KANJI') {
+      const kanji = jsonObject(sourceContent.kanji);
+
+      add('canonical.kanji.literal', string(kanji.literal));
+      list('canonical.kanji.onyomi', kanji.onyomi);
+      list('canonical.kanji.kunyomi', kanji.kunyomi);
+      list('localized.kanji.meanings', jsonObject(localized.kanji).meanings);
     } else {
       add('canonical.reading.passageText', string(jsonObject(sourceContent.reading).passageText));
       add('localized.reading.translation', string(jsonObject(localized.reading).translation));

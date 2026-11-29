@@ -1,5 +1,7 @@
 # DATA-01 — audit corpus N5/N4
 
+Pembaruan 29 November 2026: lihat [refresh silabus DATA-01/02/03 dan DS-01](syllabus-refresh-20261129.md) untuk corpus/preparation terbaru, persetujuan 76 lesson dan status rencana index. Laporan berikut mempertahankan bukti milestone historis.
+
 Tanggal: 24 November 2026. Dependensi: CON-01 dan RES-01. Status: **selesai untuk snapshot 20 lesson published/current yang disetujui peneliti**, dengan batas penggunaan penelitian internal dan unknown lisensi sumber yang diterima secara eksplisit. Cakupan ini bukan seluruh kurikulum N5/N4, hasil retrieval, ingestion atau freeze eksperimen.
 
 ## Hasil

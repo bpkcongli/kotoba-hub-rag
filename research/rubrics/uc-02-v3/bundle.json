@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "uc-02-rubric-bundle-v2",
+  "corpusVersion": "uc-02-rubric-v3",
+  "sourceCorpus": {
+    "corpusVersion": "kotobahub-n5n4-data01-20261129-v3",
+    "manifestSha256": "8cc56cc1d9819a2d153e92b3f1307126bf037493e9cd943497cbc826ba1f8dbc"
+  },
+  "trustedReviewers": [
+    {
+      "id": "project-researcher-user",
+      "role": "PENELITI"
+    }
+  ],
+  "policy": {
+    "path": "policy.json",
+    "sha256": "69add7820076d35c4ed7afab72a4ac6f6a3523bc0bfb4c1ae1aaaa901bfeb1eb"
+  },
+  "guidances": [
+    {
+      "path": "guidance-en.json",
+      "sha256": "56e110e64da85d4141352beaffb4bbded89ed61286f8d8a4e9ccd4e9de86c4f9"
+    },
+    {
+      "path": "guidance-id.json",
+      "sha256": "6d42d20f7c3b1e7f511b06bff6a3cf72c651cc5a2a8b36948308c07fb3072faf"
+    }
+  ]
+}

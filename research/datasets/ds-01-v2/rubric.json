@@ -1,0 +1,77 @@
+{
+  "schema_version": "ds-01-rubric-v1",
+  "status": "AUTHORING_DRAFT_PENDING_EVAL01_EVAL02",
+  "scale": [
+    0,
+    0.5,
+    1
+  ],
+  "anchors": {
+    "0": "Tidak memenuhi kriteria atau bertentangan dengan bukti yang tersedia.",
+    "0.5": "Sebagian terpenuhi; ada kekurangan yang dapat ditunjuk pada output.",
+    "1": "Seluruh kriteria relevan terpenuhi dan dapat ditunjuk buktinya."
+  },
+  "composite": {
+    "components": [
+      "faithfulness",
+      "answer_correctness",
+      "target_skill_adherence",
+      "difficulty_fit"
+    ],
+    "weights": [
+      0.25,
+      0.25,
+      0.25,
+      0.25
+    ],
+    "missing": "NULL_NO_REWEIGHT",
+    "empty_claims": "PENDING_EVAL_DO_NOT_ASSIGN_ONE",
+    "onboarding": "Rata-rata anak berbobot setara hanya bila semua required children scoreable; gagal/expected rejection tidak diabaikan."
+  },
+  "modes": [
+    "LLM_ONLY",
+    "SINGLE_STAGE",
+    "ADAPTIVE"
+  ],
+  "faithfulness_scope": "Hanya supplied context dan evidence yang benar-benar dilihat generator; evidence khusus evaluator tidak disediakan untuk LLM_ONLY.",
+  "operations": {
+    "generate": {
+      "id": "generate-v1",
+      "faithfulness": "Periksa setiap klaim terhadap supplied context dan selected evidence yang benar-benar diberikan.",
+      "answer_correctness": "Soal dapat dijawab, kunci benar, batas jumlah/type/difficulty/locale dipenuhi.",
+      "target_skill_adherence": "Gunakan target skill/katalog dan batas pada reference kasus; jangan menulis profil learner.",
+      "difficulty_fit": "Difficulty sesuai difficultyBand request dan scope level.",
+      "profile_alignment": "Konsisten dengan snapshot weak/mastered/mistakes; tidak mengubah state.",
+      "syllabus_compliance": "Hanya skill N5/N4 published dari katalog input."
+    },
+    "evaluate": {
+      "id": "evaluate-v1",
+      "faithfulness": "Periksa setiap klaim terhadap supplied context dan selected evidence yang benar-benar diberikan.",
+      "answer_correctness": "Bandingkan meaning/grammar/naturalness dan skor akhir dengan policy UC-02 serta reference kasus; skor learner bukan skor correctness evaluator.",
+      "target_skill_adherence": "Gunakan target skill/katalog dan batas pada reference kasus; jangan menulis profil learner.",
+      "difficulty_fit": "Kedalaman feedback sesuai target level dan konstruksi soal; applicability final ditetapkan EVAL.",
+      "profile_alignment": "Konsisten dengan snapshot weak/mastered/mistakes; tidak mengubah state.",
+      "syllabus_compliance": "Hanya skill N5/N4 published dari katalog input."
+    },
+    "normalize": {
+      "id": "normalize-v1",
+      "faithfulness": "Periksa setiap klaim terhadap supplied context dan selected evidence yang benar-benar diberikan.",
+      "answer_correctness": "Hanya klaim positif dari note yang dipetakan ke katalog; klaim kosong sah; confidence bukan konfirmasi mastery.",
+      "target_skill_adherence": "Gunakan target skill/katalog dan batas pada reference kasus; jangan menulis profil learner.",
+      "difficulty_fit": "Tidak menuntut kemampuan di luar note/target level; applicability final ditetapkan EVAL.",
+      "profile_alignment": "Konsisten dengan snapshot weak/mastered/mistakes; tidak mengubah state.",
+      "syllabus_compliance": "Hanya skill N5/N4 published dari katalog input."
+    },
+    "recommend": {
+      "id": "recommend-v1",
+      "faithfulness": "Periksa setiap klaim terhadap supplied context dan selected evidence yang benar-benar diberikan.",
+      "answer_correctness": "Tuple track/unit/lesson dan target skill sah, prioritas weak skill dapat dijelaskan.",
+      "target_skill_adherence": "Gunakan target skill/katalog dan batas pada reference kasus; jangan menulis profil learner.",
+      "difficulty_fit": "Sesuai kebutuhan remedial/standard/stretch pada reference evaluator; applicability final ditetapkan EVAL.",
+      "profile_alignment": "Konsisten dengan snapshot weak/mastered/mistakes; tidak mengubah state.",
+      "syllabus_compliance": "Hanya skill N5/N4 published dari katalog input."
+    }
+  },
+  "failure_scoring": "Tidak memberikan semantic zero/one otomatis; expected rejection memakai adherence terpisah.",
+  "human_validation": "PENDING; AI bukan validator manusia independen."
+}

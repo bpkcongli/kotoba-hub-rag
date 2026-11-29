@@ -4,7 +4,10 @@ import { resolve } from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { encode, scrub, sha256 } from './audit.mjs';
 
-const root = resolve(process.argv[2] ?? 'research/corpus/data-01-v2');
+const current = JSON.parse(await readFile('research/corpus/current.json', 'utf8'));
+const root = process.argv[2]
+  ? resolve(process.argv[2])
+  : resolve('research/corpus', current.manifest, '..');
 
 const json = async (path) => JSON.parse(await readFile(path, 'utf8'));
 
@@ -190,14 +193,12 @@ check('all-candidates-match-versioned-seeds', () => {
   assert.deepEqual(provenance.seed_comparison.mismatches, []);
   assert.equal(provenance.app_commit, manifest.app_source.commit);
 
+  const references = new Map(
+    provenance.references.map((entry) => [encode(entry.ref), new Set(entry.document_ids)]),
+  );
+
   for (const doc of docs)
-    for (const ref of doc.source_refs)
-      assert.ok(
-        provenance.references.some(
-          (entry) =>
-            encode(entry.ref) === encode(ref) && entry.document_ids.includes(doc.source_id),
-        ),
-      );
+    for (const ref of doc.source_refs) assert.ok(references.get(encode(ref))?.has(doc.source_id));
 });
 
 if (isV2) {
@@ -228,7 +229,7 @@ if (isV2) {
   });
 
   const priorManifest = await json(resolve(root, manifest.supersedes));
-  const priorRoot = resolve(root, '..', 'data-01-v1');
+  const priorRoot = resolve(root, manifest.supersedes, '..');
   const priorInventoryBody = await readFile(`${priorRoot}/source-inventory.jsonl`);
   const priorInventory = priorInventoryBody.toString('utf8').trim().split('\n').map(JSON.parse);
 
@@ -238,12 +239,11 @@ if (isV2) {
       priorManifest.artifacts['source-inventory.jsonl'].sha256,
     );
 
-    const n5 = docs.filter((doc) => doc.jlpt_level === 'N5');
+    // Prior approval covers only the exact prior documents, never newly added material.
+    for (const old of priorInventory) {
+      const doc = docs.find((row) => row.source_id === old.source_id);
 
-    assert.equal(n5.length, priorInventory.length);
-
-    for (const doc of n5) {
-      const old = priorInventory.find((row) => row.source_id === doc.source_id);
+      assert.ok(doc);
 
       assert.ok(old);
       assert.equal(doc.content_checksum, old.content_checksum);

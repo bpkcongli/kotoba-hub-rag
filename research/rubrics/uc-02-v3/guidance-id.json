@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "2.0.0",
+  "kind": "FREE_RESPONSE_RUBRIC_GUIDANCE",
+  "id": "free-response-general-id",
+  "revision": 1,
+  "status": "APPROVED",
+  "contentSha256": "15978bb30c016faff55ec28784eb775b6b8f52dafffb7c705c83c39aaf78de63",
+  "content": {
+    "policyRef": {
+      "id": "kotobahub-free-response-translation",
+      "revision": 1,
+      "contentSha256": "110e52d1c27dcda70ef7cc388864b9db956602195091c174d8a43bcc25fba08a"
+    },
+    "scope": {
+      "questionType": "FREE_RESPONSE",
+      "jlptLevels": [
+        "N5",
+        "N4"
+      ]
+    },
+    "locale": "id",
+    "semanticChecks": [
+      "Seluruh informasi sumber yang relevan terjaga, termasuk melalui elipsis atau ungkapan setara yang sah.",
+      "Struktur gramatikal natural untuk makna yang benar-benar disampaikan jawaban."
+    ],
+    "acceptableVariations": [
+      "Ungkapan wajar; terima variasi kana/kanji, tanda baca, dan spasi yang sah."
+    ],
+    "commonErrors": [
+      {
+        "code": "CORE_MEANING_CHANGED",
+        "description": "Sebagian makna terjaga, tetapi proposisi inti berubah, misalnya negasi, waktu eksplisit, peran pelaku/objek, atau jumlah."
+      },
+      {
+        "code": "SUPPORTING_DETAIL_CHANGED",
+        "description": "Pesan utama terjaga, tetapi informasi pendukung yang dinyatakan sumber hilang atau bergeser; tidak ada pembalikan proposisi inti."
+      }
+    ],
+    "illustrations": []
+  },
+  "approval": {
+    "approvedBy": "project-researcher-user",
+    "role": "PENELITI",
+    "approvedAt": "2026-11-28T02:37:17.745333+00:00",
+    "reviewedContentSha256": "15978bb30c016faff55ec28784eb775b6b8f52dafffb7c705c83c39aaf78de63"
+  },
+  "provenance": {
+    "authorship": "AI_ASSISTED",
+    "sourceRefs": [
+      {
+        "repository": "kotoba-hub-rag",
+        "path": "research/rubrics/uc-02-v1/policy.json",
+        "fileSha256": "69add7820076d35c4ed7afab72a4ac6f6a3523bc0bfb4c1ae1aaaa901bfeb1eb",
+        "role": "PROPOSED_POLICY"
+      }
+    ],
+    "license": "Internal runtime use explicitly authorized by project researcher; no public redistribution authorized; original source terms remain as audited.",
+    "usageScope": "INTERNAL_RUNTIME"
+  }
+}

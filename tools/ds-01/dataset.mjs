@@ -11,7 +11,7 @@ import {
   toHttpBody,
 } from '@/modules/rag/interface/primary/rest/http-contract';
 
-export const directory = 'research/datasets/ds-01-v1';
+export const directory = 'research/datasets/ds-01-v2';
 export const useCases = ['PRACTICE_GENERATION', 'ANSWER_EVALUATION', 'ONBOARDING'];
 export const complexities = ['SIMPLE', 'COMPLEX', 'AMBIGUOUS', 'EXTREME'];
 export const modes = ['LLM_ONLY', 'SINGLE_STAGE', 'ADAPTIVE'];
@@ -298,7 +298,7 @@ export function auditDataset(artifacts, inventory) {
         assert.equal(reference.expected_numeric_score, score);
         assert.equal(reference.expected_is_correct, score >= 80);
         assert.equal(label.guidance_ref, `free-response-general-${e.locale}`);
-        assert.equal(child.corpus_version, 'uc-02-rubric-v2');
+        assert.equal(child.corpus_version, manifest.corpus_bindings.evaluation);
         assert.ok(
           artifacts['evidence-map'].official_guidance_chunks.some(
             (chunk) =>

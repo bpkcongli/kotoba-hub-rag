@@ -122,6 +122,7 @@ const properties = {
     enum: [
       'GRAMMAR',
       'VOCABULARY',
+      'KANJI',
       'READING',
       'PARAGRAPH',
       'EXAMPLE_SENTENCE',
@@ -234,7 +235,7 @@ export function parseSource(value: unknown): SourceDocument {
 
   rejectPrivateKeys(value.source_refs);
 
-  const isSkillType = ['GRAMMAR', 'VOCABULARY', 'READING'].includes(value.content_type);
+  const isSkillType = ['GRAMMAR', 'VOCABULARY', 'KANJI', 'READING'].includes(value.content_type);
 
   if (
     (value.content_type === 'RUBRIC') !== (value.source_table === 'rubric_guidance') ||

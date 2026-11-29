@@ -40,7 +40,7 @@ const owners = seedOwners(seeds);
 const mismatches = compareSeeds(documents, owners);
 if (mismatches.length > 0) throw new Error(`Seed mismatch: ${mismatches.length} documents.`);
 
-const evidencePaths = [
+const evidencePaths = consent.provenance_evidence_paths ?? [
   ...seedPaths,
   'content/syllabus/v2/manifest.json',
   'content/syllabus/v2/manifest.n4-plain-form-bridge.json',
@@ -121,34 +121,43 @@ const licenseInventory = [
   {
     provider: 'JMDICT',
     declared_license: 'CC-BY-SA-4.0',
-    evidence: evidencePaths[11],
+    evidence: 'content/syllabus/sources/jmdict/raw/2026-05-16/licence.html',
     status: 'local_declaration_found_attribution_retained',
   },
   {
     provider: 'YOMITAN_JLPT_VOCAB',
     declared_license: 'CC-BY-SA-4.0',
-    evidence: evidencePaths[12],
+    evidence: 'content/syllabus/sources/yomitan-jlpt-vocab/raw/2026-05-16/LICENSE.txt',
     status: 'local_declaration_found_attribution_retained',
   },
   {
     provider: 'BUNPRO',
     declared_license: null,
-    evidence: evidencePaths[13],
+    evidence: 'content/syllabus/sources/bunpro/README.md',
     status: 'reuse_terms_unverified_accepted_for_internal_research',
   },
   {
     provider: 'TAE_KIM',
     declared_license: null,
-    evidence: evidencePaths[14],
+    evidence: 'content/syllabus/sources/tae-kim/README.md',
     status: 'pdf_license_unverified_accepted_for_internal_research',
   },
   {
     provider: 'KOTOBAHUB_INTERNAL',
     declared_license: null,
-    evidence: evidencePaths[6],
+    evidence: consent.content_review_evidence ?? evidencePaths[6],
     status: 'researcher_approved_internal_research',
   },
 ];
+
+if (documents.some((doc) => doc.source_refs.some((ref) => ref.provider === 'KANJIDIC2'))) {
+  licenseInventory.push({
+    provider: 'KANJIDIC2',
+    declared_license: 'CC-BY-SA-4.0',
+    evidence: 'content/syllabus/sources/kanjidic2/raw/2026-05-16/licence.html',
+    status: 'local_declaration_found_attribution_retained',
+  });
+}
 
 const contentApproved = ['N5', 'N4'].every(
   (level) => consent.content_review[level]?.status === 'approved',
@@ -208,7 +217,7 @@ const inventory = documents.map((doc) => ({
     .sort()
     .map((provider) => licenseInventory.find((entry) => entry.provider === provider)),
   license: 'Internal research use accepted by researcher; third-party terms tracked separately',
-  usage_policy_id: 'kotobahub-internal-research-20261124',
+  usage_policy_id: consent.usage_policy_id ?? 'kotobahub-internal-research-20261124',
   ingestion_eligible: true,
   hold_reasons: [],
   public_redistribution_authorized: false,
@@ -228,11 +237,18 @@ for (const name of ['audit.json', 'schema.json', 'catalog.json', 'exclusions.jso
 
 await writeFile(
   `${output}/licenses/JMDICT-licence.html`,
-  await readFile(resolve(app, evidencePaths[11])),
+  await readFile(
+    resolve(app, licenseInventory.find((entry) => entry.provider === 'JMDICT').evidence),
+  ),
 );
 await writeFile(
   `${output}/licenses/YOMITAN-LICENSE.txt`,
-  await readFile(resolve(app, evidencePaths[12])),
+  await readFile(
+    resolve(
+      app,
+      licenseInventory.find((entry) => entry.provider === 'YOMITAN_JLPT_VOCAB').evidence,
+    ),
+  ),
 );
 
 const trackedFiles = [
@@ -248,17 +264,26 @@ const trackedFiles = [
   'licenses/JMDICT-licence.html',
   'licenses/YOMITAN-LICENSE.txt',
 ];
+
+if (licenseInventory.some((entry) => entry.provider === 'KANJIDIC2')) {
+  await writeFile(
+    `${output}/licenses/KANJIDIC2-licence.html`,
+    await readFile(resolve(app, 'content/syllabus/sources/kanjidic2/raw/2026-05-16/licence.html')),
+  );
+  trackedFiles.push('licenses/KANJIDIC2-licence.html');
+}
+
 const artifacts = {};
 for (const name of trackedFiles)
   artifacts[name] = { sha256: sha256(await readFile(`${output}/${name}`)) };
 
 const manifest = {
   schema_version: 'data-01-manifest-v2',
-  corpus_candidate_id: 'kotobahub-n5n4-data01-20261124-v2',
+  corpus_candidate_id: consent.corpus_candidate_id ?? 'kotobahub-n5n4-data01-20261124-v2',
   task: 'DATA-01',
   status: 'AUDITED_APPROVED_FOR_INTERNAL_RESEARCH',
   captured_at_utc: audit.captured_at_utc,
-  supersedes: '../data-01-v1/manifest.json',
+  supersedes: consent.supersedes ?? '../data-01-v1/manifest.json',
   app_source: audit.app_source,
   snapshot_directory: relative(resolve('.'), snapshot),
   snapshot_audit_sha256: consent.snapshot_audit_sha256,

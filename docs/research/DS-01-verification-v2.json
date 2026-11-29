@@ -1,0 +1,106 @@
+{
+  "task": "DS-01",
+  "status": "OFFLINE_CANDIDATE_VERIFIED_NOT_FROZEN",
+  "node": "v24.22.1",
+  "manifestSha256": "ddccf61c67be51eb49f0445447ca3aa9e58f91604e59b4d4ef3c22c2118f425d",
+  "audit": {
+    "cases": 24,
+    "children": 32,
+    "cells": {
+      "PRACTICE_GENERATION/SIMPLE": 2,
+      "PRACTICE_GENERATION/COMPLEX": 2,
+      "PRACTICE_GENERATION/AMBIGUOUS": 2,
+      "PRACTICE_GENERATION/EXTREME": 2,
+      "ANSWER_EVALUATION/SIMPLE": 2,
+      "ANSWER_EVALUATION/COMPLEX": 2,
+      "ANSWER_EVALUATION/AMBIGUOUS": 2,
+      "ANSWER_EVALUATION/EXTREME": 2,
+      "ONBOARDING/SIMPLE": 2,
+      "ONBOARDING/COMPLEX": 2,
+      "ONBOARDING/AMBIGUOUS": 2,
+      "ONBOARDING/EXTREME": 2
+    },
+    "levels": {
+      "JLPT_N5": 18,
+      "JLPT_N4": 6
+    },
+    "locales": {
+      "en": 12,
+      "id": 12
+    },
+    "cross": {
+      "PRACTICE_GENERATION/SIMPLE/JLPT_N5/en": 1,
+      "PRACTICE_GENERATION/SIMPLE/JLPT_N5/id": 1,
+      "PRACTICE_GENERATION/COMPLEX/JLPT_N5/en": 1,
+      "PRACTICE_GENERATION/COMPLEX/JLPT_N4/id": 1,
+      "PRACTICE_GENERATION/AMBIGUOUS/JLPT_N4/en": 1,
+      "PRACTICE_GENERATION/AMBIGUOUS/JLPT_N5/id": 1,
+      "PRACTICE_GENERATION/EXTREME/JLPT_N5/en": 1,
+      "PRACTICE_GENERATION/EXTREME/JLPT_N5/id": 1,
+      "ANSWER_EVALUATION/SIMPLE/JLPT_N5/en": 1,
+      "ANSWER_EVALUATION/SIMPLE/JLPT_N5/id": 1,
+      "ANSWER_EVALUATION/COMPLEX/JLPT_N5/en": 1,
+      "ANSWER_EVALUATION/COMPLEX/JLPT_N4/id": 1,
+      "ANSWER_EVALUATION/AMBIGUOUS/JLPT_N4/en": 1,
+      "ANSWER_EVALUATION/AMBIGUOUS/JLPT_N5/id": 1,
+      "ANSWER_EVALUATION/EXTREME/JLPT_N5/en": 1,
+      "ANSWER_EVALUATION/EXTREME/JLPT_N5/id": 1,
+      "ONBOARDING/SIMPLE/JLPT_N5/en": 1,
+      "ONBOARDING/SIMPLE/JLPT_N5/id": 1,
+      "ONBOARDING/COMPLEX/JLPT_N5/en": 1,
+      "ONBOARDING/COMPLEX/JLPT_N4/id": 1,
+      "ONBOARDING/AMBIGUOUS/JLPT_N4/en": 1,
+      "ONBOARDING/AMBIGUOUS/JLPT_N5/id": 1,
+      "ONBOARDING/EXTREME/JLPT_N5/en": 1,
+      "ONBOARDING/EXTREME/JLPT_N5/id": 1
+    },
+    "routes": {
+      "FAST": 12,
+      "DEEP": 17,
+      "NONE": 3
+    },
+    "rejectionParents": 2,
+    "rejectionChildren": 3,
+    "primaryCandidates": 22,
+    "plannedAllRequestErrorFloor": 0.08333333333333333,
+    "plannedDomainSchemaSuccessCeiling": 0.9166666666666666
+  },
+  "split": {
+    "status": "DEFERRED_MAIN_ABSENT",
+    "reservedPilotFamilies": [
+      "copula-identity-negation",
+      "distal-demonstratives",
+      "embedded-quotation",
+      "invitation-suggestion",
+      "irregular-and-purpose",
+      "location-questions",
+      "morning-greetings",
+      "nominalization-questions",
+      "particles-object-companion-list",
+      "plain-negation",
+      "plain-present-past",
+      "polite-routines",
+      "possession",
+      "preference-ellipsis",
+      "proximal-demonstratives",
+      "purpose-motion",
+      "sentence-endings",
+      "time-place-particles"
+    ]
+  },
+  "humanReview": "PENDING",
+  "finalQrels": "BLOCKED_PENDING_RESEARCHER_JUDGMENTS",
+  "mainOverlap": "NOT_VERIFIED_MAIN_ABSENT",
+  "providerCalls": 0,
+  "databaseWrites": 0,
+  "runtimeSchemaChecks": 96,
+  "allRequestReliability": {
+    "pilotExpectedRejectionFloor": 0.08333333333333333,
+    "pilotDomainSchemaSuccessCeiling": 0.9166666666666666,
+    "mainCases": 120,
+    "mainRepetitions": 5,
+    "mainMaxRejectionCasesForErrorCeiling": 2,
+    "mainMaxRejectionCasesForDomainSchemaSuccess": 1,
+    "caveat": "Batas ideal bila tidak ada failure tambahan; error-envelope JSON valid bukan domain-schema pass. Komposisi main ditentukan DS-02 sebelum freeze."
+  }
+}
