@@ -4,6 +4,8 @@ Tolong beri kesimpulan singkat dari RES-01-protocol.md terkait pengerjaan task R
 
 [Refresh silabus 29 November 2026](docs/data/syllabus-refresh-20261129.md) memperbarui corpus menjadi 76 lesson (36 N5/40 N4), 2.986 dokumen dan 392 chunk, serta corpus evaluasi 394 chunk. Parser mendukung KANJI; DS-01 v2 mempertahankan 24 kasus/32 operasi dan label/reference dengan universe/mapping terbaru. Kedua index candidate 392/394 point telah diisi dan tervalidasi melalui tepat 786 POST HF sesuai budget pengguna; replay menambah nol call. Index lama 98 point dipertahankan; tanpa alias promotion, freeze atau hasil pilot.
 
+[Promosi index 30 November 2026](docs/data/index-promotion-20261130.md) mengaktifkan alias silabus 392 point dan evaluasi 394 point pada Qdrant lokal berdasarkan acceptance pengguna atas asumsi revision HF BGE-M3. Manifest/fingerprint dan revision null dipertahankan; pengecualian guard terikat fingerprint serta alias, tanpa inference baru. State/pointer merekam acceptance dan bukti aktual; served revision belum terverifikasi dan penelitian belum freeze.
+
 ## Konvensi pelaksanaan
 
 `[x]` berarti deliverable konkret sudah ada dan diperiksa; `[ ]` berarti belum selesai. Urutan fase bukan izin untuk langsung mengerjakan seluruh backlog. Mulai dari task yang dependensinya selesai. Owner di tabel adalah peran yang disarankan; agent utama mengintegrasikan hasil dan memegang perubahan kontrak lintas modul.

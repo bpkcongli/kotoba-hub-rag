@@ -1,6 +1,7 @@
 import { resolve } from 'node:path';
 import { readQdrantConfig } from '@/modules/knowledge/application/connection-settings';
 import { parseIndexManifest, StoreError } from '@/modules/knowledge/application/index-manifest';
+import { parsePromotionAcceptance } from '@/modules/knowledge/application/promotion-acceptance';
 import { RubricError } from '@/modules/knowledge/application/rubric';
 import { canonical, hash, object, string } from '@/modules/knowledge/application/validation';
 import { IndexingError } from '@/modules/knowledge/domain/exceptions/indexing-error';
@@ -27,7 +28,7 @@ async function main(): Promise<void> {
     plan: ['--job', '--revision', '--batch-size', '--sample-size', ...rubricFlags],
     run: ['--job', '--max-new-calls', ...rubricFlags],
     validate: ['--job', ...rubricFlags],
-    promote: ['--job', '--alias', ...rubricFlags],
+    promote: ['--job', '--alias', '--revision-acceptance', ...rubricFlags],
   };
   const flags = action ? allowed[action] : undefined;
   const options = new Map<string, string>();
@@ -134,12 +135,36 @@ async function main(): Promise<void> {
   }
 
   if (action === 'validate' || action === 'promote') {
+    const acceptancePath = options.get('--revision-acceptance');
+    const alias = action === 'promote' ? string(options.get('--alias')) : '';
+    const acceptance =
+      acceptancePath === undefined
+        ? undefined
+        : parsePromotionAcceptance(
+            JSON.parse(await readBounded(resolve(acceptancePath))) as unknown,
+            plan.index,
+            alias,
+          );
     const result =
       action === 'validate'
         ? await store.validate(plan.index)
-        : await store.promote(plan.index, string(options.get('--alias')));
+        : await store.promote(plan.index, alias, acceptance);
 
-    process.stdout.write(JSON.stringify(result) + '\n');
+    process.stdout.write(
+      JSON.stringify({
+        ...result,
+        ...(action === 'promote'
+          ? {
+              promotion: {
+                alias,
+                revisionBasis: acceptance ? 'USER_ACCEPTED_ASSUMPTION' : 'RECORDED_REVISIONS',
+                acceptanceDecisionId: acceptance?.decisionId ?? null,
+                experimentFrozen: false,
+              },
+            }
+          : {}),
+      }) + '\n',
+    );
 
     return;
   }

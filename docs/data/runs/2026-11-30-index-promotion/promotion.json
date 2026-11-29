@@ -1,0 +1,231 @@
+{
+  "task": "DATA-03-PROMOTION-20261130",
+  "startedAt": "2026-11-29T20:13:59.699Z",
+  "status": "PROMOTED_UNDER_USER_ACCEPTED_ASSUMPTION",
+  "authority": "researcher_repository_owner",
+  "acceptancePath": "research/indexing/data-03-v2/promotion-acceptance-20261130.json",
+  "acceptanceSha256": "3c52d8abe87ea2a8ce60147b4d8c289b47f631702f8cc98b6a1386ab560149aa",
+  "before": {
+    "aliases": [],
+    "collections": [
+      {
+        "name": "kotoba_data03_full_20261129_v2",
+        "status": "green",
+        "pointsCount": 392,
+        "fingerprint": "9569f4a7777f19529d5b7e100bef2c7645a0b06eef6b35a55d92ff39b5435cf4"
+      },
+      {
+        "name": "kotoba_data03_full_v1",
+        "status": "green",
+        "pointsCount": 98,
+        "fingerprint": "b00f70985f7b23883a8c593a761b93a6e1ef8a113d65b45d1ab87991a8df5c6b"
+      },
+      {
+        "name": "kotoba_uc02_full_20261129_v3",
+        "status": "green",
+        "pointsCount": 394,
+        "fingerprint": "303d26a3982191be257ebc188ea8efa2566c7bd93710c837bf6910f41c33af9e"
+      }
+    ]
+  },
+  "targets": [
+    {
+      "manifest": "research/indexing/data-03-v2/index-manifest.json",
+      "job": "artifacts/data-03/full-20261129-v2",
+      "alias": "kotoba_active_syllabus",
+      "flags": [],
+      "indexManifestSha256": "f22aa6aa7f589c1b1c622aae4b407a42c5040d4d48efe833bb30ff7c74b52ffc",
+      "preflight": {
+        "args": [
+          "validate",
+          "--job",
+          "artifacts/data-03/full-20261129-v2"
+        ],
+        "result": {
+          "physicalCollection": "kotoba_data03_full_20261129_v2",
+          "indexRevision": "data03_full_20261129_v2",
+          "fingerprint": "9569f4a7777f19529d5b7e100bef2c7645a0b06eef6b35a55d92ff39b5435cf4",
+          "pointCount": 392,
+          "contentDigest": "d1d2b06a1ff3e6c82dcda402e118fba96070bd2786e5cf723a9e16c536716a66",
+          "retrievalProfile": "DENSE",
+          "modelRevisionsRecorded": false,
+          "searchSmokePassed": true
+        }
+      },
+      "promotion": {
+        "args": [
+          "promote",
+          "--job",
+          "artifacts/data-03/full-20261129-v2",
+          "--alias",
+          "kotoba_active_syllabus",
+          "--revision-acceptance",
+          "research/indexing/data-03-v2/promotion-acceptance-20261130.json"
+        ],
+        "result": {
+          "physicalCollection": "kotoba_data03_full_20261129_v2",
+          "indexRevision": "data03_full_20261129_v2",
+          "fingerprint": "9569f4a7777f19529d5b7e100bef2c7645a0b06eef6b35a55d92ff39b5435cf4",
+          "pointCount": 392,
+          "contentDigest": "d1d2b06a1ff3e6c82dcda402e118fba96070bd2786e5cf723a9e16c536716a66",
+          "retrievalProfile": "DENSE",
+          "modelRevisionsRecorded": false,
+          "searchSmokePassed": true,
+          "promotion": {
+            "alias": "kotoba_active_syllabus",
+            "revisionBasis": "USER_ACCEPTED_ASSUMPTION",
+            "acceptanceDecisionId": "DATA-03-PROMOTION-20261130",
+            "experimentFrozen": false
+          }
+        }
+      },
+      "postValidation": {
+        "args": [
+          "validate",
+          "--job",
+          "artifacts/data-03/full-20261129-v2"
+        ],
+        "result": {
+          "physicalCollection": "kotoba_data03_full_20261129_v2",
+          "indexRevision": "data03_full_20261129_v2",
+          "fingerprint": "9569f4a7777f19529d5b7e100bef2c7645a0b06eef6b35a55d92ff39b5435cf4",
+          "pointCount": 392,
+          "contentDigest": "d1d2b06a1ff3e6c82dcda402e118fba96070bd2786e5cf723a9e16c536716a66",
+          "retrievalProfile": "DENSE",
+          "modelRevisionsRecorded": false,
+          "searchSmokePassed": true
+        }
+      }
+    },
+    {
+      "manifest": "research/indexing/data-03-v2/rubric-index-manifest.json",
+      "job": "artifacts/data-03/rubric-20261129-v3",
+      "alias": "kotoba_active_evaluation",
+      "flags": [
+        "--preparation-pointer",
+        "rubric-current.json",
+        "--rubric-bundle",
+        "research/rubrics/uc-02-v3/bundle.json",
+        "--rubric-bundle-sha256",
+        "e437414b83779a496a2f937174db96f199c1e1b84cfe77dace94e4e618d02adf"
+      ],
+      "indexManifestSha256": "b8cf1ec28237567a7809f8046755009a7bccd99119d2d9d7b9fc0ef58da89abc",
+      "preflight": {
+        "args": [
+          "validate",
+          "--job",
+          "artifacts/data-03/rubric-20261129-v3",
+          "--preparation-pointer",
+          "rubric-current.json",
+          "--rubric-bundle",
+          "research/rubrics/uc-02-v3/bundle.json",
+          "--rubric-bundle-sha256",
+          "e437414b83779a496a2f937174db96f199c1e1b84cfe77dace94e4e618d02adf"
+        ],
+        "result": {
+          "physicalCollection": "kotoba_uc02_full_20261129_v3",
+          "indexRevision": "uc02_full_20261129_v3",
+          "fingerprint": "303d26a3982191be257ebc188ea8efa2566c7bd93710c837bf6910f41c33af9e",
+          "pointCount": 394,
+          "contentDigest": "3e9d4be2fc42cde975c8e87751d5a64cc02984f124736a1491afa5fcdfb90618",
+          "retrievalProfile": "DENSE",
+          "modelRevisionsRecorded": false,
+          "searchSmokePassed": true
+        }
+      },
+      "promotion": {
+        "args": [
+          "promote",
+          "--job",
+          "artifacts/data-03/rubric-20261129-v3",
+          "--preparation-pointer",
+          "rubric-current.json",
+          "--rubric-bundle",
+          "research/rubrics/uc-02-v3/bundle.json",
+          "--rubric-bundle-sha256",
+          "e437414b83779a496a2f937174db96f199c1e1b84cfe77dace94e4e618d02adf",
+          "--alias",
+          "kotoba_active_evaluation",
+          "--revision-acceptance",
+          "research/indexing/data-03-v2/promotion-acceptance-20261130.json"
+        ],
+        "result": {
+          "physicalCollection": "kotoba_uc02_full_20261129_v3",
+          "indexRevision": "uc02_full_20261129_v3",
+          "fingerprint": "303d26a3982191be257ebc188ea8efa2566c7bd93710c837bf6910f41c33af9e",
+          "pointCount": 394,
+          "contentDigest": "3e9d4be2fc42cde975c8e87751d5a64cc02984f124736a1491afa5fcdfb90618",
+          "retrievalProfile": "DENSE",
+          "modelRevisionsRecorded": false,
+          "searchSmokePassed": true,
+          "promotion": {
+            "alias": "kotoba_active_evaluation",
+            "revisionBasis": "USER_ACCEPTED_ASSUMPTION",
+            "acceptanceDecisionId": "DATA-03-PROMOTION-20261130",
+            "experimentFrozen": false
+          }
+        }
+      },
+      "postValidation": {
+        "args": [
+          "validate",
+          "--job",
+          "artifacts/data-03/rubric-20261129-v3",
+          "--preparation-pointer",
+          "rubric-current.json",
+          "--rubric-bundle",
+          "research/rubrics/uc-02-v3/bundle.json",
+          "--rubric-bundle-sha256",
+          "e437414b83779a496a2f937174db96f199c1e1b84cfe77dace94e4e618d02adf"
+        ],
+        "result": {
+          "physicalCollection": "kotoba_uc02_full_20261129_v3",
+          "indexRevision": "uc02_full_20261129_v3",
+          "fingerprint": "303d26a3982191be257ebc188ea8efa2566c7bd93710c837bf6910f41c33af9e",
+          "pointCount": 394,
+          "contentDigest": "3e9d4be2fc42cde975c8e87751d5a64cc02984f124736a1491afa5fcdfb90618",
+          "retrievalProfile": "DENSE",
+          "modelRevisionsRecorded": false,
+          "searchSmokePassed": true
+        }
+      }
+    }
+  ],
+  "newInferenceCalls": 0,
+  "servedRevisionsVerified": false,
+  "experimentFrozen": false,
+  "publicDeployment": false,
+  "after": {
+    "aliases": [
+      {
+        "alias_name": "kotoba_active_syllabus",
+        "collection_name": "kotoba_data03_full_20261129_v2"
+      },
+      {
+        "alias_name": "kotoba_active_evaluation",
+        "collection_name": "kotoba_uc02_full_20261129_v3"
+      }
+    ],
+    "collections": [
+      {
+        "name": "kotoba_data03_full_20261129_v2",
+        "status": "green",
+        "pointsCount": 392,
+        "fingerprint": "9569f4a7777f19529d5b7e100bef2c7645a0b06eef6b35a55d92ff39b5435cf4"
+      },
+      {
+        "name": "kotoba_data03_full_v1",
+        "status": "green",
+        "pointsCount": 98,
+        "fingerprint": "b00f70985f7b23883a8c593a761b93a6e1ef8a113d65b45d1ab87991a8df5c6b"
+      },
+      {
+        "name": "kotoba_uc02_full_20261129_v3",
+        "status": "green",
+        "pointsCount": 394,
+        "fingerprint": "303d26a3982191be257ebc188ea8efa2566c7bd93710c837bf6910f41c33af9e"
+      }
+    ]
+  },
+  "completedAt": "2026-11-29T20:14:42.249Z"
+}

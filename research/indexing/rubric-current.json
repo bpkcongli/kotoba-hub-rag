@@ -1,10 +1,13 @@
 {
   "schemaVersion": "data-03-index-pointer-v1",
-  "status": "VALIDATED_CANDIDATE_NOT_PROMOTED",
+  "status": "PROMOTED_UNDER_USER_ACCEPTED_ASSUMPTION",
   "indexManifest": "data-03-v2/rubric-index-manifest.json",
   "indexManifestSha256": "b8cf1ec28237567a7809f8046755009a7bccd99119d2d9d7b9fc0ef58da89abc",
   "stateManifest": "data-03-v2/rubric-index-state.json",
-  "stateManifestSha256": "11216a5a9e3ad1c88f1d2493f1159fc2fb41baae2dd559b2624d8413c8727847",
+  "stateManifestSha256": "a8e9559816e17990fb69812d7a5859e1724be913236ca8f38ccb447e00fc7474",
   "physicalCollection": "kotoba_uc02_full_20261129_v3",
-  "experimentFrozen": false
+  "experimentFrozen": false,
+  "activeAlias": "kotoba_active_evaluation",
+  "promotionAcceptance": "research/indexing/data-03-v2/promotion-acceptance-20261130.json",
+  "promotionAcceptanceSha256": "3c52d8abe87ea2a8ce60147b4d8c289b47f631702f8cc98b6a1386ab560149aa"
 }

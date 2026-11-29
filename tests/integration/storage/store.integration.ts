@@ -8,6 +8,7 @@ import { test } from 'node:test';
 import { setTimeout as delay } from 'node:timers/promises';
 import { QdrantClient } from '@qdrant/js-client-rest';
 import type { Schemas } from '@qdrant/js-client-rest';
+import { promotionAcceptance } from '@tests/__fixtures__/promotion-fixture';
 import {
   contentDigest,
   INDEX_SCHEMA_VERSION,
@@ -338,6 +339,50 @@ await test('promosi atomik alias menjaga physical pin; delete collection beralia
   await client.updateCollectionAliases({ actions: [{ delete_alias: { alias_name: alias } }] });
   await store.remove(old);
   await store.remove(next);
+});
+
+await test('promosi asumsi eksplisit memvalidasi isi, mempertahankan null dan menjaga alias saat gagal', async () => {
+  const value = parseIndexManifest({
+    ...manifest(),
+    embeddingModelRevision: null,
+    tokenizerRevision: null,
+    processingRevision: null,
+  });
+  const alias = `kotoba_active_${randomUUID().replaceAll('-', '')}`;
+  const acceptance = promotionAcceptance(value, alias);
+  await store.prepare(value);
+  await client.upsert(value.physicalCollection, { wait: true, points: [point(value)] });
+
+  await assert.rejects(store.promote(value, alias), { code: 'UNSAFE_LIFECYCLE' });
+
+  const validation = await store.promote(value, alias, acceptance);
+
+  assert.equal(validation.modelRevisionsRecorded, false);
+  assert.equal(validation.pointCount, 1);
+  assert.equal(validation.searchSmokePassed, true);
+  assert.equal(
+    (await client.getAliases()).aliases.find((item) => item.alias_name === alias)?.collection_name,
+    value.physicalCollection,
+  );
+
+  await assert.rejects(store.remove(value), { code: 'UNSAFE_LIFECYCLE' });
+  await assert.rejects(store.assertWritable(value), { code: 'UNSAFE_LIFECYCLE' });
+
+  // Acceptance cannot hide content corruption, even when the alias is already active.
+  await client.upsert(value.physicalCollection, {
+    wait: true,
+    points: [point(value, 1, { text: '改ざんされた文。' })],
+  });
+
+  await assert.rejects(store.promote(value, alias, acceptance), { code: 'INVALID_CONTENT' });
+  assert.equal(
+    (await client.getAliases()).aliases.find((item) => item.alias_name === alias)?.collection_name,
+    value.physicalCollection,
+  );
+
+  await client.upsert(value.physicalCollection, { wait: true, points: [point(value)] });
+  await client.updateCollectionAliases({ actions: [{ delete_alias: { alias_name: alias } }] });
+  await store.remove(value);
 });
 
 await test('CLI prepare/validate berfungsi pada manifest file dan Qdrant nyata tanpa inference', async () => {

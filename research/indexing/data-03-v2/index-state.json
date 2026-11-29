@@ -1,7 +1,7 @@
 {
   "schemaVersion": "data-03-index-state-v1",
-  "status": "VALIDATED_CANDIDATE_NOT_PROMOTED",
-  "lastUpdated": "2026-11-29",
+  "status": "PROMOTED_UNDER_USER_ACCEPTED_ASSUMPTION",
+  "lastUpdated": "2026-11-30",
   "corpusVersion": "kotobahub-n5n4-data01-20261129-v3",
   "physicalCollection": "kotoba_data03_full_20261129_v2",
   "embeddingConfigId": "bge-m3-f1f90a1a509991ff2a7cff668817f3fa",
@@ -13,7 +13,17 @@
   "evidenceManifestSha256": "88dc8c4fab42a423412c2335908effd1aeae86765b6d5173543f81db34f8d1f7",
   "jobDirectory": "artifacts/data-03/full-20261129-v2",
   "servedRevisionsVerified": false,
-  "promotionEligible": false,
+  "promotionEligible": true,
   "indexingCostUsd": null,
-  "experimentFrozen": false
+  "experimentFrozen": false,
+  "promotion": {
+    "alias": "kotoba_active_syllabus",
+    "revisionBasis": "USER_ACCEPTED_ASSUMPTION",
+    "acceptance": "research/indexing/data-03-v2/promotion-acceptance-20261130.json",
+    "acceptanceSha256": "3c52d8abe87ea2a8ce60147b4d8c289b47f631702f8cc98b6a1386ab560149aa",
+    "evidence": "docs/data/runs/2026-11-30-index-promotion/promotion.json",
+    "evidenceSha256": "09380646d43d4833f5a10533e094bd1c6a88d5a5892a40832ddf5e977155d25d",
+    "promotedAt": "2026-11-29T20:14:42.249Z",
+    "experimentFreezeAuthorized": false
+  }
 }

@@ -2,6 +2,8 @@
 
 Tanggal: 29 November 2026. Snapshot, preparation, dua index candidate dan kandidat DS-01 v2 selesai diperbarui. Tepat 786 POST HF berizin berhasil, kedua index lulus validasi dan replay tanpa call tambahan; index lama 98 point dipertahankan. Penelitian belum freeze.
 
+Tindak lanjut 30 November 2026: [kedua index telah dipromosikan](index-promotion-20261130.md) dengan acceptance pengguna atas asumsi revision HF. Status sebelum promosi dan hasil ingestion 29 November di bawah merupakan bukti historis; manifest/vector tetap sama, state/pointer kini mencatat alias aktif.
+
 ## Sumber dan keputusan
 
 Ekspor pertama dari DB lokal sesudah permintaan pengguna masih identik dengan snapshot lama. Pengguna kemudian mengimpor seed terbaru dan meminta kelanjutan. Ekspor read-only kedua yang dipakai berada pada `artifacts/data-01/snapshot-20261129-v3/`, dengan waktu dan hash pada [audit v3](../../research/corpus/data-01-v3/audit.json). Kredensial hanya dibaca dari `.env` checkout `../kotoba-hub`; nilainya tidak disimpan dalam laporan atau log. Transaksi consistent snapshot InnoDB berakhir dengan ROLLBACK; tabel learner/progres serta teks/kunci bank soal tidak dibaca. Bank soal hanya dihitung secara agregat.

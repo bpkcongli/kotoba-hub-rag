@@ -2,6 +2,8 @@
 
 Pembaruan 29 November 2026: lihat [refresh silabus DATA-01/02/03 dan DS-01](syllabus-refresh-20261129.md) untuk corpus/preparation terbaru, persetujuan 76 lesson dan status rencana index. Laporan berikut mempertahankan bukti milestone historis.
 
+Pembaruan 30 November 2026: [dua index refresh telah dipromosikan](index-promotion-20261130.md) melalui acceptance asumsi revision HF dari pengguna. Status candidate pada laporan milestone 98 point di bawah tetap historis; manifest/vector serta revision unknown dipertahankan.
+
 Tanggal awal: 24 November 2026; pembaruan: 25 November 2026. Status: **DONE** sesuai perubahan acceptance pengguna 25 November 2026. CLI, pengujian lokal dan bukti ingestion penuh 98 chunk HF tersedia. Index penuh tersimpan sebagai candidate tervalidasi; promosi belum dilakukan karena served revisions masih unknown. Dependensi DATA-02, INF-02 dan STORE-01 sudah selesai. [Plan awal 98 point](../../research/indexing/data-03-v1/plan-summary.json), [manifest index penuh](../../research/indexing/data-03-v1/index-manifest.json) serta [bukti verifikasi](DATA-03-verification.json) memisahkan rencana dari hasil nyata.
 
 ## Plan dan payload
@@ -56,8 +58,8 @@ Opsi plan `--batch-size` default 1, maksimal 32 dan harus ≤ `HF_EMBEDDING_BATC
 ## Promosi, reindex dan penghapusan
 
 1. Corpus/embedding berubah: buat snapshot/preparation dan revision fisik baru; pertahankan collection lama. Jangan memperbarui payload, vector atau manifest pada index run yang sudah freeze.
-2. Ingest candidate dan validasi seluruh count/digest/filter/search. Sebelum promosi, served revision serta bukti kompatibilitas query harus diselesaikan. CLI tidak menerima revision string buatan untuk melewati guard.
-3. Promosikan alias hanya untuk index penuh tervalidasi di luar run aktif. Run memakai physical pin, bukan alias yang dapat berganti. Helper STORE-01 menguji pertukaran atomik; promosi HF saat ini tetap terblokir oleh revision unknown.
+2. Ingest candidate dan validasi seluruh count/digest/filter/search. Default promosi memerlukan revision tercatat; [keputusan 30 November 2026](index-promotion-20261130.md) mengizinkan acceptance asumsi pengguna terpisah melalui `--revision-acceptance`, terikat fingerprint/alias untuk DENSE. Revision unknown tetap null; tidak diisi string buatan.
+3. Promosikan alias hanya untuk index penuh tervalidasi di luar run aktif. Run memakai physical pin, bukan alias yang dapat berganti. Helper STORE-01 menguji pertukaran atomik. Kedua index refresh 29 November telah dipromosikan dengan acceptance tersebut; hal ini tidak menutup gate kompatibilitas/revision/freeze penelitian.
 4. Materi dihapus: reindex snapshot baru tanpa materi tersebut, validasi dan promosi sesuai gate yang sama. Tidak ada delete point di tengah corpus/run freeze.
 5. Retire collection lama hanya setelah owner memeriksa seluruh referensi manifest run, retention dan backup. Registry referensi frozen run belum tersedia; ketiadaan alias saja tidak membuktikan aman. Karena itu CLI DATA-03 tidak menyediakan penghapusan collection produksi otomatis. `QdrantIndexStore.remove` tetap helper admin terjaga yang menolak alias; penghapusannya diuji hanya pada collection test. Cleanup runner menghapus project/volume sementara miliknya sendiri.
 

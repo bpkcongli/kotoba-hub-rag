@@ -1,0 +1,89 @@
+{
+  "task": "DATA-03-PROMOTION-20261130",
+  "date": "2026-11-30",
+  "status": "PROMOTED_AND_VERIFIED_UNDER_USER_ACCEPTED_ASSUMPTION",
+  "environment": {
+    "verificationNode": "v24.22.1",
+    "defaultShellNode": "v20.20.0",
+    "projectPinnedNode": "24.22.3",
+    "projectPinAvailable": false
+  },
+  "checks": [
+    {
+      "command": "PATH=/home/user/.nvm/versions/node/v24.22.1/bin:$PATH npm run check",
+      "exitCode": 0,
+      "unitTests": 925,
+      "log": "artifacts/data-03/promotion-20261130-check-node24.log",
+      "logSha256": "bd6ae9f4d9b2504b9b9c43ca9bac43d5cc071ecce7a9b0ac045d5c9d515d1eaf",
+      "includes": [
+        "INF01_OFFLINE",
+        "DATA01",
+        "DS01",
+        "EVAL01",
+        "CONTRACTS",
+        "ARCHITECTURE",
+        "TYPECHECK",
+        "LINT",
+        "FORMAT",
+        "UNIT_TESTS",
+        "BUILD"
+      ]
+    },
+    {
+      "command": "PATH=/home/user/.nvm/versions/node/v24.22.1/bin:$PATH npm run test:store",
+      "exitCode": 0,
+      "integrationTests": 11,
+      "evidence": "docs/data/runs/2026-11-30-index-promotion/storage-integration-node24.json",
+      "cleanupSucceeded": true
+    },
+    {
+      "command": "Offline acceptance/manifest/state/pointer binding audit",
+      "exitCode": 0,
+      "evidence": "docs/data/runs/2026-11-30-index-promotion/binding-verification.json"
+    }
+  ],
+  "priorEnvironmentLimitations": [
+    "Initial sandboxed storage unit run could not complete subprocess/network checks; escalated retry passed 12 tests.",
+    "Default Node20 full check reached npm test and failed unsupported quoted glob; Node24 full check passed."
+  ],
+  "aliases": [
+    {
+      "alias_name": "kotoba_active_syllabus",
+      "collection_name": "kotoba_data03_full_20261129_v2"
+    },
+    {
+      "alias_name": "kotoba_active_evaluation",
+      "collection_name": "kotoba_uc02_full_20261129_v3"
+    }
+  ],
+  "indexManifestChanged": false,
+  "existingCollectionsRetained": true,
+  "servedRevisionsVerified": false,
+  "assumptionAccepted": true,
+  "newProviderCalls": 0,
+  "paidCalls": 0,
+  "experimentFrozen": false,
+  "evaluation02Resumed": false,
+  "publicDeployment": false,
+  "files": {
+    "research/indexing/data-03-v2/promotion-acceptance-20261130.json": "3c52d8abe87ea2a8ce60147b4d8c289b47f631702f8cc98b6a1386ab560149aa",
+    "research/indexing/current.json": "c242c71dd2648d54a51b0b710c3c5defdb035294d6e935640c923dab0649e66a",
+    "research/indexing/candidate-current.json": "2b9cdfcb387c17d5c2b78dddfa1e21b61bae45d04197df37aefe6d3b02d8bf06",
+    "research/indexing/rubric-current.json": "502620504ebfd093714650bb9d883416a18cdbeb3c50317b001c712a9a8dc6a3",
+    "research/indexing/rubric-candidate-current.json": "befed1b82ef122585581acb91ed41c73022743ad0a253fe9bdf9f137da397395",
+    "research/indexing/data-03-v2/index-state.json": "90b39fe983e9340be04d93bd06fb072408e2b31cd062cddfc0bb33b03804e074",
+    "research/indexing/data-03-v2/rubric-index-state.json": "a8e9559816e17990fb69812d7a5859e1724be913236ca8f38ccb447e00fc7474",
+    "research/rubrics/uc-02-v3/index-state.json": "a8e9559816e17990fb69812d7a5859e1724be913236ca8f38ccb447e00fc7474",
+    "src/modules/knowledge/application/promotion-acceptance.ts": "f310d3d1a0c049c1f516359dbc036c4109e32b81e63e7e0897b6b0884596dc96",
+    "src/modules/knowledge/interface/secondary/qdrant/qdrant-index.ts": "95f795f15cb9cbed252a704ba1effd5200129f94c507c40699a4867e8626e4d1",
+    "src/bootstrap/index-cli.ts": "35806474fc0c349d08e2848616fd5ab3d4eef40bb0e8b41762ba10c8f1a29a96",
+    "tests/__fixtures__/promotion-fixture.ts": "5adb76ba1c6d9419fb30b7b64287731d7a978a0dee894623dcf59fdb79107af9",
+    "tests/unit/storage/promotion-acceptance.test.ts": "0cafd202aebb3a075dffa55ee0023f629c870c2c218988cea0e9488801adc51e",
+    "tests/integration/storage/store.integration.ts": "3cdbcc960843449d8142a3a6ba420c23d8647364401317c0552b672e4dc527e4",
+    "docs/data/index-promotion-20261130.md": "958a4df5eec4c8d66d18f6cdde83af78617939c0491ded21778ece7d3a29b094",
+    "docs/data/runs/2026-11-30-index-promotion/promotion.json": "09380646d43d4833f5a10533e094bd1c6a88d5a5892a40832ddf5e977155d25d",
+    "docs/data/runs/2026-11-30-index-promotion/binding-verification.json": "d6798954bd363faae831ca725b68aecf1e0c87fcf6618ae93967c44b536897b1",
+    "docs/data/runs/2026-11-30-index-promotion/storage-integration-node20.json": "86ff6e503aa8f58b6c044a4b809ab1d65824726c1ccff5a44154894a694f0123",
+    "docs/data/runs/2026-11-30-index-promotion/storage-integration-node24.json": "61aa1162f3ff8f0a51de99460d78f8d3309a7318d105544641c6eb3bc3ac897a"
+  }
+}

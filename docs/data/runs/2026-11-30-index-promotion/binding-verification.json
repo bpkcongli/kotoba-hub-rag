@@ -1,0 +1,36 @@
+{
+  "status": "PASSED",
+  "node": "v24.22.1",
+  "acceptanceSha256": "3c52d8abe87ea2a8ce60147b4d8c289b47f631702f8cc98b6a1386ab560149aa",
+  "promotionEvidenceSha256": "09380646d43d4833f5a10533e094bd1c6a88d5a5892a40832ddf5e977155d25d",
+  "targets": [
+    {
+      "manifest": "research/indexing/data-03-v2/index-manifest.json",
+      "manifestSha256": "f22aa6aa7f589c1b1c622aae4b407a42c5040d4d48efe833bb30ff7c74b52ffc",
+      "alias": "kotoba_active_syllabus",
+      "pointCount": 392,
+      "fingerprint": "9569f4a7777f19529d5b7e100bef2c7645a0b06eef6b35a55d92ff39b5435cf4",
+      "indexManifestUnchanged": true,
+      "prePostValidationIdentical": true
+    },
+    {
+      "manifest": "research/indexing/data-03-v2/rubric-index-manifest.json",
+      "manifestSha256": "b8cf1ec28237567a7809f8046755009a7bccd99119d2d9d7b9fc0ef58da89abc",
+      "alias": "kotoba_active_evaluation",
+      "pointCount": 394,
+      "fingerprint": "303d26a3982191be257ebc188ea8efa2566c7bd93710c837bf6910f41c33af9e",
+      "indexManifestUnchanged": true,
+      "prePostValidationIdentical": true
+    }
+  ],
+  "pointersVerified": 4,
+  "logicalIndexStatesVerified": 2,
+  "stateFilesVerified": [
+    "research/indexing/data-03-v2/index-state.json",
+    "research/indexing/data-03-v2/rubric-index-state.json",
+    "research/rubrics/uc-02-v3/index-state.json"
+  ],
+  "servedRevisionsVerified": false,
+  "newProviderCalls": 0,
+  "experimentFrozen": false
+}

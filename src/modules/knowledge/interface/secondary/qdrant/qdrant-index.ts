@@ -20,6 +20,7 @@ import {
   type IndexPoint,
   type IndexValidation,
 } from '@/modules/knowledge/application/models/index-store';
+import { parsePromotionAcceptance } from '@/modules/knowledge/application/promotion-acceptance';
 import { validateEmbeddingBatch } from '@/modules/knowledge/application/vector-validation';
 import type { EmbeddingVector } from '@/modules/knowledge/domain/models/embedding';
 import { knowledgeFilter } from '@/modules/knowledge/interface/secondary/qdrant/knowledge-filter';
@@ -417,17 +418,27 @@ export class QdrantIndexStore {
     });
   }
 
-  async promote(value: IndexManifest, alias: string): Promise<IndexValidation> {
+  async promote(
+    value: IndexManifest,
+    alias: string,
+    revisionAcceptance?: unknown,
+  ): Promise<IndexValidation> {
     const manifest = parseIndexManifest(value);
+    const missingRevisions =
+      manifest.embeddingModelRevision === null ||
+      manifest.tokenizerRevision === null ||
+      manifest.processingRevision === null;
 
     if (
       !/^kotoba_active_[a-z0-9_]{1,50}$/.test(alias) ||
       manifest.expectedPointCount === 0 ||
-      manifest.embeddingModelRevision === null ||
-      manifest.tokenizerRevision === null ||
-      manifest.processingRevision === null
+      (missingRevisions && revisionAcceptance === undefined)
     ) {
       throw new StoreError('UNSAFE_LIFECYCLE');
+    }
+
+    if (revisionAcceptance !== undefined) {
+      parsePromotionAcceptance(revisionAcceptance, manifest, alias);
     }
 
     const validation = await this.validate(manifest);

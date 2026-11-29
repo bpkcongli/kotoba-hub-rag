@@ -1,6 +1,6 @@
 {
   "schemaVersion": "data-03-candidate-pointer-v1",
-  "status": "VALIDATED_CANDIDATE_NOT_PROMOTED",
+  "status": "PROMOTED_UNDER_USER_ACCEPTED_ASSUMPTION",
   "indexManifest": "research/indexing/data-03-v2/index-manifest.json",
   "indexManifestSha256": "f22aa6aa7f589c1b1c622aae4b407a42c5040d4d48efe833bb30ff7c74b52ffc",
   "planSummary": "research/indexing/data-03-v2/plan-summary.json",
@@ -8,5 +8,8 @@
   "physicalCollection": "kotoba_data03_full_20261129_v2",
   "experimentFrozen": false,
   "stateManifest": "research/indexing/data-03-v2/index-state.json",
-  "stateManifestSha256": "8350c99b521d09826c26569a7ff0689beeb9dcec23a72c7a1e08ad47f352279d"
+  "stateManifestSha256": "90b39fe983e9340be04d93bd06fb072408e2b31cd062cddfc0bb33b03804e074",
+  "activeAlias": "kotoba_active_syllabus",
+  "promotionAcceptance": "research/indexing/data-03-v2/promotion-acceptance-20261130.json",
+  "promotionAcceptanceSha256": "3c52d8abe87ea2a8ce60147b4d8c289b47f631702f8cc98b6a1386ab560149aa"
 }
