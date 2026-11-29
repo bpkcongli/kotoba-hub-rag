@@ -1,0 +1,506 @@
+{
+  "task": "TEST-01",
+  "status": "DONE_TECHNICAL_SUITE_VERIFIED_NOT_EXPERIMENT_FREEZE",
+  "date": "2026-11-29",
+  "command": "npm run test:test01",
+  "artifact": "artifacts/test-01/2026-11-28T20-47-17-647Z-892db31d/verification.json",
+  "artifactSha256": "2ea71012101fa07551abb4104afe2e6c8495d475b068b94740b02a8e2592d358",
+  "runId": "2026-11-28T20-47-17-647Z-892db31d",
+  "startedAtUtc": "2026-11-28T20:47:17.647Z",
+  "completedAtUtc": "2026-11-28T20:49:06.572Z",
+  "exitCode": 0,
+  "fullAcceptanceRun": true,
+  "runtime": {
+    "node": "v24.22.1",
+    "npm": "11.19.1",
+    "pinnedNode": "24.22.3",
+    "pinnedNodePatchVerified": false
+  },
+  "results": {
+    "runtimeUnitTests": 894,
+    "newRuntimeTests": 12,
+    "qdrantIntegrationTests": 29,
+    "newQdrantTests": 3,
+    "appValidatorScenarios": 313,
+    "httpCombinations": 48,
+    "httpRequests": 176,
+    "terminalFailureReplays": 16,
+    "failed": 0,
+    "skipped": 0,
+    "cancelled": 0,
+    "buildPassed": true,
+    "generatedContractsPassed": true,
+    "architectureCheckPassed": true,
+    "typecheckPassed": true,
+    "lintPassed": true,
+    "formatCheckPassed": true
+  },
+  "app": {
+    "path": "/home/user/Testing/kotoba-hub",
+    "commit": "6be2bd24aca48198f989d19bd8eb470bb07a5fb4",
+    "auditedSourceCommit": "6be2bd24aca48198f989d19bd8eb470bb07a5fb4",
+    "sourceManifestSha256": "c20cbace47994e854e321447f1d7977d1310599134a9b65178a07d3b9c5a5967",
+    "sourceFileCount": 32,
+    "workingTreeUnchanged": true
+  },
+  "qdrant": {
+    "project": "test01-88969-d158770e",
+    "cleanupSucceeded": true,
+    "loopbackOnly": true,
+    "server": {
+      "title": "qdrant - vector search engine",
+      "version": "1.20.2",
+      "commit": "23065a0bf6857c3e5da45f6c8939cc746cc0580e"
+    },
+    "image": "qdrant/qdrant:v1.20.2@sha256:c5e32ee251293d2e1f4dd34890ad75eeee5a4f3821a121d6d8b7e4323448b386",
+    "clientVersion": "1.20.0"
+  },
+  "steps": [
+    {
+      "name": "offline",
+      "command": ["npm", "run", "check"],
+      "exitCode": 0,
+      "signal": null,
+      "error": null,
+      "timedOut": false,
+      "log": "offline.log",
+      "logSha256": "87e616fce887a74a5e8c9cc7e5bd146e58cef2d8c1ce435624cbf1b8d0fd607e",
+      "testSummaries": [
+        {
+          "name": "tests",
+          "count": 8
+        },
+        {
+          "name": "pass",
+          "count": 8
+        },
+        {
+          "name": "fail",
+          "count": 0
+        },
+        {
+          "name": "cancelled",
+          "count": 0
+        },
+        {
+          "name": "skipped",
+          "count": 0
+        },
+        {
+          "name": "tests",
+          "count": 7
+        },
+        {
+          "name": "pass",
+          "count": 7
+        },
+        {
+          "name": "fail",
+          "count": 0
+        },
+        {
+          "name": "cancelled",
+          "count": 0
+        },
+        {
+          "name": "skipped",
+          "count": 0
+        },
+        {
+          "name": "tests",
+          "count": 8
+        },
+        {
+          "name": "pass",
+          "count": 8
+        },
+        {
+          "name": "fail",
+          "count": 0
+        },
+        {
+          "name": "cancelled",
+          "count": 0
+        },
+        {
+          "name": "skipped",
+          "count": 0
+        },
+        {
+          "name": "tests",
+          "count": 3
+        },
+        {
+          "name": "pass",
+          "count": 3
+        },
+        {
+          "name": "fail",
+          "count": 0
+        },
+        {
+          "name": "cancelled",
+          "count": 0
+        },
+        {
+          "name": "skipped",
+          "count": 0
+        },
+        {
+          "name": "tests",
+          "count": 10
+        },
+        {
+          "name": "pass",
+          "count": 10
+        },
+        {
+          "name": "fail",
+          "count": 0
+        },
+        {
+          "name": "cancelled",
+          "count": 0
+        },
+        {
+          "name": "skipped",
+          "count": 0
+        },
+        {
+          "name": "tests",
+          "count": 9
+        },
+        {
+          "name": "pass",
+          "count": 9
+        },
+        {
+          "name": "fail",
+          "count": 0
+        },
+        {
+          "name": "cancelled",
+          "count": 0
+        },
+        {
+          "name": "skipped",
+          "count": 0
+        },
+        {
+          "name": "tests",
+          "count": 21
+        },
+        {
+          "name": "pass",
+          "count": 21
+        },
+        {
+          "name": "fail",
+          "count": 0
+        },
+        {
+          "name": "cancelled",
+          "count": 0
+        },
+        {
+          "name": "skipped",
+          "count": 0
+        },
+        {
+          "name": "tests",
+          "count": 10
+        },
+        {
+          "name": "pass",
+          "count": 10
+        },
+        {
+          "name": "fail",
+          "count": 0
+        },
+        {
+          "name": "cancelled",
+          "count": 0
+        },
+        {
+          "name": "skipped",
+          "count": 0
+        },
+        {
+          "name": "tests",
+          "count": 4
+        },
+        {
+          "name": "pass",
+          "count": 4
+        },
+        {
+          "name": "fail",
+          "count": 0
+        },
+        {
+          "name": "cancelled",
+          "count": 0
+        },
+        {
+          "name": "skipped",
+          "count": 0
+        },
+        {
+          "name": "tests",
+          "count": 894
+        },
+        {
+          "name": "pass",
+          "count": 894
+        },
+        {
+          "name": "fail",
+          "count": 0
+        },
+        {
+          "name": "cancelled",
+          "count": 0
+        },
+        {
+          "name": "skipped",
+          "count": 0
+        }
+      ]
+    },
+    {
+      "name": "uc-01",
+      "command": ["node", "--import", "tsx", "tools/uc-01/verify.mjs"],
+      "exitCode": 0,
+      "signal": null,
+      "error": null,
+      "timedOut": false,
+      "log": "uc-01.log",
+      "logSha256": "3117d978b49dc3e00ff8d183de85492bfa1585365492c81906f1ecfbfda7d572",
+      "testSummaries": [],
+      "summary": {
+        "passed": 108,
+        "failed": 0,
+        "accepted": 41,
+        "rejected": 67,
+        "paidCalls": 0,
+        "appWorkingTreeUnchanged": true,
+        "sourceFilesMatched": 32
+      }
+    },
+    {
+      "name": "uc-02",
+      "command": ["node", "--import", "tsx", "tools/uc-02/verify.mjs"],
+      "exitCode": 0,
+      "signal": null,
+      "error": null,
+      "timedOut": false,
+      "log": "uc-02.log",
+      "logSha256": "1835788378ed948e0743fabca9d7eb0af20ec3351546058bfdc719bfee374e86",
+      "testSummaries": [],
+      "summary": {
+        "passed": 93,
+        "failed": 0,
+        "accepted": 77,
+        "rejected": 16,
+        "paidCalls": 0,
+        "appWorkingTreeUnchanged": true,
+        "sourceFilesMatched": 32
+      }
+    },
+    {
+      "name": "uc-03",
+      "command": ["node", "--import", "tsx", "tools/uc-03/verify.mjs"],
+      "exitCode": 0,
+      "signal": null,
+      "error": null,
+      "timedOut": false,
+      "log": "uc-03.log",
+      "logSha256": "89342fdba4e31b9b12fa2f99f21ed8cdc8bff0fce45cfcf8ba8bd4b0bca2655c",
+      "testSummaries": [],
+      "summary": {
+        "passed": 112,
+        "failed": 0,
+        "accepted": 28,
+        "rejected": 84,
+        "paidCalls": 0,
+        "appWorkingTreeUnchanged": true,
+        "sourceFilesMatched": 32
+      }
+    },
+    {
+      "name": "int-01",
+      "command": ["node", "--import", "tsx", "tools/int-01/verify.mjs"],
+      "exitCode": 0,
+      "signal": null,
+      "error": null,
+      "timedOut": false,
+      "log": "int-01.log",
+      "logSha256": "532cb47674ccf0619fb8587d7bb22f439160c64d2f1df233b969cb9600b9414d",
+      "testSummaries": [],
+      "summary": {
+        "cases": 48,
+        "transportRequests": 176,
+        "terminalFailureReplays": 16,
+        "paidCalls": 0
+      }
+    },
+    {
+      "name": "storage",
+      "command": [
+        "node",
+        "--import",
+        "tsx",
+        "--test",
+        "--test-reporter=tap",
+        "--test-concurrency=1",
+        "tests/integration/storage/store.integration.ts",
+        "tests/integration/ingestion/indexing.integration.ts"
+      ],
+      "exitCode": 0,
+      "signal": null,
+      "error": null,
+      "timedOut": false,
+      "log": "storage.log",
+      "logSha256": "3121d29b8f195add36dfa90fe0e1dabd561e003ce805e95581481389390a9722",
+      "testSummaries": [
+        {
+          "name": "tests",
+          "count": 10
+        },
+        {
+          "name": "pass",
+          "count": 10
+        },
+        {
+          "name": "fail",
+          "count": 0
+        },
+        {
+          "name": "cancelled",
+          "count": 0
+        },
+        {
+          "name": "skipped",
+          "count": 0
+        }
+      ]
+    },
+    {
+      "name": "retrieval-pipelines",
+      "command": [
+        "node",
+        "--import",
+        "tsx",
+        "--test",
+        "--test-reporter=tap",
+        "--test-concurrency=1",
+        "tests/integration/retrieval/retrieval.integration.ts",
+        "tests/integration/retrieval/rubric.integration.ts",
+        "tests/integration/pipelines/single-stage.integration.ts",
+        "tests/integration/pipelines/adaptive.integration.ts",
+        "tests/integration/pipelines/test-01.integration.ts"
+      ],
+      "exitCode": 0,
+      "signal": null,
+      "error": null,
+      "timedOut": false,
+      "log": "retrieval-pipelines.log",
+      "logSha256": "5cb311917d54f708d4464f498bc1b82b0016e6030e813efc2974fb78d210d30e",
+      "testSummaries": [
+        {
+          "name": "tests",
+          "count": 17
+        },
+        {
+          "name": "pass",
+          "count": 17
+        },
+        {
+          "name": "fail",
+          "count": 0
+        },
+        {
+          "name": "cancelled",
+          "count": 0
+        },
+        {
+          "name": "skipped",
+          "count": 0
+        }
+      ]
+    },
+    {
+      "name": "adaptive-retries",
+      "command": [
+        "node",
+        "--import",
+        "tsx",
+        "--test",
+        "--test-reporter=tap",
+        "tests/integration/pipelines/adaptive.integration.ts"
+      ],
+      "exitCode": 0,
+      "signal": null,
+      "error": null,
+      "timedOut": false,
+      "log": "adaptive-retries.log",
+      "logSha256": "3fdeadccfbe1f82e460b6c7869b8bdb14cdb8a15717fa02114d4060990411c29",
+      "testSummaries": [
+        {
+          "name": "tests",
+          "count": 2
+        },
+        {
+          "name": "pass",
+          "count": 2
+        },
+        {
+          "name": "fail",
+          "count": 0
+        },
+        {
+          "name": "cancelled",
+          "count": 0
+        },
+        {
+          "name": "skipped",
+          "count": 0
+        }
+      ]
+    }
+  ],
+  "sourceBindings": {
+    "package.json": "a4077991056825aa2341c81a75110ec1f08252c9e8562789abdb4ab4a60dd3ac",
+    "eslint.config.mjs": "9ea8a68ae92ab1f0c0d299fccce55fda2ebb9c49082ef9fb2d9864c2f815d1b2",
+    "tools/test-01/run.mjs": "2eca960f1e19deb272c2e76077116a28bc4538df335af9ec73819ffbd4bbc1bb",
+    "tools/test-01/source-manifest.json": "c20cbace47994e854e321447f1d7977d1310599134a9b65178a07d3b9c5a5967",
+    "tools/test-01/eval-binding-audit.json": "345d7a06e29bd163aafb984c120f108b69ab6bbfc3027bf99704f4295efa26ca",
+    "tools/uc-01/verify.mjs": "0f37cd80298bb8461b3838402e2f956c08e381bb597ea000a41e8752e9474833",
+    "tools/uc-02/verify.mjs": "a7e59078f4b3484d1bc4ea6373694f1b8a7755a508dd9c1272271de755e51347",
+    "tools/uc-03/verify.mjs": "1facb6bf4cb919abb5e6a2a9d3fb5df5e45dfb4dc48f8900b647a809ca7f0f10",
+    "tests/unit/evaluation/runtime-accounting.test.ts": "fb58cc823a5156f4cd93bfc183ebfa3fb5c63fbacaf0c308424702925d962ad1",
+    "tests/integration/pipelines/test-01.integration.ts": "a0c806496de208086bfd6b7cbb1b407b8367bd0b41949e9397cbf1d456395c2e",
+    "research/evaluation/eval-01-v1/manifest.json": "85fea403cda194c4c41bb337da478dfc6fc2782605b400b9b05559d7d4d90f97"
+  },
+  "paidProviderCalls": 0,
+  "judgeCalls": 0,
+  "smokeExecuted": false,
+  "applicationDatabaseWrites": 0,
+  "disposableQdrantWrites": true,
+  "persistentCorpusIndexMutations": 0,
+  "sourceRuntimeChanged": false,
+  "datasetMetricPolicyRubricQrelsChanged": false,
+  "mainFreezeReady": false,
+  "bindingAudits": {
+    "app": "tools/test-01/source-manifest.json",
+    "eval": "tools/test-01/eval-binding-audit.json"
+  },
+  "limitations": [
+    "Provider model memakai fixture; kualitas semantik, actual billing dan served revision tidak diverifikasi.",
+    "Node aktual 24.22.1; pin 24.22.3 belum dijalankan pada sesi ini.",
+    "Snapshot CON-01/UC/INT/EVAL historis dipertahankan; EVAL manifest yang belum freeze diperbaiki pada sebelas binding source committed.",
+    "Dua assignment subagent tidak memiliki tool filesystem; pekerjaan ditangani agent utama, tanpa independent review dari assignment tersebut.",
+    "TEST-02, OPS-01, human/judge calibration, pilot dan freeze bukan hasil TEST-01."
+  ]
+}

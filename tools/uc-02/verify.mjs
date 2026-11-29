@@ -12,7 +12,10 @@ const root = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 const app = resolve(process.env.KOTOBA_APP ?? join(root, '../kotoba-hub'));
 const requireApp = createRequire(join(app, 'package.json'));
 const manifest = JSON.parse(
-  await readFile(join(root, 'contracts/v1/source-manifest.json'), 'utf8'),
+  await readFile(
+    process.env.KOTOBA_SOURCE_MANIFEST ?? join(root, 'contracts/v1/source-manifest.json'),
+    'utf8',
+  ),
 );
 const status = () =>
   execFileSync('git', ['--no-optional-locks', '-C', app, 'status', '--porcelain=v1'], {

@@ -1,0 +1,85 @@
+{
+  "task": "TEST-01",
+  "audited_on": "2026-11-29",
+  "repository": "kotoba-hub",
+  "commit": "6be2bd24aca48198f989d19bd8eb470bb07a5fb4",
+  "baselineManifest": "contracts/v1/source-manifest.json",
+  "baselineCommit": "7cd3869d327fa89a45548c0736d3c42998bc6c03",
+  "scope": "READ_ONLY_CURRENT_VALIDATORS_AFTER_INT_01_NOT_DOMAIN_CONTRACT_CHANGE",
+  "changedSinceBaseline": [
+    {
+      "path": "src/backend/shared/application/services/requests/ai-request.ts",
+      "previousSha256": "5dbff1a4c90494f4411fef365d01369cfaa831528edbc716ad55b94c94d665b7",
+      "currentSha256": "73d9fdba9bdb245c995a571a84d378415dde18066c62f74364f2db5e17faad4f"
+    },
+    {
+      "path": "src/backend/shared/application/services/impl/ai.service.impl.ts",
+      "previousSha256": "ece3887f24554ae5aec066d687a636984f470740406928f28f5bc4d7cc6eb6e8",
+      "currentSha256": "7bb2860469d0437c909ca5cbc0743ce363d16dfa2678c469b75343ec485d6616"
+    },
+    {
+      "path": "src/backend/shared/domain/repositories/ai-request-log.repository.ts",
+      "previousSha256": "713f39dae7b338cf8dcab1d4a29134de35683c05177f637ef001b0b30583ea7e",
+      "currentSha256": "80de654c78c37e03c914d605153d1e57c28e4585a89a3daca7a8b24df628ae67"
+    },
+    {
+      "path": "src/backend/shared/infrastructure/di/index.ts",
+      "previousSha256": "2b09920259bb8121b43e0b58e627c34c881fcd793edb9a5016f0d12dbdf1b6b6",
+      "currentSha256": "b25e7e251d8af17750570129b61e6bcdc3a6a03898029bdde66af5344feac0b1"
+    },
+    {
+      "path": "src/backend/practice/application/services/impl/practice.service.impl.ts",
+      "previousSha256": "1862309147f329da34c118148bc6b9f5af27dcc64fe74008f209fb165682ce62",
+      "currentSha256": "f074f52d772277d65e6a728346c309461f46d3460b9b6a13e240f59d30f1311c"
+    },
+    {
+      "path": "src/backend/personalization/application/services/impl/assessment.service.impl.ts",
+      "previousSha256": "672da95d659a7a132114e0970c69ab5d1ca8f0b59c60ab8bbcb24652b6b25bf1",
+      "currentSha256": "8a12bafddf8e5fd746e5f282d1bea23d126e4550d4d0178aeac9f7ddaf0c1963"
+    }
+  ],
+  "addedSinceBaseline": [
+    "src/backend/shared/application/helpers/ai-validation.ts",
+    "src/backend/shared/application/services/impl/rag-ai.service.impl.ts",
+    "src/backend/shared/application/ports/rag-execution.port.ts",
+    "src/backend/shared/domain/exceptions/rag-failure.ts",
+    "src/backend/shared/interface/secondary/ai/rag-http.adapter.ts",
+    "src/backend/shared/interface/secondary/ai/rag-contract/http.schema.json",
+    "src/backend/shared/interface/secondary/ai/rag-contract/domain.schema.json",
+    "src/backend/shared/infrastructure/config/rag-env.ts"
+  ],
+  "files": {
+    "package.json": "99899c8c8cba7e23688458c618047d6169b05eca0ac83f81a281387e362284b5",
+    "bun.lock": "397ef8ab3a6dda26b7dc11b3c81224ae8d876841690493ddfbaa1a63513c9f39",
+    "tsconfig.json": "7bd35331dfcce82853dd473dbb39b36526635da514fa7b491895fd039d062140",
+    "src/backend/shared/application/helpers/ai-schemas.ts": "16e933668af72b4428802b44b6c7759311736dea6df3261f7addc86097a4a916",
+    "src/backend/shared/application/helpers/ai-templates.ts": "795f2a97eee3af62b334941bc94be419ea954f2c83820ec690bdb5ec5412b33f",
+    "src/backend/shared/application/services/requests/ai-request.ts": "73d9fdba9bdb245c995a571a84d378415dde18066c62f74364f2db5e17faad4f",
+    "src/backend/shared/application/services/responses/ai-response.ts": "73c7a31b48868253192953209288180f831df51b03e67047eeaf978bdcbcc1cf",
+    "src/backend/shared/application/services/ai.service.ts": "2460056137b47c7a35386bc685794bafb97dcf75ca85facad4dd23bc6b5b5e29",
+    "src/backend/shared/application/services/impl/ai.service.impl.ts": "7bb2860469d0437c909ca5cbc0743ce363d16dfa2678c469b75343ec485d6616",
+    "src/backend/shared/application/ports/ai-provider.port.ts": "966cb96ec5c8dc4f8b1ef2922f7a77a3bd0c88dba3e3682ec71265f0261456e6",
+    "src/backend/shared/domain/exceptions/ai-failure.ts": "cb6dad091a0b0e471a9701c30902ac0244ba3d7fb78999734d3738a8b878a2aa",
+    "src/backend/shared/domain/repositories/ai-request-log.repository.ts": "80de654c78c37e03c914d605153d1e57c28e4585a89a3daca7a8b24df628ae67",
+    "src/backend/shared/interface/secondary/ai/openai-provider.ts": "8d35276a3f6b32555c03352aeea799197bcac6c3ec7625da82ba61653ba0afb3",
+    "src/backend/shared/interface/secondary/persistence/drizzle-ai-request-log.repository.ts": "9fb483d26e313bf1c505239ca3392f443d191ffdfd219658f331359065c9d350",
+    "src/backend/shared/infrastructure/config/ai-env.ts": "b59eb39353b028c5346d27d7f85ab98ea51c02de9e570a0ff90fdbabe7a70e50",
+    "src/backend/shared/infrastructure/di/index.ts": "b25e7e251d8af17750570129b61e6bcdc3a6a03898029bdde66af5344feac0b1",
+    "src/backend/shared/infrastructure/database/ai-schema.ts": "9ee2bee8b7cd4987e3ce1e74ff334bd70a39ae20b4b0d806f8d8ea8cd223accb",
+    "src/backend/practice/interface/secondary/ai/practice-ai.adapter.ts": "dc49017edf26c8f54986992a5831cb4187f600a70f2c5bfe5951a6d0b7428833",
+    "src/backend/practice/application/services/impl/practice.service.impl.ts": "f074f52d772277d65e6a728346c309461f46d3460b9b6a13e240f59d30f1311c",
+    "src/backend/practice/infrastructure/di/index.ts": "586fda6c06bff3e6bd6d064246efbce185b55650c72f0aeb19b1f03a7a149d2a",
+    "src/backend/personalization/interface/secondary/ai/placement-normalization.adapter.ts": "f2a5dfb0f7a24ff88546b1bb8043d38679efcd8e7464e17e440450323fe32980",
+    "src/backend/personalization/application/services/impl/assessment.service.impl.ts": "8a12bafddf8e5fd746e5f282d1bea23d126e4550d4d0178aeac9f7ddaf0c1963",
+    "src/backend/personalization/application/services/impl/recommendation.service.impl.ts": "cbe3165c6773781fc067531b03dc029c34a46d5c324c9c6967177b1a1d095d5b",
+    "src/backend/personalization/infrastructure/di/index.ts": "fa1bce8e6a503592738308e41bd1b5b140cb29d3d1f3aaa31033f89c5bcf4193",
+    "src/backend/shared/application/helpers/ai-validation.ts": "386f8c562699417cdc6c1c0b5e56c46c0fba5aec327eb761090d53b8d64b0581",
+    "src/backend/shared/application/services/impl/rag-ai.service.impl.ts": "210812155ddffacd8f13bfaf02643b13339d1841038c149d808c46110ce4b771",
+    "src/backend/shared/application/ports/rag-execution.port.ts": "41ae4e04c9d31efd79198087c11cd1edbe4505e0953cfe40ff445cf206f2b836",
+    "src/backend/shared/domain/exceptions/rag-failure.ts": "992da3daa2c8441ea6fac08f0ecf0603f637c303d61a514a2571e665363a8cc8",
+    "src/backend/shared/interface/secondary/ai/rag-http.adapter.ts": "2020192f607647b79bcdf84ea188706124cc2a919d1fd228cc629c9377a989c5",
+    "src/backend/shared/interface/secondary/ai/rag-contract/http.schema.json": "ded8cb3f4c97b546561eba07497160d40f3f23b44c723674e2c0aecb117f9f86",
+    "src/backend/shared/interface/secondary/ai/rag-contract/domain.schema.json": "dd30836f920f73d62e65621569ec5162acef00a5d5fc03e5494c43b76dc64e6c",
+    "src/backend/shared/infrastructure/config/rag-env.ts": "558394167cee03d74ca4a6d5954eaa6d3cf105118140a36f460fd5faac2a80d9"
+  }
+}

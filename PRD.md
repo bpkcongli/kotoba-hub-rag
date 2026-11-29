@@ -1,6 +1,6 @@
 # Product Requirements Document — KotobaHub RAG
 
-Versi 0.34 · 29 November 2026 · Status: desain dengan fondasi runtime BOOT-01, kontrak CON-01 dan protokol planning RES-01 yang diamendemen [v2-dense](docs/research/RES-02-dense-amendment.md). DOC-INF-03 memilih HF Serverless dan dense wajib/sparse opsional; smoke endpoint dense/pair rerank tersedia, INF-01 DONE menurut acceptance 24 November 2026, protokol belum freeze dan eksperimen belum dijalankan.
+Versi 0.35 · 29 November 2026 · Status: desain dengan fondasi runtime BOOT-01, kontrak CON-01 dan protokol planning RES-01 yang diamendemen [v2-dense](docs/research/RES-02-dense-amendment.md). DOC-INF-03 memilih HF Serverless dan dense wajib/sparse opsional; smoke endpoint dense/pair rerank tersedia, INF-01 DONE menurut acceptance 24 November 2026, protokol belum freeze dan eksperimen belum dijalankan.
 
 [REF-01](docs/architecture/REF-01-ddd-refactor.md) menyediakan boundary DDD sebelum API-01: modul knowledge/RAG/execution/observability, kontrak application service/consumer-owned ports, adapter terisolasi dan composition per modul. `RequestFingerprint` menjaga digest idempotency existing; schema trace memiliki kontrak serialisasi tersendiri agar tidak bergantung pada implementasi policy RAG. Checks dependency dan regresi menjaga perilaku, ledger serta kontrol penelitian. Endpoint operasi/auth/replay HTTP tersedia pada [API-01](docs/api/API-01-http.md); ownership profil/mastery dan grading objective tetap di KotobaHub.
 
@@ -199,6 +199,8 @@ Analisis utama merangkum pengulangan per kasus sebelum perbandingan berpasangan,
 | Tiga mode mendapat budget/validator berbeda | `EXP-02`: pemeriksaan manifest, context cap, prompt/schema, client timeout, dan retry policy sebelum freeze. |
 
 Stack dan prioritas API sudah dipilih pada DEC-01/DOC-INF-02. RES-01 menyelaraskan outcome primer serta batas penelitian dari TA 3.10.6 dan menetapkan failure/missing policy perencanaan. Yang masih terbuka: provider/endpoint aktual per operasi, region/retensi/budget, bukti served revision, limit/tarif API; pilot top-k/pool, threshold routing, chunk token/overlap, batch/precision yang dapat dikendalikan, kapasitas/deadline/runtime budgets; rubric/applicability komposit, endpoint retrieval sulit, padanan effect size nonparametrik, jenis ICC/judge dan detail analysis plan. Semua menjadi gate sebelum main, bukan alasan mengubah batas angka setelah melihat hasil. SKU/dependency GPU hanya jika handler sendiri dipilih. Ukuran awal app/Qdrant 2 vCPU/4 GiB adalah startup smoke, bukan kapasitas produksi. Gate/owner ada pada RES-01 dan breakdown; bukan isi register tech debt.
+
+[TEST-01](docs/verification/TEST-01-suite.md) menyediakan verifikasi unit/kontrak/integrasi lintas retrieval, router, context, schema, retry dan accounting. Runner lengkap memakai provider fixture, validator KotobaHub aktual secara read-only dan Qdrant disposable; 12 skenario baru menghubungkan runtime dengan trace/ledger/evaluator dan tiga skenario Qdrant menguji kegagalan batch rerank. Binding source pasca-INT-01 serta refresh sebelas hash EVAL-01 dicatat terpisah tanpa mengubah dataset/policy metrik atau bukti historis. Hasil ini tidak menutup TEST-02, OPS-01 atau gate freeze.
 
 ## 9. Kriteria selesai
 

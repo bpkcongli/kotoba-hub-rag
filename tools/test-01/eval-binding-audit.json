@@ -1,0 +1,72 @@
+{
+  "task": "TEST-01",
+  "date": "2026-11-29",
+  "scope": "PREEXISTING_COMMITTED_EVAL_BINDING_MISMATCH",
+  "baselineCommit": "bd546fd9e11c3e28ab8c7783cdea7974ff90e572",
+  "previousManifestSha256": "f27a4fe8769fc6c6f38d4befe92946cba51ce741d98c68d872806316881daabb",
+  "files": [
+    {
+      "path": "tests/unit/evaluation/batch.test.ts",
+      "previousPinnedSha256": "872f626eb7405db9f902dfd5de20716147c3d6717ed6842ff5342e4646d3ca85",
+      "observedCommittedSha256": "2cfeafc3001b8cea5e6b9fbfb5d1722f4f3fc2af8678bccb1d254f1a37dd6941"
+    },
+    {
+      "path": "tests/unit/evaluation/operational-trace.test.ts",
+      "previousPinnedSha256": "810e19956709cc150b130e6c2d35bfdb89f15fc6af7e9314ff40f619635f00ee",
+      "observedCommittedSha256": "2a717e0bad2306125cc97c6bdbc4ee1d941c30ccb99318a3aea9edeefbd32673"
+    },
+    {
+      "path": "tests/unit/evaluation/quality-routing.test.ts",
+      "previousPinnedSha256": "c4a7c19651532d5ec80df871c255503da87adb5de4f7b0fbdbf5c1a5694f908f",
+      "observedCommittedSha256": "a012623fe5749e8a1a90d6c62d5ddb9ac3482e37b830a9d4374577352bbbddfe"
+    },
+    {
+      "path": "tests/unit/evaluation/retrieval.test.ts",
+      "previousPinnedSha256": "fbb87b929d92dbe760015c87cae90dbf35b7517a16b81fe04d0e914553e34821",
+      "observedCommittedSha256": "3c49ffba9d1084647c504215a7230f217c0c6a202fbcf7cfdcf739b9d55e7b15"
+    },
+    {
+      "path": "tools/eval-01/batch.ts",
+      "previousPinnedSha256": "25f3e2e9b3dd9b8b7d960c5fa5af8f62cd074f94c7d66154b94c18bef0dd473d",
+      "observedCommittedSha256": "ffeeea4d69812c31f096602f146b71d5af382787ba4ba5f6e58d98b641397485"
+    },
+    {
+      "path": "tools/eval-01/cli.ts",
+      "previousPinnedSha256": "1c8387b583ee8929b5ef9ee1b24904155c7241713371510284c70a122c3a6025",
+      "observedCommittedSha256": "7a9b7b6804741ab0a6930e10600d6790ec16ade0793f69cd3869cb331bb9007b"
+    },
+    {
+      "path": "tools/eval-01/operational.ts",
+      "previousPinnedSha256": "35950efa5284969ae44373c0b81c596466c049fe57cc248c15972e3cb742f74b",
+      "observedCommittedSha256": "07ba5bb8b3af1f187a0a2d34385a8ea7ad1a53bf837485c60a0344107102f302"
+    },
+    {
+      "path": "tools/eval-01/quality.ts",
+      "previousPinnedSha256": "04e1e1282349cbcd000bd678ad2bf26eb8345c71190d2d5aff2eca0e3ddc3bb9",
+      "observedCommittedSha256": "98cac9d7446de95246b507db9131a3c0b83d36f3af39c74e04bb2a7b0dabe2c1"
+    },
+    {
+      "path": "tools/eval-01/retrieval.ts",
+      "previousPinnedSha256": "1eaa0a05936c5b3a5dc708c8593161451987886f87f3a0189f81f6fb9df17133",
+      "observedCommittedSha256": "e4e91624e0dbad5090bc55db3906c57c23dfd57baf18611a9c8583da771d80a4"
+    },
+    {
+      "path": "tools/eval-01/trace.ts",
+      "previousPinnedSha256": "87c3ba84e90c4b3d1b44dc5fae155d822bae693ca428254c0d572c1c59cbc515",
+      "observedCommittedSha256": "a36cf604b587d4f97cbaacac67a192dff54fe3518725c4a17ede055af84fb7da"
+    },
+    {
+      "path": "tools/eval-01/verify.mjs",
+      "previousPinnedSha256": "d886a221b3f460ba221f6420a9dc1bb19bf55fd9b1ef9eb8a49f6e282708310b",
+      "observedCommittedSha256": "ad97615c9bc6cd2f44650d1531ccbd472240efdbc7a33d6efdfd7dfb67595464"
+    }
+  ],
+  "allOtherPinnedFilesMatched": true,
+  "reason": "npm run check gagal sebelum menjalankan suite TEST-01 karena sebelas binding EVAL-01 tidak cocok dengan source yang sudah committed pada baseline.",
+  "evidence": "Source saat ini ditinjau dan regression EVAL-01 dijalankan ulang. Source/test EVAL-01 existing tidak diubah oleh TEST-01. Isi lama yang menghasilkan hash sebelumnya tidak direkonstruksi; tidak ada klaim bahwa perbedaannya hanya formatting.",
+  "datasetPolicyRubricQrelsChanged": false,
+  "existingEvaluatorSourceChangedByTest01": false,
+  "historicalVerificationChanged": false,
+  "mainFreezeReady": false,
+  "refreshedManifestSha256": "85fea403cda194c4c41bb337da478dfc6fc2782605b400b9b05559d7d4d90f97"
+}

@@ -66,6 +66,8 @@ npm start
 
 Format runtime mengikuti `.prettierrc.json`. Jalankan `npm run format` untuk menerapkan format atau `npm run format:check` untuk memeriksanya; pemeriksaan ini juga masuk `npm run check`.
 
+[TEST-01](docs/verification/TEST-01-suite.md) menyediakan `npm run test:test01` untuk checks offline, validator KotobaHub aktual secara read-only dan 29 test integrasi pada Qdrant sementara. Jalankan `test:test01:offline`, `test:test01:contracts` atau `test:test01:integration` untuk kelompok terpisah; run lengkap memerlukan Docker dan checkout aplikasi (`KOTOBA_APP`, default `../kotoba-hub`) beserta dependency-nya. Seluruh provider dimock; tidak ada smoke berbayar. Log/binding/status cleanup disimpan per invocation pada `artifacts/test-01/`. Snapshot source aplikasi TEST-01 mencakup perubahan INT-01 tanpa menimpa snapshot CON-01.
+
 Struktur `tests/` mengikuti tanggung jawab modul di `src/`:
 
 - `unit/<fitur>/`: test app, shared, tooling, adapters, contracts, storage, ingestion, observability, generation, retrieval, context dan pipelines. `npm test` menemukan seluruh `*.test.ts` secara rekursif di sini.

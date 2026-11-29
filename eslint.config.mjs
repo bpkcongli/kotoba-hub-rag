@@ -16,14 +16,34 @@ const importOrder = [
 
 export default tseslint.config(
   {
+    files: ['tools/test-01/**/*.mjs'],
+    languageOptions: {
+      globals: {
+        setTimeout: 'readonly',
+        clearTimeout: 'readonly',
+        fetch: 'readonly',
+        AbortSignal: 'readonly',
+      },
+    },
+  },
+  {
     files: ['tools/ds-01/**/*.mjs'],
     languageOptions: { globals: { structuredClone: 'readonly' } },
   },
   {
-    files: ['tools/data-01/**/*.mjs', 'tools/ds-01/**/*.mjs', 'tools/eval-01/**/*.mjs'],
+    files: [
+      'tools/data-01/**/*.mjs',
+      'tools/ds-01/**/*.mjs',
+      'tools/eval-01/**/*.mjs',
+      'tools/test-01/**/*.mjs',
+    ],
     extends: [eslint.configs.recommended],
     languageOptions: {
-      globals: { Buffer: 'readonly', console: 'readonly', process: 'readonly' },
+      globals: {
+        Buffer: 'readonly',
+        console: 'readonly',
+        process: 'readonly',
+      },
     },
   },
   {
