@@ -54,7 +54,7 @@ def main() -> None:
         backup.mkdir(mode=0o700, exist_ok=True)
 
         (path / "deploy.json").write_text(json.dumps({"imageRepository": "docker.io/example/rag", "backupDirectory": str(backup),
-                                                    "minFreeDiskMiB": 8192, "maxContainerMemoryMiB": 3072}))
+                                                    "minFreeDiskMiB": 8192, "maxContainerMemoryMiB": 3584}))
         (path / "release.env").write_text(f"RAG_IMAGE={image}\n")
         (path / "app.env").write_text("API_SERVICE_TOKEN=ops01-fixture-token-long\nAPI_CORPUS_VERSION=uc-02-rubric-v3\nQDRANT_API_KEY=ops01-fixture-key\nUC02_RUBRIC_BUNDLE_SHA256=e437414b83779a496a2f937174db96f199c1e1b84cfe77dace94e4e618d02adf\nAPI_MAX_CONCURRENT=2\nHF_INFERENCE_ENABLED=false\nOPENAI_ENABLED=false\nQDRANT_ENABLED=false\nRETRIEVAL_ENABLED=false\n")
         (path / "qdrant.env").write_text("QDRANT__SERVICE__API_KEY=ops01-fixture-key\n")

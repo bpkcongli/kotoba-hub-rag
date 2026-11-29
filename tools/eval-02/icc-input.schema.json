@@ -1,0 +1,284 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "phase",
+    "provenance",
+    "datasetSha256",
+    "rubricSha256",
+    "judgeConfigSha256",
+    "humanRaterId",
+    "humanFrozenBeforeJudgeDisclosure",
+    "operation",
+    "metric",
+    "rows"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "eval-02-agreement-input-v1"
+    },
+    "phase": {
+      "enum": [
+        "PILOT_CALIBRATION",
+        "MAIN_AUDIT"
+      ]
+    },
+    "provenance": {
+      "enum": [
+        "OBSERVED_RATINGS",
+        "SYNTHETIC_TEST"
+      ]
+    },
+    "datasetSha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "rubricSha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "judgeConfigSha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "humanRaterId": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200
+    },
+    "humanFrozenBeforeJudgeDisclosure": {
+      "type": "boolean"
+    },
+    "operation": {
+      "enum": [
+        "generate",
+        "evaluate",
+        "normalize",
+        "recommend",
+        "PARENT"
+      ]
+    },
+    "metric": {
+      "enum": [
+        "faithfulness",
+        "answer_correctness",
+        "target_skill_adherence",
+        "difficulty_fit",
+        "response_relevancy",
+        "profile_alignment",
+        "syllabus_compliance",
+        "Q"
+      ]
+    },
+    "rows": {
+      "type": "array",
+      "maxItems": 10000,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "unitId",
+          "caseId",
+          "mode",
+          "repetition",
+          "stratum",
+          "human",
+          "judge"
+        ],
+        "properties": {
+          "unitId": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 200
+          },
+          "caseId": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 200
+          },
+          "mode": {
+            "enum": [
+              "LLM_ONLY",
+              "SINGLE_STAGE",
+              "ADAPTIVE"
+            ]
+          },
+          "repetition": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 5
+          },
+          "stratum": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 200
+          },
+          "human": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "status",
+              "value",
+              "numerator",
+              "denominator",
+              "reason"
+            ],
+            "properties": {
+              "status": {
+                "enum": [
+                  "OK",
+                  "NOT_APPLICABLE",
+                  "NOT_EVALUABLE"
+                ]
+              },
+              "value": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0,
+                "maximum": 1
+              },
+              "numerator": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0
+              },
+              "denominator": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0
+              },
+              "reason": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "allOf": [
+              {
+                "if": {
+                  "properties": {
+                    "status": {
+                      "const": "OK"
+                    }
+                  }
+                },
+                "then": {
+                  "properties": {
+                    "value": {
+                      "type": "number"
+                    },
+                    "reason": {
+                      "type": "null"
+                    }
+                  }
+                },
+                "else": {
+                  "properties": {
+                    "value": {
+                      "type": "null"
+                    },
+                    "reason": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 4000
+                    }
+                  }
+                }
+              }
+            ]
+          },
+          "judge": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "status",
+              "value",
+              "numerator",
+              "denominator",
+              "reason"
+            ],
+            "properties": {
+              "status": {
+                "enum": [
+                  "OK",
+                  "NOT_APPLICABLE",
+                  "NOT_EVALUABLE"
+                ]
+              },
+              "value": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0,
+                "maximum": 1
+              },
+              "numerator": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0
+              },
+              "denominator": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0
+              },
+              "reason": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "allOf": [
+              {
+                "if": {
+                  "properties": {
+                    "status": {
+                      "const": "OK"
+                    }
+                  }
+                },
+                "then": {
+                  "properties": {
+                    "value": {
+                      "type": "number"
+                    },
+                    "reason": {
+                      "type": "null"
+                    }
+                  }
+                },
+                "else": {
+                  "properties": {
+                    "value": {
+                      "type": "null"
+                    },
+                    "reason": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 4000
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

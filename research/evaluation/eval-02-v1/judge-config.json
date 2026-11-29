@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "eval-02-judge-config-v1",
+  "status": "PENDING_MODEL_SELECTION",
+  "purpose": "JUDGE_ONLY_SEPARATE_FROM_ONLINE_GENERATOR",
+  "provider": null,
+  "endpoint": null,
+  "model": null,
+  "requestedModelRevision": null,
+  "servedModelRevision": null,
+  "parameters": {
+    "temperature": null,
+    "seed": null,
+    "maxOutputTokens": null
+  },
+  "sdkRetries": 0,
+  "applicationRetries": 0,
+  "providerFallback": false,
+  "modeFallback": false,
+  "prompt": "research/evaluation/eval-02-v1/judge-prompt.txt",
+  "responseSchema": "tools/eval-02/judge-response.schema.json",
+  "rubric": "research/evaluation/eval-02-v1/rubric.json",
+  "accountingPhase": "JUDGE",
+  "usageUnknown": "null",
+  "costUnknown": "null",
+  "paidExecutionAuthorized": false,
+  "paidBudgetUsd": null,
+  "experimentFrozen": false,
+  "userDecision": {
+    "date": "2026-11-30",
+    "statement": "Biarkan model pending dahulu",
+    "outputsAndHumanRatings": "Belum tersedia"
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "schemaVersion": "eval-02-rubric-v1",
+  "status": "CANDIDATE_PENDING_RESEARCHER_AND_PILOT",
+  "supersedesForScoring": "research/datasets/ds-01-v2/rubric.json",
+  "datasetLabelsModified": false,
+  "primaryComponents": [
+    "faithfulness",
+    "answer_correctness",
+    "target_skill_adherence",
+    "difficulty_fit"
+  ],
+  "secondaryComponents": [
+    "response_relevancy",
+    "profile_alignment",
+    "syllabus_compliance"
+  ],
+  "weights": [
+    0.25,
+    0.25,
+    0.25,
+    0.25
+  ],
+  "noReweight": true,
+  "nonFaithfulnessScale": [
+    0,
+    0.5,
+    1
+  ],
+  "anchors": {
+    "0": "Kriteria tidak terpenuhi atau terdapat kesalahan inti: kunci salah, penilaian makna terbalik, klaim mastery tanpa dasar, atau rekomendasi di luar scope.",
+    "1": "Seluruh kriteria yang relevan terpenuhi; sebutkan bagian output dan dasar penilaiannya.",
+    "0.5": "Kriteria sebagian terpenuhi; tunjukkan kekurangan konkret yang tidak membatalkan seluruh fungsi keluaran."
+  },
+  "faithfulness": {
+    "formula": "supported assessable claims / all assessable claims",
+    "claimUnit": "Pernyataan faktual atomik tekstual atau terstruktur; inventaris seluruh pernyataan, termasuk kunci, koreksi, alasan rekomendasi, tuple dan klaim skill.",
+    "inventory": [
+      "SUPPORTED",
+      "UNSUPPORTED",
+      "UNASSESSABLE"
+    ],
+    "assessable": "SUPPORTED + UNSUPPORTED; UNASSESSABLE dilaporkan terpisah dengan alasan",
+    "noAssessableClaims": "NOT_EVALUABLE",
+    "basis": {
+      "LLM_ONLY": "Actual supplied domain input only",
+      "SINGLE_STAGE": "Actual supplied domain input and selected context only",
+      "ADAPTIVE": "Actual supplied domain input and selected context only"
+    },
+    "referencesAreSuppliedEvidence": false,
+    "unsupportedIsNotIncorrect": "Correctness dinilai terpisah terhadap reference; fakta benar yang tidak didukung tetap unsupported."
+  },
+  "operations": {
+    "generate": {
+      "id": "generate-v1",
+      "faithfulness": "Periksa setiap klaim terhadap supplied context dan selected evidence yang benar-benar diberikan.",
+      "answer_correctness": "Soal dapat dijawab, kunci benar, batas jumlah/type/difficulty/locale dipenuhi.",
+      "target_skill_adherence": "Gunakan target skill/katalog dan batas pada reference kasus; jangan menulis profil learner.",
+      "difficulty_fit": "Difficulty sesuai difficultyBand request dan scope level.",
+      "profile_alignment": "Konsisten dengan snapshot weak/mastered/mistakes; tidak mengubah state.",
+      "syllabus_compliance": "Hanya skill N5/N4 published dari katalog input.",
+      "response_relevancy": "Soal dan instruksi menjawab kebutuhan latihan yang diminta, tanpa materi pengalih."
+    },
+    "evaluate": {
+      "id": "evaluate-v1",
+      "faithfulness": "Periksa setiap klaim terhadap supplied context dan selected evidence yang benar-benar diberikan.",
+      "answer_correctness": "Bandingkan meaning/grammar/naturalness dan skor akhir dengan policy UC-02 serta reference kasus; skor learner bukan skor correctness evaluator.",
+      "target_skill_adherence": "Gunakan target skill/katalog dan batas pada reference kasus; jangan menulis profil learner.",
+      "difficulty_fit": "Kedalaman feedback/koreksi sesuai level learner dan konstruksi soal; bukan skor jawaban learner.",
+      "profile_alignment": "Konsisten dengan snapshot weak/mastered/mistakes; tidak mengubah state.",
+      "syllabus_compliance": "Hanya skill N5/N4 published dari katalog input.",
+      "response_relevancy": "Feedback menjawab respons learner serta alasan skor pada soal yang diberikan."
+    },
+    "normalize": {
+      "id": "normalize-v1",
+      "faithfulness": "Periksa setiap klaim terhadap supplied context dan selected evidence yang benar-benar diberikan.",
+      "answer_correctness": "Hanya klaim positif dari note yang dipetakan ke katalog; klaim kosong sah; confidence bukan konfirmasi mastery.",
+      "target_skill_adherence": "Gunakan target skill/katalog dan batas pada reference kasus; jangan menulis profil learner.",
+      "difficulty_fit": "NOT_APPLICABLE: normalisasi klaim tidak menghasilkan difficulty pedagogis.",
+      "profile_alignment": "Konsisten dengan snapshot weak/mastered/mistakes; tidak mengubah state.",
+      "syllabus_compliance": "Hanya skill N5/N4 published dari katalog input.",
+      "response_relevancy": "Klaim hanya mengekstrak isi note yang relevan; negasi, ragu dan klaim kosong ditangani."
+    },
+    "recommend": {
+      "id": "recommend-v1",
+      "faithfulness": "Periksa setiap klaim terhadap supplied context dan selected evidence yang benar-benar diberikan.",
+      "answer_correctness": "Tuple track/unit/lesson dan target skill sah, prioritas weak skill dapat dijelaskan.",
+      "target_skill_adherence": "Gunakan target skill/katalog dan batas pada reference kasus; jangan menulis profil learner.",
+      "difficulty_fit": "Sesuai kebutuhan remedial/standard/stretch pada reference evaluator; applicability final ditetapkan EVAL.",
+      "profile_alignment": "Konsisten dengan snapshot weak/mastered/mistakes; tidak mengubah state.",
+      "syllabus_compliance": "Hanya skill N5/N4 published dari katalog input.",
+      "response_relevancy": "Materi dan alasan membantu prioritas belajar dari snapshot profil yang diberikan."
+    }
+  },
+  "JapaneseEquivalence": [
+    "Terima parafrasa Jepang yang mempertahankan makna.",
+    "Terima variasi kana/kanji yang wajar sesuai policy/reference kasus.",
+    "Jangan menghukum variasi nama/profesi yang diizinkan reference.",
+    "Nilai naturalness terpisah dari makna dan grammar; grammar yang berbeda tidak otomatis salah bila ekuivalen."
+  ],
+  "locale": "Penjelasan EN/ID mengikuti request; teks Jepang dipertahankan. Nilai kesalahan bahasa yang nyata, bukan preferensi gaya penilai.",
+  "failures": "Expected rejection tanpa domain output => N/A. FAILED/TIMEOUT/UNKNOWN/NOT_EXECUTED atau rating hilang => NE. Tidak ada semantic 0 otomatis.",
+  "aggregation": "Use evaluateQualityChild/Parent EVAL-01. Normalize difficulty N/A; onboarding Q null tanpa reweight. Parent component mean hanya bila seluruh required children applicable dan scoreable.",
+  "emptyProfileSignals": "profile_alignment N/A dengan alasan bila tidak ada sinyal profil yang relevan; bukan skor satu otomatis.",
+  "humanValidation": "PENDING"
+}

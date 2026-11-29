@@ -1,0 +1,691 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "claims",
+    "ratings",
+    "rationale"
+  ],
+  "properties": {
+    "claims": {
+      "type": "array",
+      "maxItems": 2000,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "outputPointer",
+          "verdict",
+          "suppliedEvidenceIds",
+          "reason"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 4000
+          },
+          "outputPointer": {
+            "type": "string",
+            "pattern": "^/"
+          },
+          "verdict": {
+            "enum": [
+              "SUPPORTED",
+              "UNSUPPORTED",
+              "UNASSESSABLE"
+            ]
+          },
+          "suppliedEvidenceIds": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4000
+            }
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 4000
+          }
+        }
+      }
+    },
+    "ratings": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "faithfulness",
+        "answer_correctness",
+        "target_skill_adherence",
+        "difficulty_fit",
+        "response_relevancy",
+        "profile_alignment",
+        "syllabus_compliance"
+      ],
+      "properties": {
+        "faithfulness": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "status",
+            "value",
+            "numerator",
+            "denominator",
+            "reason"
+          ],
+          "properties": {
+            "status": {
+              "enum": [
+                "OK",
+                "NOT_APPLICABLE",
+                "NOT_EVALUABLE"
+              ]
+            },
+            "value": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 1
+            },
+            "numerator": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "denominator": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "reason": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "status": {
+                    "const": "OK"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "value": {
+                    "type": "number"
+                  },
+                  "reason": {
+                    "type": "null"
+                  }
+                }
+              },
+              "else": {
+                "properties": {
+                  "value": {
+                    "type": "null"
+                  },
+                  "reason": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 4000
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "answer_correctness": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "status",
+            "value",
+            "numerator",
+            "denominator",
+            "reason"
+          ],
+          "properties": {
+            "status": {
+              "enum": [
+                "OK",
+                "NOT_APPLICABLE",
+                "NOT_EVALUABLE"
+              ]
+            },
+            "value": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 1
+            },
+            "numerator": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "denominator": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "reason": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "status": {
+                    "const": "OK"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "value": {
+                    "type": "number"
+                  },
+                  "reason": {
+                    "type": "null"
+                  }
+                }
+              },
+              "else": {
+                "properties": {
+                  "value": {
+                    "type": "null"
+                  },
+                  "reason": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 4000
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "target_skill_adherence": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "status",
+            "value",
+            "numerator",
+            "denominator",
+            "reason"
+          ],
+          "properties": {
+            "status": {
+              "enum": [
+                "OK",
+                "NOT_APPLICABLE",
+                "NOT_EVALUABLE"
+              ]
+            },
+            "value": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 1
+            },
+            "numerator": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "denominator": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "reason": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "status": {
+                    "const": "OK"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "value": {
+                    "type": "number"
+                  },
+                  "reason": {
+                    "type": "null"
+                  }
+                }
+              },
+              "else": {
+                "properties": {
+                  "value": {
+                    "type": "null"
+                  },
+                  "reason": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 4000
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "difficulty_fit": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "status",
+            "value",
+            "numerator",
+            "denominator",
+            "reason"
+          ],
+          "properties": {
+            "status": {
+              "enum": [
+                "OK",
+                "NOT_APPLICABLE",
+                "NOT_EVALUABLE"
+              ]
+            },
+            "value": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 1
+            },
+            "numerator": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "denominator": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "reason": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "status": {
+                    "const": "OK"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "value": {
+                    "type": "number"
+                  },
+                  "reason": {
+                    "type": "null"
+                  }
+                }
+              },
+              "else": {
+                "properties": {
+                  "value": {
+                    "type": "null"
+                  },
+                  "reason": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 4000
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "response_relevancy": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "status",
+            "value",
+            "numerator",
+            "denominator",
+            "reason"
+          ],
+          "properties": {
+            "status": {
+              "enum": [
+                "OK",
+                "NOT_APPLICABLE",
+                "NOT_EVALUABLE"
+              ]
+            },
+            "value": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 1
+            },
+            "numerator": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "denominator": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "reason": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "status": {
+                    "const": "OK"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "value": {
+                    "type": "number"
+                  },
+                  "reason": {
+                    "type": "null"
+                  }
+                }
+              },
+              "else": {
+                "properties": {
+                  "value": {
+                    "type": "null"
+                  },
+                  "reason": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 4000
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "profile_alignment": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "status",
+            "value",
+            "numerator",
+            "denominator",
+            "reason"
+          ],
+          "properties": {
+            "status": {
+              "enum": [
+                "OK",
+                "NOT_APPLICABLE",
+                "NOT_EVALUABLE"
+              ]
+            },
+            "value": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 1
+            },
+            "numerator": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "denominator": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "reason": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "status": {
+                    "const": "OK"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "value": {
+                    "type": "number"
+                  },
+                  "reason": {
+                    "type": "null"
+                  }
+                }
+              },
+              "else": {
+                "properties": {
+                  "value": {
+                    "type": "null"
+                  },
+                  "reason": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 4000
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "syllabus_compliance": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "status",
+            "value",
+            "numerator",
+            "denominator",
+            "reason"
+          ],
+          "properties": {
+            "status": {
+              "enum": [
+                "OK",
+                "NOT_APPLICABLE",
+                "NOT_EVALUABLE"
+              ]
+            },
+            "value": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 1
+            },
+            "numerator": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "denominator": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "reason": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "status": {
+                    "const": "OK"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "value": {
+                    "type": "number"
+                  },
+                  "reason": {
+                    "type": "null"
+                  }
+                }
+              },
+              "else": {
+                "properties": {
+                  "value": {
+                    "type": "null"
+                  },
+                  "reason": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 4000
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "rationale": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "faithfulness",
+        "answer_correctness",
+        "target_skill_adherence",
+        "difficulty_fit",
+        "response_relevancy",
+        "profile_alignment",
+        "syllabus_compliance"
+      ],
+      "properties": {
+        "faithfulness": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4000
+        },
+        "answer_correctness": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4000
+        },
+        "target_skill_adherence": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4000
+        },
+        "difficulty_fit": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4000
+        },
+        "response_relevancy": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4000
+        },
+        "profile_alignment": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4000
+        },
+        "syllabus_compliance": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4000
+        }
+      }
+    }
+  }
+}

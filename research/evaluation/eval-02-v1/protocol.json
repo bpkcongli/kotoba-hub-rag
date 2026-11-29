@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "eval-02-protocol-v1",
+  "status": "PROPOSED_PENDING_RESEARCHER",
+  "date": "2026-11-30",
+  "datasetVersion": "ds-01-pilot-v2",
+  "calibrationSplit": "PILOT_ONLY",
+  "pilot": {
+    "cases": 24,
+    "repetitions": 1,
+    "repetitionStatus": "PROPOSED_NOT_RUN_AUTHORIZATION",
+    "parentUnits": 72,
+    "childSlots": 96,
+    "ratingsObserved": 0,
+    "seed": "eval-02-v1-pilot-proposed-20261130"
+  },
+  "icc": {
+    "model": "TWO_WAY_MIXED_FIXED_HUMAN_AND_FIXED_JUDGE",
+    "definition": "ABSOLUTE_AGREEMENT",
+    "type": "SINGLE_MEASUREMENT",
+    "notation": "ICC(A,1)",
+    "formula": "(MSR-MSE)/(MSR+(k-1)*MSE+k/n*(MSC-MSE)); k=2",
+    "negativeValues": "RETAIN",
+    "degenerate": "NOT_EVALUABLE",
+    "threshold": 0.75,
+    "thresholdBasis": "THESIS_POINT_ESTIMATE_NOT_LOWER_CI",
+    "groups": "operation x component; parent Q separately. Never pool components as independent targets.",
+    "ci": {
+      "confidence": 0.95,
+      "method": "STRATIFIED_CASE_CLUSTER_PERCENTILE_TYPE7",
+      "strata": "use_case x complexity",
+      "replicates": 10000,
+      "seed": "eval-02-v1-icc-bootstrap-proposed-20261130",
+      "undefinedReplicatePolicy": "WITHHOLD_CI_IF_ANY_UNDEFINED_AND_REPORT_COUNTS",
+      "policyStatus": "CONSERVATIVE_PROPOSAL_REQUIRES_RESEARCHER",
+      "includes": "All actually rated modes/repetitions/children within sampled case. Never invent unreviewed repetitions.",
+      "familyDependence": "DS02 family/overlap audit required before main freeze; case bootstrap does not resolve cross-case family dependence."
+    }
+  },
+  "mainReview": {
+    "scheduledParents": 1800,
+    "fraction": 0.2,
+    "selectedParents": 360,
+    "selectedChildSlots": 480,
+    "strata": 36,
+    "scheduledParentsPerStratum": 50,
+    "selectedDistinctCasesPerStratum": 10,
+    "seed": "eval-02-v1-main-review-proposed-20261130",
+    "algorithm": "SHA256(seed,caseId) orders ten cases per usecase/complexity; assign repetitions 1..5 twice; same repetition in all three modes.",
+    "selectedFailuresReplaced": false,
+    "identityKey": "Private cryptographic random key, HMAC-SHA256 IDs, separate human sheet without mapping or judge scores",
+    "humanRatingsFrozenBeforeJudgeDisclosure": true,
+    "outputPackets": "Pending EXP00 observed outputs/evidence, presentation scrub and leakage review",
+    "scoreBlindingLimitation": "Source/citation/style may reveal treatment indirectly; never alter meaning to conceal it."
+  },
+  "manualFallback": {
+    "trigger": "ICC below0.75 or non-evaluable => pilot recalibration OR manual quality scoring; never retune on main",
+    "scheduledParentCapacity": 1800,
+    "scheduledChildCapacity": 2400,
+    "reviewedSampleAloneInsufficient": true,
+    "humanCapacityConfirmed": false,
+    "secondsPerChild": null,
+    "totalHours": null,
+    "formula": "2400 * measured_seconds_per_child / 3600; actual scoreable count and completed20% review reported separately",
+    "reuseFrozenHumanScores": true,
+    "failedOutputsRetained": true
+  },
+  "analysisHandoff": {
+    "status": "PENDING_RESEARCHER_EXP02",
+    "pairedPopulations": "Per mode pair: all five repetitions scoreable on both modes, one mean per case; fixed family of3 remains.",
+    "onboardingComposite": "NULL_NO_REWEIGHT; primary estimand/eligibility needs explicit decision before freeze",
+    "effectEquivalence": "Do not equate rank-biserial0.30 with paired dz0.30. Proposed common dz magnitude gate with Wilcoxon rank-biserial diagnostic awaits researcher; otherwise overall claim NE.",
+    "diagnostics": "Paired differences; choose paired t/Wilcoxon from preregistered assumptions, not favorable p; symmetry/ties/zeros/degenerate handling and sensitivity locked EXP02.",
+    "testsImplementedHere": false
+  },
+  "researcherDecision": null,
+  "humanValidation": false,
+  "mainFreezeReady": false
+}

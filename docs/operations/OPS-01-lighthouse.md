@@ -10,11 +10,13 @@ Caddy existing pada host meneruskan hostname HTTPS RAG ke `127.0.0.1:3001`. Cont
 | --- | --- | --- |
 | RAG | RAM 512 MiB, CPU 0,5, V8 heap 320 MiB | Satu proses Node, HTTP concurrency 2, provider/retrieval concurrency 1 |
 | Qdrant | RAM 512 MiB, CPU 0,5 | Search thread 1, DENSE 1024, CPU; bukan inference lokal |
-| Container lain | Maksimal total 2.048 MiB | Harus ditinjau operator untuk app/MySQL/pekerjaan ops |
-| Host | Sisa nominal sekitar 1 GiB pada mesin 4 GiB | OS, Docker, Caddy, cache, helper backup; cek kapasitas aktual RAM yang dijual sebagai 4 GB |
+| Container lain | Maksimal total 2.560 MiB | Harus ditinjau operator untuk app/MySQL/pekerjaan ops |
+| Host | Sisa nominal sekitar 512 MiB pada mesin 4 GiB | OS, Docker, Caddy, cache, helper backup; cek kapasitas aktual RAM yang dijual sebagai 4 GB |
 | Disk | Reserve minimum 8 GiB per filesystem | SSD 60 GB juga dipakai OS, image/build cache, MySQL dan backup |
 
-Compose aplikasi referensi memberi app dan MySQL masing-masing limit 1.536 MiB. Menyalinnya bersama RAG melampaui budget container 3.072 MiB. `ops.py` menolak deploy jika total limit container lain ditambah 1.024 MiB RAG/Qdrant melampaui budget itu, atau container lain tanpa limit. Penurunan limit aplikasi memerlukan penilaian workload dan perubahan deployment aplikasi oleh owner; task ini tidak mengubahnya. Contoh target penilaian adalah app 1.024 MiB dan MySQL 1.024 MiB, bukan bukti keduanya cukup. Job migration/seed harus dijadwalkan terpisah.
+Keputusan pengguna 30 November 2026 menaikkan batas konfigurasi preflight dari 3.072 menjadi 3.584 MiB (3,5 GiB). Template `deploy.json` memakai `maxContainerMemoryMiB: 3584`; konfigurasi lama dengan budget lebih rendah tetap berlaku sampai diubah operator. `ops.py` menolak deploy jika total limit container lain ditambah 1.024 MiB RAG/Qdrant melampaui budget yang dikonfigurasi, atau container lain tanpa limit.
+
+Compose aplikasi referensi terbaru memberi app limit 1.536 MiB dan MySQL 1.024 MiB: bersama RAG/Qdrant totalnya 3.584 MiB. Kombinasi ini memenuhi batas baru bila tidak ada container lain yang berjalan di luar project RAG. Job migration/seed harus dijadwalkan terpisah. Ini perhitungan limit, bukan bukti kapasitas workload; sisa nominal host turun menjadi sekitar 512 MiB. Bukti lokal 29 November tetap historis dengan budget 3.072 MiB; perubahan ini tidak mengklaim uji beban atau acceptance Lighthouse.
 
 Build/install/checks berlangsung di runner GitHub, bukan di Lighthouse. Tidak ada weights, CUDA, Python inference handler atau GPU. Python >=3.11 pada host hanya menjalankan tooling operasi standard library. Gunakan Linux amd64, Docker Engine dan Compose >=2.30 yang mendukung `env_file.format: raw`. App/Qdrant dipin digest; tag rilis unik menyertakan commit/run/attempt, deploy selalu memakai digest.
 

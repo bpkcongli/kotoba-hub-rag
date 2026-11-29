@@ -32,7 +32,7 @@ class OperationsTests(unittest.TestCase):
         self.image = self.repository + "@sha256:" + "a" * 64
 
         config = {"imageRepository": self.repository, "backupDirectory": str(self.backups),
-                  "minFreeDiskMiB": 8192, "maxContainerMemoryMiB": 3072}
+                  "minFreeDiskMiB": 8192, "maxContainerMemoryMiB": 3584}
 
         self.write("deploy.json", json.dumps(config))
         self.write("app.env", "SECRET=do-not-print\n")
@@ -136,6 +136,74 @@ class OperationsTests(unittest.TestCase):
             self.operations.preflight()
 
         compose.assert_not_called()
+
+    def test_memory_config_accepts_new_ceiling_and_rejects_invalid_budgets(self) -> None:
+        config = json.loads((self.root / "deploy.json").read_text())
+
+        for budget in (3072, 3584):
+            with self.subTest(budget=budget):
+                self.write("deploy.json", json.dumps({**config, "maxContainerMemoryMiB": budget}))
+
+                operations = ops.Operations(self.root)
+
+                self.assertEqual(operations.max_memory, budget)
+
+        for budget in (1023, 3585, True, 3584.0, "3584"):
+            with self.subTest(budget=budget):
+                self.write("deploy.json", json.dumps({**config, "maxContainerMemoryMiB": budget}))
+
+                with self.assertRaises(ops.OpsError):
+                    ops.Operations(self.root)
+
+    def test_memory_gate_obeys_configured_budget_without_double_counting_rag(self) -> None:
+        config = json.loads((self.root / "deploy.json").read_text())
+        scenarios = (
+            (3584, (1536, 1024), True),
+            (3584, (1536, 1025), False),
+            (3072, (1536, 1024), False),
+            (3072, (1024, 1024), True),
+        )
+
+        for budget, limits, accepted in scenarios:
+            with self.subTest(budget=budget, limits=limits):
+                self.write("deploy.json", json.dumps({**config, "maxContainerMemoryMiB": budget}))
+                operations = ops.Operations(self.root)
+                containers = [
+                    {"Config": {"Labels": {"com.docker.compose.project": "kotoba-hub"}},
+                     "HostConfig": {"Memory": limit * 1024**2}}
+                    for limit in limits
+                ]
+                containers += [
+                    {"Config": {"Labels": {"com.docker.compose.project": ops.PROJECT}},
+                     "HostConfig": {"Memory": 512 * 1024**2}}
+                    for _ in range(2)
+                ]
+                outputs = [str(self.root), "app mysql rag qdrant", json.dumps(containers)]
+
+                with patch.object(operations, "run", side_effect=outputs), \
+                        patch.object(ops.shutil, "disk_usage", return_value=type("Disk", (), {"free": 20 * 1024**3})()), \
+                        patch.object(operations, "compose") as compose:
+                    if accepted:
+                        operations.preflight()
+
+                        compose.assert_called_once_with("config", "--quiet")
+                    else:
+                        with self.assertRaisesRegex(ops.OpsError, "Total limit"):
+                            operations.preflight()
+
+                        compose.assert_not_called()
+
+    def test_memory_gate_still_rejects_other_container_without_limit(self) -> None:
+        containers = [{"Config": {"Labels": {}}, "HostConfig": {"Memory": 0}}]
+        outputs = [str(self.root), "unlimited", json.dumps(containers)]
+
+        with patch.object(self.operations, "run", side_effect=outputs), \
+                patch.object(ops.shutil, "disk_usage", return_value=type("Disk", (), {"free": 20 * 1024**3})()), \
+                patch.object(self.operations, "compose") as compose:
+            with self.assertRaisesRegex(ops.OpsError, "Container lain tanpa batas RAM"):
+                self.operations.preflight()
+
+            compose.assert_not_called()
 
     def test_archive_rejects_traversal_links_and_secret_paths(self) -> None:
         members = [tarfile.TarInfo("../escape"), tarfile.TarInfo("/absolute"), tarfile.TarInfo("app.env")]

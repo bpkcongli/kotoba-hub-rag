@@ -8,7 +8,10 @@
       "@tests/*": ["./tests/*.ts"],
       "@contracts/*": ["./contracts/*"],
       "@eval/*": ["./tools/eval-01/*.ts"],
-      "@eval/input.schema.json": ["./tools/eval-01/input.schema.json"]
+      "@eval/input.schema.json": ["./tools/eval-01/input.schema.json"],
+      "@eval02/*": ["./tools/eval-02/*.ts"],
+      "@eval02/judge-response.schema.json": ["./tools/eval-02/judge-response.schema.json"],
+      "@eval02/icc-input.schema.json": ["./tools/eval-02/icc-input.schema.json"]
     },
     "resolveJsonModule": true,
     "strict": true,
@@ -23,5 +26,5 @@
     "types": ["node"],
     "noEmit": true
   },
-  "include": ["src/**/*.ts", "tests/**/*.ts", "tools/eval-01/**/*.ts"]
+  "include": ["src/**/*.ts", "tests/**/*.ts", "tools/eval-01/**/*.ts", "tools/eval-02/**/*.ts"]
 }

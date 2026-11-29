@@ -1,0 +1,72 @@
+{
+  "task": "EVAL-02",
+  "date": "2026-11-30",
+  "status": "CHECKS_PASSED_OFFLINE_INSTRUMENT_ONLY",
+  "node": "v24.22.1",
+  "projectPinnedNode": "24.22.3",
+  "projectPinTested": false,
+  "checks": [
+    {
+      "command": "npm run eval02:test",
+      "exitCode": 0,
+      "tests": 12,
+      "log": "artifacts/eval-02/calibration-tests-20261130.log",
+      "logSha256": "9945d574f4296bafb981f88f475a90ff777ef256f3cd7f8dd194a0d43b0153f2"
+    },
+    {
+      "command": "npm run check",
+      "environment": "PATH=/home/user/.nvm/versions/node/v24.22.1/bin:$PATH",
+      "exitCode": 0,
+      "unitTests": 937,
+      "checksAndBuildPassed": true,
+      "log": "artifacts/eval-02/check-20261130.log",
+      "logSha256": "4f27890fa09940bd091480b22adc25acfac1564e7d11af2da31f72368d3e1d52"
+    },
+    {
+      "command": "npm run eval02:prepare -- artifacts/eval-02/pilot-20261130-v1",
+      "exitCode": 0,
+      "summaryPath": "artifacts/eval-02/pilot-20261130-v1/summary.json",
+      "summarySha256": "3664b9cf65a1172aae70c41a6c597fe3f08fa2a44e8ab2ad0d8e89de5e653f71",
+      "humanSheet": "artifacts/eval-02/pilot-20261130-v1/human/rating-sheet.json",
+      "privateMappingShared": false
+    },
+    {
+      "command": "npm run eval02:icc -- research/evaluation/eval-02-v1/icc-example-input.json artifacts/eval-02/icc-example-20261130-v3.json",
+      "exitCode": 0,
+      "provenance": "SYNTHETIC_TEST_NOT_ACTUAL_HUMAN_RATING"
+    },
+    {
+      "command": "npm run eval02:verify -- --write",
+      "exitCode": 0,
+      "evidence": "docs/research/EVAL-02-verification.json",
+      "evidenceSha256": "838eb8ced822bcb4f30b1958c01faf205fab9afea6f4760204532ccf6837960e"
+    }
+  ],
+  "manifestSha256": "bb6ea7513762a6cbbc3502b09659eb6fd558864c4d3fc69913f80d42f56d3745",
+  "sourceAndPolicyFilesBound": 59,
+  "methodologyReview": {
+    "scope": "Provided protocol excerpts and proposed methods only; reviewer had no filesystem tools",
+    "independentFileReview": false,
+    "humanExpertValidation": false,
+    "findingsIntegrated": [
+      "360 parents imply480 children",
+      "Fixed raters and absolute agreement explicit",
+      "Bootstrap conditional on actually reviewed repetitions",
+      "Undefined-draw CI rule remains a conservative proposal",
+      "Blinding leakage and full manual workload documented"
+    ]
+  },
+  "userDecisions": {
+    "judgeModel": "PENDING_BY_USER_REQUEST",
+    "pilotOutputsAndHumanRatings": "NOT_AVAILABLE"
+  },
+  "actualPilotRuns": 0,
+  "actualJudgeCalls": 0,
+  "humanRatings": 0,
+  "measuredPilotICC": null,
+  "paidCalls": 0,
+  "databaseWrites": 0,
+  "labelsChanged": false,
+  "taskAcceptanceComplete": false,
+  "experimentFrozen": false
+}

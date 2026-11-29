@@ -393,4 +393,4 @@ npm run ops:package
 npm run ops:integration
 ```
 
-Workflow quality/publish dan deploy manual terpisah pada `.github/workflows/`. Secret provider berada di VPS. RAG/Qdrant dibatasi total 1 GiB; limit existing app/MySQL perlu ditinjau karena konfigurasi referensinya sudah 3 GiB. Port RAG host 3001 hanya loopback; aplikasi memakai hostname HTTPS sesuai validator INT-01. Aktivasi cloud dan acceptance host belum dijalankan; [bukti lokal](docs/operations/OPS-01-verification.json) tidak menutup checklist OPS-01.
+Workflow quality/publish dan deploy manual terpisah pada `.github/workflows/`. Secret provider berada di VPS. RAG/Qdrant dibatasi total 1 GiB; keputusan pengguna 30 November menaikkan batas preflight total container menjadi 3,5 GiB (`maxContainerMemoryMiB: 3584`). App/MySQL dan container lain harus muat dalam sisa budget 2,5 GiB; sisa nominal host 4 GiB sekitar 512 MiB dan perlu diukur saat beban nyata. Port RAG host 3001 hanya loopback; aplikasi memakai hostname HTTPS sesuai validator INT-01. Aktivasi cloud dan acceptance host belum dijalankan; [bukti lokal](docs/operations/OPS-01-verification.json) tetap historis dan tidak menutup checklist OPS-01.

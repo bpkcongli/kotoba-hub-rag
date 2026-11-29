@@ -67,7 +67,7 @@ export default tseslint.config(
     },
   },
   {
-    files: ['src/**/*.ts', 'tests/**/*.ts', 'tools/eval-01/**/*.ts'],
+    files: ['src/**/*.ts', 'tests/**/*.ts', 'tools/eval-01/**/*.ts', 'tools/eval-02/**/*.ts'],
     extends: [eslint.configs.recommended, ...tseslint.configs.recommendedTypeChecked],
     languageOptions: {
       parserOptions: {
@@ -80,7 +80,6 @@ export default tseslint.config(
     files: [
       'src/**/*.ts',
       'tests/**/*.ts',
-      'tools/eval-01/**/*.ts',
       '*.config.mjs',
       'tools/boot-01/**/*.mjs',
       'tools/store-01/**/*.mjs',
@@ -90,6 +89,8 @@ export default tseslint.config(
       'tools/uc-01/**/*.mjs',
       'tools/uc-02/**/*.mjs',
       'tools/uc-03/**/*.mjs',
+      'tools/eval-01/**/*.ts',
+      'tools/eval-02/**/*.ts',
     ],
     // Plugin 2.32 uses SourceCode APIs removed in ESLint 10.
     plugins: { import: fixupPluginRules(importPlugin) },

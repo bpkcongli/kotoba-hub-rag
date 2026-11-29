@@ -1,0 +1,753 @@
+{
+  "status": "PROPOSED_SCHEDULE_NOT_EXECUTED_NOT_BLINDED_PACKET",
+  "seed": "eval-02-v1-pilot-proposed-20261130",
+  "datasetVersion": "ds-01-pilot-v2",
+  "parentUnits": 72,
+  "childSlots": 96,
+  "units": [
+    {
+      "caseId": "pilot-002",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "generate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-002",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "generate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-002",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "generate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-001",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "generate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-001",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "generate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-001",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "generate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-004",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "generate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-004",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "generate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-004",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "generate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-003",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "generate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-003",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "generate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-003",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "generate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-006",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "generate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-006",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "generate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-006",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "generate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-005",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "generate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-005",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "generate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-005",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "generate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-007",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "generate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-007",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "generate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-007",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "generate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-008",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "generate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-008",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "generate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-008",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "generate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-009",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-009",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-009",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-010",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-010",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-010",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-012",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-012",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-012",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-011",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-011",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-011",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-013",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-013",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-013",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-014",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-014",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-014",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-016",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-016",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-016",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-015",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-015",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-015",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-017",
+      "useCase": "ONBOARDING",
+      "complexity": "SIMPLE",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-017",
+      "useCase": "ONBOARDING",
+      "complexity": "SIMPLE",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-017",
+      "useCase": "ONBOARDING",
+      "complexity": "SIMPLE",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-018",
+      "useCase": "ONBOARDING",
+      "complexity": "SIMPLE",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-018",
+      "useCase": "ONBOARDING",
+      "complexity": "SIMPLE",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-018",
+      "useCase": "ONBOARDING",
+      "complexity": "SIMPLE",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-020",
+      "useCase": "ONBOARDING",
+      "complexity": "COMPLEX",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-020",
+      "useCase": "ONBOARDING",
+      "complexity": "COMPLEX",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-020",
+      "useCase": "ONBOARDING",
+      "complexity": "COMPLEX",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-019",
+      "useCase": "ONBOARDING",
+      "complexity": "COMPLEX",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-019",
+      "useCase": "ONBOARDING",
+      "complexity": "COMPLEX",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-019",
+      "useCase": "ONBOARDING",
+      "complexity": "COMPLEX",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-021",
+      "useCase": "ONBOARDING",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-021",
+      "useCase": "ONBOARDING",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-021",
+      "useCase": "ONBOARDING",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-022",
+      "useCase": "ONBOARDING",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-022",
+      "useCase": "ONBOARDING",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-022",
+      "useCase": "ONBOARDING",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-023",
+      "useCase": "ONBOARDING",
+      "complexity": "EXTREME",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-023",
+      "useCase": "ONBOARDING",
+      "complexity": "EXTREME",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-023",
+      "useCase": "ONBOARDING",
+      "complexity": "EXTREME",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-024",
+      "useCase": "ONBOARDING",
+      "complexity": "EXTREME",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-024",
+      "useCase": "ONBOARDING",
+      "complexity": "EXTREME",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 1
+    },
+    {
+      "caseId": "pilot-024",
+      "useCase": "ONBOARDING",
+      "complexity": "EXTREME",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 1
+    }
+  ]
+}

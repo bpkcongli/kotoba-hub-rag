@@ -139,8 +139,8 @@ class Operations:
         self.min_disk = config["minFreeDiskMiB"]
         self.max_memory = config["maxContainerMemoryMiB"]
         require(type(self.min_disk) is int and self.min_disk >= 8192, "Disk reserve minimal 8192 MiB")
-        require(type(self.max_memory) is int and 1024 <= self.max_memory <= 3072,
-                "Budget container maksimal 3072 MiB; sisakan RAM host")
+        require(type(self.max_memory) is int and 1024 <= self.max_memory <= 3584,
+                "Budget container maksimal 3584 MiB; sisakan RAM host")
 
         self.environment = {key: value for key, value in os.environ.items()
                             if not key.startswith("COMPOSE_") and key not in {"RAG_IMAGE", "DOCKER_HOST", "DOCKER_CONTEXT"}}
