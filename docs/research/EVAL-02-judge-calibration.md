@@ -2,6 +2,8 @@
 
 Tanggal: 30 November 2026. Status: **instrumen offline tersedia; kalibrasi aktual dan acceptance EVAL-02 belum selesai**. Dependensi DS-01 v2 dan EVAL-01 tersedia sebagai kandidat dataset serta implementasi metrik. Kedua index refresh telah [dipromosikan dengan asumsi revision HF](../data/index-promotion-20261130.md). Pengguna memilih “Biarkan model pending dahulu” dan menyatakan output pilot/rating manusia “Belum tersedia”. Tidak ada panggilan provider atau perubahan index dalam EVAL-02 ini.
 
+Perbaikan CI pada tanggal yang sama: delapan checksum tooling/config pada manifest belum mengikuti whitespace dan urutan konfigurasi yang sudah di-commit. [Audit binding](EVAL-02-binding-repair-20261130.json) merekam hash lama/baru serta bukti bahwa mengembalikan whitespace/urutan sebelumnya menghasilkan checksum lama secara persis. Hanya delapan checksum diselaraskan; 51 binding lain cocok. Source, dataset, rubric, prompt, protokol dan index tetap sama. Verifier tetap strict dan CI tidak melakukan rehash otomatis. Bukti verifikasi awal di bawah dipertahankan sebagai snapshot historis; [hasil pemeriksaan perbaikan](EVAL-02-binding-repair-20261130-checks.json) memakai manifest yang diperbarui.
+
 ## Deliverable dan binding
 
 | Artefak | Isi dan batas |
@@ -15,6 +17,8 @@ Tanggal: 30 November 2026. Status: **instrumen offline tersedia; kalibrasi aktua
 | [Contoh ICC](../../research/evaluation/eval-02-v1/icc-example-input.json) | Fixture aritmetika sintetis; bukan rating manusia, output pilot atau bukti ICC proyek. |
 
 Implementasi berada di `tools/eval-02/`, terpisah dari runtime RAG. `npm run check` sekarang memeriksa binding EVAL-02 dan menjalankan test instrumen melalui unit suite. DS-01, EVAL-01, corpus, embedding, generator, router dan prompt runtime tidak berubah. Perubahan dokumentasi deployment yang sudah ada di working tree tidak termasuk ownership task ini.
+
+Sebelum commit perubahan tooling, selesaikan formatting/lint terlebih dahulu, lalu audit dan perbarui hanya checksum yang memang berubah serta belum frozen. Jalankan `npm run eval02:verify` dan checks sesudahnya. Binding sengaja peka terhadap byte berkas: perubahan whitespace juga perlu dicatat. Jangan menghapus guard atau menghitung ulang seluruh hash secara otomatis di CI; perubahan artefak penelitian tetap memerlukan review dan aturan versi/freeze.
 
 ## Rubric dan applicability
 

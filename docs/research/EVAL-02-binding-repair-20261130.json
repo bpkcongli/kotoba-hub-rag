@@ -1,0 +1,82 @@
+{
+  "task": "EVAL-02-CI-BINDING-REPAIR",
+  "date": "2026-11-30",
+  "reason": "CI berhenti pada binding kedaluwarsa pertama. Delapan hash berkas non-penelitian dicatat sebelum whitespace source dan urutan konfigurasi difinalisasi dalam commit EVAL-02.",
+  "observedGitCommit": "c130b5554cd2c45eb362b8806f777fb42b6b7ecc",
+  "experimentFrozen": false,
+  "manifestPath": "research/evaluation/eval-02-v1/manifest.json",
+  "previousManifestSha256": "bb6ea7513762a6cbbc3502b09659eb6fd558864c4d3fc69913f80d42f56d3745",
+  "refreshedManifestSha256": "1be720148ffe352358736310bf2ff91deb8864429ff37f07b0bb336246927ac2",
+  "changedBindings": [
+    {
+      "path": "eslint.config.mjs",
+      "previousPinnedSha256": "fd71e37299295c115d190ff68acedc201c738661050b1c8364006bb18b36216f",
+      "observedCommittedSha256": "4b237f05e64df2a672b0069923747ebc5a4346438655be613981088aedb5aa72",
+      "classification": "SAME_RULE_SCOPE_FILE_PATTERNS_REORDERED",
+      "priorPinnedBytesReconstructedAndHashMatched": true
+    },
+    {
+      "path": "tests/unit/evaluation/calibration.test.ts",
+      "previousPinnedSha256": "bdb882e815ac211b79a9d6a1a7aa26cfe557e897e0d38ca4c4a4687361b0ebd6",
+      "observedCommittedSha256": "561692218d5d5ca005295dcd3a0daa71cc644b9c254d3bf655be203a4090e2c7",
+      "classification": "WHITESPACE_ONLY",
+      "priorPinnedBytesReconstructedAndHashMatched": true
+    },
+    {
+      "path": "tools/eval-02/cli.ts",
+      "previousPinnedSha256": "ba1b0d55e4a208e634afdbd890d12bbb0a8d5b5054253a73c647e638c237b2b3",
+      "observedCommittedSha256": "f0f38b0cb26fa06127c71c4d9871eb0f3e7565fb2d9fc544be42463332a4d367",
+      "classification": "WHITESPACE_ONLY",
+      "priorPinnedBytesReconstructedAndHashMatched": true
+    },
+    {
+      "path": "tools/eval-02/icc.ts",
+      "previousPinnedSha256": "dcd3b49bbf7e64dfdfe1d640da6c45c782301bb9031ee1761cddd68155c9d6f5",
+      "observedCommittedSha256": "f69f1e2f6edb8ed8e6e4c18c51e31fd54d359b67fc5d289812ee6c3c9a4708bf",
+      "classification": "WHITESPACE_ONLY",
+      "priorPinnedBytesReconstructedAndHashMatched": true
+    },
+    {
+      "path": "tools/eval-02/package.ts",
+      "previousPinnedSha256": "e9b4e67bc3572986487188799873306f886c559c8e94f8ba40839fa3fcc708c9",
+      "observedCommittedSha256": "6f16e6c02879e973eb5f4f7d8cf28ea409a535d6e275fcf82dafd20a60ed60c0",
+      "classification": "WHITESPACE_ONLY",
+      "priorPinnedBytesReconstructedAndHashMatched": true
+    },
+    {
+      "path": "tools/eval-02/sampling.ts",
+      "previousPinnedSha256": "c19668dd61d98dc14acf07abdb508d2b1ae7806d9edb75ad829d8646bf8a883c",
+      "observedCommittedSha256": "5c9ab42fcaf9385bb00a106d793da67b221d6eb2f21c1201c6bfa9584080fb70",
+      "classification": "WHITESPACE_ONLY",
+      "priorPinnedBytesReconstructedAndHashMatched": true
+    },
+    {
+      "path": "tools/eval-02/verify.ts",
+      "previousPinnedSha256": "ef7b16d795c1fd11b94523c5330d9337df6b0586563fd79a55a0278e8736d810",
+      "observedCommittedSha256": "584e6dfb670f042a16c667b8951f0baa8cafd9b709a116940e2c4263e2550420",
+      "classification": "WHITESPACE_ONLY",
+      "priorPinnedBytesReconstructedAndHashMatched": true
+    },
+    {
+      "path": "tsconfig.json",
+      "previousPinnedSha256": "a703dbe3bfc48ca688b7fbc37be0c537d919a62cbcf774a0a8691e2cbf98ebed",
+      "observedCommittedSha256": "ff0673fd0cfa41fa408be6514c35e2285fe9b15d88e272f344f52252071704a2",
+      "classification": "SAME_PATH_ALIASES_OBJECT_KEYS_REORDERED",
+      "priorPinnedBytesReconstructedAndHashMatched": true
+    }
+  ],
+  "unchangedBindings": 51,
+  "proof": "Mengembalikan hanya whitespace atau urutan konfigurasi sebelumnya menghasilkan setiap SHA256 lama secara persis. Source tidak diubah; hash baru cocok dengan byte berkas yang sudah dilacak Git HEAD.",
+  "runtimeCodeChanged": false,
+  "datasetCasesChanged": false,
+  "labelsReferencesQrelsChanged": false,
+  "rubricPromptProtocolChanged": false,
+  "metricFormulaChanged": false,
+  "indexChanged": false,
+  "historicalVerificationRewritten": false,
+  "guardDisabled": false,
+  "automaticCIRehash": false,
+  "measuredPilotICC": null,
+  "paidCalls": 0,
+  "taskAcceptanceComplete": false
+}

@@ -25,7 +25,7 @@
     "contracts/v1/http.schema.json": "ded8cb3f4c97b546561eba07497160d40f3f23b44c723674e2c0aecb117f9f86",
     "docs/research/RES-01-protocol.md": "5a46c8ab75d7006fec980c977244f46f4ea023cf93fbedffb9a503a2b0827cf9",
     "docs/research/RES-02-dense-amendment.md": "7d9b8f6b0c0e4befcfdb8cdca27cce7ce7f04d9e75a316c3d78d9c7730bfa111",
-    "eslint.config.mjs": "fd71e37299295c115d190ff68acedc201c738661050b1c8364006bb18b36216f",
+    "eslint.config.mjs": "4b237f05e64df2a672b0069923747ebc5a4346438655be613981088aedb5aa72",
     "package.json": "2a2d568b3f60ea57c8f91afb3935ecb7877ef62b35391274ffe1af4c21056a31",
     "research/chunking/data-02-v2/preparation-manifest.json": "e7d34c6557792b13a2a152eb931c07ffcef6b1b556406731d0bb7ac6f8db0c76",
     "research/chunking/data-02-v2/rubric-preparation-manifest.json": "dfeb702a110450258ee90d8890843fb762426e4e9a90d7a7536dfa4c0e999294",
@@ -63,7 +63,7 @@
     "src/modules/rag/application/validation.ts": "44d4aafe2ad62ea85d2a44d02856ef77825ef223ccdda4e51066c3ec82684732",
     "src/modules/rag/interface/primary/rest/controller.ts": "c86fa1a3d9bb3d546436f24984948eab5abe84e37673602bc6b745ebd002a94a",
     "src/modules/rag/interface/primary/rest/http-contract.ts": "a15bc44e9934ad694d49b2ae047880f728746be66b62eb95f225f26e87ab8138",
-    "tests/unit/evaluation/calibration.test.ts": "bdb882e815ac211b79a9d6a1a7aa26cfe557e897e0d38ca4c4a4687361b0ebd6",
+    "tests/unit/evaluation/calibration.test.ts": "561692218d5d5ca005295dcd3a0daa71cc644b9c254d3bf655be203a4090e2c7",
     "tools/ds-01/dataset.mjs": "16b308492cf7fff00f210f1d8b94fe8a45b964e1338779497e4718728cf8d42e",
     "tools/ds-01/dataset.test.mjs": "da33c3304f31d559c35891f66bf0f40bca3d7d5faf3d88f3e77571fee250c630",
     "tools/ds-01/refresh.mjs": "38b6af49a2bfae98add3b1d2168bdac71f1fe150732ed67f7b49f7177beef6f5",
@@ -71,13 +71,13 @@
     "tools/eval-01/metric.ts": "792325e756ff46b7fc860dd57eadcbb94eaf07a97b55a7b566882dd9ddf5ae7f",
     "tools/eval-01/quality.ts": "98cac9d7446de95246b507db9131a3c0b83d36f3af39c74e04bb2a7b0dabe2c1",
     "tools/eval-02/assessment.ts": "3fbe3c857c556432bf20c0fad609a745a44662359ba51f1b04b3149ba63a2eda",
-    "tools/eval-02/cli.ts": "ba1b0d55e4a208e634afdbd890d12bbb0a8d5b5054253a73c647e638c237b2b3",
+    "tools/eval-02/cli.ts": "f0f38b0cb26fa06127c71c4d9871eb0f3e7565fb2d9fc544be42463332a4d367",
     "tools/eval-02/icc-input.schema.json": "8007bcd795351249477f0c41a0105e493de448e5f055b74a3d7f87c7d9808057",
-    "tools/eval-02/icc.ts": "dcd3b49bbf7e64dfdfe1d640da6c45c782301bb9031ee1761cddd68155c9d6f5",
+    "tools/eval-02/icc.ts": "f69f1e2f6edb8ed8e6e4c18c51e31fd54d359b67fc5d289812ee6c3c9a4708bf",
     "tools/eval-02/judge-response.schema.json": "11f08bf4a64498ddbf75c5840b1a8beb649d0215341b7fcef652e27023809843",
-    "tools/eval-02/package.ts": "e9b4e67bc3572986487188799873306f886c559c8e94f8ba40839fa3fcc708c9",
-    "tools/eval-02/sampling.ts": "c19668dd61d98dc14acf07abdb508d2b1ae7806d9edb75ad829d8646bf8a883c",
-    "tools/eval-02/verify.ts": "ef7b16d795c1fd11b94523c5330d9337df6b0586563fd79a55a0278e8736d810",
-    "tsconfig.json": "a703dbe3bfc48ca688b7fbc37be0c537d919a62cbcf774a0a8691e2cbf98ebed"
+    "tools/eval-02/package.ts": "6f16e6c02879e973eb5f4f7d8cf28ea409a535d6e275fcf82dafd20a60ed60c0",
+    "tools/eval-02/sampling.ts": "5c9ab42fcaf9385bb00a106d793da67b221d6eb2f21c1201c6bfa9584080fb70",
+    "tools/eval-02/verify.ts": "584e6dfb670f042a16c667b8951f0baa8cafd9b709a116940e2c4263e2550420",
+    "tsconfig.json": "ff0673fd0cfa41fa408be6514c35e2285fe9b15d88e272f344f52252071704a2"
   }
 }

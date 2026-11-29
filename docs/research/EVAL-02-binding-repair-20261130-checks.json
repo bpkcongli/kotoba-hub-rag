@@ -1,0 +1,50 @@
+{
+  "task": "EVAL-02-CI-BINDING-REPAIR",
+  "date": "2026-11-30",
+  "status": "LOCAL_CI_CHECK_COMMAND_PASSED",
+  "localNode": "v24.22.1",
+  "ciNodeFromUserLog": "v24.22.3",
+  "ciNodeTestedLocally": false,
+  "reason": "Mismatch checksum, bukan perubahan model atau versi Node.",
+  "auditPath": "docs/research/EVAL-02-binding-repair-20261130.json",
+  "auditSha256": "4767e735d3a2609610904279c06986dca95c9fd93e0d84cca8a218657596473c",
+  "manifestSha256": "1be720148ffe352358736310bf2ff91deb8864429ff37f07b0bb336246927ac2",
+  "changedBindings": 8,
+  "allBindingsMatching": 59,
+  "checks": [
+    {
+      "command": "npm run eval02:verify (sebelum perbaikan)",
+      "exitCode": 1,
+      "error": "Binding EVAL-02 berubah: eslint.config.mjs",
+      "log": "artifacts/eval-02/binding-repair-20261130/before.log",
+      "logSha256": "3d57f4dfd8f4f8b34e29778c45bfd817ebfc72d34d70d620fa5a2bd068fa570e"
+    },
+    {
+      "command": "npm run eval02:verify (sesudah perbaikan)",
+      "exitCode": 0,
+      "log": "artifacts/eval-02/binding-repair-20261130/after.log",
+      "logSha256": "7b48ec940ccf84806c90939add7da61d70f41d9818cfae2f3214a9989323d11b"
+    },
+    {
+      "command": "PATH=/home/user/.nvm/versions/node/v24.22.1/bin:$PATH npm run check",
+      "exitCode": 0,
+      "unitTests": 937,
+      "eval02TestsIncluded": 12,
+      "checksAndBuildPassed": true,
+      "log": "artifacts/eval-02/binding-repair-20261130/check.log",
+      "logSha256": "68f8bd94d4b7a548ae528a463a4e922cc8fc8255f851eb5730e4fbca900c0add"
+    },
+    {
+      "command": "git diff --check",
+      "exitCode": 0
+    }
+  ],
+  "sourceFilesModified": false,
+  "datasetRubricPromptProtocolChanged": false,
+  "strictVerifierRetained": true,
+  "historicalEvidenceRewritten": false,
+  "paidCalls": 0,
+  "remotePipelineRerun": false,
+  "experimentFrozen": false,
+  "taskAcceptanceComplete": false
+}
