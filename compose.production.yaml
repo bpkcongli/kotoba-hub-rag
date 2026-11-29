@@ -1,0 +1,66 @@
+name: kotoba-hub-rag
+
+services:
+  rag:
+    image: ${RAG_IMAGE:?Set RAG_IMAGE to an approved digest}
+    platform: linux/amd64
+    env_file:
+      - path: ./app.env
+        format: raw
+    environment:
+      NODE_ENV: production
+      HOST: 0.0.0.0
+      PORT: '3000'
+      NODE_OPTIONS: --max-old-space-size=320
+      OBSERVATION_DIRECTORY: /state/observability
+      QDRANT_URL: http://qdrant:6333
+      RETRIEVAL_INDEX_MANIFEST: /runtime/index-manifest.json
+      UC02_RUBRIC_BUNDLE: /runtime/bundle.json
+      SHUTDOWN_TIMEOUT_MS: '30000'
+    volumes:
+      - ./state/observability:/state/observability
+      - ./runtime:/runtime:ro
+      - ./source/research/corpus:/app/research/corpus:ro
+      - ./source/artifacts:/app/artifacts:ro
+    ports:
+      - '127.0.0.1:3001:3000'
+    depends_on: [qdrant]
+    mem_limit: 512m
+    memswap_limit: 512m
+    cpus: 0.5
+    pids_limit: 128
+    read_only: true
+    tmpfs: ['/tmp:rw,noexec,nosuid,size=16m']
+    cap_drop: [ALL]
+    security_opt: ['no-new-privileges:true']
+    init: true
+    restart: unless-stopped
+    stop_grace_period: 40s
+    logging:
+      driver: json-file
+      options: { max-size: '10m', max-file: '3' }
+
+  qdrant:
+    image: qdrant/qdrant:v1.20.2@sha256:c5e32ee251293d2e1f4dd34890ad75eeee5a4f3821a121d6d8b7e4323448b386
+    platform: linux/amd64
+    user: '1000:1000'
+    env_file:
+      - path: ./qdrant.env
+        format: raw
+    environment:
+      RUN_MODE: production
+    volumes:
+      - ./state/qdrant/storage:/qdrant/storage
+      - ./state/qdrant/snapshots:/qdrant/snapshots
+      - ./infra/qdrant/config.yaml:/qdrant/config/production.yaml:ro
+    mem_limit: 512m
+    memswap_limit: 512m
+    cpus: 0.5
+    pids_limit: 128
+    cap_drop: [ALL]
+    security_opt: ['no-new-privileges:true']
+    restart: unless-stopped
+    stop_grace_period: 40s
+    logging:
+      driver: json-file
+      options: { max-size: '10m', max-file: '3' }

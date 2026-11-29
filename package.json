@@ -10,9 +10,9 @@
   },
   "scripts": {
     "typecheck": "tsc --noEmit",
-    "lint": "eslint src tests eslint.config.mjs tools/boot-01 tools/inf-01 tools/store-01 tools/data-01 tools/data-03 tools/rag-01 tools/ref-01 tools/uc-01 tools/uc-02 tools/uc-03 tools/int-01 tools/ds-01 tools/eval-01 tools/test-01 tools/test-02",
-    "format": "prettier --write .prettierrc.json package.json package-lock.json tsconfig.json tsconfig.build.json eslint.config.mjs src tests tools/boot-01/*.mjs tools/inf-01/*.mjs tools/store-01/*.mjs compose.yaml infra/qdrant/*.yaml tools/data-01/*.mjs tools/data-03/*.mjs configs/pricing/*.json tools/rag-01/*.mjs tools/ref-01/*.mjs tools/uc-01/*.mjs tools/uc-02/*.mjs tools/uc-03/*.mjs tools/int-01/*.mjs tools/ds-01/*.mjs tools/eval-01/*.ts tools/eval-01/*.mjs tools/eval-01/*.json tools/test-01/*.mjs tools/test-01/*.json tools/test-02/*.mjs",
-    "format:check": "prettier --check .prettierrc.json package.json package-lock.json tsconfig.json tsconfig.build.json eslint.config.mjs src tests tools/boot-01/*.mjs tools/inf-01/*.mjs tools/store-01/*.mjs compose.yaml infra/qdrant/*.yaml tools/data-01/*.mjs tools/data-03/*.mjs configs/pricing/*.json tools/rag-01/*.mjs tools/ref-01/*.mjs tools/uc-01/*.mjs tools/uc-02/*.mjs tools/uc-03/*.mjs tools/int-01/*.mjs tools/ds-01/*.mjs tools/eval-01/*.ts tools/eval-01/*.mjs tools/eval-01/*.json tools/test-01/*.mjs tools/test-01/*.json tools/test-02/*.mjs",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
     "build": "node tools/boot-01/build.mjs",
     "test": "node --import tsx --test \"tests/unit/**/*.test.ts\"",
     "inf:check": "node tools/inf-01/audit.test.mjs && node tools/inf-01/smoke.test.mjs && node tools/inf-01/verify.mjs && node tools/inf-01/capture.mjs",
@@ -56,7 +56,10 @@
     "ds:check": "node --import tsx tools/ds-01/dataset.test.mjs && node --import tsx tools/ds-01/verify.mjs",
     "eval:test": "node --import tsx tests/unit/evaluation/retrieval.test.ts && node --import tsx tests/unit/evaluation/quality-routing.test.ts && node --import tsx tests/unit/evaluation/operational-trace.test.ts && node --import tsx tests/unit/evaluation/batch.test.ts",
     "eval:check": "npm run eval:test && node --import tsx tools/eval-01/verify.mjs",
-    "eval:run": "node --import tsx tools/eval-01/cli.ts"
+    "eval:run": "node --import tsx tools/eval-01/cli.ts",
+    "ops:test": "python3 -m unittest discover -s tools/ops-01 -p 'test_*.py' && node --test --test-reporter=tap tools/ops-01/release.test.mjs",
+    "ops:package": "node tools/ops-01/release.mjs package",
+    "ops:integration": "python3 tools/ops-01/integration.py kotoba-hub-rag:ops-01"
   },
   "dependencies": {
     "@qdrant/js-client-rest": "1.20.0",

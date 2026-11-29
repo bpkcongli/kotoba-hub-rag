@@ -1,0 +1,32 @@
+{
+  "task": "OPS-01",
+  "date": "2026-11-29",
+  "reason": "CI menemukan checksum tooling DS-01 yang kedaluwarsa pada Git HEAD. Hanya checksum belum frozen dan binding turunannya diselaraskan.",
+  "experimentFrozen": false,
+  "datasetCasesChanged": 0,
+  "labelsChanged": 0,
+  "metricsChanged": 0,
+  "historicalVerificationRewritten": false,
+  "changes": [
+    {
+      "path": "tools/ds-01/refresh.mjs",
+      "priorPinnedSha256": "8e2b58ea8acb131b3c1323360842dbdba74b1942d9819809479d1a5fcebbc3fb",
+      "actualGitHeadSha256": "38b6af49a2bfae98add3b1d2168bdac71f1fe150732ed67f7b49f7177beef6f5"
+    },
+    {
+      "path": "research/datasets/ds-01-v2/manifest.json",
+      "beforeSha256": "ddccf61c67be51eb49f0445447ca3aa9e58f91604e59b4d4ef3c22c2118f425d",
+      "afterSha256": "fcf7b94aff4a059d69fdc78fd39ea61b8faadd26842a39dd2272949b0a475f93"
+    },
+    {
+      "path": "research/evaluation/eval-01-v1/corpus-refresh-binding.json",
+      "beforeSha256": "4432bf93c094a7328b91973549ad44bbe3cf4c1f1d4ff8984613c8516ada2100",
+      "afterSha256": "c078be954cfb6a20bcb9efefbdcfcd6742c54695eb7f429d8adf2345b8ed1855"
+    },
+    {
+      "path": "research/evaluation/eval-01-v1/manifest.json",
+      "beforeSha256": "322415b1ae0daef2e0d693927e6f9acdd72e1e2d78883f5903b2d4891a096eaf",
+      "afterSha256": "f17f49fa03fd313269b37a42f1e19c7e91e73218d4e67419d8ae1221b45faa88"
+    }
+  ]
+}

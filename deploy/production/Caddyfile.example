@@ -1,0 +1,10 @@
+# Tambahkan block ini ke konfigurasi Caddy host; pertahankan block aplikasi existing.
+# Contoh hostname, ganti dan provision DNS/sertifikat lebih dahulu.
+rag.example.com {
+    tls /etc/caddy/certs/origin.pem /etc/caddy/certs/origin-key.pem
+    reverse_proxy 127.0.0.1:3001 {
+        transport http {
+            response_header_timeout 125s
+        }
+    }
+}

@@ -7,3 +7,6 @@
 .env
 .env.*
 !.env.example
+
+# Cache tooling Python OPS-01
+__pycache__/

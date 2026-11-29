@@ -66,7 +66,7 @@ npm start
 
 `npm run check` memeriksa drift tipe kontrak, dependency boundary, typecheck strict, lint, format, test dan build. `npm run architecture:check` memeriksa graph import TypeScript, isolasi domain/application, facade lintas modul dan siklus implementasi; kontrak type-only diperiksa layer-nya tetapi tidak dihitung sebagai runtime cycle. `npm start` menjalankan `dist/main.js` hasil build, dengan `.env` opsional. Untuk pengembangan, `npm run dev` menjalankan source TypeScript melalui tsx dan watcher Node. Konfigurasi invalid membuat proses keluar dengan status 1 sebelum listen; pesan hanya memuat nama field. `.env` diabaikan Git dan dikecualikan dari build context.
 
-Format runtime mengikuti `.prettierrc.json`. Jalankan `npm run format` untuk menerapkan format atau `npm run format:check` untuk memeriksanya; pemeriksaan ini juga masuk `npm run check`.
+Format runtime mengikuti `.prettierrc.json`. Jalankan `npm run format` untuk menerapkan format atau `npm run format:check` untuk memeriksanya; pemeriksaan ini juga masuk `npm run check`. Script lint/format menargetkan root repository. Pengecualian lint didefinisikan sebagai global `ignores` pada `eslint.config.mjs` (flat config ESLint 10), sedangkan pengecualian formatter ada di `.prettierignore`. Direktori `research/`, `contracts/`, `docs/`, `spikes/` dan instalasi tooling tidak ikut diproses; formatter runtime juga mengecualikan prosa root dan template deployment. Cakupan JSON tooling tetap EVAL-01 dan TEST-01. Audit CON-01 memakai command verifikasi terpisah.
 
 [TEST-01](docs/verification/TEST-01-suite.md) menyediakan `npm run test:test01` untuk checks offline, validator KotobaHub aktual secara read-only dan 29 test integrasi pada Qdrant sementara. Jalankan `test:test01:offline`, `test:test01:contracts` atau `test:test01:integration` untuk kelompok terpisah; run lengkap memerlukan Docker dan checkout aplikasi (`KOTOBA_APP`, default `../kotoba-hub`) beserta dependency-nya. Seluruh provider dimock; tidak ada smoke berbayar. Log/binding/status cleanup disimpan per invocation pada `artifacts/test-01/`. Snapshot source aplikasi TEST-01 mencakup perubahan INT-01 tanpa menimpa snapshot CON-01.
 
@@ -381,3 +381,16 @@ npm run test:int01
 ```
 
 Runner opt-in memerlukan checkout/dependency aplikasi; `KOTOBA_APP` dapat menunjuk checkout lain. Snapshot kontrak dicek sebelum adapter dibundle ke direktori sementara. Server Fastify loopback dan runner RAG menggunakan provider/retrieval fixture serta log in-memory; tidak ada paid call atau penulisan database/index aplikasi. 48 kombinasi, replay sukses/konflik dan 16 replay failure terminal memakai 176 HTTP request. Aktivasi deployment, pilot/freeze dan E2E produk tetap terpisah.
+
+## Operasi Lighthouse dan GitHub Actions OPS-01
+
+[Runbook OPS-01](docs/operations/OPS-01-lighthouse.md) memuat bootstrap Lighthouse bersama KotobaHub (2 vCPU/4 GB/60 GB), variables/secrets GitHub, paket source privat, konfigurasi HTTPS Caddy, deploy digest, backup/restore dan diagnosis pending. Gunakan `compose.production.yaml` untuk produksi; `compose.yaml` tetap Qdrant pengembangan STORE-01. Image memakai Node, tanpa weights/GPU.
+
+```bash
+npm run ops:test
+npm run ops:package
+# Docker disposable setelah image lokal dibangun; tanpa inference berbayar.
+npm run ops:integration
+```
+
+Workflow quality/publish dan deploy manual terpisah pada `.github/workflows/`. Secret provider berada di VPS. RAG/Qdrant dibatasi total 1 GiB; limit existing app/MySQL perlu ditinjau karena konfigurasi referensinya sudah 3 GiB. Port RAG host 3001 hanya loopback; aplikasi memakai hostname HTTPS sesuai validator INT-01. Aktivasi cloud dan acceptance host belum dijalankan; [bukti lokal](docs/operations/OPS-01-verification.json) tidak menutup checklist OPS-01.

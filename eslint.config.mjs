@@ -16,6 +16,25 @@ const importOrder = [
 
 export default tseslint.config(
   {
+    // Global ignores for `eslint .`; keep research snapshots and installed tooling outside runtime lint.
+    ignores: [
+      '**/node_modules/**',
+      '**/__pycache__/**',
+      'dist/**',
+      'artifacts/**',
+      '.agents/**',
+      '.codex/**',
+      '.aws/**',
+      'agent-tooling/**',
+      'spikes/**',
+      'research/**',
+      'docs/**',
+      'contracts/**',
+      // CON-01 has its own cross-repository verification command.
+      'tools/con-01/**',
+    ],
+  },
+  {
     files: ['tools/test-01/**/*.mjs', 'tools/test-02/**/*.mjs'],
     languageOptions: {
       globals: {

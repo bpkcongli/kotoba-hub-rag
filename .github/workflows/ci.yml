@@ -1,0 +1,85 @@
+name: Quality and publish
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version-file: .node-version
+          cache: npm
+      - run: npm install --global npm@11.19.1 --ignore-scripts --no-audit --no-fund
+      - run: npm ci
+      - name: Import pinned internal corpus snapshot
+        env:
+          GH_TOKEN: ${{ secrets.CORPUS_READ_TOKEN || github.token }}
+          CORPUS_REPOSITORY: ${{ vars.CORPUS_REPOSITORY || github.repository }}
+          CORPUS_RELEASE_TAG: ${{ vars.CORPUS_RELEASE_TAG }}
+          CORPUS_ARCHIVE_SHA256: ${{ vars.CORPUS_ARCHIVE_SHA256 }}
+        run: |
+          test -n "$CORPUS_RELEASE_TAG"
+          test "$(gh repo view "$CORPUS_REPOSITORY" --json isPrivate --jq .isPrivate)" = true
+          gh release download "$CORPUS_RELEASE_TAG" --repo "$CORPUS_REPOSITORY" --pattern rag-source-v3.tar.gz --dir "$RUNNER_TEMP/source"
+          python3 tools/ops-01/source_archive.py "$RUNNER_TEMP/source/rag-source-v3.tar.gz" "$CORPUS_ARCHIVE_SHA256"
+      - run: npm run check
+      - run: npm run test:test02:integration
+      - run: npm run ops:test
+      - run: docker build --platform linux/amd64 -t kotoba-hub-rag:ops-01 .
+      - run: node tools/boot-01/smoke-image.mjs kotoba-hub-rag:ops-01
+      - run: python3 tools/ops-01/integration.py kotoba-hub-rag:ops-01
+
+  publish:
+    needs: quality
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    concurrency:
+      group: publish-rag
+      cancel-in-progress: false
+    env:
+      IMAGE_REPOSITORY: docker.io/${{ vars.DOCKERHUB_USERNAME }}/${{ vars.DOCKERHUB_REPOSITORY }}
+      DOCKER_BUILD_RECORD_UPLOAD: 'false'
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version-file: .node-version
+      - run: node tools/ops-01/release.mjs package
+      - uses: docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069
+      - uses: docker/login-action@81c6f93d4bc991e510b342a00b419b3bb4efc5c6
+        with:
+          username: ${{ vars.DOCKERHUB_USERNAME }}
+          password: ${{ secrets.DOCKERHUB_TOKEN }}
+      - uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc
+        id: image
+        with:
+          context: .
+          platforms: linux/amd64
+          push: true
+          tags: ${{ env.IMAGE_REPOSITORY }}:sha-${{ github.sha }}-${{ github.run_id }}-${{ github.run_attempt }}
+          labels: |
+            org.opencontainers.image.revision=${{ github.sha }}
+            org.opencontainers.image.source=https://github.com/${{ github.repository }}
+      - run: node tools/ops-01/release.mjs write
+        env:
+          IMAGE_DIGEST: ${{ steps.image.outputs.digest }}
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: rag-release
+          path: artifacts/ops-01/package/
+          retention-days: 90
+          if-no-files-found: error

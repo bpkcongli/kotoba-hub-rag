@@ -1,0 +1,66 @@
+name: Deploy RAG production
+
+on:
+  workflow_dispatch:
+    inputs:
+      publish_run_id:
+        description: Successful push-main Quality and publish run ID
+        required: true
+        type: string
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: deploy-rag-production
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment: production
+    timeout-minutes: 20
+    env:
+      PUBLISH_RUN_ID: ${{ inputs.publish_run_id }}
+      IMAGE_REPOSITORY: docker.io/${{ vars.DOCKERHUB_USERNAME }}/${{ vars.DOCKERHUB_REPOSITORY }}
+      GH_TOKEN: ${{ github.token }}
+      VPS_HOST: ${{ vars.VPS_HOST }}
+      VPS_PORT: ${{ vars.VPS_PORT }}
+      VPS_USER: ${{ vars.VPS_USER }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version-file: .node-version
+      - name: Download and validate release
+        shell: bash
+        run: |
+          [[ "$PUBLISH_RUN_ID" =~ ^[1-9][0-9]*$ ]]
+          gh run download "$PUBLISH_RUN_ID" --repo "$GITHUB_REPOSITORY" --name rag-release --dir "$RUNNER_TEMP/release"
+          node tools/ops-01/release.mjs verify "$RUNNER_TEMP/release"
+      - name: Deploy digest with verified SSH host key
+        shell: bash
+        env:
+          VPS_SSH_PRIVATE_KEY: ${{ secrets.VPS_SSH_PRIVATE_KEY }}
+          VPS_SSH_KNOWN_HOSTS: ${{ secrets.VPS_SSH_KNOWN_HOSTS }}
+        run: |
+          set -euo pipefail
+          [[ "$VPS_HOST" =~ ^[a-zA-Z0-9][a-zA-Z0-9.-]*$ ]]
+          [[ "$VPS_USER" =~ ^[a-z_][a-z0-9_-]*$ ]]
+          [[ "$VPS_PORT" =~ ^[0-9]{1,5}$ ]]
+          (( VPS_PORT >= 1 && VPS_PORT <= 65535 ))
+          umask 077
+          install -d -m 0700 "$RUNNER_TEMP/rag-ssh"
+          trap 'rm -rf -- "$RUNNER_TEMP/rag-ssh"' EXIT
+          printf '%s\n' "$VPS_SSH_PRIVATE_KEY" > "$RUNNER_TEMP/rag-ssh/key"
+          printf '%s\n' "$VPS_SSH_KNOWN_HOSTS" > "$RUNNER_TEMP/rag-ssh/known_hosts"
+          ssh -F /dev/null -i "$RUNNER_TEMP/rag-ssh/key" -p "$VPS_PORT" \
+            -o BatchMode=yes -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes \
+            -o UserKnownHostsFile="$RUNNER_TEMP/rag-ssh/known_hosts" \
+            -o ConnectTimeout=15 -o ServerAliveInterval=15 -o ServerAliveCountMax=3 \
+            "$VPS_USER@$VPS_HOST" 'python3 /opt/kotoba-hub-rag/scripts/deployment/ops.py deploy' \
+            < "$RUNNER_TEMP/release/release.json"

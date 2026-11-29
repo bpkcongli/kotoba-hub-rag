@@ -1,0 +1,26 @@
+# Output build, dependency dan instalasi tooling.
+/node_modules/
+/dist/
+/artifacts/
+**/__pycache__/
+/.agents/
+/.codex/
+/.aws/
+/agent-tooling/
+
+# Snapshot, kontrak generated dan bukti historis memiliki checksum/format tersendiri.
+/spikes/
+/research/
+/contracts/
+/docs/
+
+# Prosa dan template deployment berada di luar cakupan formatter runtime.
+/*.md
+/deploy/
+
+# Audit lintas repository memakai command tersendiri.
+# Pertahankan cakupan JSON tooling lama: EVAL-01 dan TEST-01.
+/tools/con-01/
+tools/**/*.json
+!tools/eval-01/*.json
+!tools/test-01/*.json

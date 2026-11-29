@@ -1,0 +1,168 @@
+{
+  "task": "OPS-01",
+  "date": "2026-11-29",
+  "verifiedAt": "2026-11-29T16:38:53.325311+00:00",
+  "status": "IMPLEMENTED_LOCAL_VERIFIED_TARGET_ACCEPTANCE_PENDING",
+  "target": {
+    "provider": "TencentCloud Lighthouse Starter Type",
+    "vcpus": 2,
+    "memoryGB": 4,
+    "cloudSsdGB": 60,
+    "sharedWith": "KotobaHub"
+  },
+  "runtimeLimits": {
+    "ragMemoryMiB": 512,
+    "qdrantMemoryMiB": 512,
+    "ragCpus": 0.5,
+    "qdrantCpus": 0.5,
+    "maxContainerMemoryMiB": 3072,
+    "minFreeDiskMiB": 8192
+  },
+  "environment": {
+    "hostNode": "24.22.1",
+    "pinnedAndImageNode": "24.22.3",
+    "python": "3.14.4",
+    "platform": "x86_64",
+    "targetHostObserved": false
+  },
+  "checks": {
+    "npmRunCheck": {
+      "passed": true,
+      "unitTests": 922,
+      "failures": 0,
+      "build": true,
+      "architecture": true,
+      "contractsOpenapi": true,
+      "dsEvalIntegrity": true,
+      "lintFormat": true
+    },
+    "opsPython": {
+      "passed": true,
+      "tests": 15
+    },
+    "releaseMetadataFixtures": {
+      "passed": true,
+      "testsIncludingParent": 10,
+      "liveGitHubCalls": 0
+    },
+    "imageSmoke": {
+      "passed": true,
+      "live": 200,
+      "initialReadiness": 503,
+      "invalidOperation": 400,
+      "uid": 1000,
+      "sigtermExitCode": 0,
+      "network": "none"
+    },
+    "qdrantColdBackupRestore": {
+      "passed": true,
+      "qdrantVersion": "1.20.2",
+      "fixturePoints": 1,
+      "japanesePayloadPreserved": true,
+      "observabilityFixtureBytesPreserved": true,
+      "restartPersistence": true,
+      "qdrantOutageRejected": true,
+      "temporaryResourcesCleaned": true,
+      "storage": "local workspace SSD",
+      "fullApiReplayAfterColdRestoreTested": false,
+      "missingAuthStatus": 401
+    },
+    "dependencyOutageRegression": {
+      "passed": true,
+      "task": "TEST-02",
+      "selection": "--integration",
+      "cleanupSucceeded": true
+    },
+    "egressTlsHandshake": {
+      "passed": true,
+      "hosts": [
+        "api.openai.com",
+        "router.huggingface.co"
+      ],
+      "protocol": "TLSv1.3",
+      "httpInferenceRequests": 0,
+      "scope": "local Docker, not Lighthouse"
+    },
+    "privateSourceImport": {
+      "passed": true,
+      "unitTests": 3,
+      "actualSnapshotRoundtrip": true,
+      "trackedMetadataRewritten": false
+    }
+  },
+  "paidProviderCalls": 0,
+  "cloudProvisioning": false,
+  "externalApplicationsMutated": false,
+  "review": {
+    "parentSourceReview": true,
+    "subagentScope": "Cuplikan desain dari parent; tool filesystem subagent tidak tersedia.",
+    "independentFullSourceReview": false
+  },
+  "logs": {
+    "check": {
+      "path": "artifacts/ops-01/verification/check.log",
+      "sha256": "f1e24e9fdba4b8d555e3eaef029b74664fe7885b71d3fa195c5d35f57148bfcc"
+    },
+    "unit": {
+      "path": "artifacts/ops-01/verification/unit.log",
+      "sha256": "2285595660f1508727075c05d3a90c29a190c6012694e5f99e1c402892a3232a"
+    },
+    "ops-tests": {
+      "path": "artifacts/ops-01/verification/ops-tests.log",
+      "sha256": "72d98541986a819b0defb4b8a5c73956d4aca8774766c5079327c9a0e4847cc1"
+    },
+    "integration": {
+      "path": "artifacts/ops-01/verification/integration.log",
+      "sha256": "9d2d9cdb70ba08aa9b652384c1dc3f4e28375b51ac0d350ee13a459705335a7f"
+    },
+    "image": {
+      "path": "artifacts/ops-01/verification/image.log",
+      "sha256": "af344d5ee140bedd66f07a662575b9092e81a748f7d8e39e0981d44f2cfbd133"
+    },
+    "tls": {
+      "path": "artifacts/ops-01/verification/tls.log",
+      "sha256": "5e6bda1e5fd502ef4ce9a256e59768e0b56c50fadef1d38926c665936be9030b"
+    },
+    "outage": {
+      "path": "artifacts/ops-01/verification/outage.log",
+      "sha256": "b0f06c6b3a0b903adbb36db4dca272d350162a9b06a83c601aae50b39e97c429"
+    },
+    "lint": {
+      "path": "artifacts/ops-01/verification/lint.log",
+      "sha256": "dd33856d20327ea57022889ddbe439c378ecd5b71543f8ef9a86285bbba3e4bf"
+    },
+    "format": {
+      "path": "artifacts/ops-01/verification/format.log",
+      "sha256": "1378d1077bb7e7b45ef18c454369806ff0068b953faece90e4dd7541cea5f9b1"
+    }
+  },
+  "sourceBindings": {
+    "compose.production.yaml": "0b37c878c272d5dae8150b14062c4239be743c4cdaa8d6e73489561de78c66f6",
+    "Dockerfile": "28b76b2fc0341bbf17170fc539f6aa315d6ccbb69304dae942c16c29da437e2b",
+    ".dockerignore": "c30675f1648bbf0ed33a570bfaad4cadb00278513e67bff80c2995413e88f5b8",
+    ".github/workflows/ci.yml": "ce5d6e8769909dac6213ee2cb75dfc04bb23d0b9976d3e7994a427ba6f626c75",
+    ".github/workflows/deploy.yml": "1136f38861387128a65b5a414464a9d914e41944e12c769d0d835fa36e5e3998",
+    "scripts/deployment/ops.py": "21c6d590d26c756cdba127dab3434fe1bceace916ef63515efef82ea6f9728ac",
+    "tools/ops-01/release.mjs": "2a1514f79517a0ba69b9459a701b9cac9837f05fb66ae07095b8df48a59a1043",
+    "tools/ops-01/release.test.mjs": "58d4067db6aaa121c8a8130e592f9728640b7ebcb86a83e9edae956a35efa5cd",
+    "tools/ops-01/integration.py": "09e69a7915b20f067f84a4fa510eb2f93ed651369fbf8d557b7fcdcd72e16523",
+    "tools/ops-01/test_ops.py": "f9508c838f57e85d10d8cee9b20d48554135e4b52a168f8780b3d22adae6036e",
+    "tools/ops-01/source_archive.py": "77e3ee6cd501fdb6ebbd73dd19097a9a502b54c9a95bb5a3213c6ea885aaa461",
+    "tools/ops-01/test_source_archive.py": "8fc7673e9460c5e019887d52f8990416551f935209cb0201e2fd2ad40eab0804",
+    "tools/ops-01/tls-probe.mjs": "10c66c363da2b9f7e8f94c1ab4f753898db0eb0e29b1cac543fff60bba2e0d97",
+    "package.json": "fdc60dc5a60d8379f29a9b8c7b6cb9fa1a0ed260ab305434773f11b3b616ce8c"
+  },
+  "pendingAcceptance": [
+    "Host capacity/load and alignment of existing app/MySQL limits",
+    "GitHub source-private asset, vars/secrets, registry publish and SSH workflow execution",
+    "DNS/Caddy/Cloudflare TLS and application activation on actual host",
+    "Provider credentials/quota/region-retention limits and authorized paid smoke on target",
+    "SSD persistence, reboot and complete ledger reconciliation/replay recovery on Lighthouse"
+  ],
+  "limitations": [
+    "Kualitas semantik provider dan freeze penelitian tidak diverifikasi.",
+    "Smoke image membuktikan proses/auth/schema, bukan readiness operasional semua mode.",
+    "Uji backup/restore mempertahankan byte fixture state dan payload Qdrant; recovery replay ledger produksi tetap memerlukan acceptance operator.",
+    "Served revisions/region/retensi yang belum terverifikasi serta billing tetap unknown/null sesuai policy existing."
+  ]
+}
