@@ -4,7 +4,7 @@ import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = fileURLToPath(new URL('../../', import.meta.url));
-const inputs = ['domain', 'contract'];
+const inputs = ['domain', 'contract', 'health'];
 const parts = ['// Generated from contracts/v1; run npm run contracts:generate.\n'];
 
 const literals = (values) => values.map((v) => JSON.stringify(v)).join(' | ');

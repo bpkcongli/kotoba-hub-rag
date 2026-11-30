@@ -47,7 +47,8 @@ def main() -> None:
 
         manifest = json.loads((path / "runtime/index-manifest.json").read_text())
         manifest["expectedPointCount"] = 1
-        manifest["physicalCollection"] = "ops01_fixture"
+        manifest["physicalCollection"] = "kotoba_ops01_fixture"
+        manifest["indexRevision"] = "ops01_fixture"
         (path / "runtime/index-manifest.json").write_text(json.dumps(manifest))
 
         backup = temporary / "backups"
@@ -56,7 +57,7 @@ def main() -> None:
         (path / "deploy.json").write_text(json.dumps({"imageRepository": "docker.io/example/rag", "backupDirectory": str(backup),
                                                     "minFreeDiskMiB": 8192, "maxContainerMemoryMiB": 3584}))
         (path / "release.env").write_text(f"RAG_IMAGE={image}\n")
-        (path / "app.env").write_text("API_SERVICE_TOKEN=ops01-fixture-token-long\nAPI_CORPUS_VERSION=uc-02-rubric-v3\nQDRANT_API_KEY=ops01-fixture-key\nUC02_RUBRIC_BUNDLE_SHA256=e437414b83779a496a2f937174db96f199c1e1b84cfe77dace94e4e618d02adf\nAPI_MAX_CONCURRENT=2\nHF_INFERENCE_ENABLED=false\nOPENAI_ENABLED=false\nQDRANT_ENABLED=false\nRETRIEVAL_ENABLED=false\n")
+        (path / "app.env").write_text("API_SERVICE_TOKEN=ops01-fixture-token-long\nAPI_CORPUS_VERSION=uc-02-rubric-v3\nAPI_ALLOWED_MODES=LLM_ONLY\nQDRANT_API_KEY=ops01-fixture-key\nUC02_RUBRIC_BUNDLE_SHA256=e437414b83779a496a2f937174db96f199c1e1b84cfe77dace94e4e618d02adf\nAPI_MAX_CONCURRENT=2\nHF_INFERENCE_ENABLED=false\nOPENAI_ENABLED=true\nOPENAI_API_KEY=ops01-fixture-not-a-real-key\nQDRANT_ENABLED=false\nRETRIEVAL_ENABLED=false\n")
         (path / "qdrant.env").write_text("QDRANT__SERVICE__API_KEY=ops01-fixture-key\n")
 
         for name in ("deploy.json", "release.env", "app.env", "qdrant.env"):
@@ -102,7 +103,7 @@ def main() -> None:
             raise AssertionError("Qdrant tidak ready")
 
         node(active, """
-const base='http://qdrant:6333/collections/ops01_fixture';
+const base='http://qdrant:6333/collections/kotoba_ops01_fixture';
 const headers={'api-key':process.env.QDRANT_API_KEY,'content-type':'application/json'};
 let r=await fetch(base,{method:'PUT',headers,body:JSON.stringify({vectors:{dense:{size:1024,distance:'Cosine'}}})}); if(!r.ok)process.exit(1);
 r=await fetch(base+'/points?wait=true',{method:'PUT',headers,body:JSON.stringify({points:[{id:1,vector:{dense:Array.from({length:1024},(_,i)=>i===0?1:0)},payload:{source:'日本語'}}]})}); if(!r.ok)process.exit(1);
@@ -113,6 +114,22 @@ const r2=await fetch('http://127.0.0.1:3000/health/live'); if(r2.status!==401)pr
 """)
 
         active.probe()
+
+        active.validate_startup(image)
+
+        # A complete source package is required before any cold backup or replacement.
+        inventory = root / "source/research/corpus/data-01-v3/source-inventory.jsonl"
+        held_inventory = inventory.with_suffix(".held")
+        inventory.rename(held_inventory)
+
+        try:
+            try:
+                active.validate_startup(image)
+                raise AssertionError("Source tidak lengkap harus ditolak")
+            except ops.OpsError as error:
+                assert "SOURCE_CORPUS_MISSING" in str(error)
+        finally:
+            held_inventory.rename(inventory)
 
         active.compose("stop", "qdrant")
 
@@ -151,7 +168,7 @@ const r2=await fetch('http://127.0.0.1:3000/health/live'); if(r2.status!==401)pr
         active.compose("up", "-d", "--wait", "--wait-timeout", "90")
 
         active.probe()
-        actual = node(active, "const r=await fetch('http://qdrant:6333/collections/ops01_fixture/points/1',{headers:{'api-key':process.env.QDRANT_API_KEY}}); if(!r.ok)process.exit(1);console.log((await r.json()).result.payload.source)")
+        actual = node(active, "const r=await fetch('http://qdrant:6333/collections/kotoba_ops01_fixture/points/1',{headers:{'api-key':process.env.QDRANT_API_KEY}}); if(!r.ok)process.exit(1);console.log((await r.json()).result.payload.source)")
 
         assert actual == "日本語"
 

@@ -12,7 +12,7 @@ COPY tsconfig.json tsconfig.build.json ./
 COPY src ./src
 COPY contracts/rubric ./contracts/rubric
 COPY tools/boot-01/build.mjs ./tools/boot-01/build.mjs
-COPY contracts/v1/domain.schema.json contracts/v1/contract.schema.json contracts/v1/http.schema.json contracts/v1/errors.json ./contracts/v1/
+COPY contracts/v1/domain.schema.json contracts/v1/contract.schema.json contracts/v1/http.schema.json contracts/v1/health.schema.json contracts/v1/errors.json ./contracts/v1/
 RUN npm run build && npm prune --omit=dev --ignore-scripts
 
 FROM node:24.22.3-bookworm-slim@sha256:0e2646ab57e77b7a384a0cb59b6815b182c77e1f9c3ba36bd8435bd9c4e6680e AS runtime
@@ -23,7 +23,7 @@ ENV NODE_ENV=production HOST=0.0.0.0 PORT=3000
 COPY --from=build --chown=node:node /app/node_modules ./node_modules
 COPY --from=build --chown=node:node /app/dist ./dist
 COPY --chown=node:node package.json ./
-COPY --chown=node:node contracts/v1/domain.schema.json contracts/v1/contract.schema.json contracts/v1/http.schema.json contracts/v1/errors.json ./contracts/v1/
+COPY --chown=node:node contracts/v1/domain.schema.json contracts/v1/contract.schema.json contracts/v1/http.schema.json contracts/v1/health.schema.json contracts/v1/errors.json ./contracts/v1/
 COPY --chown=node:node contracts/rubric ./contracts/rubric/
 COPY --chown=node:node configs/pricing ./configs/pricing/
 

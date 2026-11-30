@@ -8,12 +8,13 @@ const { camelBody } = await import(new URL('http-contract.mjs', import.meta.url)
 
 const root = new URL('../../', import.meta.url);
 const read = async (path) => JSON.parse(await readFile(new URL(path, root), 'utf8'));
-const [spec, domain, wire, fixtures, rules] = await Promise.all([
+const [spec, domain, wire, fixtures, rules, health] = await Promise.all([
   read('contracts/v1/openapi.json'),
   read('contracts/v1/domain.schema.json'),
   read('contracts/v1/http.schema.json'),
   read('contracts/v1/fixtures.json'),
   read('contracts/v1/errors.json'),
+  read('contracts/v1/health.schema.json'),
 ]);
 
 function bundle(value) {
@@ -30,7 +31,7 @@ function bundle(value) {
       if (key === '$ref') {
         assert.equal(typeof child, 'string');
         const match = child.match(
-          /^(?:(?:\.\/)?(?:domain|contract|http)\.schema\.json)?#\/definitions\/([^/]+)$/,
+          /^(?:(?:\.\/)?(?:domain|contract|http|health)\.schema\.json)?#\/definitions\/([^/]+)$/,
         );
         assert.ok(match, `Referensi snapshot tidak didukung: ${child}`);
 
@@ -65,7 +66,7 @@ const errorExamples = (status) =>
   );
 
 spec.info.description =
-  'API-01 runtime specification. Four server-to-server operations and two health endpoints require a Bearer service token. HTTP v1 uses the camelCase amendment API-01-CAMEL; domain payload schemas follow CON-01. EN/ID language, mode, corpusVersion, and IDs must be explicit; only N5/N4 targets are accepted. JSON bodies are limited to 1 MiB, with no type coercion, default mutation, or generic prompt proxy. Semantics and configuration: [API-01](./API-01-http.md).';
+  'API-01 runtime specification. Four server-to-server operations and three health endpoints require a Bearer service token. HTTP v1 uses the camelCase amendment API-01-CAMEL; domain payload schemas follow CON-01. EN/ID language, mode, corpusVersion, and IDs must be explicit; only N5/N4 targets are accepted. JSON bodies are limited to 1 MiB, with no type coercion, default mutation, or generic prompt proxy. Semantics and configuration: [API-01](./API-01-http.md).';
 spec.info.version = '1.1.0';
 spec['x-contract-revision'] = 'api-01-camel-v1';
 spec.servers = [
@@ -81,11 +82,15 @@ spec.tags = [
     description:
       'Candidate claims and recommendations; confirmation and domain changes remain in KotobaHub.',
   },
-  { name: 'Health', description: 'Authenticated probes without inference or Qdrant queries.' },
+  {
+    name: 'Health',
+    description:
+      'Authenticated probes without inference. Operational readiness checks bounded Qdrant index metadata.',
+  },
 ];
 spec.components.schemas = {};
 
-for (const source of [domain, wire]) {
+for (const source of [domain, wire, health]) {
   for (const [name, schema] of Object.entries(source.definitions)) {
     assert.ok(!Object.hasOwn(spec.components.schemas, name), `Nama schema ganda: ${name}`);
 
@@ -178,16 +183,16 @@ for (const name of ['live', 'ready']) {
   const operation = spec.paths[`/health/${name}`].get;
   operation.tags = ['Health'];
   operation.summary =
-    name === 'live' ? 'Process liveness' : 'Readiness from the latest local status';
+    name === 'live' ? 'Process liveness' : 'Operational readiness to accept traffic';
   operation.description =
     name === 'live'
       ? 'Bearer authentication is required. A live process returns 200 live; successful authenticated probes do not call providers, Qdrant, or the registry.'
-      : 'Bearer authentication is required. Starts at 503 not_ready; returns 200 ready once the corpus is configured and every permitted mode is available and has a successful execution in the running process. Dependency/trace failures clear the mode success status; restarting clears the cache. Probes perform no inference, Qdrant queries, or warmup. This status does not check current remote availability.';
+      : 'Bearer authentication is required. Returns 200 ready when corpus and all allowed mode capabilities are configured, shutdown has not started, and the read-only Qdrant metadata probe for RAG modes passes. It does not require successful inference. The Qdrant probe is bounded to at most 5 seconds, deduplicates concurrent checks, and checks collection configuration, manifest binding and an exact read-only point count without scrolling vectors. This does not prove provider availability or semantic quality.';
   operation.responses['200'] = {
     description:
       name === 'live'
         ? 'The process is live.'
-        : 'All permitted modes are ready according to the local cache.',
+        : 'All permitted modes are configured and operational dependencies pass.',
     content: json({
       allOf: [
         schemaRef('HealthResponse'),
@@ -232,6 +237,39 @@ for (const name of ['live', 'ready']) {
     ...errorExamples(503),
   };
 }
+
+spec.paths['/health/inference'] = {
+  get: {
+    operationId: 'inferenceHealth',
+    tags: ['Health'],
+    summary: 'Observed inference status by allowed mode',
+    description:
+      'Authenticated read-only current-process observations. Modes begin UNOBSERVED; a new admitted execution becomes SUCCEEDED after durable response publication or FAILED after failure handling. observedAt is the observation timestamp; lastFailureCode is a safe failure code for FAILED and null otherwise. Replay does not update observations and restart resets them. This endpoint performs no dependency calls, inference, retries or ledger writes on successful authenticated requests.',
+    security: [{ serviceBearer: [] }],
+    responses: {
+      200: {
+        description: 'Current-process observations; independent of operational readiness.',
+        content: {
+          'application/json': {
+            schema: schemaRef('InferenceHealthResponse'),
+            example: {
+              modes: [
+                {
+                  mode: 'SINGLE_STAGE',
+                  status: 'UNOBSERVED',
+                  observedAt: null,
+                  lastFailureCode: null,
+                },
+              ],
+            },
+          },
+        },
+      },
+      401: spec.paths['/health/live'].get.responses['401'],
+      503: spec.paths['/health/live'].get.responses['503'],
+    },
+  },
+};
 
 // Resolve every bundled reference, including response/schema compositions, without network.
 function checkReferences(value) {
@@ -335,5 +373,5 @@ if (process.argv.includes('--check')) {
 }
 
 process.stdout.write(
-  `API-01 OpenAPI YAML: 6 paths, ${Object.keys(spec.components.schemas).length} schemas, ${examplesChecked} examples; references valid; ${process.argv.includes('--check') ? 'no drift' : 'generated'}.\n`,
+  `API-01 OpenAPI YAML: 7 paths, ${Object.keys(spec.components.schemas).length} schemas, ${examplesChecked} examples; references valid; ${process.argv.includes('--check') ? 'no drift' : 'generated'}.\n`,
 );

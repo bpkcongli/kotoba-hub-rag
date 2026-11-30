@@ -19,6 +19,7 @@ import { createApplication } from '@/app';
 import { readConfig, type ApiConfig } from '@/bootstrap/config';
 import { ObservationStore } from '@/bootstrap/observation-store';
 import type { Requests } from '@/contracts/types';
+import type { InferenceHealthResponse } from '@/contracts/v1.generated';
 import { createBaselineRunner } from '@/modules/rag/application/generation/baseline';
 import { RagServiceImpl } from '@/modules/rag/application/services/impl/rag.service.impl';
 import type { RagService } from '@/modules/rag/application/services/rag.service';
@@ -55,6 +56,8 @@ async function httpFixture(
     registry?: ObservationStore;
     clock?: Clock;
     directory?: string;
+    checkOperationalReadiness?: () => Promise<boolean>;
+    availableModes?: readonly Mode[];
   } = {},
 ) {
   const directory = options.directory ?? (await mkdtemp(join(tmpdir(), 'api-01-')));
@@ -76,7 +79,10 @@ async function httpFixture(
     contracts,
     operations,
     registry,
-    availableModes: modes,
+    availableModes: options.availableModes ?? modes,
+    ...(options.checkOperationalReadiness
+      ? { checkOperationalReadiness: options.checkOperationalReadiness }
+      : {}),
   });
   t.after(async () => {
     await server.close();
@@ -193,7 +199,12 @@ await test('API-01: empat operasi × tiga mode × EN/ID × N5/N4 memakai runner 
 await test('API-01: auth health/operasi, transport JSON, body limit dan error redaction', async (t) => {
   const { server, calls } = await httpFixture(t);
 
-  for (const url of ['/health/live', '/health/ready', ...Object.values(paths)]) {
+  for (const url of [
+    '/health/live',
+    '/health/ready',
+    '/health/inference',
+    ...Object.values(paths),
+  ]) {
     const response = await server.inject({
       url,
       method: url.startsWith('/health') ? 'GET' : 'POST',
@@ -204,7 +215,7 @@ await test('API-01: auth health/operasi, transport JSON, body limit dan error re
   }
 
   assert.equal((await server.inject({ url: '/health/live', headers })).statusCode, 200);
-  assert.equal((await server.inject({ url: '/health/ready', headers })).statusCode, 503);
+  assert.equal((await server.inject({ url: '/health/ready', headers })).statusCode, 200);
 
   for (const [payload, contentType, status, code] of [
     ['{"secret-note":', 'application/json', 400, 'INVALID_INPUT'],
@@ -653,6 +664,15 @@ await test('API-01: composition produksi merangkai baseline HTTP dan replay suks
   assert.equal(restarted.calls(), 0);
   assert.equal(calls, 1);
 
+  const inference = await restarted.server.inject({ url: '/health/inference', headers });
+
+  assert.ok(httpContracts.inferenceHealth(inference.json()), inference.body);
+  assert.ok(
+    inference
+      .json<InferenceHealthResponse>()
+      .modes.every((mode: { status: string }) => mode.status === 'UNOBSERVED'),
+  );
+
   await restarted.server.close();
   await restarted.registry.close();
   const restricted = await httpFixture(t, {
@@ -738,4 +758,103 @@ await test('API-01-CAMEL: DTO literal camelCase mempertahankan domain payload da
   }
 
   assert.equal(calls(), 4);
+});
+
+await test('OPS-01 operational readiness precedes inference and follows dependency probe without paid calls', async (t) => {
+  let dependencyReady = true;
+  let probeCalls = 0;
+  const state = await httpFixture(t, {
+    checkOperationalReadiness: () => {
+      probeCalls++;
+      return Promise.resolve(dependencyReady);
+    },
+  });
+
+  const initial = await state.server.inject({ url: '/health/inference', headers });
+  const ready = await state.server.inject({ url: '/health/ready', headers });
+
+  assert.ok(httpContracts.inferenceHealth(initial.json()), initial.body);
+  assert.ok(
+    initial
+      .json<InferenceHealthResponse>()
+      .modes.every(
+        (row) =>
+          row.status === 'UNOBSERVED' && row.observedAt === null && row.lastFailureCode === null,
+      ),
+  );
+  assert.equal(ready.statusCode, 200);
+  assert.equal(state.calls(), 0);
+  assert.equal(probeCalls, 1);
+
+  dependencyReady = false;
+
+  assert.equal((await state.server.inject({ url: '/health/ready', headers })).statusCode, 503);
+
+  dependencyReady = true;
+
+  assert.equal((await state.server.inject({ url: '/health/ready', headers })).statusCode, 200);
+  assert.equal(state.calls(), 0);
+  assert.equal((await state.registry.inspect()).length, 0);
+
+  const unavailable = await httpFixture(t, { availableModes: ['LLM_ONLY'] });
+
+  assert.equal(
+    (await unavailable.server.inject({ url: '/health/ready', headers })).statusCode,
+    503,
+  );
+});
+
+await test('OPS-01 inference observations track new success/failure while replay leaves them unchanged', async (t) => {
+  const state = await setupAdaptive(t);
+  const actual = new RagServiceImpl({
+    LLM_ONLY: createBaselineRunner(state.generate, state.observations, clock),
+    SINGLE_STAGE: null,
+    ADAPTIVE: null,
+  });
+  let fail = false;
+  const service: RagService = {
+    execute: (...args) =>
+      fail ? Promise.reject(new GenerationError('PROVIDER_FAILED')) : actual.execute(...args),
+  };
+  const { server } = await httpFixture(t, {
+    operations: service,
+    registry: state.observations,
+    config: { allowedModes: ['LLM_ONLY'], corpusVersion: state.index.corpusVersion },
+  });
+  const input = structuredClone(state.request);
+  input.mode = 'LLM_ONLY';
+
+  const success = await post(server, input);
+  const succeeded = await server.inject({ url: '/health/inference', headers });
+
+  assert.equal(success.statusCode, 200, success.body);
+  assert.ok(httpContracts.inferenceHealth(succeeded.json()), succeeded.body);
+  assert.equal(succeeded.json<InferenceHealthResponse>().modes[0]?.status, 'SUCCEEDED');
+  assert.equal(succeeded.json<InferenceHealthResponse>().modes[0]?.lastFailureCode, null);
+  assert.ok(succeeded.json<InferenceHealthResponse>().modes[0]?.observedAt);
+
+  fail = true;
+  const failing = structuredClone(input);
+  failing.request_id = randomUUID();
+  failing.payload.metadata.requestId = failing.request_id;
+
+  assert.equal((await post(server, failing)).statusCode, 502);
+
+  const failed = await server.inject({ url: '/health/inference', headers });
+
+  assert.ok(httpContracts.inferenceHealth(failed.json()), failed.body);
+  assert.equal(failed.json<InferenceHealthResponse>().modes[0]?.status, 'FAILED');
+  assert.equal(failed.json<InferenceHealthResponse>().modes[0]?.lastFailureCode, 'PROVIDER_FAILED');
+  assert.equal((await server.inject({ url: '/health/ready', headers })).statusCode, 200);
+
+  assert.equal((await post(server, input)).body, success.body);
+  assert.deepEqual(
+    (await server.inject({ url: '/health/inference', headers })).json(),
+    failed.json(),
+  );
+  assert.equal((await post(server, failing)).statusCode, 502);
+  assert.deepEqual(
+    (await server.inject({ url: '/health/inference', headers })).json(),
+    failed.json(),
+  );
 });

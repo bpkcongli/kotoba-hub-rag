@@ -29,7 +29,10 @@ export const httpContracts = createHttpContractValidators();
 
 export async function securityFixture(
   t: TestContext,
-  options: Parameters<typeof setupAdaptive>[1] & { api?: Partial<ApiConfig> } = {},
+  options: Parameters<typeof setupAdaptive>[1] & {
+    api?: Partial<ApiConfig>;
+    checkOperationalReadiness?: () => Promise<boolean>;
+  } = {},
 ) {
   const state = await setupAdaptive(t, { fast: true, ...options });
   const timer = options.clock ?? clock;
@@ -60,6 +63,9 @@ export async function securityFixture(
     operations,
     registry: state.observations,
     availableModes: ['LLM_ONLY', 'SINGLE_STAGE', 'ADAPTIVE'],
+    ...(options.checkOperationalReadiness
+      ? { checkOperationalReadiness: options.checkOperationalReadiness }
+      : {}),
   });
   t.after(() => server.close());
 

@@ -4,11 +4,13 @@ import { providerResponse, outputFor } from '@tests/__fixtures__/generation-fixt
 import { dense } from '@tests/__fixtures__/retrieval-fixture';
 import {
   assertTerminalFailure,
+  httpContracts,
   durableText,
   freshRequest,
   securityFixture,
   securityHeaders,
 } from '@tests/__fixtures__/security-fixture';
+import type { InferenceHealthResponse } from '@/contracts/v1.generated';
 import { readExecutionPolicy } from '@/modules/execution/application/execution-policy';
 
 for (const mode of ['SINGLE_STAGE', 'ADAPTIVE'] as const) {
@@ -102,7 +104,20 @@ for (const dependency of ['embedding', 'qdrant', 'reranker', 'generator'] as con
     );
     assert.equal(
       (await state.server.inject({ url: '/health/ready', headers: securityHeaders })).statusCode,
-      503,
+      200,
+    );
+
+    const observed = await state.server.inject({
+      url: '/health/inference',
+      headers: securityHeaders,
+    });
+
+    assert.ok(httpContracts.inferenceHealth(observed.json()), observed.body);
+    assert.equal(
+      observed
+        .json<InferenceHealthResponse>()
+        .modes.find((row: { mode: string }) => row.mode === state.request.mode)?.status,
+      'FAILED',
     );
   });
 }

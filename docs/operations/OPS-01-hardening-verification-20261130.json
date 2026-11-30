@@ -1,0 +1,165 @@
+{
+  "task": "OPS-01",
+  "date": "2026-11-30",
+  "verifiedAt": "2026-11-30T03:13:33.370322+00:00",
+  "status": "DONE_USER_ACCEPTANCE_BASELINE_LOCALLY_VERIFIED",
+  "scope": "Dokumentasi insiden, diagnosis deployment, validasi candidate sebelum replace, readiness operasional dan observasi inference per mode.",
+  "environment": {
+    "hostNode": "24.22.1",
+    "imageNode": "24.22.3",
+    "python": "3.14.4",
+    "platform": "linux/amd64",
+    "targetHostObservedByAgent": false
+  },
+  "operatorReportedPreviousBaseline": {
+    "sourceCorpus": "OK",
+    "rubricBundle": "OK",
+    "live": 200,
+    "qdrant": 200,
+    "indexPoints": 394,
+    "readiness": 503,
+    "readinessSemantics": "Keberhasilan request seluruh mode pada proses yang sama; sebelum hardening."
+  },
+  "checks": {
+    "npmRunCheck": {
+      "passed": true,
+      "unitTests": 944,
+      "failures": 0,
+      "skipped": 0,
+      "build": true,
+      "architecture": true,
+      "typecheck": true,
+      "contractsOpenapi": true,
+      "dsEvalIntegrity": true,
+      "lintFormat": true
+    },
+    "opsTests": {
+      "passed": true,
+      "pythonTests": 26,
+      "releaseTestsIncludingParent": 10,
+      "liveGitHubCalls": 0
+    },
+    "dockerImage": {
+      "built": true,
+      "tag": "kotoba-hub-rag:ops-01-hardening",
+      "localImageId": "sha256:fd1bd7224797fc723fed6efcb705fd752739380ca9a2b127e9c885f682b13b8b",
+      "uid": 1000,
+      "node": "v24.22.3",
+      "networkForAssetCheck": "none",
+      "healthSchemaPresent": true,
+      "deploymentCheckPresent": true,
+      "fixturesPresent": false,
+      "smokePresent": false,
+      "sourceFormattingNote": "Image dan pengujian selesai sebelum penambahan tiga baris kosong antar-kelompok pada deployment-check.ts; tidak ada perubahan perilaku.",
+      "deploymentCheckSourceSha256AtBuild": "05562171b236dee2a586aab2230880f6914ff0a5846bdfc183fb577d98b8aadc"
+    },
+    "opsDockerIntegration": {
+      "passed": true,
+      "result": {
+        "task": "OPS-01",
+        "paidCalls": 0,
+        "auth": true,
+        "outage": true,
+        "backupSha256": "bc2b3f9b1963d51a11d9d379f32f1be1ec82a3878c82bf02269aa67b694d033e",
+        "restore": true,
+        "restartPersistence": true,
+        "registryBytesPreserved": true
+      },
+      "fixturePoints": 1,
+      "readiness": 200,
+      "mountedCandidateStartupValidated": true,
+      "missingSourceDiagnosticValidated": true,
+      "temporaryResourcesCleaned": true,
+      "fullApiReplayAfterColdRestoreTested": false
+    },
+    "qdrantOutageRecovery": {
+      "passed": true,
+      "tests": 2,
+      "failed": 0,
+      "usesRuntimeIndexReadinessProbe": true,
+      "exactCountValidated": true,
+      "outageAndRecoveryValidated": true,
+      "cleanupSucceeded": true,
+      "artifact": "artifacts/test-02/2026-11-30T03-12-06-059Z-c8b4c187/verification.json",
+      "artifactSha256": "15bcca26f61aa853546a6bbe7138acc1b07413dbbc2575c61e346f803a269cb8"
+    },
+    "finalIntegrationFileChecks": {
+      "typecheck": true,
+      "targetedEslint": true,
+      "formatter": true,
+      "note": "Penyesuaian test integrasi setelah full check diverifikasi terarah dan dijalankan ulang terhadap Qdrant disposable; source runtime tidak berubah."
+    },
+    "finalCliAfterSpacing": {
+      "passed": true,
+      "tests": 2,
+      "failures": 0
+    },
+    "documentation": {
+      "bashBlocksParsed": 46,
+      "localMarkdownLinksResolved": 315,
+      "bindingRepairEntriesVerified": 10,
+      "sourceAndLogHashesVerified": true,
+      "gitDiffCheck": true,
+      "newEvidencePrettierCheck": true
+    }
+  },
+  "review": {
+    "independentReadOnlyReview": true,
+    "scope": "Runtime health, capability validasi deployment, diagnosis operasi dan batas bukti dokumentasi.",
+    "openFindings": 0,
+    "latestDiagnosticPreludeHandling": "Diperbaiki setelah uji Docker; dicakup regresi Python dan rerun integrasi Docker yang lulus."
+  },
+  "logs": {
+    "check": {
+      "path": "artifacts/ops-01/hardening-20261130/check.log",
+      "sha256": "5df90fbe5c3f06a6ee4f15290144aa2a14ac23dd88b66dd82bb29ca58ff1b014"
+    },
+    "ops-tests": {
+      "path": "artifacts/ops-01/hardening-20261130/ops-tests.log",
+      "sha256": "920e6fa2c64908542875c23865718482570274c933a0d8dbd1bbd5b4dc09c283"
+    },
+    "docker-integration": {
+      "path": "artifacts/ops-01/hardening-20261130/docker-integration.log",
+      "sha256": "7ce5d53cdc986e09c360de014cce01feb2fa7309bbbfca59bbb4c732cc2b3296"
+    },
+    "qdrant-outage": {
+      "path": "artifacts/ops-01/hardening-20261130/qdrant-outage.log",
+      "sha256": "18350b41f082324d0622b6540f096f72c9afc23958e1acca6ffff3210ca9112a"
+    },
+    "final-cli": {
+      "path": "artifacts/ops-01/hardening-20261130/final-cli.log",
+      "sha256": "265f442dcbdb890a93feba9cc17ad11ba6824e48c52c2293f9d388d5e1fdb23f"
+    }
+  },
+  "sourceBindings": {
+    "Dockerfile": "a43d58c0d57f563deadfedc9b1266517226e5e1be1312a2a69f3c14eea71350a",
+    ".dockerignore": "3dadba7996d6a929efadbaec86a595e287819cdacbfa7f9dcbbabdec356add70",
+    "compose.production.yaml": "0b37c878c272d5dae8150b14062c4239be743c4cdaa8d6e73489561de78c66f6",
+    "scripts/deployment/ops.py": "44201913fed7ad43b0ef586ecfacac088aab9b38061368165f60348da6a06c7c",
+    "tools/ops-01/test_ops.py": "a3535be5c9ace12f58bd1c1ea32d47f0d556ba7f75a638b43eae1ce9ec6ebf25",
+    "tools/ops-01/integration.py": "e996c28bc3d89eb1bd476576a415782976703e95c45efdea410fbd146d3241b1",
+    "src/app.ts": "ee807a23a62d25fca9dd8bc27b02dd3abee3a821f3a5e6c27d4eb9ea7f302510",
+    "src/bootstrap/grading-config.ts": "9039c091e80a8bf11f0f6aa76bbfe9f71be8abd662e849a26bd0b288e0bddc8f",
+    "src/bootstrap/deployment-check.ts": "6e6645887082dd9704e169c50e4bdf725b137fde95fee9aa5ba93e091cddf1e3",
+    "src/modules/knowledge/interface/secondary/qdrant/readiness.ts": "8314c7d53e3f7650d46d146cf69804c956d9bf6a63f799148e34ba0c4917d681",
+    "src/modules/rag/interface/primary/rest/controller.ts": "c0ff1fae656e868e1439b9deccaad0358fa9be787e7d182b7836a9fbc47d5274",
+    "src/modules/rag/interface/primary/rest/http-contract.ts": "ec0b191353427258d0a2aa25e76ca8bae9a48c359ae84a26f409dacd8d5ee5c0",
+    "src/modules/rag/interface/primary/rest/routes.ts": "0327e795133d31b7aa6b11b68e59babdc3add6e155fd08a27791d503905abb31",
+    "contracts/v1/health.schema.json": "9a60284645fb5eeaa8246077d2e45146c6b4b5f541507698209c9574f7f44d25",
+    "tests/integration/security/dependency-outage.integration.ts": "76cf4185aadea6fe67c42a8dae9257c9a2e078f3d0b65fdb2a7b4d14de86f1f6",
+    "docs/operations/OPS-01-hardening-bindings-20261130.json": "a5f69a997f0fc192360a00dc8ee1d4a0a8cbd7666e428a32bf2c8e2d4bc1e729"
+  },
+  "researchBindingRepair": "docs/operations/OPS-01-hardening-bindings-20261130.json",
+  "paidProviderCalls": 0,
+  "cloudProvisioning": false,
+  "externalApplicationsMutated": false,
+  "newBaselineDeployedToProductionByAgent": false,
+  "limitations": [
+    "Status DONE mengikuti permintaan dan acceptance pengguna atas deployment dasar; perubahan baseline baru masih perlu dipublish dan dipasang bersama artifact ops yang cocok.",
+    "Hasil operator 394 point dan readiness 503 adalah bukti semantik lama; hasil Docker lokal tidak menggantikannya sebagai bukti target.",
+    "Pending replace production belum dilaporkan final; check/doctor tidak mempromosikan candidate atau menyelesaikan pending.",
+    "Readiness operasional tidak menguji keberhasilan provider, kuota atau kualitas inference; status UNOBSERVED pada endpoint inference tidak menghalangi readiness.",
+    "Load/RAM host bersama, DNS/HTTPS aplikasi, egress TLS target, secret rotation, inference nyata berizin, reboot SSD, dan recovery/replay ledger menyeluruh di Lighthouse belum diverifikasi agent.",
+    "Model, prompt, data kasus, label, rubric, metrik dan gate freeze tidak diubah; metadata sumber manifest kandidat diperbarui eksplisit, bukti historis tidak ditulis ulang."
+  ]
+}

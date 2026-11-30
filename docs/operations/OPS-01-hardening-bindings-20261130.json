@@ -1,0 +1,101 @@
+{
+  "task": "OPS-01-HARDENING-BINDINGS",
+  "date": "2026-11-30",
+  "reason": "Perubahan readiness dan penambahan status inference mengubah byte controller serta validator HTTP yang dipin manifest kandidat DS/EVAL. Binding diperbarui eksplisit setelah review; kontrak operasi dan data penelitian tetap.",
+  "experimentFrozen": false,
+  "changedBindings": [
+    {
+      "manifest": "research/datasets/ds-01-v2/manifest.json",
+      "path": "src/modules/rag/interface/primary/rest/controller.ts",
+      "previousSha256": "c86fa1a3d9bb3d546436f24984948eab5abe84e37673602bc6b745ebd002a94a",
+      "sha256": "c0ff1fae656e868e1439b9deccaad0358fa9be787e7d182b7836a9fbc47d5274"
+    },
+    {
+      "manifest": "research/datasets/ds-01-v2/manifest.json",
+      "path": "src/modules/rag/interface/primary/rest/http-contract.ts",
+      "previousSha256": "a15bc44e9934ad694d49b2ae047880f728746be66b62eb95f225f26e87ab8138",
+      "sha256": "ec0b191353427258d0a2aa25e76ca8bae9a48c359ae84a26f409dacd8d5ee5c0"
+    },
+    {
+      "manifest": "research/evaluation/eval-01-v1/corpus-refresh-binding.json",
+      "path": "research/datasets/ds-01-v2/manifest.json",
+      "previousSha256": "fcf7b94aff4a059d69fdc78fd39ea61b8faadd26842a39dd2272949b0a475f93",
+      "sha256": "6d4d6381d8545d266999843fb580fd55eb76bd52677922b8d4e055edb41bcaa0"
+    },
+    {
+      "manifest": "research/evaluation/eval-01-v1/manifest.json",
+      "path": "research/datasets/ds-01-v2/manifest.json",
+      "previousSha256": "fcf7b94aff4a059d69fdc78fd39ea61b8faadd26842a39dd2272949b0a475f93",
+      "sha256": "6d4d6381d8545d266999843fb580fd55eb76bd52677922b8d4e055edb41bcaa0"
+    },
+    {
+      "manifest": "research/evaluation/eval-01-v1/manifest.json",
+      "path": "research/evaluation/eval-01-v1/corpus-refresh-binding.json",
+      "previousSha256": "c078be954cfb6a20bcb9efefbdcfcd6742c54695eb7f429d8adf2345b8ed1855",
+      "sha256": "a5d1955fa898fc482bd7f515b15465620487f1cd304a1bdcf4adb9cbdb2f3dd8"
+    },
+    {
+      "manifest": "research/evaluation/eval-02-v1/manifest.json",
+      "path": "research/datasets/ds-01-v2/manifest.json",
+      "previousSha256": "fcf7b94aff4a059d69fdc78fd39ea61b8faadd26842a39dd2272949b0a475f93",
+      "sha256": "6d4d6381d8545d266999843fb580fd55eb76bd52677922b8d4e055edb41bcaa0"
+    },
+    {
+      "manifest": "research/evaluation/eval-02-v1/manifest.json",
+      "path": "research/evaluation/eval-01-v1/corpus-refresh-binding.json",
+      "previousSha256": "c078be954cfb6a20bcb9efefbdcfcd6742c54695eb7f429d8adf2345b8ed1855",
+      "sha256": "a5d1955fa898fc482bd7f515b15465620487f1cd304a1bdcf4adb9cbdb2f3dd8"
+    },
+    {
+      "manifest": "research/evaluation/eval-02-v1/manifest.json",
+      "path": "research/evaluation/eval-01-v1/manifest.json",
+      "previousSha256": "f17f49fa03fd313269b37a42f1e19c7e91e73218d4e67419d8ae1221b45faa88",
+      "sha256": "069d44577feeb46f6b1758bf4417d6e6aa4a6ec7408a05d40bc68c72fb620e22"
+    },
+    {
+      "manifest": "research/evaluation/eval-02-v1/manifest.json",
+      "path": "src/modules/rag/interface/primary/rest/controller.ts",
+      "previousSha256": "c86fa1a3d9bb3d546436f24984948eab5abe84e37673602bc6b745ebd002a94a",
+      "sha256": "c0ff1fae656e868e1439b9deccaad0358fa9be787e7d182b7836a9fbc47d5274"
+    },
+    {
+      "manifest": "research/evaluation/eval-02-v1/manifest.json",
+      "path": "src/modules/rag/interface/primary/rest/http-contract.ts",
+      "previousSha256": "a15bc44e9934ad694d49b2ae047880f728746be66b62eb95f225f26e87ab8138",
+      "sha256": "ec0b191353427258d0a2aa25e76ca8bae9a48c359ae84a26f409dacd8d5ee5c0"
+    }
+  ],
+  "changedManifests": [
+    {
+      "path": "research/datasets/ds-01-v2/manifest.json",
+      "previousSha256": "fcf7b94aff4a059d69fdc78fd39ea61b8faadd26842a39dd2272949b0a475f93",
+      "sha256": "6d4d6381d8545d266999843fb580fd55eb76bd52677922b8d4e055edb41bcaa0"
+    },
+    {
+      "path": "research/evaluation/eval-01-v1/corpus-refresh-binding.json",
+      "previousSha256": "c078be954cfb6a20bcb9efefbdcfcd6742c54695eb7f429d8adf2345b8ed1855",
+      "sha256": "a5d1955fa898fc482bd7f515b15465620487f1cd304a1bdcf4adb9cbdb2f3dd8"
+    },
+    {
+      "path": "research/evaluation/eval-01-v1/manifest.json",
+      "previousSha256": "f17f49fa03fd313269b37a42f1e19c7e91e73218d4e67419d8ae1221b45faa88",
+      "sha256": "069d44577feeb46f6b1758bf4417d6e6aa4a6ec7408a05d40bc68c72fb620e22"
+    },
+    {
+      "path": "research/evaluation/eval-02-v1/manifest.json",
+      "previousSha256": "1be720148ffe352358736310bf2ff91deb8864429ff37f07b0bb336246927ac2",
+      "sha256": "1c56be9aba4d17d9481e582c692cabee4cb7243acfb5ae074b5466848ec54003"
+    }
+  ],
+  "runtimeHealthChanged": true,
+  "operationPayloadSchemaChanged": false,
+  "datasetCasesChanged": false,
+  "labelsReferencesQrelsChanged": false,
+  "rubricPromptProtocolChanged": false,
+  "metricFormulaChanged": false,
+  "indexChanged": false,
+  "historicalVerificationRewritten": false,
+  "guardDisabled": false,
+  "automaticCIRehash": false,
+  "paidCalls": 0
+}

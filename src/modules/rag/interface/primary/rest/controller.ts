@@ -26,6 +26,7 @@ export interface OperationRoutesOptions {
   readonly operations: RagService;
   readonly registry: ExecutionRegistryService;
   readonly availableModes: readonly Mode[];
+  readonly checkOperationalReadiness?: () => Promise<boolean>;
 }
 
 export const operationPaths: Readonly<Record<Operation, string>> = {
@@ -51,7 +52,19 @@ export function createOperationController(options: OperationRoutesOptions) {
   const states = new WeakMap<FastifyRequest, RequestState>();
   const controllers = new Set<AbortController>();
   const running = new Set<Promise<FastifyReply>>();
-  const observedReady = new Set<Mode>();
+  const observations = new Map<
+    Mode,
+    {
+      status: 'UNOBSERVED' | 'SUCCEEDED' | 'FAILED';
+      observedAt: string | null;
+      lastFailureCode: TraceCode | null;
+    }
+  >();
+
+  for (const mode of config.allowedModes) {
+    observations.set(mode, { status: 'UNOBSERVED', observedAt: null, lastFailureCode: null });
+  }
+
   const tokenHash =
     config.token === null ? null : createHash('sha256').update(config.token).digest();
   let active = 0;
@@ -148,14 +161,29 @@ export function createOperationController(options: OperationRoutesOptions) {
     await Promise.allSettled(running);
   };
 
-  const readiness = (_request: FastifyRequest, reply: FastifyReply) => {
-    const ready =
+  const readiness = async (_request: FastifyRequest, reply: FastifyReply) => {
+    const configured =
       !closing &&
       config.corpusVersion !== null &&
-      config.allowedModes.every((mode) => availableModes.includes(mode) && observedReady.has(mode));
+      config.allowedModes.every((mode) => availableModes.includes(mode));
+    let dependencyReady = true;
+
+    if (configured && options.checkOperationalReadiness) {
+      try {
+        dependencyReady = await options.checkOperationalReadiness();
+      } catch {
+        dependencyReady = false;
+      }
+    }
+
+    const ready = configured && dependencyReady && !closing;
 
     return reply.code(ready ? 200 : 503).send({ status: ready ? 'ready' : 'not_ready' });
   };
+
+  const inferenceStatus = () => ({
+    modes: config.allowedModes.map((mode) => ({ mode, ...observations.get(mode) })),
+  });
 
   const perform = async (operation: Operation, request: FastifyRequest, reply: FastifyReply) => {
     const state = stateFor(request);
@@ -335,7 +363,11 @@ export function createOperationController(options: OperationRoutesOptions) {
 
       const body = httpResponse(operation, response);
       await registry.storeResponse(state.executionId ?? '', response);
-      observedReady.add(input.mode);
+      observations.set(input.mode, {
+        status: 'SUCCEEDED',
+        observedAt: clock.now().toISOString(),
+        lastFailureCode: null,
+      });
 
       return reply.send(body);
     } catch (error) {
@@ -345,18 +377,6 @@ export function createOperationController(options: OperationRoutesOptions) {
             ? 'IDEMPOTENCY_CONFLICT'
             : 'TRACE_WRITE_FAILED'
           : pipelineFailure(error, controller.signal.aborted).code;
-
-      if (
-        [
-          'INFERENCE_FAILED',
-          'RETRIEVAL_FAILED',
-          'PROVIDER_FAILED',
-          'DEPENDENCY_NOT_READY',
-          'TRACE_WRITE_FAILED',
-        ].includes(code)
-      ) {
-        observedReady.delete(input.mode);
-      }
 
       if (!admittedHere) {
         if (state.executionId === null && code === 'TRACE_WRITE_FAILED') {
@@ -405,6 +425,12 @@ export function createOperationController(options: OperationRoutesOptions) {
         code = 'TRACE_WRITE_FAILED';
       }
 
+      observations.set(input.mode, {
+        status: 'FAILED',
+        observedAt: clock.now().toISOString(),
+        lastFailureCode: code,
+      });
+
       return reply
         .code(errorRule(code)?.status ?? 500)
         .send(toHttpBody(errorResponse(code, state)));
@@ -424,5 +450,5 @@ export function createOperationController(options: OperationRoutesOptions) {
     return promise.finally(() => running.delete(promise));
   };
 
-  return { authenticate, handleError, close, readiness, execute };
+  return { authenticate, handleError, close, readiness, inferenceStatus, execute };
 }

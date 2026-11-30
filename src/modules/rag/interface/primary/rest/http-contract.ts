@@ -1,10 +1,15 @@
 import domainSchema from '@contracts/v1/domain.schema.json' with { type: 'json' };
+import healthSchema from '@contracts/v1/health.schema.json' with { type: 'json' };
 import httpSchema from '@contracts/v1/http.schema.json' with { type: 'json' };
 import type { ValidateFunction } from 'ajv';
 import { Ajv } from 'ajv';
 import { default as formats } from 'ajv-formats';
 import type { Requests, Responses } from '@/contracts/types';
-import type { ErrorResponse, HealthResponse } from '@/contracts/v1.generated';
+import type {
+  ErrorResponse,
+  HealthResponse,
+  InferenceHealthResponse,
+} from '@/contracts/v1.generated';
 import type { Operation } from '@/shared/operations';
 
 type WordKey<S extends string> = S extends Uppercase<S> ? Lowercase<S> : S;
@@ -24,6 +29,7 @@ export interface HttpContractValidators {
   readonly responses: { [K in Operation]: ValidateFunction<HttpBody<Responses[K]>> };
   readonly error: ValidateFunction<HttpBody<ErrorResponse>>;
   readonly health: ValidateFunction<HealthResponse>;
+  readonly inferenceHealth: ValidateFunction<InferenceHealthResponse>;
 }
 
 export function createHttpContractValidators(): HttpContractValidators {
@@ -37,6 +43,7 @@ export function createHttpContractValidators(): HttpContractValidators {
   formats.default(ajv);
   ajv.addSchema(domainSchema);
   ajv.addSchema(httpSchema);
+  ajv.addSchema(healthSchema);
 
   const compile = <T>(name: string): ValidateFunction<T> =>
     ajv.compile<T>({
@@ -58,6 +65,9 @@ export function createHttpContractValidators(): HttpContractValidators {
     },
     error: compile('ErrorResponse'),
     health: compile('HealthResponse'),
+    inferenceHealth: ajv.compile<InferenceHealthResponse>({
+      $ref: `${healthSchema.$id}#/definitions/InferenceHealthResponse`,
+    }),
   };
 }
 

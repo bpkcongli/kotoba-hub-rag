@@ -6,6 +6,7 @@ import copy
 import io
 import json
 from pathlib import Path
+import subprocess
 import sys
 import tarfile
 import tempfile
@@ -118,6 +119,7 @@ class OperationsTests(unittest.TestCase):
         original = (self.root / "release.env").read_bytes()
 
         with patch.object(self.operations, "preflight"), patch.object(self.operations, "backup", return_value=self.backups / "backup.tar.gz"), \
+                patch.object(self.operations, "validate_startup"), \
                 patch.object(self.operations, "run", return_value="c" * 40), \
                 patch.object(self.operations, "compose", side_effect=ops.OpsError("replace failed")), \
                 self.assertRaises(ops.OpsError):
@@ -125,6 +127,150 @@ class OperationsTests(unittest.TestCase):
 
         self.assertEqual((self.root / "release.env").read_bytes(), original)
         self.assertEqual(json.loads(self.operations.pending.read_text())["phase"], "replace")
+
+    def test_command_error_redacts_stderr_and_arguments_but_keeps_safe_diagnostic(self) -> None:
+        result = subprocess.CompletedProcess([], 1, b"", b"secret=do-not-print")
+
+        with patch.object(ops.subprocess, "run", return_value=result), \
+                self.assertRaises(ops.OpsError) as failure:
+            self.operations.run(["docker", "pull", "secret=do-not-print"])
+
+        self.assertIn("DOCKER_PULL_FAILED exit=1", str(failure.exception))
+        self.assertNotIn("do-not-print", str(failure.exception))
+
+        result.stderr = b"Container created; secret=do-not-print\n" + json.dumps(
+            {"status": "not_ready", "stage": "source-corpus", "code": "FILE_NOT_FOUND", "secret": "do-not-print"}
+        ).encode() + b"\n"
+
+        with patch.object(ops.subprocess, "run", return_value=result), \
+                self.assertRaises(ops.OpsError) as failure:
+            self.operations.run(["docker", "compose", "run", "rag"], diagnostic=True)
+
+        self.assertIn("source-corpus: FILE_NOT_FOUND", str(failure.exception))
+        self.assertNotIn("do-not-print", str(failure.exception))
+
+    def test_timeout_names_operation_without_exposing_captured_output(self) -> None:
+        error = subprocess.TimeoutExpired(["docker", "pull", "secret"], 10, stderr=b"secret")
+
+        with patch.object(ops.subprocess, "run", side_effect=error), \
+                self.assertRaises(ops.OpsError) as failure:
+            self.operations.run(["docker", "pull", "secret"])
+
+        self.assertIn("DOCKER_PULL_TIMEOUT", str(failure.exception))
+        self.assertNotIn("secret", str(failure.exception))
+
+    def test_diagnostic_rejects_raw_or_malformed_values(self) -> None:
+        for value in (b"Authorization: Bearer secret", b"[]", b"x" * 2049,
+                      b'{"status":"not_ready","stage":"source","code":"secret value"}'):
+            with self.subTest(value=value):
+                self.assertIsNone(ops.diagnostic_code(value))
+
+    def test_invalid_startup_blocks_backup_and_pending_creation(self) -> None:
+        original = (self.root / "release.env").read_bytes()
+
+        with patch.object(self.operations, "preflight"), \
+                patch.object(self.operations, "run", return_value="c" * 40), \
+                patch.object(self.operations, "validate_startup", side_effect=ops.OpsError("source-corpus: FILE_NOT_FOUND")), \
+                patch.object(self.operations, "backup") as backup, \
+                self.assertRaises(ops.OpsError):
+            self.operations.deploy(self.release)
+
+        backup.assert_not_called()
+        self.assertFalse(self.operations.pending.exists())
+        self.assertEqual((self.root / "release.env").read_bytes(), original)
+
+    def test_startup_uses_candidate_image_without_starting_dependencies(self) -> None:
+        candidate_image = self.repository + "@sha256:" + "b" * 64
+
+        with patch.object(self.operations, "compose", return_value='{"status":"ready"}') as compose:
+            self.operations.validate_startup(candidate_image)
+
+        compose.assert_called_once_with("run", "--rm", "--no-deps", "-T", "--pull", "never", "rag", "node",
+                                        "dist/bootstrap/deployment-check.js", diagnostic=True, image=candidate_image)
+
+    def test_probe_reports_stopped_rag_before_running_exec(self) -> None:
+        with patch.object(self.operations, "compose", return_value="rag-id") as compose, \
+                patch.object(self.operations, "run", return_value=json.dumps([{"State": {"Running": False}}])), \
+                self.assertRaisesRegex(ops.OpsError, "RAG_NOT_RUNNING"):
+            self.operations.probe()
+
+        compose.assert_called_once_with("ps", "-aq", "rag")
+
+    def test_doctor_preserves_pending_and_rejects_image_release_mismatch(self) -> None:
+        ops.atomic_json(self.operations.pending, {"phase": "replace"})
+        original = self.operations.pending.read_bytes()
+        container = {"State": {"Running": True, "OOMKilled": False},
+                     "Config": {"Image": self.repository + "@sha256:" + "b" * 64}}
+
+        with patch.object(self.operations, "compose", return_value="rag-id"), \
+                patch.object(self.operations, "run", return_value=json.dumps([container])), \
+                patch.object(self.operations, "preflight"), patch.object(self.operations, "validate_startup"), \
+                patch.object(self.operations, "probe"), patch("sys.stdout", new_callable=io.StringIO), \
+                self.assertRaisesRegex(ops.OpsError, "RELEASE_STATE_MISMATCH"):
+            self.operations.doctor()
+
+        self.assertEqual(self.operations.pending.read_bytes(), original)
+        self.assertEqual(self.operations.active_image(), self.image)
+
+    def test_probe_distinguishes_dependency_errors_and_uses_exact_count(self) -> None:
+        manifest = self.root / "probe-manifest.json"
+        manifest.write_text(json.dumps({"corpusVersion": "fixture", "physicalCollection": "fixture", "expectedPointCount": 394}))
+        scenarios = (
+            ({}, None),
+            ({"collectionStatus": 404}, "QDRANT_COLLECTION_NOT_FOUND"),
+            ({"qdrantStatus": 401}, "AUTH_FAILED"),
+            ({"count": 393}, "INDEX_COUNT_MISMATCH"),
+            ({"dimension": 768}, "INDEX_DIMENSION_MISMATCH"),
+            ({"readyStatus": 503}, "OPERATIONAL_NOT_READY"),
+        )
+
+        for scenario, expected_code in scenarios:
+            with self.subTest(scenario=scenario):
+                def compose(*args: str, **kwargs: object) -> str:
+                    if args[0] == "ps":
+                        return "rag-id"
+
+                    program = args[-1]
+                    preamble = "const scenario=" + json.dumps(scenario) + ";" + """
+globalThis.fetch = async (url, options={}) => {
+  let status=200, result={};
+  if (url.endsWith('/health/live')) result={status:'live'};
+  else if (url.endsWith('/readyz')) status=scenario.qdrantStatus ?? 200;
+  else if (url.endsWith('/health/ready')) {status=scenario.readyStatus ?? 200;result={status:status===200?'ready':'not_ready'};}
+  else if (url.endsWith('/points/count')) {
+    if (options.method!=='POST' || JSON.parse(options.body).exact!==true) throw new Error('Exact count required');
+    result={result:{count:scenario.count ?? 394}};
+  } else if (url==='http://qdrant:6333/collections/fixture') {
+    status=scenario.collectionStatus ?? 200;
+    result={result:{points_count:999,config:{params:{vectors:{dense:{size:scenario.dimension ?? 1024}}}}}};
+  } else throw new Error('Unexpected network call');
+  return {status,ok:status===200,json:async()=>result};
+};
+"""
+                    result = subprocess.run(["node", "--input-type=module", "-e", preamble + program],
+                                            env={"PATH": ops.os.environ.get("PATH", ""), "API_SERVICE_TOKEN": "fixture",
+                                                 "QDRANT_API_KEY": "fixture", "API_CORPUS_VERSION": "fixture",
+                                                 "RETRIEVAL_INDEX_MANIFEST": str(manifest)},
+                                            capture_output=True, timeout=10, check=False)
+
+                    if result.returncode != 0:
+                        detail = ops.diagnostic_code(result.stdout)
+                        raise ops.OpsError(detail or "Unexpected probe failure")
+
+                    return result.stdout.decode()
+
+                with patch.object(self.operations, "compose", side_effect=compose), \
+                        patch.object(self.operations, "run", return_value=json.dumps([{"State": {"Running": True}}])), \
+                        patch.object(ops.time, "monotonic", side_effect=(0, 31)), \
+                        patch("sys.stdout", new_callable=io.StringIO) as output:
+                    if expected_code:
+                        with self.assertRaisesRegex(ops.OpsError, expected_code):
+                            self.operations.probe()
+                    else:
+                        self.operations.probe()
+
+                        self.assertEqual(json.loads(output.getvalue()), {"live": 200, "qdrant": 200,
+                                                                        "indexPoints": 394, "readiness": 200})
 
     def test_memory_gate_includes_existing_app_and_mysql(self) -> None:
         containers = [{"Config": {"Labels": {}}, "HostConfig": {"Memory": 1536 * 1024**2}}] * 2

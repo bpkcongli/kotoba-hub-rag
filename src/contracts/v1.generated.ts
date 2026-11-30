@@ -319,3 +319,36 @@ export type ErrorResponse = {
 };
 
 export type HealthResponse = { status: 'live' | 'ready' | 'not_ready' };
+
+// contracts/v1/health.schema.json: sha256 9a60284645fb5eeaa8246077d2e45146c6b4b5f541507698209c9574f7f44d25
+
+export type InferenceModeHealth = {
+  mode: 'LLM_ONLY' | 'SINGLE_STAGE' | 'ADAPTIVE';
+  status: 'UNOBSERVED' | 'SUCCEEDED' | 'FAILED';
+  observedAt: null | string;
+  lastFailureCode:
+    | null
+    | 'INVALID_INPUT'
+    | 'AUTH_FAILED'
+    | 'FORBIDDEN'
+    | 'SNAPSHOT_MISMATCH'
+    | 'IDEMPOTENCY_CONFLICT'
+    | 'PAYLOAD_TOO_LARGE'
+    | 'UNSUPPORTED_MEDIA_TYPE'
+    | 'UNSUPPORTED_LEVEL'
+    | 'INSUFFICIENT_EVIDENCE'
+    | 'POST_VALIDATION_FAILED'
+    | 'CAPACITY_LIMIT'
+    | 'INTERNAL_ERROR'
+    | 'RETRIEVAL_FAILED'
+    | 'INFERENCE_FAILED'
+    | 'PROVIDER_FAILED'
+    | 'PROVIDER_REJECTED'
+    | 'PROVIDER_REFUSED'
+    | 'SCHEMA_PARSE_FAILED'
+    | 'DEPENDENCY_NOT_READY'
+    | 'TRACE_WRITE_FAILED'
+    | 'TIMEOUT';
+};
+
+export type InferenceHealthResponse = { modes: Array<InferenceModeHealth> };

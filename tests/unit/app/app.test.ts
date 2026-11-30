@@ -5,8 +5,79 @@ import { join } from 'node:path';
 import { test } from 'node:test';
 import { createApplication } from '@/app';
 import { readConfig } from '@/bootstrap/config';
+import type { InferenceHealthResponse } from '@/contracts/v1.generated';
 import { readHfConfig } from '@/modules/rag/infrastructure/config/hf-config';
 import type { Clock } from '@/shared/clock';
+
+await test('OPS-01 production composition readiness checks index without inference and detects outage before requests', async (t) => {
+  const { info } = await import('@tests/__fixtures__/retrieval-fixture');
+  const { readOpenAiConfig } = await import('@/modules/rag/infrastructure/config/openai-config');
+  const { readQdrantConfig } = await import('@/modules/knowledge/application/connection-settings');
+  const { readRetrievalConfig } = await import('@/modules/rag/infrastructure/config/retrieval');
+  const settings = await readRetrievalConfig({
+    RETRIEVAL_ENABLED: 'true',
+    RETRIEVAL_INDEX_MANIFEST: 'research/rubrics/uc-02-v3/index-manifest.json',
+  });
+
+  assert.ok(settings);
+
+  const index = settings.index;
+  const directory = await mkdtemp(join(tmpdir(), 'ops01-ready-'));
+  let unavailable = false;
+  const urls: string[] = [];
+  t.mock.method(globalThis, 'fetch', (url: string) => {
+    urls.push(url);
+    if (unavailable) {
+      return Promise.reject(new Error('private-outage-body'));
+    }
+
+    return Promise.resolve(
+      Response.json({
+        result: url.endsWith('/points/count') ? { count: index.expectedPointCount } : info(index),
+      }),
+    );
+  });
+  const app = createApplication(
+    readConfig({
+      NODE_ENV: 'test',
+      LOG_LEVEL: 'silent',
+      OBSERVATION_DIRECTORY: directory,
+      API_SERVICE_TOKEN: 'ops01-fixture-service-token',
+      API_CORPUS_VERSION: index.corpusVersion,
+    }),
+    undefined,
+    readHfConfig({ HF_INFERENCE_ENABLED: 'true', HF_TOKEN: 'fixture-hf-token' }),
+    readQdrantConfig({ QDRANT_ENABLED: 'true', QDRANT_URL: 'http://qdrant:6333' }),
+    undefined,
+    readOpenAiConfig({ OPENAI_ENABLED: 'true', OPENAI_API_KEY: 'fixture-openai-key' }),
+    settings,
+  );
+  t.after(async () => {
+    await app.server.close();
+    await rm(directory, { recursive: true, force: true });
+  });
+  const headers = { authorization: 'Bearer ops01-fixture-service-token' };
+
+  assert.equal(urls.length, 0);
+  assert.equal((await app.server.inject({ url: '/health/ready', headers })).statusCode, 200);
+  assert.equal(urls.length, 2);
+  assert.ok(urls.every((url) => url.startsWith('http://qdrant:6333/collections/')));
+  assert.ok(
+    (await app.server.inject({ url: '/health/inference', headers }))
+      .json<InferenceHealthResponse>()
+      .modes.every((mode) => mode.status === 'UNOBSERVED'),
+  );
+  assert.deepEqual(await app.observations.inspect(), []);
+
+  unavailable = true;
+
+  assert.equal((await app.server.inject({ url: '/health/ready', headers })).statusCode, 503);
+  assert.ok(
+    (await app.server.inject({ url: '/health/inference', headers }))
+      .json<InferenceHealthResponse>()
+      .modes.every((mode) => mode.status === 'UNOBSERVED'),
+  );
+});
 
 await test('composition root menerima clock; probes tidak memanggil jaringan/provider', async (t) => {
   const clock: Clock = {

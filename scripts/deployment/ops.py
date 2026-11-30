@@ -31,6 +31,51 @@ class OpsError(Exception):
     """Kegagalan operasional dengan pesan aman."""
 
 
+def command_code(args: list[str]) -> str:
+    """Nama operasi tetap; jangan masukkan argv, URL atau environment ke error."""
+    if args[:2] == ["docker", "compose"]:
+        verbs = {"config", "ps", "exec", "run", "stop", "start", "up", "down"}
+        verb = next((value for value in args[2:] if value in verbs), "command")
+
+        return f"DOCKER_COMPOSE_{verb.upper()}"
+
+    if args and args[0] == "docker":
+        verbs = {"info", "ps", "inspect", "pull", "run", "image"}
+        verb = args[1] if len(args) > 1 and args[1] in verbs else "command"
+
+        return f"DOCKER_{verb.upper()}"
+
+    return "COMMAND"
+
+
+def diagnostic_code(body: bytes | None) -> str | None:
+    """Hanya terima kode/tahap terstruktur dari CLI milik image yang disetujui."""
+    if not body or len(body) > 8192:
+        return None
+
+    # Compose may prefix stderr with container creation messages; never forward those lines.
+    for line in reversed(body.splitlines()[-16:]):
+        if len(line) > 2048:
+            continue
+
+        try:
+            value = json.loads(line)
+        except (ValueError, UnicodeError):
+            continue
+
+        if not isinstance(value, dict) or value.get("status") != "not_ready":
+            continue
+
+        stage = value.get("stage")
+        code = value.get("code")
+
+        if (isinstance(stage, str) and re.fullmatch(r"[a-z][a-z0-9_-]{0,47}", stage)
+                and isinstance(code, str) and re.fullmatch(r"[A-Z][A-Z0-9_]{0,63}", code)):
+            return f"{stage}: {code}"
+
+    return None
+
+
 def require(condition: bool, message: str) -> None:
     if not condition:
         raise OpsError(message)
@@ -150,17 +195,31 @@ class Operations:
         self.pending = self.records / "pending.json"
 
     def run(self, args: list[str], *, output: IO | int | None = subprocess.PIPE,
-            source: IO | None = None, timeout: int = 180) -> str:
-        result = subprocess.run(args, cwd=self.root, env=self.environment, stdin=source,
-                                stdout=output, stderr=subprocess.PIPE, timeout=timeout, check=False)
+            source: IO | None = None, timeout: int = 180, diagnostic: bool = False,
+            image: str | None = None) -> str:
+        environment = {**self.environment, **({"RAG_IMAGE": image} if image is not None else {})}
+        label = command_code(args)
 
-        require(result.returncode == 0, f"Perintah {args[0]} gagal; periksa kondisi lokal (output disembunyikan)")
+        try:
+            result = subprocess.run(args, cwd=self.root, env=environment, stdin=source,
+                                    stdout=output, stderr=subprocess.PIPE, timeout=timeout, check=False)
+        except subprocess.TimeoutExpired as error:
+            raise OpsError(f"{label}_TIMEOUT; periksa tahap operasi, output disembunyikan") from error
+        except OSError as error:
+            raise OpsError(f"{label}_UNAVAILABLE; periksa instalasi dan akses user deploy") from error
+
+        if result.returncode != 0:
+            detail = (diagnostic_code(result.stdout) or diagnostic_code(result.stderr)) if diagnostic else None
+            suffix = f"; {detail}" if detail else "; periksa kondisi lokal (output disembunyikan)"
+            raise OpsError(f"{label}_FAILED exit={result.returncode}{suffix}")
 
         return result.stdout.decode().strip() if output == subprocess.PIPE else ""
 
-    def compose(self, *args: str, release: str = "release.env") -> str:
+    def compose(self, *args: str, release: str = "release.env", diagnostic: bool = False,
+                image: str | None = None) -> str:
         return self.run(["docker", "compose", "--project-directory", str(self.root), "--project-name", self.project,
-                         "--env-file", str(self.root / release), "-f", str(self.root / "compose.production.yaml"), *args])
+                         "--env-file", str(self.root / release), "-f", str(self.root / "compose.production.yaml"), *args],
+                        diagnostic=diagnostic, image=image)
 
     def active_image(self) -> str:
         path = self.root / "release.env"
@@ -199,34 +258,105 @@ class Operations:
 
         self.compose("config", "--quiet")
 
+    def validate_startup(self, image: str) -> None:
+        output = self.compose("run", "--rm", "--no-deps", "-T", "--pull", "never", "rag", "node",
+                              "dist/bootstrap/deployment-check.js", diagnostic=True, image=image)
+
+        try:
+            result = json.loads(output)
+        except ValueError as error:
+            raise OpsError("STARTUP_CHECK_INVALID; periksa image rilis") from error
+
+        require(result == {"status": "ready"}, "STARTUP_CHECK_INVALID; periksa image rilis")
+
+    def doctor(self) -> None:
+        image = self.active_image()
+        pending = json.loads(self.pending.read_text()) if self.pending.exists() else {}
+        phase = pending.get("phase")
+
+        print(json.dumps({"configuredImage": image,
+                          "pendingPhase": phase if phase in {"backup", "replace", "success"} else None}))
+
+        image_matches = False
+        cid = self.compose("ps", "-aq", "rag")
+        if cid:
+            container = json.loads(self.run(["docker", "inspect", cid]))[0]
+            image_matches = container["Config"]["Image"] == image
+            print(json.dumps({"running": bool(container["State"]["Running"]),
+                              "oomKilled": bool(container["State"]["OOMKilled"]),
+                              "imageMatchesRelease": image_matches}))
+
+        self.preflight()
+        print("Preflight host: OK")
+
+        self.validate_startup(image)
+        print("Source/rubric/config/index: OK")
+
+        self.probe()
+
+        require(image_matches, "RELEASE_STATE_MISMATCH; cocokkan pending, candidate dan image aktif sebelum finalisasi")
+
     def probe(self) -> None:
         # Secrets tetap di environment container; tidak masuk argv host atau output.
         program = """
-const h = {authorization: 'Bearer ' + process.env.API_SERVICE_TOKEN};
-const live = await fetch('http://127.0.0.1:3000/health/live', {headers:h, signal:AbortSignal.timeout(5000)});
-if (live.status !== 200) process.exit(1);
-const qh = {'api-key':process.env.QDRANT_API_KEY};
-const q = await fetch('http://qdrant:6333/readyz', {headers:qh, signal:AbortSignal.timeout(5000)});
-if (!q.ok) process.exit(1);
-const manifest = JSON.parse(await (await import('node:fs/promises')).readFile('/runtime/index-manifest.json','utf8'));
-if (manifest.corpusVersion !== process.env.API_CORPUS_VERSION) process.exit(1);
-const index = await fetch('http://qdrant:6333/collections/' + encodeURIComponent(manifest.physicalCollection), {headers:qh,signal:AbortSignal.timeout(5000)});
-if (!index.ok) process.exit(1);
-const data = (await index.json()).result;
-if (data.points_count !== manifest.expectedPointCount || data.config.params.vectors.dense?.size !== 1024) process.exit(1);
-const ready = await fetch('http://127.0.0.1:3000/health/ready', {headers:h, signal:AbortSignal.timeout(5000)});
-const readyBody = await ready.json();
-if (!((ready.status===200 && readyBody.status==='ready') || (ready.status===503 && readyBody.status==='not_ready'))) process.exit(1);
-console.log(JSON.stringify({live:200,qdrant:200,indexPoints:data.points_count,readiness:ready.status}));
+let stage = 'liveness';
+function fail(code) {
+  console.log(JSON.stringify({status:'not_ready',stage,code}));
+  process.exit(1);
+}
+async function request(name, url, headers, options={}) {
+  stage = name;
+  const response = await fetch(url, {...options,headers,signal:AbortSignal.timeout(5000)});
+  if (response.status === 401 || response.status === 403) fail('AUTH_FAILED');
+  if (response.status === 404 && name === 'collection') fail('QDRANT_COLLECTION_NOT_FOUND');
+  if (!response.ok) fail(name === 'readiness' ? 'OPERATIONAL_NOT_READY' : 'DEPENDENCY_HTTP_FAILED');
+  return response;
+}
+try {
+  const auth = {authorization:'Bearer ' + process.env.API_SERVICE_TOKEN};
+  await request('liveness','http://127.0.0.1:3000/health/live',auth);
+  const qauth = {'api-key':process.env.QDRANT_API_KEY,'content-type':'application/json'};
+  await request('qdrant','http://qdrant:6333/readyz',qauth);
+  stage = 'manifest';
+  const fs = await import('node:fs/promises');
+  const manifest = JSON.parse(await fs.readFile(process.env.RETRIEVAL_INDEX_MANIFEST || '/runtime/index-manifest.json','utf8'));
+  if (manifest.corpusVersion !== process.env.API_CORPUS_VERSION) fail('CORPUS_VERSION_MISMATCH');
+  const base = 'http://qdrant:6333/collections/' + encodeURIComponent(manifest.physicalCollection);
+  const index = await request('collection',base,qauth);
+  const data = (await index.json()).result;
+  if (data?.config?.params?.vectors?.dense?.size !== 1024) fail('INDEX_DIMENSION_MISMATCH');
+  const countResponse = await request('count',base + '/points/count',qauth,{method:'POST',body:JSON.stringify({exact:true})});
+  const count = (await countResponse.json()).result?.count;
+  if (count !== manifest.expectedPointCount) fail('INDEX_COUNT_MISMATCH');
+  const ready = await request('readiness','http://127.0.0.1:3000/health/ready',auth);
+  if ((await ready.json()).status !== 'ready') fail('OPERATIONAL_NOT_READY');
+  console.log(JSON.stringify({live:200,qdrant:200,indexPoints:count,readiness:200}));
+} catch (error) {
+  const code = error?.code === 'ENOENT' ? 'FILE_NOT_FOUND'
+    : error?.code === 'EACCES' ? 'FILE_NOT_READABLE'
+    : error?.name === 'TimeoutError' || error?.name === 'AbortError' ? 'DEPENDENCY_TIMEOUT'
+    : error instanceof SyntaxError ? 'INVALID_JSON' : 'DEPENDENCY_UNAVAILABLE';
+  fail(code);
+}
 """
+        cid = self.compose("ps", "-aq", "rag")
+        require(bool(cid), "RAG_NOT_RUNNING; jalankan service rag setelah migrasi")
+
+        state = json.loads(self.run(["docker", "inspect", cid]))[0]["State"]
+        require(state["Running"] and not state.get("Restarting", False),
+                "RAG_NOT_RUNNING; periksa status dan log startup rag")
 
         until = time.monotonic() + 30
         while True:
             try:
-                print(self.compose("exec", "-T", "rag", "node", "--input-type=module", "-e", program))
+                print(self.compose("exec", "-T", "rag", "node", "--input-type=module", "-e", program,
+                                   diagnostic=True))
                 return
-            except OpsError:
-                if time.monotonic() >= until:
+            except OpsError as error:
+                permanent = ("AUTH_FAILED", "QDRANT_COLLECTION_NOT_FOUND", "CORPUS_VERSION_MISMATCH",
+                             "INDEX_DIMENSION_MISMATCH", "INDEX_COUNT_MISMATCH", "FILE_NOT_FOUND",
+                             "FILE_NOT_READABLE", "INVALID_JSON")
+                if time.monotonic() >= until or any(code in str(error) for code in permanent):
                     raise
 
                 time.sleep(0.5)
@@ -301,6 +431,9 @@ console.log(JSON.stringify({live:200,qdrant:200,indexPoints:data.points_count,re
         # Disk recheck after pull; do not stop production if headroom was consumed.
         self.preflight()
 
+        # Run as the image UID with the real mounts before stopping either live service.
+        self.validate_startup(image)
+
         record = {"release": release, "phase": "backup", "startedAt": datetime.now(timezone.utc).isoformat()}
         atomic_json(self.pending, record)
 
@@ -325,7 +458,7 @@ console.log(JSON.stringify({live:200,qdrant:200,indexPoints:data.points_count,re
         atomic_json(self.records / "last-success.json", record)
         self.pending.unlink()
 
-        print("Deploy sukses; readiness memerlukan request eksplisit, tanpa warmup otomatis")
+        print("Deploy sukses; readiness operasional lulus, status inference terpisah tanpa warmup otomatis")
 
     def restore(self, archive: Path, target: Path) -> None:
         require(archive.is_file(), "Backup tidak ditemukan")
@@ -355,7 +488,7 @@ console.log(JSON.stringify({live:200,qdrant:200,indexPoints:data.points_count,re
 def main() -> None:
     os.umask(0o077)
     require(sys.version_info >= (3, 11), "Python >=3.11 diperlukan")
-    require(len(sys.argv) >= 2, "ops.py check|deploy|backup|restore <archive> <empty-directory>|status|acknowledge")
+    require(len(sys.argv) >= 2, "ops.py check|doctor|deploy|backup|restore <archive> <empty-directory>|status|acknowledge")
 
     root = Path(os.environ.get("RAG_DEPLOY_DIR", "/opt/kotoba-hub-rag"))
     ops = Operations(root)
@@ -381,6 +514,8 @@ def main() -> None:
             ops.preflight()
 
             ops.probe()
+        elif action == "doctor" and len(sys.argv) == 2:
+            ops.doctor()
         elif action == "deploy" and len(sys.argv) == 2:
             body = sys.stdin.buffer.read(16385)
             require(len(body) <= 16384, "Release terlalu besar")

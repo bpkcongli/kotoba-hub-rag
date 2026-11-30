@@ -4,7 +4,7 @@ jsonSchemaDialect: 'http://json-schema.org/draft-07/schema#'
 info:
   title: 'KotobaHub RAG'
   version: '1.1.0'
-  description: 'API-01 runtime specification. Four server-to-server operations and two health endpoints require a Bearer service token. HTTP v1 uses the camelCase amendment API-01-CAMEL; domain payload schemas follow CON-01. EN/ID language, mode, corpusVersion, and IDs must be explicit; only N5/N4 targets are accepted. JSON bodies are limited to 1 MiB, with no type coercion, default mutation, or generic prompt proxy. Semantics and configuration: [API-01](./API-01-http.md).'
+  description: 'API-01 runtime specification. Four server-to-server operations and three health endpoints require a Bearer service token. HTTP v1 uses the camelCase amendment API-01-CAMEL; domain payload schemas follow CON-01. EN/ID language, mode, corpusVersion, and IDs must be explicit; only N5/N4 targets are accepted. JSON bodies are limited to 1 MiB, with no type coercion, default mutation, or generic prompt proxy. Semantics and configuration: [API-01](./API-01-http.md).'
 security:
   - serviceBearer: []
 paths:
@@ -3454,10 +3454,10 @@ paths:
   '/health/ready':
     get:
       operationId: 'readiness'
-      description: 'Bearer authentication is required. Starts at 503 not_ready; returns 200 ready once the corpus is configured and every permitted mode is available and has a successful execution in the running process. Dependency/trace failures clear the mode success status; restarting clears the cache. Probes perform no inference, Qdrant queries, or warmup. This status does not check current remote availability.'
+      description: 'Bearer authentication is required. Returns 200 ready when corpus and all allowed mode capabilities are configured, shutdown has not started, and the read-only Qdrant metadata probe for RAG modes passes. It does not require successful inference. The Qdrant probe is bounded to at most 5 seconds, deduplicates concurrent checks, and checks collection configuration, manifest binding and an exact read-only point count without scrolling vectors. This does not prove provider availability or semantic quality.'
       responses:
         '200':
-          description: 'All permitted modes are ready according to the local cache.'
+          description: 'All permitted modes are configured and operational dependencies pass.'
           content:
             'application/json':
               schema:
@@ -3538,7 +3538,88 @@ paths:
                       traceId: '72000000-0000-4000-8000-000000000001'
       tags:
         - 'Health'
-      summary: 'Readiness from the latest local status'
+      summary: 'Operational readiness to accept traffic'
+  '/health/inference':
+    get:
+      operationId: 'inferenceHealth'
+      tags:
+        - 'Health'
+      summary: 'Observed inference status by allowed mode'
+      description: 'Authenticated read-only current-process observations. Modes begin UNOBSERVED; a new admitted execution becomes SUCCEEDED after durable response publication or FAILED after failure handling. observedAt is the observation timestamp; lastFailureCode is a safe failure code for FAILED and null otherwise. Replay does not update observations and restart resets them. This endpoint performs no dependency calls, inference, retries or ledger writes on successful authenticated requests.'
+      security:
+        - serviceBearer: []
+      responses:
+        '200':
+          description: 'Current-process observations; independent of operational readiness.'
+          content:
+            'application/json':
+              schema:
+                $ref: '#/components/schemas/InferenceHealthResponse'
+              example:
+                modes:
+                  - mode: 'SINGLE_STAGE'
+                    status: 'UNOBSERVED'
+                    observedAt: null
+                    lastFailureCode: null
+        '401':
+          description: 'AUTH_FAILED; incorrect or missing token.'
+          headers:
+            WWW-Authenticate:
+              schema:
+                type: 'string'
+                const: 'Bearer'
+              example: 'Bearer'
+          content:
+            'application/json':
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+              examples:
+                AUTH_FAILED:
+                  summary: 'AUTH_FAILED'
+                  value:
+                    schemaVersion: '1'
+                    requestId: null
+                    executionId: null
+                    mode: null
+                    error:
+                      code: 'AUTH_FAILED'
+                      message: 'AUTH_FAILED'
+                      retryable: false
+                    meta:
+                      traceId: '72000000-0000-4000-8000-000000000001'
+        '503':
+          description: 'DEPENDENCY_NOT_READY (service token not configured) or TRACE_WRITE_FAILED.'
+          content:
+            'application/json':
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+              examples:
+                DEPENDENCY_NOT_READY:
+                  summary: 'DEPENDENCY_NOT_READY'
+                  value:
+                    schemaVersion: '1'
+                    requestId: null
+                    executionId: null
+                    mode: null
+                    error:
+                      code: 'DEPENDENCY_NOT_READY'
+                      message: 'DEPENDENCY_NOT_READY'
+                      retryable: true
+                    meta:
+                      traceId: '72000000-0000-4000-8000-000000000001'
+                TRACE_WRITE_FAILED:
+                  summary: 'TRACE_WRITE_FAILED'
+                  value:
+                    schemaVersion: '1'
+                    requestId: null
+                    executionId: null
+                    mode: null
+                    error:
+                      code: 'TRACE_WRITE_FAILED'
+                      message: 'TRACE_WRITE_FAILED'
+                      retryable: false
+                    meta:
+                      traceId: '72000000-0000-4000-8000-000000000001'
 components:
   securitySchemes:
     serviceBearer:
@@ -5261,6 +5342,70 @@ components:
       required:
         - 'status'
       additionalProperties: false
+    InferenceModeHealth:
+      type: 'object'
+      properties:
+        mode:
+          type: 'string'
+          enum:
+            - 'LLM_ONLY'
+            - 'SINGLE_STAGE'
+            - 'ADAPTIVE'
+        status:
+          type: 'string'
+          enum:
+            - 'UNOBSERVED'
+            - 'SUCCEEDED'
+            - 'FAILED'
+        observedAt:
+          anyOf:
+            - type: 'null'
+            - type: 'string'
+              format: 'date-time'
+        lastFailureCode:
+          anyOf:
+            - type: 'null'
+            - type: 'string'
+              enum:
+                - 'INVALID_INPUT'
+                - 'AUTH_FAILED'
+                - 'FORBIDDEN'
+                - 'SNAPSHOT_MISMATCH'
+                - 'IDEMPOTENCY_CONFLICT'
+                - 'PAYLOAD_TOO_LARGE'
+                - 'UNSUPPORTED_MEDIA_TYPE'
+                - 'UNSUPPORTED_LEVEL'
+                - 'INSUFFICIENT_EVIDENCE'
+                - 'POST_VALIDATION_FAILED'
+                - 'CAPACITY_LIMIT'
+                - 'INTERNAL_ERROR'
+                - 'RETRIEVAL_FAILED'
+                - 'INFERENCE_FAILED'
+                - 'PROVIDER_FAILED'
+                - 'PROVIDER_REJECTED'
+                - 'PROVIDER_REFUSED'
+                - 'SCHEMA_PARSE_FAILED'
+                - 'DEPENDENCY_NOT_READY'
+                - 'TRACE_WRITE_FAILED'
+                - 'TIMEOUT'
+      required:
+        - 'mode'
+        - 'status'
+        - 'observedAt'
+        - 'lastFailureCode'
+      additionalProperties: false
+    InferenceHealthResponse:
+      type: 'object'
+      properties:
+        modes:
+          type: 'array'
+          minItems: 1
+          maxItems: 3
+          items:
+            $ref: '#/components/schemas/InferenceModeHealth'
+      required:
+        - 'modes'
+      additionalProperties: false
 x-contract-revision: 'api-01-camel-v1'
 servers:
   - url: 'http://127.0.0.1:3000'
@@ -5271,4 +5416,4 @@ tags:
   - name: 'Onboarding'
     description: 'Candidate claims and recommendations; confirmation and domain changes remain in KotobaHub.'
   - name: 'Health'
-    description: 'Authenticated probes without inference or Qdrant queries.'
+    description: 'Authenticated probes without inference. Operational readiness checks bounded Qdrant index metadata.'

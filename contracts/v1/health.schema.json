@@ -1,0 +1,95 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://kotobahub.invalid/contracts/v1/health.schema.json",
+  "definitions": {
+    "InferenceModeHealth": {
+      "type": "object",
+      "properties": {
+        "mode": {
+          "type": "string",
+          "enum": [
+            "LLM_ONLY",
+            "SINGLE_STAGE",
+            "ADAPTIVE"
+          ]
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "UNOBSERVED",
+            "SUCCEEDED",
+            "FAILED"
+          ]
+        },
+        "observedAt": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string",
+              "format": "date-time"
+            }
+          ]
+        },
+        "lastFailureCode": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "string",
+              "enum": [
+                "INVALID_INPUT",
+                "AUTH_FAILED",
+                "FORBIDDEN",
+                "SNAPSHOT_MISMATCH",
+                "IDEMPOTENCY_CONFLICT",
+                "PAYLOAD_TOO_LARGE",
+                "UNSUPPORTED_MEDIA_TYPE",
+                "UNSUPPORTED_LEVEL",
+                "INSUFFICIENT_EVIDENCE",
+                "POST_VALIDATION_FAILED",
+                "CAPACITY_LIMIT",
+                "INTERNAL_ERROR",
+                "RETRIEVAL_FAILED",
+                "INFERENCE_FAILED",
+                "PROVIDER_FAILED",
+                "PROVIDER_REJECTED",
+                "PROVIDER_REFUSED",
+                "SCHEMA_PARSE_FAILED",
+                "DEPENDENCY_NOT_READY",
+                "TRACE_WRITE_FAILED",
+                "TIMEOUT"
+              ]
+            }
+          ]
+        }
+      },
+      "required": [
+        "mode",
+        "status",
+        "observedAt",
+        "lastFailureCode"
+      ],
+      "additionalProperties": false
+    },
+    "InferenceHealthResponse": {
+      "type": "object",
+      "properties": {
+        "modes": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 3,
+          "items": {
+            "$ref": "#/definitions/InferenceModeHealth"
+          }
+        }
+      },
+      "required": [
+        "modes"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

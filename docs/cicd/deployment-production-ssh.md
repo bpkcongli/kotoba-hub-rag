@@ -76,6 +76,52 @@ chmod 600 app.env qdrant.env deploy.json
 docker login --username USERNAME_DOCKERHUB
 ```
 
+### 3.1. Lengkapi source dari arsip privat
+
+Artifact `rag-release` hanya membawa pointer dan manifest. Arsip **`rag-source-v3.tar.gz` dari release privat yang dipakai CI** menyediakan metadata lengkap, termasuk `source-inventory.jsonl`, dan snapshot. Index Qdrant tidak menggantikan arsip ini.
+
+Unduh arsip ke komputer lokal, bandingkan SHA-256 dengan `CORPUS_ARCHIVE_SHA256` run publish, kemudian unggah:
+
+```bash
+sha256sum rag-source-v3.tar.gz
+scp rag-source-v3.tar.gz USER@IP_SERVER:~/rag-source-v3.tar.gz
+```
+
+Pada server, pastikan tidak ada deployment/backup berjalan. Untuk mengganti source pada deployment existing, hentikan penerimaan trafik dan service RAG terlebih dahulu; jangan mengganti file source di bawah proses aktif. Isi hash yang telah ditinjau pada `RAG_SOURCE_SHA256`. Ekstraksi berikut hanya untuk arsip privat tepercaya dengan checksum cocok:
+
+```bash
+(
+  set -euo pipefail
+  cd /opt/kotoba-hub-rag
+  RAG_SOURCE_SHA256=GANTI_DENGAN_SHA256_ARSIP_YANG_DIPAKAI_CI
+  printf '%s  %s\n' "$RAG_SOURCE_SHA256" "$HOME/rag-source-v3.tar.gz" | sha256sum -c -
+
+  RAG_SOURCE_STAGE="$(mktemp -d "$HOME/rag-source.XXXXXX")"
+  tar --extract --gzip --no-same-owner --no-same-permissions \
+    --file "$HOME/rag-source-v3.tar.gz" --directory "$RAG_SOURCE_STAGE"
+
+  cmp "$RAG_SOURCE_STAGE/research/corpus/current.json" source/research/corpus/current.json
+  cmp "$RAG_SOURCE_STAGE/research/corpus/data-01-v3/manifest.json" \
+    source/research/corpus/data-01-v3/manifest.json
+  test -f "$RAG_SOURCE_STAGE/research/corpus/data-01-v3/source-inventory.jsonl"
+  test -d "$RAG_SOURCE_STAGE/artifacts"
+
+  mkdir -p source/artifacts
+  cp -R "$RAG_SOURCE_STAGE/research/corpus/." source/research/corpus/
+  cp -R "$RAG_SOURCE_STAGE/artifacts/." source/artifacts/
+  find source -type d -exec chmod 755 {} +
+  find source -type f -exec chmod 644 {} +
+)
+```
+
+Jika `cmp` atau checksum gagal, ambil arsip yang cocok; jangan mengubah manifest agar pemeriksaan lolos. Jalankan sebagai user deployment. Jika direktori `source/` terlanjur dimiliki root sehingga operator tidak dapat menulisnya, perbaiki **source saja**:
+
+```bash
+sudo chown -R "$(id -un):$(id -gn)" /opt/kotoba-hub-rag/source
+```
+
+Ownership root sendiri belum membuktikan penyebab kegagalan baca: UID 1000 memerlukan permission baca file dan telusur direktori. Jangan mengubah ownership `state/` menjadi user deployment karena state ditulis oleh UID 1000. Pertahankan staging sampai loader source/rubric berhasil; pemasangan file saja belum membuktikan seluruh checksum valid.
+
 ## 4. Startup pertama
 
 ### 4.1. Siapkan image production
@@ -86,13 +132,20 @@ Command pembuatan `release.env` berikut hanya untuk bootstrap pertama. Untuk pem
 cd /opt/kotoba-hub-rag
 umask 077
 
-python3 -c \
-  'import json; print("RAG_IMAGE=" + json.load(open("release.json"))["image"])' \
-  > release.env
+python3 - <<'PYENV'
+import json
+from pathlib import Path
+
+release = json.loads(Path("release.json").read_text())
+with Path("release.env").open("x") as target:
+    target.write("RAG_IMAGE=" + release["image"] + "\n")
+PYENV
 
 docker compose --env-file release.env -f compose.production.yaml config --quiet
 docker compose --env-file release.env -f compose.production.yaml pull
 ```
+
+`release.env` dibuat di server dan menyimpan digest aktif. `release.candidate.env` dibuat otomatis saat deploy sebelum penggantian container, lalu dipromosikan menjadi `release.env` setelah sukses. Keduanya bukan isi artifact; jangan menimpa file aktif untuk memperbaiki deploy yang tertahan. Pada pending `replace`, gunakan candidate untuk diagnosis jika tersedia dan cocokkan dengan image container aktual.
 
 Jangan mulai Qdrant tujuan sebelum storage dipulihkan. Langkah berikut memakai cold copy seluruh storage dari container lokal `kotoba-data03-corpus-qdrant-1` ke storage production yang masih kosong. Jika index production sudah tersedia, periksa kesesuaian manifest dan lanjut ke langkah 4.5; jangan menimpa storage aktif.
 
@@ -202,7 +255,7 @@ Masuk melalui `ssh USER@IP_SERVER`, lalu jalankan blok berikut pada server. Past
   sudo chmod 700 state/qdrant/storage
 
   docker compose --env-file release.env \
-    -f compose.production.yaml up -d qdrant
+    -f compose.production.yaml up -d --no-deps --force-recreate qdrant
 )
 
 cd /opt/kotoba-hub-rag
@@ -211,6 +264,37 @@ docker compose --env-file release.env -f compose.production.yaml \
 ```
 
 Ownership UID/GID 1000 diperlukan oleh container Qdrant production. Secret Qdrant tetap mengikuti `qdrant.env` tujuan; arsip storage tidak menggantikan konfigurasi secret. Port 6333/6334 tetap tidak dipublikasikan ke host.
+
+#### Jika storage sudah diinisialisasi tetapi belum memiliki collection
+
+Daftar collection kosong tidak berarti direktori disk kosong. Qdrant dapat membuat struktur internal saat pertama berjalan. Guard tetap dipertahankan untuk menghindari penimpaan data. Periksa mount aktual dan isi storage terlebih dahulu:
+
+```bash
+cd /opt/kotoba-hub-rag
+QDRANT_CONTAINER_ID="$(docker compose --env-file release.env \
+  -f compose.production.yaml ps -aq qdrant)"
+docker inspect --format \
+  '{{range .Mounts}}{{if eq .Destination "/qdrant/storage"}}{{.Source}}{{end}}{{end}}' \
+  "$QDRANT_CONTAINER_ID"
+sudo find state/qdrant/storage -maxdepth 2 -printf '%y %P\n'
+```
+
+Mount harus menunjuk `/opt/kotoba-hub-rag/state/qdrant/storage`. Setelah memastikan instance tujuan belum menyimpan collection yang perlu dipertahankan dan tidak ada operasi berjalan, simpan storage awal dengan mengganti nama. Jangan hapus direktori untuk melewati guard:
+
+```bash
+(
+  set -euo pipefail
+  cd /opt/kotoba-hub-rag
+  docker compose --env-file release.env -f compose.production.yaml stop rag qdrant
+  QDRANT_STORAGE_BACKUP="state/qdrant/storage.before-import-$(date -u +%Y%m%dT%H%M%SZ)"
+  sudo test ! -e "$QDRANT_STORAGE_BACKUP"
+  sudo mv state/qdrant/storage "$QDRANT_STORAGE_BACKUP"
+  sudo install -d -o 1000 -g 1000 -m 0700 state/qdrant/storage
+  echo "Storage sebelumnya disimpan di: $QDRANT_STORAGE_BACKUP"
+)
+```
+
+Ulangi blok restore pada langkah 4.4. Opsi `--force-recreate qdrant` memastikan bind mount menunjuk direktori baru setelah pergantian nama. Jika ekstraksi gagal atau menghasilkan storage parsial, hentikan dan pertahankan kedua direktori untuk diagnosis; jangan mulai Qdrant atau mengekstrak ulang ke target berisi data. Simpan `storage.before-import-*` sampai verifikasi selesai.
 
 ### 4.5. Validasi index dan mulai RAG
 
@@ -252,9 +336,9 @@ docker compose --env-file release.env -f compose.production.yaml \
 python3 scripts/deployment/ops.py check
 ```
 
-Pemeriksaan mencakup budget host/disk, liveness, Qdrant, jumlah point dan dimensi dense, serta kecocokan corpus API. Readiness awal 503 dapat muncul sampai setiap mode yang diizinkan pernah menjalankan request sukses pada proses tersebut. Health check tidak memanggil inference berbayar.
+Pemeriksaan mencakup budget host/disk, liveness, Qdrant, jumlah point dan dimensi dense, serta kecocokan corpus API. Readiness operasional dipisahkan dari riwayat keberhasilan inference tiap mode; lihat bagian health di [runbook OPS-01](../operations/OPS-01-lighthouse.md#https-dan-integrasi-aplikasi). Probe tidak memanggil inference berbayar. Container sementara `rag-run-*` untuk validasi atau daftar collection tidak menyalakan service utama: langkah startup `rag` di atas tetap wajib.
 
-Alternatif snapshot collection dan batas migrasi dijelaskan pada [runbook OPS-01](../operations/OPS-01-lighthouse.md#memindahkan-index-tanpa-embedding-ulang). [Dokumentasi snapshot Qdrant](https://qdrant.tech/documentation/snapshots/) menjelaskan bahwa snapshot per collection tidak menyertakan alias. Langkah di atas adalah prosedur operator; belum menjadi bukti migrasi atau acceptance Lighthouse.
+Alternatif snapshot collection dan batas migrasi dijelaskan pada [runbook OPS-01](../operations/OPS-01-lighthouse.md#memindahkan-index-tanpa-embedding-ulang). [Dokumentasi snapshot Qdrant](https://qdrant.tech/documentation/snapshots/) menjelaskan bahwa snapshot per collection tidak menyertakan alias. Langkah di atas adalah prosedur operator. Keberhasilan migrasi production dan hasil `check` yang dilaporkan operator pada 30 November dicatat pada [laporan insiden dan penutupan](../operations/OPS-01-production-incidents-20261130.md); pengujian ulang membutuhkan bukti tersendiri.
 
 ## 5. Deploy rilis berikutnya
 
@@ -294,12 +378,17 @@ python3 scripts/deployment/ops.py backup
 
 # Periksa operasi yang tertahan atau gagal.
 python3 scripts/deployment/ops.py status
+
+# Diagnosis startup/source/rubric/index dan probe aktif tanpa inference.
+python3 scripts/deployment/ops.py doctor
 ```
 
-Jika ada operasi pending, diagnosis kondisi container, health dan ledger sebelum mengulang deploy. Prosedur acknowledge, rollback, restore dan retensi ada pada [runbook operasi](../operations/OPS-01-lighthouse.md#deploy-rutin-dan-rollback).
+Pada baseline baru, `check` memerlukan readiness operasional 200; pasang image dan `ops.py` dari artifact rilis yang sama. `/health/inference` dapat tetap `UNOBSERVED` sampai ada request baru, tanpa menahan readiness. Jangan menjalankan request berbayar hanya untuk health.
+
+Jika ada operasi pending, diagnosis kondisi container, health dan ledger sebelum mengulang deploy. `check` yang berhasil tidak mempromosikan `release.candidate.env` atau menyelesaikan pending `replace`. Bandingkan image aktif dengan release aktif/candidate; `doctor` melaporkan `imageMatchesRelease` dan gagal dengan `RELEASE_STATE_MISMATCH` jika image container berbeda dari `release.env`; perintah ini tidak memutasi pending/ledger atau menuntaskan deploy otomatis. Prosedur acknowledge, rollback, restore dan retensi ada pada [runbook operasi](../operations/OPS-01-lighthouse.md#deploy-rutin-dan-rollback).
 
 ## 7. Akses dari aplikasi KotobaHub
 
 RAG hanya dipublikasikan ke loopback host `127.0.0.1:3001`. Siapkan hostname HTTPS melalui Caddy/Cloudflare sebelum mengaktifkan transport RAG pada aplikasi. Gunakan [template Caddy](../../deploy/production/Caddyfile.example) dan [panduan HTTPS/integrasi](../operations/OPS-01-lighthouse.md#https-dan-integrasi-aplikasi).
 
-Command dalam dokumen ini adalah prosedur operator. Penyimpanannya tidak berarti deployment, konfigurasi DNS/TLS, atau acceptance server Lighthouse sudah dijalankan.
+OPS-01 ditutup pada 30 November 2026 atas permintaan pengguna setelah operator melaporkan `check` production berhasil. [Laporan penutupan](../operations/OPS-01-production-incidents-20261130.md) membedakan hasil operator, verifikasi lokal, dan tindak lanjut yang belum diukur. Command dalam dokumen ini tidak membuktikan bahwa DNS/TLS, inference berbayar, reboot, atau recovery ledger target sudah diuji.

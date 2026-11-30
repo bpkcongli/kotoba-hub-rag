@@ -20,6 +20,7 @@ export function registerOperationRoutes(
 
   server.get('/health/live', () => ({ status: 'live' }));
   server.get('/health/ready', controller.readiness);
+  server.get('/health/inference', controller.inferenceStatus);
 
   for (const operation of Object.keys(operationPaths) as Operation[]) {
     server.post(operationPaths[operation], (request, reply) =>

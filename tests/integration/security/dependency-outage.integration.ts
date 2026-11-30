@@ -13,7 +13,10 @@ import {
   securityHeaders,
 } from '@tests/__fixtures__/security-fixture';
 import { skill } from '@tests/__fixtures__/single-stage-fixture';
+import type { InferenceHealthResponse } from '@/contracts/v1.generated';
+import type { IndexManifest } from '@/modules/knowledge/application/public';
 import { QdrantIndexStore } from '@/modules/knowledge/interface/secondary/qdrant/qdrant-index';
+import { createIndexReadinessProbe } from '@/modules/knowledge/interface/secondary/qdrant/readiness';
 
 let url = process.env.RAG01_QDRANT_URL;
 const container = process.env.RAG01_CONTAINER_ID;
@@ -58,10 +61,21 @@ async function restart(): Promise<void> {
 await test('TEST-02 HTTP/Qdrant outage nyata: readiness turun, terminal konsisten, recovery tidak mengulang failure', async (t) => {
   assert.ok(url && container);
 
+  let readinessIndex: IndexManifest | null = null;
   const state = await securityFixture(t, {
+    checkOperationalReadiness: async () => {
+      if (!url || !readinessIndex) {
+        return false;
+      }
+
+      await createIndexReadinessProbe({ url, timeoutMs: 1000 }, readinessIndex)();
+
+      return true;
+    },
     qdrantFetch: remap,
     api: { allowedModes: ['SINGLE_STAGE'] },
   });
+  readinessIndex = state.index;
   state.request.mode = 'SINGLE_STAGE';
   const store = new QdrantIndexStore({ url, timeoutMs: 5000 });
   const client = new QdrantClient({ url, timeout: 5000, checkCompatibility: false });
@@ -80,6 +94,11 @@ await test('TEST-02 HTTP/Qdrant outage nyata: readiness turun, terminal konsiste
         id: 1,
         vector: { dense: dense() },
         payload: payload(state.index, 1, { skill_codes: [skill] }),
+      },
+      {
+        id: 2,
+        vector: { dense: dense(1) },
+        payload: payload(state.index, 2, { skill_codes: ['excluded-readiness-fixture-skill'] }),
       },
     ],
   });
@@ -114,8 +133,15 @@ await test('TEST-02 HTTP/Qdrant outage nyata: readiness turun, terminal konsiste
   assert.equal(state.requests.embedding.length + state.requests.generation.length, beforeReplay);
   assert.equal(
     (await state.server.inject({ url: '/health/ready', headers: securityHeaders })).statusCode,
-    503,
+    200,
   );
+
+  const inference = await state.server.inject({
+    url: '/health/inference',
+    headers: securityHeaders,
+  });
+
+  assert.equal(inference.json<InferenceHealthResponse>().modes[0]?.status, 'FAILED');
 
   const recovered = await state.send(freshRequest(state.request));
 

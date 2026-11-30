@@ -1,6 +1,6 @@
 # OPS-01 — Operasi RAG pada Lighthouse bersama KotobaHub
 
-Tanggal: 29 November 2026. Dependensi: API-01, INF-02, STORE-01, OBS-01. Target pengguna: TencentCloud Lighthouse Starter Type, 2 vCPU, RAM 4 GB, Cloud SSD 60 GB, satu host dengan KotobaHub. Implementasi dan uji lokal tersedia; aktivasi host, GitHub/Docker Hub, DNS/TLS dan uji provider nyata dari Lighthouse masih perlu bukti operator. Checklist OPS-01 belum ditutup oleh konfigurasi saja.
+Implementasi awal: 29 November 2026. Penutupan: 30 November 2026, **DONE atas acceptance pengguna**. Dependensi: API-01, INF-02, STORE-01, OBS-01. Target pengguna: TencentCloud Lighthouse Starter Type, 2 vCPU, RAM 4 GB, Cloud SSD 60 GB, satu host dengan KotobaHub. Operator telah melaporkan loader corpus/rubric berhasil dan `check` production menghasilkan live 200, Qdrant 200, 394 point serta readiness 503 pada semantik lama. [Laporan insiden dan penutupan](OPS-01-production-incidents-20261130.md) mencatat penyebab, penyelesaian, perubahan baseline, dan batas acceptance. Pengukuran load, TLS/provider serta recovery target yang belum teruji tetap dinyatakan terbuka.
 
 ## Topologi dan kapasitas
 
@@ -25,13 +25,12 @@ Build/install/checks berlangsung di runner GitHub, bukan di Lighthouse. Tidak ad
 Runtime UC-02 memanggil loader corpus yang memverifikasi source approved lengkap. Karena snapshot berada di `artifacts/` yang diabaikan Git, fresh checkout CI perlu snapshot internal. Buat paket dari checkout yang telah memiliki snapshot terverifikasi, memakai Node/npm pin proyek:
 
 ```sh
-npm run ops:package
-node tools/ops-01/release.mjs source artifacts/ops-01/package
-tar -czf artifacts/ops-01/rag-source-v3.tar.gz -C artifacts/ops-01/package/source research artifacts
+node tools/ops-01/release.mjs source artifacts/ops-01/corpus-export
+tar -czf artifacts/ops-01/rag-source-v3.tar.gz -C artifacts/ops-01/corpus-export/source research artifacts
 sha256sum artifacts/ops-01/rag-source-v3.tar.gz
 ```
 
-Paket `source` memuat corpus current v3, metadata/atribusi/lisensi dan empat snapshot files yang dipin manifest. Tidak memuat answer key, label dataset, profil learner, provider secret atau vector weights. Raw source hanya berizin penelitian internal. Simpan arsip pada **release repository GitHub private**, contoh tag `ops-corpus-v3`, asset `rag-source-v3.tar.gz`, lalu isi variables berikut. Jangan unggah ke repository/release publik. Jika repository service publik, isi `CORPUS_REPOSITORY` dengan repository data privat dan secret `CORPUS_READ_TOKEN` read-only dengan akses contents ke repository tersebut; pada repository service privat keduanya boleh kosong agar memakai repository/token workflow yang sama. Workflow memeriksa visibility private sebelum download. Task ini tidak mengunggah asset atau membuat release eksternal.
+Paket `source` memuat corpus current v3, metadata/atribusi/lisensi dan empat snapshot files yang dipin manifest. Tidak memuat answer key, label dataset, profil learner, provider secret atau vector weights. Raw source hanya berizin penelitian internal. Simpan arsip pada **release repository GitHub private**, contoh tag `ops-corpus-v3`, asset `rag-source-v3.tar.gz`, lalu isi variables berikut. Jangan unggah ke repository/release publik. Jika repository service publik, isi `CORPUS_REPOSITORY` dengan repository data privat dan secret `CORPUS_READ_TOKEN` read-only dengan akses contents ke repository tersebut; pada repository service privat keduanya boleh kosong agar memakai repository/token workflow yang sama. Workflow memeriksa visibility private sebelum download. Agent tidak mengunggah asset atau membuat release eksternal. Pisahkan direktori `corpus-export` privat dari paket publish agar source mentah tidak ikut diunggah sebagai artifact.
 
 | Variable repository | Isi |
 | --- | --- |
@@ -47,7 +46,7 @@ Secret CI publish: `DOCKERHUB_TOKEN` dengan izin push hanya ke repository yang d
 
 ## Bootstrap VPS
 
-Langkah berikut dijalankan operator setelah meninjau hostname, budget host dan paket rilis. Service tidak diaktifkan oleh task lokal ini.
+Langkah berikut adalah prosedur operator setelah meninjau hostname, budget host dan paket rilis. Deployment target telah dilaporkan operator pada 30 November; agent tidak mengaktifkan service dari workspace lokal.
 
 1. Periksa `free -m`, `df -h`, `docker stats --no-stream`, CPU/memory pressure, `docker compose version`, arsitektur, kapasitas MySQL, ruang image/cache dan backup. Tetapkan budget container aplikasi sebelum menambah RAG. Gunakan filesystem SSD POSIX persistent; jangan gunakan tmpfs/NFS untuk state produksi. Paket snapshot lokal tidak membawa vector index; pindahkan Qdrant existing secara terpisah seperti bagian berikut.
 2. Buat `/opt/kotoba-hub-rag` dimiliki operator, mode 0700 dan `/var/backups/kotoba-hub-rag` mode 0700. User deploy memerlukan akses Docker, Python >=3.11 dan izin direktori tersebut. Akses Docker setara akses administratif host; batasi akun/SSH key dan simpan fingerprint host melalui kanal operator tepercaya.
@@ -102,7 +101,7 @@ RAG_TIMEOUT_MS=30000
 
 `RAG_MODE` eksplisit; ketiga mode tetap tersedia pada RAG. Contoh SINGLE_STAGE adalah pilihan aktivasi aplikasi, bukan penggantian mode penelitian. Konfigurasi aplikasi lama masih memilih OPENAI langsung sampai operator mengaktifkannya. Request learner nyata dan smoke inference memerlukan scope/budget yang disetujui; jangan memakai health untuk warmup berbayar.
 
-Liveness dan readiness memerlukan Bearer service token. Probe hanya membaca status lokal. Readiness awal 503 wajar sampai setiap mode yang diizinkan pernah sukses pada proses ini; restart mengosongkan cache itu. Deploy memeriksa liveness dan Qdrant secara terpisah dan melaporkan readiness, tanpa menunggu paid request. Sukses deploy tidak berarti model remote tersedia atau kualitas pedagogis terbukti.
+Liveness, `/health/ready` dan `/health/inference` memerlukan Bearer service token. Readiness operasional memeriksa mode yang terkonfigurasi tersedia, corpus sesuai, service tidak shutdown, serta Qdrant melalui pemeriksaan baca terbatas bila mode RAG diizinkan. Tidak ada inference berbayar pada probe. Pemeriksaan Qdrant dibatasi total maksimal 5 detik, berbagi probe yang sedang berjalan, dan memeriksa metadata/config index serta exact count; bukan audit penuh vector. Endpoint inference mengembalikan `modes` dengan `mode`, `status` (`UNOBSERVED`, `SUCCEEDED`, `FAILED`), `observedAt` dan `lastFailureCode` aman. Observasi berlaku pada proses saat ini; awal `UNOBSERVED` tidak menahan readiness. Riwayat inference mereset setelah restart dan replay tidak menghitungnya sebagai call baru. Pada baseline baru `check` mensyaratkan readiness 200. Respons 503 production yang dilaporkan sebelum perubahan memakai semantik lama yang menunggu sukses setiap mode; jangan mengubah bukti historis itu. Sukses readiness tidak mengonfirmasi ketersediaan provider nyata, kuota, atau kualitas pedagogis.
 
 ## Deploy rutin dan rollback
 
@@ -116,7 +115,7 @@ Deploy memegang lock lokal `.ops.lock`, recheck disk setelah pull, cold backup, 
 python3 /opt/kotoba-hub-rag/scripts/deployment/ops.py status
 ```
 
-Diagnosis image aktif melalui `docker inspect`, health, disk, logs tersanitasi serta rekonsiliasi ledger. Jika state sudah dinilai aman, operator dapat `ops.py acknowledge`; perintah mengarsipkan pending, tidak menjalankan deploy atau memperbaiki hasil UNKNOWN. Tidak ada replay otomatis side effect sesudah acknowledge.
+Jalankan `python3 scripts/deployment/ops.py doctor` untuk preflight, validasi startup image aktif dan probe container tanpa inference. Error menampilkan tahap/kode aman; stderr dan secret mentah tetap disembunyikan. Deploy juga memvalidasi startup/source/rubric/index image candidate sebelum backup/recreate. `doctor` melaporkan `imageMatchesRelease` dan gagal dengan `RELEASE_STATE_MISMATCH` bila image container berbeda dari `release.env`, tanpa memutasi pending. Diagnosis image aktif melalui `docker inspect`, health, disk, logs tersanitasi serta rekonsiliasi ledger. Jika state sudah dinilai aman, operator dapat `ops.py acknowledge`; perintah mengarsipkan pending, tidak menjalankan deploy atau memperbaiki hasil UNKNOWN. Tidak ada replay otomatis side effect sesudah acknowledge.
 
 Untuk rollback image: hentikan trafik/admission baru, backup state terbaru, pastikan image lama kompatibel dengan ledger/schema/config saat ini, lalu pilih digest lama melalui release yang binding-nya telah ditinjau dan workflow yang sama. Jika crash sebelum commit `release.env`, bandingkan container aktual dengan `.operations/pending.json` dan `release.previous.env`; file itu bukan bukti image masih aktif. Jangan merestore backup lama hanya untuk rollback image, karena eksekusi yang sudah diterima setelah backup dapat hilang dan terulang berbayar. Jangan memakai `docker compose down -v`, prune global atau deployment aplikasi untuk membersihkan RAG.
 
@@ -147,7 +146,7 @@ HF/OpenAI auth/429/quota/timeout/TLS outage mengikuti failure policy ADP-03. Def
 
 Provider tetap HF `hf-inference` BGE-M3 dense + reranker v2 M3 dan OpenAI Terra/Luna sesuai pin source. Served model/tokenizer/processing revision, region/retensi dan batas layanan yang belum dikonfirmasi tetap unknown/unverified; tag Hub tidak dijadikan served revision. Missing billing tetap null, biaya indexing/judge terpisah. Tidak ada paid probe atau klaim konfirmasi limit/kuota/region dari OPS lokal.
 
-Sebelum menutup OPS-01, operator perlu mencatat host OS/CPU/RAM/disk aktual dan digest, kapasitas bersama saat startup/load, koneksi HTTPS aplikasi→RAG dan egress TLS provider, secret rotation, quota/outage sesuai scope berizin, serta backup/restore/reboot persistent pada SSD Lighthouse. Uji lokal memakai Qdrant disposable dan fixture provider; bukan uji kapasitas target atau acceptance deploy publik. [Bukti OPS-01](OPS-01-verification.json) mencatat checks aktual. Perbaikan checksum CI DS/EVAL dicatat terpisah pada [binding repair](OPS-01-binding-repair.json); kasus/label/metrik dan bukti historis tidak berubah.
+OPS-01 ditutup atas acceptance pengguna 30 November 2026 dengan scope dan bukti pada [laporan penutupan](OPS-01-production-incidents-20261130.md). Sebagai tindak lanjut operasi, operator masih perlu mencatat host OS/CPU/RAM/disk aktual dan digest, kapasitas bersama saat startup/load, koneksi HTTPS aplikasi→RAG dan egress TLS provider, secret rotation, quota/outage sesuai scope berizin, serta backup/restore/reboot persistent pada SSD Lighthouse. Uji lokal memakai Qdrant disposable dan fixture provider; bukan uji kapasitas target. Laporan operator membuktikan pemeriksaan dasar production, tanpa menyiratkan seluruh tindak lanjut sudah diuji. [Bukti OPS-01](OPS-01-verification.json) mencatat checks aktual. Perbaikan checksum CI DS/EVAL dicatat terpisah pada [binding repair](OPS-01-binding-repair.json); kasus/label/metrik dan bukti historis tidak berubah.
 
 ## Acuan
 

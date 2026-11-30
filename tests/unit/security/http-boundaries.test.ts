@@ -22,7 +22,12 @@ await test('TEST-02 auth mendahului parsing, admission dan inference pada seluru
     `bearer ${securityToken}`,
   ];
 
-  for (const path of ['/health/live', '/health/ready', ...Object.values(operationPaths)]) {
+  for (const path of [
+    '/health/live',
+    '/health/ready',
+    '/health/inference',
+    ...Object.values(operationPaths),
+  ]) {
     for (const authorization of badTokens) {
       const response = await state.server.inject({
         method: path.startsWith('/health') ? 'GET' : 'POST',
@@ -56,7 +61,7 @@ await test('TEST-02 auth mendahului parsing, admission dan inference pada seluru
 
   const rejected = await state.observations.rejected();
 
-  assert.equal(rejected.length, badTokens.length * 6);
+  assert.equal(rejected.length, badTokens.length * 7);
   assert.equal(new Set(rejected.map((row) => row.correlation.traceId)).size, rejected.length);
   assert.ok(
     rejected.every(

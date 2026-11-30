@@ -9,6 +9,7 @@ import type { QdrantConfig } from '@/modules/knowledge/application/connection-se
 import type { RubricBundle } from '@/modules/knowledge/application/public';
 import { createKnowledgeModule } from '@/modules/knowledge/infrastructure/di/index';
 import type { QdrantIndexStore } from '@/modules/knowledge/interface/secondary/qdrant/qdrant-index';
+import { createIndexReadinessProbe } from '@/modules/knowledge/interface/secondary/qdrant/readiness';
 import type { RetrievalConfig } from '@/modules/rag/application/models/retrieval-config';
 import type { DeepPolicy } from '@/modules/rag/application/pipelines/deep-config';
 import { readDeepPolicy } from '@/modules/rag/application/pipelines/deep-config';
@@ -148,6 +149,11 @@ export function createApplication(
     availableModes.push('ADAPTIVE');
   }
 
+  const probeIndex =
+    qdrantConfig && retrievalConfig
+      ? createIndexReadinessProbe(qdrantConfig, retrievalConfig.index)
+      : null;
+
   registerOperationRoutes(server, {
     config: config.api,
     clock,
@@ -155,6 +161,19 @@ export function createApplication(
     operations,
     registry: observations,
     availableModes,
+    ...(config.api.allowedModes.some((mode) => mode !== 'LLM_ONLY') && probeIndex && retrievalConfig
+      ? {
+          checkOperationalReadiness: async () => {
+            if (config.api.corpusVersion !== retrievalConfig.index.corpusVersion) {
+              return false;
+            }
+
+            await probeIndex();
+
+            return true;
+          },
+        }
+      : {}),
   });
 
   return {
