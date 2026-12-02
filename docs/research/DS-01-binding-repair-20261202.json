@@ -1,0 +1,114 @@
+{
+  "task": "FIX-DS-01",
+  "date": "2026-12-02",
+  "baselineCommit": "c2177c5ea9b16222b43d978f47bf814b48ae6a50",
+  "reason": "Pipeline staging gagal karena pin controller pada manifest kandidat DS-01 dan EVAL-02 tidak cocok dengan source yang tersimpan pada commit OPS-01. Refresh terbatas memperbarui pin controller dan hash manifest dependen setelah review diff serta kompatibilitas input dataset.",
+  "review": {
+    "runtimeChangeCommit": "c2177c5ea9b16222b43d978f47bf814b48ae6a50",
+    "scope": "Readiness operasional memakai probe dependency terpisah; observasi inference UNOBSERVED/SUCCEEDED/FAILED dicatat per mode. Review controller mencakup validasi request/response, replay, admission, eksekusi dan terminal handling.",
+    "operationPayloadSchemaChangedByThisFix": false,
+    "runtimeSourceChangedByThisFix": false,
+    "datasetVersionChanged": false,
+    "candidateMetadataOnly": true
+  },
+  "changedBindings": [
+    {
+      "manifest": "research/datasets/ds-01-v2/manifest.json",
+      "path": "src/modules/rag/interface/primary/rest/controller.ts",
+      "previousSha256": "c0ff1fae656e868e1439b9deccaad0358fa9be787e7d182b7836a9fbc47d5274",
+      "sha256": "3b1c7839bb5a572f66672f6b3ce3530dd21a21400020497e1fd9976d0c8a6fe5"
+    },
+    {
+      "manifest": "research/evaluation/eval-01-v1/manifest.json",
+      "path": "research/datasets/ds-01-v2/manifest.json",
+      "previousSha256": "6d4d6381d8545d266999843fb580fd55eb76bd52677922b8d4e055edb41bcaa0",
+      "sha256": "6bf508ee3ad9ffb09b21e6e2bc1076f9786ba51a6db4c2582af54bb9bb71a668"
+    },
+    {
+      "manifest": "research/evaluation/eval-02-v1/manifest.json",
+      "path": "src/modules/rag/interface/primary/rest/controller.ts",
+      "previousSha256": "c0ff1fae656e868e1439b9deccaad0358fa9be787e7d182b7836a9fbc47d5274",
+      "sha256": "3b1c7839bb5a572f66672f6b3ce3530dd21a21400020497e1fd9976d0c8a6fe5"
+    },
+    {
+      "manifest": "research/evaluation/eval-02-v1/manifest.json",
+      "path": "research/datasets/ds-01-v2/manifest.json",
+      "previousSha256": "6d4d6381d8545d266999843fb580fd55eb76bd52677922b8d4e055edb41bcaa0",
+      "sha256": "6bf508ee3ad9ffb09b21e6e2bc1076f9786ba51a6db4c2582af54bb9bb71a668"
+    },
+    {
+      "manifest": "research/evaluation/eval-02-v1/manifest.json",
+      "path": "research/evaluation/eval-01-v1/manifest.json",
+      "previousSha256": "069d44577feeb46f6b1758bf4417d6e6aa4a6ec7408a05d40bc68c72fb620e22",
+      "sha256": "af9dcc3e5da8f6cc430e5f74be58d3b3cc161f3ff13584e16b907a9a4ca92626"
+    }
+  ],
+  "changedManifests": [
+    {
+      "path": "research/datasets/ds-01-v2/manifest.json",
+      "previousSha256": "6d4d6381d8545d266999843fb580fd55eb76bd52677922b8d4e055edb41bcaa0",
+      "sha256": "6bf508ee3ad9ffb09b21e6e2bc1076f9786ba51a6db4c2582af54bb9bb71a668"
+    },
+    {
+      "path": "research/evaluation/eval-01-v1/manifest.json",
+      "previousSha256": "069d44577feeb46f6b1758bf4417d6e6aa4a6ec7408a05d40bc68c72fb620e22",
+      "sha256": "af9dcc3e5da8f6cc430e5f74be58d3b3cc161f3ff13584e16b907a9a4ca92626"
+    },
+    {
+      "path": "research/evaluation/eval-02-v1/manifest.json",
+      "previousSha256": "1c56be9aba4d17d9481e582c692cabee4cb7243acfb5ae074b5466848ec54003",
+      "sha256": "e088da7ad3745e8d3ec53201f1aec3cd77260a3c45e47c6118f9600bd4072e61"
+    }
+  ],
+  "preserved": {
+    "checkedFiles": 102,
+    "datasetCasesProfilesReferencesLabelsQrels": true,
+    "rubricPromptProtocolMetricPolicy": true,
+    "corpusIndex": true,
+    "historicalVerificationAndPriorBindingAudits": true,
+    "runtimeSourceAndIntegrityGuards": true
+  },
+  "experimentFrozen": false,
+  "automaticCIRehash": false,
+  "guardDisabled": false,
+  "paidProviderCalls": 0,
+  "databaseWrites": 0,
+  "verification": {
+    "baseline": "npm run ds:check: 11 behavior tests passed; pinned controller assertion failed with the same hashes as staging.",
+    "afterRepair": {
+      "command": "npm run check",
+      "exitCode": 0,
+      "node": "v24.22.1",
+      "pinnedCiNode": "v24.22.3",
+      "ds01BehaviorTests": 11,
+      "ds01OperationModeChecks": 96,
+      "integrityBindings": {
+        "DS-01": 29,
+        "EVAL-01": 30,
+        "EVAL-02": 59
+      },
+      "unitTests": 944,
+      "unitFailures": 0,
+      "skipped": 0,
+      "contractsOpenapi": "passed",
+      "architecture": "passed: 156 TypeScript files",
+      "typecheck": "passed",
+      "lint": "passed",
+      "format": "passed",
+      "build": "passed",
+      "logPath": "artifacts/fix-ds-01/20261202/check.log",
+      "logSha256": "9b39daa3c0c38a01292e9c87059c1cf145fa468e4fba182ee0347ecc31fdeddc",
+      "protectedFilesUnchanged": 102
+    },
+    "sandboxAttempt": {
+      "command": "npm run check",
+      "exitCode": 1,
+      "diagnosis": "Integrity, typecheck, lint dan format sudah lulus. Unit tests yang membutuhkan subprocess terkena sandbox spawnSync EPERM; diperiksa langsung pada hf-config.test.ts.",
+      "resolution": "Perintah lengkap dijalankan ulang melalui sandbox escalation yang disetujui; 944 unit test dan build lulus tanpa perubahan source atau test."
+    },
+    "limits": [
+      "Verifikasi lokal menggunakan Node 24.22.1; workflow staging dengan pin 24.22.3 belum dijalankan ulang oleh agent.",
+      "Perubahan hanya pin manifest kandidat dan audit perbaikan. Bukan eksperimen utama, validasi manusia, freeze atau bukti kualitas provider nyata."
+    ]
+  }
+}
