@@ -26,7 +26,7 @@ assert.ok(handCalculation.value !== null && Math.abs(handCalculation.value - 10 
 
 const report = {
   task: 'EVAL-02',
-  date: '2026-11-30',
+  date: '2026-12-05',
   status: 'OFFLINE_INSTRUMENT_VERIFIED_CALIBRATION_AND_RESEARCHER_DECISIONS_PENDING',
   node: process.version,
   manifestSha256: hash(await readFile(`${root}/manifest.json`)),
@@ -69,7 +69,12 @@ const report = {
   paidCalls: 0,
   databaseWrites: 0,
   researcherMethodDecision: 'PENDING',
-  judgeConfiguration: 'PENDING_MODEL_SELECTION',
+  judgeConfiguration: 'MODEL_SELECTED_PENDING_CALIBRATION',
+  judgeModel: 'gpt-6.1-sol',
+  judgeClient: 'CODEX',
+  judgeExecutionMode: 'MANUAL_SEPARATE_CODEX_SESSION',
+  adapterAndOutputPacketBuilderAvailable: true,
+  actualModelSmokePerformed: false,
   finalCalibrationApproved: false,
   taskAcceptanceComplete: false,
   mainFreezeReady: false,

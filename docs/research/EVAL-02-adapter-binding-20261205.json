@@ -1,0 +1,113 @@
+{
+  "task": "EVAL-02",
+  "date": "2026-12-05",
+  "reason": "User selected GPT-6.1 Sol and authorized offline adapter/output-packet implementation before experiment freeze; historical verification snapshots preserved.",
+  "experimentFrozen": false,
+  "changes": [
+    {
+      "path": "package.json",
+      "previousSha256": "2a2d568b3f60ea57c8f91afb3935ecb7877ef62b35391274ffe1af4c21056a31",
+      "currentSha256": "ebcf47f832442380fbb4ebdaa2af4971587bc0557cd4a6728dd1dd36d8847d1a"
+    },
+    {
+      "path": "research/evaluation/eval-02-v1/icc-example-input.json",
+      "previousSha256": "284f3bb41e1d133c5af84847c8f52b2d9a46d743a789259ab0bbb7e3209262da",
+      "currentSha256": "143723b855535d2861a43ab37f96637891314db19946b63ff62d4f886fcb6742"
+    },
+    {
+      "path": "research/evaluation/eval-02-v1/judge-config.json",
+      "previousSha256": "7df240b0522558286d96d96ffaa82b711e9bfe3695951db5f3f360ea0debc843",
+      "currentSha256": "88ecabb5784ce55f61c49a24650ce502c8de9fbea0dff6973b44bc3fa66f626b"
+    },
+    {
+      "path": "tests/unit/evaluation/calibration.test.ts",
+      "previousSha256": "561692218d5d5ca005295dcd3a0daa71cc644b9c254d3bf655be203a4090e2c7",
+      "currentSha256": "6dc6a07f2e4e12de9e15d4ef8312e71c3e67759b0e741cc9f3d087b7c3c284d1"
+    },
+    {
+      "path": "tools/eval-02/cli.ts",
+      "previousSha256": "f0f38b0cb26fa06127c71c4d9871eb0f3e7565fb2d9fc544be42463332a4d367",
+      "currentSha256": "ac160a3ba5b5a3c8b84715bb2a889289e66393aed73a8abaf446134ca6ad543f"
+    },
+    {
+      "path": "tools/eval-02/package.ts",
+      "previousSha256": "6f16e6c02879e973eb5f4f7d8cf28ea409a535d6e275fcf82dafd20a60ed60c0",
+      "currentSha256": "e5b37c30b14dcfb7df0290f0dc1d6d1e626520ac9dbb5c97aa42ec9089509e86"
+    },
+    {
+      "path": "tools/eval-02/verify.ts",
+      "previousSha256": "584e6dfb670f042a16c667b8951f0baa8cafd9b709a116940e2c4263e2550420",
+      "currentSha256": "e05fd48f7c6cf5562564bdab5b22ebc68cca6d037260bd68d01bb671e18cce7f"
+    },
+    {
+      "path": "tools/eval-02/judge.ts",
+      "previousSha256": null,
+      "currentSha256": "32bd2a463abc1bf4d09a12c87e034149904add1bde063a3264cc68be93a51bf3"
+    },
+    {
+      "path": "tools/eval-02/judge-run.ts",
+      "previousSha256": null,
+      "currentSha256": "61fdc8a70bcdc9036fdb3a4dda93f586793624aa4b5e3bf12254caa3498b4e52"
+    },
+    {
+      "path": "tools/eval-02/packets.ts",
+      "previousSha256": null,
+      "currentSha256": "05cdab2713589928784242b0f7dd02136072b9459e18e9f7e7b4f42c7d990cdc"
+    },
+    {
+      "path": "tools/eval-02/workflow-cli.ts",
+      "previousSha256": null,
+      "currentSha256": "9247680d7a976d884e9ba987ea493fe0be520bc87bc99de73f8eb56202e397f6"
+    },
+    {
+      "path": "tests/unit/evaluation/judge.test.ts",
+      "previousSha256": null,
+      "currentSha256": "1394ece30c198c1bfa675b2eec657c70149e69c462e2460f14964c9a280c569b"
+    },
+    {
+      "path": "tests/unit/evaluation/packets.test.ts",
+      "previousSha256": null,
+      "currentSha256": "ff7034c7e8389d9408c78af4710d25708a564b6a73a70e6bbc857c11b58ec9f4"
+    },
+    {
+      "path": "tests/__fixtures__/judge-fixture.ts",
+      "previousSha256": null,
+      "currentSha256": "22923909689134e883fc87fbf23f80eece54d8dda03a3b51e096cbe1564e0088"
+    },
+    {
+      "path": "research/evaluation/eval-02-v1/packet-example.json",
+      "previousSha256": null,
+      "currentSha256": "da439022bc3f34ea6646ebf01d56f82102fe8628e2128f5b837eeb484b10b781"
+    },
+    {
+      "path": "research/evaluation/eval-02-v1/judge-price.json",
+      "previousSha256": null,
+      "currentSha256": "f4986032e201f6a4df83a4091a13a0297c86e08f67ad97b5a5d6c168d98f361e"
+    },
+    {
+      "path": "src/modules/rag/application/generation/input.ts",
+      "previousSha256": null,
+      "currentSha256": "6a9f309b9994a1a09efaf47736d1a9a5747a36cf3b5165f13b2dca30a9bc6d9d"
+    },
+    {
+      "path": "src/modules/rag/application/generation/prompt.ts",
+      "previousSha256": null,
+      "currentSha256": "5b6124bd4da35d57183f513c4a85e36f875fb7d699ec309e301399c095c06f16"
+    },
+    {
+      "path": "src/modules/rag/interface/secondary/inference/provider-json.ts",
+      "previousSha256": null,
+      "currentSha256": "204097b16b6229ef5fb2d172ecc98dc83abdf6c86dc9e3714471a014fe5e0d64"
+    },
+    {
+      "path": "src/modules/observability/application/pricing.ts",
+      "previousSha256": null,
+      "currentSha256": "c426f9a6c2f82e95b452a639fc41294be73ef974d379fb9c40c0dc4a2b0cf32b"
+    },
+    {
+      "path": "src/modules/observability/domain/accounting-types.ts",
+      "previousSha256": null,
+      "currentSha256": "67dff7b7d4b3b0dcb37647a690401eff3c36209bee601df95a740b064b1edd1f"
+    }
+  ]
+}

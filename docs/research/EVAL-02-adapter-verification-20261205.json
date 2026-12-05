@@ -1,0 +1,102 @@
+{
+  "task": "EVAL-02",
+  "date": "2026-12-05",
+  "status": "ADAPTER_AND_REVIEW_PACKETS_VERIFIED_OFFLINE_CALIBRATION_PENDING",
+  "runtime": {
+    "node": "v24.22.1",
+    "npm": "11.19.1",
+    "projectNodePin": "24.22.3",
+    "exactNodePinVerified": false
+  },
+  "checks": [
+    {
+      "command": "npm run check",
+      "exitCode": 0,
+      "unitTests": 959,
+      "failures": 0,
+      "includes": [
+        "INF/DS/EVAL offline instruments",
+        "EVAL-02 strict bindings",
+        "contracts/OpenAPI drift",
+        "architecture boundaries",
+        "typecheck",
+        "lint",
+        "format",
+        "unit tests",
+        "build"
+      ],
+      "logPath": "/tmp/eval02-project-check-final-20261205.log",
+      "logSha256": "a21cec3ab0eba55ebc510ff40d034e32c3db61c6c6908b1f111e672269725735"
+    },
+    {
+      "command": "npm run eval02:test",
+      "exitCode": 0,
+      "tests": 27,
+      "newBehaviorTests": 15,
+      "note": "Final source tests also included in the final 959-test full check."
+    },
+    {
+      "command": "npm run eval02:packets -- research/evaluation/eval-02-v1/packet-example.json artifacts/eval-02/sol-example-20261205",
+      "exitCode": 0,
+      "provenance": "SYNTHETIC_TEST",
+      "summary": {
+        "schemaVersion": "eval-02-review-bundle-v1",
+        "provenance": "SYNTHETIC_TEST",
+        "inputSha256": "87b771258b92425e4cae4f73e966ffc5a776a0295681fc338a3098da751170bd",
+        "datasetSha256": "63ccdf9973d2b8d7ec02d7f493d0dd2daa17093fd600b75aecd3a389d93547e8",
+        "rubricSha256": "bdb2c796dbe0beeba66238fc4fbbc65a6a59577aab6709b37f963fac626ff5de",
+        "judgeConfigSha256": "88ecabb5784ce55f61c49a24650ce502c8de9fbea0dff6973b44bc3fa66f626b",
+        "protocolSha256": "d2ca38b10dbc32e10747b1c73b2a444aa43ded3b63bfcbbea8541042d3ad52ba",
+        "parentUnits": 72,
+        "childSlots": 96,
+        "observedSlots": 3,
+        "scoreableSlots": 3,
+        "unavailableSlots": 93,
+        "observedHumanRatings": 0,
+        "observedJudgeRatings": 0,
+        "providerCalls": 0,
+        "blindingLimitation": "Domain text/context may reveal treatment; transcript provenance is exporter attestation, not independently verified.",
+        "researcherSignoff": "PENDING",
+        "finalCalibrationApproved": false
+      }
+    },
+    {
+      "command": "npm run eval02:judge -- artifacts/eval-02/sol-example-20261205",
+      "exitCode": 0,
+      "plan": {
+        "schemaVersion": "eval-02-judge-plan-v1",
+        "bundleSha256": "47b013ec68b1f7d4d743deff1b132bcbd6efe5748b2e1e2b4fefbaea3e528aad",
+        "provenance": "SYNTHETIC_TEST",
+        "scoreableSlots": 3,
+        "model": "gpt-6.1-sol",
+        "endpoint": "https://api.openai.com/v1/responses",
+        "plannedReservationUsd": 0.50652,
+        "reservationIsProviderBillingGuarantee": false,
+        "providerCalls": 0,
+        "executionRequires": "explicit --execute, EVAL02_JUDGE_ENABLED=true, OPENAI_API_KEY and bound authorization file"
+      }
+    },
+    {
+      "command": "git diff --check",
+      "exitCode": 0
+    }
+  ],
+  "manifestSha256": "8ad8b7e4bae0ba9ae9259bbe36d8514a6ea195c521ded547b190235edc644a05",
+  "actualProviderInferenceCalls": 0,
+  "paidCalls": 0,
+  "actualPilotOutputs": 0,
+  "actualHumanRatings": 0,
+  "measuredPilotICC": null,
+  "researcherMethodDecision": "PENDING",
+  "finalCalibrationApproved": false,
+  "taskAcceptanceComplete": false,
+  "mainFreezeReady": false,
+  "limitations": [
+    "Mock provider validation does not demonstrate actual account/model access or served revision.",
+    "Fixture outputs are synthetic; packet import still requires actual generator transcripts from EXP-00/pilot.",
+    "Transcript hash/exporter attestation is not independent proof of provider execution; domain text may reveal treatment.",
+    "Reservation is a planning estimate, not a guaranteed provider billing cap; unknown cost stops the batch.",
+    "Human rating seal/import and direct ICC export from judge runs remain outside this adapter/packet assignment.",
+    "No independent subagent filesystem review: delegated agent reported unavailable tools; implementation/review completed by main agent."
+  ]
+}

@@ -70,12 +70,13 @@ if (action === 'prepare' && output === undefined) {
   if (raw.provenance === 'OBSERVED_RATINGS') {
     const configured = new Ajv({ strict: true }).compile({
       type: 'object',
-      required: ['status', 'provider', 'endpoint', 'model'],
+      required: ['status', 'provider', 'client', 'executionMode', 'model'],
       properties: {
-        status: { const: 'CONFIGURED_FOR_PILOT' },
+        status: { enum: ['CONFIGURED_FOR_PILOT', 'MODEL_SELECTED_PENDING_CALIBRATION'] },
         provider: { type: 'string', minLength: 1 },
-        endpoint: { type: 'string', minLength: 1 },
-        model: { type: 'string', minLength: 1 },
+        client: { const: 'CODEX' },
+        executionMode: { const: 'MANUAL_SEPARATE_CODEX_SESSION' },
+        model: { const: 'gpt-6.1-sol' },
       },
     });
 

@@ -1,0 +1,84 @@
+{
+  "task": "EVAL-02",
+  "date": "2026-12-05",
+  "status": "CODEX_MANUAL_EXPORT_IMPORT_VERIFIED_CALIBRATION_PENDING",
+  "userDecision": {
+    "client": "CODEX",
+    "model": "gpt-6.1-sol",
+    "executionMode": "MANUAL_SEPARATE_CODEX_SESSION",
+    "statement": "Paket dinilai di sesi Codex terpisah, lalu hasil JSON diimpor"
+  },
+  "supersedes": "docs/research/EVAL-02-adapter-verification-20261205.json",
+  "runtime": {
+    "node": "v24.22.1",
+    "npm": "11.19.1",
+    "projectNodePin": "24.22.3",
+    "exactNodePinVerified": false
+  },
+  "checks": [
+    {
+      "command": "npm run check",
+      "exitCode": 0,
+      "unitTests": 959,
+      "failures": 0,
+      "eval02Tests": 27,
+      "manualCodexTests": 9,
+      "includes": [
+        "strict instrument bindings",
+        "contract/OpenAPI drift",
+        "architecture boundaries",
+        "typecheck",
+        "lint",
+        "format",
+        "unit behavior tests",
+        "build"
+      ],
+      "logPath": "/tmp/eval02-codex-project-check-20261205.log",
+      "logSha256": "e45d7ba96998c004054e818ff9210c596508178ba1fc828ca21309d6940cba38"
+    },
+    {
+      "command": "npm run eval02:packets -- research/evaluation/eval-02-v1/packet-example.json artifacts/eval-02/codex-bundle-example-20261205",
+      "exitCode": 0,
+      "provenance": "SYNTHETIC_TEST",
+      "parentUnits": 72,
+      "childSlots": 96,
+      "scoreableSlots": 3
+    },
+    {
+      "command": "npm run eval02:judge -- artifacts/eval-02/codex-bundle-example-20261205 artifacts/eval-02/codex-tasks-example-20261205",
+      "exitCode": 0,
+      "exportedTasks": 3,
+      "toolingProviderCalls": 0
+    },
+    {
+      "command": "npm run eval02:judge-import -- artifacts/eval-02/codex-bundle-example-20261205 artifacts/eval-02/codex-tasks-example-20261205 artifacts/eval-02/codex-submissions-synthetic-20261205.json artifacts/eval-02/codex-import-example-20261205",
+      "exitCode": 0,
+      "provenance": "SYNTHETIC_TEST",
+      "syntheticAcceptedAssessments": 1,
+      "unimportedScoreableSlots": 2,
+      "underlyingModelCalls": null,
+      "costUsd": null
+    },
+    {
+      "command": "git diff --check",
+      "exitCode": 0
+    }
+  ],
+  "manifestSha256": "18780855191ed00201e3f3edef97ac1792aced60581b9909172a158516d031c2",
+  "toolingProviderCalls": 0,
+  "actualJudgeSessions": 0,
+  "actualPilotOutputs": 0,
+  "actualHumanRatings": 0,
+  "actualJudgeRatings": 0,
+  "measuredPilotICC": null,
+  "finalCalibrationApproved": false,
+  "taskAcceptanceComplete": false,
+  "mainFreezeReady": false,
+  "limitations": [
+    "SYNTHETIC_TEST import demonstrates file/validator behavior, not actual Codex model access or judgement quality.",
+    "Operator model/session metadata is an attestation; served model/revision, hidden context, client-internal model calls/retries and usage/cost remain unverified/null.",
+    "Same operator and human rater must freeze human ratings before opening a judge session; separate operators may conceal judge output. Importer cannot prove disclosure order.",
+    "Actual generator transcript export remains EXP-00/pilot; human rating seal/import and direct ICC export remain separate.",
+    "Reference/rubric human sign-off, judge calibration, manual capacity and main freeze are still pending."
+  ]
+}

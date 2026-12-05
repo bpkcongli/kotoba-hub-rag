@@ -2,6 +2,8 @@
 
 Tanggal: 30 November 2026. Status: **instrumen offline tersedia; kalibrasi aktual dan acceptance EVAL-02 belum selesai**. Dependensi DS-01 v2 dan EVAL-01 tersedia sebagai kandidat dataset serta implementasi metrik. Kedua index refresh telah [dipromosikan dengan asumsi revision HF](../data/index-promotion-20261130.md). Pengguna memilih “Biarkan model pending dahulu” dan menyatakan output pilot/rating manusia “Belum tersedia”. Tidak ada panggilan provider atau perubahan index dalam EVAL-02 ini.
 
+Pembaruan 5 Desember 2026: pengguna mengoreksi pilihan menjadi **Codex dengan GPT-6.1 Sol, penilaian di sesi terpisah lalu impor JSON**. [Adapter dan pembentuk paket output](EVAL-02-judge-adapter.md) kini tersedia; pemilihan model menggantikan keputusan pending di bawah. Default konfigurasi masih perlu pilot, tidak ada inference berbayar atau rating/ICC aktual. Bagian bertanggal 30 November berikut menjelaskan instrumen awal; batas belum adanya adapter/paket aktual telah dilanjutkan pada laporan baru. Acceptance tetap terbuka.
+
 Perbaikan CI pada tanggal yang sama: delapan checksum tooling/config pada manifest belum mengikuti whitespace dan urutan konfigurasi yang sudah di-commit. [Audit binding](EVAL-02-binding-repair-20261130.json) merekam hash lama/baru serta bukti bahwa mengembalikan whitespace/urutan sebelumnya menghasilkan checksum lama secara persis. Hanya delapan checksum diselaraskan; 51 binding lain cocok. Source, dataset, rubric, prompt, protokol dan index tetap sama. Verifier tetap strict dan CI tidak melakukan rehash otomatis. Bukti verifikasi awal di bawah dipertahankan sebagai snapshot historis; [hasil pemeriksaan perbaikan](EVAL-02-binding-repair-20261130-checks.json) memakai manifest yang diperbarui.
 
 ## Deliverable dan binding
@@ -11,7 +13,7 @@ Perbaikan CI pada tanggal yang sama: delapan checksum tooling/config pada manife
 | [Manifest](../../research/evaluation/eval-02-v1/manifest.json) | Hash DS-01 v2 beserta dependensinya, EVAL-01, corpus/index dan acceptance, kode/schema serta artefak instrumen. Bukan freeze penelitian. |
 | [Rubric](../../research/evaluation/eval-02-v1/rubric.json) | Tujuh komponen dengan anchor dan kriteria per operasi; label/reference DS-01 tidak diubah. Status kandidat menunggu peneliti/pilot. |
 | [Prompt judge](../../research/evaluation/eval-02-v1/judge-prompt.txt) dan [schema](../../tools/eval-02/judge-response.schema.json) | Claim inventory, rating terstruktur, rationale dan pemisahan supplied evidence/reference. Belum dipanggil ke model. |
-| [Konfigurasi judge](../../research/evaluation/eval-02-v1/judge-config.json) | Provider, endpoint, model/revision, parameter dan budget masih null sesuai keputusan pengguna. Retry/fallback nonaktif; fase accounting `JUDGE`. |
+| [Konfigurasi judge](../../research/evaluation/eval-02-v1/judge-config.json) | Codex/model telah dipilih pada 5 Desember; penilaian manual di sesi terpisah, endpoint null, parameter tidak teramati/revision/biaya tetap unknown/null. Tidak ada live inference dalam tooling. Retry/fallback nonaktif; fase accounting `JUDGE`. |
 | [Protokol](../../research/evaluation/eval-02-v1/protocol.json) | Usulan ICC, bootstrap/seed, sampling, manual fallback dan handoff analisis. Keputusan peneliti masih pending. |
 | [Rencana pilot](../../research/evaluation/eval-02-v1/pilot-plan.json) | 24 kasus × 3 mode × usulan satu repetition = 72 parent/96 slot operasi. Ini rencana, bukan eksekusi. |
 | [Contoh ICC](../../research/evaluation/eval-02-v1/icc-example-input.json) | Fixture aritmetika sintetis; bukan rating manusia, output pilot atau bukti ICC proyek. |
@@ -50,7 +52,7 @@ Direktori dibuat mode 0700 dan file 0600; pemetaan memakai HMAC-SHA256 dengan se
 Urutan kerja sesudah data tersedia:
 
 1. Peneliti meninjau input/reference Jepang, rubric dan sign-off DS-01. Qrels tetap perlu adjudikasi untuk retrieval metrics final; promosi index tidak menyelesaikan qrels. Jangan mengubah reference hanya karena skor judge tidak diinginkan.
-2. Pilih judge khusus, endpoint/model/parameter/revision yang dapat dicatat, scope/budget dan versi prompt/rubric. Sediakan pencatatan seluruh attempts/usage/cost pada fase JUDGE, terpisah dari biaya online. Instrumen ini tidak memiliki adapter atau perintah inference judge.
+2. Pilih judge khusus, endpoint/model/parameter/revision yang dapat dicatat, scope/budget dan versi prompt/rubric. Sediakan pencatatan seluruh attempts/usage/cost pada fase JUDGE, terpisah dari biaya online. Adapter ekspor task Codex dan impor JSON kini tersedia pada [lanjutan EVAL-02](EVAL-02-judge-adapter.md); tidak ada inference dalam assignment implementasi.
 3. Jalankan pilot melalui harness yang diotorisasi. Usulan satu repetition perlu persetujuan pilot; tidak menggantikan lima repetition main. Simpan failure/unknown dan seluruh child onboarding. Sembilan slot child pilot mengharapkan rejection pada tiga mode; tanpa domain output, jangan kirim slot tersebut ke judge untuk mencari semantic score.
 4. Susun packet penilaian dari domain input/output, actual supplied evidence dan reference evaluator yang dipisahkan. Hapus request/execution/experiment IDs, mode/path, biaya/latency dan error internal dari penyajian; simpan status output tidak tersedia secara seragam. Periksa kebocoran mode pada format/sitasi tanpa mengubah makna output. Blinding sempurna tidak dijamin hanya dengan menghapus metadata.
 5. Penilai manusia mengisi rating, alasan dan claim inventory. Bekukan berkas beserta hash/timestamp dan identitas penilai sebelum membuka skor judge. Flag `humanFrozenBeforeJudgeDisclosure` pada input adalah attestasi, bukan bukti otomatis urutan penilaian.
@@ -101,7 +103,7 @@ Diagnostik paired differences, ties/zeros/symmetry, degenerate data dan sensitiv
 | --- | --- |
 | Rubric, prompt/schema, template manusia dan alat ICC | Tersedia dan diuji; rubric/metode masih kandidat |
 | Sampling 36×10 dan kegagalan tidak diganti | Algoritme tersedia; DS-02 belum tersedia |
-| Judge model/parameter/prompt/rubric final dikunci | Pending sesuai keputusan pengguna |
+| Judge model/parameter/prompt/rubric final dikunci | Codex GPT-6.1 Sol dipilih 5 Desember; adapter ekspor/impor tersedia, kalibrasi/finalisasi masih pending |
 | Pilot outputs, rating manusia, ICC aktual | Belum tersedia; ICC aktual null |
 | Keputusan ICC/CI, eligibility, analysis/effect equivalence | Pending peneliti/EXP-02 |
 | ICC ≥0,75 atau manual fallback dengan kapasitas memadai | Belum dapat dinilai |

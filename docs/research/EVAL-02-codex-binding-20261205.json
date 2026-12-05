@@ -1,0 +1,82 @@
+{
+  "task": "EVAL-02",
+  "date": "2026-12-05",
+  "reason": "User correction: judge is a separate manual Codex session with GPT-6.1 Sol; results imported from JSON. Direct API invocation removed before any actual judge execution.",
+  "experimentFrozen": false,
+  "changes": [
+    {
+      "path": "research/evaluation/eval-02-v1/judge-price.json",
+      "previousSha256": "f4986032e201f6a4df83a4091a13a0297c86e08f67ad97b5a5d6c168d98f361e",
+      "currentSha256": null,
+      "reason": "Removed API-only active artifact/binding"
+    },
+    {
+      "path": "src/modules/rag/interface/secondary/inference/provider-json.ts",
+      "previousSha256": "204097b16b6229ef5fb2d172ecc98dc83abdf6c86dc9e3714471a014fe5e0d64",
+      "currentSha256": null,
+      "reason": "Removed API-only active artifact/binding"
+    },
+    {
+      "path": "src/modules/observability/application/pricing.ts",
+      "previousSha256": "c426f9a6c2f82e95b452a639fc41294be73ef974d379fb9c40c0dc4a2b0cf32b",
+      "currentSha256": null,
+      "reason": "Removed API-only active artifact/binding"
+    },
+    {
+      "path": "src/modules/observability/domain/accounting-types.ts",
+      "previousSha256": "67dff7b7d4b3b0dcb37647a690401eff3c36209bee601df95a740b064b1edd1f",
+      "currentSha256": null,
+      "reason": "Removed API-only active artifact/binding"
+    },
+    {
+      "path": "package.json",
+      "previousSha256": "ebcf47f832442380fbb4ebdaa2af4971587bc0557cd4a6728dd1dd36d8847d1a",
+      "currentSha256": "782620b8cb0ea21feb423a2312c8aeb954366523c3f65eaf79f6e549ec76ff6b"
+    },
+    {
+      "path": "research/evaluation/eval-02-v1/icc-example-input.json",
+      "previousSha256": "143723b855535d2861a43ab37f96637891314db19946b63ff62d4f886fcb6742",
+      "currentSha256": "568ae5d652fa14b044cc6922248ed7dc4562b4a7c512b2517bcff1ca96865f09"
+    },
+    {
+      "path": "research/evaluation/eval-02-v1/judge-config.json",
+      "previousSha256": "88ecabb5784ce55f61c49a24650ce502c8de9fbea0dff6973b44bc3fa66f626b",
+      "currentSha256": "5d247ba61c86cd6723e16909cd722b27ba9e198f9104f3991c66ea86ac3f57f2"
+    },
+    {
+      "path": "tests/__fixtures__/judge-fixture.ts",
+      "previousSha256": "22923909689134e883fc87fbf23f80eece54d8dda03a3b51e096cbe1564e0088",
+      "currentSha256": "8d8db2e246aa288097d9bca41d3a39ed7cc1c30ac8654128d6b4c6a21d80cb1f"
+    },
+    {
+      "path": "tests/unit/evaluation/judge.test.ts",
+      "previousSha256": "1394ece30c198c1bfa675b2eec657c70149e69c462e2460f14964c9a280c569b",
+      "currentSha256": "5d4afd33fc85f0cbeb035efcd8293e2965321466c51e92a94cb4373e68395a61"
+    },
+    {
+      "path": "tools/eval-02/cli.ts",
+      "previousSha256": "ac160a3ba5b5a3c8b84715bb2a889289e66393aed73a8abaf446134ca6ad543f",
+      "currentSha256": "5428efef2da6935ee2e11b81bda8f02953cc602d76b5b1c3986322f3c4070baa"
+    },
+    {
+      "path": "tools/eval-02/judge-run.ts",
+      "previousSha256": "61fdc8a70bcdc9036fdb3a4dda93f586793624aa4b5e3bf12254caa3498b4e52",
+      "currentSha256": "e7d953bc2cfc7cd613b0be60349a29a92811c52a21e10079383b919e499998ab"
+    },
+    {
+      "path": "tools/eval-02/judge.ts",
+      "previousSha256": "32bd2a463abc1bf4d09a12c87e034149904add1bde063a3264cc68be93a51bf3",
+      "currentSha256": "c84649392db73ba10f40ebbd14ee634ad24ced6b3b7002d369c6de9bdef8059f"
+    },
+    {
+      "path": "tools/eval-02/verify.ts",
+      "previousSha256": "e05fd48f7c6cf5562564bdab5b22ebc68cca6d037260bd68d01bb671e18cce7f",
+      "currentSha256": "7cd7f69de2214ca322329d92d55f075bb368dc91a9a1b98e84b1df757e703ebd"
+    },
+    {
+      "path": "tools/eval-02/workflow-cli.ts",
+      "previousSha256": "9247680d7a976d884e9ba987ea493fe0be520bc87bc99de73f8eb56202e397f6",
+      "currentSha256": "f43c3c4b9d0443976e1d16f21e6cf93c0889617b64d5c41c30b676a7ea5d4a4a"
+    }
+  ]
+}

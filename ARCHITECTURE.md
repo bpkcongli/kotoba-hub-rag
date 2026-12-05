@@ -8,7 +8,7 @@ Versi 0.33 · 30 November 2026 · Status: desain dengan fondasi runtime BOOT-01 
 
 [Promosi index 30 November 2026](docs/data/index-promotion-20261130.md) mengaktifkan alias silabus 392 point dan evaluasi 394 point pada Qdrant lokal berdasarkan acceptance pengguna atas asumsi revision HF BGE-M3. Manifest/fingerprint dan revision null dipertahankan; pengecualian guard terikat fingerprint serta alias, tanpa inference baru. State/pointer merekam acceptance dan bukti aktual; served revision belum terverifikasi dan penelitian belum freeze.
 
-[EVAL-02](docs/research/EVAL-02-judge-calibration.md) menyediakan rubric/prompt/schema judge, template manusia DS-01 v2, sampling main 360 parent/480 slot operasi dan perhitungan ICC(A,1) offline dengan bootstrap cluster kasus. Paket pilot mengusulkan satu repetition: 72 parent/96 slot operasi. Model judge tetap pending sesuai keputusan pengguna; output/rating manusia belum tersedia. Metode, rubric dan handoff analisis masih kandidat, tanpa paid call, ICC pilot atau freeze; checklist EVAL-02 tetap terbuka.
+[Lanjutan EVAL-02, 5 Desember 2026](docs/research/EVAL-02-judge-adapter.md) memakai **Codex GPT-6.1 Sol pada sesi terpisah**, sesuai koreksi pengguna: ekspor paket anonim, penilaian manual di Codex, lalu impor JSON dengan binding task/config dan validasi rating. Jalur pemanggilan Responses API langsung telah digantikan; tooling tidak menjalankan model. Usage/biaya internal Codex yang tidak teramati tetap null. Seluruh 72 parent/96 slot pilot dipertahankan; contoh sintetis bukan hasil pilot. Rating manusia/ICC aktual dan acceptance belum tersedia; EVAL-02 tetap terbuka.
 
 ## 1. Dasar keputusan
 

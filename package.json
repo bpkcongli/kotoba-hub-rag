@@ -59,8 +59,11 @@
     "eval:run": "node --import tsx tools/eval-01/cli.ts",
     "eval02:prepare": "node --import tsx tools/eval-02/cli.ts prepare",
     "eval02:icc": "node --import tsx tools/eval-02/cli.ts icc",
-    "eval02:test": "node --import tsx tests/unit/evaluation/calibration.test.ts",
+    "eval02:test": "node --import tsx --test tests/unit/evaluation/calibration.test.ts tests/unit/evaluation/packets.test.ts tests/unit/evaluation/judge.test.ts",
     "eval02:verify": "node --import tsx tools/eval-02/verify.ts",
+    "eval02:packets": "node --import tsx tools/eval-02/workflow-cli.ts packets",
+    "eval02:judge": "node --import tsx tools/eval-02/workflow-cli.ts judge",
+    "eval02:judge-import": "node --import tsx tools/eval-02/workflow-cli.ts judge-import",
     "ops:test": "python3 -m unittest discover -s tools/ops-01 -p 'test_*.py' && node --test --test-reporter=tap tools/ops-01/release.test.mjs",
     "ops:package": "node tools/ops-01/release.mjs package",
     "ops:integration": "python3 tools/ops-01/integration.py kotoba-hub-rag:ops-01"

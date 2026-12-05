@@ -6,6 +6,7 @@ import { pendingRatings } from '@eval02/assessment';
 import { blindReview, selectReview, type ReviewCase } from '@eval02/sampling';
 import { Ajv } from 'ajv';
 import addFormats from 'ajv-formats';
+import type { Requests } from '@/contracts/types';
 
 export const root = 'research/evaluation/eval-02-v1';
 export const datasetRoot = 'research/datasets/ds-01-v2';
@@ -59,7 +60,7 @@ export async function loadCalibrationSettings() {
   return { pilotSeed: pilot.seed, bootstrapSeed: ci.seed, bootstrapReplicates: ci.replicates };
 }
 
-interface PilotDataset {
+export interface PilotDataset {
   readonly dataset_version: string;
   readonly cases: readonly {
     readonly case_id: string;
@@ -68,6 +69,8 @@ interface PilotDataset {
       readonly operations: readonly {
         readonly child_id: string;
         readonly operation: Operation;
+        readonly corpus_version: string;
+        readonly payload: Requests[Operation]['payload'];
       }[];
     };
     readonly evaluation: {
@@ -77,6 +80,12 @@ interface PilotDataset {
       readonly operations: readonly {
         readonly child_id: string;
         readonly expected_outcome: string;
+      }[];
+      readonly references: readonly {
+        readonly operation: Operation;
+        readonly requirements: readonly string[];
+        readonly reference: unknown;
+        readonly rubric_id: string;
       }[];
     };
   }[];

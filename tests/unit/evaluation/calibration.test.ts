@@ -371,7 +371,7 @@ await test('EVAL02 actual DS01 v2 preparation retains all24 cases/72 parents/96 
   await assert.rejects(preparePilot(out), { code: 'EEXIST' });
 });
 
-await test('EVAL02 CLI computes synthetic ICC but rejects pending actual judge, main data, stale bindings and overwrites', async (t) => {
+await test('EVAL02 CLI computes synthetic ICC but rejects main data, stale bindings and overwrites', async (t) => {
   const directory = await mkdtemp(join(tmpdir(), 'eval02-cli-'));
   t.after(() => rm(directory, { recursive: true, force: true }));
   const original: unknown = JSON.parse(
@@ -400,7 +400,6 @@ await test('EVAL02 CLI computes synthetic ICC but rejects pending actual judge, 
   await rm(output);
 
   for (const changes of [
-    { provenance: 'OBSERVED_RATINGS' },
     { phase: 'MAIN_AUDIT' },
     { datasetSha256: 'a'.repeat(64) },
     { humanFrozenBeforeJudgeDisclosure: false },
