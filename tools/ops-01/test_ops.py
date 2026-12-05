@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import copy
+import fcntl
 import io
 import json
 from pathlib import Path
@@ -89,6 +90,38 @@ class OperationsTests(unittest.TestCase):
         with self.assertRaises(ops.OpsError):
             ops.validate_release(self.release, self.repository, self.root)
 
+    def test_stale_script_blocks_deploy_before_docker_backup_or_pending(self) -> None:
+        original = (self.root / "release.env").read_bytes()
+        self.write("scripts/deployment/ops.py", "# previous provisioned script\n")
+
+        with patch.object(self.operations, "preflight") as preflight, \
+                patch.object(self.operations, "run") as run, \
+                patch.object(self.operations, "backup") as backup, \
+                patch.object(self.operations, "compose") as compose, \
+                self.assertRaisesRegex(ops.OpsError, r"Provision ulang binding yang ditinjau: scripts/deployment/ops\.py"):
+            self.operations.deploy(self.release)
+
+        preflight.assert_not_called()
+        run.assert_not_called()
+        backup.assert_not_called()
+        compose.assert_not_called()
+        self.assertFalse(self.operations.pending.exists())
+        self.assertEqual((self.root / "release.env").read_bytes(), original)
+
+    def test_matching_script_reprovision_preserves_other_binding_checks(self) -> None:
+        self.write("scripts/deployment/ops.py", "# previous provisioned script\n")
+
+        self.write("scripts/deployment/ops.py", "{}")
+
+        self.assertEqual(
+            ops.validate_release(self.release, self.repository, self.root), self.release
+        )
+
+        self.write("runtime/bundle.json", '{"changed":true}')
+
+        with self.assertRaisesRegex(ops.OpsError, r"Provision ulang binding yang ditinjau: runtime/bundle\.json"):
+            ops.validate_release(self.release, self.repository, self.root)
+
     def test_secret_permissions_reject_world_readable_and_symlink(self) -> None:
         (self.root / "app.env").chmod(0o644)
 
@@ -113,6 +146,52 @@ class OperationsTests(unittest.TestCase):
             self.operations.deploy(self.release)
 
         run.assert_not_called()
+
+    def test_main_rejects_held_lock_before_deploy_or_reading_release(self) -> None:
+        previous = ops.os.umask(0o077)
+        self.addCleanup(ops.os.umask, previous)
+        original = (self.root / "release.env").read_bytes()
+
+        with (self.root / ".ops.lock").open("a") as holder:
+            fcntl.flock(holder, fcntl.LOCK_EX | fcntl.LOCK_NB)
+
+            with patch.dict(ops.os.environ, {"RAG_DEPLOY_DIR": str(self.root)}), \
+                    patch.object(ops.sys, "argv", ["ops.py", "deploy"]), \
+                    patch.object(ops.sys, "stdin", object()), \
+                    patch.object(self.operations, "deploy") as deploy, \
+                    patch.object(ops, "Operations", return_value=self.operations), \
+                    self.assertRaisesRegex(ops.OpsError, "Operasi lain memegang lock"):
+                ops.main()
+
+            deploy.assert_not_called()
+
+        self.assertFalse(self.operations.pending.exists())
+        self.assertEqual((self.root / "release.env").read_bytes(), original)
+
+    def test_main_reuses_existing_lock_file_and_preserves_pending_after_status(self) -> None:
+        previous = ops.os.umask(0o077)
+        self.addCleanup(ops.os.umask, previous)
+        lock_path = self.root / ".ops.lock"
+
+        with lock_path.open("a") as holder:
+            fcntl.flock(holder, fcntl.LOCK_EX | fcntl.LOCK_NB)
+
+        inode = lock_path.stat().st_ino
+        record = {"phase": "replace"}
+        ops.atomic_json(self.operations.pending, record)
+        output = io.StringIO()
+
+        with patch.dict(ops.os.environ, {"RAG_DEPLOY_DIR": str(self.root)}), \
+                patch.object(ops.sys, "argv", ["ops.py", "status"]), \
+                patch.object(ops.sys, "stdout", output):
+            ops.main()
+
+        self.assertEqual(json.loads(output.getvalue()), record)
+        self.assertEqual(json.loads(self.operations.pending.read_text()), record)
+        self.assertEqual(lock_path.stat().st_ino, inode)
+
+        with lock_path.open("a") as probe:
+            fcntl.flock(probe, fcntl.LOCK_EX | fcntl.LOCK_NB)
 
     def test_failed_replace_retains_pending_and_active_digest(self) -> None:
         candidate = {**self.release, "image": self.repository + "@sha256:" + "b" * 64}

@@ -361,6 +361,188 @@ python3 scripts/deployment/ops.py check
 
 Skrip memverifikasi digest/config dan label commit image, menarik image, melakukan cold backup, mengganti container RAG, lalu memeriksa health sebelum memperbarui `release.env`. Backup menghentikan RAG dan Qdrant sementara. Qdrant tidak diupgrade otomatis oleh deploy rutin.
 
+### 5.1. Workflow berhenti pada `Provision ulang binding yang ditinjau: scripts/deployment/ops.py`
+
+Pesan ini berarti SSH berhasil menjalankan script server, tetapi binding script yang terpasang tidak cocok: checksum berbeda dari `release.json` artifact yang dipilih, atau path script berupa symlink. Validasi berhenti sebelum Docker pull, backup, pembuatan pending deployment atau penggantian container. Workflow mengirim `release.json` ke stdin script; workflow tidak menyalin `ops.py` baru ke server. Lulusnya quality/publish tidak memperbarui berkas provisioning production.
+
+Ambil `ops.py` dari artifact **run publish yang sama dengan input `publish_run_id`**, bukan dari checkout terbaru atau artifact run lain. Contoh untuk run `46848127228`, jalankan dari checkout repository pada komputer lokal yang sudah login `gh`:
+
+```bash
+gh run download 46848127228 --name rag-release --dir ./rag-release-46848127228
+scp -r ./rag-release-46848127228 USER@IP_SERVER:~/
+```
+
+Tinjau script dari artifact tersebut sebelum memasangnya. Pada server, blok berikut memeriksa seluruh binding dengan memakai script kandidat hanya untuk path `scripts/deployment/ops.py`. Jika Compose, runtime atau manifest source juga berbeda, blok berhenti sebelum mengganti script; tinjau dan provision perbedaan itu sesuai rilis terlebih dahulu. Tidak diperlukan perubahan secret, `release.env`, state atau index untuk mismatch script saja.
+
+```bash
+(
+  set -euo pipefail
+  cd /opt/kotoba-hub-rag
+  export RAG_RELEASE_STAGE="$HOME/rag-release-46848127228"
+
+  # Lock yang sama dengan deploy/backup; hentikan jika operasi lain masih aktif.
+  exec 9>.ops.lock
+  flock -n 9
+  if test -e .operations/pending.json; then
+    echo 'Operasi pending: diagnosis dan rekonsiliasi sebelum memperbarui tooling.' >&2
+    exit 1
+  fi
+
+  python3 - <<'PYBINDING'
+import json
+import os
+from pathlib import Path
+import sys
+
+sys.path.insert(0, str(Path.cwd() / "scripts/deployment"))
+import ops
+
+root = Path.cwd()
+stage = Path(os.environ["RAG_RELEASE_STAGE"])
+release = json.loads((stage / "release.json").read_text(encoding="utf-8"))
+repository = json.loads((root / "deploy.json").read_text(encoding="utf-8"))["imageRepository"]
+ops.validate_release(release, repository)
+
+for name, expected in release["bindings"].items():
+    source = (stage if name == "scripts/deployment/ops.py" else root) / name
+    if source.is_symlink() or not source.is_file() or ops.digest(source) != expected:
+        raise SystemExit(f"Binding belum cocok: {name}; tinjau berkas dari artifact yang sama.")
+
+print("Seluruh binding cocok bila script kandidat dipasang.")
+PYBINDING
+
+  mkdir -p .operations
+  cp -p scripts/deployment/ops.py ".operations/ops.py.before-$(date -u +%Y%m%dT%H%M%SZ)"
+  install -m 0644 "$RAG_RELEASE_STAGE/scripts/deployment/ops.py" scripts/deployment/ops.py.next
+  mv scripts/deployment/ops.py.next scripts/deployment/ops.py
+)
+```
+
+Sesuaikan ID run pada nama direktori jika memakai rilis lain. Setelah blok berhasil, jalankan ulang workflow `Deploy RAG production` dengan `publish_run_id` yang sama. Validasi server tetap memeriksa semua binding dan state pending. Jangan mengganti checksum pada `release.json` agar cocok dengan script lama atau menonaktifkan pemeriksaan binding. Jika memakai deployment manual, jalankan langkah 5 dengan `release.json` dari direktori staging yang sama.
+
+### 5.2. Pending `replace` versi lama, container sudah memakai candidate
+
+Pada insiden versi `4cf41ce`, container RAG memakai digest candidate `70582d…`, sementara `release.env` masih menunjuk digest `e8446e…`. Operator melaporkan container healthy, tidak restarting/OOM, liveness dan Qdrant 200, serta 394 point. Ini menunjukkan penggantian container terjadi tetapi finalisasi metadata belum selesai. Status pending tidak membuktikan proses deploy masih berjalan. Script versi ini belum memiliki perintah `doctor`.
+
+Readiness 503 pada versi tersebut bergantung pada riwayat request sukses seluruh mode dalam proses yang sama. Itu bukan bukti keberhasilan operasional versi baru maupun bukti kegagalan provider. Tidak perlu menjalankan inference berbayar untuk mengubahnya. Setelah metadata lama direkonsiliasi, pasang script dan image baru sesuai langkah 5.1; rilis baru tetap harus memenuhi readiness operasional 200.
+
+Blok berikut khusus untuk kondisi lama tersebut. Blok memperoleh lock, memverifikasi binding rilis lama, candidate, commit/image container dan health melalui probe lama. Setelah seluruh pemeriksaan lolos, blok menyimpan pointer sebelumnya, menyelaraskan `release.env`, dan mengarsipkan pending asli. Tidak ada recreate container, restore backup, penulisan ledger, inference atau pencatatan `last-success.json`. Arsip pending tetap berisi tahap `replace`; rekonsiliasi metadata ini tidak mengubahnya menjadi bukti deployment sukses penuh. Bila kondisi server berbeda, blok berhenti sebelum mengubah pointer.
+
+Jalankan sebagai user deploy di server:
+
+```bash
+cd /opt/kotoba-hub-rag
+python3 - <<'PYLEGACY'
+from datetime import datetime, timezone
+import fcntl
+import json
+from pathlib import Path
+import shutil
+import sys
+
+sys.path.insert(0, str(Path.cwd() / "scripts/deployment"))
+import ops
+
+root = Path.cwd()
+with (root / ".ops.lock").open("a") as lock:
+    fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    operations = ops.Operations(root)
+    pending = operations.pending
+    record = json.loads(pending.read_text(encoding="utf-8"))
+    ops.require(record.get("phase") == "replace", "Pending bukan tahap replace")
+    release = ops.validate_release(record["release"], operations.repository, root)
+    ops.require(release["commit"] == "4cf41cec8b03f4c50be4dd2e37c431df278e7ac1",
+                "Prosedur ini hanya untuk pending versi 4cf41ce")
+    ops.require(ops.digest(root / "scripts/deployment/ops.py") ==
+                "7fa0829d7a53b2014666d5a6d96295251170f025fc9bc5a0896c4323fbd1cb06",
+                "Script berbeda dari versi lama yang ditinjau")
+
+    candidate = root / "release.candidate.env"
+    ops.secret_file(candidate)
+    ops.require(candidate.read_text(encoding="ascii").strip() == f"RAG_IMAGE={release['image']}",
+                "Candidate berbeda dari pending")
+    previous_image = operations.active_image()
+    cid = operations.compose("ps", "-aq", "rag")
+    ops.require(bool(cid), "Container RAG tidak ditemukan")
+    container = json.loads(operations.run(["docker", "inspect", cid]))[0]
+    state = container["State"]
+    ops.require(container["Config"]["Image"] == release["image"]
+                and container["Config"].get("Labels", {}).get("org.opencontainers.image.revision") == release["commit"],
+                "Image/commit container berbeda dari pending")
+    ops.require(state["Running"] and not state.get("Restarting", False)
+                and not state["OOMKilled"] and state.get("Health", {}).get("Status") == "healthy",
+                "Container belum healthy; hentikan rekonsiliasi")
+
+    operations.preflight()
+    operations.probe()
+
+    stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")
+    saved = operations.records / f"release.before-legacy-recovery-{stamp}.env"
+    archived = operations.records / f"acknowledged-legacy-{stamp}.json"
+    audit = {"status": "PREPARED", "previousImage": previous_image,
+             "observedImage": release["image"], "originalPhase": "replace",
+             "legacyReadiness503Allowed": True, "ledgerModified": False,
+             "savedRelease": saved.name, "archivedPending": archived.name}
+    audit_path = operations.records / f"legacy-recovery-{stamp}.json"
+    ops.atomic_json(audit_path, audit)
+
+    shutil.copy2(root / "release.env", saved)
+    candidate.replace(root / "release.env")
+    pending.replace(archived)
+    audit["status"] = "METADATA_ALIGNED_PENDING_ARCHIVED"
+    ops.atomic_json(audit_path, audit)
+    print("Metadata selaras dengan container; pending asli diarsipkan, ledger tidak diubah.")
+PYLEGACY
+```
+
+Setelah berhasil, `ops.py status` harus menampilkan `Tidak ada operasi pending`, dan `release.env` menunjuk image yang sedang berjalan. Lanjutkan langkah 5.1 untuk memasang script dari run publish yang dipilih, kemudian ulangi workflow production. Jika blok terputus atau gagal, simpan pesan dan berkas audit; jangan menghapus pending atau merestore backup lama untuk memaksa kelanjutan. Backup lama tidak mencakup eksekusi yang mungkin sudah diterima selama container candidate berjalan.
+
+### 5.3. Workflow berhenti pada `Operasi lain memegang lock`
+
+Pesan ini berarti script di VPS gagal memperoleh lock eksklusif `/opt/kotoba-hub-rag/.ops.lock`. Pemanggilan tersebut berhenti sebelum membaca release dari stdin, memanggil deploy atau menjalankan Docker. Pesan ini tidak mengungkap identitas pemegang lock. Deploy sebelumnya, backup terjadwal, pemeriksaan `check`/`doctor`/`status`, atau terminal provisioning masih dapat memegangnya; workflow yang sudah berakhir tidak memastikan proses remote telah berhenti.
+
+Jalankan pemeriksaan berikut di VPS. `lslocks` menampilkan lock kernel; `fuser` membantu menemukan proses yang membuka berkas, tetapi proses yang membuka berkas belum tentu memegang lock. Batasi pemeriksaan proses pada PID, parent, umur dan nama executable; jangan menyalin environment atau argv yang mungkin memuat secret.
+
+```bash
+sudo lslocks -o PID,COMMAND,MODE,PATH
+sudo fuser -v /opt/kotoba-hub-rag/.ops.lock
+```
+
+Untuk PID yang mengacu pada berkas tersebut, ganti `12345` pada contoh:
+
+```bash
+ps -p 12345 -o pid,ppid,etime,stat,comm
+```
+
+Jika pemegangnya `python3`, Docker atau proses backup, periksa operasi itu dan tunggu hingga selesai. Jangan menghentikannya hanya karena workflow sebelumnya gagal; operasi remote mungkin masih berjalan. Bila perlu menghentikan operasi yang macet, diagnosis tahap, container dan pending dahulu agar operator dapat menentukan pemulihannya.
+
+Jika pemegangnya terminal `bash` yang dipakai saat provisioning, periksa pada terminal yang sama:
+
+```bash
+echo "PID shell ini: $$"
+readlink /proc/$$/fd/9
+```
+
+Menjalankan `exec 9>.ops.lock` lalu `flock -n 9` langsung pada shell interaktif membuat shell tetap memegang lock setelah command berikutnya selesai. Bila PID cocok dengan terminal provisioning yang sudah idle, descriptor 9 menunjuk `.ops.lock`, dan tidak ada operasi atau child dari prosedur itu yang masih berjalan, tutup descriptor pada terminal tersebut:
+
+```bash
+exec 9>&-
+```
+
+Command tersebut hanya menutup descriptor 9 pada shell tempat command dijalankan. Menjalankannya pada sesi SSH baru tidak menutup descriptor sesi lama. Child yang mewarisi descriptor juga dapat mempertahankan lock. Blok provisioning langkah 5.1 memakai subshell `( ... )` agar descriptor ditutup saat blok berakhir; salin blok lengkap termasuk tanda kurungnya.
+
+Setelah pemegang selesai, periksa lock tanpa menghapus atau mengganti berkas:
+
+```bash
+cd /opt/kotoba-hub-rag
+flock -n .ops.lock -c 'echo "Lock tersedia pada saat pemeriksaan"'
+python3 scripts/deployment/ops.py status
+```
+
+Keberadaan `.ops.lock` setelah proses selesai adalah normal; lock kernel dilepas ketika seluruh descriptor pemegang tertutup. Jangan menghapus berkas untuk melewati guard: proses lama dapat tetap memegang inode lama sementara operasi baru mengunci inode baru. Jangan memakai `flock -u` pada sesi provisioning yang masih menjalankan child karena itu dapat melepas perlindungan operasi aktif.
+
+Lock yang sudah tersedia tidak menyelesaikan `.operations/pending.json`. Jika `status` menampilkan pending, diagnosis dan rekonsiliasi dahulu sesuai langkah 5.2 atau [runbook operasi](../operations/OPS-01-lighthouse.md#deploy-rutin-dan-rollback). Jika tidak ada pending dan tidak ada operasi aktif, jalankan ulang workflow dengan `publish_run_id` yang sama. Setiap operasi tetap memperoleh lock sendiri; hasil probe bukan reservasi lock untuk workflow berikutnya.
+
 ## 6. Status, log, dan backup
 
 ```bash
