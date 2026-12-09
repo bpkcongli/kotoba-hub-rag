@@ -1,6 +1,7 @@
 import type { Requests } from '@/contracts/types';
 import type { CallContext } from '@/modules/execution/application/public';
 import type { RubricBundle } from '@/modules/knowledge/application/public';
+import type { GenerationValidationDiagnostic } from '@/modules/observability/application/public';
 import {
   assessmentSchema,
   ASSESSMENT_SCHEMA_NAME,
@@ -15,6 +16,7 @@ import { aiInstructions } from '@/modules/rag/application/generation/prompt';
 import {
   operationSchema,
   SCHEMA_NAMES,
+  inspectGeneratedPractice,
   validateOutput,
 } from '@/modules/rag/application/generation/schema';
 import type { GenerationSettings } from '@/modules/rag/application/models/generator-config';
@@ -117,6 +119,22 @@ export function createOperationGenerator(
     }
 
     const serialized = generationInput(request, evidence);
+    let validationOrdinal = 0;
+    const reportValidation = async (diagnostic: GenerationValidationDiagnostic): Promise<void> => {
+      if (operation === 'generate' && observations) {
+        await observations.record(
+          context.executionId,
+          {
+            kind: 'generation_validated',
+            version: 'exp01-f3-v1',
+            validationOrdinal: ++validationOrdinal,
+            ...diagnostic,
+          },
+          0,
+        );
+      }
+    };
+
     const attempt = async (context: CallContext) => {
       const result = await provider.generate(
         {
@@ -134,7 +152,17 @@ export function createOperationGenerator(
       try {
         data = JSON.parse(result.outputText);
       } catch {
+        await reportValidation({
+          outcome: 'SCHEMA_INVALID',
+          reason: 'JSON_INVALID',
+          questionIndex: null,
+        });
+
         throw new GenerationError('SCHEMA_PARSE_FAILED');
+      }
+
+      if (operation === 'generate') {
+        await reportValidation(inspectGeneratedPractice(request, data));
       }
 
       const failure = validateOutput(operation, request, data);

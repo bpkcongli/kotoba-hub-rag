@@ -1,0 +1,212 @@
+{
+  "task": "EXP01-F3",
+  "date": "2026-12-09",
+  "status": "DONE_BY_USER_ACCEPTANCE_TARGETED_PILOT_007_PASS",
+  "taskComplete": true,
+  "runtimeReadiness": "NOT_READY_FOR_MAIN",
+  "runId": "pilot-007-single-stage-20261209-02",
+  "caseId": "pilot-007",
+  "mode": "SINGLE_STAGE",
+  "operation": "generate",
+  "closureAcceptance": {
+    "userRequested": "Test only pilot-007; if successful mark EXP01-F3 DONE",
+    "explicitPaidConsent": "Setujui pengujian terbatas tersebut",
+    "dataScope": "Synthetic learner context and selected private N5/N4 syllabus evidence",
+    "maxHfEmbeddingCalls": 1,
+    "maxOpenAiCalls": 1,
+    "maxOpenAiTariffReservationUsd": "0.20",
+    "hfCostUsd": null,
+    "historicalConstraintRequirementWaivedForTaskClosure": true,
+    "historicalRootCauseConfirmed": false,
+    "causalGeneratorFixProven": false
+  },
+  "transport": "Production composition + REST controller + SINGLE_STAGE runner via Fastify inject; real HF/OpenAI/local Qdrant, no external listener",
+  "planSha256": "8e374997997c912eece0e0be66c1c913626a592e9686fbaeb772365bc1d5a60d",
+  "consentSha256": "654195efe52562dd1bddf3766c652e2b968440705c6a444fa8a417b2e4123236",
+  "sourceBindingsMatched": 176,
+  "historicalTranscriptParity": {
+    "model": true,
+    "instructions": true,
+    "input": true,
+    "schemaName": true,
+    "jsonSchema": true
+  },
+  "actualInferenceCalls": {
+    "hfEmbedding": 1,
+    "openAiGenerate": 1,
+    "rerank": 0,
+    "retry": 0,
+    "warmup": 0
+  },
+  "result": {
+    "httpStatus": 200,
+    "questionCount": 20,
+    "difficultyBand": "STRETCH",
+    "schemaAndDomainValid": true,
+    "diagnostic": {
+      "kind": "generation_validated",
+      "version": "exp01-f3-v1",
+      "validationOrdinal": 1,
+      "outcome": "VALID",
+      "reason": null,
+      "questionIndex": null
+    },
+    "executionId": "2dce1e45-c0de-4d9d-8a62-00f275401403",
+    "terminal": {
+      "kind": "terminal",
+      "outcome": "SUCCESS",
+      "code": null,
+      "traceComplete": true
+    },
+    "durationMs": 20325.676762,
+    "traceIntegrity": "VALID",
+    "responseIntegrity": "VALID",
+    "eventCount": 14,
+    "modelAttempts": 2,
+    "accountedCalls": 2,
+    "unaccountedAttemptIds": []
+  },
+  "usage": {
+    "inputTokens": 3205,
+    "cachedInputTokens": 0,
+    "cacheWriteInputTokens": 3202,
+    "outputTokens": 2554,
+    "reasoningTokens": 272,
+    "totalTokens": 5759
+  },
+  "cost": {
+    "priceSnapshotId": "obs-02-2026-11-25-v1",
+    "origin": "TARIFF_ESTIMATE",
+    "reservedOpenAiUsd": "0.0973645",
+    "openAiEstimateUsd": "0.038659",
+    "independentlyRecomputedWithDecimal": true,
+    "hfUsd": null,
+    "totalOnlineUsd": null,
+    "reportedProviderCostUsd": null,
+    "hostingAllocated": false
+  },
+  "appValidation": {
+    "accepted": true,
+    "sameUnmodifiedOutput": true,
+    "questionCount": 20,
+    "difficultyBand": "STRETCH",
+    "matchedSourceFiles": 32,
+    "sourceCommit": "6be2bd24aca48198f989d19bd8eb470bb07a5fb4",
+    "appWorkingTreeUnchanged": true,
+    "fixtureProviderCalls": 1,
+    "networkCalls": 0,
+    "paidCalls": 0,
+    "databaseWrites": 0
+  },
+  "historicalArchive": {
+    "privateArtifacts": {
+      "checked": 16,
+      "mismatches": []
+    },
+    "exportFileHashes": {
+      "checked": 9,
+      "mismatches": []
+    }
+  },
+  "historicalCohortModified": false,
+  "rawNewOutputRetained": true,
+  "providerModelFallback": false,
+  "promptChanged": false,
+  "providerSchemaChanged": false,
+  "domainContractRelaxed": false,
+  "node": "v24.22.1",
+  "pinnedNode": "v24.22.3",
+  "pinnedNodeTested": false,
+  "priorLocalAttempt": {
+    "runId": "pilot-007-single-stage-20261209-01",
+    "httpStatus": 415,
+    "admittedExecutions": 0,
+    "paidProviderCalls": 0,
+    "cause": "Missing Content-Type in local launcher; fixed to application/json before approved inference was consumed",
+    "resultSha256": "a203974ee8888047eb05e7b0562de80b7e43e255e1892e60478e82d4849fb9b3"
+  },
+  "executionNotes": [
+    "Initial automatic approval review rejected real inference until explicit data/provider/budget consent; zero calls before consent.",
+    "First preparation typecheck found inject payload typing; corrected before any inference. Earlier preparation preserved.",
+    "Local launcher HTTP415 and all preparation/consent/checkpoints are retained; neither historical pilot failures nor new local rejection were replaced.",
+    "One live successful execution is task acceptance evidence, not a statistical reliability estimate or recovery of historical invalid output.",
+    "Offline EXP01-F3 verification remains a historical PARTIAL snapshot; current closure is recorded here."
+  ],
+  "checks": [
+    {
+      "command": "npx tsc --noEmit --project artifacts/exp-01-f3/pilot-007-single-stage-20261209-02/tsconfig.json",
+      "exitCode": 0
+    },
+    {
+      "command": "node --import tsx artifacts/exp-01-f3/pilot-007-single-stage-20261209-02/smoke.ts execute",
+      "exitCode": 0,
+      "inferenceCalls": 2
+    },
+    {
+      "command": "node --import tsx artifacts/exp-01-f3/pilot-007-single-stage-20261209-02/validate-app.mjs",
+      "exitCode": 0,
+      "additionalPaidCalls": 0
+    },
+    {
+      "command": "Independent result/usage/cost/accounting/source/archive assertions",
+      "exitCode": 0
+    },
+    {
+      "command": "prettier --check <berkas dokumentasi smoke EXP01-F3>",
+      "exitCode": 0
+    },
+    {
+      "command": "git diff --check",
+      "exitCode": 0
+    }
+  ],
+  "privateArtifactRoot": "artifacts/exp-01-f3/pilot-007-single-stage-20261209-02",
+  "privateFileSha256": {
+    "artifacts/exp-01-f3/pilot-007-single-stage-20261209-01/actual-request.json": "a2b1fc42cc72270989f233cbb0e013f73533f778f9899e91cb314c5ebf5e134c",
+    "artifacts/exp-01-f3/pilot-007-single-stage-20261209-01/approval-preview.json": "19ad0866acada47bc7a83475f31cf55b4d1862f893ded2ca898c7c60897acce2",
+    "artifacts/exp-01-f3/pilot-007-single-stage-20261209-01/execute.log": "4f87233382e71bc81c96b7299867037c7528542e5ababe6360a17a127923b16d",
+    "artifacts/exp-01-f3/pilot-007-single-stage-20261209-01/explicit-provider-consent.json": "5abda7bbca6e9e75e2e368b4145e18589dc64a1aa9420139acce75707eebd8e5",
+    "artifacts/exp-01-f3/pilot-007-single-stage-20261209-01/http-response.json": "8f9703e0064907f9b75ccc5f75a475bf0ad979f0e5e2fb95ded9c1c8109c2c66",
+    "artifacts/exp-01-f3/pilot-007-single-stage-20261209-01/ledger/prices/936450e31b06481f1c07f71a9a866b8a5afd26dd24069efe0013bbae562c74ee.json": "54ce133500f227d6568149c71d5404f0d8207ca0d15c5b9959470a8a879cf410",
+    "artifacts/exp-01-f3/pilot-007-single-stage-20261209-01/ledger/terminals/rejected-139cf1fd-42ef-455f-86c1-4eb8a6bb716d.json": "6b26141498c22e590cfa4060fd4696b781b8dd256e766cc3a816b82d5b090de4",
+    "artifacts/exp-01-f3/pilot-007-single-stage-20261209-01/plan-v2.json": "add7914996d87d242893564f95002431cb8866f9cf16ac4ce6515eba7bf07ba0",
+    "artifacts/exp-01-f3/pilot-007-single-stage-20261209-01/plan.json": "6c295bf93ed62f14d8e41232c1cc735e2f9b8e8fc9f0b701dbad7edccd91a453",
+    "artifacts/exp-01-f3/pilot-007-single-stage-20261209-01/readiness.json": "e84babe03fd510993c78f8ae285f07dee55a46b7668ef2463afe8e40899e614f",
+    "artifacts/exp-01-f3/pilot-007-single-stage-20261209-01/result.json": "a203974ee8888047eb05e7b0562de80b7e43e255e1892e60478e82d4849fb9b3",
+    "artifacts/exp-01-f3/pilot-007-single-stage-20261209-01/smoke.ts": "c333a8562d8501ad67caaa171af1ee7b2e7ed5f7403397d3ee60a25e32940026",
+    "artifacts/exp-01-f3/pilot-007-single-stage-20261209-01/started.json": "3f2776e1ba098495eb8fe6e6772d8c686f36aa497ae8c2f03e214db3221b54d6",
+    "artifacts/exp-01-f3/pilot-007-single-stage-20261209-01/tsconfig.json": "a7e96e498e68d144eb00c1e2d6a0db9ae79c815cd51cd82d1285d6f28036f3b2",
+    "artifacts/exp-01-f3/pilot-007-single-stage-20261209-02/actual-request.json": "9d5e3fa49bef758963115ed9c1e5455018ca9fc134e829b19be25e2589a54d14",
+    "artifacts/exp-01-f3/pilot-007-single-stage-20261209-02/app-validation.json": "a46b8677f2b381763ddb6fc6baa638f123c9ca369a400dc0333dec28724e447e",
+    "artifacts/exp-01-f3/pilot-007-single-stage-20261209-02/app-validation.log": "deb0ac0fda912009a780c74c8b14baabd718a76aba8730b93382b30fdd5052b6",
+    "artifacts/exp-01-f3/pilot-007-single-stage-20261209-02/dispatch-hf.json": "809e6fb59fa60891c58d4cdc1bafc0ad804405a5a79f655068aa6b08901916f7",
+    "artifacts/exp-01-f3/pilot-007-single-stage-20261209-02/dispatch-openai.json": "af1bff90aeb6315f8fe34b079775b60a5387513e174f0d10cb6d2ad13140b05c",
+    "artifacts/exp-01-f3/pilot-007-single-stage-20261209-02/execute.log": "b6163cccbbb1882023b76dc264330268e9266d7b55d4c1e74d5b863f99a0f0ae",
+    "artifacts/exp-01-f3/pilot-007-single-stage-20261209-02/explicit-provider-consent.json": "654195efe52562dd1bddf3766c652e2b968440705c6a444fa8a417b2e4123236",
+    "artifacts/exp-01-f3/pilot-007-single-stage-20261209-02/http-response.json": "ae0a7460e47c7cef9638371e0d45855a3f014e1b66a25aa472a77566186625b2",
+    "artifacts/exp-01-f3/pilot-007-single-stage-20261209-02/ledger/admissions/30774b3edbe8b5177e6a1be058327f1d9e6f1d987cf9df8cafcc5fabe9a0ba50.json": "635adbe549898e471f5a7ba879922c2ede4622e0dad77441ed80b95f21ace6b3",
+    "artifacts/exp-01-f3/pilot-007-single-stage-20261209-02/ledger/events/2dce1e45-c0de-4d9d-8a62-00f275401403.jsonl": "e77d5c4c207f4a0af59b1e9f6f6a6c59e15d8eb3148b235bdb72ecac65709e0a",
+    "artifacts/exp-01-f3/pilot-007-single-stage-20261209-02/ledger/generator-inputs/2dce1e45-c0de-4d9d-8a62-00f275401403/e0d3bbef-1a3a-4d1b-b99b-e996201a4598.json": "410ec11aa67c20834995d4862555e89a18888991499c18292a0ad9e51ff3ee04",
+    "artifacts/exp-01-f3/pilot-007-single-stage-20261209-02/ledger/prices/936450e31b06481f1c07f71a9a866b8a5afd26dd24069efe0013bbae562c74ee.json": "54ce133500f227d6568149c71d5404f0d8207ca0d15c5b9959470a8a879cf410",
+    "artifacts/exp-01-f3/pilot-007-single-stage-20261209-02/ledger/responses/2dce1e45-c0de-4d9d-8a62-00f275401403.json": "1ed9d1f9186a1c876f1263cc644d7b3009ad3654dbd92f0981ed29371de4f506",
+    "artifacts/exp-01-f3/pilot-007-single-stage-20261209-02/ledger/terminals/2dce1e45-c0de-4d9d-8a62-00f275401403.json": "9e0e801712399e83a7f0c8d06d49d0a091f5713fa36b401b7377d1edfc016ce2",
+    "artifacts/exp-01-f3/pilot-007-single-stage-20261209-02/plan-v2.json": "8e374997997c912eece0e0be66c1c913626a592e9686fbaeb772365bc1d5a60d",
+    "artifacts/exp-01-f3/pilot-007-single-stage-20261209-02/provider-hf-response.json": "d1a1ad2fbcada33a3d87326b1a41c4c6b44c4c4b5082c6d1dd090024276a0bdb",
+    "artifacts/exp-01-f3/pilot-007-single-stage-20261209-02/provider-openai-response.json": "ed8c62f8fc3798bc259d46f442c5ad5bb2d34402788bd18299afada3b4a51259",
+    "artifacts/exp-01-f3/pilot-007-single-stage-20261209-02/readiness.json": "e84babe03fd510993c78f8ae285f07dee55a46b7668ef2463afe8e40899e614f",
+    "artifacts/exp-01-f3/pilot-007-single-stage-20261209-02/result.json": "5c9ac9733de686ca897a83e8567e418daac208c4d65aa69fe632f43bb842413e",
+    "artifacts/exp-01-f3/pilot-007-single-stage-20261209-02/smoke.ts": "044e3f200f61305f334f7ef09e3376b2b20ed75ff8187411a1e671716011ee02",
+    "artifacts/exp-01-f3/pilot-007-single-stage-20261209-02/started.json": "97030361e48ee8c571220aa2d64a372ee5ef7392870723e7ac6f195df236ee88",
+    "artifacts/exp-01-f3/pilot-007-single-stage-20261209-02/tsconfig.json": "a7e96e498e68d144eb00c1e2d6a0db9ae79c815cd51cd82d1285d6f28036f3b2",
+    "artifacts/exp-01-f3/pilot-007-single-stage-20261209-02/validate-app.mjs": "c497864cafaf39da078bcd8afcb64a32b81b04895fe9ae5ce31daca7e458f4de"
+  },
+  "publicFileSha256": {
+    "docs/research/EXP-01-F3-live-smoke.md": "c780851b09cb624372ba0038c2c2f87a7e791210d6b444deb98d7d0fd404c230",
+    "docs/research/EXP-01-F3-post-validation.md": "9bc8f0fb78d40725cb527ba875a910378a064a39d42c28efdb392947e8c82da8",
+    "docs/research/EXP-01-F3-verification.json": "e6fa3c931f932abd216ff02a91aad5043081048d5ef059433c360e62b91bec5a",
+    "TASK_BREAKDOWN.md": "ebdb1a150c320df251d941c35b9bd5fbe74aa01bcd0cbaaee120c83e473e7e0f",
+    "PRD.md": "17a4df4a687032c6626c594e61d084a4d152a647e49fa0e031e89ce0f95e5ce3",
+    "ARCHITECTURE.md": "40b3b4f0d03e756899659b361a20b613efad6404c40ca5bd06655290897ac599",
+    "docs/generation/UC-01-practice-generation.md": "820dcdf966c8f573bc832bb8e9086c2fe4542082e29a997a34880192ab911e04"
+  }
+}

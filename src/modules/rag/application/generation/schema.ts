@@ -1,7 +1,8 @@
 import domain from '@contracts/v1/domain.schema.json' with { type: 'json' };
 import { Ajv } from 'ajv';
 import type { Requests, Responses } from '@/contracts/types';
-import { validQuestion } from '@/modules/rag/application/generation/question';
+import type { GenerationValidationDiagnostic } from '@/modules/observability/application/public';
+import { questionFailure } from '@/modules/rag/application/generation/question';
 import type { Operation } from '@/shared/operations';
 
 export const SCHEMA_NAMES = {
@@ -28,6 +29,47 @@ const validators = {
 export function operationSchema(operation: Operation): Readonly<Record<string, unknown>> {
   // Independent copy prevents callers from changing the schema used by another mode.
   return structuredClone(schemas[SCHEMA_NAMES[operation]]);
+}
+
+// Returns the first violated invariant in the same order as the original validator.
+// Schema validation always precedes refinement; no raw output or arbitrary AJV errors escape.
+export function inspectGeneratedPractice(
+  request: Requests[Operation],
+  value: unknown,
+): GenerationValidationDiagnostic {
+  if (!validators.generate(value)) {
+    return { outcome: 'SCHEMA_INVALID', reason: 'SCHEMA_INVALID', questionIndex: null };
+  }
+
+  if (!('questionCount' in request.payload)) {
+    return { outcome: 'DOMAIN_INVALID', reason: 'REQUEST_SHAPE_INVALID', questionIndex: null };
+  }
+
+  const payload = request.payload;
+  const context = payload.context;
+  const allowed = context.allowedQuestionTypes.length
+    ? context.allowedQuestionTypes
+    : ['SHORT_FREE_RESPONSE'];
+
+  if (value.questions.length !== payload.questionCount) {
+    return { outcome: 'DOMAIN_INVALID', reason: 'QUESTION_COUNT_MISMATCH', questionIndex: null };
+  }
+
+  for (const [questionIndex, question] of value.questions.entries()) {
+    const reason = !context.catalog.some((skill) => skill.skillCode === question.skillCode)
+      ? 'SKILL_NOT_IN_CATALOG'
+      : !allowed.includes(question.questionType)
+        ? 'QUESTION_TYPE_NOT_ALLOWED'
+        : question.difficultyBand !== payload.difficultyBand
+          ? 'DIFFICULTY_MISMATCH'
+          : questionFailure(question, payload.language.translationLocale);
+
+    if (reason !== null) {
+      return { outcome: 'DOMAIN_INVALID', reason, questionIndex };
+    }
+  }
+
+  return { outcome: 'VALID', reason: null, questionIndex: null };
 }
 
 export function validPayload(operation: Operation, request: Requests[Operation]): boolean {
@@ -80,25 +122,13 @@ export function validateOutput(
 
   switch (operation) {
     case 'generate': {
-      if (!validators.generate(value)) {
-        return 'SCHEMA_PARSE_FAILED';
-      }
+      const result = inspectGeneratedPractice(request, value);
 
-      if (!('questionCount' in request.payload)) {
-        return 'POST_VALIDATION_FAILED';
-      }
-
-      return value.questions.length === request.payload.questionCount &&
-        value.questions.every(
-          (question) =>
-            context.catalog.some((skill) => skill.skillCode === question.skillCode) &&
-            allowed.includes(question.questionType) &&
-            'difficultyBand' in request.payload &&
-            question.difficultyBand === request.payload.difficultyBand &&
-            validQuestion(question, request.payload.language.translationLocale),
-        )
+      return result.outcome === 'VALID'
         ? null
-        : 'POST_VALIDATION_FAILED';
+        : result.outcome === 'SCHEMA_INVALID'
+          ? 'SCHEMA_PARSE_FAILED'
+          : 'POST_VALIDATION_FAILED';
     }
     case 'evaluate':
       return validators.evaluate(value) ? null : 'SCHEMA_PARSE_FAILED';

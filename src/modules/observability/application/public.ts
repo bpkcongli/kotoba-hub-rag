@@ -1,4 +1,9 @@
 // Public application facade: explicit operations and boundary data only.
+export type {
+  GenerationValidationDiagnostic,
+  GenerationValidationReason,
+} from '@/modules/observability/application/event-contracts/generation-validation-v1';
+
 export {
   parsePriceSnapshot,
   parseResourceCharge,

@@ -1,0 +1,386 @@
+{
+  "task": "EXP01-F3",
+  "date": "2026-12-09",
+  "status": "PARTIAL_DIAGNOSTICS_OFFLINE_VERIFIED_ROOT_CAUSE_UNRESOLVED",
+  "taskComplete": false,
+  "runtimeReadiness": "NOT_READY_FOR_MAIN",
+  "dependencies": [
+    "EXP-01",
+    "UC-01",
+    "CON-01",
+    "TEST-01"
+  ],
+  "historicalRootCauseConfirmed": false,
+  "historicalConstraintIdentified": false,
+  "historicalRootCauseFixed": false,
+  "rawFailedOutputArchived": false,
+  "userConfirmedOutputUnavailable": true,
+  "providerCalls": 0,
+  "databaseWrites": 0,
+  "persistentIndexWrites": 0,
+  "historicalCohortModified": false,
+  "promptChanged": false,
+  "providerSchemaChanged": false,
+  "domainContractRelaxed": false,
+  "node": "v24.22.1",
+  "pinnedNode": "v24.22.3",
+  "pinnedNodeTested": false,
+  "historicalEvidence": {
+    "sourceManifest": "research/experiments/exp-01-v1/manifest.json",
+    "sourceManifestSha256": "cd5e99442cf08aa97aa5bf10dd3c520c599eed4f5e41ff8ec608ac3cfa4cd917",
+    "archiveChecks": {
+      "privateArtifacts": {
+        "checked": 16,
+        "mismatches": []
+      },
+      "exportFileHashes": {
+        "checked": 9,
+        "mismatches": []
+      }
+    },
+    "sourceHashes": {
+      "artifacts/exp-01/pilot-local-20261209/export/events.json": "20d1088b338339fa4105fc548d5e04ff94b9c88f1227e054bffdc4dabff63f57",
+      "artifacts/exp-01/pilot-local-20261209/export/generator-transcripts.json": "868a5a70c8818737ae116d2f5cb66ebccb61f14a7e9784db834608c58e14e1a7",
+      "artifacts/exp-01/pilot-local-20261209/export/operation-outcomes.json": "d65cf2c3ce83976c8160787f0d1c675170bf5ab1c11820eea9f974ba0b858b7e",
+      "artifacts/exp-01/pilot-local-20261209/plan.json": "c9dcf87ef4b327fea9d535643841b2816d627eea388f447be10e660195554ef5"
+    },
+    "caseId": "pilot-007",
+    "mode": "SINGLE_STAGE",
+    "operation": "generate",
+    "requestId": "a9dfb45b-72fa-4a81-8ac4-dbaf82f10cd7",
+    "executionId": "28eb924d-8bda-4dc0-a023-3e325cec2f90",
+    "requestConstraints": {
+      "questionCount": 20,
+      "difficultyBand": "STRETCH",
+      "translationLocale": "en",
+      "catalogSkillCount": 3,
+      "allowedQuestionTypes": [
+        "SHORT_FREE_RESPONSE",
+        "SLOT_FILL",
+        "ARRANGE_TOKEN",
+        "FREE_RESPONSE"
+      ]
+    },
+    "generatorTranscriptVersion": "exp-00-transcript-v1",
+    "generatorTranscriptSha256": "d4d3c2119103b0813f3f478af28f761cac32e950e144cabd2e4c332f9967d7f4",
+    "generatorTranscriptContainsOutput": false,
+    "historicalRawOutputAvailable": false,
+    "userConfirmedUnavailable": true,
+    "historicalConstraintIdentified": false,
+    "attempts": [
+      {
+        "attemptId": "65c7c03b-9f08-46fa-b447-5349b6f30662",
+        "purpose": "query",
+        "timestamp": "2026-12-09T09:12:31.799Z",
+        "durationMs": 887.7005540000027,
+        "httpStatus": 200,
+        "errorCode": null,
+        "remoteOutcome": "response_received",
+        "retryKind": "INITIAL",
+        "usage": null,
+        "cost": {
+          "kind": "PER_CALL",
+          "origin": "TARIFF_ESTIMATE",
+          "reason": "MISSING_USAGE_OR_RATE",
+          "components": [
+            {
+              "unit": "COMPUTE_SECOND",
+              "quantity": null,
+              "rateUsd": null,
+              "perUnits": 1,
+              "amountUsd": null
+            }
+          ],
+          "totalUsd": null,
+          "knownSubtotalUsd": "0",
+          "status": "UNKNOWN",
+          "knownComponents": 0,
+          "unknownComponents": 1
+        }
+      },
+      {
+        "attemptId": "30e3f5cd-87f7-4feb-b81b-0a0a42d9d0d3",
+        "purpose": "generate",
+        "timestamp": "2026-12-09T09:12:32.709Z",
+        "durationMs": 19633.679323000004,
+        "httpStatus": 200,
+        "errorCode": null,
+        "remoteOutcome": "response_received",
+        "retryKind": "INITIAL",
+        "usage": {
+          "inputTokens": 3205,
+          "cachedInputTokens": 3202,
+          "cacheWriteInputTokens": 0,
+          "outputTokens": 2567,
+          "reasoningTokens": 251,
+          "totalTokens": 5772
+        },
+        "cost": {
+          "kind": "PER_CALL",
+          "origin": "TARIFF_ESTIMATE",
+          "reason": "PRICED",
+          "components": [
+            {
+              "unit": "UNCACHED_INPUT_TOKEN",
+              "quantity": "3",
+              "rateUsd": "2",
+              "perUnits": 1000000,
+              "amountUsd": "0.000006"
+            },
+            {
+              "unit": "CACHED_INPUT_TOKEN",
+              "quantity": "3202",
+              "rateUsd": "0.2",
+              "perUnits": 1000000,
+              "amountUsd": "0.0006404"
+            },
+            {
+              "unit": "CACHE_WRITE_INPUT_TOKEN",
+              "quantity": "0",
+              "rateUsd": "2.5",
+              "perUnits": 1000000,
+              "amountUsd": "0"
+            },
+            {
+              "unit": "OUTPUT_TOKEN",
+              "quantity": "2567",
+              "rateUsd": "12",
+              "perUnits": 1000000,
+              "amountUsd": "0.030804"
+            }
+          ],
+          "totalUsd": "0.0314504",
+          "knownSubtotalUsd": "0.0314504",
+          "status": "KNOWN",
+          "knownComponents": 4,
+          "unknownComponents": 0
+        }
+      }
+    ],
+    "terminal": {
+      "kind": "terminal",
+      "outcome": "FAILED",
+      "code": "POST_VALIDATION_FAILED",
+      "traceComplete": true
+    },
+    "historicalEventCount": 1034,
+    "historicalModelAttempts": 143
+  },
+  "implemented": {
+    "diagnosticVersion": "exp01-f3-v1",
+    "eventKind": "generation_validated",
+    "outcomes": [
+      "VALID",
+      "SCHEMA_INVALID",
+      "DOMAIN_INVALID"
+    ],
+    "diagnosticFields": [
+      "validationOrdinal",
+      "outcome",
+      "reason",
+      "questionIndex"
+    ],
+    "rawOutputInTrace": false,
+    "schemaPrecedesDomainRefinement": true,
+    "reportedReason": "First failed constraint, not every violation",
+    "questionIndex": "Zero-based; null for malformed/schema invalid/request shape/count issues",
+    "validationOrdinal": "1..3 per generator invocation; not provider attempt number",
+    "defaultSchemaRetry": 0,
+    "retryRequestIdentical": true,
+    "accountingSource": "Existing model_attempt events only; diagnostic events do not add calls/cost",
+    "diagnosticSinkFailure": "TRACE_WRITE_FAILED / UNKNOWN; no extra generation",
+    "historicalParserCompatibility": {
+      "events": 1034,
+      "modelAttempts": 143
+    },
+    "runtimePaths": [
+      "LLM_ONLY",
+      "SINGLE_STAGE",
+      "FAST",
+      "DEEP"
+    ]
+  },
+  "checks": [
+    {
+      "command": "node --import tsx --test --test-concurrency=2 --test-reporter=tap 'tests/unit/**/*.test.ts'",
+      "exitCode": 0,
+      "tests": 989,
+      "passed": 989,
+      "failed": 0,
+      "scope": "Fixture providers and temporary HTTP loopback; no .env"
+    },
+    {
+      "command": "node --import tsx tests/unit/generation/generation-validation.test.ts",
+      "exitCode": 0,
+      "tests": 4
+    },
+    {
+      "command": "KOTOBA_SOURCE_MANIFEST=tools/test-01/source-manifest.json npm run test:uc01",
+      "exitCode": 0,
+      "scenarios": 110,
+      "accepted": 42,
+      "rejected": 68,
+      "matchedSourceFiles": 32,
+      "appWorkingTreeUnchanged": true
+    },
+    {
+      "command": "npm run typecheck",
+      "exitCode": 0
+    },
+    {
+      "command": "npm run architecture:check",
+      "exitCode": 0
+    },
+    {
+      "command": "npm run lint",
+      "exitCode": 0
+    },
+    {
+      "command": "npm run contracts:check",
+      "exitCode": 0
+    },
+    {
+      "command": "npm run build",
+      "exitCode": 0
+    },
+    {
+      "command": "npm run ds:check",
+      "exitCode": 0
+    },
+    {
+      "command": "npm run eval:check",
+      "exitCode": 0
+    },
+    {
+      "command": "npm run eval02:verify",
+      "exitCode": 0
+    },
+    {
+      "command": "npm run exp:verify",
+      "exitCode": 0
+    },
+    {
+      "command": "prettier --check <berkas EXP01-F3>",
+      "exitCode": 0
+    },
+    {
+      "command": "git diff --check",
+      "exitCode": 0
+    },
+    {
+      "command": "npm run format:check",
+      "exitCode": 1,
+      "existingUnmodifiedFailure": ".github/modernize/.runtime/agent-hooks/guardModernizeDelegation.mjs"
+    }
+  ],
+  "appCompatibility": {
+    "auditedSourceCommit": "6be2bd24aca48198f989d19bd8eb470bb07a5fb4",
+    "currentSourceCommit": "d056273fd15a3660cc0adfb3d50bca23ad6abab1",
+    "sourceFilesMatched": 32,
+    "appWorkingTreeUnchanged": true,
+    "passed": 110,
+    "failed": 0,
+    "accepted": 42,
+    "rejected": 68,
+    "networkCalls": 0,
+    "paidCalls": 0,
+    "databaseWrites": 0
+  },
+  "activeBindingRefresh": [
+    {
+      "manifest": "research/datasets/ds-01-v3/manifest.json",
+      "path": "src/modules/rag/application/generation/schema.ts",
+      "before": "13e5a80275530dfcf9885f56f59144382b8f0fde3fb604b67672bcb6ed9cd59b",
+      "after": "8159ecb21f98adbe0d3dcbc94722fb85b9cb3acced70b4eb5c48425f580cff1e"
+    },
+    {
+      "manifest": "research/datasets/ds-01-v3/manifest.json",
+      "path": "src/modules/rag/application/generation/question.ts",
+      "before": null,
+      "after": "e489230bbd6ba4efc9265f69e26317484b7fb1790d687aaf977a7dd7b400d0a7"
+    },
+    {
+      "manifest": "research/evaluation/eval-01-v1/manifest.json",
+      "path": "research/datasets/ds-01-v3/manifest.json",
+      "before": "22af77cc0599f9c2c865cf90439b89b2ec306cf6e7389ce570fb45f2a6cf4020",
+      "after": "32682fead6f6fc2fd614f98ce0f8394e072a55ad6345ffd015ff218b1ef595c7"
+    },
+    {
+      "manifest": "research/evaluation/eval-01-v1/manifest.json",
+      "path": "src/modules/observability/application/events.ts",
+      "before": "fbbd5fd71d2409c7fbe411d9da80e76ac5516b89f18ed2e0d2d12c829a9834a5",
+      "after": "8ba85d777078b7d6cfd966f7735962793265acd33015af4a2807f6c6663894d4"
+    },
+    {
+      "manifest": "research/evaluation/eval-01-v1/manifest.json",
+      "path": "src/modules/observability/application/event-contracts/generation-validation-v1.ts",
+      "before": null,
+      "after": "4a2d5e038b457b22f1895fd2f67eaa6157a268056ab0cfe40a5ffc11eef2d173"
+    },
+    {
+      "manifest": "research/evaluation/eval-02-v1/manifest.json",
+      "path": "research/datasets/ds-01-v3/manifest.json",
+      "before": "22af77cc0599f9c2c865cf90439b89b2ec306cf6e7389ce570fb45f2a6cf4020",
+      "after": "32682fead6f6fc2fd614f98ce0f8394e072a55ad6345ffd015ff218b1ef595c7"
+    },
+    {
+      "manifest": "research/evaluation/eval-02-v1/manifest.json",
+      "path": "src/modules/rag/application/generation/schema.ts",
+      "before": "13e5a80275530dfcf9885f56f59144382b8f0fde3fb604b67672bcb6ed9cd59b",
+      "after": "8159ecb21f98adbe0d3dcbc94722fb85b9cb3acced70b4eb5c48425f580cff1e"
+    },
+    {
+      "manifest": "research/evaluation/eval-02-v1/manifest.json",
+      "path": "research/evaluation/eval-01-v1/manifest.json",
+      "before": "cf0d9c2dd786e6b326b94caebce2598562083a5a65021d0d340546999211628e",
+      "after": "849fb9513d52da2f84ce2e422c79f9f3e43e8dd5bc6e78fd55b646500a99f26f"
+    }
+  ],
+  "unchangedFileSha256": {
+    "src/modules/rag/application/generation/prompt.ts": "5b6124bd4da35d57183f513c4a85e36f875fb7d699ec309e301399c095c06f16",
+    "contracts/v1/domain.schema.json": "dd30836f920f73d62e65621569ec5162acef00a5d5fc03e5494c43b76dc64e6c",
+    "contracts/v1/http.schema.json": "ded8cb3f4c97b546561eba07497160d40f3f23b44c723674e2c0aecb117f9f86",
+    "src/modules/rag/infrastructure/config/openai-config.ts": "b8346618a89e4313f8b5405ac11da0c7ea71c2836a7f87cb573402c709ab49b0",
+    "src/modules/execution/application/execution-policy.ts": "660962e00c03271dea73cfe84ea777e5638ee855ef2a41271116836becce8170",
+    "src/modules/execution/application/execution-control.ts": "aab66814ebeaf5200397b1ce230a01fe2ed664965b5d73a62e55ea4a484ffa5a",
+    "research/datasets/ds-01-v3/pilot.json": "eb77ddca2425875b6759728e148889d68c4aa39d6bcab0e7fcefc2ff3c1920e2",
+    "research/datasets/ds-01-v3/rubric.json": "5bca9533a34760d29cabfe87ac05f9fc4e9f0bc1842936340afb147585100a81"
+  },
+  "review": {
+    "status": "NO_CONFIRMED_DEFECT_IN_SUPPLIED_EXCERPTS",
+    "independentArtifactVerification": false,
+    "limitation": "Subagent had no filesystem/terminal tools; reviewed supplied excerpts only. Parent inspected actual app/runtime source and executed tests.",
+    "acceptanceConclusion": "EXP01-F3 remains OPEN without failed output/identified constraint/root-cause fix."
+  },
+  "executionNotes": [
+    "Initial app probe was blocked by subprocess git EPERM in sandbox; approved read-only probe with fixture provider/log then passed.",
+    "First targeted test exposed fixture initial evidence configured for DEEP while exercising SINGLE_STAGE; fixture corrected to provide initial evidence.",
+    "New sink-failure assertion initially addressed accounting purpose on the row instead of nested accounting; assertion corrected and typecheck/behavior tests passed.",
+    "Source and active bindings were stable before the full suite; historical manifests/results were not rewritten.",
+    "Aggregate npm run check is not claimed successful; global formatting has an existing Modernize failure."
+  ],
+  "remaining": [
+    "Historical raw invalid output is unavailable; cannot identify which constraint failed.",
+    "No generator/prompt/mapper root-cause fix can be substantiated from retained evidence.",
+    "Use new pilot version with explicit provider scope/budget to inspect future failures and validate a targeted repair; synthetic cases cannot replace historical evidence.",
+    "Semantic quality, EXP01-F4 and freeze remain separate."
+  ],
+  "fileSha256": {
+    "ARCHITECTURE.md": "0f03e913f40f102becb6320ea7900470b69aa344f81f4d5a246fe5c77cc49288",
+    "PRD.md": "1ea0ab1ac46ce86f9eab5486c6d653e5c7eeeedd82153e5282875b5ac72c189a",
+    "TASK_BREAKDOWN.md": "99160cefb1fb085507c2b2cae9ae593c5b7889321e143255e4aa408ec4e16a8e",
+    "docs/generation/UC-01-practice-generation.md": "890974dadfff9e985dc7e9614438e1820a181af81344b73eb20aac9a06092be6",
+    "research/datasets/ds-01-v3/manifest.json": "32682fead6f6fc2fd614f98ce0f8394e072a55ad6345ffd015ff218b1ef595c7",
+    "research/evaluation/eval-01-v1/manifest.json": "849fb9513d52da2f84ce2e422c79f9f3e43e8dd5bc6e78fd55b646500a99f26f",
+    "research/evaluation/eval-02-v1/manifest.json": "2f33f9165aac893aad31745e32bafff99abee3d10859c8436d99a6ab9db7fd04",
+    "src/modules/observability/application/events.ts": "8ba85d777078b7d6cfd966f7735962793265acd33015af4a2807f6c6663894d4",
+    "src/modules/observability/application/public.ts": "77343963511e395d1f7d868668c4d69a567ba276684f32c4d6b0b4fb4c01a864",
+    "src/modules/rag/application/generation/generator.ts": "7b083029097af338ccbb608a2232543a022f369f3a306e0dc634d1f3e9389578",
+    "src/modules/rag/application/generation/question.ts": "e489230bbd6ba4efc9265f69e26317484b7fb1790d687aaf977a7dd7b400d0a7",
+    "src/modules/rag/application/generation/schema.ts": "8159ecb21f98adbe0d3dcbc94722fb85b9cb3acced70b4eb5c48425f580cff1e",
+    "tests/__fixtures__/practice-fixture.ts": "4271ac2672f64e6bc96a96d76f539800e52627d608504079b9793c51b4746fba",
+    "src/modules/observability/application/event-contracts/generation-validation-v1.ts": "4a2d5e038b457b22f1895fd2f67eaa6157a268056ab0cfe40a5ffc11eef2d173",
+    "tests/unit/generation/generation-validation.test.ts": "780d960ad09513543b508d81df3fe8b6593e1a44a26ba5db0b4029e17ce9731c",
+    "docs/research/EXP-01-F3-post-validation.md": "2bd0fa336e24d35a6b2a2a36373fee2a7ff52b54b787cbb3db975725bea16794"
+  }
+}

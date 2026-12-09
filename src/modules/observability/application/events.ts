@@ -20,6 +20,11 @@ import {
 } from '@/modules/observability/application/context-event';
 import type { ContextTrace } from '@/modules/observability/application/event-contracts/context-v1';
 import type { EvidenceAssessment } from '@/modules/observability/application/event-contracts/evidence-v1';
+import {
+  generationValidationSchema,
+  validGenerationValidation,
+  type GenerationValidationTrace,
+} from '@/modules/observability/application/event-contracts/generation-validation-v1';
 import type { RetrievalTrace } from '@/modules/observability/application/event-contracts/retrieval-v1';
 import type { RoutingDecision } from '@/modules/observability/application/event-contracts/routing-v1';
 import {
@@ -78,6 +83,7 @@ export interface Correlation {
 export type Outcome = 'SUCCESS' | 'FAILED' | 'TIMEOUT' | 'UNKNOWN';
 
 export type EventData =
+  | GenerationValidationTrace
   | GradingTrace
   | ExecutionPolicyTrace
   | RetryTrace
@@ -261,6 +267,7 @@ export const traceEventSchema = object({
       object({ kind: { const: 'request_started' }, fingerprint: hash }),
       retrievalEventSchema,
       gradingEventSchema,
+      generationValidationSchema,
       contextEventSchema,
       evidenceEventSchema,
       routingEventSchema,
@@ -316,6 +323,15 @@ export function parseTraceEvent(value: unknown): TraceEvent {
   }
 
   const event = value;
+
+  if (
+    event.data.kind === 'generation_validated' &&
+    (event.schemaVersion !== 'obs-02-v1' ||
+      event.correlation.operation !== 'generate' ||
+      !validGenerationValidation(event.data))
+  ) {
+    throw new Error('Invariant generation validation tidak valid');
+  }
 
   if (
     (event.data.kind === 'execution_policy' || event.data.kind === 'retry_scheduled') &&

@@ -46,3 +46,9 @@ npm run check
 Hasil akhir, command dan checksum artefak dicatat pada [verifikasi UC-01](UC-01-verification.json). Probe kompatibilitas dan suite HTTP memakai provider mock; retrieval/Qdrant pada suite ini juga mock. Filter/index nyata telah diuji pada task retrieval sebelumnya dan tidak diubah UC-01.
 
 Regex aksara Jepang/Latin dan pasangan locale tidak membuktikan identitas bahasa secara semantik, kebenaran terjemahan, tingkat kesulitan pedagogis, kualitas personalisasi atau naturalitas Jepang. Fixture sintetis bukan dataset pilot/main atau validasi manusia. Peneliti tetap menilai kualitas pada pilot/evaluasi; task ini tidak menjalankan eksperimen atau membuka freeze.
+
+## Diagnosis EXP01-F3, 9 Desember 2026
+
+[EXP01-F3](../research/EXP-01-F3-post-validation.md) menambahkan alasan constraint pertama melalui `inspectGeneratedPractice` dan event `generation_validated`, tanpa mengubah penerimaan schema/domain atau prompt/model. JSON/schema invalid, domain invalid dan validitas struktural dibedakan; kualitas semantik tetap memerlukan penilaian terpisah. Probe aplikasi aktual menyepakati 110 skenario (42 valid/68 invalid), termasuk dua kasus sintetis batas 20 soal STRETCH. Output gagal pilot-007 tidak tersimpan, sehingga pada akhir fase offline constraint historis/perbaikan penyebab belum dapat dibuktikan dan EXP01-F3 masih terbuka. Bukti UC-01 lama tetap historis.
+
+[Smoke EXP01-F3 pilot-007](../research/EXP-01-F3-live-smoke.md) kemudian menghasilkan 20 soal STRETCH yang diterima validator service dan AiServiceImpl aktual, tanpa mengubah output. Pengguna menerima satu pengujian sukses tersebut sebagai dasar DONE pada 9 Desember 2026. Batas diagnosis historis dan kualitas semantik tetap berlaku; hasil ini tidak mengubah bukti UC-01 lama.

@@ -99,6 +99,29 @@ export function practiceScenarios(): PracticeScenario[] {
 
   const base = requestFor('generate');
   const questions = outputFor('generate').questions;
+
+  // Synthetic boundary cases, not reconstructed output from the failed pilot attempt.
+  const twentyRequest = structuredClone(base);
+  twentyRequest.payload.questionCount = 20;
+  twentyRequest.payload.difficultyBand = 'STRETCH';
+  const twentyQuestion = questions[0];
+
+  assert.ok(twentyQuestion);
+
+  for (const count of [20, 19]) {
+    scenarios.push({
+      name: `synthetic-twenty-question-request/returned-${count}`,
+      request: twentyRequest,
+      output: {
+        questions: Array.from({ length: count }, () => ({
+          ...twentyQuestion,
+          difficultyBand: 'STRETCH',
+        })),
+      },
+      expected: count === 20 ? null : 'POST_VALIDATION_FAILED',
+    });
+  }
+
   const find = (type: QuestionType) => {
     const question = questions.find((item) => item.questionType === type);
 
