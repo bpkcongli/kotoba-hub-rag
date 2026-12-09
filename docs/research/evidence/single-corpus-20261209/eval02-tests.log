@@ -1,0 +1,15 @@
+
+> kotoba-hub-rag@0.1.0 eval02:test
+> node --import tsx --test tests/unit/evaluation/calibration.test.ts tests/unit/evaluation/packets.test.ts tests/unit/evaluation/judge.test.ts
+
+✔ tests/unit/evaluation/calibration.test.ts (2256.532805ms)
+✔ tests/unit/evaluation/judge.test.ts (2034.052769ms)
+✔ tests/unit/evaluation/packets.test.ts (1429.77228ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2264.797599

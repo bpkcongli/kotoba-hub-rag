@@ -398,3 +398,16 @@ npm run ops:integration
 ```
 
 Workflow quality/publish dan deploy manual terpisah pada `.github/workflows/`. Secret provider berada di VPS. RAG/Qdrant dibatasi total 1 GiB; keputusan pengguna 30 November menaikkan batas preflight total container menjadi 3,5 GiB (`maxContainerMemoryMiB: 3584`). App/MySQL dan container lain harus muat dalam sisa budget 2,5 GiB; sisa nominal host 4 GiB sekitar 512 MiB dan perlu diukur saat beban nyata. Port RAG host 3001 hanya loopback; aplikasi memakai hostname HTTPS sesuai validator INT-01. OPS-01 DONE atas acceptance pengguna 30 November setelah pemeriksaan dasar production dilaporkan berhasil. [Laporan insiden dan penutupan](docs/operations/OPS-01-production-incidents-20261130.md) mencatat perbaikan source/index, diagnosis dan readiness; [bukti lokal](docs/operations/OPS-01-verification.json) tetap historis. Load, TLS/provider, reboot dan replay recovery target yang belum diuji tetap tercatat sebagai tindak lanjut.
+
+
+## Runner eksperimen EXP-00
+
+Runner pilot menyediakan manifest immutable, jadwal 72 parent/96 operasi, checkpoint sebelum dispatch dan ekspor transcript generator aktual ke EVAL-02A. `run`/`resume` memerlukan scope/budget eksplisit; command berikut tetap offline:
+
+```bash
+npm run exp:plan -- artifacts/exp-00/new-run research/experiments/exp-00-v1/plan-options.example.json
+npm run exp:verify
+npm run exp:test
+```
+
+[Laporan dan panduan EXP-00](docs/research/EXP-00-runner.md) memerinci approval, resume setelah crash, ekspor satu/beberapa ledger serta [keputusan corpus tunggal DS-01 v3](docs/research/EXP-00-single-corpus.md). Semua operasi pilot memakai `uc-02-rubric-v3`. Contoh belum mengotorisasi inference. Dataset utama dan freeze tetap task terpisah.

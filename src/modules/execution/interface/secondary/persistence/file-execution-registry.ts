@@ -11,6 +11,10 @@ import type {
 } from '@/modules/execution/application/services/execution-registry.service';
 import { RequestFingerprint } from '@/modules/execution/domain/value-objects/request-fingerprint';
 import {
+  type GeneratorTranscript,
+  parseGeneratorTranscript,
+} from '@/modules/observability/application/public';
+import {
   parsePriceSnapshot,
   parseResourceCharge,
   parseTraceEvent,
@@ -87,6 +91,93 @@ export class FileExecutionRegistry implements ExecutionRegistryPort {
       options.priceSnapshot === undefined ? null : parsePriceSnapshot(options.priceSnapshot);
   }
 
+  storeGeneratorTranscript(value: GeneratorTranscript): Promise<void> {
+    const transcript = parseGeneratorTranscript(value);
+
+    return this.run(async () => {
+      this.assertActive(transcript.executionId);
+      const correlation = this.activeCorrelation(transcript.executionId);
+
+      if (transcript.operation !== 'rewrite' && transcript.operation !== correlation.operation) {
+        throw new Error('Transcript operation berbeda');
+      }
+
+      const directory = this.path('generator-inputs', transcript.executionId);
+      await ensureDirectory(directory);
+      await publishJson(resolve(directory, `${transcript.attemptId}.json`), transcript);
+    });
+  }
+
+  readGeneratorTranscripts(executionId: string): Promise<readonly GeneratorTranscript[]> {
+    return this.run(async () => {
+      if (!this.byExecution.has(executionId)) {
+        throw new Error('Execution tidak ditemukan');
+      }
+
+      const directory = this.path('generator-inputs', executionId);
+      let names: string[];
+
+      try {
+        names = await readdir(directory);
+      } catch (error) {
+        if (isMissing(error)) {
+          return [];
+        }
+
+        throw error;
+      }
+
+      const rows: GeneratorTranscript[] = [];
+
+      for (const name of names.sort()) {
+        if (!/^[a-f0-9-]{36}\.json$/.test(name)) {
+          continue;
+        }
+
+        const row = parseGeneratorTranscript(
+          JSON.parse(await readFile(resolve(directory, name), 'utf8')),
+        );
+
+        if (row.executionId !== executionId || name !== `${row.attemptId}.json`) {
+          throw new Error('Transcript identity berbeda');
+        }
+
+        rows.push(row);
+      }
+
+      return rows;
+    });
+  }
+
+  readEvents(executionId: string): Promise<readonly TraceEvent[]> {
+    return this.run(async () => {
+      const entry = this.byExecution.get(executionId);
+
+      if (!entry) {
+        throw new Error('Execution tidak ditemukan');
+      }
+
+      const raw = await readFile(this.path('events', `${executionId}.jsonl`), 'utf8');
+
+      if (!raw.endsWith('\n')) {
+        throw new Error('Torn JSONL');
+      }
+
+      return raw
+        .trimEnd()
+        .split('\n')
+        .map((line) => {
+          const event = parseTraceEvent(JSON.parse(line));
+
+          if (canonical(event.correlation) !== canonical(entry.start.correlation)) {
+            throw new Error('Korelasi event berbeda');
+          }
+
+          return event;
+        });
+    });
+  }
+
   private async initialize(): Promise<void> {
     for (const path of [
       this.directory,
@@ -96,6 +187,7 @@ export class FileExecutionRegistry implements ExecutionRegistryPort {
       this.path('prices'),
       this.path('resources'),
       this.path('responses'),
+      this.path('generator-inputs'),
     ]) {
       await ensureDirectory(path);
     }

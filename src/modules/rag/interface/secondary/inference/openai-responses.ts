@@ -1,6 +1,10 @@
 import { createHash, randomUUID } from 'node:crypto';
 import type { CallContext } from '@/modules/execution/application/public';
 import type { TokenUsage } from '@/modules/observability/application/public';
+import {
+  type GeneratorTranscript,
+  transcriptRecord,
+} from '@/modules/observability/application/public';
 import { normalizeResponseUsage } from '@/modules/observability/application/public';
 import type { GeneratorPort } from '@/modules/rag/application/ports/inference';
 import type { OpenAiConfig } from '@/modules/rag/infrastructure/config/openai-config';
@@ -71,6 +75,7 @@ export interface OpenAiGenerator extends GeneratorPort {
 export function createOpenAiGenerator(
   config: OpenAiConfig,
   dependencies: {
+    readonly onDispatch?: (transcript: GeneratorTranscript) => Promise<void>;
     readonly onAttempt: (attempt: GenerationAttempt) => Promise<void>;
     readonly fetch?: typeof globalThis.fetch;
     readonly clock?: Clock;
@@ -156,9 +161,44 @@ export function createOpenAiGenerator(
         },
       },
     });
+    const attemptId = randomUUID();
+    active++;
+
+    try {
+      if (dependencies.onDispatch) {
+        await dependencies.onDispatch(
+          transcriptRecord({
+            version: 'exp-00-transcript-v1',
+            executionId: context.executionId,
+            attemptId,
+            operation: input.operation,
+            model: input.model,
+            instructions: input.instructions,
+            input: input.input,
+            schemaName: input.schemaName,
+            jsonSchema: input.jsonSchema,
+          }),
+        );
+      }
+    } catch {
+      active--;
+      throw new GenerationError('TRACE_WRITE_FAILED');
+    }
+
+    // A durable prepared transcript is not proof that a remote call completed.
+    if (
+      context.signal.aborted ||
+      lifetime.signal.aborted ||
+      clock.now().getTime() >= Date.parse(context.deadlineAt)
+    ) {
+      active--;
+      throw new GenerationError('TIMEOUT');
+    }
+
     const controller = new AbortController();
     const signal = AbortSignal.any([context.signal, lifetime.signal, controller.signal]);
-    const timer = setTimeout(() => controller.abort(), budget);
+    const dispatchBudget = Math.min(budget, Date.parse(context.deadlineAt) - clock.now().getTime());
+    const timer = setTimeout(() => controller.abort(), Math.max(0, dispatchBudget));
     const started = clock.monotonicMs();
     const timestamp = clock.now().toISOString();
     let httpStatus: number | null = null;
@@ -169,7 +209,6 @@ export function createOpenAiGenerator(
     let received = false;
     let failure: GenerationError | null = null;
     let outputText = '';
-    active++;
 
     const work = (async (): Promise<void> => {
       try {
@@ -284,7 +323,7 @@ export function createOpenAiGenerator(
 
     // Copy before notifying: an uncooperative transport may settle after cancellation.
     const attempt: GenerationAttempt = structuredClone({
-      attemptId: randomUUID(),
+      attemptId,
       executionId: context.executionId,
       operation: input.operation,
       model: input.model,

@@ -1,0 +1,15 @@
+
+> kotoba-hub-rag@0.1.0 exp:test
+> node --import tsx --test tests/unit/experiments/*.test.ts
+
+✔ tests/unit/experiments/harness.test.ts (39021.766159ms)
+✔ tests/unit/experiments/schedule.test.ts (183.67489ms)
+✔ tests/unit/experiments/transcript.test.ts (1315.523765ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 39031.284829

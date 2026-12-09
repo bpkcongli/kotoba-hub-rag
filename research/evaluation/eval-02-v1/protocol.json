@@ -2,7 +2,7 @@
   "schemaVersion": "eval-02-protocol-v1",
   "status": "APPROVED_FOR_PILOT_CALIBRATION_PENDING",
   "date": "2026-11-30",
-  "datasetVersion": "ds-01-pilot-v2",
+  "datasetVersion": "ds-01-pilot-v3",
   "calibrationSplit": "PILOT_ONLY",
   "pilot": {
     "cases": 24,
@@ -96,19 +96,29 @@
       "FINAL_RETRIEVAL_QRELS"
     ],
     "instrumentBindings": {
-      "research/datasets/ds-01-v2/pilot.json": "63ccdf9973d2b8d7ec02d7f493d0dd2daa17093fd600b75aecd3a389d93547e8",
-      "research/datasets/ds-01-v2/review.json": "02bc98908e7062f207752b8be29320dfd82fce05ccdecb130d168ced979c07a0",
+      "research/datasets/ds-01-v3/pilot.json": "eb77ddca2425875b6759728e148889d68c4aa39d6bcab0e7fcefc2ff3c1920e2",
+      "research/datasets/ds-01-v3/review.json": "02bc98908e7062f207752b8be29320dfd82fce05ccdecb130d168ced979c07a0",
       "research/evaluation/eval-02-v1/rubric.json": "2b6ccea22be2e8e8ecc15f3920f0025cef3de0c73de739ac8f2738d4d5b69b80",
       "research/evaluation/eval-02-v1/judge-config.json": "0f76a4064a62ff5b1b419c2b37ef671fefac9ba5702ea6476a11ac3a4ed0eb2f",
       "research/evaluation/eval-02-v1/judge-prompt.txt": "c7abc949147716520aec5eef43f62305f9c982838e36373d5bfe82881072a44d",
       "tools/eval-02/judge-response.schema.json": "11f08bf4a64498ddbf75c5840b1a8beb649d0215341b7fcef652e27023809843",
-      "research/evaluation/eval-02-v1/pilot-plan.json": "0fb2ed8db5da99a7fad99eb3749c3e99f389150fd793f425471b1b118c782cdb",
+      "research/evaluation/eval-02-v1/pilot-plan.json": "31aad8fb219476e0f73bbceac553c4e3f499de6229201a987e87f414dea36de4",
       "research/evaluation/eval-01-v1/metric-policy.json": "d6f31263f6a683a7d0fe148fbcde19256c073ab4d1e28aafd06042812156db3f",
-      "research/evaluation/eval-01-v1/applicability.json": "5cb30876a8f16f00d753d0c712993f6779b76d165f49bc540407d38bf1a509a9"
+      "research/evaluation/eval-01-v1/applicability.json": "5cb30876a8f16f00d753d0c712993f6779b76d165f49bc540407d38bf1a509a9",
+      "research/datasets/ds-01-v3/corpus-decision.json": "3a5503f4f87f5f68ea6bf4a5e3ae92d58617a1a47d75530feef3cc18ad5cae1e"
     }
   },
   "humanValidation": false,
   "mainFreezeReady": false,
   "pilotRunAuthorized": false,
-  "paidExecutionAuthorized": false
+  "paidExecutionAuthorized": false,
+  "corpusBindingAmendment": {
+    "status": "USER_APPROVED_BINDING_ONLY",
+    "decision": "research/datasets/ds-01-v3/corpus-decision.json",
+    "decisionSha256": "3a5503f4f87f5f68ea6bf4a5e3ae92d58617a1a47d75530feef3cc18ad5cae1e",
+    "priorProtocol": "research/experiments/exp-00-v1/prior-ds01-v2/eval02-protocol.json",
+    "priorProtocolSha256": "44485bf9ccd9eaf5909277f70380e6625ac5e65f62cbeb52b9c46682d7fcbac3",
+    "caseReviewCarriedForwardForUnchangedContent": true,
+    "newHumanValidationClaimed": false
+  }
 }

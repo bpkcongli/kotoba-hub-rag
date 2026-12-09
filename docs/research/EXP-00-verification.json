@@ -1,0 +1,166 @@
+{
+  "task": "EXP-00",
+  "date": "2026-12-09",
+  "status": "DONE_TECHNICAL_OFFLINE_NOT_PILOT",
+  "baselineCommit": "1e1a362df8f2e6749b94606b84b9f7d4e1c28f21",
+  "implementationState": "LOCAL_WORKING_TREE_NOT_COMMITTED_OR_DEPLOYED",
+  "runtime": {
+    "node": "24.22.1",
+    "npm": "11.19.1",
+    "projectNodePin": "24.22.3",
+    "nodePinVerified": false
+  },
+  "acceptance": {
+    "pilotParents": 72,
+    "pilotChildSlots": 96,
+    "pilotRepetitions": 1,
+    "pilotModes": 3,
+    "counterbalance": "6 permutations x4; each mode at each position x8",
+    "mainScheduleFixtureParents": 1800,
+    "mainScheduleFixtureChildSlots": 2400,
+    "mainDatasetOrRunAvailable": false,
+    "noDuplicateScheduledUnits": true,
+    "immutablePlanAndBindings": true,
+    "checkpointBeforeDispatch": true,
+    "resumeAddsNoDispatchForStartedSlots": true,
+    "failedTimeoutUnknownNotExecutedPreserved": true,
+    "executionRequestTraceRepetitionSeparated": true,
+    "actualGeneratorMessagesCapturedBeforeFetch": true,
+    "schemaRetryAttemptIdentitiesSeparate": true,
+    "privateMessagesExcludedFromRedactedTrace": true,
+    "eval02PacketImportFixturePassed": true,
+    "rawSuccessPreservedWhenTranscriptUnavailable": true,
+    "rawAttemptAccountingCountedOnce": true,
+    "unknownUsageCostRemainNull": true,
+    "explicitCorpusTargetsAndMultipleLedgersSupported": true
+  },
+  "checks": [
+    {
+      "command": "npm run check",
+      "exitCode": 1,
+      "scope": "dataset/EVAL/contracts/boundary/typecheck/lint passed; stopped before unit/build at existing ignored Modernize format issue",
+      "evidence": "docs/research/evidence/exp-00-check.log"
+    },
+    {
+      "command": "npm test",
+      "exitCode": 0,
+      "tests": 971,
+      "pass": 971,
+      "fail": 0,
+      "execution": "local HTTP fixture sockets allowed; no paid providers",
+      "evidence": "docs/research/evidence/exp-00-unit.log"
+    },
+    {
+      "command": "node --import tsx tests/unit/experiments/harness.test.ts",
+      "exitCode": 0,
+      "tests": 7,
+      "pass": 7,
+      "fail": 0,
+      "evidence": "docs/research/evidence/exp-00-harness.log"
+    },
+    {
+      "command": "node --import tsx tests/unit/experiments/transcript.test.ts",
+      "exitCode": 0,
+      "tests": 3,
+      "pass": 3,
+      "fail": 0,
+      "evidence": "docs/research/evidence/exp-00-transcript.log"
+    },
+    {
+      "command": "node --import tsx tests/unit/experiments/schedule.test.ts",
+      "exitCode": 0,
+      "tests": 1,
+      "pass": 1,
+      "fail": 0,
+      "evidence": "docs/research/evidence/exp-00-schedule.log"
+    },
+    {
+      "command": "typecheck; lint; prettier on source/tooling/tests/config; architecture:check; contracts:check",
+      "exitCode": 0,
+      "evidence": "docs/research/evidence/exp-00-final-checks.log"
+    },
+    {
+      "command": "npm run build",
+      "exitCode": 0,
+      "evidence": "docs/research/evidence/exp-00-build.log"
+    },
+    {
+      "command": "npm run exp:verify",
+      "exitCode": 0,
+      "paidInferenceCalls": 0,
+      "evidence": "docs/research/evidence/exp-00-dry-run.log"
+    },
+    {
+      "command": "npm run exp:plan -- artifacts/exp-00/offline-20261209 research/experiments/exp-00-v1/plan-options.example.json",
+      "exitCode": 0,
+      "planSha256": "61d9f8e0a2549dade6051ea82877b64d7b2b06d615a6768b1309969953de1b30",
+      "evidence": "docs/research/evidence/exp-00-cli-plan.log"
+    }
+  ],
+  "limitations": [
+    "CLI plan/export binds the approved one-repetition pilot. Main scheduler is tested with synthetic cases; DS-02 and EXP-02 must provide actual main dataset/freeze integration.",
+    "DS-01 uses syllabus corpus for generate/normalize/recommend and rubric corpus for evaluate; API permits one corpus per instance. Researcher selection of pilot configuration remains pending. No dataset/instrument revision or deployment performed.",
+    "Target configuration hashes are operator attestations, not remote server/provider verification. REVIEW-01A remains required before pilot.",
+    "Approval limits total scheduled HTTP dispatches; financialCeilingUsd stays null with explicit unknown-cost acceptance. Server retry/call caps remain ADP-03.",
+    "Runner crash lock recovery is manual; TD-001 records the operational compromise.",
+    "Transcript prepared before dispatch is not proof of a completed call; unmatched attempts are explicitly reported.",
+    "npm run check is not wholly green due to the preexisting ignored Modernize formatting issue. The affected source files and all 971 unit tests pass separately.",
+    "Sandbox-only adapter test could not open loopback; its failed invocation is retained separately. Final full suite passed with loopback permission.",
+    "Subagents had no filesystem tools; no independent code review or Japanese/human validation is claimed."
+  ],
+  "paidInferenceCalls": 0,
+  "pilotExecuted": false,
+  "mainExecuted": false,
+  "experimentFrozen": false,
+  "unchanged": [
+    "dataset/labels/references/review",
+    "approved evaluator protocol/prompt/rubric",
+    "provider/model/retry policy",
+    "persistent indexes",
+    "sibling source/databases",
+    "user thesis sources"
+  ],
+  "bindingAudit": "docs/research/EXP-00-binding-audit.json",
+  "fileSha256": {
+    "ARCHITECTURE.md": "00bacb95ddab25cf264c4c0e0e162d0f070809e91d9004b5788511011dffa007",
+    "PRD.md": "faaf3d3679760e6ce525ab907a635d2d38ecc5f2b3cd56cc4784486d3e623acf",
+    "README.md": "2f4730ef542798a10456d70c5199390d999cfda6118c24a2039cdc0185b08eda",
+    "TASK_BREAKDOWN.md": "05fcbda9b5286e16f52e05f5bf6a2792997e35363e57c2bbaeed329840b39ef9",
+    "TECH_DEBT.md": "35cbbdebeae8e38791abfb814f17e2e9904a3db31acc5f74f4d3b024f9d34c4d",
+    "docs/research/EXP-00-binding-audit.json": "9bb7ffa50db439f9b79e392e5819b8e3884dd6fa28f09d1668fad18873685fad",
+    "docs/research/EXP-00-runner.md": "36dd71306eff916200a51b3d4b8663501ac3fe36492f10ff09099f34a9890b3e",
+    "docs/research/evidence/exp-00-build.log": "98fc9f74af460e987965f00c13a0c385f47fde2189b2e8b9c275a7901a110bd2",
+    "docs/research/evidence/exp-00-check.log": "066a5eef52eab64a2d5510b2008c0f7968bda33fd8b437e113b632b16dbc2035",
+    "docs/research/evidence/exp-00-cli-plan.log": "308ed76488cc94326d46b3e7350263fd3cd5b73ce3e0b2af35fd8130c2698055",
+    "docs/research/evidence/exp-00-dry-run.log": "f00bd9dfe711842f048fa6194c9e6d0eac98a34a1c5421187ab7ab6e88a82c6b",
+    "docs/research/evidence/exp-00-final-checks.log": "cf3aa1b57993d9148115226e44758082a47069aec84e4dfc54a5352245fb3275",
+    "docs/research/evidence/exp-00-harness.log": "4d4ec55745f4152009b7276879e00c8f47966fb848c67a6f47931de3945bb61a",
+    "docs/research/evidence/exp-00-openai-sandbox-blocked.log": "10e10d91ce0709a788e5f4c25fd219ee76aa4b0a2b797a4ab51497bac23d1998",
+    "docs/research/evidence/exp-00-schedule.log": "668837f8d9d11aa600d3496738832e92b67b7221c4751060efcf87309fc920af",
+    "docs/research/evidence/exp-00-transcript.log": "8a4249e8ac7763861b03a1af5e6971eef62466d6de5d26f297210474cd7dbb5d",
+    "docs/research/evidence/exp-00-unit.log": "a68db71442e52087743fe025382fcd00d51733005f9c8e5fe8478e26778ae7e8",
+    "eslint.config.mjs": "ddb0e713394c37a624d610b9a8a98f9c89eb8a01612305a211d124d6a00cdc86",
+    "package.json": "a806e4314e28c7d664c04f2a1039cc62f3d1707a103088f4e824833717c68fe8",
+    "research/evaluation/eval-02-v1/manifest.json": "b7eaef64516796a02f4ed82114ca3a96e40e62d8780bc9d737820c9c31a58261",
+    "research/experiments/exp-00-v1/approval.example.json": "5dc00470c0ee7b7f97667a2ee0b2ab00e3f639fe724663e3639d5c20e4c2abcc",
+    "research/experiments/exp-00-v1/plan-options.example.json": "827e6b2fefe3366b9bdb0468f8e9a3826d98c343e9706af25937b0e2f98fc293",
+    "src/modules/execution/application/ports/execution-registry.ts": "156a0059d97a3a8c09d05c4b6ca17ba9cfc910bf6a5303cf25ae4936c91a5db1",
+    "src/modules/execution/application/services/execution-registry.service.ts": "424a8c5b9081827b904840c4d32ed6241625a410c22808a14cd46f1adae602dc",
+    "src/modules/execution/application/services/impl/execution-registry.service.impl.ts": "ff0b9735142ba015679101032d5707f3d9e1dd3c64470b9008d98d003856574b",
+    "src/modules/execution/interface/secondary/persistence/file-execution-registry.ts": "e09608cff0e8ffb4bf7969b7679e4ba40371ba84078dbc7b20f8afaacaa92664",
+    "src/modules/observability/application/generator-transcript.ts": "9c48a22adc920a74c1320d1ca36f60b028aa62526f4b3e3a333a8ee40ab90320",
+    "src/modules/observability/application/public.ts": "233d7115e908e3212d793a14422a8ab314d9c49252ea0b989b8c110e4761f501",
+    "src/modules/rag/infrastructure/di/index.ts": "e4e9d9213555601a7ca47a7c69304f69281b1db2d2635944f985b1a76a15d49d",
+    "src/modules/rag/interface/secondary/inference/openai-responses.ts": "efb0dc1419eedeceb7489cc785ec976d2a4e655da0ef0271e7f34ce1b73490f1",
+    "tests/unit/experiments/harness.test.ts": "c02fa872511c03e09dcc15177acd84fa234cc7842c9d8ef9a2326ee9816be5f8",
+    "tests/unit/experiments/schedule.test.ts": "015ff953240467f5d538abacb00d120a98887789e4982a29fc75c30a5a0c765d",
+    "tests/unit/experiments/transcript.test.ts": "52fc08010bdb80ed5b383b056a8c61856b59a1b1f44890ce580d9c1b34059f46",
+    "tools/exp-00/cli.ts": "0ad16021838e7c526010b50c50de099a2f041cf0ddbced12949ea311e6f01112",
+    "tools/exp-00/export.ts": "a4bf56c662d8233188682d2bc03f1f6075f82147d0419b636bcf436d0606467c",
+    "tools/exp-00/plan.ts": "a80fc934f2f406fc66533d31442b66bbad66ba2394cd059facf033d46b25ab7d",
+    "tools/exp-00/run.ts": "d6d7174942f8d0c4951a478570578dbf6bed8070a8040b7f47b14001cfb37b0e",
+    "tools/exp-00/schedule.ts": "c187d65dda49b2f0302dc9cce86e98eb108d96e8bf799be34f3baed420f08835",
+    "tools/exp-00/verify.ts": "bd57ba4417569eaa9f30adbe3ca282a74f082c153a098cfcc6db012b945ed758",
+    "tsconfig.json": "a91fc3db734d54f464522d71ad382152787a4cf32f542af936a949a380b7fd77"
+  }
+}

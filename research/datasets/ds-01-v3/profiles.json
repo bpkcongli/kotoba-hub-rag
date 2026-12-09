@@ -1,0 +1,1134 @@
+{
+  "schema_version": "ds-01-profiles-v1",
+  "profiles": [
+    {
+      "profile_id": "synthetic-001",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-self-introduction-and-copula",
+        "catalog": [
+          {
+            "skillCode": "n5_copula_affirmative",
+            "title": "Copula Affirmative",
+            "lessonSlug": "copula-affirmative-and-questions",
+            "unitSlug": "n5-self-introduction-and-copula",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_copula_affirmative"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_copula_affirmative",
+            "summary": "Synthetic learner needs practice with the first catalog skill."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "copula-affirmative-and-questions",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "SLOT_FILL",
+          "ARRANGE_TOKEN",
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "synthetic-002",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-self-introduction-and-copula",
+        "catalog": [
+          {
+            "skillCode": "n5_vocab_greetings_and_polite_openers_ohayou",
+            "title": "お早う",
+            "lessonSlug": "greetings-and-polite-openers",
+            "unitSlug": "n5-self-introduction-and-copula",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_vocab_greetings_and_polite_openers_ohayou"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_vocab_greetings_and_polite_openers_ohayou",
+            "summary": "Masih ragu saat menggunakan skill pertama pada katalog."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "greetings-and-polite-openers",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "SLOT_FILL",
+          "ARRANGE_TOKEN",
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "synthetic-003",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-core-particles-and-sentence-order",
+        "catalog": [
+          {
+            "skillCode": "n5_object_particle_o",
+            "title": "Object Particle O",
+            "lessonSlug": "objects-companions-and-loose-listing",
+            "unitSlug": "n5-core-particles-and-sentence-order",
+            "trackSlug": "jlpt-n5-foundation"
+          },
+          {
+            "skillCode": "n5_with_particle_to",
+            "title": "With Particle TO",
+            "lessonSlug": "objects-companions-and-loose-listing",
+            "unitSlug": "n5-core-particles-and-sentence-order",
+            "trackSlug": "jlpt-n5-foundation"
+          },
+          {
+            "skillCode": "n5_listing_particle_ya",
+            "title": "Listing Particle YA",
+            "lessonSlug": "objects-companions-and-loose-listing",
+            "unitSlug": "n5-core-particles-and-sentence-order",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_object_particle_o",
+          "n5_with_particle_to",
+          "n5_listing_particle_ya"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_object_particle_o",
+            "summary": "Synthetic learner needs practice with the first catalog skill."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "objects-companions-and-loose-listing",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "SLOT_FILL",
+          "ARRANGE_TOKEN",
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "synthetic-004",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-plain-form-bridge",
+        "catalog": [
+          {
+            "skillCode": "n4_to_omou",
+            "title": "Pola と omou",
+            "lessonSlug": "quotation-thought-and-speech",
+            "unitSlug": "n4-plain-form-bridge",
+            "trackSlug": "jlpt-n4-expansion"
+          },
+          {
+            "skillCode": "n4_to_iu",
+            "title": "Pola と iu",
+            "lessonSlug": "quotation-thought-and-speech",
+            "unitSlug": "n4-plain-form-bridge",
+            "trackSlug": "jlpt-n4-expansion"
+          },
+          {
+            "skillCode": "n4_plain_form_for_embedded_clauses",
+            "title": "Bentuk Biasa untuk Klausa Bawahan",
+            "lessonSlug": "quotation-thought-and-speech",
+            "unitSlug": "n4-plain-form-bridge",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_to_omou",
+          "n4_to_iu",
+          "n4_plain_form_for_embedded_clauses"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_to_omou",
+            "summary": "Masih ragu saat menggunakan skill pertama pada katalog."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "quotation-thought-and-speech",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "SLOT_FILL",
+          "ARRANGE_TOKEN",
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "synthetic-005",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-plain-form-bridge",
+        "catalog": [
+          {
+            "skillCode": "n4_plain_negative_verbs",
+            "title": "Plain Negative Verbs",
+            "lessonSlug": "plain-negative-and-casual-copula",
+            "unitSlug": "n4-plain-form-bridge",
+            "trackSlug": "jlpt-n4-expansion"
+          },
+          {
+            "skillCode": "n4_plain_negative_copula",
+            "title": "Plain Negative Copula",
+            "lessonSlug": "plain-negative-and-casual-copula",
+            "unitSlug": "n4-plain-form-bridge",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_plain_negative_verbs",
+          "n4_plain_negative_copula"
+        ],
+        "masteredSkillCodes": [
+          "n4_plain_negative_verbs"
+        ],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_plain_negative_verbs",
+            "summary": "Synthetic learner needs practice with the first catalog skill."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "plain-negative-and-casual-copula",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "SLOT_FILL",
+          "ARRANGE_TOKEN",
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "synthetic-006",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-this-that-and-place-reference",
+        "catalog": [
+          {
+            "skillCode": "n5_kosoado_pronouns_kore",
+            "title": "此れ",
+            "lessonSlug": "ko-so-a-do-pronouns",
+            "unitSlug": "n5-this-that-and-place-reference",
+            "trackSlug": "jlpt-n5-foundation"
+          },
+          {
+            "skillCode": "n5_kosoado_modifiers_kono",
+            "title": "この",
+            "lessonSlug": "ko-so-a-do-modifiers",
+            "unitSlug": "n5-this-that-and-place-reference",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_kosoado_pronouns_kore",
+          "n5_kosoado_modifiers_kono"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_kosoado_pronouns_kore",
+            "summary": "Masih ragu saat menggunakan skill pertama pada katalog."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "ko-so-a-do-pronouns",
+            "level": 1
+          },
+          {
+            "lessonSlug": "ko-so-a-do-modifiers",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "SLOT_FILL",
+          "ARRANGE_TOKEN",
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "synthetic-007",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-daily-verbs-and-routines",
+        "catalog": [
+          {
+            "skillCode": "n5_polite_verb_endings",
+            "title": "Polite Verb Endings",
+            "lessonSlug": "polite-verb-basics",
+            "unitSlug": "n5-daily-verbs-and-routines",
+            "trackSlug": "jlpt-n5-foundation"
+          },
+          {
+            "skillCode": "n5_verb_non_past",
+            "title": "Verb Non Past",
+            "lessonSlug": "polite-verb-basics",
+            "unitSlug": "n5-daily-verbs-and-routines",
+            "trackSlug": "jlpt-n5-foundation"
+          },
+          {
+            "skillCode": "n5_vocab_daily_routine_verbs_nomu",
+            "title": "飲む",
+            "lessonSlug": "polite-verb-basics",
+            "unitSlug": "n5-daily-verbs-and-routines",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_polite_verb_endings",
+          "n5_verb_non_past",
+          "n5_vocab_daily_routine_verbs_nomu"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_polite_verb_endings",
+            "summary": "Synthetic learner needs practice with the first catalog skill."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "polite-verb-basics",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "SLOT_FILL",
+          "ARRANGE_TOKEN",
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "synthetic-008",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-core-particles-and-sentence-order",
+        "catalog": [
+          {
+            "skillCode": "n5_particle_ni",
+            "title": "Partikel に",
+            "lessonSlug": "place-time-and-means-particles",
+            "unitSlug": "n5-core-particles-and-sentence-order",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_particle_ni"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_particle_ni",
+            "summary": "Masih ragu saat menggunakan skill pertama pada katalog."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "place-time-and-means-particles",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "SLOT_FILL",
+          "ARRANGE_TOKEN",
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "synthetic-009",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-self-introduction-and-copula",
+        "catalog": [
+          {
+            "skillCode": "n5_copula_question_ka",
+            "title": "Copula Question KA",
+            "lessonSlug": "copula-affirmative-and-questions",
+            "unitSlug": "n5-self-introduction-and-copula",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_copula_question_ka"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_copula_question_ka",
+            "summary": "Synthetic learner needs practice with the first catalog skill."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "copula-affirmative-and-questions",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "synthetic-010",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-self-introduction-and-copula",
+        "catalog": [
+          {
+            "skillCode": "n5_copula_negative",
+            "title": "Kopula Negatif",
+            "lessonSlug": "copula-negative-and-past-reference",
+            "unitSlug": "n5-self-introduction-and-copula",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_copula_negative"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_copula_negative",
+            "summary": "Masih ragu saat menggunakan skill pertama pada katalog."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "copula-negative-and-past-reference",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "synthetic-011",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-daily-verbs-and-routines",
+        "catalog": [
+          {
+            "skillCode": "n5_verb_purpose_ni_iku",
+            "title": "Verb Purpose NI Iku",
+            "lessonSlug": "irregular-verbs-and-purpose",
+            "unitSlug": "n5-daily-verbs-and-routines",
+            "trackSlug": "jlpt-n5-foundation"
+          },
+          {
+            "skillCode": "n5_particle_e",
+            "title": "Particle E",
+            "lessonSlug": "place-time-and-means-particles",
+            "unitSlug": "n5-core-particles-and-sentence-order",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_verb_purpose_ni_iku",
+          "n5_particle_e"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_verb_purpose_ni_iku",
+            "summary": "Synthetic learner needs practice with the first catalog skill."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "irregular-verbs-and-purpose",
+            "level": 1
+          },
+          {
+            "lessonSlug": "place-time-and-means-particles",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "synthetic-012",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-plain-form-bridge",
+        "catalog": [
+          {
+            "skillCode": "n4_plain_form_for_embedded_clauses",
+            "title": "Bentuk Biasa untuk Klausa Bawahan",
+            "lessonSlug": "quotation-thought-and-speech",
+            "unitSlug": "n4-plain-form-bridge",
+            "trackSlug": "jlpt-n4-expansion"
+          },
+          {
+            "skillCode": "n4_to_omou",
+            "title": "Pola と omou",
+            "lessonSlug": "quotation-thought-and-speech",
+            "unitSlug": "n4-plain-form-bridge",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_plain_form_for_embedded_clauses",
+          "n4_to_omou"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_plain_form_for_embedded_clauses",
+            "summary": "Masih ragu saat menggunakan skill pertama pada katalog."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "quotation-thought-and-speech",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "synthetic-013",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-plain-form-bridge",
+        "catalog": [
+          {
+            "skillCode": "n4_plain_negative_verbs",
+            "title": "Plain Negative Verbs",
+            "lessonSlug": "plain-negative-and-casual-copula",
+            "unitSlug": "n4-plain-form-bridge",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_plain_negative_verbs"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_plain_negative_verbs",
+            "summary": "Synthetic learner needs practice with the first catalog skill."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "plain-negative-and-casual-copula",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "synthetic-014",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-core-particles-and-sentence-order",
+        "catalog": [
+          {
+            "skillCode": "n5_subject_particle_ga",
+            "title": "Partikel Subjek が",
+            "lessonSlug": "topic-subject-and-possession",
+            "unitSlug": "n5-core-particles-and-sentence-order",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_subject_particle_ga"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_subject_particle_ga",
+            "summary": "Masih ragu saat menggunakan skill pertama pada katalog."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "topic-subject-and-possession",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "synthetic-015",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-self-introduction-and-copula",
+        "catalog": [
+          {
+            "skillCode": "n5_copula_negative_past",
+            "title": "Copula Negative Past",
+            "lessonSlug": "copula-negative-and-past-reference",
+            "unitSlug": "n5-self-introduction-and-copula",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_copula_negative_past"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_copula_negative_past",
+            "summary": "Synthetic learner needs practice with the first catalog skill."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "copula-negative-and-past-reference",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "synthetic-016",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-core-particles-and-sentence-order",
+        "catalog": [
+          {
+            "skillCode": "n5_particle_kara",
+            "title": "Partikel から",
+            "lessonSlug": "place-time-and-means-particles",
+            "unitSlug": "n5-core-particles-and-sentence-order",
+            "trackSlug": "jlpt-n5-foundation"
+          },
+          {
+            "skillCode": "n5_particle_made",
+            "title": "Partikel まで",
+            "lessonSlug": "place-time-and-means-particles",
+            "unitSlug": "n5-core-particles-and-sentence-order",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_particle_kara",
+          "n5_particle_made"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_particle_kara",
+            "summary": "Masih ragu saat menggunakan skill pertama pada katalog."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "place-time-and-means-particles",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "synthetic-017",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-this-that-and-place-reference",
+        "catalog": [
+          {
+            "skillCode": "n5_kosoado_pronouns_are",
+            "title": "彼",
+            "lessonSlug": "ko-so-a-do-pronouns",
+            "unitSlug": "n5-this-that-and-place-reference",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_kosoado_pronouns_are"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_kosoado_pronouns_are",
+            "summary": "Synthetic learner needs practice with the first catalog skill."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "ko-so-a-do-pronouns",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "SLOT_FILL",
+          "ARRANGE_TOKEN",
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "synthetic-018",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-core-particles-and-sentence-order",
+        "catalog": [
+          {
+            "skillCode": "n5_possessive_particle_no",
+            "title": "Partikel Kepemilikan の",
+            "lessonSlug": "topic-subject-and-possession",
+            "unitSlug": "n5-core-particles-and-sentence-order",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_possessive_particle_no"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_possessive_particle_no",
+            "summary": "Masih ragu saat menggunakan skill pertama pada katalog."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "topic-subject-and-possession",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "SLOT_FILL",
+          "ARRANGE_TOKEN",
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "synthetic-019",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-daily-verbs-and-routines",
+        "catalog": [
+          {
+            "skillCode": "n5_irregular_suru",
+            "title": "Irregular Suru",
+            "lessonSlug": "irregular-verbs-and-purpose",
+            "unitSlug": "n5-daily-verbs-and-routines",
+            "trackSlug": "jlpt-n5-foundation"
+          },
+          {
+            "skillCode": "n5_irregular_kuru",
+            "title": "Irregular Kuru",
+            "lessonSlug": "irregular-verbs-and-purpose",
+            "unitSlug": "n5-daily-verbs-and-routines",
+            "trackSlug": "jlpt-n5-foundation"
+          },
+          {
+            "skillCode": "n5_verb_purpose_ni_iku",
+            "title": "Verb Purpose NI Iku",
+            "lessonSlug": "irregular-verbs-and-purpose",
+            "unitSlug": "n5-daily-verbs-and-routines",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_irregular_suru",
+          "n5_irregular_kuru",
+          "n5_verb_purpose_ni_iku"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_irregular_suru",
+            "summary": "Synthetic learner needs practice with the first catalog skill."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "irregular-verbs-and-purpose",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "SLOT_FILL",
+          "ARRANGE_TOKEN",
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "synthetic-020",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-plain-form-bridge",
+        "catalog": [
+          {
+            "skillCode": "n4_kadouka",
+            "title": "Pola かどうか",
+            "lessonSlug": "embedded-questions-and-nominalization",
+            "unitSlug": "n4-plain-form-bridge",
+            "trackSlug": "jlpt-n4-expansion"
+          },
+          {
+            "skillCode": "n4_koto_nominalization",
+            "title": "Nominalisasi dengan こと",
+            "lessonSlug": "embedded-questions-and-nominalization",
+            "unitSlug": "n4-plain-form-bridge",
+            "trackSlug": "jlpt-n4-expansion"
+          },
+          {
+            "skillCode": "n4_no_nominalization",
+            "title": "Nominalisasi dengan の",
+            "lessonSlug": "embedded-questions-and-nominalization",
+            "unitSlug": "n4-plain-form-bridge",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_kadouka",
+          "n4_koto_nominalization",
+          "n4_no_nominalization"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_kadouka",
+            "summary": "Masih ragu saat menggunakan skill pertama pada katalog."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "embedded-questions-and-nominalization",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "SLOT_FILL",
+          "ARRANGE_TOKEN",
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "synthetic-021",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-plain-form-bridge",
+        "catalog": [
+          {
+            "skillCode": "n4_plain_present_verbs",
+            "title": "Plain Present Verbs",
+            "lessonSlug": "plain-present-and-past",
+            "unitSlug": "n4-plain-form-bridge",
+            "trackSlug": "jlpt-n4-expansion"
+          },
+          {
+            "skillCode": "n4_plain_past_verbs",
+            "title": "Plain Past Verbs",
+            "lessonSlug": "plain-present-and-past",
+            "unitSlug": "n4-plain-form-bridge",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_plain_present_verbs",
+          "n4_plain_past_verbs"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_plain_present_verbs",
+            "summary": "Synthetic learner needs practice with the first catalog skill."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "plain-present-and-past",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "SLOT_FILL",
+          "ARRANGE_TOKEN",
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "synthetic-022",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-core-particles-and-sentence-order",
+        "catalog": [
+          {
+            "skillCode": "n5_sentence_ending_ne",
+            "title": "Akhiran Kalimat ね",
+            "lessonSlug": "sentence-ending-and-basic-quoting",
+            "unitSlug": "n5-core-particles-and-sentence-order",
+            "trackSlug": "jlpt-n5-foundation"
+          },
+          {
+            "skillCode": "n5_sentence_ending_yo",
+            "title": "Akhiran Kalimat よ",
+            "lessonSlug": "sentence-ending-and-basic-quoting",
+            "unitSlug": "n5-core-particles-and-sentence-order",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_sentence_ending_ne",
+          "n5_sentence_ending_yo"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_sentence_ending_ne",
+            "summary": "Masih ragu saat menggunakan skill pertama pada katalog."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "sentence-ending-and-basic-quoting",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "SLOT_FILL",
+          "ARRANGE_TOKEN",
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "synthetic-023",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-daily-verbs-and-routines",
+        "catalog": [
+          {
+            "skillCode": "n5_invitation_masenka",
+            "title": "Invitation Masenka",
+            "lessonSlug": "desire-intention-and-invitation",
+            "unitSlug": "n5-daily-verbs-and-routines",
+            "trackSlug": "jlpt-n5-foundation"
+          },
+          {
+            "skillCode": "n5_suggestion_mashou",
+            "title": "Suggestion Mashou",
+            "lessonSlug": "desire-intention-and-invitation",
+            "unitSlug": "n5-daily-verbs-and-routines",
+            "trackSlug": "jlpt-n5-foundation"
+          },
+          {
+            "skillCode": "n5_desire_tai",
+            "title": "Desire Tai",
+            "lessonSlug": "desire-intention-and-invitation",
+            "unitSlug": "n5-daily-verbs-and-routines",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_invitation_masenka",
+          "n5_suggestion_mashou",
+          "n5_desire_tai"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_invitation_masenka",
+            "summary": "Synthetic learner needs practice with the first catalog skill."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "desire-intention-and-invitation",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "SLOT_FILL",
+          "ARRANGE_TOKEN",
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "synthetic-024",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-this-that-and-place-reference",
+        "catalog": [
+          {
+            "skillCode": "n5_where_question_doko_doko",
+            "title": "何処",
+            "lessonSlug": "place-reference-and-location-questions",
+            "unitSlug": "n5-this-that-and-place-reference",
+            "trackSlug": "jlpt-n5-foundation"
+          },
+          {
+            "skillCode": "n5_where_question_doko_doko",
+            "title": "何処",
+            "lessonSlug": "place-reference-and-location-questions",
+            "unitSlug": "n5-this-that-and-place-reference",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_where_question_doko_doko"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_where_question_doko_doko",
+            "summary": "Masih ragu saat menggunakan skill pertama pada katalog."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "place-reference-and-location-questions",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "SLOT_FILL",
+          "ARRANGE_TOKEN",
+          "FREE_RESPONSE"
+        ]
+      }
+    }
+  ]
+}

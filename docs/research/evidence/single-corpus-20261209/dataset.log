@@ -1,0 +1,132 @@
+
+> kotoba-hub-rag@0.1.0 ds:check
+> node --import tsx tools/ds-01/dataset.test.mjs && node --import tsx tools/ds-01/verify.mjs
+
+✔ 24 cases retain 32 children, quota, rejected requests and candidate eligibility (40.003572ms)
+✔ corpus refresh preserves every domain input, judgment and reference from v1 (5.676379ms)
+✔ strict dataset schema rejects labels inserted into runtime payload and unknown evaluator fields (5.078186ms)
+✔ serialized HTTP requests stay identical when evaluation fields are replaced (4.40438ms)
+✔ repeated materialization assigns fresh envelope IDs/deadlines without altering fixed input or corpus (0.320141ms)
+✔ both onboarding children keep fixed profiles even after expected rejection (0.315653ms)
+✔ quota drift, duplicate IDs, profile drift and relabelled invalid input are rejected (10.076549ms)
+✔ nonexistent, duplicate, wrong-locale and wrong-skill qrels are rejected (6.55164ms)
+✔ main split rejects reused IDs, semantic family and normalized payload across renamed cases (1.185664ms)
+✔ scores inconsistent with approved policy and unjudged evidence silently zeroed are rejected (11.122216ms)
+✔ actual API rejects all three invalid children in every mode before entering RAG service (207.076395ms)
+✔ approved v3 amendment changes only version/corpus binding and preserves v2 case review and evidence content (13.500718ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 309.465052
+{
+  "task": "DS-01",
+  "status": "OFFLINE_CANDIDATE_VERIFIED_NOT_FROZEN",
+  "node": "v24.22.1",
+  "manifestSha256": "63952a5766f9b78fd9c9796a4e9c1bc44a5bf37d3fc48461ded01f023db5d6a2",
+  "audit": {
+    "cases": 24,
+    "children": 32,
+    "cells": {
+      "PRACTICE_GENERATION/SIMPLE": 2,
+      "PRACTICE_GENERATION/COMPLEX": 2,
+      "PRACTICE_GENERATION/AMBIGUOUS": 2,
+      "PRACTICE_GENERATION/EXTREME": 2,
+      "ANSWER_EVALUATION/SIMPLE": 2,
+      "ANSWER_EVALUATION/COMPLEX": 2,
+      "ANSWER_EVALUATION/AMBIGUOUS": 2,
+      "ANSWER_EVALUATION/EXTREME": 2,
+      "ONBOARDING/SIMPLE": 2,
+      "ONBOARDING/COMPLEX": 2,
+      "ONBOARDING/AMBIGUOUS": 2,
+      "ONBOARDING/EXTREME": 2
+    },
+    "levels": {
+      "JLPT_N5": 18,
+      "JLPT_N4": 6
+    },
+    "locales": {
+      "en": 12,
+      "id": 12
+    },
+    "cross": {
+      "PRACTICE_GENERATION/SIMPLE/JLPT_N5/en": 1,
+      "PRACTICE_GENERATION/SIMPLE/JLPT_N5/id": 1,
+      "PRACTICE_GENERATION/COMPLEX/JLPT_N5/en": 1,
+      "PRACTICE_GENERATION/COMPLEX/JLPT_N4/id": 1,
+      "PRACTICE_GENERATION/AMBIGUOUS/JLPT_N4/en": 1,
+      "PRACTICE_GENERATION/AMBIGUOUS/JLPT_N5/id": 1,
+      "PRACTICE_GENERATION/EXTREME/JLPT_N5/en": 1,
+      "PRACTICE_GENERATION/EXTREME/JLPT_N5/id": 1,
+      "ANSWER_EVALUATION/SIMPLE/JLPT_N5/en": 1,
+      "ANSWER_EVALUATION/SIMPLE/JLPT_N5/id": 1,
+      "ANSWER_EVALUATION/COMPLEX/JLPT_N5/en": 1,
+      "ANSWER_EVALUATION/COMPLEX/JLPT_N4/id": 1,
+      "ANSWER_EVALUATION/AMBIGUOUS/JLPT_N4/en": 1,
+      "ANSWER_EVALUATION/AMBIGUOUS/JLPT_N5/id": 1,
+      "ANSWER_EVALUATION/EXTREME/JLPT_N5/en": 1,
+      "ANSWER_EVALUATION/EXTREME/JLPT_N5/id": 1,
+      "ONBOARDING/SIMPLE/JLPT_N5/en": 1,
+      "ONBOARDING/SIMPLE/JLPT_N5/id": 1,
+      "ONBOARDING/COMPLEX/JLPT_N5/en": 1,
+      "ONBOARDING/COMPLEX/JLPT_N4/id": 1,
+      "ONBOARDING/AMBIGUOUS/JLPT_N4/en": 1,
+      "ONBOARDING/AMBIGUOUS/JLPT_N5/id": 1,
+      "ONBOARDING/EXTREME/JLPT_N5/en": 1,
+      "ONBOARDING/EXTREME/JLPT_N5/id": 1
+    },
+    "routes": {
+      "FAST": 12,
+      "DEEP": 17,
+      "NONE": 3
+    },
+    "rejectionParents": 2,
+    "rejectionChildren": 3,
+    "primaryCandidates": 22,
+    "plannedAllRequestErrorFloor": 0.08333333333333333,
+    "plannedDomainSchemaSuccessCeiling": 0.9166666666666666
+  },
+  "split": {
+    "status": "DEFERRED_MAIN_ABSENT",
+    "reservedPilotFamilies": [
+      "copula-identity-negation",
+      "distal-demonstratives",
+      "embedded-quotation",
+      "invitation-suggestion",
+      "irregular-and-purpose",
+      "location-questions",
+      "morning-greetings",
+      "nominalization-questions",
+      "particles-object-companion-list",
+      "plain-negation",
+      "plain-present-past",
+      "polite-routines",
+      "possession",
+      "preference-ellipsis",
+      "proximal-demonstratives",
+      "purpose-motion",
+      "sentence-endings",
+      "time-place-particles"
+    ]
+  },
+  "humanReview": "APPROVED",
+  "humanReviewRecord": "research/datasets/ds-01-v3/review.json",
+  "finalQrels": "BLOCKED_PENDING_RESEARCHER_JUDGMENTS",
+  "mainOverlap": "NOT_VERIFIED_MAIN_ABSENT",
+  "providerCalls": 0,
+  "databaseWrites": 0,
+  "runtimeSchemaChecks": 96,
+  "allRequestReliability": {
+    "pilotExpectedRejectionFloor": 0.08333333333333333,
+    "pilotDomainSchemaSuccessCeiling": 0.9166666666666666,
+    "mainCases": 120,
+    "mainRepetitions": 5,
+    "mainMaxRejectionCasesForErrorCeiling": 2,
+    "mainMaxRejectionCasesForDomainSchemaSuccess": 1,
+    "caveat": "Batas ideal bila tidak ada failure tambahan; error-envelope JSON valid bukan domain-schema pass. Komposisi main ditentukan DS-02 sebelum freeze."
+  }
+}
+

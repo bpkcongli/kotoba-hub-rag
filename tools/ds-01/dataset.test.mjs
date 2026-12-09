@@ -66,7 +66,7 @@ test('corpus refresh preserves every domain input, judgment and reference from v
   }
 
   assert.deepEqual(rebound, previous);
-  assert.equal(original['evidence-map'].chunks.length, 784);
+  assert.equal(original['evidence-map'].chunks.length, 392);
   assert.equal(original['evidence-map'].official_guidance_chunks.length, 2);
 });
 
@@ -270,4 +270,55 @@ test('actual API rejects all three invalid children in every mode before enterin
   }
 
   assert.equal(serviceCalls, 0);
+});
+
+test('approved v3 amendment changes only version/corpus binding and preserves v2 case review and evidence content', async () => {
+  const prior = JSON.parse(await readFile('research/datasets/ds-01-v2/pilot.json', 'utf8'));
+  const rebound = structuredClone(original.pilot);
+  rebound.dataset_version = prior.dataset_version;
+
+  for (const [index, item] of rebound.cases.entries()) {
+    for (const [childIndex, child] of item.runtime_input.operations.entries()) {
+      assert.equal(child.corpus_version, 'uc-02-rubric-v3');
+
+      child.corpus_version = prior.cases[index].runtime_input.operations[childIndex].corpus_version;
+    }
+  }
+
+  assert.deepEqual(rebound, prior);
+
+  for (const name of ['profiles', 'review', 'rubric']) {
+    assert.deepEqual(
+      await readFile(`research/datasets/ds-01-v3/${name}.json`),
+      await readFile(`research/datasets/ds-01-v2/${name}.json`),
+    );
+  }
+
+  const oldMap = JSON.parse(await readFile('research/datasets/ds-01-v2/evidence-map.json', 'utf8'));
+  const content = (rows) =>
+    rows.map((row) => JSON.stringify([row.content_checksum, row.source_ids])).sort();
+
+  assert.deepEqual(
+    original['evidence-map'].chunks,
+    oldMap.chunks.filter((row) => row.corpus_version === 'uc-02-rubric-v3'),
+  );
+  assert.deepEqual(
+    content(original['evidence-map'].chunks),
+    content(oldMap.chunks.filter((row) => row.corpus_version !== 'uc-02-rubric-v3')),
+  );
+  assert.deepEqual(
+    original['evidence-map'].official_guidance_chunks,
+    oldMap.official_guidance_chunks,
+  );
+  assert.throws(
+    () =>
+      auditDataset(
+        changed((data) => {
+          data.pilot.cases[0].runtime_input.operations[0].corpus_version =
+            'kotobahub-n5n4-data01-20261129-v3';
+        }),
+        inventory,
+      ),
+    /corpus/,
+  );
 });

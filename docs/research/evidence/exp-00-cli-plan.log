@@ -1,0 +1,9 @@
+
+> kotoba-hub-rag@0.1.0 exp:plan
+> node --import tsx tools/exp-00/cli.ts plan artifacts/exp-00/offline-20261209 research/experiments/exp-00-v1/plan-options.example.json
+
+{
+  "parents": 72,
+  "slots": 96,
+  "status": "OFFLINE_PLAN_NOT_EXECUTED"
+}

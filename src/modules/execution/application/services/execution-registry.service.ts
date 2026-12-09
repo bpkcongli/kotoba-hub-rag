@@ -8,6 +8,12 @@ export type {
 } from '@/modules/execution/application/ports/execution-registry';
 
 export interface ExecutionRegistryService {
+  readonly storeGeneratorTranscript: ExecutionRegistryPort['storeGeneratorTranscript'];
+
+  readonly readGeneratorTranscripts: ExecutionRegistryPort['readGeneratorTranscripts'];
+
+  readonly readEvents: ExecutionRegistryPort['readEvents'];
+
   readonly lookup: ExecutionRegistryPort['lookup'];
 
   readonly storeResponse: ExecutionRegistryPort['storeResponse'];

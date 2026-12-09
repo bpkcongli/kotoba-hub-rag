@@ -346,7 +346,7 @@ await test('EVAL02 strict judge output rejects malformed claims/rating and failu
   );
 });
 
-await test('EVAL02 actual DS01 v2 preparation retains all24 cases/72 parents/96 children with private mapping', async (t) => {
+await test('EVAL02 actual DS01 v3 preparation retains all24 cases/72 parents/96 children with private mapping', async (t) => {
   const directory = await mkdtemp(join(tmpdir(), 'eval02-'));
   t.after(() => rm(directory, { recursive: true, force: true }));
   const out = join(directory, 'pilot');
@@ -380,7 +380,7 @@ await test('Pilot instrument approval rejects incomplete review and execution au
   const protocol: unknown = JSON.parse(
     await readFile('research/evaluation/eval-02-v1/protocol.json', 'utf8'),
   );
-  const review = JSON.parse(await readFile('research/datasets/ds-01-v2/review.json', 'utf8')) as {
+  const review = JSON.parse(await readFile('research/datasets/ds-01-v3/review.json', 'utf8')) as {
     cases: { decision: string }[];
   };
   const pilot = await loadPilot();
@@ -430,9 +430,12 @@ await test('EVAL02 CLI computes synthetic ICC but rejects main data, stale bindi
   const success = run();
 
   assert.equal(success.status, 0, success.stderr);
-  assert.match(success.stdout, /COMPUTATIONAL_REPORT_NOT_RESEARCHER_SIGNOFF/);
-  assert.match(success.stdout, /"provenance": "SYNTHETIC_TEST"/);
-  assert.match(success.stdout, /"finalCalibrationApproved": false/);
+
+  const saved = await readFile(output, 'utf8');
+
+  assert.match(saved, /COMPUTATIONAL_REPORT_NOT_RESEARCHER_SIGNOFF/);
+  assert.match(saved, /"provenance": "SYNTHETIC_TEST"/);
+  assert.match(saved, /"finalCalibrationApproved": false/);
   assert.equal(run().status, 1);
 
   await rm(output);
@@ -450,4 +453,35 @@ await test('EVAL02 CLI computes synthetic ICC but rejects main data, stale bindi
     assert.equal(failure.status, 1);
     await assert.rejects(readFile(output), { code: 'ENOENT' });
   }
+});
+
+await test('Corpus amendment preserves approved evaluator settings and the original researcher decision', async () => {
+  const normalize = (raw: unknown) => {
+    assert.ok(
+      raw &&
+        typeof raw === 'object' &&
+        'researcherDecision' in raw &&
+        raw.researcherDecision &&
+        typeof raw.researcherDecision === 'object',
+    );
+
+    const copy = structuredClone(raw);
+    const decision = copy.researcherDecision;
+
+    assert.ok(decision && typeof decision === 'object');
+
+    Reflect.deleteProperty(copy, 'datasetVersion');
+    Reflect.deleteProperty(copy, 'corpusBindingAmendment');
+    Reflect.deleteProperty(decision, 'instrumentBindings');
+
+    return copy;
+  };
+  const prior: unknown = JSON.parse(
+    await readFile('research/experiments/exp-00-v1/prior-ds01-v2/eval02-protocol.json', 'utf8'),
+  );
+  const active: unknown = JSON.parse(
+    await readFile('research/evaluation/eval-02-v1/protocol.json', 'utf8'),
+  );
+
+  assert.deepEqual(normalize(active), normalize(prior));
 });

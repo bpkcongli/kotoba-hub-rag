@@ -1,3 +1,4 @@
+import type { GeneratorTranscript } from '@/modules/observability/application/public';
 import type {
   AccountingInput,
   Correlation,
@@ -59,6 +60,12 @@ export interface ObservationInspection {
 }
 
 export interface ExecutionRegistryPort {
+  storeGeneratorTranscript(value: GeneratorTranscript): Promise<void>;
+
+  readGeneratorTranscripts(executionId: string): Promise<readonly GeneratorTranscript[]>;
+
+  readEvents(executionId: string): Promise<readonly TraceEvent[]>;
+
   lookup(input: AdmissionInput): Promise<AdmissionResult | null>;
 
   storeResponse(executionId: string, response: unknown): Promise<void>;

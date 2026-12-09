@@ -1,0 +1,218 @@
+
+> kotoba-hub-rag@0.1.0 eval02:verify
+> node --import tsx tools/eval-02/verify.ts
+
+{
+  "task": "EVAL-02",
+  "date": "2026-12-09",
+  "status": "OFFLINE_INSTRUMENT_VERIFIED_CALIBRATION_PENDING",
+  "instrumentApproval": "APPROVED_FOR_PILOT",
+  "datasetReview": "APPROVED",
+  "approvedCases": 24,
+  "decisionDate": "2026-12-09",
+  "repetitionDecision": "APPROVED_FOR_PILOT_NOT_RUN_AUTHORIZATION",
+  "node": "v24.22.1",
+  "manifestSha256": "753ba92dc6e19a0ddd2719996e2dc58c771f0f3f4b2d556ac5ec7de9dd3f5cdb",
+  "dataset": {
+    "version": "ds-01-pilot-v3",
+    "sha256": "eb77ddca2425875b6759728e148889d68c4aa39d6bcab0e7fcefc2ff3c1920e2",
+    "cases": 24,
+    "childOperations": 32,
+    "proposedParentUnits": 72,
+    "proposedChildSlots": 96,
+    "expectedRejectionChildSlots": 9,
+    "researcherSignoff": "APPROVED",
+    "sourceManifest": {
+      "schema_version": "ds-01-manifest-v1",
+      "dataset_version": "ds-01-pilot-v3",
+      "task": "DS-01",
+      "status": "RESEARCHER_REVIEWED_FOR_PILOT_NOT_FROZEN",
+      "created_date": "2026-12-09",
+      "experiment_frozen": false,
+      "main_split_status": "NOT_AUTHORED_DS02",
+      "quota_decision": {
+        "status": "PROPOSED_AUTHORING_CHOICE_PENDING_RESEARCHER",
+        "pilot": {
+          "N5": 18,
+          "N4": 6,
+          "en": 12,
+          "id": 12
+        },
+        "rationale": "Kuota kandidat DS-01 v1 dipertahankan: 18 N5/6 N4 dan 12 EN/12 ID. Corpus baru 36 N5/40 N4 tidak dipakai untuk mengubah desain kasus otomatis. Persetujuan kuota dan representativitas pada corpus yang lebih luas tetap menunggu peneliti.",
+        "main": null
+      },
+      "qrels_status": "PROVISIONAL_POSITIVES_UNLISTED_UNJUDGED",
+      "final_retrieval_metrics_allowed": false,
+      "primary_eligibility": "22_CANDIDATES_PENDING_EVAL_APPLICABILITY",
+      "onboarding": {
+        "required_operations": [
+          "normalize",
+          "recommend"
+        ],
+        "order": "SEQUENTIAL_ALWAYS",
+        "inputs": "FIXED_NO_CHAINING",
+        "parent_count": 8
+      },
+      "runtime_input_format": "Internal CON-01 payload; materialize envelope lalu mapper HTTP API-01 camelCase. Tidak membaca evaluation/profiles/review.",
+      "researcher_signoff": "APPROVED_FOR_PILOT_CASE_REVIEW",
+      "pilot_run_authorized": false,
+      "paid_calls": 0,
+      "database_writes": 0,
+      "files": {
+        "contracts/v1/contract.schema.json": "2152875519f305a92a60a72f6468e6d20d87a9c77590ba396eba4e34bc4803ee",
+        "contracts/v1/domain.schema.json": "dd30836f920f73d62e65621569ec5162acef00a5d5fc03e5494c43b76dc64e6c",
+        "contracts/v1/http.schema.json": "ded8cb3f4c97b546561eba07497160d40f3f23b44c723674e2c0aecb117f9f86",
+        "docs/research/RES-01-protocol.md": "5a46c8ab75d7006fec980c977244f46f4ea023cf93fbedffb9a503a2b0827cf9",
+        "docs/research/RES-02-dense-amendment.md": "7d9b8f6b0c0e4befcfdb8cdca27cce7ce7f04d9e75a316c3d78d9c7730bfa111",
+        "research/chunking/data-02-v2/preparation-manifest.json": "e7d34c6557792b13a2a152eb931c07ffcef6b1b556406731d0bb7ac6f8db0c76",
+        "research/chunking/data-02-v2/rubric-preparation-manifest.json": "dfeb702a110450258ee90d8890843fb762426e4e9a90d7a7536dfa4c0e999294",
+        "research/corpus/data-01-v3/catalog.json": "8c115fefe27988c3d14ae4abdc581912e5d9bc09164789b2e2cbc8df05327a02",
+        "research/corpus/data-01-v3/manifest.json": "8cc56cc1d9819a2d153e92b3f1307126bf037493e9cd943497cbc826ba1f8dbc",
+        "research/corpus/data-01-v3/source-inventory.jsonl": "7742a69c8680b563127b2ce797acaeca2f732218ab325a8458ae59beecd96c95",
+        "research/datasets/ds-01-v3/dataset.schema.json": "776980c08b93dae35639d0bdd46e28fb7a0cabea24c2373076de29074bf781ac",
+        "research/datasets/ds-01-v3/evidence-map.json": "782d78fe7215b050d23a602123407d4abcaf78233743f239a8b1eaad4dbb33f8",
+        "research/datasets/ds-01-v3/pilot.json": "eb77ddca2425875b6759728e148889d68c4aa39d6bcab0e7fcefc2ff3c1920e2",
+        "research/datasets/ds-01-v3/profiles.json": "9a5553bf168d4f9f716b7db149a32d4dd40f518db4cc64313e51a30513fce1de",
+        "research/datasets/ds-01-v3/review.json": "02bc98908e7062f207752b8be29320dfd82fce05ccdecb130d168ced979c07a0",
+        "research/datasets/ds-01-v3/rubric.json": "5bca9533a34760d29cabfe87ac05f9fc4e9f0bc1842936340afb147585100a81",
+        "research/rubrics/uc-02-v3/bundle.json": "e437414b83779a496a2f937174db96f199c1e1b84cfe77dace94e4e618d02adf",
+        "research/rubrics/uc-02-v3/guidance-en.json": "56e110e64da85d4141352beaffb4bbded89ed61286f8d8a4e9ccd4e9de86c4f9",
+        "research/rubrics/uc-02-v3/guidance-id.json": "6d42d20f7c3b1e7f511b06bff6a3cf72c651cc5a2a8b36948308c07fb3072faf",
+        "research/rubrics/uc-02-v3/policy.json": "69add7820076d35c4ed7afab72a4ac6f6a3523bc0bfb4c1ae1aaaa901bfeb1eb",
+        "research/rubrics/uc-02-v3/preparation-manifest.json": "dfeb702a110450258ee90d8890843fb762426e4e9a90d7a7536dfa4c0e999294",
+        "src/modules/rag/application/generation/schema.ts": "13e5a80275530dfcf9885f56f59144382b8f0fde3fb604b67672bcb6ed9cd59b",
+        "src/modules/rag/application/validation.ts": "44d4aafe2ad62ea85d2a44d02856ef77825ef223ccdda4e51066c3ec82684732",
+        "src/modules/rag/interface/primary/rest/controller.ts": "3b1c7839bb5a572f66672f6b3ce3530dd21a21400020497e1fd9976d0c8a6fe5",
+        "src/modules/rag/interface/primary/rest/http-contract.ts": "ec0b191353427258d0a2aa25e76ca8bae9a48c359ae84a26f409dacd8d5ee5c0",
+        "tools/ds-01/dataset.mjs": "ca4278f28ff8741f8154fcf8a630c844b1f8ab880e63663ad2fa62ac1e68775a",
+        "tools/ds-01/dataset.test.mjs": "9cdb3644db45ebc2b2c200800a768c89c41716e47cba8a5a4226a67802d44114",
+        "tools/ds-01/refresh.mjs": "38b6af49a2bfae98add3b1d2168bdac71f1fe150732ed67f7b49f7177beef6f5",
+        "tools/ds-01/verify.mjs": "fc651be5c0210b35c176cbd81556a4308c0369a72501ce8385e2541ab0503265",
+        "research/datasets/ds-01-v3/corpus-decision.json": "3a5503f4f87f5f68ea6bf4a5e3ae92d58617a1a47d75530feef3cc18ad5cae1e"
+      },
+      "reference_sources": {
+        "thesis_path": "docs/Andrian_41522120004_TA_Draft.docx",
+        "thesis_sha256": "e571ce70d04e0ee8aa175ab8ffff884633f37a64752c5585c6de5d17ad864ba6",
+        "sections": [
+          "3.4.1",
+          "3.4.2",
+          "3.10"
+        ],
+        "availability": "LOCAL_UNTRACKED_SOURCE_NOT_REQUIRED_BY_OFFLINE_CHECKER"
+      },
+      "supersedes": "../ds-01-v2/manifest.json",
+      "corpus_bindings": {
+        "syllabus": "uc-02-rubric-v3",
+        "evaluation": "uc-02-rubric-v3"
+      },
+      "review_approval": {
+        "date": "2026-12-09",
+        "reviewer": "ADR",
+        "approved_cases": 24,
+        "record": "research/datasets/ds-01-v3/review.json",
+        "final_qrels_adjudication_asserted": false,
+        "embedded_human_review": "Historical authoring fields in pilot.json remain PENDING; review.json is the completed researcher review record.",
+        "corpus_binding_amendment": "research/datasets/ds-01-v3/corpus-decision.json"
+      },
+      "prior_corpus_refresh": {
+        "date": "2026-11-29",
+        "prior_manifest_sha256": "f6bb3c914b7376e9111d0b075c31f7f16e8ce63c6b408196809ff42d6f9a8932",
+        "scope": "Corpus binding, source universe dan mapping chunk diperbarui. ID, payload domain, profil, family, reference, route, outcome dan provisional qrels dipertahankan.",
+        "unchanged_prior_sources": 736,
+        "source_universe": 2986,
+        "corpus_content_approval_is_not_dataset_signoff": true,
+        "final_qrels_require_expanded_universe_review": true
+      },
+      "refresh": {
+        "date": "2026-12-09",
+        "prior_manifest_sha256": "6ee47cb155806a24174e58cd82d3c394c91401b080b3c4ba5bf19f5c4e07f71e",
+        "decision": "research/datasets/ds-01-v3/corpus-decision.json",
+        "scope": "Only dataset version and 24 non-evaluate child corpus bindings changed; active mapping projects existing 392 syllabus/2 guidance chunks from the evaluation corpus. Labels/references/qrels/content unchanged.",
+        "source_universe": 2986,
+        "final_qrels_require_expanded_universe_review": true
+      }
+    }
+  },
+  "arithmeticFixture": {
+    "provenance": "SYNTHETIC_HAND_CALCULATION_NOT_PILOT_RATINGS",
+    "expected": "10/13",
+    "actual": 0.7692307692307692
+  },
+  "mainReviewPlan": {
+    "parents": 360,
+    "childSlots": 480,
+    "strata": 36,
+    "parentsPerStratum": 10,
+    "datasetAvailable": false
+  },
+  "humanRatingCount": 0,
+  "judgeRatingCount": 0,
+  "measuredPilotICC": null,
+  "providerCalls": 0,
+  "paidCalls": 0,
+  "databaseWrites": 0,
+  "researcherMethodDecision": "APPROVED_FOR_PILOT",
+  "judgeConfiguration": {
+    "schemaVersion": "eval-02-judge-config-v1",
+    "status": "CONFIGURED_FOR_PILOT",
+    "purpose": "JUDGE_ONLY_SEPARATE_FROM_ONLINE_GENERATOR",
+    "provider": "openai",
+    "endpoint": null,
+    "model": "gpt-6.1-sol",
+    "requestedModelRevision": null,
+    "servedModelRevision": null,
+    "parameters": {
+      "temperature": null,
+      "seed": null,
+      "maxOutputTokens": null,
+      "reasoningEffort": "medium"
+    },
+    "sdkRetries": null,
+    "applicationRetries": 0,
+    "providerFallback": false,
+    "modeFallback": false,
+    "prompt": "research/evaluation/eval-02-v1/judge-prompt.txt",
+    "responseSchema": "tools/eval-02/judge-response.schema.json",
+    "rubric": "research/evaluation/eval-02-v1/rubric.json",
+    "accountingPhase": "JUDGE",
+    "usageUnknown": "null",
+    "costUnknown": "null",
+    "paidExecutionAuthorized": false,
+    "paidBudgetUsd": null,
+    "experimentFrozen": false,
+    "userDecision": {
+      "date": "2026-12-05",
+      "statement": "Judge menggunakan Codex dengan GPT-6.1 Sol; paket dinilai di sesi Codex terpisah lalu hasil JSON diimpor. Bukan pemanggilan Responses API langsung.",
+      "outputsAndHumanRatings": "Belum tersedia pada assignment ini"
+    },
+    "parameterDecision": "REASONING_MEDIUM_APPROVED_FOR_PILOT_OTHER_SETTINGS_UNOBSERVED",
+    "client": "CODEX",
+    "executionMode": "MANUAL_SEPARATE_CODEX_SESSION",
+    "providerRetriesObservable": false,
+    "sessionPolicy": {
+      "newSessionPerPacket": true,
+      "externalToolsAllowed": false,
+      "repositoryContextAllowed": false,
+      "humanScoresAllowed": false,
+      "modelSelectionVerification": "OPERATOR_ATTESTATION_NOT_PROVIDER_ATTESTATION"
+    },
+    "costPolicy": "CODEX_USAGE_UNOBSERVED_NULL_NO_API_TOKEN_PRICE_ESTIMATE",
+    "pilotApproval": {
+      "date": "2026-12-09",
+      "reviewer": "ADR",
+      "record": "research/evaluation/eval-02-v1/protocol.json",
+      "scope": "MANUAL_CODEX_CONFIGURATION_NOT_CALIBRATION_OR_PAID_RUN_AUTHORIZATION"
+    }
+  },
+  "judgeModel": "gpt-6.1-sol",
+  "judgeClient": "CODEX",
+  "judgeExecutionMode": "MANUAL_SEPARATE_CODEX_SESSION",
+  "adapterAndOutputPacketBuilderAvailable": true,
+  "actualModelSmokePerformed": false,
+  "finalCalibrationApproved": false,
+  "taskAcceptanceComplete": false,
+  "pilotInstrumentAcceptanceComplete": true,
+  "pilotRunAuthorized": false,
+  "paidExecutionAuthorized": false,
+  "mainFreezeReady": false
+}

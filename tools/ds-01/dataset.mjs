@@ -11,7 +11,7 @@ import {
   toHttpBody,
 } from '@/modules/rag/interface/primary/rest/http-contract';
 
-export const directory = 'research/datasets/ds-01-v2';
+export const directory = 'research/datasets/ds-01-v3';
 export const useCases = ['PRACTICE_GENERATION', 'ANSWER_EVALUATION', 'ONBOARDING'];
 export const complexities = ['SIMPLE', 'COMPLEX', 'AMBIGUOUS', 'EXTREME'];
 export const modes = ['LLM_ONLY', 'SINGLE_STAGE', 'ADAPTIVE'];
@@ -210,6 +210,13 @@ export function auditDataset(artifacts, inventory) {
 
     for (const [index, child] of item.runtime_input.operations.entries()) {
       const label = e.operations[index];
+
+      assert.equal(
+        child.corpus_version,
+        manifest.corpus_bindings[child.operation === 'evaluate' ? 'evaluation' : 'syllabus'],
+        'Child corpus differs from approved dataset binding',
+      );
+
       const payload = child.payload;
 
       assert.equal(

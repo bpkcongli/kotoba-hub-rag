@@ -1,0 +1,30 @@
+✔ 429/5xx/auth/rejection/refusal/incomplete/invalid JSON gagal sekali dan biaya tetap tercatat (929.979949ms)
+✔ timeout/cancellation membatasi fetch yang mengabaikan abort dan menahan slot concurrency (207.673894ms)
+✔ aborted caller tidak mengirim call; stream body dan response oversized dibatasi (298.6484ms)
+✔ observer gagal tidak menjalankan retry; admission disimpan UNKNOWN (203.577991ms)
+✔ shared generator memakai prompt/schema/model identik lintas mode dan mengisolasi evidence (157.245471ms)
+✖ fetch HTTP loopback nyata mengirim Structured Outputs dan memetakan Retry-After (4.271815ms)
+✔ snapshot input/context menjaga identitas dan hash prompt saat caller memutasi setelah dispatch (76.294018ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 6
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1882.541238
+
+✖ failing tests:
+
+test at tests/unit/adapters/openai-responses.test.ts:1:6398
+✖ fetch HTTP loopback nyata mengirim Structured Outputs dan memetakan Retry-After (4.271815ms)
+  Error: listen EPERM: operation not permitted 127.0.0.1
+      at Server.setupListenHandle [as _listen2] (node:net:2368:21)
+      at listenInCluster (node:net:2499:12)
+      at node:net:2728:7
+      at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+    code: 'EPERM',
+    errno: -1,
+    syscall: 'listen',
+    address: '127.0.0.1'
+  }

@@ -1,0 +1,37 @@
+{
+  "task": "EXP-00",
+  "date": "2026-12-09",
+  "baselineCommit": "1e1a362df8f2e6749b94606b84b9f7d4e1c28f21",
+  "changes": {
+    "eslint.config.mjs": {
+      "before": "4b237f05e64df2a672b0069923747ebc5a4346438655be613981088aedb5aa72",
+      "after": "ddb0e713394c37a624d610b9a8a98f9c89eb8a01612305a211d124d6a00cdc86"
+    },
+    "package.json": {
+      "before": "04bd740da90127a819f838eef42291f73b4fd91e8a7e8b7a783b34abf5c6780c",
+      "after": "a806e4314e28c7d664c04f2a1039cc62f3d1707a103088f4e824833717c68fe8"
+    },
+    "tests/unit/evaluation/calibration.test.ts": {
+      "before": "216766cda695dcb3a302ee162207f6b6bbb7fa098cc9b7acdc6881bbe48a8261",
+      "after": "522cc3a4178d2075fc7677494dccc92e6840f356adbe19f6bc70881beaed25f7"
+    },
+    "tsconfig.json": {
+      "before": "ff0673fd0cfa41fa408be6514c35e2285fe9b15d88e272f344f52252071704a2",
+      "after": "a91fc3db734d54f464522d71ad382152787a4cf32f542af936a949a380b7fd77"
+    }
+  },
+  "reason": "Refresh binding EVAL-02 atas package/eslint/tsconfig untuk tooling EXP-00; dataset, protokol/rubric/prompt dan persetujuan peneliti tidak diubah.",
+  "preexistingDrift": {
+    "path": "tests/unit/evaluation/calibration.test.ts",
+    "committedSha256": "522cc3a4178d2075fc7677494dccc92e6840f356adbe19f6bc70881beaed25f7",
+    "workingTreeChanged": false,
+    "finding": "Manifest EVAL-02 merujuk hash lama walaupun source sama dengan HEAD. Binding diselaraskan ke source committed; pemeriksaan evaluator diulang, bukan rating/ICC baru."
+  },
+  "preserved": [
+    "historical verification evidence",
+    "dataset content/review",
+    "approved protocol instrumentBindings",
+    "provider/model/prompt/schema policy"
+  ],
+  "paidInferenceCalls": 0
+}

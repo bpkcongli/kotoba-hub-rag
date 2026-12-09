@@ -2,6 +2,7 @@ import { readFile, writeFile } from 'node:fs/promises';
 import { agreementReport, type AgreementRow } from '@eval02/icc';
 import inputSchema from '@eval02/icc-input.schema.json' with { type: 'json' };
 import {
+  datasetRoot,
   hash,
   loadCalibrationSettings,
   loadPilot,
@@ -56,10 +57,10 @@ if (action === 'prepare' && output === undefined) {
   // Main audit consumes its frozen main dataset binding; this pilot tool cannot attest that binding.
   if (
     raw.phase !== 'PILOT_CALIBRATION' ||
-    raw.datasetSha256 !== hash(await readFile('research/datasets/ds-01-v2/pilot.json'))
+    raw.datasetSha256 !== hash(await readFile(`${datasetRoot}/pilot.json`))
   ) {
     throw new Error(
-      'CLI kalibrasi hanya menerima binding DS-01 v2 pilot; main memakai harness frozen',
+      'CLI kalibrasi hanya menerima binding DS-01 v3 pilot; main memakai harness frozen',
     );
   }
 

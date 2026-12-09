@@ -1,0 +1,11 @@
+✔ Generator captures exact instructions/input/schema before each dispatch, with unique attempt binding and private sidecar (154.579888ms)
+✔ Transcript persistence failure prevents HTTP dispatch, and legacy ledgers have no reconstructed messages (76.350542ms)
+✔ Production composition persists experimental messages and leaves uncorrelated requests without raw-input sidecars (558.225974ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 793.04115

@@ -5,6 +5,7 @@ import type {
   ExecutionRegistryService,
   ObservationInspection,
 } from '@/modules/execution/application/services/execution-registry.service';
+import type { GeneratorTranscript } from '@/modules/observability/application/public';
 import type {
   AccountingInput,
   CallAccounting,
@@ -23,6 +24,18 @@ export class ExecutionRegistryServiceImpl implements ExecutionRegistryService {
 
   constructor(registry: ExecutionRegistryPort) {
     this.registry = registry;
+  }
+
+  storeGeneratorTranscript(value: GeneratorTranscript): Promise<void> {
+    return this.registry.storeGeneratorTranscript(value);
+  }
+
+  readGeneratorTranscripts(executionId: string): Promise<readonly GeneratorTranscript[]> {
+    return this.registry.readGeneratorTranscripts(executionId);
+  }
+
+  readEvents(executionId: string): Promise<readonly TraceEvent[]> {
+    return this.registry.readEvents(executionId);
   }
 
   admit(input: AdmissionInput): Promise<AdmissionResult> {

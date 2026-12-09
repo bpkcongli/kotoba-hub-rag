@@ -155,6 +155,11 @@ export function createRagModule(options: {
   const rawGenerator = openAiConfig
     ? createOpenAiGenerator(openAiConfig, {
         clock,
+        onDispatch: async (transcript) => {
+          if (registry.activeCorrelation(transcript.executionId).experiment !== null) {
+            await registry.storeGeneratorTranscript(transcript);
+          }
+        },
         onAttempt: (attempt) => recordGenerationAttempt(registry, attempt),
       })
     : null;

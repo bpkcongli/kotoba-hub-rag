@@ -1,0 +1,52 @@
+{
+  "version": "ds-01-corpus-amendment-v1",
+  "date": "2026-12-09",
+  "status": "USER_APPROVED_CORPUS_BINDING_ONLY",
+  "source": "EXPLICIT_USER_CHOICE_IN_CODEX_CONVERSATION",
+  "statement": "Baik, saya pilih pilihan kedua",
+  "selectedOption": "Satu corpus evaluasi untuk keempat operasi; versi dataset dan binding instrumen diperbarui",
+  "corpusVersion": "uc-02-rubric-v3",
+  "indexManifest": "research/indexing/data-03-v2/rubric-index-manifest.json",
+  "indexManifestSha256": "b8cf1ec28237567a7809f8046755009a7bccd99119d2d9d7b9fc0ef58da89abc",
+  "datasetVersion": "ds-01-pilot-v3",
+  "priorDatasetVersion": "ds-01-pilot-v2",
+  "changedChildCorpusBindings": 24,
+  "cases": 24,
+  "operations": 32,
+  "parentUnits": 72,
+  "childSlots": 96,
+  "repetitions": 1,
+  "priorDatasetFiles": {
+    "research/datasets/ds-01-v2/dataset.schema.json": "2c438771222201a56d2c7a609f716c30d6d888d8b4b1f178ebf9f145f7680667",
+    "research/datasets/ds-01-v2/evidence-map.json": "6ce42798608cc14bc4f41b2c6cdc87d2fa4c3442c0008bb44b3c56265bec32d3",
+    "research/datasets/ds-01-v2/manifest.json": "6ee47cb155806a24174e58cd82d3c394c91401b080b3c4ba5bf19f5c4e07f71e",
+    "research/datasets/ds-01-v2/pilot.json": "63ccdf9973d2b8d7ec02d7f493d0dd2daa17093fd600b75aecd3a389d93547e8",
+    "research/datasets/ds-01-v2/profiles.json": "9a5553bf168d4f9f716b7db149a32d4dd40f518db4cc64313e51a30513fce1de",
+    "research/datasets/ds-01-v2/review.json": "02bc98908e7062f207752b8be29320dfd82fce05ccdecb130d168ced979c07a0",
+    "research/datasets/ds-01-v2/rubric.json": "5bca9533a34760d29cabfe87ac05f9fc4e9f0bc1842936340afb147585100a81"
+  },
+  "priorProtocolSnapshot": "research/experiments/exp-00-v1/prior-ds01-v2/eval02-protocol.json",
+  "priorProtocolSha256": "44485bf9ccd9eaf5909277f70380e6625ac5e65f62cbeb52b9c46682d7fcbac3",
+  "newPilotSha256": "eb77ddca2425875b6759728e148889d68c4aa39d6bcab0e7fcefc2ff3c1920e2",
+  "carriedForwardCaseReview": {
+    "source": "research/datasets/ds-01-v2/review.json",
+    "newRecord": "research/datasets/ds-01-v3/review.json",
+    "sha256": "02bc98908e7062f207752b8be29320dfd82fce05ccdecb130d168ced979c07a0",
+    "caseContentUnchanged": true,
+    "newIndependentHumanReviewClaimed": false
+  },
+  "unchanged": [
+    "case IDs/families",
+    "domain payloads/profiles",
+    "evaluation labels/routes/expected outcomes",
+    "reference answers/qrels",
+    "rubric/prompt/model/ICC/sampling/metric policy",
+    "source universe/chunk text/index vectors"
+  ],
+  "paidExecutionAuthorized": false,
+  "pilotRunAuthorized": false,
+  "experimentFrozen": false,
+  "paidInferenceCalls": 0,
+  "reindexPerformed": false,
+  "deploymentPerformed": false
+}

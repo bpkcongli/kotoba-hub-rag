@@ -11,7 +11,7 @@ import {
   taskIdSchema,
   validateCodexResponse,
 } from '@eval02/judge';
-import { hash, readJson, root, verifyBindings } from '@eval02/package';
+import { datasetRoot, hash, readJson, root, verifyBindings } from '@eval02/package';
 import { strictObject, validateReviewPacket } from '@eval02/packets';
 import { Ajv } from 'ajv';
 
@@ -78,7 +78,7 @@ export async function loadJudgeBundle(directory: string) {
   const sessionPolicy = object(configuration.sessionPolicy);
 
   for (const [field, path] of Object.entries({
-    datasetSha256: 'research/datasets/ds-01-v2/pilot.json',
+    datasetSha256: `${datasetRoot}/pilot.json`,
     rubricSha256: `${root}/rubric.json`,
     judgeConfigSha256: `${root}/judge-config.json`,
     protocolSha256: `${root}/protocol.json`,

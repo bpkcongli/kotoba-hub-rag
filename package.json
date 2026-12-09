@@ -16,7 +16,7 @@
     "build": "node tools/boot-01/build.mjs",
     "test": "node --import tsx --test \"tests/unit/**/*.test.ts\"",
     "inf:check": "node tools/inf-01/audit.test.mjs && node tools/inf-01/smoke.test.mjs && node tools/inf-01/verify.mjs && node tools/inf-01/capture.mjs",
-    "check": "npm run inf:check && npm run data:test && npm run ds:check && npm run eval:check && npm run eval02:verify && npm run contracts:check && npm run architecture:check && npm run typecheck && npm run lint && npm run format:check && npm test && npm run build",
+    "check": "npm run inf:check && npm run data:test && npm run ds:check && npm run eval:check && npm run eval02:verify && npm run exp:verify && npm run contracts:check && npm run architecture:check && npm run typecheck && npm run lint && npm run format:check && npm test && npm run build",
     "architecture:check": "node tools/ref-01/check-boundaries.mjs",
     "start": "node --env-file-if-exists=.env dist/main.js",
     "dev": "node --import tsx --env-file-if-exists=.env --watch src/main.ts",
@@ -66,7 +66,13 @@
     "eval02:judge-import": "node --import tsx tools/eval-02/workflow-cli.ts judge-import",
     "ops:test": "python3 -m unittest discover -s tools/ops-01 -p 'test_*.py' && node --test --test-reporter=tap tools/ops-01/release.test.mjs",
     "ops:package": "node tools/ops-01/release.mjs package",
-    "ops:integration": "python3 tools/ops-01/integration.py kotoba-hub-rag:ops-01"
+    "ops:integration": "python3 tools/ops-01/integration.py kotoba-hub-rag:ops-01",
+    "exp:plan": "node --import tsx tools/exp-00/cli.ts plan",
+    "exp:run": "node --import tsx --env-file-if-exists=.env tools/exp-00/cli.ts run",
+    "exp:resume": "node --import tsx --env-file-if-exists=.env tools/exp-00/cli.ts resume",
+    "exp:export": "node --import tsx tools/exp-00/cli.ts export",
+    "exp:test": "node --import tsx --test tests/unit/experiments/*.test.ts",
+    "exp:verify": "node --import tsx tools/exp-00/verify.ts"
   },
   "dependencies": {
     "@qdrant/js-client-rest": "1.20.0",

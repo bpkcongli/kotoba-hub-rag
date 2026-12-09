@@ -9,7 +9,7 @@ import addFormats from 'ajv-formats';
 import type { Requests } from '@/contracts/types';
 
 export const root = 'research/evaluation/eval-02-v1';
-export const datasetRoot = 'research/datasets/ds-01-v2';
+export const datasetRoot = 'research/datasets/ds-01-v3';
 export const hash = (body: string | Buffer): string =>
   createHash('sha256').update(body).digest('hex');
 
@@ -104,7 +104,7 @@ export async function loadPilot(): Promise<PilotDataset> {
   );
   const raw = await readJson(`${datasetRoot}/pilot.json`);
 
-  if (!validate(raw) || raw.dataset_version !== 'ds-01-pilot-v2') {
+  if (!validate(raw) || raw.dataset_version !== 'ds-01-pilot-v3') {
     throw new Error('Dataset pilot tidak sesuai schema atau versi EVAL-02');
   }
 

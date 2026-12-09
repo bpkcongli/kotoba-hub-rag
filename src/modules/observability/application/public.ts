@@ -49,3 +49,9 @@ export {
 } from '@/modules/observability/domain/accounting-types';
 
 export { sumMoney } from '@/modules/observability/domain/money';
+
+export {
+  type GeneratorTranscript,
+  parseGeneratorTranscript,
+  transcriptRecord,
+} from '@/modules/observability/application/generator-transcript';

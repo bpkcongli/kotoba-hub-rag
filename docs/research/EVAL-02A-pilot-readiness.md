@@ -1,5 +1,8 @@
 # EVAL-02A — Persetujuan instrumen untuk pilot
 
+Amendemen 9 Desember 2026: [pilihan corpus tunggal](EXP-00-single-corpus.md) mengaktifkan DS-01 v3 dengan `uc-02-rubric-v3` untuk seluruh operasi. Isi kasus/review/instrumen tetap; binding versi diperbarui dengan keputusan pengguna terpisah. Catatan di bawah mempertahankan bukti tahap sebelumnya.
+
+
 Tanggal: 9 Desember 2026. Status: **EVAL-02A selesai**; instrumen disetujui peneliti dan pemeriksaan terkait lulus. Task ini memakai DS-01 dan EVAL-01. Output pilot, rating kualitas dan ICC aktual tetap menjadi pekerjaan EVAL-02B setelah EXP-00/EXP-01.
 
 Pengguna menyatakan: “Saya menyetujui konfigurasi instrumen untuk pilot yang sudah didefinisikan di protocol.json”. [Protokol](../../research/evaluation/eval-02-v1/protocol.json) mencatat keputusan tersebut, identitas ADR sesuai catatan review, tanggal, hash proposal sebelum persetujuan serta binding versi instrumen yang diterima. Persetujuan 24 kasus pada [review DS-01](../../research/datasets/ds-01-v2/review.json) dipertahankan tanpa mengubah keputusan, identitas, waktu atau notes per kasus. `pilot.json` tidak diubah. Field `evaluation.human_review` yang tertanam tetap menjadi snapshot authoring; catatan review peneliti terkini berada di `review.json`.

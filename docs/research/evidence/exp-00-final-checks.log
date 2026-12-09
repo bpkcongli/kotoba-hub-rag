@@ -1,0 +1,24 @@
+
+> kotoba-hub-rag@0.1.0 typecheck
+> tsc --noEmit
+
+
+> kotoba-hub-rag@0.1.0 lint
+> eslint .
+
+Checking formatting...
+All matched files use Prettier code style!
+
+> kotoba-hub-rag@0.1.0 architecture:check
+> node tools/ref-01/check-boundaries.mjs
+
+Boundary check passed: 157 TypeScript files; no implementation cycles.
+
+> kotoba-hub-rag@0.1.0 contracts:check
+> node tools/boot-01/generate-types.mjs --check && npm run openapi:check
+
+
+> kotoba-hub-rag@0.1.0 openapi:check
+> node tools/boot-01/generate-http-contract.mjs --check && node tools/boot-01/generate-openapi.mjs --check
+
+API-01 OpenAPI YAML: 7 paths, 25 schemas, 129 examples; references valid; no drift.
