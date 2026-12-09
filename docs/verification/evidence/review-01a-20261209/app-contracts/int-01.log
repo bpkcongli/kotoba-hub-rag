@@ -1,0 +1,445 @@
+{
+  "task": "INT-01",
+  "cases": 48,
+  "transportRequests": 176,
+  "terminalFailureReplays": 16,
+  "provider": "fixture",
+  "retrieval": "fixture",
+  "database": "in-memory log repository",
+  "realHttp": "Fastify loopback",
+  "paidCalls": 0,
+  "rows": [
+    {
+      "operation": "generate",
+      "mode": "LLM_ONLY",
+      "level": "JLPT_N5",
+      "locale": "en",
+      "path": "LLM_ONLY",
+      "replay": "same-execution-no-new-call",
+      "conflict": "no-new-call"
+    },
+    {
+      "operation": "generate",
+      "mode": "SINGLE_STAGE",
+      "level": "JLPT_N5",
+      "locale": "en",
+      "path": "SINGLE_STAGE",
+      "replay": "same-execution-no-new-call",
+      "conflict": "no-new-call"
+    },
+    {
+      "operation": "generate",
+      "mode": "ADAPTIVE",
+      "level": "JLPT_N5",
+      "locale": "en",
+      "path": "DEEP",
+      "replay": "same-execution-no-new-call",
+      "conflict": "no-new-call"
+    },
+    {
+      "operation": "generate",
+      "mode": "LLM_ONLY",
+      "level": "JLPT_N5",
+      "locale": "id",
+      "path": "LLM_ONLY",
+      "replay": "same-execution-no-new-call",
+      "conflict": "no-new-call"
+    },
+    {
+      "operation": "generate",
+      "mode": "SINGLE_STAGE",
+      "level": "JLPT_N5",
+      "locale": "id",
+      "path": "SINGLE_STAGE",
+      "replay": "same-execution-no-new-call",
+      "conflict": "no-new-call"
+    },
+    {
+      "operation": "generate",
+      "mode": "ADAPTIVE",
+      "level": "JLPT_N5",
+      "locale": "id",
+      "path": "FAST",
+      "replay": "same-execution-no-new-call",
+      "conflict": "no-new-call"
+    },
+    {
+      "operation": "generate",
+      "mode": "LLM_ONLY",
+      "level": "JLPT_N4",
+      "locale": "en",
+      "path": "LLM_ONLY",
+      "replay": "same-execution-no-new-call",
+      "conflict": "no-new-call"
+    },
+    {
+      "operation": "generate",
+      "mode": "SINGLE_STAGE",
+      "level": "JLPT_N4",
+      "locale": "en",
+      "path": "SINGLE_STAGE",
+      "replay": "same-execution-no-new-call",
+      "conflict": "no-new-call"
+    },
+    {
+      "operation": "generate",
+      "mode": "ADAPTIVE",
+      "level": "JLPT_N4",
+      "locale": "en",
+      "path": "DEEP",
+      "replay": "same-execution-no-new-call",
+      "conflict": "no-new-call"
+    },
+    {
+      "operation": "generate",
+      "mode": "LLM_ONLY",
+      "level": "JLPT_N4",
+      "locale": "id",
+      "path": "LLM_ONLY",
+      "replay": "same-execution-no-new-call",
+      "conflict": "no-new-call"
+    },
+    {
+      "operation": "generate",
+      "mode": "SINGLE_STAGE",
+      "level": "JLPT_N4",
+      "locale": "id",
+      "path": "SINGLE_STAGE",
+      "replay": "same-execution-no-new-call",
+      "conflict": "no-new-call"
+    },
+    {
+      "operation": "generate",
+      "mode": "ADAPTIVE",
+      "level": "JLPT_N4",
+      "locale": "id",
+      "path": "FAST",
+      "replay": "same-execution-no-new-call",
+      "conflict": "no-new-call"
+    },
+    {
+      "operation": "evaluate",
+      "mode": "LLM_ONLY",
+      "level": "JLPT_N5",
+      "locale": "en",
+      "path": "LLM_ONLY",
+      "replay": "same-execution-no-new-call",
+      "conflict": "no-new-call"
+    },
+    {
+      "operation": "evaluate",
+      "mode": "SINGLE_STAGE",
+      "level": "JLPT_N5",
+      "locale": "en",
+      "path": "SINGLE_STAGE",
+      "replay": "same-execution-no-new-call",
+      "conflict": "no-new-call"
+    },
+    {
+      "operation": "evaluate",
+      "mode": "ADAPTIVE",
+      "level": "JLPT_N5",
+      "locale": "en",
+      "path": "DEEP",
+      "replay": "same-execution-no-new-call",
+      "conflict": "no-new-call"
+    },
+    {
+      "operation": "evaluate",
+      "mode": "LLM_ONLY",
+      "level": "JLPT_N5",
+      "locale": "id",
+      "path": "LLM_ONLY",
+      "replay": "same-execution-no-new-call",
+      "conflict": "no-new-call"
+    },
+    {
+      "operation": "evaluate",
+      "mode": "SINGLE_STAGE",
+      "level": "JLPT_N5",
+      "locale": "id",
+      "path": "SINGLE_STAGE",
+      "replay": "same-execution-no-new-call",
+      "conflict": "no-new-call"
+    },
+    {
+      "operation": "evaluate",
+      "mode": "ADAPTIVE",
+      "level": "JLPT_N5",
+      "locale": "id",
+      "path": "FAST",
+      "replay": "same-execution-no-new-call",
+      "conflict": "no-new-call"
+    },
+    {
+      "operation": "evaluate",
+      "mode": "LLM_ONLY",
+      "level": "JLPT_N4",
+      "locale": "en",
+      "path": "LLM_ONLY",
+      "replay": "same-execution-no-new-call",
+      "conflict": "no-new-call"
+    },
+    {
+      "operation": "evaluate",
+      "mode": "SINGLE_STAGE",
+      "level": "JLPT_N4",
+      "locale": "en",
+      "path": "SINGLE_STAGE",
+      "replay": "same-execution-no-new-call",
+      "conflict": "no-new-call"
+    },
+    {
+      "operation": "evaluate",
+      "mode": "ADAPTIVE",
+      "level": "JLPT_N4",
+      "locale": "en",
+      "path": "DEEP",
+      "replay": "same-execution-no-new-call",
+      "conflict": "no-new-call"
+    },
+    {
+      "operation": "evaluate",
+      "mode": "LLM_ONLY",
+      "level": "JLPT_N4",
+      "locale": "id",
+      "path": "LLM_ONLY",
+      "replay": "same-execution-no-new-call",
+      "conflict": "no-new-call"
+    },
+    {
+      "operation": "evaluate",
+      "mode": "SINGLE_STAGE",
+      "level": "JLPT_N4",
+      "locale": "id",
+      "path": "SINGLE_STAGE",
+      "replay": "same-execution-no-new-call",
+      "conflict": "no-new-call"
+    },
+    {
+      "operation": "evaluate",
+      "mode": "ADAPTIVE",
+      "level": "JLPT_N4",
+      "locale": "id",
+      "path": "FAST",
+      "replay": "same-execution-no-new-call",
+      "conflict": "no-new-call"
+    },
+    {
+      "operation": "normalize",
+      "mode": "LLM_ONLY",
+      "level": "JLPT_N5",
+      "locale": "en",
+      "path": "LLM_ONLY",
+      "replay": "same-execution-no-new-call",
+      "conflict": "no-new-call"
+    },
+    {
+      "operation": "normalize",
+      "mode": "SINGLE_STAGE",
+      "level": "JLPT_N5",
+      "locale": "en",
+      "path": "SINGLE_STAGE",
+      "replay": "same-execution-no-new-call",
+      "conflict": "no-new-call"
+    },
+    {
+      "operation": "normalize",
+      "mode": "ADAPTIVE",
+      "level": "JLPT_N5",
+      "locale": "en",
+      "path": "DEEP",
+      "replay": "same-execution-no-new-call",
+      "conflict": "no-new-call"
+    },
+    {
+      "operation": "normalize",
+      "mode": "LLM_ONLY",
+      "level": "JLPT_N5",
+      "locale": "id",
+      "path": "LLM_ONLY",
+      "replay": "same-execution-no-new-call",
+      "conflict": "no-new-call"
+    },
+    {
+      "operation": "normalize",
+      "mode": "SINGLE_STAGE",
+      "level": "JLPT_N5",
+      "locale": "id",
+      "path": "SINGLE_STAGE",
+      "replay": "same-execution-no-new-call",
+      "conflict": "no-new-call"
+    },
+    {
+      "operation": "normalize",
+      "mode": "ADAPTIVE",
+      "level": "JLPT_N5",
+      "locale": "id",
+      "path": "FAST",
+      "replay": "same-execution-no-new-call",
+      "conflict": "no-new-call"
+    },
+    {
+      "operation": "normalize",
+      "mode": "LLM_ONLY",
+      "level": "JLPT_N4",
+      "locale": "en",
+      "path": "LLM_ONLY",
+      "replay": "same-execution-no-new-call",
+      "conflict": "no-new-call"
+    },
+    {
+      "operation": "normalize",
+      "mode": "SINGLE_STAGE",
+      "level": "JLPT_N4",
+      "locale": "en",
+      "path": "SINGLE_STAGE",
+      "replay": "same-execution-no-new-call",
+      "conflict": "no-new-call"
+    },
+    {
+      "operation": "normalize",
+      "mode": "ADAPTIVE",
+      "level": "JLPT_N4",
+      "locale": "en",
+      "path": "DEEP",
+      "replay": "same-execution-no-new-call",
+      "conflict": "no-new-call"
+    },
+    {
+      "operation": "normalize",
+      "mode": "LLM_ONLY",
+      "level": "JLPT_N4",
+      "locale": "id",
+      "path": "LLM_ONLY",
+      "replay": "same-execution-no-new-call",
+      "conflict": "no-new-call"
+    },
+    {
+      "operation": "normalize",
+      "mode": "SINGLE_STAGE",
+      "level": "JLPT_N4",
+      "locale": "id",
+      "path": "SINGLE_STAGE",
+      "replay": "same-execution-no-new-call",
+      "conflict": "no-new-call"
+    },
+    {
+      "operation": "normalize",
+      "mode": "ADAPTIVE",
+      "level": "JLPT_N4",
+      "locale": "id",
+      "path": "FAST",
+      "replay": "same-execution-no-new-call",
+      "conflict": "no-new-call"
+    },
+    {
+      "operation": "recommend",
+      "mode": "LLM_ONLY",
+      "level": "JLPT_N5",
+      "locale": "en",
+      "path": "LLM_ONLY",
+      "replay": "same-execution-no-new-call",
+      "conflict": "no-new-call"
+    },
+    {
+      "operation": "recommend",
+      "mode": "SINGLE_STAGE",
+      "level": "JLPT_N5",
+      "locale": "en",
+      "path": "SINGLE_STAGE",
+      "replay": "same-execution-no-new-call",
+      "conflict": "no-new-call"
+    },
+    {
+      "operation": "recommend",
+      "mode": "ADAPTIVE",
+      "level": "JLPT_N5",
+      "locale": "en",
+      "path": "DEEP",
+      "replay": "same-execution-no-new-call",
+      "conflict": "no-new-call"
+    },
+    {
+      "operation": "recommend",
+      "mode": "LLM_ONLY",
+      "level": "JLPT_N5",
+      "locale": "id",
+      "path": "LLM_ONLY",
+      "replay": "same-execution-no-new-call",
+      "conflict": "no-new-call"
+    },
+    {
+      "operation": "recommend",
+      "mode": "SINGLE_STAGE",
+      "level": "JLPT_N5",
+      "locale": "id",
+      "path": "SINGLE_STAGE",
+      "replay": "same-execution-no-new-call",
+      "conflict": "no-new-call"
+    },
+    {
+      "operation": "recommend",
+      "mode": "ADAPTIVE",
+      "level": "JLPT_N5",
+      "locale": "id",
+      "path": "FAST",
+      "replay": "same-execution-no-new-call",
+      "conflict": "no-new-call"
+    },
+    {
+      "operation": "recommend",
+      "mode": "LLM_ONLY",
+      "level": "JLPT_N4",
+      "locale": "en",
+      "path": "LLM_ONLY",
+      "replay": "same-execution-no-new-call",
+      "conflict": "no-new-call"
+    },
+    {
+      "operation": "recommend",
+      "mode": "SINGLE_STAGE",
+      "level": "JLPT_N4",
+      "locale": "en",
+      "path": "SINGLE_STAGE",
+      "replay": "same-execution-no-new-call",
+      "conflict": "no-new-call"
+    },
+    {
+      "operation": "recommend",
+      "mode": "ADAPTIVE",
+      "level": "JLPT_N4",
+      "locale": "en",
+      "path": "DEEP",
+      "replay": "same-execution-no-new-call",
+      "conflict": "no-new-call"
+    },
+    {
+      "operation": "recommend",
+      "mode": "LLM_ONLY",
+      "level": "JLPT_N4",
+      "locale": "id",
+      "path": "LLM_ONLY",
+      "replay": "same-execution-no-new-call",
+      "conflict": "no-new-call"
+    },
+    {
+      "operation": "recommend",
+      "mode": "SINGLE_STAGE",
+      "level": "JLPT_N4",
+      "locale": "id",
+      "path": "SINGLE_STAGE",
+      "replay": "same-execution-no-new-call",
+      "conflict": "no-new-call"
+    },
+    {
+      "operation": "recommend",
+      "mode": "ADAPTIVE",
+      "level": "JLPT_N4",
+      "locale": "id",
+      "path": "FAST",
+      "replay": "same-execution-no-new-call",
+      "conflict": "no-new-call"
+    }
+  ]
+}

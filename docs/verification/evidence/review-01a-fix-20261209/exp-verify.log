@@ -1,0 +1,16 @@
+
+> kotoba-hub-rag@0.1.0 exp:verify
+> node --import tsx tools/exp-00/verify.ts
+
+{
+  "task": "EXP-00",
+  "status": "OFFLINE_VERIFIED_NOT_PILOT",
+  "planSha256": "2fa24be9103c5f46091af61be4e4d37ddd8a6345d055ee70a2fe0b4be9619344",
+  "scheduledParents": 72,
+  "scheduledSlots": 96,
+  "notExecuted": 96,
+  "providerCalls": 0,
+  "accountingConsumersVerified": true,
+  "paidExecutionAuthorized": false,
+  "mainFreezeReady": false
+}

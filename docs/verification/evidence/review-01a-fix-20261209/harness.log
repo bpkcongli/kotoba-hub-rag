@@ -1,0 +1,15 @@
+✔ EXP-00 planner covers 72 parents/96 slots, six balanced orders, stable IDs and isolated runtime payloads (239.566753ms)
+✔ Immutable plan rejects overwrite, options, schedule and binding tampering (321.870023ms)
+✔ Full offline HTTP schedule retains outcomes, transcripts and all EVAL-02 slots; resume dispatches zero (36849.877488ms)
+✔ Crash/transport uncertainty never resends started slots and remains UNKNOWN instead of NOT_EXECUTED (838.637119ms)
+✔ Missing runner completion with admitted in-flight execution remains UNKNOWN and retains its identity (297.95199ms)
+✔ Explicit targets bind each corpus independently, and an unconfigured observed run is rejected before dispatch (427.048161ms)
+✔ Multi-ledger export deduplicates no calls and rejects duplicate ledger handles (336.031811ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 39315.897814

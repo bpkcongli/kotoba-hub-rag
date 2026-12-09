@@ -1,0 +1,13 @@
+
+> kotoba-hub-rag@0.1.0 exp:verify
+> node --import tsx tools/exp-00/verify.ts
+
+/home/user/Testing/kotoba-hub-rag/src/modules/observability/application/aggregation.ts:383
+    throw new Error('Input agregasi accounting tidak valid');
+          ^
+
+Error: Input agregasi accounting tidak valid
+    at aggregateAccounting (/home/user/Testing/kotoba-hub-rag/src/modules/observability/application/aggregation.ts:383:11)
+    at <anonymous> (/home/user/Testing/kotoba-hub-rag/tools/exp-00/verify.ts:31:22)
+
+Node.js v24.22.1

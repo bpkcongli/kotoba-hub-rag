@@ -1,0 +1,9 @@
+
+> kotoba-hub-rag@0.1.0 exp:plan
+> node --import tsx tools/exp-00/cli.ts plan artifacts/exp-00/offline-review-01a-fixed-20261209 artifacts/exp-00/review-01a-fixed-options-20261209.json
+
+{
+  "parents": 72,
+  "slots": 96,
+  "status": "OFFLINE_PLAN_NOT_EXECUTED"
+}

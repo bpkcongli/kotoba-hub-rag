@@ -1,0 +1,84 @@
+{
+  "task": "TEST-02",
+  "selection": "--integration",
+  "runId": "2026-12-09T07-59-16-432Z-c9b7fec5",
+  "startedAt": "2026-12-09T07:59:16.432Z",
+  "node": "v24.22.1",
+  "steps": [
+    {
+      "name": "qdrant-security",
+      "command": [
+        "node",
+        "tools/rag-01/run-integration.mjs",
+        "--security"
+      ],
+      "exitCode": 0,
+      "signal": null,
+      "error": null,
+      "timedOut": false,
+      "log": "qdrant-security.log",
+      "logSha256": "8087300a82596679b34f246f467b36ed758a3479234a446f4adf1afacef80119",
+      "testSummaries": [
+        {
+          "name": "tests",
+          "count": 2
+        },
+        {
+          "name": "pass",
+          "count": 2
+        },
+        {
+          "name": "fail",
+          "count": 0
+        },
+        {
+          "name": "cancelled",
+          "count": 0
+        },
+        {
+          "name": "skipped",
+          "count": 0
+        }
+      ],
+      "integration": {
+        "task": "TEST-02",
+        "startedAt": "2026-12-09T07:59:16.465Z",
+        "project": "test02-778219-761345b3",
+        "server": {
+          "title": "qdrant - vector search engine",
+          "version": "1.20.2",
+          "commit": "23065a0bf6857c3e5da45f6c8939cc746cc0580e"
+        },
+        "clientVersion": "1.20.0",
+        "completedAt": "2026-12-09T07:59:21.950Z",
+        "exitCode": 0,
+        "cleanupSucceeded": true,
+        "image": "qdrant/qdrant:v1.20.2@sha256:c5e32ee251293d2e1f4dd34890ad75eeee5a4f3821a121d6d8b7e4323448b386",
+        "platform": "linux/amd64",
+        "loopbackOnly": true,
+        "newProviderCalls": 0
+      }
+    }
+  ],
+  "paidProviderCalls": 0,
+  "smokeExecuted": false,
+  "sourceBindings": {
+    "package.json": "a806e4314e28c7d664c04f2a1039cc62f3d1707a103088f4e824833717c68fe8",
+    "eslint.config.mjs": "ddb0e713394c37a624d610b9a8a98f9c89eb8a01612305a211d124d6a00cdc86",
+    "tools/test-02/verify.mjs": "448f3ca11b4e1a0b270feeda3e22477b67e56e6191f16cbfdbb12c6c0fb79039",
+    "tools/rag-01/run-integration.mjs": "e1e9489802f4c202fae49f757f0af5c73817f48ac886d0154c57c288a9c10e6b",
+    "tests/__fixtures__/security-fixture.ts": "790b54ccccef73ad975d69ed473695c14ac9c279b61893f95c1544a46aa52a96",
+    "tests/__fixtures__/single-stage-fixture.ts": "77e7fe977bc8abdbd14e8922ff7c8df461cfb43974543a26b29e36ca4c340fb9",
+    "tests/unit/security/http-boundaries.test.ts": "744ea82239c4f6f5d0fda79a506555c2397a36e4187b0f2a1186590867e5977b",
+    "tests/unit/security/failures.test.ts": "f723ba2d5c2de70fb99e7cd88702f4b9d8e91c052f1d5393e72c6943cb8e87d2",
+    "tests/unit/security/injection-isolation.test.ts": "db94bff71169740a1c529a078f0f5e6681ca37d4d89ab0ec7e0a8214556ac542",
+    "tests/unit/evaluation/runtime-accounting.test.ts": "b3b0eff94b9a972136ff39eae1c00538c2e8c32f32bae0cc09e3ae0cac3a355d",
+    "tests/integration/security/dependency-outage.integration.ts": "670f6bf0969557dc68df25340f2cab165aad1a40f46100d821f65e60201a03ef",
+    "src/modules/rag/interface/primary/rest/controller.ts": "3b1c7839bb5a572f66672f6b3ce3530dd21a21400020497e1fd9976d0c8a6fe5",
+    "src/modules/rag/application/generation/prompt.ts": "5b6124bd4da35d57183f513c4a85e36f875fb7d699ec309e301399c095c06f16"
+  },
+  "pinnedNode": "24.22.3",
+  "exitCode": 0,
+  "fullAcceptanceRun": false,
+  "completedAt": "2026-12-09T07:59:21.959Z"
+}

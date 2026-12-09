@@ -2,10 +2,12 @@ import assert from 'node:assert/strict';
 import { mkdtemp, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
+import { evaluateOperations } from '@eval/operational';
 import { buildReviewPackets } from '@eval02/packets';
 import { exportExperiment } from '@exp/export';
 import { createPilotPlan, writePlan, loadPlan, planHash } from '@exp/plan';
 import { ObservationStore } from '@/bootstrap/observation-store';
+import { aggregateAccounting } from '@/modules/observability/application/aggregation';
 
 const directory = await mkdtemp(join(tmpdir(), 'exp-00-verify-'));
 const registry = new ObservationStore(join(directory, 'ledger'));
@@ -26,9 +28,16 @@ try {
 
   const result = await exportExperiment(run, registry);
   const packet = await buildReviewPackets(result.packetInput);
+  const accounting = aggregateAccounting(result.accounting);
+  const operational = evaluateOperations(result.parents, result.accounting);
 
   assert.equal(result.reconciliation.counts.NOT_EXECUTED, 96);
   assert.equal(packet.summary.childSlots, 96);
+  assert.equal(Object.keys(accounting.parents).length, 72);
+  assert.deepEqual(
+    operational.modes.map((mode) => mode.scheduled),
+    [24, 24, 24],
+  );
 
   console.log(
     JSON.stringify(
@@ -40,6 +49,7 @@ try {
         scheduledSlots: plan.slots.length,
         notExecuted: 96,
         providerCalls: 0,
+        accountingConsumersVerified: true,
         paidExecutionAuthorized: false,
         mainFreezeReady: false,
       },

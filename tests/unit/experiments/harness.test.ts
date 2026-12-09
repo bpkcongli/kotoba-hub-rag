@@ -3,6 +3,7 @@ import { mkdtemp, readFile, rm, writeFile, unlink, mkdir } from 'node:fs/promise
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { test } from 'node:test';
+import { evaluateOperations } from '@eval/operational';
 import { hash } from '@eval02/package';
 import { buildReviewPackets } from '@eval02/packets';
 import { exportExperiment, writeExport } from '@exp/export';
@@ -12,6 +13,7 @@ import { config, providerResponse } from '@tests/__fixtures__/generation-fixture
 import Fastify from 'fastify';
 import { readConfig } from '@/bootstrap/config';
 import { ObservationStore } from '@/bootstrap/observation-store';
+import { aggregateAccounting } from '@/modules/observability/application/aggregation';
 import { createBaselineRunner } from '@/modules/rag/application/generation/baseline';
 import { createOperationGenerator } from '@/modules/rag/application/generation/generator';
 import type { RagService } from '@/modules/rag/application/services/rag.service';
@@ -39,6 +41,24 @@ const approve = (plan: Awaited<ReturnType<typeof createPilotPlan>>, limit = 96):
   financialCeilingUsd: null,
   provenance: 'SYNTHETIC_TEST',
 });
+
+function consumeAccounting(exported: Awaited<ReturnType<typeof exportExperiment>>) {
+  const accounting = aggregateAccounting(exported.accounting);
+  const operational = evaluateOperations(exported.parents, exported.accounting);
+
+  assert.deepEqual(
+    Object.keys(accounting.parents).sort(),
+    exported.parents.map((p) => p.parentId).sort(),
+  );
+  assert.equal(accounting.run.phases.ONLINE.callCount, exported.accounting.calls.length);
+  assert.equal(accounting.runTotal.totalUsd, null);
+  assert.deepEqual(
+    operational.modes.map((mode) => mode.scheduled),
+    [24, 24, 24],
+  );
+
+  return { accounting, operational };
+}
 
 await test('EXP-00 planner covers 72 parents/96 slots, six balanced orders, stable IDs and isolated runtime payloads', async () => {
   const plan = await createPilotPlan(options);
@@ -212,6 +232,15 @@ await test('Full offline HTTP schedule retains outcomes, transcripts and all EVA
   );
   assert.ok(exported.accounting.parents.filter((p) => p.noCallEvidenceHash !== null).length > 0);
 
+  const consumed = consumeAccounting(exported);
+
+  assert.ok(exported.parents.some((p) => p.requiredOperations.length === 2));
+  assert.ok(
+    consumed.operational.modes.some((mode) => (mode.terminalCounts.EXPECTED_REJECTION ?? 0) > 0),
+  );
+  assert.ok(consumed.operational.modes.some((mode) => (mode.terminalCounts.FAILED ?? 0) > 0));
+  assert.ok(consumed.operational.modes.some((mode) => (mode.terminalCounts.TIMEOUT ?? 0) > 0));
+
   const successful = plan.slots.find((s) =>
     exported.packetInput.observations.some(
       (o) =>
@@ -292,9 +321,12 @@ await test('Crash/transport uncertainty never resends started slots and remains 
   // Simulate process death before completion publication.
   await unlink(join(directory, 'completed', `${first.requestId}.json`));
   const before = await exportExperiment(directory, registry);
+  const consumed = consumeAccounting(before);
 
   assert.equal(before.reconciliation.counts.UNKNOWN, 1);
   assert.equal(before.reconciliation.counts.NOT_EXECUTED, 95);
+  assert.ok(consumed.operational.modes.some((mode) => mode.openParentIds.includes(first.parentId)));
+  assert.equal(consumed.accounting.parents[first.parentId]?.phases.ONLINE.cost.totalUsd, null);
 
   const resumed = await runExperiment(directory, approval, transport);
 
@@ -356,8 +388,13 @@ await test('Missing runner completion with admitted in-flight execution remains 
   assert.ok(admitted.correlation.executionId);
 
   const exported = await exportExperiment(directory, registry);
+  const consumed = consumeAccounting(exported);
 
   assert.equal(exported.reconciliation.counts.UNKNOWN, 1);
+  assert.equal(
+    consumed.accounting.parents[slot.parentId]?.phases.ONLINE.llmTokens.totalTokens.total,
+    null,
+  );
   assert.equal(
     exported.accounting.parents.filter((p) =>
       p.executionIds.includes(admitted.correlation.executionId ?? ''),

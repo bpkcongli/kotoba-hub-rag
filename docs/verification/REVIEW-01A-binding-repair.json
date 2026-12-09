@@ -1,0 +1,75 @@
+{
+  "task": "REVIEW-01A",
+  "finding": "R01A-01",
+  "date": "2026-12-09",
+  "status": "AUDITED_ACTIVE_BINDINGS_REPAIRED",
+  "priorSnapshot": "docs/verification/evidence/review-01a-fix-20261209/bindings-before.json",
+  "sourceAudit": [
+    {
+      "path": "tools/ds-01/dataset.mjs",
+      "scope": "DS-01 v3 path and child corpus equality against approved manifest; no runtime input/labels changed."
+    },
+    {
+      "path": "tools/ds-01/dataset.test.mjs",
+      "scope": "392-chunk projection and v2/v3 preservation/drift test from approved corpus amendment."
+    },
+    {
+      "path": "tests/unit/evaluation/calibration.test.ts",
+      "scope": "DS-01 v3 fixture binding, saved CLI report assertions and approved evaluator settings preservation test."
+    }
+  ],
+  "auditBasis": "Read committed source and diff 1e1a362..94e1b30; validate current intended corpus-only amendment. Prior unmatched file bytes were not retained; no cryptographic claim that drift was formatting-only. No source edits to these three files during this repair.",
+  "changes": [
+    {
+      "manifest": "research/datasets/ds-01-v3/manifest.json",
+      "path": "tools/ds-01/dataset.mjs",
+      "before": "ca4278f28ff8741f8154fcf8a630c844b1f8ab880e63663ad2fa62ac1e68775a",
+      "after": "7fd78a7247b7fde116fda034ec5ad5484ddb8794456c06dd033d8113e30898bf"
+    },
+    {
+      "manifest": "research/datasets/ds-01-v3/manifest.json",
+      "path": "tools/ds-01/dataset.test.mjs",
+      "before": "9cdb3644db45ebc2b2c200800a768c89c41716e47cba8a5a4226a67802d44114",
+      "after": "c96d3b8b83381f18494cfca79d2253b5d909bfd23ee64a43b65443b7b924f908"
+    },
+    {
+      "manifest": "research/evaluation/eval-01-v1/manifest.json",
+      "path": "research/datasets/ds-01-v3/manifest.json",
+      "before": "63952a5766f9b78fd9c9796a4e9c1bc44a5bf37d3fc48461ded01f023db5d6a2",
+      "after": "22af77cc0599f9c2c865cf90439b89b2ec306cf6e7389ce570fb45f2a6cf4020"
+    },
+    {
+      "manifest": "research/evaluation/eval-02-v1/manifest.json",
+      "path": "tools/ds-01/dataset.mjs",
+      "before": "ca4278f28ff8741f8154fcf8a630c844b1f8ab880e63663ad2fa62ac1e68775a",
+      "after": "7fd78a7247b7fde116fda034ec5ad5484ddb8794456c06dd033d8113e30898bf"
+    },
+    {
+      "manifest": "research/evaluation/eval-02-v1/manifest.json",
+      "path": "tools/ds-01/dataset.test.mjs",
+      "before": "9cdb3644db45ebc2b2c200800a768c89c41716e47cba8a5a4226a67802d44114",
+      "after": "c96d3b8b83381f18494cfca79d2253b5d909bfd23ee64a43b65443b7b924f908"
+    },
+    {
+      "manifest": "research/evaluation/eval-02-v1/manifest.json",
+      "path": "tests/unit/evaluation/calibration.test.ts",
+      "before": "9c720f91dd1bb13d84b615c941d5828dae7ab3de466d8ea7cd317872339b494c",
+      "after": "7dcfe6efcf0024a30258f8cae401b955bcd0c10a98683da18cd4b41a32b781db"
+    },
+    {
+      "manifest": "research/evaluation/eval-02-v1/manifest.json",
+      "path": "research/datasets/ds-01-v3/manifest.json",
+      "before": "63952a5766f9b78fd9c9796a4e9c1bc44a5bf37d3fc48461ded01f023db5d6a2",
+      "after": "22af77cc0599f9c2c865cf90439b89b2ec306cf6e7389ce570fb45f2a6cf4020"
+    },
+    {
+      "manifest": "research/evaluation/eval-02-v1/manifest.json",
+      "path": "research/evaluation/eval-01-v1/manifest.json",
+      "before": "c838ff6337a315ff614410e2f417466eb4e37e10e59721b3dcc61b0cec12110e",
+      "after": "9a163b77ed6be2371f11ba41290c59a35832ad5c46cca974b4cf579a2a027b87"
+    }
+  ],
+  "protocolByteIdentical": true,
+  "guardDisabled": false,
+  "historicalDatasetOrEvidenceRewritten": false
+}

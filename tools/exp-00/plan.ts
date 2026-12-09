@@ -197,7 +197,7 @@ export async function createPilotPlan(raw: PlanOptions): Promise<ExperimentPlan>
       throw new Error('Kasus pilot hilang');
     }
 
-    const parentId = `${item.case_id}/${parent.mode}/1`;
+    const parentId = `${item.case_id}:${parent.mode}:1`;
 
     for (const child of item.runtime_input.operations) {
       const slotId = `${parentId}/${child.operation}`;

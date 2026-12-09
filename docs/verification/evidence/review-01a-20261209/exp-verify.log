@@ -1,0 +1,14 @@
+
+> kotoba-hub-rag@0.1.0 exp:verify
+> node --import tsx tools/exp-00/verify.ts
+
+/home/user/Testing/kotoba-hub-rag/tools/eval-02/package.ts:39
+      throw new Error(`Binding EVAL-02 berubah: ${path}`);
+            ^
+
+Error: Binding EVAL-02 berubah: tests/unit/evaluation/calibration.test.ts
+    at verifyBindings (/home/user/Testing/kotoba-hub-rag/tools/eval-02/package.ts:39:13)
+    at async createPilotPlan (/home/user/Testing/kotoba-hub-rag/tools/exp-00/plan.ts:167:3)
+    at async <anonymous> (/home/user/Testing/kotoba-hub-rag/tools/exp-00/verify.ts:14:16)
+
+Node.js v24.22.1

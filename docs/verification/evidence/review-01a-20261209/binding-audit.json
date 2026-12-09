@@ -1,0 +1,74 @@
+{
+  "task": "REVIEW-01A",
+  "date": "2026-12-09",
+  "baselineCommit": "94e1b30fb0942cd1ab4f013b168460fa01b23334",
+  "status": "BINDING_MISMATCH_CONFIRMED",
+  "manifests": [
+    {
+      "path": "research/datasets/ds-01-v3/manifest.json",
+      "fileSha256": "63952a5766f9b78fd9c9796a4e9c1bc44a5bf37d3fc48461ded01f023db5d6a2",
+      "bindingCount": 30,
+      "mismatches": [
+        {
+          "path": "tools/ds-01/dataset.mjs",
+          "expectedSha256": "ca4278f28ff8741f8154fcf8a630c844b1f8ab880e63663ad2fa62ac1e68775a",
+          "actualSha256": "7fd78a7247b7fde116fda034ec5ad5484ddb8794456c06dd033d8113e30898bf",
+          "headBlobSha256": "7fd78a7247b7fde116fda034ec5ad5484ddb8794456c06dd033d8113e30898bf",
+          "workingCopyMatchesHead": true
+        },
+        {
+          "path": "tools/ds-01/dataset.test.mjs",
+          "expectedSha256": "9cdb3644db45ebc2b2c200800a768c89c41716e47cba8a5a4226a67802d44114",
+          "actualSha256": "c96d3b8b83381f18494cfca79d2253b5d909bfd23ee64a43b65443b7b924f908",
+          "headBlobSha256": "c96d3b8b83381f18494cfca79d2253b5d909bfd23ee64a43b65443b7b924f908",
+          "workingCopyMatchesHead": true
+        }
+      ]
+    },
+    {
+      "path": "research/evaluation/eval-01-v1/manifest.json",
+      "fileSha256": "c838ff6337a315ff614410e2f417466eb4e37e10e59721b3dcc61b0cec12110e",
+      "bindingCount": 31,
+      "mismatches": []
+    },
+    {
+      "path": "research/evaluation/eval-02-v1/manifest.json",
+      "fileSha256": "0be0bdba18e1efd646c4e11dc3ba5342e8ac57aa5254b2cfd55529fe90f529e4",
+      "bindingCount": 70,
+      "mismatches": [
+        {
+          "path": "tests/unit/evaluation/calibration.test.ts",
+          "expectedSha256": "9c720f91dd1bb13d84b615c941d5828dae7ab3de466d8ea7cd317872339b494c",
+          "actualSha256": "7dcfe6efcf0024a30258f8cae401b955bcd0c10a98683da18cd4b41a32b781db",
+          "headBlobSha256": "7dcfe6efcf0024a30258f8cae401b955bcd0c10a98683da18cd4b41a32b781db",
+          "workingCopyMatchesHead": true
+        },
+        {
+          "path": "tools/ds-01/dataset.mjs",
+          "expectedSha256": "ca4278f28ff8741f8154fcf8a630c844b1f8ab880e63663ad2fa62ac1e68775a",
+          "actualSha256": "7fd78a7247b7fde116fda034ec5ad5484ddb8794456c06dd033d8113e30898bf",
+          "headBlobSha256": "7fd78a7247b7fde116fda034ec5ad5484ddb8794456c06dd033d8113e30898bf",
+          "workingCopyMatchesHead": true
+        },
+        {
+          "path": "tools/ds-01/dataset.test.mjs",
+          "expectedSha256": "9cdb3644db45ebc2b2c200800a768c89c41716e47cba8a5a4226a67802d44114",
+          "actualSha256": "c96d3b8b83381f18494cfca79d2253b5d909bfd23ee64a43b65443b7b924f908",
+          "headBlobSha256": "c96d3b8b83381f18494cfca79d2253b5d909bfd23ee64a43b65443b7b924f908",
+          "workingCopyMatchesHead": true
+        }
+      ]
+    },
+    {
+      "path": "research/evaluation/eval-02-v1/protocol.json",
+      "fileSha256": "f083ab3787d2bebc0878bce5f5227fb5fb6773740e3650f3f5f83c17e7c3cd4e",
+      "bindingCount": 10,
+      "mismatches": []
+    }
+  ],
+  "priorDatasetFilesUnchanged": true,
+  "normalizedPilotIdentical": true,
+  "changedCorpusBindings": 24,
+  "normalizedEvaluatorProtocolIdentical": true,
+  "profileReviewRubricByteIdentical": true
+}
