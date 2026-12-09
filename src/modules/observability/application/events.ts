@@ -23,6 +23,10 @@ import type { EvidenceAssessment } from '@/modules/observability/application/eve
 import type { RetrievalTrace } from '@/modules/observability/application/event-contracts/retrieval-v1';
 import type { RoutingDecision } from '@/modules/observability/application/event-contracts/routing-v1';
 import {
+  transportCodes,
+  type TransportFailure,
+} from '@/modules/observability/application/event-contracts/transport-v1';
+import {
   evidenceEventSchema,
   validEvidenceAssessment,
 } from '@/modules/observability/application/evidence-event';
@@ -120,6 +124,7 @@ export type EventData =
       readonly providerRequestIdHash: string | null;
       readonly errorCode: string | null;
       readonly remoteOutcome: 'response_received' | 'unknown';
+      readonly transportFailure?: TransportFailure;
     } & (
       { readonly usage: null; readonly costUsd: null } | { readonly accounting: CallAccounting }
     ))
@@ -232,6 +237,19 @@ const modelProperties = {
   remoteOutcome: { enum: ['response_received', 'unknown'] },
 };
 
+const transportProperties = {
+  ...modelProperties,
+  transportFailure: object({
+    phase: { enum: ['FETCH', 'BODY'] },
+    code: { enum: transportCodes },
+  }),
+};
+
+const modelEvent = (accounting: Record<string, unknown>): object => ({
+  ...object({ ...transportProperties, ...accounting }),
+  required: [...Object.keys(modelProperties), ...Object.keys(accounting)],
+});
+
 export const traceEventSchema = object({
   schemaVersion: { enum: ['obs-01-v1', 'obs-02-v1'] },
   eventId: uuid,
@@ -268,8 +286,8 @@ export const traceEventSchema = object({
         outcome: { enum: ['SUCCESS', 'FAILED', 'TIMEOUT'] },
         code,
       }),
-      object({ ...modelProperties, usage: { type: 'null' }, costUsd: { type: 'null' } }),
-      object({ ...modelProperties, accounting: callAccountingSchema }),
+      modelEvent({ usage: { type: 'null' }, costUsd: { type: 'null' } }),
+      modelEvent({ accounting: callAccountingSchema }),
       object({
         kind: { enum: ['terminal', 'admission_rejected'] },
         outcome,

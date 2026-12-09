@@ -439,6 +439,8 @@ await test('HTTP/auth/network dan respons invalid memiliki failure eksplisit ter
     );
 
     assert.equal(attempts[0]?.errorCode, 'INVALID_RESPONSE');
+    assert.equal(attempts[0]?.remoteOutcome, 'response_received');
+    assert.equal(attempts[0]?.transportFailure, undefined);
   }
 
   const { adapter, attempts } = harness(() =>
@@ -451,6 +453,7 @@ await test('HTTP/auth/network dan respons invalid memiliki failure eksplisit ter
   );
 
   assert.equal(attempts[0]?.remoteOutcome, 'unknown');
+  assert.deepEqual(attempts[0]?.transportFailure, { phase: 'FETCH', code: 'UNCLASSIFIED' });
   assert.equal(attempts[0]?.costUsd, null);
   assert.doesNotMatch(JSON.stringify(attempts), /fixture-token|private network/);
 });
@@ -490,6 +493,8 @@ await test('deadline timeout membatalkan transport; ignored abort tetap menahan 
   await new Promise<void>((resolve) => setImmediate(resolve));
 
   assert.equal(attempts.length, 1);
+  assert.deepEqual(attempts[0]?.transportFailure, { phase: 'FETCH', code: 'LOCAL_TIMEOUT' });
+
   adapter.close();
 });
 
@@ -517,6 +522,46 @@ await test('caller abort saat streaming body menutup stream dan mencatat outcome
   assert.equal(attempts.length, 1);
   assert.equal(attempts[0]?.providerRequestId, 'stream-id');
   assert.equal(attempts[0]?.remoteOutcome, 'unknown');
+  assert.deepEqual(attempts[0]?.transportFailure, { phase: 'BODY', code: 'CANCELLED' });
+});
+
+await test('transport cause allowlist is bounded and never exposes raw network details', async () => {
+  const cyclic = new Error('private cycle');
+  cyclic.cause = cyclic;
+
+  for (const [cause, code] of [
+    [
+      Object.assign(new Error('private address/token'), { code: 'UND_ERR_CONNECT_TIMEOUT' }),
+      'UND_ERR_CONNECT_TIMEOUT',
+    ],
+    [Object.assign(new Error('private dns name'), { code: 'ENOTFOUND' }), 'ENOTFOUND'],
+    [
+      Object.assign(new Error('private tls details'), { code: 'CERT_HAS_EXPIRED' }),
+      'CERT_HAS_EXPIRED',
+    ],
+    [
+      Object.assign(new Error('private message'), { code: 'hf-secret-arbitrary-code' }),
+      'UNCLASSIFIED',
+    ],
+    [cyclic, 'UNCLASSIFIED'],
+  ] as const) {
+    const { adapter, attempts } = harness(() =>
+      Promise.reject(new TypeError('fetch failed', { cause })),
+    );
+
+    await assert.rejects(
+      adapter.embedding.embed(['query'], 'query', context()),
+      errorCode('PROVIDER_UNAVAILABLE'),
+    );
+
+    assert.equal(attempts.length, 1);
+    assert.deepEqual(attempts[0]?.transportFailure, { phase: 'FETCH', code });
+    assert.equal(attempts[0]?.httpStatus, null);
+    assert.equal(attempts[0]?.remoteOutcome, 'unknown');
+    assert.doesNotMatch(JSON.stringify(attempts), /private|hf-secret|fetch failed/);
+
+    adapter.close();
+  }
 });
 
 await test('input, expired deadline dan pre-abort tidak mengirim attempt', async () => {

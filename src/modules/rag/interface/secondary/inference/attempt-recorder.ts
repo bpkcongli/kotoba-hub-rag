@@ -132,6 +132,14 @@ export function recordHfAttempt(
         attempt.providerRequestId === null ? null : hashValue(attempt.providerRequestId),
       errorCode: attempt.errorCode,
       remoteOutcome: attempt.remoteOutcome,
+      ...(attempt.transportFailure === undefined
+        ? {}
+        : {
+            transportFailure: {
+              phase: attempt.transportFailure.phase,
+              code: attempt.transportFailure.code,
+            },
+          }),
       accounting,
     },
     attempt.durationMs,

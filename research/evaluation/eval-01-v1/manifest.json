@@ -33,7 +33,7 @@
     "research/evaluation/eval-01-v1/fixture-dataset.json": "b61bb5d8181ec571c8fa10be008e7b50a7845707fb69740e22662a6ce6984f6a",
     "research/evaluation/eval-01-v1/metric-policy.json": "d6f31263f6a683a7d0fe148fbcde19256c073ab4d1e28aafd06042812156db3f",
     "src/modules/observability/application/aggregation.ts": "fda64111d98a803e879f03edcd38123e02b7bad9e7763248b0366ffd6ea2eab0",
-    "src/modules/observability/application/events.ts": "3f119d288691010bf346ea53a7ec3918099605d6c2aad6eb377c781ffcb74518",
+    "src/modules/observability/application/events.ts": "fbbd5fd71d2409c7fbe411d9da80e76ac5516b89f18ed2e0d2d12c829a9834a5",
     "src/modules/observability/domain/accounting-types.ts": "67dff7b7d4b3b0dcb37647a690401eff3c36209bee601df95a740b064b1edd1f",
     "tests/__fixtures__/offline-evaluation-fixture.ts": "ef0d9ff55f2ac74b4ea6429368e60cdb3af9d49e8c2fb137bd30e1f8e85c82a7",
     "tests/unit/evaluation/batch.test.ts": "2cfeafc3001b8cea5e6b9fbfb5d1722f4f3fc2af8678bccb1d254f1a37dd6941",
@@ -51,7 +51,8 @@
     "tools/eval-01/trace.ts": "a36cf604b587d4f97cbaacac67a192dff54fe3518725c4a17ede055af84fb7da",
     "tools/eval-01/verify.mjs": "baeaa039886c79d75a7b5c9a65b44d28008e3f073bf4ad5ee898a3009ca1ea94",
     "research/evaluation/eval-01-v1/corpus-refresh-binding.json": "a5d1955fa898fc482bd7f515b15465620487f1cd304a1bdcf4adb9cbdb2f3dd8",
-    "research/datasets/ds-01-v3/corpus-decision.json": "3a5503f4f87f5f68ea6bf4a5e3ae92d58617a1a47d75530feef3cc18ad5cae1e"
+    "research/datasets/ds-01-v3/corpus-decision.json": "3a5503f4f87f5f68ea6bf4a5e3ae92d58617a1a47d75530feef3cc18ad5cae1e",
+    "src/modules/observability/application/event-contracts/transport-v1.ts": "15ee58dffbb3e043ef058f7139383af5fdf2fa7ba51dcca6124289b060289d67"
   },
   "corpusRefreshBinding": "research/evaluation/eval-01-v1/corpus-refresh-binding.json",
   "corpusBindingAmendment": "research/datasets/ds-01-v3/corpus-decision.json"

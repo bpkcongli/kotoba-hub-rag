@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { once } from 'node:events';
-import { createServer } from 'node:http';
+import { createServer, type ServerResponse } from 'node:http';
 import type { AddressInfo } from 'node:net';
 import { test } from 'node:test';
 import { readHfConfig } from '@/modules/rag/infrastructure/config/hf-config';
@@ -88,4 +88,76 @@ await test('adapter memakai fetch HTTP nyata pada fixture loopback, tanpa endpoi
   assert.equal(payloads.length, 2);
   assert.equal(attempts.length, 2);
   assert.ok(attempts.every((attempt) => attempt.costUsd === null && attempt.usage === null));
+});
+
+await test('real socket disconnect before headers and during body preserves unknown outcome without hidden retry', async (t) => {
+  for (const phase of ['FETCH', 'BODY'] as const) {
+    await t.test(phase, async (t) => {
+      let requests = 0;
+      let serverResponse: ServerResponse | undefined;
+      const fixture = createServer((request, response) => {
+        requests++;
+
+        if (phase === 'FETCH') {
+          request.socket.destroy();
+        } else {
+          serverResponse = response;
+          response.setHeader('content-type', 'application/json');
+          response.setHeader('x-request-id', 'partial-body');
+          response.write('[');
+        }
+      });
+
+      fixture.listen(0, '127.0.0.1');
+      await once(fixture, 'listening');
+      t.after(async () => {
+        fixture.closeAllConnections();
+        await new Promise<void>((resolve) => fixture.close(() => resolve()));
+      });
+
+      const address = fixture.address() as AddressInfo;
+      const config = readHfConfig({ HF_INFERENCE_ENABLED: 'true', HF_TOKEN: 'fixture-token' });
+      const attempts: InferenceAttempt[] = [];
+
+      assert.ok(config);
+
+      const adapter = createHfInference(config, {
+        fetch: async (_url, init) => {
+          const response = await globalThis.fetch(`http://127.0.0.1:${address.port}`, init);
+
+          // Drop the socket only once the real client has received the response headers.
+          serverResponse?.destroy();
+
+          return response;
+        },
+        onAttempt: (attempt) => {
+          attempts.push(attempt);
+
+          return Promise.resolve();
+        },
+      });
+      t.after(() => adapter.close());
+
+      await assert.rejects(
+        adapter.embedding.embed(['query'], 'query', {
+          executionId: 'socket-fixture',
+          signal: new AbortController().signal,
+          deadlineAt: new Date(Date.now() + 10000).toISOString(),
+        }),
+        { code: 'PROVIDER_UNAVAILABLE' },
+      );
+
+      assert.equal(requests, 1);
+      assert.equal(attempts.length, 1);
+      assert.equal(attempts[0]?.httpStatus, phase === 'FETCH' ? null : 200);
+      assert.deepEqual(attempts[0]?.transportFailure, { phase, code: 'UND_ERR_SOCKET' });
+      assert.equal(attempts[0]?.remoteOutcome, 'unknown');
+      assert.equal(attempts[0]?.costUsd, null);
+      assert.equal(attempts[0]?.usage, null);
+      assert.doesNotMatch(
+        JSON.stringify(attempts),
+        /fixture-token|127\.0\.0\.1|socket-fixture-private/,
+      );
+    });
+  }
 });

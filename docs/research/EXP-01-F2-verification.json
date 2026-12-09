@@ -1,0 +1,233 @@
+{
+  "task": "EXP01-F2",
+  "date": "2026-12-09",
+  "status": "INVESTIGATION_AND_DIAGNOSTICS_OFFLINE_VERIFIED",
+  "runtimeReadiness": "NOT_READY_FOR_MAIN",
+  "dependencies": [
+    "EXP-01",
+    "INF-02",
+    "ADP-03",
+    "OBS-01",
+    "OBS-02"
+  ],
+  "node": "v24.22.1",
+  "bundledUndici": "7.30.1",
+  "pinnedNode": "v24.22.3",
+  "pinnedNodeTested": false,
+  "providerCalls": 0,
+  "databaseWrites": 0,
+  "persistentIndexWrites": 0,
+  "historicalCohortModified": false,
+  "historicalRootCauseConfirmed": false,
+  "liveHfRecoveryVerified": false,
+  "historicalEvidence": {
+    "sourceManifest": "research/experiments/exp-01-v1/manifest.json",
+    "sourceManifestSha256": "cd5e99442cf08aa97aa5bf10dd3c520c599eed4f5e41ff8ec608ac3cfa4cd917",
+    "archiveChecks": {
+      "privateArtifacts": {
+        "checked": 16,
+        "mismatches": []
+      },
+      "exportFileHashes": {
+        "checked": 9,
+        "mismatches": []
+      }
+    },
+    "eventsParsed": 1034,
+    "attemptCount": 143,
+    "historicalFailures": [
+      {
+        "caseId": "pilot-005",
+        "mode": "SINGLE_STAGE",
+        "operation": "generate",
+        "executionId": "144e3ef8-dfee-462e-8da7-18233a62538f",
+        "attemptId": "bfe2cd63-631f-4e42-bcfc-8bf154c9f11d",
+        "timestamp": "2026-12-09T09:16:10.307Z",
+        "durationMs": 10185.851512999972,
+        "httpStatus": null,
+        "providerRequestIdHash": null,
+        "errorCode": "PROVIDER_UNAVAILABLE",
+        "remoteOutcome": "unknown",
+        "retryKind": "INITIAL",
+        "usage": null,
+        "costTotalUsd": null,
+        "diagnosticAvailable": false,
+        "runnerBudgetMs": 119990,
+        "terminal": {
+          "kind": "terminal",
+          "outcome": "FAILED",
+          "code": "INFERENCE_FAILED",
+          "traceComplete": true
+        }
+      },
+      {
+        "caseId": "pilot-014",
+        "mode": "ADAPTIVE",
+        "operation": "evaluate",
+        "executionId": "518d32ff-7ac9-44cb-993a-c78fedb8b060",
+        "attemptId": "2c493360-77ae-4fb5-8422-b76922c66a24",
+        "timestamp": "2026-12-09T09:16:20.515Z",
+        "durationMs": 10473.828358999977,
+        "httpStatus": null,
+        "providerRequestIdHash": null,
+        "errorCode": "PROVIDER_UNAVAILABLE",
+        "remoteOutcome": "unknown",
+        "retryKind": "INITIAL",
+        "usage": null,
+        "costTotalUsd": null,
+        "diagnosticAvailable": false,
+        "runnerBudgetMs": 119991,
+        "terminal": {
+          "kind": "terminal",
+          "outcome": "FAILED",
+          "code": "INFERENCE_FAILED",
+          "traceComplete": true
+        }
+      }
+    ],
+    "historicalHfTimeoutMs": 15000,
+    "sourceHashes": {
+      "artifacts/exp-01/pilot-local-20261209/export/events.json": "20d1088b338339fa4105fc548d5e04ff94b9c88f1227e054bffdc4dabff63f57",
+      "artifacts/exp-01/pilot-local-20261209/server-config.json": "8d4ac55d1e3dea75fe2a774f5245dbe00fbc6289ba5b3c25b2e8b4dd66bc091d",
+      "artifacts/exp-01/pilot-local-20261209/plan.json": "c9dcf87ef4b327fea9d535643841b2816d627eea388f447be10e660195554ef5"
+    }
+  },
+  "checks": [
+    {
+      "command": "node --import tsx --test --test-concurrency=2 --test-reporter=tap 'tests/unit/**/*.test.ts'",
+      "exitCode": 0,
+      "tests": 982,
+      "passed": 982,
+      "failed": 0,
+      "providerPolicy": "Fixtures/loopback only; no .env"
+    },
+    {
+      "command": "npm run typecheck",
+      "exitCode": 0
+    },
+    {
+      "command": "npm run lint",
+      "exitCode": 0
+    },
+    {
+      "command": "npm run architecture:check",
+      "exitCode": 0
+    },
+    {
+      "command": "npm run contracts:check",
+      "exitCode": 0
+    },
+    {
+      "command": "npm run build",
+      "exitCode": 0
+    },
+    {
+      "command": "npm run exp:verify",
+      "exitCode": 0
+    },
+    {
+      "command": "npm run eval:check",
+      "exitCode": 0
+    },
+    {
+      "command": "npm run eval02:verify",
+      "exitCode": 0
+    },
+    {
+      "command": "prettier --check <berkas EXP01-F2>",
+      "exitCode": 0
+    },
+    {
+      "command": "git diff --check",
+      "exitCode": 0
+    },
+    {
+      "command": "npm run format:check",
+      "exitCode": 1,
+      "existingUnmodifiedFailure": ".github/modernize/.runtime/agent-hooks/guardModernizeDelegation.mjs"
+    }
+  ],
+  "behavior": {
+    "diagnostic": "Optional model_attempt.transportFailure with FETCH/BODY phase and allowlisted code",
+    "causeTraversalMaxDepth": 8,
+    "unknownOrUnclassifiedAggregate": "UNCLASSIFIED",
+    "rawErrorsPersisted": false,
+    "invalidCompleteJson": "INVALID_RESPONSE / response_received",
+    "interruptedBody": "PROVIDER_UNAVAILABLE / unknown, HTTP status retained if received",
+    "unknownNetworkRetry": "None, even with opt-in HTTP retries",
+    "transientHttpRetryExhaustion": {
+      "statuses": [
+        429,
+        503
+      ],
+      "providerRetryBudget": 2,
+      "actualCalls": 3,
+      "accountedOncePerAttempt": true
+    },
+    "localTimeout": "DEADLINE_EXCEEDED, diagnostic LOCAL_TIMEOUT",
+    "callerCancellation": "CANCELLED, diagnostic CANCELLED",
+    "ignoredAbort": "Caller terminates, slot held until actual transport settles; no late success or additional accounting",
+    "providerModelFallback": false,
+    "healthInference": false,
+    "historicalEventsParsed": 1034,
+    "historicalAttemptsParsed": 143,
+    "strictDiagnosticSchema": true
+  },
+  "activeBindingRefresh": [
+    {
+      "path": "src/modules/observability/application/events.ts",
+      "before": "3f119d288691010bf346ea53a7ec3918099605d6c2aad6eb377c781ffcb74518",
+      "after": "fbbd5fd71d2409c7fbe411d9da80e76ac5516b89f18ed2e0d2d12c829a9834a5"
+    },
+    {
+      "path": "src/modules/observability/application/event-contracts/transport-v1.ts",
+      "before": null,
+      "after": "15ee58dffbb3e043ef058f7139383af5fdf2fa7ba51dcca6124289b060289d67"
+    },
+    {
+      "manifest": "research/evaluation/eval-02-v1/manifest.json",
+      "path": "research/evaluation/eval-01-v1/manifest.json",
+      "before": "9a163b77ed6be2371f11ba41290c59a35832ad5c46cca974b4cf579a2a027b87",
+      "after": "cf0d9c2dd786e6b326b94caebce2598562083a5a65021d0d340546999211628e"
+    }
+  ],
+  "executionNotes": [
+    "Loopback suite initially blocked by sandbox; approved escalated execution used fixture tokens and temporary local HTTP servers only.",
+    "First full run: 981/982 passed; immutable plan test detected source/manifest changes made while suite ran. Final run used stable source/bindings and passed 982/982.",
+    "EVAL-01/EVAL-02 checks first detected stale source/manifest checksums; only active dependency bindings were refreshed.",
+    "Historical EXP-01 manifests/results, prior-ds01-v2 snapshots and archival verification files were not rewritten.",
+    "Aggregate npm run check was not claimed successful; global format check remains blocked by existing Modernize formatting."
+  ],
+  "review": {
+    "independentArtifactVerification": false,
+    "limitation": "Subagent audit had no filesystem/terminal tools; parent inspected source/artifacts and ran checks."
+  },
+  "officialReference": {
+    "url": "https://undici.nodejs.org/api/Errors",
+    "accessedDate": "2026-12-09",
+    "scope": "Client error categories only; not historical provider outage evidence."
+  },
+  "remaining": [
+    "HF live verification requires separate authorized scope/budget and a new pilot version.",
+    "Historical DNS/TLS/network/socket/provider root cause cannot be recovered from the retained cause-free attempts.",
+    "EXP01-F3/F4 and research readiness/freeze gates remain separate."
+  ],
+  "fileSha256": {
+    "ARCHITECTURE.md": "dc2d596f02c7a2daa962df0bc373a9018c3bbe160648953c46251f2277062baa",
+    "PRD.md": "932ce8c07203a3f50251cfc52104ead04ff1b5203b81aa4aaa7300f13fa08345",
+    "TASK_BREAKDOWN.md": "6f2f99bbd01d933f1cc0bbface0bf059d433a514a303a8d0093b31e47b13e086",
+    "docs/inference/INF-02-adapter.md": "28c4d0245be5a54dce42bd3c5139fad94be77cfad126cc0658f9b34bdedd70c9",
+    "research/evaluation/eval-01-v1/manifest.json": "cf0d9c2dd786e6b326b94caebce2598562083a5a65021d0d340546999211628e",
+    "research/evaluation/eval-02-v1/manifest.json": "391392f1cb64df4cc3b334151b47d1bdb559a515563a0e08fdad299f14a6c201",
+    "src/modules/observability/application/events.ts": "fbbd5fd71d2409c7fbe411d9da80e76ac5516b89f18ed2e0d2d12c829a9834a5",
+    "src/modules/observability/application/public.ts": "99bf0812d6eadd87ebcd8461e25e4f5b7cdabd47bd99151e2b007022e6221aaf",
+    "src/modules/rag/interface/secondary/inference/attempt-recorder.ts": "8ba750d036ab54139431a8ba0d95201099f15eea4fe053f10790aa0bcc3295c1",
+    "src/modules/rag/interface/secondary/inference/hf-inference.ts": "f138ad6375d1a34c05207727965645760bb778a9e29e4de4031ad2cb8c5c0907",
+    "tests/unit/adapters/hf-http.test.ts": "7e9c4dbbdd9c34031474c73978baa882772d23441753d0a9e289a7d162b378c9",
+    "tests/unit/adapters/hf-inference.test.ts": "198ca18234f053e872218ac6afc3d405f51867e3e79eb0226e79444e6eb8fd32",
+    "tests/unit/pipelines/execution.test.ts": "ad4b77198690f98f50797332b2a87f35b293b66dbd8c8fc10c79446bbdec0ea0",
+    "src/modules/observability/application/event-contracts/transport-v1.ts": "15ee58dffbb3e043ef058f7139383af5fdf2fa7ba51dcca6124289b060289d67",
+    "src/modules/rag/interface/secondary/inference/transport-failure.ts": "6b00f2255931913586e3a3288a83bddceaa471a737fb7f02d7000f49089209d0",
+    "docs/research/EXP-01-F2-hf-transport.md": "c9ceeebe09adef9a17a18b6d0df4125faa46d4a1ee6feedfd7fa720c9898fd77"
+  }
+}

@@ -55,3 +55,8 @@ export {
   parseGeneratorTranscript,
   transcriptRecord,
 } from '@/modules/observability/application/generator-transcript';
+
+export {
+  transportCodes,
+  type TransportFailure,
+} from '@/modules/observability/application/event-contracts/transport-v1';

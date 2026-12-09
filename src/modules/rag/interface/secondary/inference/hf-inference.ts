@@ -6,10 +6,12 @@ import {
   parseHfEmbeddings,
   parseHfScores,
 } from '@/modules/knowledge/application/public';
+import type { TransportFailure } from '@/modules/observability/application/public';
 import type { RerankerPort } from '@/modules/rag/application/ports/inference';
 import type { Evidence } from '@/modules/rag/domain/models/evidence';
 import type { HfConfig } from '@/modules/rag/infrastructure/config/hf-config';
 import { readHfConfig } from '@/modules/rag/infrastructure/config/hf-config';
+import { transportFailure } from '@/modules/rag/interface/secondary/inference/transport-failure';
 import type { Clock } from '@/shared/clock';
 import { InferenceError, type InferenceErrorCode } from '@/shared/errors/inference-error';
 import { systemClock } from '@/shared/system-clock';
@@ -46,6 +48,8 @@ export interface InferenceAttempt {
   readonly remoteOutcome: 'response_received' | 'unknown';
 
   readonly usage: null;
+
+  readonly transportFailure?: TransportFailure;
 
   readonly costUsd: null;
 
@@ -131,11 +135,11 @@ function retryAfter(value: string | null, now: number): number | null {
   return Number.isFinite(ms) ? Math.max(0, ms) : null;
 }
 
-async function readJson(
+async function readBody(
   response: Response,
   maxBytes: number,
   signal: AbortSignal,
-): Promise<unknown> {
+): Promise<string> {
   if (response.body === null) {
     throw new InferenceError('INVALID_RESPONSE');
   }
@@ -170,13 +174,7 @@ async function readJson(
       chunks.push(value);
     }
 
-    const body = Buffer.concat(chunks).toString('utf8');
-
-    try {
-      return JSON.parse(body) as unknown;
-    } catch {
-      throw new InferenceError('INVALID_RESPONSE');
-    }
+    return Buffer.concat(chunks).toString('utf8');
   } finally {
     signal.removeEventListener('abort', cancel);
     // Do not let an uncooperative stream hold up cancellation or the caller's deadline.
@@ -295,6 +293,8 @@ export function createHfInference(config: HfConfig, dependencies: HfDependencies
     let responseReceived = false;
     let failure: InferenceError | null = null;
     let value: T | undefined;
+    let phase: TransportFailure['phase'] = 'FETCH';
+    let diagnostic: TransportFailure | undefined;
 
     const cancelled = (): InferenceError =>
       new InferenceError(
@@ -331,15 +331,23 @@ export function createHfInference(config: HfConfig, dependencies: HfDependencies
           );
         }
 
-        const body = await readJson(response, settings.maxResponseBytes, signal);
+        phase = 'BODY';
+
+        const body = await readBody(response, settings.maxResponseBytes, signal);
 
         responseReceived = true;
 
         try {
-          return parse(body);
+          return parse(JSON.parse(body) as unknown);
         } catch {
           throw new InferenceError('INVALID_RESPONSE');
         }
+      } catch (error: unknown) {
+        if (!(error instanceof InferenceError) && !signal.aborted) {
+          diagnostic = transportFailure(error, phase);
+        }
+
+        throw error;
       } finally {
         active--;
       }
@@ -358,6 +366,13 @@ export function createHfInference(config: HfConfig, dependencies: HfDependencies
     try {
       value = await Promise.race([work, aborted]);
     } catch (error: unknown) {
+      if (signal.aborted) {
+        diagnostic = Object.freeze({
+          phase,
+          code: context.signal.aborted || lifetime.signal.aborted ? 'CANCELLED' : 'LOCAL_TIMEOUT',
+        });
+      }
+
       failure = signal.aborted
         ? cancelled()
         : error instanceof InferenceError
@@ -387,6 +402,7 @@ export function createHfInference(config: HfConfig, dependencies: HfDependencies
       remoteOutcome: responseReceived ? 'response_received' : 'unknown',
       usage: null,
       costUsd: null,
+      ...(diagnostic === undefined ? {} : { transportFailure: diagnostic }),
       ...(context.accounting === undefined ? {} : { accountingContext: context.accounting }),
     });
 

@@ -482,6 +482,121 @@ await test('auth/refusal/unknown network and invalid provider output do not trig
   }
 });
 
+await test('HF transport failures terminate both RAG modes with one accounted unknown attempt even with retries enabled', async (t) => {
+  for (const path of ['SINGLE_STAGE', 'FAST', 'DEEP'] as const) {
+    let calls = 0;
+    const state = await setupMode(t, path, {
+      executionPolicy: enabled(),
+      hfFetch: () => {
+        calls++;
+
+        return Promise.reject(
+          new TypeError('private fetch failure', {
+            cause: Object.assign(new Error('private socket'), { code: 'ECONNRESET' }),
+          }),
+        );
+      },
+    });
+    const id = await admit(state.observations, 'generate', state.request);
+
+    await assert.rejects(state.run('generate', state.request, id, signal), {
+      code: 'INFERENCE_FAILED',
+    });
+
+    const events = await trace(state.directory, id);
+    const attempts = events.filter((event) => event.data.kind === 'model_attempt');
+    const attempt = attempts[0];
+
+    assert.equal(calls, 1);
+    assert.equal(state.requests.search.length, 0);
+    assert.equal(state.requests.generation.length, 0);
+    assert.equal(events.filter((event) => event.data.kind === 'retry_scheduled').length, 0);
+    assert.equal(attempts.length, 1);
+    assert.ok(attempt?.data.kind === 'model_attempt' && 'accounting' in attempt.data);
+    assert.equal(attempt.correlation.mode, state.request.mode);
+    assert.deepEqual(attempt.data.transportFailure, { phase: 'FETCH', code: 'ECONNRESET' });
+    assert.equal(attempt.data.remoteOutcome, 'unknown');
+    assert.equal(attempt.data.accounting.retryKind, 'INITIAL');
+    assert.equal(attempt.data.accounting.usage, null);
+    assert.equal(attempt.data.accounting.cost.kind, 'PER_CALL');
+    assert.ok(attempt.data.accounting.cost.kind === 'PER_CALL');
+    assert.equal(attempt.data.accounting.cost.totalUsd, null);
+    assert.equal((await state.observations.exportAccounting()).input.calls.length, 1);
+    assert.ok(
+      events.some(
+        (event) =>
+          event.data.kind === 'terminal' &&
+          event.data.outcome === 'FAILED' &&
+          event.data.traceComplete,
+      ),
+    );
+
+    const { transportFailure: _diagnostic, ...legacy } = attempt.data;
+
+    assert.equal(_diagnostic.code, 'ECONNRESET');
+    assert.doesNotThrow(() => parseTraceEvent({ ...attempt, data: legacy }));
+    assert.throws(() =>
+      parseTraceEvent({
+        ...attempt,
+        data: { ...attempt.data, transportFailure: { phase: 'FETCH', code: 'private-host' } },
+      }),
+    );
+    assert.throws(() =>
+      parseTraceEvent({
+        ...attempt,
+        data: {
+          ...attempt.data,
+          transportFailure: { phase: 'FETCH', code: 'ECONNRESET', message: 'private' },
+        },
+      }),
+    );
+  }
+});
+
+await test('HF transient HTTP exhaustion respects retry budget and accounts each actual attempt once', async (t) => {
+  for (const status of [429, 503]) {
+    let calls = 0;
+    const state = await setupMode(t, 'SINGLE_STAGE', {
+      executionPolicy: enabled(),
+      hfFetch: () => {
+        calls++;
+
+        return Promise.resolve(Response.json({}, { status }));
+      },
+    });
+    const id = await admit(state.observations, 'generate', state.request);
+
+    await assert.rejects(state.run('generate', state.request, id, signal), {
+      code: 'INFERENCE_FAILED',
+    });
+
+    const events = await trace(state.directory, id);
+    const attempts = events.flatMap((event) =>
+      event.data.kind === 'model_attempt' ? [event.data] : [],
+    );
+
+    assert.equal(calls, 3);
+    assert.equal(attempts.length, 3);
+    assert.equal(new Set(attempts.map((attempt) => attempt.attemptId)).size, 3);
+    assert.equal(events.filter((event) => event.data.kind === 'retry_scheduled').length, 2);
+    assert.ok(
+      attempts.every(
+        (attempt) =>
+          attempt.httpStatus === status &&
+          attempt.remoteOutcome === 'response_received' &&
+          attempt.transportFailure === undefined,
+      ),
+    );
+    assert.deepEqual(
+      attempts.map((attempt) => 'accounting' in attempt && attempt.accounting.retryKind),
+      ['INITIAL', 'PROVIDER_RETRY', 'PROVIDER_RETRY'],
+    );
+    assert.equal((await state.observations.exportAccounting()).input.calls.length, 3);
+    assert.equal(state.requests.search.length, 0);
+    assert.equal(state.requests.generation.length, 0);
+  }
+});
+
 await test('deadline after domain generation prevents success and preserves paid attempt accounting', async (t) => {
   let elapsed = 0;
   const timer = { now: () => clock.now(), monotonicMs: () => elapsed };
