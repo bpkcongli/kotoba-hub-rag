@@ -1,12 +1,22 @@
 import assert from 'node:assert/strict';
 import { readFile, writeFile } from 'node:fs/promises';
 import { absoluteAgreement } from '@eval02/icc';
-import { datasetRoot, hash, loadPilot, readJson, root, verifyBindings } from '@eval02/package';
+import {
+  datasetRoot,
+  hash,
+  loadPilot,
+  loadPilotReadiness,
+  readJson,
+  root,
+  verifyBindings,
+} from '@eval02/package';
 import { selectReview } from '@eval02/sampling';
 
 await verifyBindings();
 
 const pilot = await loadPilot();
+const readiness = await loadPilotReadiness(pilot);
+const judgeConfig = await readJson(`${root}/judge-config.json`);
 const plan = selectReview(
   pilot.cases.map((row) => ({
     caseId: row.case_id,
@@ -26,8 +36,9 @@ assert.ok(handCalculation.value !== null && Math.abs(handCalculation.value - 10 
 
 const report = {
   task: 'EVAL-02',
-  date: '2026-12-05',
-  status: 'OFFLINE_INSTRUMENT_VERIFIED_CALIBRATION_AND_RESEARCHER_DECISIONS_PENDING',
+  date: '2026-12-09',
+  status: 'OFFLINE_INSTRUMENT_VERIFIED_CALIBRATION_PENDING',
+  ...readiness,
   node: process.version,
   manifestSha256: hash(await readFile(`${root}/manifest.json`)),
   dataset: {
@@ -47,7 +58,7 @@ const report = {
           ).length,
         0,
       ),
-    researcherSignoff: 'PENDING',
+    researcherSignoff: readiness.datasetReview,
     sourceManifest: await readJson(`${datasetRoot}/manifest.json`),
   },
   arithmeticFixture: {
@@ -68,8 +79,8 @@ const report = {
   providerCalls: 0,
   paidCalls: 0,
   databaseWrites: 0,
-  researcherMethodDecision: 'PENDING',
-  judgeConfiguration: 'MODEL_SELECTED_PENDING_CALIBRATION',
+  researcherMethodDecision: readiness.instrumentApproval,
+  judgeConfiguration: judgeConfig,
   judgeModel: 'gpt-6.1-sol',
   judgeClient: 'CODEX',
   judgeExecutionMode: 'MANUAL_SEPARATE_CODEX_SESSION',
@@ -77,12 +88,15 @@ const report = {
   actualModelSmokePerformed: false,
   finalCalibrationApproved: false,
   taskAcceptanceComplete: false,
+  pilotInstrumentAcceptanceComplete: readiness.instrumentApproval === 'APPROVED_FOR_PILOT',
+  pilotRunAuthorized: false,
+  paidExecutionAuthorized: false,
   mainFreezeReady: false,
 };
 
 if (process.argv.includes('--write')) {
   await writeFile(
-    'docs/research/EVAL-02-verification.json',
+    'docs/research/EVAL-02A-verification-20261209.json',
     JSON.stringify(report, null, 2) + '\n',
   );
 }

@@ -4,6 +4,8 @@ Versi aktif kini [DS-01 v2](../../research/datasets/ds-01-v2/manifest.json), den
 
 Tanggal: 28 November 2026. Status: **artefak kandidat tersedia dan diverifikasi offline; review peneliti belum dilakukan**. Dependensi RES-01, DATA-01, dan CON-01 terpenuhi. Input mengikuti kontrak internal CON-01 dan mapper HTTP camelCase API-01. Policy grading mengikuti UC-02 yang telah disetujui. Dataset belum dipakai untuk tuning atau inference; penelitian belum freeze.
 
+Pembaruan 9 Desember 2026: seluruh 24 entri review DS-01 v2 telah disetujui oleh ADR. [EVAL-02A](EVAL-02A-pilot-readiness.md) mencatat persetujuan instrumen untuk pilot; hasil review per kasus dipertahankan. Qrels final, applicability/estimand utama dan freeze tetap memerlukan gate masing-masing. Status pending pada uraian historis di bawah tidak menggantikan catatan review terbaru.
+
 ## Artefak dan batas penggunaan
 
 | Artefak | Isi |

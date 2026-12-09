@@ -1,0 +1,103 @@
+{
+  "task": "EVAL-02A",
+  "date": "2026-12-09",
+  "status": "PILOT_INSTRUMENT_APPROVED_AND_TARGETED_CHECKS_PASSED",
+  "researcher": "ADR",
+  "approvalRecord": "research/evaluation/eval-02-v1/protocol.json",
+  "reviewedAndApprovedCases": 24,
+  "unitTests": 960,
+  "checks": [
+    {
+      "command": "npm run check",
+      "exitCode": 1,
+      "logPath": "/tmp/eval02a-check-20261209.log",
+      "passedThrough": [
+        "inf:check",
+        "data:test",
+        "ds:check",
+        "eval:check",
+        "eval02:verify",
+        "contracts:check",
+        "architecture:check",
+        "typecheck",
+        "lint"
+      ],
+      "failureStage": "format:check",
+      "failurePath": ".github/modernize/.runtime/agent-hooks/guardModernizeDelegation.mjs",
+      "scope": "IGNORED_GENERATED_MODERNIZE_RUNTIME_OUTSIDE_EVAL02A_NOT_EDITED",
+      "logSha256": "f7238ccdb60c3bc1b28fc36d3653afca1464488cab00752ec56f342f6eed2a2a"
+    },
+    {
+      "command": "npx prettier --check tools/eval-02/package.ts tools/eval-02/packets.ts tools/eval-02/verify.ts tools/ds-01/verify.mjs tests/unit/evaluation/calibration.test.ts",
+      "exitCode": 0,
+      "logPath": "/tmp/eval02a-format-20261209.log",
+      "logSha256": "17aa973d3f004560237d9a95171210b0671deff23d61628eecf7322ff5938f20"
+    },
+    {
+      "command": "npm test",
+      "exitCode": 0,
+      "unitTests": 960,
+      "failures": 0,
+      "logPath": "/tmp/eval02a-unit-20261209.log",
+      "logSha256": "0ab852dd122545b2d86446ae86fdd2f99388205ad17d1650ec424bd6a10f6764"
+    },
+    {
+      "command": "npm run build",
+      "exitCode": 0,
+      "logPath": "/tmp/eval02a-build-20261209.log",
+      "logSha256": "98fc9f74af460e987965f00c13a0c385f47fde2189b2e8b9c275a7901a110bd2"
+    },
+    {
+      "command": "npm run eval02:prepare -- artifacts/eval-02/pilot-preparation-20261209-approved",
+      "exitCode": 0,
+      "logPath": "/tmp/eval02a-prepare-20261209.log",
+      "parentUnits": 72,
+      "childSlots": 96,
+      "observedOutputs": 0,
+      "logSha256": "8e592561089dbee4c044abe1d2d0af5da5b0230b5a23bab3c37a0f3540f3ee7f"
+    },
+    {
+      "command": "npm run eval02:verify -- --write",
+      "exitCode": 0,
+      "logPath": "/tmp/eval02a-verify-20261209.log",
+      "logSha256": "334ee96704683998db8b8a425b441d719ab830f5ab1ecfab0de522f3251ed1d0"
+    }
+  ],
+  "node": "v24.22.1",
+  "npm": "11.19.1",
+  "projectNodePin": "24.22.3",
+  "exactNodePinVerified": false,
+  "manifestSha256": "a762684924829823af63b0d4cfd2189689af29be664249a4d76f1f1aed261e0b",
+  "verificationSha256": "c8a199061b8b2623a8e89a7c761ca1283f72cb3298a636f2a50bd5a17d9b68c3",
+  "auditSha256": "cd9ad1005fcccbc8d9b20d290b8a412ce8106e8f60382c577fac764b756d8586",
+  "pilotInstrumentAcceptanceComplete": true,
+  "parentEVAL02Complete": false,
+  "actualPilotOutputs": 0,
+  "actualHumanQualityRatings": 0,
+  "actualJudgeSessions": 0,
+  "actualJudgeRatings": 0,
+  "measuredPilotICC": null,
+  "finalCalibrationApproved": false,
+  "pilotRunAuthorized": false,
+  "paidExecutionAuthorized": false,
+  "paidProviderCalls": 0,
+  "databaseWrites": 0,
+  "mainFreezeReady": false,
+  "limitations": [
+    "Full npm run check is not green because of formatting in an ignored generated Modernize runtime file outside this task; all preceding checks, formatting of changed source files, full unit suite and build passed.",
+    "Per-case dataset review is human input. It is not an observed quality rating, independent expert validation, or finalized retrieval qrels.",
+    "Manual human rating freeze/import, measured fallback capacity, judge calibration and analysis handoff remain subsequent tasks."
+  ],
+  "finalLocalChecks": {
+    "gitDiffCheck": 0,
+    "localLinksChecked": 341,
+    "activeManifestBindingsChecked": 128,
+    "protocolApprovalBindingsChecked": 9,
+    "perCaseReviewEntriesPreserved": 24
+  },
+  "finalVerificationLog": {
+    "path": "/tmp/eval02a-final-verify-20261209.log",
+    "exitCode": 0,
+    "sha256": "cf443f45af64c101557baccfb797a9e9946ff4d66d1da21a806ccf189c15c34d"
+  }
+}

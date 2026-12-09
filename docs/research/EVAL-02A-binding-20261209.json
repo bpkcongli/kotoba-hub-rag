@@ -1,0 +1,221 @@
+{
+  "task": "EVAL-02A",
+  "date": "2026-12-09",
+  "status": "APPROVAL_BINDING_AUDIT",
+  "reason": "Persetujuan eksplisit pengguna atas konfigurasi instrumen pilot; status review 24 kasus diselaraskan dan checksum tertinggal pada commit Codex manual diperbarui dengan verifikasi offline.",
+  "researcher": "ADR",
+  "decisionRecord": "research/evaluation/eval-02-v1/protocol.json",
+  "preexistingDriftReview": "Berkas paket, fixture, test dan tooling yang berbeda dari hash lama sudah berada di commit 85ffa20. Pemanggilan model/API tidak ditambahkan; sumber aktif diperiksa dan diuji ulang. Hash lama dan hash baseline committed dicatat per berkas; audit ini tidak mengklaim rekonstruksi byte yang tidak tersimpan.",
+  "invariants": {
+    "pilotDatasetBytesUnchanged": true,
+    "perCaseHumanReviewEntriesUnchanged": true,
+    "pilotScheduleAndSeedsUnchanged": true,
+    "iccFormulaThresholdAndBootstrapPolicyUnchanged": true,
+    "mainSamplingUnchanged": true,
+    "manualFallbackAndAnalysisHandoffStillPending": true,
+    "runtimeSourceChanged": false,
+    "paidExecutionAuthorized": false,
+    "pilotRunAuthorized": false,
+    "observedHumanQualityRatings": 0,
+    "actualJudgeSessions": 0,
+    "mainFreezeReady": false
+  },
+  "manifests": [
+    {
+      "manifest": "research/datasets/ds-01-v2/manifest.json",
+      "previousSha256": "6bf508ee3ad9ffb09b21e6e2bc1076f9786ba51a6db4c2582af54bb9bb71a668",
+      "currentSha256": "6ee47cb155806a24174e58cd82d3c394c91401b080b3c4ba5bf19f5c4e07f71e",
+      "changes": [
+        {
+          "path": "research/datasets/ds-01-v2/review.json",
+          "previousPinnedSha256": "af927b2eb5095213bdff19206592517da4056c7ac59c33ff13db1f119c8c42b1",
+          "baselineCommittedSha256": "af927b2eb5095213bdff19206592517da4056c7ac59c33ff13db1f119c8c42b1",
+          "currentSha256": "02bc98908e7062f207752b8be29320dfd82fce05ccdecb130d168ced979c07a0",
+          "staleBeforeThisTask": true,
+          "baselineWorkingTreeSha256": "18bde9adad9723ffaa3b25cfbdc5b86abaa51f49320b711d025894f5db5102be"
+        },
+        {
+          "path": "tools/ds-01/verify.mjs",
+          "previousPinnedSha256": "e214760f929d0ca996e9a1d063572d4942f16260974a0ffd2f7b15325fb60279",
+          "baselineCommittedSha256": "e214760f929d0ca996e9a1d063572d4942f16260974a0ffd2f7b15325fb60279",
+          "currentSha256": "cb364c5b548f88ac5acf09ebee61b1bd4a82d9bb393e0f7ba552b199c186c779",
+          "staleBeforeThisTask": false,
+          "baselineWorkingTreeSha256": "e214760f929d0ca996e9a1d063572d4942f16260974a0ffd2f7b15325fb60279"
+        }
+      ]
+    },
+    {
+      "manifest": "research/evaluation/eval-01-v1/manifest.json",
+      "previousSha256": "af9dcc3e5da8f6cc430e5f74be58d3b3cc161f3ff13584e16b907a9a4ca92626",
+      "currentSha256": "2516b73185c14ce721da6366cbc4cb22f4a30814b134810cc0f5e97b085ef5af",
+      "changes": [
+        {
+          "path": "research/datasets/ds-01-v2/manifest.json",
+          "previousPinnedSha256": "6bf508ee3ad9ffb09b21e6e2bc1076f9786ba51a6db4c2582af54bb9bb71a668",
+          "baselineCommittedSha256": "6bf508ee3ad9ffb09b21e6e2bc1076f9786ba51a6db4c2582af54bb9bb71a668",
+          "currentSha256": "6ee47cb155806a24174e58cd82d3c394c91401b080b3c4ba5bf19f5c4e07f71e",
+          "staleBeforeThisTask": false,
+          "baselineWorkingTreeSha256": "6bf508ee3ad9ffb09b21e6e2bc1076f9786ba51a6db4c2582af54bb9bb71a668"
+        }
+      ]
+    },
+    {
+      "manifest": "research/evaluation/eval-02-v1/manifest.json",
+      "previousSha256": "18780855191ed00201e3f3edef97ac1792aced60581b9909172a158516d031c2",
+      "currentSha256": "a762684924829823af63b0d4cfd2189689af29be664249a4d76f1f1aed261e0b",
+      "changes": [
+        {
+          "path": "package.json",
+          "previousPinnedSha256": "782620b8cb0ea21feb423a2312c8aeb954366523c3f65eaf79f6e549ec76ff6b",
+          "baselineCommittedSha256": "04bd740da90127a819f838eef42291f73b4fd91e8a7e8b7a783b34abf5c6780c",
+          "currentSha256": "04bd740da90127a819f838eef42291f73b4fd91e8a7e8b7a783b34abf5c6780c",
+          "staleBeforeThisTask": true,
+          "baselineWorkingTreeSha256": "04bd740da90127a819f838eef42291f73b4fd91e8a7e8b7a783b34abf5c6780c"
+        },
+        {
+          "path": "research/datasets/ds-01-v2/manifest.json",
+          "previousPinnedSha256": "6bf508ee3ad9ffb09b21e6e2bc1076f9786ba51a6db4c2582af54bb9bb71a668",
+          "baselineCommittedSha256": "6bf508ee3ad9ffb09b21e6e2bc1076f9786ba51a6db4c2582af54bb9bb71a668",
+          "currentSha256": "6ee47cb155806a24174e58cd82d3c394c91401b080b3c4ba5bf19f5c4e07f71e",
+          "staleBeforeThisTask": false,
+          "baselineWorkingTreeSha256": "6bf508ee3ad9ffb09b21e6e2bc1076f9786ba51a6db4c2582af54bb9bb71a668"
+        },
+        {
+          "path": "research/datasets/ds-01-v2/review.json",
+          "previousPinnedSha256": "af927b2eb5095213bdff19206592517da4056c7ac59c33ff13db1f119c8c42b1",
+          "baselineCommittedSha256": "af927b2eb5095213bdff19206592517da4056c7ac59c33ff13db1f119c8c42b1",
+          "currentSha256": "02bc98908e7062f207752b8be29320dfd82fce05ccdecb130d168ced979c07a0",
+          "staleBeforeThisTask": true,
+          "baselineWorkingTreeSha256": "18bde9adad9723ffaa3b25cfbdc5b86abaa51f49320b711d025894f5db5102be"
+        },
+        {
+          "path": "research/evaluation/eval-01-v1/manifest.json",
+          "previousPinnedSha256": "af9dcc3e5da8f6cc430e5f74be58d3b3cc161f3ff13584e16b907a9a4ca92626",
+          "baselineCommittedSha256": "af9dcc3e5da8f6cc430e5f74be58d3b3cc161f3ff13584e16b907a9a4ca92626",
+          "currentSha256": "2516b73185c14ce721da6366cbc4cb22f4a30814b134810cc0f5e97b085ef5af",
+          "staleBeforeThisTask": false,
+          "baselineWorkingTreeSha256": "af9dcc3e5da8f6cc430e5f74be58d3b3cc161f3ff13584e16b907a9a4ca92626"
+        },
+        {
+          "path": "research/evaluation/eval-02-v1/icc-example-input.json",
+          "previousPinnedSha256": "568ae5d652fa14b044cc6922248ed7dc4562b4a7c512b2517bcff1ca96865f09",
+          "baselineCommittedSha256": "568ae5d652fa14b044cc6922248ed7dc4562b4a7c512b2517bcff1ca96865f09",
+          "currentSha256": "261bc41aea3023cf80adc511b94c7bd88dfb8be306cc9cc9e9b4b8ed2fba4bac",
+          "staleBeforeThisTask": false,
+          "baselineWorkingTreeSha256": "568ae5d652fa14b044cc6922248ed7dc4562b4a7c512b2517bcff1ca96865f09"
+        },
+        {
+          "path": "research/evaluation/eval-02-v1/judge-config.json",
+          "previousPinnedSha256": "5d247ba61c86cd6723e16909cd722b27ba9e198f9104f3991c66ea86ac3f57f2",
+          "baselineCommittedSha256": "5d247ba61c86cd6723e16909cd722b27ba9e198f9104f3991c66ea86ac3f57f2",
+          "currentSha256": "0f76a4064a62ff5b1b419c2b37ef671fefac9ba5702ea6476a11ac3a4ed0eb2f",
+          "staleBeforeThisTask": false,
+          "baselineWorkingTreeSha256": "5d247ba61c86cd6723e16909cd722b27ba9e198f9104f3991c66ea86ac3f57f2"
+        },
+        {
+          "path": "research/evaluation/eval-02-v1/pilot-plan.json",
+          "previousPinnedSha256": "71654bf8958858723963ad896fa98f94b32f569d39c6e13594500ad14d6c2346",
+          "baselineCommittedSha256": "71654bf8958858723963ad896fa98f94b32f569d39c6e13594500ad14d6c2346",
+          "currentSha256": "0fb2ed8db5da99a7fad99eb3749c3e99f389150fd793f425471b1b118c782cdb",
+          "staleBeforeThisTask": false,
+          "baselineWorkingTreeSha256": "71654bf8958858723963ad896fa98f94b32f569d39c6e13594500ad14d6c2346"
+        },
+        {
+          "path": "research/evaluation/eval-02-v1/protocol.json",
+          "previousPinnedSha256": "d2ca38b10dbc32e10747b1c73b2a444aa43ded3b63bfcbbea8541042d3ad52ba",
+          "baselineCommittedSha256": "d2ca38b10dbc32e10747b1c73b2a444aa43ded3b63bfcbbea8541042d3ad52ba",
+          "currentSha256": "44485bf9ccd9eaf5909277f70380e6625ac5e65f62cbeb52b9c46682d7fcbac3",
+          "staleBeforeThisTask": false,
+          "baselineWorkingTreeSha256": "d2ca38b10dbc32e10747b1c73b2a444aa43ded3b63bfcbbea8541042d3ad52ba"
+        },
+        {
+          "path": "research/evaluation/eval-02-v1/rubric.json",
+          "previousPinnedSha256": "bdb2c796dbe0beeba66238fc4fbbc65a6a59577aab6709b37f963fac626ff5de",
+          "baselineCommittedSha256": "bdb2c796dbe0beeba66238fc4fbbc65a6a59577aab6709b37f963fac626ff5de",
+          "currentSha256": "2b6ccea22be2e8e8ecc15f3920f0025cef3de0c73de739ac8f2738d4d5b69b80",
+          "staleBeforeThisTask": false,
+          "baselineWorkingTreeSha256": "bdb2c796dbe0beeba66238fc4fbbc65a6a59577aab6709b37f963fac626ff5de"
+        },
+        {
+          "path": "tests/__fixtures__/judge-fixture.ts",
+          "previousPinnedSha256": "8d8db2e246aa288097d9bca41d3a39ed7cc1c30ac8654128d6b4c6a21d80cb1f",
+          "baselineCommittedSha256": "f2fa10429e7548743c726b35f5606aeb88c9bac0cd352593db14c4b35a6f0707",
+          "currentSha256": "f2fa10429e7548743c726b35f5606aeb88c9bac0cd352593db14c4b35a6f0707",
+          "staleBeforeThisTask": true,
+          "baselineWorkingTreeSha256": "f2fa10429e7548743c726b35f5606aeb88c9bac0cd352593db14c4b35a6f0707"
+        },
+        {
+          "path": "tests/unit/evaluation/calibration.test.ts",
+          "previousPinnedSha256": "6dc6a07f2e4e12de9e15d4ef8312e71c3e67759b0e741cc9f3d087b7c3c284d1",
+          "baselineCommittedSha256": "6dc6a07f2e4e12de9e15d4ef8312e71c3e67759b0e741cc9f3d087b7c3c284d1",
+          "currentSha256": "216766cda695dcb3a302ee162207f6b6bbb7fa098cc9b7acdc6881bbe48a8261",
+          "staleBeforeThisTask": false,
+          "baselineWorkingTreeSha256": "6dc6a07f2e4e12de9e15d4ef8312e71c3e67759b0e741cc9f3d087b7c3c284d1"
+        },
+        {
+          "path": "tests/unit/evaluation/judge.test.ts",
+          "previousPinnedSha256": "5d4afd33fc85f0cbeb035efcd8293e2965321466c51e92a94cb4373e68395a61",
+          "baselineCommittedSha256": "d63edd7bb3f1c7c48890598358fac3eb43448292f22035e814601347b02b5380",
+          "currentSha256": "d63edd7bb3f1c7c48890598358fac3eb43448292f22035e814601347b02b5380",
+          "staleBeforeThisTask": true,
+          "baselineWorkingTreeSha256": "d63edd7bb3f1c7c48890598358fac3eb43448292f22035e814601347b02b5380"
+        },
+        {
+          "path": "tests/unit/evaluation/packets.test.ts",
+          "previousPinnedSha256": "ff7034c7e8389d9408c78af4710d25708a564b6a73a70e6bbc857c11b58ec9f4",
+          "baselineCommittedSha256": "4984004729fdcd3281c72c8ffbfbb8366a36312246839efc3cb70606fe80e86c",
+          "currentSha256": "4984004729fdcd3281c72c8ffbfbb8366a36312246839efc3cb70606fe80e86c",
+          "staleBeforeThisTask": true,
+          "baselineWorkingTreeSha256": "4984004729fdcd3281c72c8ffbfbb8366a36312246839efc3cb70606fe80e86c"
+        },
+        {
+          "path": "tools/ds-01/verify.mjs",
+          "previousPinnedSha256": "e214760f929d0ca996e9a1d063572d4942f16260974a0ffd2f7b15325fb60279",
+          "baselineCommittedSha256": "e214760f929d0ca996e9a1d063572d4942f16260974a0ffd2f7b15325fb60279",
+          "currentSha256": "cb364c5b548f88ac5acf09ebee61b1bd4a82d9bb393e0f7ba552b199c186c779",
+          "staleBeforeThisTask": false,
+          "baselineWorkingTreeSha256": "e214760f929d0ca996e9a1d063572d4942f16260974a0ffd2f7b15325fb60279"
+        },
+        {
+          "path": "tools/eval-02/judge-run.ts",
+          "previousPinnedSha256": "e7d953bc2cfc7cd613b0be60349a29a92811c52a21e10079383b919e499998ab",
+          "baselineCommittedSha256": "32ce013dc3d1e0950c3ed5d85afc0df3d1eb5f2367a14faf7e72a37c87367677",
+          "currentSha256": "32ce013dc3d1e0950c3ed5d85afc0df3d1eb5f2367a14faf7e72a37c87367677",
+          "staleBeforeThisTask": true,
+          "baselineWorkingTreeSha256": "32ce013dc3d1e0950c3ed5d85afc0df3d1eb5f2367a14faf7e72a37c87367677"
+        },
+        {
+          "path": "tools/eval-02/package.ts",
+          "previousPinnedSha256": "e5b37c30b14dcfb7df0290f0dc1d6d1e626520ac9dbb5c97aa42ec9089509e86",
+          "baselineCommittedSha256": "30c91f9c8ab3de42a6b8801cbc780c7116e1e71aa620496b8e2286f5d1775f89",
+          "currentSha256": "2ac461acadf115fbfb40c6e9d7301663c3402755b42cf148e8a69bf19b4c8c96",
+          "staleBeforeThisTask": true,
+          "baselineWorkingTreeSha256": "30c91f9c8ab3de42a6b8801cbc780c7116e1e71aa620496b8e2286f5d1775f89"
+        },
+        {
+          "path": "tools/eval-02/packets.ts",
+          "previousPinnedSha256": "05cdab2713589928784242b0f7dd02136072b9459e18e9f7e7b4f42c7d990cdc",
+          "baselineCommittedSha256": "8e4a5e7a75085bc25e1e205c725621232b3fc750002de297b47c2a8fc8d3ceac",
+          "currentSha256": "5a61c3a6aeebdc22b7ff2e2c0f509ab47b73ac2bd89188e70d92a307f1170597",
+          "staleBeforeThisTask": true,
+          "baselineWorkingTreeSha256": "8e4a5e7a75085bc25e1e205c725621232b3fc750002de297b47c2a8fc8d3ceac"
+        },
+        {
+          "path": "tools/eval-02/verify.ts",
+          "previousPinnedSha256": "7cd7f69de2214ca322329d92d55f075bb368dc91a9a1b98e84b1df757e703ebd",
+          "baselineCommittedSha256": "7cd7f69de2214ca322329d92d55f075bb368dc91a9a1b98e84b1df757e703ebd",
+          "currentSha256": "0fed6a549e37f4633ad8e8bd5c5856bddf1c7a5c09edd4404a84a2bebe9e2759",
+          "staleBeforeThisTask": false,
+          "baselineWorkingTreeSha256": "7cd7f69de2214ca322329d92d55f075bb368dc91a9a1b98e84b1df757e703ebd"
+        }
+      ]
+    }
+  ],
+  "historicalEvidencePreserved": [
+    "docs/research/EVAL-02-verification.json",
+    "docs/research/EVAL-02-codex-verification-20261205.json",
+    "docs/research/EVAL-02-codex-binding-20261205.json",
+    "docs/research/DS-01-verification-v2.json",
+    "docs/research/EVAL-01-verification.json"
+  ]
+}

@@ -10,6 +10,8 @@ Versi 0.33 · 30 November 2026 · Status: desain dengan fondasi runtime BOOT-01 
 
 [Lanjutan EVAL-02, 5 Desember 2026](docs/research/EVAL-02-judge-adapter.md) memakai **Codex GPT-6.1 Sol pada sesi terpisah**, sesuai koreksi pengguna: ekspor paket anonim, penilaian manual di Codex, lalu impor JSON dengan binding task/config dan validasi rating. Jalur pemanggilan Responses API langsung telah digantikan; tooling tidak menjalankan model. Usage/biaya internal Codex yang tidak teramati tetap null. Seluruh 72 parent/96 slot pilot dipertahankan; contoh sintetis bukan hasil pilot. Rating manusia/ICC aktual dan acceptance belum tersedia; EVAL-02 tetap terbuka.
 
+[Persetujuan EVAL-02A, 9 Desember 2026](docs/research/EVAL-02A-pilot-readiness.md) menerima konfigurasi instrumen untuk pilot setelah review 24 kasus oleh ADR. Rubric/prompt/schema, Codex GPT-6.1 Sol medium, satu repetition pilot, ICC/CI dan sampling disetujui; seed serta aturan metode dipertahankan. EVAL-02B tetap menunggu output/rating/ICC aktual. Persetujuan instrumen tidak menjalankan pilot, memberi izin inference berbayar, memfinalkan qrels atau membekukan penelitian.
+
 ## 1. Dasar keputusan
 
 Urutan acuan adalah kebutuhan penelitian pada [PRD](PRD.md) dan draf TA, kontrak aplikasi yang benar-benar terpasang, kemudian referensi engineering. Konflik memerlukan pencatatan keputusan, bukan penggantian kontrak diam-diam.

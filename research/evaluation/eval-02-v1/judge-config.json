@@ -1,6 +1,6 @@
 {
   "schemaVersion": "eval-02-judge-config-v1",
-  "status": "MODEL_SELECTED_PENDING_CALIBRATION",
+  "status": "CONFIGURED_FOR_PILOT",
   "purpose": "JUDGE_ONLY_SEPARATE_FROM_ONLINE_GENERATOR",
   "provider": "openai",
   "endpoint": null,
@@ -31,7 +31,7 @@
     "statement": "Judge menggunakan Codex dengan GPT-6.1 Sol; paket dinilai di sesi Codex terpisah lalu hasil JSON diimpor. Bukan pemanggilan Responses API langsung.",
     "outputsAndHumanRatings": "Belum tersedia pada assignment ini"
   },
-  "parameterDecision": "REASONING_MEDIUM_PROPOSED_BEFORE_PILOT_OTHER_SETTINGS_UNOBSERVED",
+  "parameterDecision": "REASONING_MEDIUM_APPROVED_FOR_PILOT_OTHER_SETTINGS_UNOBSERVED",
   "client": "CODEX",
   "executionMode": "MANUAL_SEPARATE_CODEX_SESSION",
   "providerRetriesObservable": false,
@@ -42,5 +42,11 @@
     "humanScoresAllowed": false,
     "modelSelectionVerification": "OPERATOR_ATTESTATION_NOT_PROVIDER_ATTESTATION"
   },
-  "costPolicy": "CODEX_USAGE_UNOBSERVED_NULL_NO_API_TOKEN_PRICE_ESTIMATE"
+  "costPolicy": "CODEX_USAGE_UNOBSERVED_NULL_NO_API_TOKEN_PRICE_ESTIMATE",
+  "pilotApproval": {
+    "date": "2026-12-09",
+    "reviewer": "ADR",
+    "record": "research/evaluation/eval-02-v1/protocol.json",
+    "scope": "MANUAL_CODEX_CONFIGURATION_NOT_CALIBRATION_OR_PAID_RUN_AUTHORIZATION"
+  }
 }

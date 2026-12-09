@@ -6,6 +6,8 @@ Pembaruan 5 Desember 2026: pengguna mengoreksi pilihan menjadi **Codex dengan GP
 
 Perbaikan CI pada tanggal yang sama: delapan checksum tooling/config pada manifest belum mengikuti whitespace dan urutan konfigurasi yang sudah di-commit. [Audit binding](EVAL-02-binding-repair-20261130.json) merekam hash lama/baru serta bukti bahwa mengembalikan whitespace/urutan sebelumnya menghasilkan checksum lama secara persis. Hanya delapan checksum diselaraskan; 51 binding lain cocok. Source, dataset, rubric, prompt, protokol dan index tetap sama. Verifier tetap strict dan CI tidak melakukan rehash otomatis. Bukti verifikasi awal di bawah dipertahankan sebagai snapshot historis; [hasil pemeriksaan perbaikan](EVAL-02-binding-repair-20261130-checks.json) memakai manifest yang diperbarui.
 
+Pembaruan 9 Desember 2026: peneliti telah menyetujui konfigurasi instrumen pilot setelah review 24 kasus DS-01. [Catatan EVAL-02A](EVAL-02A-pilot-readiness.md) memuat scope persetujuan, binding dan pemeriksaan terbaru. EVAL-02B tetap menunggu output/rating/ICC aktual; uraian usulan dan pending di bagian bertanggal 30 November merupakan riwayat sebelum persetujuan.
+
 ## Deliverable dan binding
 
 | Artefak | Isi dan batas |

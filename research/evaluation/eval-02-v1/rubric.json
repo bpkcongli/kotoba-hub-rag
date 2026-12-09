@@ -1,6 +1,6 @@
 {
   "schemaVersion": "eval-02-rubric-v1",
-  "status": "CANDIDATE_PENDING_RESEARCHER_AND_PILOT",
+  "status": "APPROVED_FOR_PILOT_PENDING_EMPIRICAL_CALIBRATION",
   "supersedesForScoring": "research/datasets/ds-01-v2/rubric.json",
   "datasetLabelsModified": false,
   "primaryComponents": [
@@ -101,5 +101,11 @@
   "failures": "Expected rejection tanpa domain output => N/A. FAILED/TIMEOUT/UNKNOWN/NOT_EXECUTED atau rating hilang => NE. Tidak ada semantic 0 otomatis.",
   "aggregation": "Use evaluateQualityChild/Parent EVAL-01. Normalize difficulty N/A; onboarding Q null tanpa reweight. Parent component mean hanya bila seluruh required children applicable dan scoreable.",
   "emptyProfileSignals": "profile_alignment N/A dengan alasan bila tidak ada sinyal profil yang relevan; bukan skor satu otomatis.",
-  "humanValidation": "PENDING"
+  "humanValidation": "RUBRIC_APPROVED_FOR_PILOT_BY_RESEARCHER",
+  "pilotApproval": {
+    "date": "2026-12-09",
+    "reviewer": "ADR",
+    "record": "research/evaluation/eval-02-v1/protocol.json",
+    "scope": "INSTRUMENT_USE_ONLY_NOT_OBSERVED_OUTPUT_VALIDATION"
+  }
 }

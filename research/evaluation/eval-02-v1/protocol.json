@@ -1,13 +1,13 @@
 {
   "schemaVersion": "eval-02-protocol-v1",
-  "status": "PROPOSED_PENDING_RESEARCHER",
+  "status": "APPROVED_FOR_PILOT_CALIBRATION_PENDING",
   "date": "2026-11-30",
   "datasetVersion": "ds-01-pilot-v2",
   "calibrationSplit": "PILOT_ONLY",
   "pilot": {
     "cases": 24,
     "repetitions": 1,
-    "repetitionStatus": "PROPOSED_NOT_RUN_AUTHORIZATION",
+    "repetitionStatus": "APPROVED_FOR_PILOT_NOT_RUN_AUTHORIZATION",
     "parentUnits": 72,
     "childSlots": 96,
     "ratingsObserved": 0,
@@ -31,7 +31,7 @@
       "replicates": 10000,
       "seed": "eval-02-v1-icc-bootstrap-proposed-20261130",
       "undefinedReplicatePolicy": "WITHHOLD_CI_IF_ANY_UNDEFINED_AND_REPORT_COUNTS",
-      "policyStatus": "CONSERVATIVE_PROPOSAL_REQUIRES_RESEARCHER",
+      "policyStatus": "APPROVED_FOR_PILOT_BY_RESEARCHER",
       "includes": "All actually rated modes/repetitions/children within sampled case. Never invent unreviewed repetitions.",
       "familyDependence": "DS02 family/overlap audit required before main freeze; case bootstrap does not resolve cross-case family dependence."
     }
@@ -72,7 +72,43 @@
     "diagnostics": "Paired differences; choose paired t/Wilcoxon from preregistered assumptions, not favorable p; symmetry/ties/zeros/degenerate handling and sensitivity locked EXP02.",
     "testsImplementedHere": false
   },
-  "researcherDecision": null,
+  "researcherDecision": {
+    "status": "APPROVED_FOR_PILOT",
+    "date": "2026-12-09",
+    "reviewer": "ADR",
+    "source": "EXPLICIT_USER_APPROVAL_IN_CODEX_CONVERSATION",
+    "statement": "Saya menyetujui konfigurasi instrumen untuk pilot yang sudah didefinisikan di protocol.json",
+    "approvedProposalSha256": "d2ca38b10dbc32e10747b1c73b2a444aa43ded3b63bfcbbea8541042d3ad52ba",
+    "scope": [
+      "REFERENCE_AND_RUBRIC_FOR_PILOT",
+      "JUDGE_PROMPT_AND_RESPONSE_SCHEMA",
+      "CODEX_GPT_6_1_SOL_MEDIUM_ISOLATED_SESSION_PER_PACKET",
+      "PILOT_ONE_REPETITION_THREE_MODES",
+      "ICC_A_1_AND_CI_POLICY",
+      "MAIN_STRATIFIED_REVIEW_SAMPLING_PLAN",
+      "HUMAN_RATINGS_FROZEN_BEFORE_JUDGE_DISCLOSURE",
+      "APPLICABILITY_MISSING_FAILURE_AND_UNKNOWN_ACCOUNTING"
+    ],
+    "pending": [
+      "ACTUAL_PILOT_EXECUTION_AND_OUTPUT_RATINGS",
+      "JUDGE_CALIBRATION_AND_MANUAL_FALLBACK_CAPACITY_EVAL02B",
+      "ANALYSIS_HANDOFF_DECISIONS_AND_MAIN_FREEZE_EXP02",
+      "FINAL_RETRIEVAL_QRELS"
+    ],
+    "instrumentBindings": {
+      "research/datasets/ds-01-v2/pilot.json": "63ccdf9973d2b8d7ec02d7f493d0dd2daa17093fd600b75aecd3a389d93547e8",
+      "research/datasets/ds-01-v2/review.json": "02bc98908e7062f207752b8be29320dfd82fce05ccdecb130d168ced979c07a0",
+      "research/evaluation/eval-02-v1/rubric.json": "2b6ccea22be2e8e8ecc15f3920f0025cef3de0c73de739ac8f2738d4d5b69b80",
+      "research/evaluation/eval-02-v1/judge-config.json": "0f76a4064a62ff5b1b419c2b37ef671fefac9ba5702ea6476a11ac3a4ed0eb2f",
+      "research/evaluation/eval-02-v1/judge-prompt.txt": "c7abc949147716520aec5eef43f62305f9c982838e36373d5bfe82881072a44d",
+      "tools/eval-02/judge-response.schema.json": "11f08bf4a64498ddbf75c5840b1a8beb649d0215341b7fcef652e27023809843",
+      "research/evaluation/eval-02-v1/pilot-plan.json": "0fb2ed8db5da99a7fad99eb3749c3e99f389150fd793f425471b1b118c782cdb",
+      "research/evaluation/eval-01-v1/metric-policy.json": "d6f31263f6a683a7d0fe148fbcde19256c073ab4d1e28aafd06042812156db3f",
+      "research/evaluation/eval-01-v1/applicability.json": "5cb30876a8f16f00d753d0c712993f6779b76d165f49bc540407d38bf1a509a9"
+    }
+  },
   "humanValidation": false,
-  "mainFreezeReady": false
+  "mainFreezeReady": false,
+  "pilotRunAuthorized": false,
+  "paidExecutionAuthorized": false
 }

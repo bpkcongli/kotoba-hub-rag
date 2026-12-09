@@ -2,7 +2,7 @@
   "schema_version": "ds-01-manifest-v1",
   "dataset_version": "ds-01-pilot-v2",
   "task": "DS-01",
-  "status": "AUTHORED_CANDIDATE_PENDING_RESEARCHER",
+  "status": "RESEARCHER_REVIEWED_FOR_PILOT_NOT_FROZEN",
   "created_date": "2026-11-29",
   "experiment_frozen": false,
   "main_split_status": "NOT_AUTHORED_DS02",
@@ -30,7 +30,7 @@
     "parent_count": 8
   },
   "runtime_input_format": "Internal CON-01 payload; materialize envelope lalu mapper HTTP API-01 camelCase. Tidak membaca evaluation/profiles/review.",
-  "researcher_signoff": "PENDING",
+  "researcher_signoff": "APPROVED_FOR_PILOT_CASE_REVIEW",
   "pilot_run_authorized": false,
   "paid_calls": 0,
   "database_writes": 0,
@@ -49,7 +49,7 @@
     "research/datasets/ds-01-v2/evidence-map.json": "6ce42798608cc14bc4f41b2c6cdc87d2fa4c3442c0008bb44b3c56265bec32d3",
     "research/datasets/ds-01-v2/pilot.json": "63ccdf9973d2b8d7ec02d7f493d0dd2daa17093fd600b75aecd3a389d93547e8",
     "research/datasets/ds-01-v2/profiles.json": "9a5553bf168d4f9f716b7db149a32d4dd40f518db4cc64313e51a30513fce1de",
-    "research/datasets/ds-01-v2/review.json": "af927b2eb5095213bdff19206592517da4056c7ac59c33ff13db1f119c8c42b1",
+    "research/datasets/ds-01-v2/review.json": "02bc98908e7062f207752b8be29320dfd82fce05ccdecb130d168ced979c07a0",
     "research/datasets/ds-01-v2/rubric.json": "5bca9533a34760d29cabfe87ac05f9fc4e9f0bc1842936340afb147585100a81",
     "research/rubrics/uc-02-v3/bundle.json": "e437414b83779a496a2f937174db96f199c1e1b84cfe77dace94e4e618d02adf",
     "research/rubrics/uc-02-v3/guidance-en.json": "56e110e64da85d4141352beaffb4bbded89ed61286f8d8a4e9ccd4e9de86c4f9",
@@ -63,7 +63,7 @@
     "tools/ds-01/dataset.mjs": "16b308492cf7fff00f210f1d8b94fe8a45b964e1338779497e4718728cf8d42e",
     "tools/ds-01/dataset.test.mjs": "da33c3304f31d559c35891f66bf0f40bca3d7d5faf3d88f3e77571fee250c630",
     "tools/ds-01/refresh.mjs": "38b6af49a2bfae98add3b1d2168bdac71f1fe150732ed67f7b49f7177beef6f5",
-    "tools/ds-01/verify.mjs": "e214760f929d0ca996e9a1d063572d4942f16260974a0ffd2f7b15325fb60279"
+    "tools/ds-01/verify.mjs": "cb364c5b548f88ac5acf09ebee61b1bd4a82d9bb393e0f7ba552b199c186c779"
   },
   "reference_sources": {
     "thesis_path": "docs/Andrian_41522120004_TA_Draft.docx",
@@ -88,5 +88,13 @@
     "source_universe": 2986,
     "corpus_content_approval_is_not_dataset_signoff": true,
     "final_qrels_require_expanded_universe_review": true
+  },
+  "review_approval": {
+    "date": "2026-12-09",
+    "reviewer": "ADR",
+    "approved_cases": 24,
+    "record": "research/datasets/ds-01-v2/review.json",
+    "final_qrels_adjudication_asserted": false,
+    "embedded_human_review": "Historical authoring fields in pilot.json remain PENDING; review.json is the completed researcher review record."
   }
 }

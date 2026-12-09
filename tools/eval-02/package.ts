@@ -111,10 +111,86 @@ export async function loadPilot(): Promise<PilotDataset> {
   return raw;
 }
 
+export function pilotReadiness(
+  protocolRaw: unknown,
+  reviewRaw: unknown,
+  caseIds: readonly string[],
+) {
+  const protocol = object(protocolRaw);
+  const review = object(reviewRaw);
+  const rows = Array.isArray(review.cases) ? review.cases.map(object) : [];
+  const approvedCases = rows.filter(
+    (row) =>
+      row.decision === 'APPROVED' &&
+      typeof row.reviewer === 'string' &&
+      row.reviewer.trim().length > 0 &&
+      typeof row.reviewed_at === 'string' &&
+      Number.isFinite(Date.parse(row.reviewed_at)),
+  );
+  const datasetApproved =
+    review.status === 'APPROVED' &&
+    caseIds.length > 0 &&
+    rows.length === caseIds.length &&
+    approvedCases.length === caseIds.length &&
+    new Set(rows.map((row) => row.case_id)).size === caseIds.length &&
+    rows.every((row) => caseIds.includes(String(row.case_id)));
+  const approved = protocol.status === 'APPROVED_FOR_PILOT_CALIBRATION_PENDING';
+  const decision =
+    protocol.researcherDecision === null ? null : object(protocol.researcherDecision);
+
+  if (
+    approved &&
+    (!datasetApproved ||
+      decision?.status !== 'APPROVED_FOR_PILOT' ||
+      typeof decision.reviewer !== 'string' ||
+      !decision.reviewer.trim() ||
+      typeof decision.date !== 'string' ||
+      !Number.isFinite(Date.parse(decision.date)) ||
+      protocol.humanValidation !== false ||
+      protocol.mainFreezeReady !== false ||
+      protocol.pilotRunAuthorized !== false ||
+      protocol.paidExecutionAuthorized !== false)
+  ) {
+    throw new Error(
+      'Persetujuan instrumen pilot memerlukan review lengkap dan batas otorisasi jelas',
+    );
+  }
+
+  return {
+    instrumentApproval: approved ? 'APPROVED_FOR_PILOT' : 'PENDING_RESEARCHER',
+    datasetReview: datasetApproved ? 'APPROVED' : 'PENDING_RESEARCHER',
+    approvedCases: approvedCases.length,
+    decisionDate: approved ? decision?.date : null,
+    repetitionDecision: object(protocol.pilot).repetitionStatus,
+  };
+}
+
+export async function loadPilotReadiness(pilot: PilotDataset) {
+  const protocol = object(await readJson(`${root}/protocol.json`));
+  const readiness = pilotReadiness(
+    protocol,
+    await readJson(`${datasetRoot}/review.json`),
+    pilot.cases.map((row) => row.case_id),
+  );
+
+  if (readiness.instrumentApproval === 'APPROVED_FOR_PILOT') {
+    const bindings = object(object(protocol.researcherDecision).instrumentBindings);
+
+    for (const [path, expected] of Object.entries(bindings)) {
+      if (typeof expected !== 'string' || expected !== hash(await readFile(path))) {
+        throw new Error(`Instrumen berbeda dari persetujuan pilot: ${path}`);
+      }
+    }
+  }
+
+  return readiness;
+}
+
 export async function preparePilot(directory: string) {
   await verifyBindings();
 
   const pilot = await loadPilot();
+  const readiness = await loadPilotReadiness(pilot);
   const cases = pilot.cases.map((row) => ({
     caseId: row.case_id,
     split: row.split,
@@ -159,14 +235,16 @@ export async function preparePilot(directory: string) {
 
   const summary = {
     schemaVersion: 'eval-02-pilot-preparation-v1',
-    status: 'OFFLINE_TEMPLATE_PENDING_OUTPUTS_RATINGS_AND_RESEARCHER',
+    status: 'OFFLINE_TEMPLATE_PENDING_OUTPUTS_AND_RATINGS',
+    ...readiness,
     datasetVersion: pilot.dataset_version,
     datasetSha256: hash(await readFile(`${datasetRoot}/pilot.json`)),
     rubricSha256: hash(await readFile(`${root}/rubric.json`)),
     judgeConfigSha256: hash(await readFile(`${root}/judge-config.json`)),
     protocolSha256: hash(await readFile(`${root}/protocol.json`)),
     repetitions: 1,
-    repetitionDecision: 'PROPOSED_NOT_PILOT_RUN_AUTHORIZATION',
+    pilotRunAuthorized: false,
+    paidExecutionAuthorized: false,
     cases: cases.length,
     parentUnits: units.length,
     childSlots: units.reduce((sum, row) => sum + row.operations.length, 0),

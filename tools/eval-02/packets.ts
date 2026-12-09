@@ -10,6 +10,7 @@ import {
   hash,
   loadCalibrationSettings,
   loadPilot,
+  loadPilotReadiness,
   readJson,
   root,
   verifyBindings,
@@ -412,7 +413,9 @@ export async function buildReviewPackets(raw: unknown) {
       providerCalls: 0,
       blindingLimitation:
         'Domain text/context may reveal treatment; transcript provenance is exporter attestation, not independently verified.',
-      researcherSignoff: 'PENDING',
+      ...(await loadPilotReadiness(pilot)),
+      pilotRunAuthorized: false,
+      paidExecutionAuthorized: false,
       finalCalibrationApproved: false,
     },
   };

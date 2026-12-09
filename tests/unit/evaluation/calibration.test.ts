@@ -8,7 +8,7 @@ import { absent, measured } from '@eval/metric';
 import { qualityComponents, type Ratings } from '@eval/quality';
 import { deriveJudgeRatings, pendingRatings, type JudgeAssessment } from '@eval02/assessment';
 import { absoluteAgreement, agreementReport, type AgreementRow } from '@eval02/icc';
-import { loadPilot, preparePilot, verifyBindings } from '@eval02/package';
+import { loadPilot, pilotReadiness, preparePilot, verifyBindings } from '@eval02/package';
 import {
   blindReview,
   complexities,
@@ -362,6 +362,11 @@ await test('EVAL02 actual DS01 v2 preparation retains all24 cases/72 parents/96 
   assert.equal(result.childSlots, 96);
   assert.equal(result.observedOutputs, 0);
   assert.equal(result.providerCalls, 0);
+  assert.equal(result.instrumentApproval, 'APPROVED_FOR_PILOT');
+  assert.equal(result.approvedCases, 24);
+  assert.equal(result.finalCalibrationApproved, false);
+  assert.equal(result.pilotRunAuthorized, false);
+  assert.equal(result.paidExecutionAuthorized, false);
   assert.doesNotMatch(
     human,
     /pilot-00|ADAPTIVE|SINGLE_STAGE|LLM_ONLY|expected_route|complexity|secret|judge/,
@@ -369,6 +374,39 @@ await test('EVAL02 actual DS01 v2 preparation retains all24 cases/72 parents/96 
   assert.match(mapping, /pilot-008/);
   assert.match(mapping, /pilot-024/);
   await assert.rejects(preparePilot(out), { code: 'EEXIST' });
+});
+
+await test('Pilot instrument approval rejects incomplete review and execution authorization', async () => {
+  const protocol: unknown = JSON.parse(
+    await readFile('research/evaluation/eval-02-v1/protocol.json', 'utf8'),
+  );
+  const review = JSON.parse(await readFile('research/datasets/ds-01-v2/review.json', 'utf8')) as {
+    cases: { decision: string }[];
+  };
+  const pilot = await loadPilot();
+  const ids = pilot.cases.map((row) => row.case_id);
+
+  const complete = pilotReadiness(protocol, review, ids);
+  const incomplete = structuredClone(review);
+  incomplete.cases.pop();
+
+  assert.equal(complete.instrumentApproval, 'APPROVED_FOR_PILOT');
+  assert.throws(() => pilotReadiness(protocol, incomplete, ids));
+
+  const unapproved = structuredClone(review);
+  const first = unapproved.cases[0];
+
+  assert.ok(first);
+
+  first.decision = 'NEEDS_REVISION';
+
+  assert.throws(() => pilotReadiness(protocol, unapproved, ids));
+  assert.throws(() =>
+    pilotReadiness({ ...(protocol as object), paidExecutionAuthorized: true }, review, ids),
+  );
+  assert.throws(() =>
+    pilotReadiness({ ...(protocol as object), humanValidation: true }, review, ids),
+  );
 });
 
 await test('EVAL02 CLI computes synthetic ICC but rejects main data, stale bindings and overwrites', async (t) => {
