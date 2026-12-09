@@ -1,0 +1,152 @@
+{
+  "task": "EXP01-F1-LIVE-SMOKE",
+  "date": "2026-12-09",
+  "runId": "evaluate-smoke-20261209-01",
+  "status": "PASS_OPENAI_ACCEPTED_DOMAIN_VALID_OUTPUT",
+  "runtimeReadiness": "NOT_READY_FOR_MAIN",
+  "node": "v24.22.1",
+  "pinnedNodeTested": false,
+  "planSha256": "e0caa9a13497fe86c641e41a4a223e32a4b008d170b74e3ab69b10a7a1b11a49",
+  "authorization": "Permintaan pengguna pada sesi ini untuk testing hit OpenAI; dua request sintetis EN/ID dengan batas scope dan reservasi tarif tersimpan sebelum eksekusi.",
+  "endpoint": "https://api.openai.com/v1/responses",
+  "requestedModel": "gpt-5.6-terra",
+  "servedModelAliases": [
+    "gpt-5.6-terra"
+  ],
+  "servedRevisionVerified": false,
+  "schemaName": "FreeResponseAssessmentV2",
+  "schemaSha256": "6cd54c047cd491c37b0a8dff91a56345ffad26f3f0703b18c67a19c79e5725e9",
+  "promptSha256": "2900c04376278557414b934add78bd884362aabea13cde9e5f924ba3d1334f9b",
+  "scope": {
+    "mode": "LLM_ONLY",
+    "maxCalls": 2,
+    "actualCalls": 2,
+    "concurrency": 1,
+    "maxOutputTokensPerCall": 1024,
+    "deadlineMsPerCall": 30000,
+    "maxTariffReservationUsd": "0.15",
+    "conservativeEstimatedTariffCeilingUsd": "0.079011",
+    "providerRetries": 0,
+    "schemaRetries": 0,
+    "hfCalls": 0,
+    "qdrantCalls": 0,
+    "databaseWrites": 0,
+    "publicDeployment": false
+  },
+  "observed": {
+    "domainValidSuccess": 2,
+    "failed": 0,
+    "unknown": 0,
+    "modelAttempts": 2,
+    "transcripts": 2,
+    "unaccountedAttemptIds": [],
+    "usage": {
+      "inputTokens": 2850,
+      "outputTokens": 123,
+      "totalTokens": 2973,
+      "cachedInputTokens": 1162,
+      "cacheWriteInputTokens": 1682,
+      "reasoningTokens": 0
+    },
+    "directCallTariffEstimateUsd": "0.0059254",
+    "providerReportedCostUsd": null,
+    "settlementUsd": null,
+    "hostingAllocationUsd": null,
+    "cases": [
+      {
+        "translationLocale": "en",
+        "outcome": "DOMAIN_VALID_SUCCESS",
+        "httpStatus": 200,
+        "assessmentOutcome": "GRADED",
+        "numericScore": 100,
+        "isCorrect": true,
+        "runnerDurationMs": 3043.728707,
+        "schemaHashMatchedPlan": true
+      },
+      {
+        "translationLocale": "id",
+        "outcome": "DOMAIN_VALID_SUCCESS",
+        "httpStatus": 200,
+        "assessmentOutcome": "GRADED",
+        "numericScore": 100,
+        "isCorrect": true,
+        "runnerDurationMs": 3456.505593,
+        "schemaHashMatchedPlan": true
+      }
+    ]
+  },
+  "checks": [
+    {
+      "check": "Script typecheck via tsc --noEmit --project /tmp/exp01-f1-live-tsconfig.json",
+      "status": "PASS"
+    },
+    {
+      "check": "Source, prompt and schema hashes match immutable plan",
+      "status": "PASS"
+    },
+    {
+      "check": "Two terminal SUCCESS with VALID trace and response integrity",
+      "status": "PASS"
+    },
+    {
+      "check": "Actual attempt/transcript/accounting inventory reconciled",
+      "status": "PASS"
+    },
+    {
+      "check": "Independent Decimal pricing reconciliation",
+      "status": "PASS"
+    },
+    {
+      "check": "Configured OPENAI_API_KEY value absent from private smoke and affected public files",
+      "status": "PASS",
+      "filesScanned": 24
+    }
+  ],
+  "limitations": [
+    "Dua sampel GRADED EN/ID tidak membuktikan kualitas Jepang atau reliabilitas statistik.",
+    "Tidak menguji UNGRADABLE provider nyata, endpoint REST lokal, atau retrieval SINGLE_STAGE/ADAPTIVE dengan HF.",
+    "Schema lama tidak dikirim ulang; akar penyebab seluruh HTTP 400 historis belum dipastikan.",
+    "Served model alias bukan konfirmasi served revision.",
+    "Subtotal direct calls adalah estimasi tarif OBS-02, bukan settlement provider.",
+    "Pilot lengkap versi baru memerlukan plan dan scope/budget tersendiri."
+  ],
+  "priorOfflineEvidence": "docs/research/EXP-01-F1-verification.json",
+  "priorOfflineEvidencePreserved": true,
+  "priorOfflineFileHashes": "Snapshot saat verifikasi offline; dokumentasi telah diperbarui untuk hasil smoke ini. Snapshot historis tidak ditulis ulang.",
+  "historicalExp01CohortModified": false,
+  "privateFileSha256": {
+    "artifacts/exp-01-f1/evaluate-smoke-20261209-01/smoke.ts": "c05392699b73ad374692c31a25e71dcb971e71eade7ec205d328b56a0f3ce08a",
+    "artifacts/exp-01-f1/evaluate-smoke-20261209-01/dispatch-1.json": "2d5d3c1bf2f1b20aa6e6578b741d643dbc8daeae8de6cd35d06d28bf43b3f180",
+    "artifacts/exp-01-f1/evaluate-smoke-20261209-01/execute.log": "beaf5f3b437bb46de89c01ba3efa47b24ce1b9beb0127957a627da3001b9baa6",
+    "artifacts/exp-01-f1/evaluate-smoke-20261209-01/result.json": "1e9281ce8a39b932e17a762d99d14c967a969aae8abf6129b2a694a8b2e49f5c",
+    "artifacts/exp-01-f1/evaluate-smoke-20261209-01/started.json": "d75009988bc23f7059cc7f895fadbe31ad0ed746a7b5d9bdd34ac112917df9e6",
+    "artifacts/exp-01-f1/evaluate-smoke-20261209-01/dispatch-2.json": "648b3081c0f88a58867160eace5812f01edb35d2e14bf8139439317c6dd96f14",
+    "artifacts/exp-01-f1/evaluate-smoke-20261209-01/plan.json": "e0caa9a13497fe86c641e41a4a223e32a4b008d170b74e3ab69b10a7a1b11a49",
+    "artifacts/exp-01-f1/evaluate-smoke-20261209-01/ledger/prices/936450e31b06481f1c07f71a9a866b8a5afd26dd24069efe0013bbae562c74ee.json": "54ce133500f227d6568149c71d5404f0d8207ca0d15c5b9959470a8a879cf410",
+    "artifacts/exp-01-f1/evaluate-smoke-20261209-01/ledger/events/5e36ed51-c3ae-4c56-a1a0-c50fec5a43b2.jsonl": "800bf94f96713da1979cd9fe41690b0ce18b0797a73af3b211b2ce6c6280d754",
+    "artifacts/exp-01-f1/evaluate-smoke-20261209-01/ledger/events/88406cb7-8200-4d4f-986c-1003a2462d55.jsonl": "3ff084177891b4cbd2fb79fb30d44a45d17566a8b4f641baa02cc730725cf394",
+    "artifacts/exp-01-f1/evaluate-smoke-20261209-01/ledger/responses/88406cb7-8200-4d4f-986c-1003a2462d55.json": "a8a90d602696d60d8e82385e258e3b4bf1e8b1e1fc0e8b8f3a48bce0134a8ec2",
+    "artifacts/exp-01-f1/evaluate-smoke-20261209-01/ledger/responses/5e36ed51-c3ae-4c56-a1a0-c50fec5a43b2.json": "e1d4b75a562737c07cd02199efbbd17d1b505b7da3d5879639a4d4bfdd6001fe",
+    "artifacts/exp-01-f1/evaluate-smoke-20261209-01/ledger/terminals/88406cb7-8200-4d4f-986c-1003a2462d55.json": "4b4c6e9ce839ede61732051083844811a16de6502539bda6578a1c761282074a",
+    "artifacts/exp-01-f1/evaluate-smoke-20261209-01/ledger/terminals/5e36ed51-c3ae-4c56-a1a0-c50fec5a43b2.json": "50b1101deda046a865df70f0736ec98dbbcc35b9f5b472840c4dd8039050dbf3",
+    "artifacts/exp-01-f1/evaluate-smoke-20261209-01/ledger/admissions/5af277a402044087c81bcef58661806eb06927f8d852cb613d3b7abed62460cd.json": "39a105bd9a7351e03fe276195b8b35a60a0bd8bf62464d858c219e96ba4e9343",
+    "artifacts/exp-01-f1/evaluate-smoke-20261209-01/ledger/admissions/9ee10cebe1c7610d5774e404d2438ddf245fc751d05f70f93de2c73d4b05b13a.json": "d54a706a111790e165bb3d2488351170ed3a46e778426ec5de0573eab537c80e",
+    "artifacts/exp-01-f1/evaluate-smoke-20261209-01/ledger/generator-inputs/5e36ed51-c3ae-4c56-a1a0-c50fec5a43b2/3fc6b21a-1ee2-47a6-b7ea-09b3e5c4f236.json": "060c990eb589dd567fc254c4810c6c0ddb369271d5e53091516418e28e6e94cf",
+    "artifacts/exp-01-f1/evaluate-smoke-20261209-01/ledger/generator-inputs/88406cb7-8200-4d4f-986c-1003a2462d55/38ba3d8b-ac26-4727-9567-353f384184c6.json": "29a413894f389234517d53eaaa33ee2ab497bd883e30991e9bc8f060cd214053"
+  },
+  "publicFileSha256": {
+    "docs/research/EXP-01-F1-live-smoke.md": "07776f9b2a16de7066682b533426336d4a64fb11588ee502b6be1dd218c708b6",
+    "docs/research/EXP-01-F1-evaluate-compatibility.md": "55272f1f6177fd3cea6fc433aad2faaf4e5b241cd6350d13c532c4fe2e604420",
+    "docs/research/EXP-01-F1-verification.json": "c092bd2b39162120a5dcae08370d85b3e41dc3a9bbfba8eb6e2d8324ce3f04a9",
+    "PRD.md": "226573097f826d20dff34d64048cc56ba90373513286e78418ffab49f7b87c5a",
+    "ARCHITECTURE.md": "0219b7ff74bb8cd26ecd55c9d428e80c686666e44275fe66f88497793423b348",
+    "TASK_BREAKDOWN.md": "ae3c3ef21fd117ee65a9fbc9bfc64de323aacea2016763ae137798becf4d25b1"
+  },
+  "runtimeSourceSha256": {
+    "/home/user/Testing/kotoba-hub-rag/artifacts/exp-01-f1/evaluate-smoke-20261209-01/smoke.ts": "c05392699b73ad374692c31a25e71dcb971e71eade7ec205d328b56a0f3ce08a",
+    "src/modules/rag/application/generation/grading.ts": "b18abd4147391936b554d77248bdac42703204bd82ecf2c4aeb78b73767c23fc",
+    "src/modules/rag/application/generation/generator.ts": "68e22a2a7d272833a1e948e81e2d8646c684a53a7e230d4094a25bd94166ad5f",
+    "src/modules/rag/interface/secondary/inference/openai-responses.ts": "9f03e108a193644ae86edb8a2ae4db46942cb2e28279763d1ff2c791331234d4",
+    "configs/pricing/obs-02-v1.json": "1a395abb0add4c2172af2f03e538bda7e2ddaafbafee1f15a6adbc19cc5fd625"
+  }
+}

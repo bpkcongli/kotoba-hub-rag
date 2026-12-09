@@ -222,6 +222,8 @@ Stack dan prioritas API sudah dipilih pada DEC-01/DOC-INF-02. RES-01 menyelarask
 
 ## 9. Kriteria selesai
 
+Tindak lanjut [EXP01-F1](docs/research/EXP-01-F1-evaluate-compatibility.md) memperbaiki schema provider `evaluate` menjadi `FreeResponseAssessmentV2`: discriminator bertipe string dengan enum satu nilai, tanpa perubahan DTO publik atau aturan skor. Verifikasi payload dan validator aplikasi dilakukan offline. [Smoke nyata terpisah](docs/research/EXP-01-F1-live-smoke.md) membuktikan penerimaan schema pada dua sampel GRADED EN/ID LLM_ONLY dengan HTTP 200 dan output domain valid. Pilot lengkap versi baru tetap memerlukan plan serta scope/budget tersendiri; hasil EXP-01 tetap historis dan runtime masih NOT_READY_FOR_MAIN.
+
 Produk siap eksperimen bila tiga mode kompatibel dengan validator KotobaHub, ingestion reproducible, routing memiliki kedua jalur dan batas terminasi yang diuji, trace lengkap, failure tidak hilang, dataset tervalidasi, evaluator layak, dan manifest freeze tersedia. Penelitian selesai bila 1.800 eksekusi utama direkonsiliasi, analisis berpasangan serta trade-off dilaporkan, dan limitations dicatat tanpa menyeleksi hanya hasil sukses.
 
 Sumber: [draf TA](docs/Andrian_41522120004_TA_Draft.docx), terutama subbab 3.4.1, subbab 3.7.7, subbab 3.8, subbab 3.10; temuan source dan referensi teknis ada di [ARCHITECTURE.md](ARCHITECTURE.md).

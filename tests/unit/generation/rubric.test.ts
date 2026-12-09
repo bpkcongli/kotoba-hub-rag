@@ -21,6 +21,8 @@ import {
   ungradableAssessment,
 } from '@tests/__fixtures__/rubric-fixture';
 import { setupSingleStage, trace } from '@tests/__fixtures__/single-stage-fixture';
+import { assertStructuredAssessmentRequest } from '@tests/__fixtures__/structured-assessment';
+import { Ajv } from 'ajv';
 import Fastify from 'fastify';
 import { readConfig } from '@/bootstrap/config';
 import { ObservationStore } from '@/bootstrap/observation-store';
@@ -55,7 +57,9 @@ async function runtimeHttp(
 ) {
   const wires: unknown[] = [];
   const state = await setup(t, (_url, init) => {
-    wires.push(typeof init?.body === 'string' ? (JSON.parse(init.body) as unknown) : null);
+    const body: unknown = JSON.parse(typeof init?.body === 'string' ? init.body : '{}');
+    assertStructuredAssessmentRequest(body);
+    wires.push(body);
 
     return Promise.resolve(providerResponse(output, providerExtra));
   });
@@ -277,7 +281,9 @@ await test('UC-02: jawaban sah M0 memperoleh grade0; usage provider yang hilang 
 await test('UC-02: generator memakai prompt/schema/model yang sama di tiga mode dan menjaga input Jepang', async (t) => {
   const wires: unknown[] = [];
   const state = await setup(t, (_url, init) => {
-    wires.push(typeof init?.body === 'string' ? (JSON.parse(init.body) as unknown) : null);
+    const body: unknown = JSON.parse(typeof init?.body === 'string' ? init.body : '{}');
+    assertStructuredAssessmentRequest(body);
+    wires.push(body);
 
     return Promise.resolve(providerResponse(gradedAssessment()));
   });
@@ -589,6 +595,27 @@ await test('UC-02: parser internal menerima GRADED dan UNGRADABLE tanpa menyamak
   assert.deepEqual(parseAssessment(ungradable), ungradable.assessment);
 });
 
+await test('EXP01-F1: schema const tanpa type sah untuk Ajv tetapi ditolak pemeriksaan Structured Outputs', () => {
+  const schema = {
+    type: 'object',
+    properties: { outcome: { const: 'GRADED' } },
+    required: ['outcome'],
+    additionalProperties: false,
+  };
+  const validate = new Ajv({ strict: true }).compile(schema);
+
+  assert.equal(validate({ outcome: 'GRADED' }), true);
+  assert.throws(
+    () =>
+      assertStructuredAssessmentRequest({
+        text: {
+          format: { type: 'json_schema', name: 'FreeResponseAssessmentV2', strict: true, schema },
+        },
+      }),
+    /explicit supported type/,
+  );
+});
+
 await test('UC-02: parser menolak spoof nilai akhir, anchor ilegal dan field di luar assessment', async (t) => {
   const graded = gradedAssessment();
   const ungradable = ungradableAssessment();
@@ -626,6 +653,9 @@ await test('UC-02: parser menolak spoof nilai akhir, anchor ilegal dan field di 
     ['whitespace-feedback', gradedAssessment(undefined, '   ')],
     ['long-feedback', gradedAssessment(undefined, 'あ'.repeat(501))],
     ['unknown-outcome', { assessment: { ...graded.assessment, outcome: 'SUCCESS' } }],
+    ['unknown-kind', { assessment: { ...graded.assessment, kind: 'PUBLIC_GRADE' } }],
+    ['non-string-kind', { assessment: { ...graded.assessment, kind: 1 } }],
+    ['null-outcome', { assessment: { ...graded.assessment, outcome: null } }],
     [
       'ungradable-grade',
       { assessment: { ...ungradable.assessment, scores: graded.assessment.scores } },

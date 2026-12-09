@@ -10,6 +10,7 @@ import type { Evidence } from '@/modules/rag/domain/models/evidence';
 import { GenerationError } from '@/shared/errors/generation-error';
 
 export const GRADING_PROMPT_VERSION = 'uc-02-assessment-v2';
+export const ASSESSMENT_SCHEMA_NAME = 'FreeResponseAssessmentV2';
 
 export interface AssessmentScores {
   readonly meaning: 0 | 20 | 40 | 60;
@@ -41,8 +42,8 @@ export const assessmentSchema = strictObject({
   assessment: {
     anyOf: [
       strictObject({
-        kind: { const: 'FREE_RESPONSE_ASSESSMENT' },
-        outcome: { const: 'GRADED' },
+        kind: { type: 'string', enum: ['FREE_RESPONSE_ASSESSMENT'] },
+        outcome: { type: 'string', enum: ['GRADED'] },
         scores: strictObject({
           meaning: { type: 'integer', enum: [0, 20, 40, 60] },
           grammar: { type: 'integer', enum: [0, 10, 20, 30] },
@@ -51,8 +52,8 @@ export const assessmentSchema = strictObject({
         feedbackText: { type: 'string', minLength: 1, maxLength: 500, pattern: '\\S' },
       }),
       strictObject({
-        kind: { const: 'FREE_RESPONSE_ASSESSMENT' },
-        outcome: { const: 'UNGRADABLE' },
+        kind: { type: 'string', enum: ['FREE_RESPONSE_ASSESSMENT'] },
+        outcome: { type: 'string', enum: ['UNGRADABLE'] },
         reason: {
           type: 'string',
           enum: ['SOURCE_AMBIGUOUS', 'SOURCE_REFERENCE_CONFLICT', 'NORMALIZATION_CONFLICT'],

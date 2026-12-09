@@ -9,6 +9,7 @@ import { createBaselineRunner } from '@/modules/rag/application/generation/basel
 import { createOperationGenerator } from '@/modules/rag/application/generation/generator';
 import {
   assessmentSchema,
+  ASSESSMENT_SCHEMA_NAME,
   gradingInstructions,
   GRADING_PROMPT_VERSION,
 } from '@/modules/rag/application/generation/grading';
@@ -122,9 +123,7 @@ export async function runSmoke(
         : aiInstructions(row.operation),
     input: generationInput(row.request, []),
     schemaName:
-      row.operation === 'evaluate' && rubric
-        ? 'FreeResponseAssessmentV1'
-        : SCHEMA_NAMES[row.operation],
+      row.operation === 'evaluate' && rubric ? ASSESSMENT_SCHEMA_NAME : SCHEMA_NAMES[row.operation],
     jsonSchema:
       row.operation === 'evaluate' && rubric ? assessmentSchema : operationSchema(row.operation),
   }));

@@ -14,6 +14,7 @@ import {
   rubricFixture,
 } from '@tests/__fixtures__/rubric-fixture';
 import { trace } from '@tests/__fixtures__/single-stage-fixture';
+import { assertStructuredAssessmentRequest } from '@tests/__fixtures__/structured-assessment';
 
 for (const path of ['SINGLE_STAGE', 'FAST', 'DEEP'] as const) {
   for (let fixtureIndex = 0; fixtureIndex < 4; fixtureIndex++) {
@@ -25,7 +26,12 @@ for (const path of ['SINGLE_STAGE', 'FAST', 'DEEP'] as const) {
         operation: 'evaluate',
         fixtureIndex,
         rubric: true,
-        generatorFetch: () => Promise.resolve(providerResponse(gradedAssessment())),
+        generatorFetch: (_url, init) => {
+          const body: unknown = JSON.parse(typeof init?.body === 'string' ? init.body : '{}');
+          assertStructuredAssessmentRequest(body);
+
+          return Promise.resolve(providerResponse(gradedAssessment()));
+        },
         points: (index, round) => {
           const global = hit(index, 1, 0.2, {
             chunk_id: guide.chunkId,

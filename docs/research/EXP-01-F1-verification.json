@@ -1,0 +1,141 @@
+{
+  "task": "EXP01-F1",
+  "date": "2026-12-09",
+  "status": "PAYLOAD_FIXED_OFFLINE_VERIFIED",
+  "runtimeReadiness": "NOT_READY_FOR_MAIN",
+  "dependencies": [
+    "EXP-01",
+    "UC-02",
+    "BASE-01",
+    "CON-01"
+  ],
+  "schemaName": "FreeResponseAssessmentV2",
+  "promptVersion": "uc-02-assessment-v2",
+  "historicalRootCauseConfirmed": false,
+  "liveProviderAcceptanceVerified": false,
+  "providerCalls": 0,
+  "databaseWrites": 0,
+  "persistentIndexWrites": 0,
+  "historicalCohortModified": false,
+  "node": "v24.22.1",
+  "pinnedNode": "v24.22.3",
+  "pinnedNodeTested": false,
+  "checks": [
+    {
+      "command": "node --import tsx --test --test-concurrency=2 --test-reporter=tap 'tests/unit/**/*.test.ts'",
+      "exitCode": 0,
+      "tests": 976,
+      "passed": 976,
+      "failed": 0,
+      "scope": "Provider fixture dan HTTP loopback; tanpa .env atau inference berbayar"
+    },
+    {
+      "command": "node --import tsx tests/unit/generation/rubric.test.ts",
+      "exitCode": 0,
+      "tests": 103
+    },
+    {
+      "command": "node --import tsx tests/unit/pipelines/locale-guidance.test.ts",
+      "exitCode": 0,
+      "tests": 12
+    },
+    {
+      "command": "KOTOBA_SOURCE_MANIFEST=tools/test-01/source-manifest.json npm run test:uc02",
+      "exitCode": 0,
+      "tests": 93,
+      "serverMappedGrades": 48,
+      "matchedSourceFiles": 32,
+      "appWorkingTreeUnchanged": true
+    },
+    {
+      "command": "npm run typecheck",
+      "exitCode": 0
+    },
+    {
+      "command": "npm run lint",
+      "exitCode": 0
+    },
+    {
+      "command": "npm run contracts:check",
+      "exitCode": 0
+    },
+    {
+      "command": "npm run architecture:check",
+      "exitCode": 0,
+      "typescriptFiles": 157,
+      "implementationCycles": 0
+    },
+    {
+      "command": "npm run build",
+      "exitCode": 0
+    },
+    {
+      "command": "prettier --check <berkas perubahan EXP01-F1>",
+      "exitCode": 0
+    },
+    {
+      "command": "npm run format:check",
+      "exitCode": 1,
+      "failure": "Format existing .github/modernize/.runtime/agent-hooks/guardModernizeDelegation.mjs; sama dengan EXP-01"
+    },
+    {
+      "command": "git diff --check",
+      "exitCode": 0
+    }
+  ],
+  "regression": {
+    "beforeFix": "Dua berkas test terdampak gagal setelah pemeriksaan schema request ditambahkan sebelum perubahan produksi",
+    "afterFix": "Kedua berkas lulus; pemeriksaan final langsung 103 + 12 test",
+    "negativeControl": "Ajv menerima const tanpa type; pemeriksaan terarah Structured Outputs menolak",
+    "requestBodyCheckedAfterSerialization": true,
+    "paths": [
+      "LLM_ONLY",
+      "SINGLE_STAGE",
+      "FAST",
+      "DEEP"
+    ],
+    "preserved": [
+      "GRADED server mapping",
+      "UNGRADABLE 422 tanpa grade/semantic retry",
+      "strict schema/domain validation",
+      "replay tanpa inference",
+      "unknown usage/cost"
+    ]
+  },
+  "executionNotes": [
+    "Node 24.22.1 digunakan melalui PATH eksplisit dari instalasi nvm yang tersedia.",
+    "Probe aplikasi awal tertahan subprocess git EPERM pada sandbox; probe read-only dengan manifest TEST-01 kemudian lulus.",
+    "npm test awal pada sandbox dihentikan setelah failure tingkat berkas tanpa rincian assertion; run lengkap diulang dengan concurrency dua dan TAP, seluruh 976 test lulus.",
+    "npm run check agregat tidak diklaim lulus; komponen terkait dijalankan terpisah dan format global tetap gagal."
+  ],
+  "review": {
+    "status": "NO_CONFIRMED_DEFECT_IN_SUPPLIED_EXCERPTS",
+    "independentArtifactVerification": false,
+    "limitation": "Subagent tanpa tool filesystem/eksekusi; hanya kutipan source/diff dan hasil dari agent utama."
+  },
+  "officialReference": {
+    "url": "https://developers.openai.com/api/docs/guides/structured-outputs#supported-schemas",
+    "accessedDate": "2026-12-09",
+    "scope": "Tipe eksplisit, enum, root object, nested anyOf, required dan additionalProperties false; bukan bukti penerimaan model aktual"
+  },
+  "remaining": [
+    "Konfirmasi evaluate pada provider nyata melalui pilot versi baru dengan plan serta scope/budget sendiri",
+    "EXP01-F2 transport HF",
+    "EXP01-F3 post-validation generate",
+    "EXP01-F4 rancangan kalibrasi FAST/DEEP",
+    "Gate penelitian sebelum eksperimen utama"
+  ],
+  "fileSha256": {
+    "src/modules/rag/application/generation/grading.ts": "b18abd4147391936b554d77248bdac42703204bd82ecf2c4aeb78b73767c23fc",
+    "src/modules/rag/application/generation/generator.ts": "68e22a2a7d272833a1e948e81e2d8646c684a53a7e230d4094a25bd94166ad5f",
+    "src/modules/rag/interface/primary/smoke.ts": "88974b95edcd6640dceea4f6a8d80f465a563b6587f2316ee650f9d186f8d209",
+    "tests/__fixtures__/structured-assessment.ts": "223059197868ff95f2d44d74c020af0742726cf8cdeb5a883473e3950dfdc857",
+    "tests/unit/generation/rubric.test.ts": "8aa822f5ce953fd00f9d1ceb98222bbaf84c2da7202969262b8382a62493e46c",
+    "tests/unit/pipelines/locale-guidance.test.ts": "48bfcbef8e13b7f785c69b6428ba183adfa7a8a784c262880eb61e44b8cdf644",
+    "docs/research/EXP-01-F1-evaluate-compatibility.md": "533329d55fca0947363f40ba0b32e6753ee4956e8e0a7f378cb8b2826d10131c",
+    "PRD.md": "a44fd8c6068b0a6bb1e9fd7e542dde075eb319759f21b76584ac652007886483",
+    "ARCHITECTURE.md": "91dff229ff28a4d43d19c84689ada3a9b881b070e7f84800df591c084ba48734",
+    "TASK_BREAKDOWN.md": "69d4fb29d9acbd7c78a416f091aa6e6bcc6abb5c05c7dc4596f705ed6b006521",
+    "tools/test-01/source-manifest.json": "c20cbace47994e854e321447f1d7977d1310599134a9b65178a07d3b9c5a5967"
+  }
+}

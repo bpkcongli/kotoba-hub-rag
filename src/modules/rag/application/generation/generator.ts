@@ -3,6 +3,7 @@ import type { CallContext } from '@/modules/execution/application/public';
 import type { RubricBundle } from '@/modules/knowledge/application/public';
 import {
   assessmentSchema,
+  ASSESSMENT_SCHEMA_NAME,
   parseAssessment,
   scoreAssessment,
   gradingBinding,
@@ -72,7 +73,7 @@ export function createOperationGenerator(
             model: models.generation,
             instructions,
             input,
-            schemaName: 'FreeResponseAssessmentV1',
+            schemaName: ASSESSMENT_SCHEMA_NAME,
             jsonSchema: assessmentSchema,
           },
           current,
