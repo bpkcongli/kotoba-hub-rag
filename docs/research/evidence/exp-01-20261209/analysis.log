@@ -1,0 +1,148 @@
+{
+  "parentOutcomes": {
+    "DOMAIN_VALID_SUCCESS": 40,
+    "EXPECTED_REJECTION": 6,
+    "FAILED": 26
+  },
+  "errors": {
+    "INFERENCE_FAILED": 2,
+    "INVALID_INPUT": 9,
+    "POST_VALIDATION_FAILED": 1,
+    "PROVIDER_REJECTED": 23
+  },
+  "attempts": {
+    "total": 143,
+    "byProviderPurposeStatus": {
+      "hf-inference/query/200/NONE": 56,
+      "hf-inference/query/UNKNOWN/PROVIDER_UNAVAILABLE": 2,
+      "openai/evaluate/400/PROVIDER_REJECTED": 23,
+      "openai/generate/200/NONE": 20,
+      "openai/normalize/200/NONE": 21,
+      "openai/recommend/200/NONE": 21
+    },
+    "byRetryKind": {
+      "INITIAL": 143
+    },
+    "byPurpose": {
+      "evaluate": 23,
+      "generate": 20,
+      "normalize": 21,
+      "query": 58,
+      "recommend": 21
+    }
+  },
+  "routing": {
+    "scheduled": 29,
+    "excludedNone": 3,
+    "unexpectedDecisionsOnNone": 0,
+    "missingInitialDecisions": 1,
+    "missingEscalationInventory": 1,
+    "missingFinalEvidenceOnEscalation": 0,
+    "unexpectedRoutingInNonAdaptive": 0,
+    "missingFinalPaths": 1,
+    "classes": {
+      "FAST": {
+        "tp": 11,
+        "fp": 17,
+        "fn": 1,
+        "support": 12,
+        "precision": {
+          "status": "OK",
+          "value": 0.39285714285714285,
+          "numerator": 11,
+          "denominator": 28,
+          "reason": null
+        },
+        "recall": {
+          "status": "OK",
+          "value": 0.9166666666666666,
+          "numerator": 11,
+          "denominator": 12,
+          "reason": null
+        },
+        "f1": {
+          "status": "OK",
+          "value": 0.55,
+          "numerator": 22,
+          "denominator": 40,
+          "reason": null
+        }
+      },
+      "DEEP": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 17,
+        "support": 17,
+        "precision": {
+          "status": "NOT_EVALUABLE",
+          "value": null,
+          "numerator": 0,
+          "denominator": 0,
+          "reason": "ZERO_DENOMINATOR"
+        },
+        "recall": {
+          "status": "OK",
+          "value": 0,
+          "numerator": 0,
+          "denominator": 17,
+          "reason": null
+        },
+        "f1": {
+          "status": "OK",
+          "value": 0,
+          "numerator": 0,
+          "denominator": 17,
+          "reason": null
+        }
+      }
+    },
+    "accuracy": {
+      "status": "OK",
+      "value": 0.3793103448275862,
+      "numerator": 11,
+      "denominator": 29,
+      "reason": null
+    },
+    "macroF1": {
+      "status": "OK",
+      "value": 0.275,
+      "numerator": null,
+      "denominator": 2,
+      "reason": null
+    },
+    "deepF1": {
+      "status": "OK",
+      "value": 0,
+      "numerator": 0,
+      "denominator": 17,
+      "reason": null
+    },
+    "deepActivation": {
+      "status": "OK",
+      "value": 0,
+      "numerator": 0,
+      "denominator": 29,
+      "reason": null
+    },
+    "escalationSuccess": {
+      "status": "NOT_EVALUABLE",
+      "value": null,
+      "numerator": 0,
+      "denominator": 0,
+      "reason": "ESCALATION_INVENTORY_INCOMPLETE"
+    }
+  },
+  "budgetProjection": {
+    "scenario": "SAME_PILOT_CASE_MIX_25_TIMES_NO_NEW_CALLS_NOT_BILLING_CEILING",
+    "factor": 25,
+    "mainParentUnits": 1800,
+    "mainOperationSlots": 2400,
+    "projectedModelAttempts": 3575,
+    "projectedSerialHttpHours": 2.130369540666667,
+    "pilotOnlineKnownSubtotalUsd": "0.34906587",
+    "projectedOnlineKnownSubtotalUsd": 8.72664675,
+    "fullCostUsd": null,
+    "hostingCostUsd": null,
+    "uncertainty": "HF_BILLING_AND_HOSTING_UNKNOWN; FAILED_EVALUATE_HAS_NO_USAGE; MAIN_MIX_AND_FIXED_RUNTIME_MAY_DIFFER"
+  }
+}

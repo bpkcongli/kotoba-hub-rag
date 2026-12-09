@@ -1,0 +1,133 @@
+{
+  "version": "exp-01-local-config-v1",
+  "app": {
+    "api": {
+      "serviceId": "kotobahub",
+      "token": "REDACTED_CONFIGURED",
+      "corpusVersion": "uc-02-rubric-v3",
+      "allowedModes": [
+        "LLM_ONLY",
+        "SINGLE_STAGE",
+        "ADAPTIVE"
+      ],
+      "maxConcurrent": 1,
+      "maxDeadlineMs": 120000
+    },
+    "environment": "development",
+    "host": "127.0.0.1",
+    "port": 3000,
+    "logLevel": "info",
+    "shutdownTimeoutMs": 10000,
+    "observationDirectory": "artifacts/exp-01/pilot-local-20261209/ledger"
+  },
+  "hf": {
+    "token": "REDACTED_CONFIGURED",
+    "profile": "DENSE",
+    "embeddingBatchSize": 1,
+    "rerankerBatchSize": 2,
+    "maxConcurrency": 1,
+    "maxItems": 128,
+    "maxTextChars": 8192,
+    "timeoutMs": 15000,
+    "maxResponseBytes": 2097152
+  },
+  "qdrant": {
+    "url": "http://127.0.0.1:6333",
+    "timeoutMs": 5000
+  },
+  "openAi": {
+    "apiKey": "REDACTED_CONFIGURED",
+    "generationModel": "gpt-5.6-terra",
+    "normalizationModel": "gpt-5.6-luna",
+    "timeoutMs": 30000,
+    "maxOutputTokens": 4096,
+    "maxInputChars": 100000,
+    "maxResponseBytes": 2097152,
+    "maxConcurrency": 1
+  },
+  "retrieval": {
+    "index": {
+      "schemaVersion": "qdrant-store-01-v1",
+      "indexRevision": "uc02_full_20261129_v3",
+      "physicalCollection": "kotoba_uc02_full_20261129_v3",
+      "corpusVersion": "uc-02-rubric-v3",
+      "retrievalProfile": "DENSE",
+      "embeddingConfigId": "bge-m3-f1f90a1a509991ff2a7cff668817f3fa",
+      "embeddingModelRevision": null,
+      "tokenizerRevision": null,
+      "processingRevision": null,
+      "sparseCapabilityVerified": false,
+      "sparseTokenMappingId": null,
+      "expectedPointCount": 394,
+      "contentDigest": "3e9d4be2fc42cde975c8e87751d5a64cc02984f124736a1491afa5fcdfb90618"
+    },
+    "candidateLimit": 20,
+    "limit": 5,
+    "maxConcurrency": 1,
+    "timeoutMs": 5000,
+    "maxResponseBytes": 8388608
+  },
+  "context": {
+    "version": "rag-02-v1",
+    "counter": "utf8-bytes-v1",
+    "contextWindowTokens": 32768,
+    "evidenceCapTokens": 8192,
+    "safetyMarginTokens": 1024,
+    "outputReserveTokens": 4096,
+    "maxInputChars": 100000
+  },
+  "evidence": {
+    "version": "rag-03-evidence-v1",
+    "minUniqueChunks": 1,
+    "minCoveredSkills": 1
+  },
+  "router": {
+    "version": "adp-01-router-v1",
+    "calibrationStatus": "PROVISIONAL",
+    "minUniqueCandidates": 1,
+    "minSelectedChunks": 1,
+    "minSkillCoverage": 1
+  },
+  "deep": {
+    "version": "adp-02-deep-v1",
+    "calibrationStatus": "PROVISIONAL",
+    "rewriteEnabled": false,
+    "rewriteModel": "gpt-5.6-terra",
+    "rerankPoolLimit": 10
+  },
+  "execution": {
+    "version": "adp-03-v1",
+    "maxProviderRetries": 0,
+    "maxSchemaRetries": 0,
+    "maxTotalRetries": 0,
+    "maxModelCalls": 72,
+    "backoffBaseMs": 250,
+    "backoffMaxMs": 2000,
+    "traceGraceMs": 1000
+  },
+  "rubric": {
+    "path": "research/rubrics/uc-02-v3/bundle.json",
+    "sha256": "e437414b83779a496a2f937174db96f199c1e1b84cfe77dace94e4e618d02adf"
+  },
+  "providers": {
+    "hf": {
+      "provider": "hf-inference",
+      "embeddingModel": "BAAI/bge-m3",
+      "embeddingEndpoint": "https://router.huggingface.co/hf-inference/models/BAAI/bge-m3/pipeline/feature-extraction",
+      "rerankerModel": "BAAI/bge-reranker-v2-m3",
+      "rerankerEndpoint": "https://router.huggingface.co/hf-inference/models/BAAI/bge-reranker-v2-m3",
+      "configVersion": "hf-inf-02-v1",
+      "servedModelRevision": null,
+      "tokenizerRevision": null,
+      "processingRevision": null,
+      "region": null
+    },
+    "openAiEndpoint": "https://api.openai.com/v1/responses"
+  },
+  "files": {
+    "configs/pricing/obs-02-v1.json": "1a395abb0add4c2172af2f03e538bda7e2ddaafbafee1f15a6adbc19cc5fd625",
+    "research/chunking/data-02-v2/config.json": "0a369ddf2d2e18236694fd6352cec6e06c59b8a51014113c1b4f6f521c62425e",
+    "research/chunking/data-02-v2/preparation-manifest.json": "e7d34c6557792b13a2a152eb931c07ffcef6b1b556406731d0bb7ac6f8db0c76",
+    "research/rubrics/uc-02-v3/preparation-manifest.json": "dfeb702a110450258ee90d8890843fb762426e4e9a90d7a7536dfa4c0e999294"
+  }
+}

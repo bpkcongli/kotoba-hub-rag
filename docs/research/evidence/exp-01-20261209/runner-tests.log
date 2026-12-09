@@ -1,0 +1,23 @@
+
+> kotoba-hub-rag@0.1.0 exp:test
+> node --import tsx --test tests/unit/experiments/*.test.ts
+
+✔ EXP-00 planner covers 72 parents/96 slots, six balanced orders, stable IDs and isolated runtime payloads (265.930786ms)
+✔ Immutable plan rejects overwrite, options, schedule and binding tampering (390.08601ms)
+✔ Full offline HTTP schedule retains outcomes, transcripts and all EVAL-02 slots; resume dispatches zero (37075.831447ms)
+✔ Crash/transport uncertainty never resends started slots and remains UNKNOWN instead of NOT_EXECUTED (826.665346ms)
+✔ Missing runner completion with admitted in-flight execution remains UNKNOWN and retains its identity (301.184129ms)
+✔ Explicit targets bind each corpus independently, and an unconfigured observed run is rejected before dispatch (412.754517ms)
+✔ Multi-ledger export deduplicates no calls and rejects duplicate ledger handles (361.262452ms)
+✔ Main schedule fixture has 1,800 parents/2,400 operations with five paired repetitions and equal mode positions (14.571957ms)
+✔ Generator captures exact instructions/input/schema before each dispatch, with unique attempt binding and private sidecar (146.938287ms)
+✔ Transcript persistence failure prevents HTTP dispatch, and legacy ledgers have no reconstructed messages (86.451369ms)
+✔ Production composition persists experimental messages and leaves uncorrelated requests without raw-input sidecars (623.300535ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 40370.360008

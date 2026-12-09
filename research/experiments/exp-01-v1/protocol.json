@@ -1,0 +1,119 @@
+{
+  "schemaVersion": "exp-01-pilot-protocol-v1",
+  "phase": "PILOT_NOT_MAIN_FREEZE",
+  "recordedAt": "2026-12-09T09:13:09.531480+00:00",
+  "runId": "pilot-local-20261209",
+  "datasetVersion": "ds-01-pilot-v3",
+  "datasetPath": "research/datasets/ds-01-v3/pilot.json",
+  "planSha256": "686b6fb2ddcf984d5585487efa4f9c53c139a9ea4868307111293938a0f31b40",
+  "serverConfigSha256": "688234e89cb4948751a42847c374f84c8bfaa77e012ff6478b529a81fa68fea8",
+  "scope": {
+    "cases": 24,
+    "modes": ["LLM_ONLY", "SINGLE_STAGE", "ADAPTIVE"],
+    "repetitions": 1,
+    "scheduledParents": 72,
+    "scheduledOperations": 96,
+    "maxDispatches": 96,
+    "financialCeilingUsd": null,
+    "unknownCostAccepted": true
+  },
+  "controls": {
+    "concurrency": 1,
+    "warmup": "NONE",
+    "responseQueryCache": "OFF",
+    "providerCache": "PROVIDER_MANAGED_OBSERVED_IN_USAGE",
+    "httpRetries": 0
+  },
+  "runtimePolicies": {
+    "retrieval": {
+      "index": {
+        "schemaVersion": "qdrant-store-01-v1",
+        "indexRevision": "uc02_full_20261129_v3",
+        "physicalCollection": "kotoba_uc02_full_20261129_v3",
+        "corpusVersion": "uc-02-rubric-v3",
+        "retrievalProfile": "DENSE",
+        "embeddingConfigId": "bge-m3-f1f90a1a509991ff2a7cff668817f3fa",
+        "embeddingModelRevision": null,
+        "tokenizerRevision": null,
+        "processingRevision": null,
+        "sparseCapabilityVerified": false,
+        "sparseTokenMappingId": null,
+        "expectedPointCount": 394,
+        "contentDigest": "3e9d4be2fc42cde975c8e87751d5a64cc02984f124736a1491afa5fcdfb90618"
+      },
+      "candidateLimit": 20,
+      "limit": 5,
+      "maxConcurrency": 1,
+      "timeoutMs": 5000,
+      "maxResponseBytes": 8388608
+    },
+    "context": {
+      "version": "rag-02-v1",
+      "counter": "utf8-bytes-v1",
+      "contextWindowTokens": 32768,
+      "evidenceCapTokens": 8192,
+      "safetyMarginTokens": 1024,
+      "outputReserveTokens": 4096,
+      "maxInputChars": 100000
+    },
+    "evidence": {
+      "version": "rag-03-evidence-v1",
+      "minUniqueChunks": 1,
+      "minCoveredSkills": 1
+    },
+    "router": {
+      "version": "adp-01-router-v1",
+      "calibrationStatus": "PROVISIONAL",
+      "minUniqueCandidates": 1,
+      "minSelectedChunks": 1,
+      "minSkillCoverage": 1
+    },
+    "deep": {
+      "version": "adp-02-deep-v1",
+      "calibrationStatus": "PROVISIONAL",
+      "rewriteEnabled": false,
+      "rewriteModel": "gpt-5.6-terra",
+      "rerankPoolLimit": 10
+    },
+    "execution": {
+      "version": "adp-03-v1",
+      "maxProviderRetries": 0,
+      "maxSchemaRetries": 0,
+      "maxTotalRetries": 0,
+      "maxModelCalls": 72,
+      "backoffBaseMs": 250,
+      "backoffMaxMs": 2000,
+      "traceGraceMs": 1000
+    }
+  },
+  "parameterDecisionBeforeOutputs": {
+    "configuration": "CURRENT_PROVISIONAL_CONFIGURATION_FIXED_WITHIN_RUN",
+    "chunking": "UNCHANGED_EXISTING_INDEX_NO_REINDEX",
+    "tuningGridApproved": false,
+    "counterfactualBranchCallsAuthorized": false,
+    "postRunDecision": "REPORT_RETAIN_OR_FURTHER_PILOT_REQUIRED_WITHOUT_AUTOMATIC_CONFIG_CHANGE",
+    "mainSetUsed": false
+  },
+  "measurementPlan": {
+    "operationalUnit": "PARENT_WITH_SUM_OF_REQUIRED_CHILD_HTTP_DURATIONS",
+    "httpLatencyBoundary": "RUNNER_STARTED_CHECKPOINT_THROUGH_RESPONSE_BODY_READ",
+    "providerQueueAndColdStart": "INCLUDED_WHEN_WITHIN_HTTP_DURATION_NOT_SEPARATELY_OBSERVABLE",
+    "operationalOutcomes": "ALL_72_SCHEDULED_PARENTS_AND_96_OPERATION_SLOTS",
+    "expectedRejectionParents": 6,
+    "expectedRejectionOperations": 9,
+    "expectedRejectionErrorFloor": 0.08333333333333333,
+    "costs": "RAW_OBS02_ATTEMPTS_ONCE_PLUS_SEPARATE_UNKNOWN_HOSTING",
+    "indexingAndJudge": "SEPARATE_NOT_REINFERRED_IN_THIS_RUN",
+    "unknownValues": null,
+    "routing": "INITIAL_OPERATION_DECISION_DIAGNOSTIC_WITH_ONBOARDING_PARENT_ID_PRESERVED",
+    "retrievalQuality": "NOT_EVALUABLE_PENDING_FINAL_QRELS",
+    "semanticQuality": "PENDING_EVAL02B_HUMAN_AND_SEPARATE_CODEX_RATINGS",
+    "mainBudgetProjection": "25_TIMES_OBSERVED_PILOT_SAME_MIX_SCENARIO_NOT_A_FINANCIAL_CEILING"
+  },
+  "acceptanceBoundary": {
+    "exp01": "ACTUAL_RUN_RECONCILIATION_RUNTIME_READINESS_REPORT_AND_EVAL02B_HANDOFF",
+    "judgeCalibration": "EVAL02B_SEPARATE",
+    "mainFreeze": "EXP02_SEPARATE",
+    "servedModelRevisionVerified": false
+  }
+}

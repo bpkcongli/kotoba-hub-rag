@@ -1,0 +1,150 @@
+{
+  "task": "EXP-01",
+  "date": "2026-12-09",
+  "status": "PILOT_EXECUTED_RECONCILED_AND_REPORTED",
+  "runtimeReadiness": "NOT_READY_FOR_MAIN",
+  "runId": "pilot-local-20261209",
+  "planSha256": "686b6fb2ddcf984d5585487efa4f9c53c139a9ea4868307111293938a0f31b40",
+  "node": "v24.22.1",
+  "pinnedNode": "v24.22.3",
+  "pinnedNodeTested": false,
+  "checks": [
+    {
+      "command": "npm run exp:test",
+      "exitCode": 0,
+      "tests": 11,
+      "scope": "HTTP loopback fixtures; zero paid provider calls"
+    },
+    {
+      "command": "npm run ds:check",
+      "exitCode": 0,
+      "tests": 12
+    },
+    {
+      "command": "npm run eval02:verify",
+      "exitCode": 0
+    },
+    {
+      "command": "npm run check",
+      "exitCode": 1,
+      "passedThrough": [
+        "inf:check",
+        "data:test",
+        "ds:check",
+        "eval:check",
+        "eval02:verify",
+        "exp:verify",
+        "contracts:check",
+        "architecture:check",
+        "typecheck",
+        "lint"
+      ],
+      "failure": "Existing ignored .github/modernize/.runtime/agent-hooks/guardModernizeDelegation.mjs format",
+      "fullUnitSuiteReached": false
+    },
+    {
+      "command": "npm run build",
+      "exitCode": 0
+    },
+    {
+      "command": "node_modules/.bin/tsc --noEmit --project research/experiments/exp-01-v1/tsconfig.json",
+      "exitCode": 0
+    },
+    {
+      "check": "Actual config mismatch rejection before service startup",
+      "status": "PASS",
+      "providerCalls": 0
+    },
+    {
+      "check": "Budget exhausted resume with guarded transport",
+      "status": "PASS",
+      "dispatched": 0,
+      "skippedStarted": 96
+    },
+    {
+      "check": "Export SHA-256 and independent Decimal known subtotal",
+      "status": "PASS",
+      "filesVerified": 9,
+      "knownSubtotalUsd": "0.34906587"
+    },
+    {
+      "check": "Final immutable plan/source, effective config, canonical analysis and artifact SHA-256",
+      "status": "PASS",
+      "publicFileHashes": 7,
+      "evidenceLogHashes": 8,
+      "privateArtifactHashes": 16,
+      "analysisSourceSha256": "MATCH_AT_PILOT_VERIFICATION_BEFORE_USER_SOURCE_EDITS"
+    },
+    {
+      "check": "Configured credential values absent from new tracked artifacts/source/docs",
+      "status": "PASS",
+      "filesScanned": 19
+    },
+    {
+      "check": "git diff --check",
+      "status": "PASS"
+    }
+  ],
+  "sourceChecksumRefresh": {
+    "date": "2026-12-09",
+    "status": "CURRENT_PUBLIC_FILE_CHECKSUMS_UPDATED_HISTORICAL_ARTIFACTS_PRESERVED",
+    "publicFileHashes": 8,
+    "evidenceLogHashes": 8,
+    "privateArtifactHashes": 16,
+    "exportFileHashes": 9,
+    "historicalPlanSourceMismatches": ["tools/exp-00/exp01-local.ts"],
+    "historicalAnalysisSourceMatchesCurrent": false,
+    "pilotRerun": false,
+    "analysisRerun": false
+  },
+  "observed": {
+    "scheduledParents": 72,
+    "scheduledOperations": 96,
+    "dispatched": 96,
+    "closedParents": 72,
+    "parentOutcomes": {
+      "DOMAIN_VALID_SUCCESS": 40,
+      "EXPECTED_REJECTION": 6,
+      "FAILED": 26
+    },
+    "operationOutcomes": {
+      "DOMAIN_VALID_SUCCESS": 61,
+      "EXPECTED_REJECTION": 9,
+      "FAILED": 26,
+      "TIMEOUT": 0,
+      "UNKNOWN": 0,
+      "NOT_EXECUTED": 0
+    },
+    "uniqueModelAttempts": 143,
+    "generatorAttempts": 85,
+    "generatorTranscripts": 85,
+    "providerRetries": 0,
+    "schemaRetries": 0,
+    "preparedWithoutAttemptIds": [],
+    "unaccountedAttemptIds": [],
+    "reconciliationProblems": [],
+    "scoreableReviewSlots": 61,
+    "unavailableReviewSlots": 35,
+    "codexTasksExported": 61,
+    "judgeProviderCalls": 0,
+    "humanRatings": 0,
+    "judgeRatings": 0,
+    "ICC": null,
+    "resourceInventoryComplete": false,
+    "fullyPricedDirectCalls": 62,
+    "unknownDirectCosts": 81,
+    "totalCostUsd": null,
+    "knownTariffSubtotalUsd": "0.34906587"
+  },
+  "parameterSelection": "CURRENT_VALUES_RETAINED_FOR_THIS_COHORT_PROVISIONAL_NO_AUTOMATIC_TUNING",
+  "scopeExcluded": [
+    "New paid cohort or diagnostic provider calls",
+    "Reindex/deployment",
+    "Main experiment/freeze",
+    "Human/judge rating and ICC",
+    "Thesis edits"
+  ],
+  "review": "Read-only subagent review of parent-supplied source excerpts and result summary found no confirmed defect or arithmetic inconsistency. No filesystem/tool access; not independent artifact verification.",
+  "evidenceManifest": "research/experiments/exp-01-v1/manifest.json",
+  "taskAcceptanceScope": "AUTHORIZED_PILOT_EXECUTION_RECONCILIATION_PARAMETER_RETENTION_DECISION_READINESS_REPORT_AND_EVAL02B_HANDOFF"
+}

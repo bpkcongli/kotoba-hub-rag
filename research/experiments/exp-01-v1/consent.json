@@ -1,0 +1,31 @@
+{
+  "version": "exp-01-explicit-provider-consent-v1",
+  "recordedAt": "2026-12-09T09:11:24.687687Z",
+  "authority": "ADR",
+  "planSha256": "686b6fb2ddcf984d5585487efa4f9c53c139a9ea4868307111293938a0f31b40",
+  "initialStatement": "Saya menyetujui 24 kasus × 3 mode × 1 pengulangan, maksimum 96 dispatch operasi, concurrency 1, tanpa warmup atau retry HTTP. Target yang digunakan adalah service lokal dari konfigurasi .env",
+  "additionalStatement": "Iya saya mengizinkan service lokal mengirim input tersebut, tanpa plafon dollar untuk pilot ini",
+  "payloadScope": [
+    "synthetic case input and learner profile",
+    "questions and answers",
+    "syllabus and official rubric excerpts"
+  ],
+  "externalDestinations": [
+    "https://api.openai.com/v1/responses",
+    "https://router.huggingface.co"
+  ],
+  "models": [
+    "gpt-5.6-terra",
+    "gpt-5.6-luna",
+    "BAAI/bge-m3",
+    "BAAI/bge-reranker-v2-m3"
+  ],
+  "maxDispatches": 96,
+  "maxModelCallsPerOperation": 72,
+  "maxProviderRetries": 0,
+  "maxSchemaRetries": 0,
+  "maxDeadlineMs": 120000,
+  "financialCeilingUsd": null,
+  "unknownCostAccepted": true,
+  "noMainExperimentAuthorization": true
+}
