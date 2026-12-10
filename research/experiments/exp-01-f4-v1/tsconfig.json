@@ -1,0 +1,4 @@
+{
+  "extends": "../../../tsconfig.json",
+  "include": ["analysis-before-null-rejection-fix.ts", "analyze-null-rejection-fix.ts"]
+}

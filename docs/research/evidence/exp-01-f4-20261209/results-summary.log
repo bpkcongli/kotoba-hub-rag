@@ -1,0 +1,91 @@
+{
+  "combined": {
+    "scheduledParents": 144,
+    "operationSlots": 192,
+    "dispatchedOperations": 192,
+    "actualModelAttempts": 294,
+    "knownTariffSubtotalUsd": "0.74490931",
+    "fullCostUsd": null,
+    "hostingCostUsd": null,
+    "paidJudgeCalls": 0,
+    "indexingCalls": 0
+  },
+  "decision": {
+    "validationMacroF1": 0.3555555555555555,
+    "macroF1Target": 0.8,
+    "macroF1TargetMet": false,
+    "validationEscalationSuccess": 1,
+    "escalationSuccessTarget": 0.8,
+    "escalationSuccessTargetMet": true,
+    "actualDeepRerankerObserved": true,
+    "defaultRouterChanged": false,
+    "selectedPolicyStatus": "PROVISIONAL_NOT_PROMOTED",
+    "furtherTuningRequiresNewReviewedVersion": true
+  },
+  "validationOutcomes": {
+    "DOMAIN_VALID_SUCCESS": 66,
+    "EXPECTED_REJECTION": 6
+  },
+  "validationAttempts": {
+    "count": 149,
+    "byPurpose": {
+      "evaluate": 24,
+      "generate": 21,
+      "normalize": 21,
+      "query": 59,
+      "recommend": 21,
+      "rerank": 3
+    }
+  },
+  "validationConfusion": {
+    "FAST": {
+      "FAST": 12,
+      "DEEP": 0,
+      "MISSING": 0
+    },
+    "DEEP": {
+      "FAST": 16,
+      "DEEP": 1,
+      "MISSING": 0
+    }
+  },
+  "deepBranchAudit": [
+    {
+      "parentId": "pilot-006:ADAPTIVE:1",
+      "executionId": "4f45bbe7-63bd-402b-bdce-72b4eecc84ed",
+      "stage2Succeeded": true,
+      "successfulRerankAttempts": 3,
+      "rerankMapped": true,
+      "domainValid": true,
+      "scopePreserved": true,
+      "retrievalConfigPreserved": true,
+      "stages": [
+        1,
+        2
+      ]
+    }
+  ],
+  "ratios": {
+    "p95LatencyRatio": {
+      "status": "OK",
+      "value": 0.6845090829910178,
+      "numerator": 14429.10434294998,
+      "denominator": 21079.492882549992,
+      "reason": null
+    },
+    "meanLlmTokenRatio": {
+      "status": "OK",
+      "value": 1.000716910117394,
+      "numerator": 3722.3333333333335,
+      "denominator": 3719.6666666666665,
+      "reason": null
+    },
+    "meanOnlineCostRatio": {
+      "status": "NOT_EVALUABLE",
+      "value": null,
+      "numerator": null,
+      "denominator": null,
+      "reason": "INCOMPLETE_OR_UNPAIRED_COVERAGE"
+    }
+  }
+}

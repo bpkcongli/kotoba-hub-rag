@@ -1,0 +1,126 @@
+{
+  "task": "EXP01-F4",
+  "date": "2026-12-09",
+  "status": "OFFLINE_CANDIDATE_AND_PLAN_PREPARED_AWAITING_RESEARCHER_REVIEW_AND_NEW_PAID_SCOPE",
+  "taskComplete": false,
+  "runtimeReadiness": "NOT_READY_FOR_MAIN",
+  "calibrationStatus": "UNCALIBRATED",
+  "dependencies": [
+    "EXP-01",
+    "ADP-01",
+    "ADP-02",
+    "RAG-02",
+    "EVAL-01"
+  ],
+  "providerCalls": 0,
+  "dispatches": 0,
+  "persistentIndexWrites": 0,
+  "temporaryQdrantFixtureWrites": true,
+  "historicalCohortModified": false,
+  "mainSetUsed": false,
+  "researcherAccepted": false,
+  "paidExecutionAuthorized": false,
+  "node": "v24.22.1",
+  "pinnedNode": "v24.22.3",
+  "pinnedNodeTested": false,
+  "checks": [
+    {
+      "command": "npm test",
+      "result": "PASS",
+      "tests": 999,
+      "passed": 999,
+      "failed": 0,
+      "newTests": 10,
+      "log": "docs/research/evidence/exp-01-f4-20261209/unit-unsandboxed.log",
+      "scope": "Offline provider fixtures with subprocess and loopback permission"
+    },
+    {
+      "command": "npm run test:adp02",
+      "result": "PASS",
+      "tests": 4,
+      "newV2Tests": 2,
+      "log": "docs/research/evidence/exp-01-f4-20261209/adp02-integration.log",
+      "scope": "Temporary actual Qdrant; HF/OpenAI fixture; container cleanup"
+    },
+    {
+      "command": "npm run typecheck",
+      "result": "PASS",
+      "log": "docs/research/evidence/exp-01-f4-20261209/typecheck.log"
+    },
+    {
+      "command": "npm run lint",
+      "result": "PASS",
+      "log": "docs/research/evidence/exp-01-f4-20261209/lint.log"
+    },
+    {
+      "command": "npm run architecture:check",
+      "result": "PASS",
+      "log": "docs/research/evidence/exp-01-f4-20261209/architecture.log"
+    },
+    {
+      "command": "npm run build",
+      "result": "PASS",
+      "log": "docs/research/evidence/exp-01-f4-20261209/build.log"
+    },
+    {
+      "command": "npm run exp:verify",
+      "result": "PASS",
+      "log": "docs/research/evidence/exp-01-f4-20261209/exp-verify.log"
+    },
+    {
+      "command": "prettier --check affected files",
+      "result": "PASS",
+      "log": "docs/research/evidence/exp-01-f4-20261209/format.log"
+    },
+    {
+      "command": "exp01-f4-local.ts prepare and loadPlan",
+      "result": "PASS_PREPARED_NOT_EXECUTED",
+      "planSha256": "dd42e9f3e2c60cb25e2c675c4c03370f31095eaa8176f183ad35f8f2b3a17555",
+      "parentCount": 72,
+      "slotCount": 96,
+      "log": "docs/research/evidence/exp-01-f4-20261209/plan-check.log"
+    }
+  ],
+  "sandboxLimit": {
+    "initialUnitAttempt": "Subprocess/socket restrictions caused EPERM; final permitted rerun passed all 999 tests.",
+    "initialDockerAttempt": "Docker socket denied; permitted temporary integration rerun passed.",
+    "automaticApprovalRejected": false
+  },
+  "invariantsVerified": [
+    "Inclusive route boundary and min-support boundary",
+    "Selected non-rubric content checksum support; missing cosine null",
+    "Strict label rejection and policy/features version matching",
+    "V1 default/hash and trace compatibility",
+    "Stage1 retrieval/context parity",
+    "Hard filters and context budget",
+    "Two retrieval stages and one actual rewrite maximum on exercised branches",
+    "Actual reranker/rewrite/query/generator accounting once; unknown costs remain null",
+    "Replay confusion/missing/NONE denominators and deterministic tie-break",
+    "Researcher review exact protocol/grid/plan binding"
+  ],
+  "historicalArchiveChecks": {
+    "privateArtifacts": {
+      "checked": 16,
+      "mismatches": []
+    },
+    "exportFileHashes": {
+      "checked": 9,
+      "mismatches": []
+    }
+  },
+  "manifestSha256": "dd3e10eeff19ccf4f1c982eb4b87a38faf4a185483eef3ff13af82d900be02b2",
+  "limitations": [
+    "No actual v2 routing calibration, label replay, provider run or semantic rating.",
+    "Actual HF/BGE reranker branch evidence remains pending new pilot; Qdrant integration uses provider fixture.",
+    "Full npm run check was not run; global formatting not claimed.",
+    "Subagent sessions lacked filesystem/tools; no independent repository review claimed."
+  ],
+  "remaining": [
+    "Review peneliti atas rancangan/grid sebelum kalibrasi.",
+    "Scope/budget dan izin payload/provider baru untuk discovery.",
+    "Discovery aktual dan replay grid; kegagalan/missing tetap.",
+    "Validation dengan policy terpilih, plan/review/scope baru; outcome, latency, usage/cost dan bukti DEEP/reranker aktual.",
+    "Penerimaan parameter berdasarkan pilot dan bukti yang sesuai; tetap belum terkalibrasi bila target tidak terpenuhi.",
+    "EVAL02B/qrels/DS02/review akhir/freeze tetap terpisah."
+  ]
+}

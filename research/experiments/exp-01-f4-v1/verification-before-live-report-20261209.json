@@ -1,0 +1,230 @@
+{
+  "task": "EXP01-F4",
+  "date": "2026-12-09",
+  "status": "DESIGN_APPROVED_SOURCE_BINDINGS_REFRESHED_AWAITING_NEW_PAID_SCOPE",
+  "taskComplete": false,
+  "runtimeReadiness": "NOT_READY_FOR_MAIN",
+  "calibrationStatus": "UNCALIBRATED",
+  "dependencies": [
+    "EXP-01",
+    "ADP-01",
+    "ADP-02",
+    "RAG-02",
+    "EVAL-01"
+  ],
+  "providerCalls": 0,
+  "dispatches": 0,
+  "persistentIndexWrites": 0,
+  "temporaryQdrantFixtureWrites": true,
+  "historicalCohortModified": false,
+  "mainSetUsed": false,
+  "researcherAccepted": true,
+  "paidExecutionAuthorized": false,
+  "node": "v24.22.1",
+  "pinnedNode": "v24.22.3",
+  "pinnedNodeTested": false,
+  "checks": [
+    {
+      "command": "npm test",
+      "result": "PASS",
+      "tests": 999,
+      "passed": 999,
+      "failed": 0,
+      "newTests": 10,
+      "log": "docs/research/evidence/exp-01-f4-20261209/unit-unsandboxed.log",
+      "scope": "Offline provider fixtures with subprocess and loopback permission"
+    },
+    {
+      "command": "npm run test:adp02",
+      "result": "PASS",
+      "tests": 4,
+      "newV2Tests": 2,
+      "log": "docs/research/evidence/exp-01-f4-20261209/adp02-integration.log",
+      "scope": "Temporary actual Qdrant; HF/OpenAI fixture; container cleanup"
+    },
+    {
+      "command": "npm run typecheck",
+      "result": "PASS",
+      "log": "docs/research/evidence/exp-01-f4-20261209/typecheck.log"
+    },
+    {
+      "command": "npm run lint",
+      "result": "PASS",
+      "log": "docs/research/evidence/exp-01-f4-20261209/lint.log"
+    },
+    {
+      "command": "npm run architecture:check",
+      "result": "PASS",
+      "log": "docs/research/evidence/exp-01-f4-20261209/architecture.log"
+    },
+    {
+      "command": "npm run build",
+      "result": "PASS",
+      "log": "docs/research/evidence/exp-01-f4-20261209/build.log"
+    },
+    {
+      "command": "npm run exp:verify",
+      "result": "PASS",
+      "log": "docs/research/evidence/exp-01-f4-20261209/exp-verify.log"
+    },
+    {
+      "command": "prettier --check affected files",
+      "result": "PASS",
+      "log": "docs/research/evidence/exp-01-f4-20261209/format.log"
+    },
+    {
+      "command": "exp01-f4-local.ts prepare and loadPlan",
+      "result": "PASS_PREPARED_NOT_EXECUTED",
+      "planSha256": "dd42e9f3e2c60cb25e2c675c4c03370f31095eaa8176f183ad35f8f2b3a17555",
+      "parentCount": 72,
+      "slotCount": 96,
+      "log": "docs/research/evidence/exp-01-f4-20261209/plan-check.log"
+    }
+  ],
+  "sandboxLimit": {
+    "initialUnitAttempt": "Subprocess/socket restrictions caused EPERM; final permitted rerun passed all 999 tests.",
+    "initialDockerAttempt": "Docker socket denied; permitted temporary integration rerun passed.",
+    "automaticApprovalRejected": false
+  },
+  "invariantsVerified": [
+    "Inclusive route boundary and min-support boundary",
+    "Selected non-rubric content checksum support; missing cosine null",
+    "Strict label rejection and policy/features version matching",
+    "V1 default/hash and trace compatibility",
+    "Stage1 retrieval/context parity",
+    "Hard filters and context budget",
+    "Two retrieval stages and one actual rewrite maximum on exercised branches",
+    "Actual reranker/rewrite/query/generator accounting once; unknown costs remain null",
+    "Replay confusion/missing/NONE denominators and deterministic tie-break",
+    "Researcher review exact protocol/grid/plan binding"
+  ],
+  "historicalArchiveChecks": {
+    "privateArtifacts": {
+      "checked": 16,
+      "mismatches": []
+    },
+    "exportFileHashes": {
+      "checked": 9,
+      "mismatches": []
+    }
+  },
+  "manifestSha256": "127b630f3e4fef0dcf810d2d00ee45c6651612d3df771770f4a5d0d4544b737c",
+  "limitations": [
+    "No actual v2 routing calibration, label replay, provider run or semantic rating.",
+    "Actual HF/BGE reranker branch evidence remains pending new pilot; Qdrant integration uses provider fixture.",
+    "Full npm run check was not run; global formatting not claimed.",
+    "Subagent sessions lacked filesystem/tools; no independent repository review claimed."
+  ],
+  "remaining": [
+    "Scope/budget dan izin payload/provider baru untuk discovery.",
+    "Discovery aktual dan replay grid; kegagalan/missing tetap.",
+    "Validation dengan policy terpilih, plan/review/scope baru; outcome, latency, usage/cost dan bukti DEEP/reranker aktual.",
+    "Penerimaan parameter berdasarkan pilot dan bukti yang sesuai; tetap belum terkalibrasi bila target tidak terpenuhi.",
+    "EVAL02B/qrels/DS02/review akhir/freeze tetap terpisah."
+  ],
+  "researcherAcceptance": {
+    "path": "research/experiments/exp-01-f4-v1/design-acceptance-20261209.json",
+    "sha256": "277a9ca54b155aecef92cea55039153842b9fd82f2eb9e4c65135b41f82c621d",
+    "paidExecutionAuthorized": false
+  },
+  "checksumRefresh": {
+    "recordedAt": "2026-12-09T16:13:33Z",
+    "reason": "Penyuntingan source pengguna; refresh checksum dan plan offline tanpa inference.",
+    "changedSourceFiles": [
+      {
+        "path": "src/modules/rag/application/pipelines/router.ts",
+        "previousSha256": "a7a7b881b4efa29233984c3fcace2b12d30f0fa55420e9bfde39110341bb12bd",
+        "currentSha256": "bf25c66e2f57df597e7379cce6f17dd3e86f3115efc13b481625071a25185fdb"
+      },
+      {
+        "path": "src/modules/observability/application/event-contracts/routing-v1.ts",
+        "previousSha256": "f1d02a499d31c9df7b222feb4bccc3837109c7357d2f7d33ec4322eea5cec0bb",
+        "currentSha256": "333aea4be73d79a3f003a28bac4755a49df626c0c7662b5a6044e7545316b2b3"
+      },
+      {
+        "path": "tools/exp-00/f4-calibration.ts",
+        "previousSha256": "ca6d775ef651ab1bfac7f11e106fbf3b6f3b652e3fd71a6e8e4d34f9a4b554da",
+        "currentSha256": "02e4d39098ec10246edef4888ef81190860ba517fb51b7c0eded22bbaaba6f9f"
+      },
+      {
+        "path": "tools/exp-00/f4-analyze.ts",
+        "previousSha256": "29ff07f80d86e8ca849abebcabfd6de7fa9ef5c5256630c19a5195bf7c4ea0cb",
+        "currentSha256": "615bdc6dc04f7365e5fdd0ee0779d4188c42ef6f93a362bbc5754aea9d56a6ff"
+      },
+      {
+        "path": "tests/unit/pipelines/router-f4.test.ts",
+        "previousSha256": "5a2018412250a2bc4b9476439be3193add9bd973354857d72f4e5f5797fb5062",
+        "currentSha256": "767010c44e8955c493d80cf11ff7a851993aac52b2db5d637eb134236bce2a75"
+      },
+      {
+        "path": "tests/unit/experiments/f4-calibration.test.ts",
+        "previousSha256": "074c5ff8f79dc844cd49059bf934bcaca3f3deae02d053fb7dcf3d6322f0c926",
+        "currentSha256": "cfa18d5574a3505243477411884fa7fe3bdc5029d2dfb52b44e6c32c9bc4e9f3"
+      }
+    ],
+    "previousManifest": {
+      "path": "research/experiments/exp-01-f4-v1/manifest-before-checksum-refresh-20261209.json",
+      "sha256": "dd3e10eeff19ccf4f1c982eb4b87a38faf4a185483eef3ff13af82d900be02b2"
+    },
+    "previousVerification": {
+      "path": "research/experiments/exp-01-f4-v1/verification-before-checksum-refresh-20261209.json",
+      "sha256": "6c2a336011ab7f983a5e08389964b6eaa56fd4e10cf0895e9dd760151527bb55"
+    },
+    "previousPlan": {
+      "directory": "artifacts/exp-01-f4/discovery-20261209",
+      "planSha256": "dd42e9f3e2c60cb25e2c675c4c03370f31095eaa8176f183ad35f8f2b3a17555",
+      "serverConfigSha256": "8f8f1154f3783b4de77943a7c3fb49fdc02d9837a436bd5facdfd75848261ae1",
+      "privateArtifacts": {
+        "plan.json": "05eb63b5e3507e2c7ec1263ed3362008c4f2f06c2dc83937f63dba6cb3aa844f",
+        "manifest.json": "0f711ad1b635fcb6b08de8b1d21bb19008573fe1b3d3182cc20398eb096469c0",
+        "server-config.json": "f16b98fb0563b69e7270fe9265c3d79b60a61e50e6ba1f98672dfbb5e1c81ee0",
+        "environment.json": "7c30e344036fea651026b2168a3be5a4db8fc85ad4cf1409726326c95da0f844"
+      }
+    },
+    "protocolUnchanged": true,
+    "gridUnchanged": true,
+    "historicalPlanModified": false,
+    "providerCalls": 0,
+    "priorBroadChecksApplyToPreviousSourceSnapshot": true,
+    "activePlanSha256": "44d8519ea00d589acd9badb0d93f5ddeaeff2496bdb1bfcd3c21f039935b96ea",
+    "activeConfigSha256": "f5a90d5801b323f2867f5182baae70b873842c1f6391d296eda3fdcea8807112",
+    "checks": [
+      {
+        "command": "node --import tsx tests/unit/experiments/f4-calibration.test.ts",
+        "result": "PASS",
+        "tests": 4,
+        "log": "docs/research/evidence/exp-01-f4-20261209/checksum-refresh-calibration-tests.log"
+      },
+      {
+        "command": "node --import tsx tests/unit/pipelines/router-f4.test.ts",
+        "result": "PASS",
+        "tests": 6,
+        "log": "docs/research/evidence/exp-01-f4-20261209/checksum-refresh-router-tests.log"
+      },
+      {
+        "command": "npm run typecheck",
+        "result": "PASS",
+        "log": "docs/research/evidence/exp-01-f4-20261209/checksum-refresh-typecheck.log"
+      },
+      {
+        "command": "eslint five user-named files",
+        "result": "PASS",
+        "log": "docs/research/evidence/exp-01-f4-20261209/checksum-refresh-lint.log"
+      },
+      {
+        "command": "exp01-f4-local.ts prepare discovery-20261209-r2",
+        "result": "PASS_PREPARED_NOT_EXECUTED",
+        "log": "docs/research/evidence/exp-01-f4-20261209/checksum-refresh-prepare.log"
+      },
+      {
+        "command": "Audit checksum aktif, validasi plan/review dan penolakan binding plan lama",
+        "result": "PASS",
+        "log": "docs/research/evidence/exp-01-f4-20261209/checksum-refresh-binding-audit.log"
+      }
+    ]
+  },
+  "checksSourceSnapshot": {
+    "scope": "Checks pada bagian checks adalah bukti source sebelum penyuntingan; checks pada checksumRefresh memakai source terbaru.",
+    "previousManifestSha256": "dd3e10eeff19ccf4f1c982eb4b87a38faf4a185483eef3ff13af82d900be02b2"
+  }
+}

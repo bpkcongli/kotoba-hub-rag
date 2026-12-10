@@ -1,0 +1,16 @@
+
+> kotoba-hub-rag@0.1.0 test:adp02
+> node tools/rag-01/run-integration.mjs --adaptive
+
+✔ ADP-02 ADAPTIVE DEEP Qdrant nyata: rewrite preserves scope, dedup/rerank/context/generation success (1109.28595ms)
+✔ ADP-02 ADAPTIVE DEEP Qdrant nyata: terminal insufficient evidence (800.874502ms)
+✔ EXP01-F4 v2 / ADP-02 ADAPTIVE DEEP Qdrant nyata: rewrite preserves scope, dedup/rerank/context/generation success (929.734631ms)
+✔ EXP01-F4 v2 / ADP-02 ADAPTIVE DEEP Qdrant nyata: terminal insufficient evidence (857.427582ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4395.756284

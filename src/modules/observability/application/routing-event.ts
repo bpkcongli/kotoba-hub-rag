@@ -22,7 +22,7 @@ const properties = {
   reasons: {
     type: 'array',
     minItems: 1,
-    maxItems: 5,
+    maxItems: 7,
     uniqueItems: true,
     items: {
       enum: [
@@ -31,6 +31,9 @@ const properties = {
         'TOO_FEW_UNIQUE_CANDIDATES',
         'TOO_FEW_SELECTED_CHUNKS',
         'LOW_SKILL_COVERAGE',
+        'LOW_TARGET_SELECTED_SUPPORT',
+        'MISSING_TARGET_COSINE',
+        'LOW_WEAKEST_TARGET_COSINE',
         'INITIAL_EVIDENCE_SUFFICIENT',
       ],
     },

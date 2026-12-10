@@ -1,0 +1,43 @@
+{
+  "version": "exp01-f4-execution-consent-v1",
+  "recordedAt": "2026-12-09T16:20:08Z",
+  "authority": "PENGGUNA_PENELITI_DALAM_SESI",
+  "statementVerbatim": "Tolong jalankan rencana tersebut, saya mengizinkan untuk menggunakan service lokal dan tanpa plafon biaya",
+  "scopeBasis": "Pelaksanaan rencana F4 discovery kemudian validation yang dijelaskan pada percakapan dan protokol/grid yang telah disetujui pengguna. Izin ini mencakup kedua cohort; approval per plan dibuat terpisah sebelum dispatch.",
+  "protocolSha256": "376dfe150912e877d9c4823485de9326205aab73a2e48051a7b32b20806eef9e",
+  "gridSha256": "7b089e6832236b421173c485679f888b636a5a70e60be420a49a5466c73211e2",
+  "discoveryPlanSha256": "44d8519ea00d589acd9badb0d93f5ddeaeff2496bdb1bfcd3c21f039935b96ea",
+  "validationPolicy": "Hasil seleksi deterministik grid discovery; plan/config/scope tersendiri sebelum validation tanpa tuning ulang.",
+  "casesPerCohort": 24,
+  "modes": [
+    "LLM_ONLY",
+    "SINGLE_STAGE",
+    "ADAPTIVE"
+  ],
+  "repetitionsPerCohort": 1,
+  "maxDispatchesPerCohort": 96,
+  "maxCombinedDispatches": 192,
+  "concurrency": 1,
+  "warmup": "NONE",
+  "providerAndSchemaRetries": 0,
+  "httpRetries": 0,
+  "payloadScope": [
+    "synthetic case input and learner profile",
+    "questions and answers",
+    "syllabus and official rubric excerpts"
+  ],
+  "externalDestinations": [
+    "https://api.openai.com/v1/responses",
+    "https://router.huggingface.co"
+  ],
+  "models": [
+    "gpt-5.6-terra",
+    "gpt-5.6-luna",
+    "BAAI/bge-m3",
+    "BAAI/bge-reranker-v2-m3"
+  ],
+  "financialCeilingUsd": null,
+  "financialCeilingPolicy": "NO_DOLLAR_CEILING_EXPLICITLY_AUTHORIZED",
+  "unknownCostAccepted": true,
+  "mainExperimentAuthorized": false
+}

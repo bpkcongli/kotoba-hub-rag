@@ -1,0 +1,157 @@
+{
+  "version": "exp01-f4-selection-v1",
+  "recordedAt": "2026-12-09T16:29:03.603Z",
+  "discoveryPlanSha256": "44d8519ea00d589acd9badb0d93f5ddeaeff2496bdb1bfcd3c21f039935b96ea",
+  "discoveryAnalysisPath": "artifacts/exp-01-f4/discovery-20261209-r2/analysis.json",
+  "discoveryAnalysisSha256": "1a11da9f02dc0dddeff68e9b23f20e290781576e6afd7c84b3a789637156e5a0",
+  "protocolSha256": "376dfe150912e877d9c4823485de9326205aab73a2e48051a7b32b20806eef9e",
+  "gridSha256": "7b089e6832236b421173c485679f888b636a5a70e60be420a49a5466c73211e2",
+  "selectedCandidateId": "v2-support-2-cosine-disabled",
+  "selectedPolicy": {
+    "version": "exp01-f4-router-v2",
+    "calibrationStatus": "PROVISIONAL",
+    "minUniqueCandidates": 1,
+    "minSelectedChunks": 1,
+    "minSkillCoverage": 1,
+    "minTargetSelectedSupport": 2,
+    "minWeakestTargetCosine": null
+  },
+  "selectedRouterConfigurationHash": "e494f4cef7767098e03230b9803a56e96b5fc7b3b82fdf1496968192dcdfff1d",
+  "validationPolicyPath": "research/experiments/exp-01-f4-v1/validation-policy.json",
+  "validationPolicySha256": "0602c30318df5575495223220d0c1627687f032bf0fea9fdb95d467a7b390552",
+  "selectionRule": "MAX_MACRO_F1_THEN_MIN_EXTRA_PREDICATES_THEN_ID_EN_LEXICOGRAPHIC",
+  "selectedReplayMacroF1": 0.3555555555555555,
+  "routingTargetMet": false,
+  "calibrationStatus": "UNCALIBRATED",
+  "reason": "Cosine-disabled wins equal macro-F1 over cosine0.4 by fewer active predicates; validation observes actual branches, not further tuning.",
+  "allCandidateResults": [
+    {
+      "id": "baseline-v1",
+      "configurationHash": "b911aefe2cffb092a7bf920ee2f174e3bd5cafd087def7d45ed1a969943db6e1",
+      "macroF1": 0.2926829268292683,
+      "confusionMatrix": {
+        "FAST": {
+          "FAST": 12,
+          "DEEP": 0,
+          "MISSING": 0
+        },
+        "DEEP": {
+          "FAST": 17,
+          "DEEP": 0,
+          "MISSING": 0
+        }
+      }
+    },
+    {
+      "id": "v2-support-1-cosine-disabled",
+      "configurationHash": "f20f887042fbe7f7f4a5f896d17e89ceb47ac1b41b7791a4f6c04a9bad3a0dad",
+      "macroF1": 0.2926829268292683,
+      "confusionMatrix": {
+        "FAST": {
+          "FAST": 12,
+          "DEEP": 0,
+          "MISSING": 0
+        },
+        "DEEP": {
+          "FAST": 17,
+          "DEEP": 0,
+          "MISSING": 0
+        }
+      }
+    },
+    {
+      "id": "v2-support-1-cosine-0.4",
+      "configurationHash": "673a61fe4ff445ae7579237565928c018d3ad08c50de0b7167dd8e21af05e4b0",
+      "macroF1": 0.2926829268292683,
+      "confusionMatrix": {
+        "FAST": {
+          "FAST": 12,
+          "DEEP": 0,
+          "MISSING": 0
+        },
+        "DEEP": {
+          "FAST": 17,
+          "DEEP": 0,
+          "MISSING": 0
+        }
+      }
+    },
+    {
+      "id": "v2-support-1-cosine-0.5",
+      "configurationHash": "a1391749c3bc11f83ab7596958648cd92c9fd4e75e40cf4ad457c12f884ac2df",
+      "macroF1": 0.275,
+      "confusionMatrix": {
+        "FAST": {
+          "FAST": 11,
+          "DEEP": 1,
+          "MISSING": 0
+        },
+        "DEEP": {
+          "FAST": 17,
+          "DEEP": 0,
+          "MISSING": 0
+        }
+      }
+    },
+    {
+      "id": "v2-support-2-cosine-disabled",
+      "configurationHash": "e494f4cef7767098e03230b9803a56e96b5fc7b3b82fdf1496968192dcdfff1d",
+      "macroF1": 0.3555555555555555,
+      "confusionMatrix": {
+        "FAST": {
+          "FAST": 12,
+          "DEEP": 0,
+          "MISSING": 0
+        },
+        "DEEP": {
+          "FAST": 16,
+          "DEEP": 1,
+          "MISSING": 0
+        }
+      }
+    },
+    {
+      "id": "v2-support-2-cosine-0.4",
+      "configurationHash": "5a229272358b943fe77214df7a49cc1718de49e16a5308715bfea42b4e2761f6",
+      "macroF1": 0.3555555555555555,
+      "confusionMatrix": {
+        "FAST": {
+          "FAST": 12,
+          "DEEP": 0,
+          "MISSING": 0
+        },
+        "DEEP": {
+          "FAST": 16,
+          "DEEP": 1,
+          "MISSING": 0
+        }
+      }
+    },
+    {
+      "id": "v2-support-2-cosine-0.5",
+      "configurationHash": "e823a3ac192b4b5a9b61e50840c7631df337de12bd96aba1512db24b7af72e48",
+      "macroF1": 0.33468286099865047,
+      "confusionMatrix": {
+        "FAST": {
+          "FAST": 11,
+          "DEEP": 1,
+          "MISSING": 0
+        },
+        "DEEP": {
+          "FAST": 16,
+          "DEEP": 1,
+          "MISSING": 0
+        }
+      }
+    }
+  ],
+  "analysisCorrection": {
+    "defect": "Null executionId pre-admission rejection events were grouped across modes.",
+    "originalBoundAnalyzerPath": "research/experiments/exp-01-f4-v1/analysis-before-null-rejection-fix.ts",
+    "originalBoundAnalyzerSha256": "615bdc6dc04f7365e5fdd0ee0779d4188c42ef6f93a362bbc5754aea9d56a6ff",
+    "discoveryAnalyzerPath": "research/experiments/exp-01-f4-v1/analyze-null-rejection-fix.ts",
+    "discoveryAnalyzerSha256": "f542651d2fac09456d3166c6ee206ab78732093d7d0c647961ac8055d011fba2",
+    "runtimeSourceUnchanged": true,
+    "paidInferenceRepeated": false
+  }
+}

@@ -9,6 +9,7 @@ import {
 import type { RouterPolicy, RoutingDecision } from '@/modules/rag/application/pipelines/router';
 import {
   extractRouterFeatures,
+  extractCandidateRouterFeatures,
   parseRouterPolicy,
   readRouterPolicy,
   routeInitialEvidence,
@@ -132,7 +133,10 @@ export function createAdaptiveInitialStage(
       let spanFinished = false;
 
       try {
-        const features = extractRouterFeatures(plan.targetSkillCodes, retrieved.candidates, built);
+        const features =
+          policy.version === 'exp01-f4-router-v2'
+            ? extractCandidateRouterFeatures(plan.targetSkillCodes, retrieved.candidates, built)
+            : extractRouterFeatures(plan.targetSkillCodes, retrieved.candidates, built);
         const decision: RoutingDecision = {
           kind: 'routing_decided',
           policy,

@@ -1,6 +1,8 @@
 # ADP-01 — Prosedur kalibrasi router
 
-Tanggal: 26 November 2026. Status: prosedur tersedia; pilot dan kalibrasi belum dijalankan. Acuan: [RES-01](RES-01-protocol.md), [amendemen DENSE](RES-02-dense-amendment.md), [router ADP-01](../adaptive/ADP-01-router.md), PRD §6–9 dan draf TA subbab 3.4.1/3.8/3.10.5. Dokumen ini tidak mengubah kriteria keberhasilan penelitian.
+Tanggal: 26 November 2026. Status historis ADP-01: prosedur awal sebelum pilot. Pilot EXP-01 sudah dijalankan; router belum terkalibrasi. Acuan: [RES-01](RES-01-protocol.md), [amendemen DENSE](RES-02-dense-amendment.md), [router ADP-01](../adaptive/ADP-01-router.md), PRD §6–9 dan draf TA subbab 3.4.1/3.8/3.10.5. Dokumen ini tidak mengubah kriteria keberhasilan penelitian.
+
+Pembaruan 9 Desember 2026: [EXP-01](EXP-01-pilot.md#routing-dan-keputusan-parameter) menunjukkan grid struktural awal tidak membedakan 28 keputusan yang teramati. [Rancangan F4](EXP-01-F4-router-calibration.md) menyiapkan fitur evidence per target dan grid versi baru yang disetujui peneliti. [Hasil live F4](EXP-01-F4-live-pilot.md) menutup discovery/validation berizin, tetapi macro-F1 validation 0,355556 belum memenuhi 0,80; router tetap belum terkalibrasi. Grid 18 kandidat di bawah tetap acuan usulan historis ADP-01; belum dipilih dari hasil dan tidak otomatis digunakan untuk F4. Tidak ada perubahan hasil EXP-01 atau penggunaan main set.
 
 ## Populasi dan pemisahan data
 

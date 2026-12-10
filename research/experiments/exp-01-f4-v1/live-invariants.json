@@ -1,0 +1,46 @@
+{
+  "version": "exp01-f4-live-invariant-audit-v1",
+  "phasePairAudit": {
+    "discovery": {
+      "comparedInitialPairs": 29,
+      "preAdmissionRejectionPairsExcluded": 3,
+      "comparisons": {
+        "retrievalConfigEqual": 29,
+        "scopeEqual": 29,
+        "queryHashEqual": 29,
+        "rankedCandidatesEqual": 29,
+        "contextConfigEqual": 29,
+        "initialSelectedContextEqual": 29,
+        "initialContextBudgetEqual": 29
+      },
+      "mismatches": [],
+      "nullExecutionRejectionEvents": 9
+    },
+    "validation": {
+      "comparedInitialPairs": 29,
+      "preAdmissionRejectionPairsExcluded": 3,
+      "comparisons": {
+        "retrievalConfigEqual": 29,
+        "scopeEqual": 29,
+        "queryHashEqual": 29,
+        "rankedCandidatesEqual": 29,
+        "contextConfigEqual": 29,
+        "initialSelectedContextEqual": 29,
+        "initialContextBudgetEqual": 29
+      },
+      "mismatches": [],
+      "nullExecutionRejectionEvents": 9
+    }
+  },
+  "historicalExp01Archive": {
+    "privateArtifacts": {
+      "checked": 16,
+      "mismatches": []
+    },
+    "exportFileHashes": {
+      "checked": 9,
+      "mismatches": []
+    }
+  },
+  "providerCallsFromAudit": 0
+}

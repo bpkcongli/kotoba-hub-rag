@@ -1,0 +1,17 @@
+{
+  "version": "exp01-f4-design-acceptance-record-v1",
+  "recordedAt": "2026-12-09T16:13:33Z",
+  "source": "Jawaban pengguna pada request_user_input_async questionItemId [request_user_input_async, call_f3910171e98848e79104864c79a43a73, 0]",
+  "responseVerbatim": "Setujui rancangan dan grid",
+  "scope": "Rancangan fitur, grid dan tie-break F4 yang dirujuk pada pertanyaan; bukan izin provider/biaya.",
+  "protocolSha256": "376dfe150912e877d9c4823485de9326205aab73a2e48051a7b32b20806eef9e",
+  "gridSha256": "7b089e6832236b421173c485679f888b636a5a70e60be420a49a5466c73211e2",
+  "boundPlanSha256": "44d8519ea00d589acd9badb0d93f5ddeaeff2496bdb1bfcd3c21f039935b96ea",
+  "bindingNote": "Plan pengganti hanya memperbarui binding source dan identitas/config ledger run. Protokol, grid dan policy discovery tidak berubah; plan lama tetap historis.",
+  "reviewedAtIsRecordingTimestamp": true,
+  "paidExecutionAuthorized": false,
+  "payloadProviderAuthorization": "PENDING",
+  "financialCeilingUsd": null,
+  "researcherReviewPath": "artifacts/exp-01-f4/discovery-20261209-r2/researcher-review.json",
+  "researcherReviewSha256": "1ed6238a384fff1eead6a7c8fa4ece0fc5caa5a9660eac07aeb23e47a2e06e15"
+}

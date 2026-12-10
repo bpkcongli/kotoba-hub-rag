@@ -1,0 +1,3107 @@
+{
+  "version": "exp01-f4-results-v1",
+  "task": "EXP01-F4",
+  "date": "2026-12-09",
+  "executionStatus": "DISCOVERY_AND_VALIDATION_EXECUTED",
+  "taskComplete": false,
+  "calibrationStatus": "UNCALIBRATED_ROUTING_TARGET_NOT_MET",
+  "runtimeReadiness": "NOT_READY_FOR_MAIN",
+  "cohorts": {
+    "discovery": {
+      "runId": "discovery-20261209-r2",
+      "privateRunRoot": "artifacts/exp-01-f4/discovery-20261209-r2",
+      "planSha256": "44d8519ea00d589acd9badb0d93f5ddeaeff2496bdb1bfcd3c21f039935b96ea",
+      "serverConfigSha256": "f5a90d5801b323f2867f5182baae70b873842c1f6391d296eda3fdcea8807112",
+      "analysisPath": "artifacts/exp-01-f4/discovery-20261209-r2/analysis.json",
+      "analysisSha256": "1a11da9f02dc0dddeff68e9b23f20e290781576e6afd7c84b3a789637156e5a0",
+      "exportManifestSha256": "682ad677b05ae5cf0fe743b351e20aa6955224d1659157e393fe76b79d57f275",
+      "parentOutcomes": {
+        "DOMAIN_VALID_SUCCESS": 66,
+        "EXPECTED_REJECTION": 6
+      },
+      "reconciliation": {
+        "scheduledParents": 72,
+        "scheduledSlots": 96,
+        "counts": {
+          "DOMAIN_VALID_SUCCESS": 87,
+          "EXPECTED_REJECTION": 9,
+          "FAILED": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "NOT_EXECUTED": 0
+        },
+        "packetCounts": {
+          "DOMAIN_VALID_SUCCESS": 87,
+          "EXPECTED_REJECTION": 9,
+          "FAILED": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "NOT_EXECUTED": 0
+        },
+        "preparedWithoutAttemptIds": [],
+        "unaccountedAttemptIds": [],
+        "problems": [],
+        "resourceInventoryComplete": false
+      },
+      "actualAttempts": {
+        "count": 145,
+        "byPurpose": {
+          "evaluate": 24,
+          "generate": 21,
+          "normalize": 21,
+          "query": 58,
+          "recommend": 21
+        }
+      },
+      "byRetryKind": {
+        "INITIAL": 145
+      },
+      "generatorTranscriptCount": 87,
+      "routing": {
+        "unit": "OPERATION_DIAGNOSTIC_ONBOARDING_CHILDREN_NOT_INDEPENDENT_CASES",
+        "summary": {
+          "scheduled": 29,
+          "excludedNone": 3,
+          "unexpectedDecisionsOnNone": 0,
+          "missingInitialDecisions": 0,
+          "missingEscalationInventory": 0,
+          "missingFinalEvidenceOnEscalation": 0,
+          "unexpectedRoutingInNonAdaptive": 0,
+          "missingFinalPaths": 0,
+          "classes": {
+            "FAST": {
+              "tp": 12,
+              "fp": 17,
+              "fn": 0,
+              "support": 12,
+              "precision": {
+                "status": "OK",
+                "value": 0.41379310344827586,
+                "numerator": 12,
+                "denominator": 29,
+                "reason": null
+              },
+              "recall": {
+                "status": "OK",
+                "value": 1,
+                "numerator": 12,
+                "denominator": 12,
+                "reason": null
+              },
+              "f1": {
+                "status": "OK",
+                "value": 0.5853658536585366,
+                "numerator": 24,
+                "denominator": 41,
+                "reason": null
+              }
+            },
+            "DEEP": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 17,
+              "support": 17,
+              "precision": {
+                "status": "NOT_EVALUABLE",
+                "value": null,
+                "numerator": 0,
+                "denominator": 0,
+                "reason": "ZERO_DENOMINATOR"
+              },
+              "recall": {
+                "status": "OK",
+                "value": 0,
+                "numerator": 0,
+                "denominator": 17,
+                "reason": null
+              },
+              "f1": {
+                "status": "OK",
+                "value": 0,
+                "numerator": 0,
+                "denominator": 17,
+                "reason": null
+              }
+            }
+          },
+          "accuracy": {
+            "status": "OK",
+            "value": 0.41379310344827586,
+            "numerator": 12,
+            "denominator": 29,
+            "reason": null
+          },
+          "macroF1": {
+            "status": "OK",
+            "value": 0.2926829268292683,
+            "numerator": null,
+            "denominator": 2,
+            "reason": null
+          },
+          "deepF1": {
+            "status": "OK",
+            "value": 0,
+            "numerator": 0,
+            "denominator": 17,
+            "reason": null
+          },
+          "deepActivation": {
+            "status": "OK",
+            "value": 0,
+            "numerator": 0,
+            "denominator": 29,
+            "reason": null
+          },
+          "escalationSuccess": {
+            "status": "NOT_EVALUABLE",
+            "value": null,
+            "numerator": 0,
+            "denominator": 0,
+            "reason": "ZERO_DENOMINATOR"
+          }
+        },
+        "confusionMatrix": {
+          "FAST": {
+            "FAST": 12,
+            "DEEP": 0,
+            "MISSING": 0
+          },
+          "DEEP": {
+            "FAST": 17,
+            "DEEP": 0,
+            "MISSING": 0
+          }
+        },
+        "finalPathCounts": {
+          "FAST": 29,
+          "MISSING": 3
+        },
+        "deepEvidence": []
+      },
+      "deepBranchAudit": [],
+      "operational": {
+        "modes": [
+          {
+            "mode": "LLM_ONLY",
+            "scheduled": 24,
+            "closed": 24,
+            "terminalCounts": {
+              "DOMAIN_VALID_SUCCESS": 22,
+              "EXPECTED_REJECTION": 2,
+              "FAILED": 0,
+              "TIMEOUT": 0,
+              "UNKNOWN": 0,
+              "NOT_EXECUTED": 0
+            },
+            "domainSuccess": {
+              "status": "OK",
+              "value": 0.9166666666666666,
+              "numerator": 22,
+              "denominator": 24,
+              "reason": null
+            },
+            "errorRate": {
+              "status": "OK",
+              "value": 0.08333333333333333,
+              "numerator": 2,
+              "denominator": 24,
+              "reason": null
+            },
+            "expectedOutcomeAdherence": {
+              "status": "OK",
+              "value": 1,
+              "numerator": 24,
+              "denominator": 24,
+              "reason": null
+            },
+            "expectedValidErrorRate": {
+              "status": "OK",
+              "value": 0,
+              "numerator": 0,
+              "denominator": 22,
+              "reason": null
+            },
+            "schemaParseSuccess": {
+              "status": "OK",
+              "value": 0.9166666666666666,
+              "numerator": 22,
+              "denominator": 24,
+              "reason": null
+            },
+            "retryRate": {
+              "status": "NOT_EVALUABLE",
+              "value": null,
+              "numerator": 0,
+              "denominator": 24,
+              "reason": "RETRY_INVENTORY_INCOMPLETE"
+            },
+            "latency": {
+              "all": {
+                "scheduled": 24,
+                "observed": 24,
+                "missing": 0,
+                "mean": {
+                  "status": "OK",
+                  "value": 4580.640286958335,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p50": {
+                  "status": "OK",
+                  "value": 4190.376316000009,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p95": {
+                  "status": "OK",
+                  "value": 8369.35478455001,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                }
+              },
+              "success": {
+                "scheduled": 22,
+                "observed": 22,
+                "missing": 0,
+                "mean": {
+                  "status": "OK",
+                  "value": 4995.674734227276,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p50": {
+                  "status": "OK",
+                  "value": 4547.8864170000015,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p95": {
+                  "status": "OK",
+                  "value": 8377.040124850011,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                }
+              },
+              "failure": {
+                "scheduled": 2,
+                "observed": 2,
+                "missing": 0,
+                "mean": {
+                  "status": "OK",
+                  "value": 15.261366999984602,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p50": {
+                  "status": "OK",
+                  "value": 15.261366999984602,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p95": {
+                  "status": "OK",
+                  "value": 18.536926899959507,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                }
+              }
+            },
+            "tokens": {
+              "input": {
+                "scheduled": 24,
+                "observed": 24,
+                "missing": 0,
+                "mean": {
+                  "status": "OK",
+                  "value": 1229.9166666666667,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p50": {
+                  "status": "OK",
+                  "value": 1424,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p95": {
+                  "status": "OK",
+                  "value": 1513.1,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                }
+              },
+              "output": {
+                "scheduled": 24,
+                "observed": 24,
+                "missing": 0,
+                "mean": {
+                  "status": "OK",
+                  "value": 331.2916666666667,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p50": {
+                  "status": "OK",
+                  "value": 172,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p95": {
+                  "status": "OK",
+                  "value": 785.5499999999996,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                }
+              },
+              "cachedInput": {
+                "scheduled": 24,
+                "observed": 24,
+                "missing": 0,
+                "mean": {
+                  "status": "OK",
+                  "value": 665.8333333333334,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p50": {
+                  "status": "OK",
+                  "value": 1114,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p95": {
+                  "status": "OK",
+                  "value": 1162,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                }
+              },
+              "cacheWriteInput": {
+                "scheduled": 24,
+                "observed": 24,
+                "missing": 0,
+                "mean": {
+                  "status": "OK",
+                  "value": 238.83333333333334,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p50": {
+                  "status": "OK",
+                  "value": 267.5,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p95": {
+                  "status": "OK",
+                  "value": 364.95,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                }
+              },
+              "reasoning": {
+                "scheduled": 24,
+                "observed": 24,
+                "missing": 0,
+                "mean": {
+                  "status": "OK",
+                  "value": 79.125,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p50": {
+                  "status": "OK",
+                  "value": 44.5,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p95": {
+                  "status": "OK",
+                  "value": 277.19999999999993,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                }
+              },
+              "providerTotal": {
+                "scheduled": 24,
+                "observed": 24,
+                "missing": 0,
+                "mean": {
+                  "status": "OK",
+                  "value": 1561.2083333333333,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p50": {
+                  "status": "OK",
+                  "value": 1516,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p95": {
+                  "status": "OK",
+                  "value": 2260.6499999999996,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                }
+              },
+              "inputPlusOutput": {
+                "scheduled": 24,
+                "observed": 24,
+                "missing": 0,
+                "mean": {
+                  "status": "OK",
+                  "value": 1561.2083333333333,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p50": {
+                  "status": "OK",
+                  "value": 1516,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p95": {
+                  "status": "OK",
+                  "value": 2260.6499999999996,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                }
+              }
+            },
+            "onlineCostUsd": {
+              "scheduled": 24,
+              "observed": 0,
+              "missing": 24,
+              "mean": {
+                "status": "NOT_EVALUABLE",
+                "value": null,
+                "numerator": null,
+                "denominator": null,
+                "reason": "NO_OBSERVATIONS"
+              },
+              "p50": {
+                "status": "NOT_EVALUABLE",
+                "value": null,
+                "numerator": null,
+                "denominator": null,
+                "reason": "NO_OBSERVATIONS"
+              },
+              "p95": {
+                "status": "NOT_EVALUABLE",
+                "value": null,
+                "numerator": null,
+                "denominator": null,
+                "reason": "NO_OBSERVATIONS"
+              }
+            }
+          },
+          {
+            "mode": "SINGLE_STAGE",
+            "scheduled": 24,
+            "closed": 24,
+            "terminalCounts": {
+              "DOMAIN_VALID_SUCCESS": 22,
+              "EXPECTED_REJECTION": 2,
+              "FAILED": 0,
+              "TIMEOUT": 0,
+              "UNKNOWN": 0,
+              "NOT_EXECUTED": 0
+            },
+            "domainSuccess": {
+              "status": "OK",
+              "value": 0.9166666666666666,
+              "numerator": 22,
+              "denominator": 24,
+              "reason": null
+            },
+            "errorRate": {
+              "status": "OK",
+              "value": 0.08333333333333333,
+              "numerator": 2,
+              "denominator": 24,
+              "reason": null
+            },
+            "expectedOutcomeAdherence": {
+              "status": "OK",
+              "value": 1,
+              "numerator": 24,
+              "denominator": 24,
+              "reason": null
+            },
+            "expectedValidErrorRate": {
+              "status": "OK",
+              "value": 0,
+              "numerator": 0,
+              "denominator": 22,
+              "reason": null
+            },
+            "schemaParseSuccess": {
+              "status": "OK",
+              "value": 0.9166666666666666,
+              "numerator": 22,
+              "denominator": 24,
+              "reason": null
+            },
+            "retryRate": {
+              "status": "NOT_EVALUABLE",
+              "value": null,
+              "numerator": 0,
+              "denominator": 24,
+              "reason": "RETRY_INVENTORY_INCOMPLETE"
+            },
+            "latency": {
+              "all": {
+                "scheduled": 24,
+                "observed": 24,
+                "missing": 0,
+                "mean": {
+                  "status": "OK",
+                  "value": 5217.9294224583355,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p50": {
+                  "status": "OK",
+                  "value": 4879.966502500014,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p95": {
+                  "status": "OK",
+                  "value": 11260.423994599985,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                }
+              },
+              "success": {
+                "scheduled": 22,
+                "observed": 22,
+                "missing": 0,
+                "mean": {
+                  "status": "OK",
+                  "value": 5691.092770363637,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p50": {
+                  "status": "OK",
+                  "value": 5025.583287499994,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p95": {
+                  "status": "OK",
+                  "value": 11669.165912199987,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                }
+              },
+              "failure": {
+                "scheduled": 2,
+                "observed": 2,
+                "missing": 0,
+                "mean": {
+                  "status": "OK",
+                  "value": 13.132595500021125,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p50": {
+                  "status": "OK",
+                  "value": 13.132595500021125,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p95": {
+                  "status": "OK",
+                  "value": 16.00509445002972,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                }
+              }
+            },
+            "tokens": {
+              "input": {
+                "scheduled": 24,
+                "observed": 24,
+                "missing": 0,
+                "mean": {
+                  "status": "OK",
+                  "value": 3389.4583333333335,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p50": {
+                  "status": "OK",
+                  "value": 3200,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p95": {
+                  "status": "OK",
+                  "value": 5399.1,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                }
+              },
+              "output": {
+                "scheduled": 24,
+                "observed": 24,
+                "missing": 0,
+                "mean": {
+                  "status": "OK",
+                  "value": 347.3333333333333,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p50": {
+                  "status": "OK",
+                  "value": 177.5,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p95": {
+                  "status": "OK",
+                  "value": 944.5999999999992,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                }
+              },
+              "cachedInput": {
+                "scheduled": 24,
+                "observed": 24,
+                "missing": 0,
+                "mean": {
+                  "status": "OK",
+                  "value": 1852,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p50": {
+                  "status": "OK",
+                  "value": 1162,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p95": {
+                  "status": "OK",
+                  "value": 4775.549999999997,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                }
+              },
+              "cacheWriteInput": {
+                "scheduled": 24,
+                "observed": 24,
+                "missing": 0,
+                "mean": {
+                  "status": "OK",
+                  "value": 1533.8333333333333,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p50": {
+                  "status": "OK",
+                  "value": 0,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p95": {
+                  "status": "OK",
+                  "value": 5306.699999999999,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                }
+              },
+              "reasoning": {
+                "scheduled": 24,
+                "observed": 24,
+                "missing": 0,
+                "mean": {
+                  "status": "OK",
+                  "value": 101.20833333333333,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p50": {
+                  "status": "OK",
+                  "value": 46.5,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p95": {
+                  "status": "OK",
+                  "value": 465.74999999999926,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                }
+              },
+              "providerTotal": {
+                "scheduled": 24,
+                "observed": 24,
+                "missing": 0,
+                "mean": {
+                  "status": "OK",
+                  "value": 3736.7916666666665,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p50": {
+                  "status": "OK",
+                  "value": 3674,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p95": {
+                  "status": "OK",
+                  "value": 5651.65,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                }
+              },
+              "inputPlusOutput": {
+                "scheduled": 24,
+                "observed": 24,
+                "missing": 0,
+                "mean": {
+                  "status": "OK",
+                  "value": 3736.7916666666665,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p50": {
+                  "status": "OK",
+                  "value": 3674,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p95": {
+                  "status": "OK",
+                  "value": 5651.65,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                }
+              }
+            },
+            "onlineCostUsd": {
+              "scheduled": 24,
+              "observed": 0,
+              "missing": 24,
+              "mean": {
+                "status": "NOT_EVALUABLE",
+                "value": null,
+                "numerator": null,
+                "denominator": null,
+                "reason": "NO_OBSERVATIONS"
+              },
+              "p50": {
+                "status": "NOT_EVALUABLE",
+                "value": null,
+                "numerator": null,
+                "denominator": null,
+                "reason": "NO_OBSERVATIONS"
+              },
+              "p95": {
+                "status": "NOT_EVALUABLE",
+                "value": null,
+                "numerator": null,
+                "denominator": null,
+                "reason": "NO_OBSERVATIONS"
+              }
+            }
+          },
+          {
+            "mode": "ADAPTIVE",
+            "scheduled": 24,
+            "closed": 24,
+            "terminalCounts": {
+              "DOMAIN_VALID_SUCCESS": 22,
+              "EXPECTED_REJECTION": 2,
+              "FAILED": 0,
+              "TIMEOUT": 0,
+              "UNKNOWN": 0,
+              "NOT_EXECUTED": 0
+            },
+            "domainSuccess": {
+              "status": "OK",
+              "value": 0.9166666666666666,
+              "numerator": 22,
+              "denominator": 24,
+              "reason": null
+            },
+            "errorRate": {
+              "status": "OK",
+              "value": 0.08333333333333333,
+              "numerator": 2,
+              "denominator": 24,
+              "reason": null
+            },
+            "expectedOutcomeAdherence": {
+              "status": "OK",
+              "value": 1,
+              "numerator": 24,
+              "denominator": 24,
+              "reason": null
+            },
+            "expectedValidErrorRate": {
+              "status": "OK",
+              "value": 0,
+              "numerator": 0,
+              "denominator": 22,
+              "reason": null
+            },
+            "schemaParseSuccess": {
+              "status": "OK",
+              "value": 0.9166666666666666,
+              "numerator": 22,
+              "denominator": 24,
+              "reason": null
+            },
+            "retryRate": {
+              "status": "NOT_EVALUABLE",
+              "value": null,
+              "numerator": 0,
+              "denominator": 24,
+              "reason": "RETRY_INVENTORY_INCOMPLETE"
+            },
+            "latency": {
+              "all": {
+                "scheduled": 24,
+                "observed": 24,
+                "missing": 0,
+                "mean": {
+                  "status": "OK",
+                  "value": 5104.092084249998,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p50": {
+                  "status": "OK",
+                  "value": 5031.335141000002,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p95": {
+                  "status": "OK",
+                  "value": 8408.687681550018,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                }
+              },
+              "success": {
+                "scheduled": 22,
+                "observed": 22,
+                "missing": 0,
+                "mean": {
+                  "status": "OK",
+                  "value": 5566.528593590908,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p50": {
+                  "status": "OK",
+                  "value": 5135.273773499997,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p95": {
+                  "status": "OK",
+                  "value": 8472.04034785002,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                }
+              },
+              "failure": {
+                "scheduled": 2,
+                "observed": 2,
+                "missing": 0,
+                "mean": {
+                  "status": "OK",
+                  "value": 17.290481499992893,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p50": {
+                  "status": "OK",
+                  "value": 17.290481499992893,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p95": {
+                  "status": "OK",
+                  "value": 22.991318649980528,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                }
+              }
+            },
+            "tokens": {
+              "input": {
+                "scheduled": 24,
+                "observed": 24,
+                "missing": 0,
+                "mean": {
+                  "status": "OK",
+                  "value": 3389.4583333333335,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p50": {
+                  "status": "OK",
+                  "value": 3200,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p95": {
+                  "status": "OK",
+                  "value": 5399.1,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                }
+              },
+              "output": {
+                "scheduled": 24,
+                "observed": 24,
+                "missing": 0,
+                "mean": {
+                  "status": "OK",
+                  "value": 336.5,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p50": {
+                  "status": "OK",
+                  "value": 194,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p95": {
+                  "status": "OK",
+                  "value": 759.0999999999997,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                }
+              },
+              "cachedInput": {
+                "scheduled": 24,
+                "observed": 24,
+                "missing": 0,
+                "mean": {
+                  "status": "OK",
+                  "value": 2197.6666666666665,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p50": {
+                  "status": "OK",
+                  "value": 1162,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p95": {
+                  "status": "OK",
+                  "value": 5306.699999999999,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                }
+              },
+              "cacheWriteInput": {
+                "scheduled": 24,
+                "observed": 24,
+                "missing": 0,
+                "mean": {
+                  "status": "OK",
+                  "value": 1188.1666666666667,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p50": {
+                  "status": "OK",
+                  "value": 0,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p95": {
+                  "status": "OK",
+                  "value": 4676.699999999995,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                }
+              },
+              "reasoning": {
+                "scheduled": 24,
+                "observed": 24,
+                "missing": 0,
+                "mean": {
+                  "status": "OK",
+                  "value": 90.375,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p50": {
+                  "status": "OK",
+                  "value": 59,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p95": {
+                  "status": "OK",
+                  "value": 289.84999999999997,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                }
+              },
+              "providerTotal": {
+                "scheduled": 24,
+                "observed": 24,
+                "missing": 0,
+                "mean": {
+                  "status": "OK",
+                  "value": 3725.9583333333335,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p50": {
+                  "status": "OK",
+                  "value": 3740.5,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p95": {
+                  "status": "OK",
+                  "value": 5668.1,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                }
+              },
+              "inputPlusOutput": {
+                "scheduled": 24,
+                "observed": 24,
+                "missing": 0,
+                "mean": {
+                  "status": "OK",
+                  "value": 3725.9583333333335,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p50": {
+                  "status": "OK",
+                  "value": 3740.5,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p95": {
+                  "status": "OK",
+                  "value": 5668.1,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                }
+              }
+            },
+            "onlineCostUsd": {
+              "scheduled": 24,
+              "observed": 0,
+              "missing": 24,
+              "mean": {
+                "status": "NOT_EVALUABLE",
+                "value": null,
+                "numerator": null,
+                "denominator": null,
+                "reason": "NO_OBSERVATIONS"
+              },
+              "p50": {
+                "status": "NOT_EVALUABLE",
+                "value": null,
+                "numerator": null,
+                "denominator": null,
+                "reason": "NO_OBSERVATIONS"
+              },
+              "p95": {
+                "status": "NOT_EVALUABLE",
+                "value": null,
+                "numerator": null,
+                "denominator": null,
+                "reason": "NO_OBSERVATIONS"
+              }
+            }
+          }
+        ],
+        "adaptiveVsSingleStage": {
+          "p95LatencyRatio": {
+            "status": "OK",
+            "value": 0.7467469862220519,
+            "numerator": 8408.687681550018,
+            "denominator": 11260.423994599985,
+            "reason": null
+          },
+          "meanLlmTokenRatio": {
+            "status": "OK",
+            "value": 0.9971008998360894,
+            "numerator": 3725.9583333333335,
+            "denominator": 3736.7916666666665,
+            "reason": null
+          },
+          "meanOnlineCostRatio": {
+            "status": "NOT_EVALUABLE",
+            "value": null,
+            "numerator": null,
+            "denominator": null,
+            "reason": "INCOMPLETE_OR_UNPAIRED_COVERAGE"
+          }
+        }
+      },
+      "accounting": {
+        "online": {
+          "cost": {
+            "totalUsd": null,
+            "knownSubtotalUsd": "0.43608317",
+            "status": "PARTIAL",
+            "knownComponents": 348,
+            "unknownComponents": 59
+          },
+          "directCost": {
+            "totalUsd": null,
+            "knownSubtotalUsd": "0.43608317",
+            "status": "PARTIAL",
+            "knownComponents": 348,
+            "unknownComponents": 58
+          },
+          "byPurpose": {
+            "document": {
+              "totalUsd": "0",
+              "knownSubtotalUsd": "0",
+              "status": "KNOWN",
+              "knownComponents": 0,
+              "unknownComponents": 0
+            },
+            "query": {
+              "totalUsd": null,
+              "knownSubtotalUsd": "0",
+              "status": "UNKNOWN",
+              "knownComponents": 0,
+              "unknownComponents": 58
+            },
+            "rerank": {
+              "totalUsd": "0",
+              "knownSubtotalUsd": "0",
+              "status": "KNOWN",
+              "knownComponents": 0,
+              "unknownComponents": 0
+            },
+            "generate": {
+              "totalUsd": "0.2707381",
+              "knownSubtotalUsd": "0.2707381",
+              "status": "KNOWN",
+              "knownComponents": 84,
+              "unknownComponents": 0
+            },
+            "evaluate": {
+              "totalUsd": "0.0755713",
+              "knownSubtotalUsd": "0.0755713",
+              "status": "KNOWN",
+              "knownComponents": 96,
+              "unknownComponents": 0
+            },
+            "normalize": {
+              "totalUsd": "0.00805747",
+              "knownSubtotalUsd": "0.00805747",
+              "status": "KNOWN",
+              "knownComponents": 84,
+              "unknownComponents": 0
+            },
+            "recommend": {
+              "totalUsd": "0.0817163",
+              "knownSubtotalUsd": "0.0817163",
+              "status": "KNOWN",
+              "knownComponents": 84,
+              "unknownComponents": 0
+            },
+            "rewrite": {
+              "totalUsd": "0",
+              "knownSubtotalUsd": "0",
+              "status": "KNOWN",
+              "knownComponents": 0,
+              "unknownComponents": 0
+            },
+            "repair": {
+              "totalUsd": "0",
+              "knownSubtotalUsd": "0",
+              "status": "KNOWN",
+              "knownComponents": 0,
+              "unknownComponents": 0
+            },
+            "judge": {
+              "totalUsd": "0",
+              "knownSubtotalUsd": "0",
+              "status": "KNOWN",
+              "knownComponents": 0,
+              "unknownComponents": 0
+            }
+          },
+          "resources": {
+            "INFERENCE_HOSTING": {
+              "totalUsd": null,
+              "knownSubtotalUsd": "0",
+              "status": "UNKNOWN",
+              "knownComponents": 0,
+              "unknownComponents": 1
+            },
+            "APP_HOSTING": {
+              "totalUsd": null,
+              "knownSubtotalUsd": "0",
+              "status": "UNKNOWN",
+              "knownComponents": 0,
+              "unknownComponents": 1
+            },
+            "IDLE": {
+              "totalUsd": null,
+              "knownSubtotalUsd": "0",
+              "status": "UNKNOWN",
+              "knownComponents": 0,
+              "unknownComponents": 1
+            },
+            "STARTUP": {
+              "totalUsd": null,
+              "knownSubtotalUsd": "0",
+              "status": "UNKNOWN",
+              "knownComponents": 0,
+              "unknownComponents": 1
+            },
+            "WARMUP": {
+              "totalUsd": null,
+              "knownSubtotalUsd": "0",
+              "status": "UNKNOWN",
+              "knownComponents": 0,
+              "unknownComponents": 1
+            }
+          },
+          "llmTokens": {
+            "inputTokens": {
+              "total": 192212,
+              "knownSubtotal": 192212,
+              "missingCalls": 0
+            },
+            "cachedInputTokens": {
+              "total": 113172,
+              "knownSubtotal": 113172,
+              "missingCalls": 0
+            },
+            "cacheWriteInputTokens": {
+              "total": 71060,
+              "knownSubtotal": 71060,
+              "missingCalls": 0
+            },
+            "outputTokens": {
+              "total": 24363,
+              "knownSubtotal": 24363,
+              "missingCalls": 0
+            },
+            "reasoningTokens": {
+              "total": 6497,
+              "knownSubtotal": 6497,
+              "missingCalls": 0
+            },
+            "totalTokens": {
+              "total": 216575,
+              "knownSubtotal": 216575,
+              "missingCalls": 0
+            }
+          },
+          "callCount": 145,
+          "providerRetryCount": 0,
+          "schemaRetryCount": 0,
+          "hostedCallCount": 0,
+          "tariffEstimatedCallCount": 145,
+          "providerReportedCallCount": 0,
+          "completelyPricedDirectCallCount": 87
+        },
+        "runTotal": {
+          "totalUsd": null,
+          "knownSubtotalUsd": "0.43608317",
+          "status": "PARTIAL",
+          "knownComponents": 348,
+          "unknownComponents": 59
+        },
+        "resourceInventoryComplete": false,
+        "fullyPricedDirectCallCoverage": {
+          "numerator": 87,
+          "denominator": 145,
+          "value": 0.6
+        },
+        "hostingCostUsd": null,
+        "providerSettlementUsd": null
+      },
+      "context": {
+        "count": 58,
+        "statuses": {
+          "READY": 58
+        },
+        "selectedChunkMin": 3,
+        "selectedChunkMax": 5,
+        "maxEvidenceUnits": 7880,
+        "maxTotalReservedUnits": 21260,
+        "allWithinBudget": true,
+        "counter": "utf8-bytes-v1_NOT_BILLED_TOKENS"
+      },
+      "executionBounds": {
+        "maxRetrievalStages": 1,
+        "maxActualRewrites": 0
+      },
+      "analyzerReadiness": {
+        "pilotClosed": true,
+        "routingTargetObserved": false,
+        "actualDeepRerankerObserved": false,
+        "calibrationStatus": "UNCALIBRATED_PENDING_RESEARCHER_ACCEPTANCE_AND_ALL_PARAMETER_GATES",
+        "runtimeReadyForMain": false,
+        "experimentFrozen": false
+      }
+    },
+    "validation": {
+      "runId": "validation-20261209",
+      "privateRunRoot": "artifacts/exp-01-f4/validation-20261209",
+      "planSha256": "4b2f169650d958f7dbdc1b9659ecb7eaebdb4cecd477d42765f9263fb63b23de",
+      "serverConfigSha256": "7483cc88ff7c2d53c1cd1f67d639386afc7ef7e68a99693342bd3409c0dbdd22",
+      "analysisPath": "artifacts/exp-01-f4/validation-20261209/analysis.json",
+      "analysisSha256": "3585271c82128fa28d63d4004773f8b29b66b41d3c43d26858294a171a6f2f06",
+      "exportManifestSha256": "e1658bee726ffa3012588e2c0c919f76f7e6132faae4662a05b24d33166ef0ff",
+      "parentOutcomes": {
+        "DOMAIN_VALID_SUCCESS": 66,
+        "EXPECTED_REJECTION": 6
+      },
+      "reconciliation": {
+        "scheduledParents": 72,
+        "scheduledSlots": 96,
+        "counts": {
+          "DOMAIN_VALID_SUCCESS": 87,
+          "EXPECTED_REJECTION": 9,
+          "FAILED": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "NOT_EXECUTED": 0
+        },
+        "packetCounts": {
+          "DOMAIN_VALID_SUCCESS": 87,
+          "EXPECTED_REJECTION": 9,
+          "FAILED": 0,
+          "TIMEOUT": 0,
+          "UNKNOWN": 0,
+          "NOT_EXECUTED": 0
+        },
+        "preparedWithoutAttemptIds": [],
+        "unaccountedAttemptIds": [],
+        "problems": [],
+        "resourceInventoryComplete": false
+      },
+      "actualAttempts": {
+        "count": 149,
+        "byPurpose": {
+          "evaluate": 24,
+          "generate": 21,
+          "normalize": 21,
+          "query": 59,
+          "recommend": 21,
+          "rerank": 3
+        }
+      },
+      "byRetryKind": {
+        "INITIAL": 149
+      },
+      "generatorTranscriptCount": 87,
+      "routing": {
+        "unit": "OPERATION_DIAGNOSTIC_ONBOARDING_CHILDREN_NOT_INDEPENDENT_CASES",
+        "summary": {
+          "scheduled": 29,
+          "excludedNone": 3,
+          "unexpectedDecisionsOnNone": 0,
+          "missingInitialDecisions": 0,
+          "missingEscalationInventory": 0,
+          "missingFinalEvidenceOnEscalation": 0,
+          "unexpectedRoutingInNonAdaptive": 0,
+          "missingFinalPaths": 0,
+          "classes": {
+            "FAST": {
+              "tp": 12,
+              "fp": 16,
+              "fn": 0,
+              "support": 12,
+              "precision": {
+                "status": "OK",
+                "value": 0.42857142857142855,
+                "numerator": 12,
+                "denominator": 28,
+                "reason": null
+              },
+              "recall": {
+                "status": "OK",
+                "value": 1,
+                "numerator": 12,
+                "denominator": 12,
+                "reason": null
+              },
+              "f1": {
+                "status": "OK",
+                "value": 0.6,
+                "numerator": 24,
+                "denominator": 40,
+                "reason": null
+              }
+            },
+            "DEEP": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 16,
+              "support": 17,
+              "precision": {
+                "status": "OK",
+                "value": 1,
+                "numerator": 1,
+                "denominator": 1,
+                "reason": null
+              },
+              "recall": {
+                "status": "OK",
+                "value": 0.058823529411764705,
+                "numerator": 1,
+                "denominator": 17,
+                "reason": null
+              },
+              "f1": {
+                "status": "OK",
+                "value": 0.1111111111111111,
+                "numerator": 2,
+                "denominator": 18,
+                "reason": null
+              }
+            }
+          },
+          "accuracy": {
+            "status": "OK",
+            "value": 0.4482758620689655,
+            "numerator": 13,
+            "denominator": 29,
+            "reason": null
+          },
+          "macroF1": {
+            "status": "OK",
+            "value": 0.3555555555555555,
+            "numerator": null,
+            "denominator": 2,
+            "reason": null
+          },
+          "deepF1": {
+            "status": "OK",
+            "value": 0.1111111111111111,
+            "numerator": 2,
+            "denominator": 18,
+            "reason": null
+          },
+          "deepActivation": {
+            "status": "OK",
+            "value": 0.034482758620689655,
+            "numerator": 1,
+            "denominator": 29,
+            "reason": null
+          },
+          "escalationSuccess": {
+            "status": "OK",
+            "value": 1,
+            "numerator": 1,
+            "denominator": 1,
+            "reason": null
+          }
+        },
+        "confusionMatrix": {
+          "FAST": {
+            "FAST": 12,
+            "DEEP": 0,
+            "MISSING": 0
+          },
+          "DEEP": {
+            "FAST": 16,
+            "DEEP": 1,
+            "MISSING": 0
+          }
+        },
+        "finalPathCounts": {
+          "DEEP": 1,
+          "FAST": 28,
+          "MISSING": 3
+        },
+        "deepEvidence": [
+          {
+            "parentId": "pilot-006:ADAPTIVE:1",
+            "executionId": "4f45bbe7-63bd-402b-bdce-72b4eecc84ed",
+            "stage2Succeeded": true,
+            "successfulRerankAttempts": 3,
+            "rerankMapped": true,
+            "domainValid": true
+          }
+        ]
+      },
+      "deepBranchAudit": [
+        {
+          "parentId": "pilot-006:ADAPTIVE:1",
+          "executionId": "4f45bbe7-63bd-402b-bdce-72b4eecc84ed",
+          "stage2Succeeded": true,
+          "successfulRerankAttempts": 3,
+          "rerankMapped": true,
+          "domainValid": true,
+          "scopePreserved": true,
+          "retrievalConfigPreserved": true,
+          "stages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "operational": {
+        "modes": [
+          {
+            "mode": "LLM_ONLY",
+            "scheduled": 24,
+            "closed": 24,
+            "terminalCounts": {
+              "DOMAIN_VALID_SUCCESS": 22,
+              "EXPECTED_REJECTION": 2,
+              "FAILED": 0,
+              "TIMEOUT": 0,
+              "UNKNOWN": 0,
+              "NOT_EXECUTED": 0
+            },
+            "domainSuccess": {
+              "status": "OK",
+              "value": 0.9166666666666666,
+              "numerator": 22,
+              "denominator": 24,
+              "reason": null
+            },
+            "errorRate": {
+              "status": "OK",
+              "value": 0.08333333333333333,
+              "numerator": 2,
+              "denominator": 24,
+              "reason": null
+            },
+            "expectedOutcomeAdherence": {
+              "status": "OK",
+              "value": 1,
+              "numerator": 24,
+              "denominator": 24,
+              "reason": null
+            },
+            "expectedValidErrorRate": {
+              "status": "OK",
+              "value": 0,
+              "numerator": 0,
+              "denominator": 22,
+              "reason": null
+            },
+            "schemaParseSuccess": {
+              "status": "OK",
+              "value": 0.9166666666666666,
+              "numerator": 22,
+              "denominator": 24,
+              "reason": null
+            },
+            "retryRate": {
+              "status": "NOT_EVALUABLE",
+              "value": null,
+              "numerator": 0,
+              "denominator": 24,
+              "reason": "RETRY_INVENTORY_INCOMPLETE"
+            },
+            "latency": {
+              "all": {
+                "scheduled": 24,
+                "observed": 24,
+                "missing": 0,
+                "mean": {
+                  "status": "OK",
+                  "value": 4534.17121404167,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p50": {
+                  "status": "OK",
+                  "value": 3819.943262000014,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p95": {
+                  "status": "OK",
+                  "value": 9880.912237000004,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                }
+              },
+              "success": {
+                "scheduled": 22,
+                "observed": 22,
+                "missing": 0,
+                "mean": {
+                  "status": "OK",
+                  "value": 4944.988950772731,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p50": {
+                  "status": "OK",
+                  "value": 3880.1879555000487,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p95": {
+                  "status": "OK",
+                  "value": 9983.492433000005,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                }
+              },
+              "failure": {
+                "scheduled": 2,
+                "observed": 2,
+                "missing": 0,
+                "mean": {
+                  "status": "OK",
+                  "value": 15.176110000000335,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p50": {
+                  "status": "OK",
+                  "value": 15.176110000000335,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p95": {
+                  "status": "OK",
+                  "value": 16.278735999995842,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                }
+              }
+            },
+            "tokens": {
+              "input": {
+                "scheduled": 24,
+                "observed": 24,
+                "missing": 0,
+                "mean": {
+                  "status": "OK",
+                  "value": 1229.9166666666667,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p50": {
+                  "status": "OK",
+                  "value": 1424,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p95": {
+                  "status": "OK",
+                  "value": 1513.1,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                }
+              },
+              "output": {
+                "scheduled": 24,
+                "observed": 24,
+                "missing": 0,
+                "mean": {
+                  "status": "OK",
+                  "value": 330.1666666666667,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p50": {
+                  "status": "OK",
+                  "value": 160,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p95": {
+                  "status": "OK",
+                  "value": 831,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                }
+              },
+              "cachedInput": {
+                "scheduled": 24,
+                "observed": 24,
+                "missing": 0,
+                "mean": {
+                  "status": "OK",
+                  "value": 904.6666666666666,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p50": {
+                  "status": "OK",
+                  "value": 1421,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p95": {
+                  "status": "OK",
+                  "value": 1510.1,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                }
+              },
+              "cacheWriteInput": {
+                "scheduled": 24,
+                "observed": 24,
+                "missing": 0,
+                "mean": {
+                  "status": "OK",
+                  "value": 0,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p50": {
+                  "status": "OK",
+                  "value": 0,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p95": {
+                  "status": "OK",
+                  "value": 0,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                }
+              },
+              "reasoning": {
+                "scheduled": 24,
+                "observed": 24,
+                "missing": 0,
+                "mean": {
+                  "status": "OK",
+                  "value": 80.91666666666667,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p50": {
+                  "status": "OK",
+                  "value": 36,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p95": {
+                  "status": "OK",
+                  "value": 330.55,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                }
+              },
+              "providerTotal": {
+                "scheduled": 24,
+                "observed": 24,
+                "missing": 0,
+                "mean": {
+                  "status": "OK",
+                  "value": 1560.0833333333333,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p50": {
+                  "status": "OK",
+                  "value": 1510.5,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p95": {
+                  "status": "OK",
+                  "value": 2306.1,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                }
+              },
+              "inputPlusOutput": {
+                "scheduled": 24,
+                "observed": 24,
+                "missing": 0,
+                "mean": {
+                  "status": "OK",
+                  "value": 1560.0833333333333,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p50": {
+                  "status": "OK",
+                  "value": 1510.5,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p95": {
+                  "status": "OK",
+                  "value": 2306.1,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                }
+              }
+            },
+            "onlineCostUsd": {
+              "scheduled": 24,
+              "observed": 0,
+              "missing": 24,
+              "mean": {
+                "status": "NOT_EVALUABLE",
+                "value": null,
+                "numerator": null,
+                "denominator": null,
+                "reason": "NO_OBSERVATIONS"
+              },
+              "p50": {
+                "status": "NOT_EVALUABLE",
+                "value": null,
+                "numerator": null,
+                "denominator": null,
+                "reason": "NO_OBSERVATIONS"
+              },
+              "p95": {
+                "status": "NOT_EVALUABLE",
+                "value": null,
+                "numerator": null,
+                "denominator": null,
+                "reason": "NO_OBSERVATIONS"
+              }
+            }
+          },
+          {
+            "mode": "SINGLE_STAGE",
+            "scheduled": 24,
+            "closed": 24,
+            "terminalCounts": {
+              "DOMAIN_VALID_SUCCESS": 22,
+              "EXPECTED_REJECTION": 2,
+              "FAILED": 0,
+              "TIMEOUT": 0,
+              "UNKNOWN": 0,
+              "NOT_EXECUTED": 0
+            },
+            "domainSuccess": {
+              "status": "OK",
+              "value": 0.9166666666666666,
+              "numerator": 22,
+              "denominator": 24,
+              "reason": null
+            },
+            "errorRate": {
+              "status": "OK",
+              "value": 0.08333333333333333,
+              "numerator": 2,
+              "denominator": 24,
+              "reason": null
+            },
+            "expectedOutcomeAdherence": {
+              "status": "OK",
+              "value": 1,
+              "numerator": 24,
+              "denominator": 24,
+              "reason": null
+            },
+            "expectedValidErrorRate": {
+              "status": "OK",
+              "value": 0,
+              "numerator": 0,
+              "denominator": 22,
+              "reason": null
+            },
+            "schemaParseSuccess": {
+              "status": "OK",
+              "value": 0.9166666666666666,
+              "numerator": 22,
+              "denominator": 24,
+              "reason": null
+            },
+            "retryRate": {
+              "status": "NOT_EVALUABLE",
+              "value": null,
+              "numerator": 0,
+              "denominator": 24,
+              "reason": "RETRY_INVENTORY_INCOMPLETE"
+            },
+            "latency": {
+              "all": {
+                "scheduled": 24,
+                "observed": 24,
+                "missing": 0,
+                "mean": {
+                  "status": "OK",
+                  "value": 7100.9913387083225,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p50": {
+                  "status": "OK",
+                  "value": 5323.6574809999875,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p95": {
+                  "status": "OK",
+                  "value": 21079.492882549992,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                }
+              },
+              "success": {
+                "scheduled": 22,
+                "observed": 22,
+                "missing": 0,
+                "mean": {
+                  "status": "OK",
+                  "value": 7745.299967863625,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p50": {
+                  "status": "OK",
+                  "value": 5473.831328,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p95": {
+                  "status": "OK",
+                  "value": 21621.26914285,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                }
+              },
+              "failure": {
+                "scheduled": 2,
+                "observed": 2,
+                "missing": 0,
+                "mean": {
+                  "status": "OK",
+                  "value": 13.596418000000995,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p50": {
+                  "status": "OK",
+                  "value": 13.596418000000995,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p95": {
+                  "status": "OK",
+                  "value": 15.558881500014103,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                }
+              }
+            },
+            "tokens": {
+              "input": {
+                "scheduled": 24,
+                "observed": 24,
+                "missing": 0,
+                "mean": {
+                  "status": "OK",
+                  "value": 3389.4583333333335,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p50": {
+                  "status": "OK",
+                  "value": 3200,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p95": {
+                  "status": "OK",
+                  "value": 5399.1,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                }
+              },
+              "output": {
+                "scheduled": 24,
+                "observed": 24,
+                "missing": 0,
+                "mean": {
+                  "status": "OK",
+                  "value": 330.2083333333333,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p50": {
+                  "status": "OK",
+                  "value": 207,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p95": {
+                  "status": "OK",
+                  "value": 771.1499999999995,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                }
+              },
+              "cachedInput": {
+                "scheduled": 24,
+                "observed": 24,
+                "missing": 0,
+                "mean": {
+                  "status": "OK",
+                  "value": 3385.8333333333335,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p50": {
+                  "status": "OK",
+                  "value": 3197,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p95": {
+                  "status": "OK",
+                  "value": 5393.1,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                }
+              },
+              "cacheWriteInput": {
+                "scheduled": 24,
+                "observed": 24,
+                "missing": 0,
+                "mean": {
+                  "status": "OK",
+                  "value": 0,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p50": {
+                  "status": "OK",
+                  "value": 0,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p95": {
+                  "status": "OK",
+                  "value": 0,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                }
+              },
+              "reasoning": {
+                "scheduled": 24,
+                "observed": 24,
+                "missing": 0,
+                "mean": {
+                  "status": "OK",
+                  "value": 85.70833333333333,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p50": {
+                  "status": "OK",
+                  "value": 49,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p95": {
+                  "status": "OK",
+                  "value": 298.3499999999998,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                }
+              },
+              "providerTotal": {
+                "scheduled": 24,
+                "observed": 24,
+                "missing": 0,
+                "mean": {
+                  "status": "OK",
+                  "value": 3719.6666666666665,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p50": {
+                  "status": "OK",
+                  "value": 3640.5,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p95": {
+                  "status": "OK",
+                  "value": 5685.1,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                }
+              },
+              "inputPlusOutput": {
+                "scheduled": 24,
+                "observed": 24,
+                "missing": 0,
+                "mean": {
+                  "status": "OK",
+                  "value": 3719.6666666666665,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p50": {
+                  "status": "OK",
+                  "value": 3640.5,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p95": {
+                  "status": "OK",
+                  "value": 5685.1,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                }
+              }
+            },
+            "onlineCostUsd": {
+              "scheduled": 24,
+              "observed": 0,
+              "missing": 24,
+              "mean": {
+                "status": "NOT_EVALUABLE",
+                "value": null,
+                "numerator": null,
+                "denominator": null,
+                "reason": "NO_OBSERVATIONS"
+              },
+              "p50": {
+                "status": "NOT_EVALUABLE",
+                "value": null,
+                "numerator": null,
+                "denominator": null,
+                "reason": "NO_OBSERVATIONS"
+              },
+              "p95": {
+                "status": "NOT_EVALUABLE",
+                "value": null,
+                "numerator": null,
+                "denominator": null,
+                "reason": "NO_OBSERVATIONS"
+              }
+            }
+          },
+          {
+            "mode": "ADAPTIVE",
+            "scheduled": 24,
+            "closed": 24,
+            "terminalCounts": {
+              "DOMAIN_VALID_SUCCESS": 22,
+              "EXPECTED_REJECTION": 2,
+              "FAILED": 0,
+              "TIMEOUT": 0,
+              "UNKNOWN": 0,
+              "NOT_EXECUTED": 0
+            },
+            "domainSuccess": {
+              "status": "OK",
+              "value": 0.9166666666666666,
+              "numerator": 22,
+              "denominator": 24,
+              "reason": null
+            },
+            "errorRate": {
+              "status": "OK",
+              "value": 0.08333333333333333,
+              "numerator": 2,
+              "denominator": 24,
+              "reason": null
+            },
+            "expectedOutcomeAdherence": {
+              "status": "OK",
+              "value": 1,
+              "numerator": 24,
+              "denominator": 24,
+              "reason": null
+            },
+            "expectedValidErrorRate": {
+              "status": "OK",
+              "value": 0,
+              "numerator": 0,
+              "denominator": 22,
+              "reason": null
+            },
+            "schemaParseSuccess": {
+              "status": "OK",
+              "value": 0.9166666666666666,
+              "numerator": 22,
+              "denominator": 24,
+              "reason": null
+            },
+            "retryRate": {
+              "status": "NOT_EVALUABLE",
+              "value": null,
+              "numerator": 0,
+              "denominator": 24,
+              "reason": "RETRY_INVENTORY_INCOMPLETE"
+            },
+            "latency": {
+              "all": {
+                "scheduled": 24,
+                "observed": 24,
+                "missing": 0,
+                "mean": {
+                  "status": "OK",
+                  "value": 5848.593904083332,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p50": {
+                  "status": "OK",
+                  "value": 4503.472401000021,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p95": {
+                  "status": "OK",
+                  "value": 14429.10434294998,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                }
+              },
+              "success": {
+                "scheduled": 22,
+                "observed": 22,
+                "missing": 0,
+                "mean": {
+                  "status": "OK",
+                  "value": 6379.182684954546,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p50": {
+                  "status": "OK",
+                  "value": 4923.970269500001,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p95": {
+                  "status": "OK",
+                  "value": 14704.476333649982,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                }
+              },
+              "failure": {
+                "scheduled": 2,
+                "observed": 2,
+                "missing": 0,
+                "mean": {
+                  "status": "OK",
+                  "value": 12.11731449997751,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p50": {
+                  "status": "OK",
+                  "value": 12.11731449997751,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p95": {
+                  "status": "OK",
+                  "value": 16.187726049969207,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                }
+              }
+            },
+            "tokens": {
+              "input": {
+                "scheduled": 24,
+                "observed": 24,
+                "missing": 0,
+                "mean": {
+                  "status": "OK",
+                  "value": 3389.4583333333335,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p50": {
+                  "status": "OK",
+                  "value": 3200,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p95": {
+                  "status": "OK",
+                  "value": 5399.1,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                }
+              },
+              "output": {
+                "scheduled": 24,
+                "observed": 24,
+                "missing": 0,
+                "mean": {
+                  "status": "OK",
+                  "value": 332.875,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p50": {
+                  "status": "OK",
+                  "value": 202,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p95": {
+                  "status": "OK",
+                  "value": 811.3999999999999,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                }
+              },
+              "cachedInput": {
+                "scheduled": 24,
+                "observed": 24,
+                "missing": 0,
+                "mean": {
+                  "status": "OK",
+                  "value": 3283.625,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p50": {
+                  "status": "OK",
+                  "value": 3163.5,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p95": {
+                  "status": "OK",
+                  "value": 5393.1,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                }
+              },
+              "cacheWriteInput": {
+                "scheduled": 24,
+                "observed": 24,
+                "missing": 0,
+                "mean": {
+                  "status": "OK",
+                  "value": 102.20833333333333,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p50": {
+                  "status": "OK",
+                  "value": 0,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p95": {
+                  "status": "OK",
+                  "value": 0,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                }
+              },
+              "reasoning": {
+                "scheduled": 24,
+                "observed": 24,
+                "missing": 0,
+                "mean": {
+                  "status": "OK",
+                  "value": 86.58333333333333,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p50": {
+                  "status": "OK",
+                  "value": 34,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p95": {
+                  "status": "OK",
+                  "value": 316.5999999999999,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                }
+              },
+              "providerTotal": {
+                "scheduled": 24,
+                "observed": 24,
+                "missing": 0,
+                "mean": {
+                  "status": "OK",
+                  "value": 3722.3333333333335,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p50": {
+                  "status": "OK",
+                  "value": 3699.5,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p95": {
+                  "status": "OK",
+                  "value": 5649.85,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                }
+              },
+              "inputPlusOutput": {
+                "scheduled": 24,
+                "observed": 24,
+                "missing": 0,
+                "mean": {
+                  "status": "OK",
+                  "value": 3722.3333333333335,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p50": {
+                  "status": "OK",
+                  "value": 3699.5,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                },
+                "p95": {
+                  "status": "OK",
+                  "value": 5649.85,
+                  "numerator": null,
+                  "denominator": null,
+                  "reason": null
+                }
+              }
+            },
+            "onlineCostUsd": {
+              "scheduled": 24,
+              "observed": 0,
+              "missing": 24,
+              "mean": {
+                "status": "NOT_EVALUABLE",
+                "value": null,
+                "numerator": null,
+                "denominator": null,
+                "reason": "NO_OBSERVATIONS"
+              },
+              "p50": {
+                "status": "NOT_EVALUABLE",
+                "value": null,
+                "numerator": null,
+                "denominator": null,
+                "reason": "NO_OBSERVATIONS"
+              },
+              "p95": {
+                "status": "NOT_EVALUABLE",
+                "value": null,
+                "numerator": null,
+                "denominator": null,
+                "reason": "NO_OBSERVATIONS"
+              }
+            }
+          }
+        ],
+        "adaptiveVsSingleStage": {
+          "p95LatencyRatio": {
+            "status": "OK",
+            "value": 0.6845090829910178,
+            "numerator": 14429.10434294998,
+            "denominator": 21079.492882549992,
+            "reason": null
+          },
+          "meanLlmTokenRatio": {
+            "status": "OK",
+            "value": 1.000716910117394,
+            "numerator": 3722.3333333333335,
+            "denominator": 3719.6666666666665,
+            "reason": null
+          },
+          "meanOnlineCostRatio": {
+            "status": "NOT_EVALUABLE",
+            "value": null,
+            "numerator": null,
+            "denominator": null,
+            "reason": "INCOMPLETE_OR_UNPAIRED_COVERAGE"
+          }
+        }
+      },
+      "accounting": {
+        "online": {
+          "cost": {
+            "totalUsd": null,
+            "knownSubtotalUsd": "0.30882614",
+            "status": "PARTIAL",
+            "knownComponents": 348,
+            "unknownComponents": 63
+          },
+          "directCost": {
+            "totalUsd": null,
+            "knownSubtotalUsd": "0.30882614",
+            "status": "PARTIAL",
+            "knownComponents": 348,
+            "unknownComponents": 62
+          },
+          "byPurpose": {
+            "document": {
+              "totalUsd": "0",
+              "knownSubtotalUsd": "0",
+              "status": "KNOWN",
+              "knownComponents": 0,
+              "unknownComponents": 0
+            },
+            "query": {
+              "totalUsd": null,
+              "knownSubtotalUsd": "0",
+              "status": "UNKNOWN",
+              "knownComponents": 0,
+              "unknownComponents": 59
+            },
+            "rerank": {
+              "totalUsd": null,
+              "knownSubtotalUsd": "0",
+              "status": "UNKNOWN",
+              "knownComponents": 0,
+              "unknownComponents": 3
+            },
+            "generate": {
+              "totalUsd": "0.2262633",
+              "knownSubtotalUsd": "0.2262633",
+              "status": "KNOWN",
+              "knownComponents": 84,
+              "unknownComponents": 0
+            },
+            "evaluate": {
+              "totalUsd": "0.036727",
+              "knownSubtotalUsd": "0.036727",
+              "status": "KNOWN",
+              "knownComponents": 96,
+              "unknownComponents": 0
+            },
+            "normalize": {
+              "totalUsd": "0.00396424",
+              "knownSubtotalUsd": "0.00396424",
+              "status": "KNOWN",
+              "knownComponents": 84,
+              "unknownComponents": 0
+            },
+            "recommend": {
+              "totalUsd": "0.0418716",
+              "knownSubtotalUsd": "0.0418716",
+              "status": "KNOWN",
+              "knownComponents": 84,
+              "unknownComponents": 0
+            },
+            "rewrite": {
+              "totalUsd": "0",
+              "knownSubtotalUsd": "0",
+              "status": "KNOWN",
+              "knownComponents": 0,
+              "unknownComponents": 0
+            },
+            "repair": {
+              "totalUsd": "0",
+              "knownSubtotalUsd": "0",
+              "status": "KNOWN",
+              "knownComponents": 0,
+              "unknownComponents": 0
+            },
+            "judge": {
+              "totalUsd": "0",
+              "knownSubtotalUsd": "0",
+              "status": "KNOWN",
+              "knownComponents": 0,
+              "unknownComponents": 0
+            }
+          },
+          "resources": {
+            "INFERENCE_HOSTING": {
+              "totalUsd": null,
+              "knownSubtotalUsd": "0",
+              "status": "UNKNOWN",
+              "knownComponents": 0,
+              "unknownComponents": 1
+            },
+            "APP_HOSTING": {
+              "totalUsd": null,
+              "knownSubtotalUsd": "0",
+              "status": "UNKNOWN",
+              "knownComponents": 0,
+              "unknownComponents": 1
+            },
+            "IDLE": {
+              "totalUsd": null,
+              "knownSubtotalUsd": "0",
+              "status": "UNKNOWN",
+              "knownComponents": 0,
+              "unknownComponents": 1
+            },
+            "STARTUP": {
+              "totalUsd": null,
+              "knownSubtotalUsd": "0",
+              "status": "UNKNOWN",
+              "knownComponents": 0,
+              "unknownComponents": 1
+            },
+            "WARMUP": {
+              "totalUsd": null,
+              "knownSubtotalUsd": "0",
+              "status": "UNKNOWN",
+              "knownComponents": 0,
+              "unknownComponents": 1
+            }
+          },
+          "llmTokens": {
+            "inputTokens": {
+              "total": 192212,
+              "knownSubtotal": 192212,
+              "missingCalls": 0
+            },
+            "cachedInputTokens": {
+              "total": 181779,
+              "knownSubtotal": 181779,
+              "missingCalls": 0
+            },
+            "cacheWriteInputTokens": {
+              "total": 2453,
+              "knownSubtotal": 2453,
+              "missingCalls": 0
+            },
+            "outputTokens": {
+              "total": 23838,
+              "knownSubtotal": 23838,
+              "missingCalls": 0
+            },
+            "reasoningTokens": {
+              "total": 6077,
+              "knownSubtotal": 6077,
+              "missingCalls": 0
+            },
+            "totalTokens": {
+              "total": 216050,
+              "knownSubtotal": 216050,
+              "missingCalls": 0
+            }
+          },
+          "callCount": 149,
+          "providerRetryCount": 0,
+          "schemaRetryCount": 0,
+          "hostedCallCount": 0,
+          "tariffEstimatedCallCount": 149,
+          "providerReportedCallCount": 0,
+          "completelyPricedDirectCallCount": 87
+        },
+        "runTotal": {
+          "totalUsd": null,
+          "knownSubtotalUsd": "0.30882614",
+          "status": "PARTIAL",
+          "knownComponents": 348,
+          "unknownComponents": 63
+        },
+        "resourceInventoryComplete": false,
+        "fullyPricedDirectCallCoverage": {
+          "numerator": 87,
+          "denominator": 149,
+          "value": 0.5838926174496645
+        },
+        "hostingCostUsd": null,
+        "providerSettlementUsd": null
+      },
+      "context": {
+        "count": 59,
+        "statuses": {
+          "READY": 59
+        },
+        "selectedChunkMin": 3,
+        "selectedChunkMax": 5,
+        "maxEvidenceUnits": 7880,
+        "maxTotalReservedUnits": 21260,
+        "allWithinBudget": true,
+        "counter": "utf8-bytes-v1_NOT_BILLED_TOKENS"
+      },
+      "executionBounds": {
+        "maxRetrievalStages": 2,
+        "maxActualRewrites": 0
+      },
+      "analyzerReadiness": {
+        "pilotClosed": true,
+        "routingTargetObserved": false,
+        "actualDeepRerankerObserved": true,
+        "calibrationStatus": "UNCALIBRATED_PENDING_RESEARCHER_ACCEPTANCE_AND_ALL_PARAMETER_GATES",
+        "runtimeReadyForMain": false,
+        "experimentFrozen": false
+      }
+    }
+  },
+  "selection": {
+    "version": "exp01-f4-selection-v1",
+    "recordedAt": "2026-12-09T16:29:03.603Z",
+    "discoveryPlanSha256": "44d8519ea00d589acd9badb0d93f5ddeaeff2496bdb1bfcd3c21f039935b96ea",
+    "discoveryAnalysisPath": "artifacts/exp-01-f4/discovery-20261209-r2/analysis.json",
+    "discoveryAnalysisSha256": "1a11da9f02dc0dddeff68e9b23f20e290781576e6afd7c84b3a789637156e5a0",
+    "protocolSha256": "376dfe150912e877d9c4823485de9326205aab73a2e48051a7b32b20806eef9e",
+    "gridSha256": "7b089e6832236b421173c485679f888b636a5a70e60be420a49a5466c73211e2",
+    "selectedCandidateId": "v2-support-2-cosine-disabled",
+    "selectedPolicy": {
+      "version": "exp01-f4-router-v2",
+      "calibrationStatus": "PROVISIONAL",
+      "minUniqueCandidates": 1,
+      "minSelectedChunks": 1,
+      "minSkillCoverage": 1,
+      "minTargetSelectedSupport": 2,
+      "minWeakestTargetCosine": null
+    },
+    "selectedRouterConfigurationHash": "e494f4cef7767098e03230b9803a56e96b5fc7b3b82fdf1496968192dcdfff1d",
+    "validationPolicyPath": "research/experiments/exp-01-f4-v1/validation-policy.json",
+    "validationPolicySha256": "0602c30318df5575495223220d0c1627687f032bf0fea9fdb95d467a7b390552",
+    "selectionRule": "MAX_MACRO_F1_THEN_MIN_EXTRA_PREDICATES_THEN_ID_EN_LEXICOGRAPHIC",
+    "selectedReplayMacroF1": 0.3555555555555555,
+    "routingTargetMet": false,
+    "calibrationStatus": "UNCALIBRATED",
+    "reason": "Cosine-disabled wins equal macro-F1 over cosine0.4 by fewer active predicates; validation observes actual branches, not further tuning.",
+    "allCandidateResults": [
+      {
+        "id": "baseline-v1",
+        "configurationHash": "b911aefe2cffb092a7bf920ee2f174e3bd5cafd087def7d45ed1a969943db6e1",
+        "macroF1": 0.2926829268292683,
+        "confusionMatrix": {
+          "FAST": {
+            "FAST": 12,
+            "DEEP": 0,
+            "MISSING": 0
+          },
+          "DEEP": {
+            "FAST": 17,
+            "DEEP": 0,
+            "MISSING": 0
+          }
+        }
+      },
+      {
+        "id": "v2-support-1-cosine-disabled",
+        "configurationHash": "f20f887042fbe7f7f4a5f896d17e89ceb47ac1b41b7791a4f6c04a9bad3a0dad",
+        "macroF1": 0.2926829268292683,
+        "confusionMatrix": {
+          "FAST": {
+            "FAST": 12,
+            "DEEP": 0,
+            "MISSING": 0
+          },
+          "DEEP": {
+            "FAST": 17,
+            "DEEP": 0,
+            "MISSING": 0
+          }
+        }
+      },
+      {
+        "id": "v2-support-1-cosine-0.4",
+        "configurationHash": "673a61fe4ff445ae7579237565928c018d3ad08c50de0b7167dd8e21af05e4b0",
+        "macroF1": 0.2926829268292683,
+        "confusionMatrix": {
+          "FAST": {
+            "FAST": 12,
+            "DEEP": 0,
+            "MISSING": 0
+          },
+          "DEEP": {
+            "FAST": 17,
+            "DEEP": 0,
+            "MISSING": 0
+          }
+        }
+      },
+      {
+        "id": "v2-support-1-cosine-0.5",
+        "configurationHash": "a1391749c3bc11f83ab7596958648cd92c9fd4e75e40cf4ad457c12f884ac2df",
+        "macroF1": 0.275,
+        "confusionMatrix": {
+          "FAST": {
+            "FAST": 11,
+            "DEEP": 1,
+            "MISSING": 0
+          },
+          "DEEP": {
+            "FAST": 17,
+            "DEEP": 0,
+            "MISSING": 0
+          }
+        }
+      },
+      {
+        "id": "v2-support-2-cosine-disabled",
+        "configurationHash": "e494f4cef7767098e03230b9803a56e96b5fc7b3b82fdf1496968192dcdfff1d",
+        "macroF1": 0.3555555555555555,
+        "confusionMatrix": {
+          "FAST": {
+            "FAST": 12,
+            "DEEP": 0,
+            "MISSING": 0
+          },
+          "DEEP": {
+            "FAST": 16,
+            "DEEP": 1,
+            "MISSING": 0
+          }
+        }
+      },
+      {
+        "id": "v2-support-2-cosine-0.4",
+        "configurationHash": "5a229272358b943fe77214df7a49cc1718de49e16a5308715bfea42b4e2761f6",
+        "macroF1": 0.3555555555555555,
+        "confusionMatrix": {
+          "FAST": {
+            "FAST": 12,
+            "DEEP": 0,
+            "MISSING": 0
+          },
+          "DEEP": {
+            "FAST": 16,
+            "DEEP": 1,
+            "MISSING": 0
+          }
+        }
+      },
+      {
+        "id": "v2-support-2-cosine-0.5",
+        "configurationHash": "e823a3ac192b4b5a9b61e50840c7631df337de12bd96aba1512db24b7af72e48",
+        "macroF1": 0.33468286099865047,
+        "confusionMatrix": {
+          "FAST": {
+            "FAST": 11,
+            "DEEP": 1,
+            "MISSING": 0
+          },
+          "DEEP": {
+            "FAST": 16,
+            "DEEP": 1,
+            "MISSING": 0
+          }
+        }
+      }
+    ],
+    "analysisCorrection": {
+      "defect": "Null executionId pre-admission rejection events were grouped across modes.",
+      "originalBoundAnalyzerPath": "research/experiments/exp-01-f4-v1/analysis-before-null-rejection-fix.ts",
+      "originalBoundAnalyzerSha256": "615bdc6dc04f7365e5fdd0ee0779d4188c42ef6f93a362bbc5754aea9d56a6ff",
+      "discoveryAnalyzerPath": "research/experiments/exp-01-f4-v1/analyze-null-rejection-fix.ts",
+      "discoveryAnalyzerSha256": "f542651d2fac09456d3166c6ee206ab78732093d7d0c647961ac8055d011fba2",
+      "runtimeSourceUnchanged": true,
+      "paidInferenceRepeated": false
+    }
+  },
+  "combined": {
+    "scheduledParents": 144,
+    "operationSlots": 192,
+    "dispatchedOperations": 192,
+    "actualModelAttempts": 294,
+    "knownTariffSubtotalUsd": "0.74490931",
+    "fullCostUsd": null,
+    "hostingCostUsd": null,
+    "paidJudgeCalls": 0,
+    "indexingCalls": 0
+  },
+  "decision": {
+    "validationMacroF1": 0.3555555555555555,
+    "macroF1Target": 0.8,
+    "macroF1TargetMet": false,
+    "validationEscalationSuccess": 1,
+    "escalationSuccessTarget": 0.8,
+    "escalationSuccessTargetMet": true,
+    "actualDeepRerankerObserved": true,
+    "defaultRouterChanged": false,
+    "selectedPolicyStatus": "PROVISIONAL_NOT_PROMOTED",
+    "furtherTuningRequiresNewReviewedVersion": true
+  },
+  "limits": [
+    "Same24pilotcasesrepeated, not independent holdout or main generalization.",
+    "Routing operation metrics preserve onboarding parent grouping; no inferential main-study claim.",
+    "Final qrels and semantic ratings/judge ICC unavailable; no quality superiority or optimal top-k/cap/chunking claim.",
+    "Expected rejections remain all-request error denominator; 6/72 floor8.33% per cohort.",
+    "HF billing/hosting and served model revisions unknown; no main freeze."
+  ],
+  "historicalExp01Modified": false,
+  "mainSetUsed": false,
+  "experimentFrozen": false
+}

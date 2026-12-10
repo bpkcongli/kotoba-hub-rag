@@ -1,0 +1,9 @@
+/home/user/Testing/kotoba-hub-rag/tools/eval-01/trace.ts:40
+      throw new Error('Trace execution/mode berbeda');
+            ^
+
+Error: Trace execution/mode berbeda
+    at retrievalFromTrace (/home/user/Testing/kotoba-hub-rag/tools/eval-01/trace.ts:40:13)
+    at <anonymous> (/home/user/Testing/kotoba-hub-rag/tools/exp-00/f4-analyze.ts:77:19)
+
+Node.js v24.22.1

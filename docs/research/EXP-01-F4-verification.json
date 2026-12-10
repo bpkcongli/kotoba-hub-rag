@@ -1,0 +1,519 @@
+{
+  "task": "EXP01-F4",
+  "date": "2026-12-09",
+  "status": "PILOT_EXECUTED_UNCALIBRATED_ROUTING_TARGET_NOT_MET",
+  "taskComplete": false,
+  "runtimeReadiness": "NOT_READY_FOR_MAIN",
+  "calibrationStatus": "UNCALIBRATED_ROUTING_TARGET_NOT_MET",
+  "dependencies": [
+    "EXP-01",
+    "ADP-01",
+    "ADP-02",
+    "RAG-02",
+    "EVAL-01"
+  ],
+  "providerCalls": 294,
+  "dispatches": 192,
+  "persistentIndexWrites": 0,
+  "temporaryQdrantFixtureWrites": true,
+  "historicalCohortModified": false,
+  "mainSetUsed": false,
+  "researcherAccepted": true,
+  "paidExecutionAuthorized": true,
+  "node": "v24.22.1",
+  "pinnedNode": "v24.22.3",
+  "pinnedNodeTested": false,
+  "checks": [
+    {
+      "command": "npm test",
+      "result": "PASS",
+      "tests": 999,
+      "passed": 999,
+      "failed": 0,
+      "newTests": 10,
+      "log": "docs/research/evidence/exp-01-f4-20261209/unit-unsandboxed.log",
+      "scope": "Offline provider fixtures with subprocess and loopback permission"
+    },
+    {
+      "command": "npm run test:adp02",
+      "result": "PASS",
+      "tests": 4,
+      "newV2Tests": 2,
+      "log": "docs/research/evidence/exp-01-f4-20261209/adp02-integration.log",
+      "scope": "Temporary actual Qdrant; HF/OpenAI fixture; container cleanup"
+    },
+    {
+      "command": "npm run typecheck",
+      "result": "PASS",
+      "log": "docs/research/evidence/exp-01-f4-20261209/typecheck.log"
+    },
+    {
+      "command": "npm run lint",
+      "result": "PASS",
+      "log": "docs/research/evidence/exp-01-f4-20261209/lint.log"
+    },
+    {
+      "command": "npm run architecture:check",
+      "result": "PASS",
+      "log": "docs/research/evidence/exp-01-f4-20261209/architecture.log"
+    },
+    {
+      "command": "npm run build",
+      "result": "PASS",
+      "log": "docs/research/evidence/exp-01-f4-20261209/build.log"
+    },
+    {
+      "command": "npm run exp:verify",
+      "result": "PASS",
+      "log": "docs/research/evidence/exp-01-f4-20261209/exp-verify.log"
+    },
+    {
+      "command": "prettier --check affected files",
+      "result": "PASS",
+      "log": "docs/research/evidence/exp-01-f4-20261209/format.log"
+    },
+    {
+      "command": "exp01-f4-local.ts prepare and loadPlan",
+      "result": "PASS_PREPARED_NOT_EXECUTED",
+      "planSha256": "dd42e9f3e2c60cb25e2c675c4c03370f31095eaa8176f183ad35f8f2b3a17555",
+      "parentCount": 72,
+      "slotCount": 96,
+      "log": "docs/research/evidence/exp-01-f4-20261209/plan-check.log"
+    }
+  ],
+  "sandboxLimit": {
+    "initialUnitAttempt": "Subprocess/socket restrictions caused EPERM; final permitted rerun passed all 999 tests.",
+    "initialDockerAttempt": "Docker socket denied; permitted temporary integration rerun passed.",
+    "automaticApprovalRejected": false
+  },
+  "invariantsVerified": [
+    "Inclusive route boundary and min-support boundary",
+    "Selected non-rubric content checksum support; missing cosine null",
+    "Strict label rejection and policy/features version matching",
+    "V1 default/hash and trace compatibility",
+    "Stage1 retrieval/context parity",
+    "Hard filters and context budget",
+    "Two retrieval stages and one actual rewrite maximum on exercised branches",
+    "Actual reranker/rewrite/query/generator accounting once; unknown costs remain null",
+    "Replay confusion/missing/NONE denominators and deterministic tie-break",
+    "Researcher review exact protocol/grid/plan binding"
+  ],
+  "historicalArchiveChecks": {
+    "privateArtifacts": {
+      "checked": 16,
+      "mismatches": []
+    },
+    "exportFileHashes": {
+      "checked": 9,
+      "mismatches": []
+    }
+  },
+  "manifestSha256": "bdf199f7fafc3421c846587f7bb0909824ece7954723fb4ea3fef70b6f0f1080",
+  "limitations": [
+    "Validation routing macro-F1 0.355556 fails 0.80; policy remains provisional and default v1 is not promoted.",
+    "Escalation success 1/1 is only a single actual deep sample; no population reliability or semantic-quality claim.",
+    "No final qrels, semantic ratings or judge ICC; no main study or freeze.",
+    "HF/hosting/settlement unknown; total cost null despite known tariff subtotal.",
+    "Prior999 tests and4 fixture integrations are historical source-snapshot evidence; not rerun after live analyzer correction.",
+    "Discovery requires its bound source plus recorded analysis adapter for reproduction; current source matches validation plan."
+  ],
+  "remaining": [
+    "Keputusan peneliti atas kandidat routing yang belum mencapai target macro-F1; task F4 tetap terbuka dan parameter PROVISIONAL.",
+    "Perubahan fitur/grid berikutnya memerlukan versi/rancangan baru dan scope eksekusi baru; tidak ada tuning tambahan dalam izin 192 dispatch ini.",
+    "Qrels/rating semantik/ICC EVAL02B, DS02, review akhir serta freeze EXP02 tetap terpisah."
+  ],
+  "researcherAcceptance": {
+    "path": "research/experiments/exp-01-f4-v1/design-acceptance-20261209.json",
+    "sha256": "277a9ca54b155aecef92cea55039153842b9fd82f2eb9e4c65135b41f82c621d",
+    "paidExecutionAuthorized": false
+  },
+  "checksumRefresh": {
+    "recordedAt": "2026-12-09T16:13:33Z",
+    "reason": "Penyuntingan source pengguna; refresh checksum dan plan offline tanpa inference.",
+    "changedSourceFiles": [
+      {
+        "path": "src/modules/rag/application/pipelines/router.ts",
+        "previousSha256": "a7a7b881b4efa29233984c3fcace2b12d30f0fa55420e9bfde39110341bb12bd",
+        "currentSha256": "bf25c66e2f57df597e7379cce6f17dd3e86f3115efc13b481625071a25185fdb"
+      },
+      {
+        "path": "src/modules/observability/application/event-contracts/routing-v1.ts",
+        "previousSha256": "f1d02a499d31c9df7b222feb4bccc3837109c7357d2f7d33ec4322eea5cec0bb",
+        "currentSha256": "333aea4be73d79a3f003a28bac4755a49df626c0c7662b5a6044e7545316b2b3"
+      },
+      {
+        "path": "tools/exp-00/f4-calibration.ts",
+        "previousSha256": "ca6d775ef651ab1bfac7f11e106fbf3b6f3b652e3fd71a6e8e4d34f9a4b554da",
+        "currentSha256": "02e4d39098ec10246edef4888ef81190860ba517fb51b7c0eded22bbaaba6f9f"
+      },
+      {
+        "path": "tools/exp-00/f4-analyze.ts",
+        "previousSha256": "29ff07f80d86e8ca849abebcabfd6de7fa9ef5c5256630c19a5195bf7c4ea0cb",
+        "currentSha256": "615bdc6dc04f7365e5fdd0ee0779d4188c42ef6f93a362bbc5754aea9d56a6ff"
+      },
+      {
+        "path": "tests/unit/pipelines/router-f4.test.ts",
+        "previousSha256": "5a2018412250a2bc4b9476439be3193add9bd973354857d72f4e5f5797fb5062",
+        "currentSha256": "767010c44e8955c493d80cf11ff7a851993aac52b2db5d637eb134236bce2a75"
+      },
+      {
+        "path": "tests/unit/experiments/f4-calibration.test.ts",
+        "previousSha256": "074c5ff8f79dc844cd49059bf934bcaca3f3deae02d053fb7dcf3d6322f0c926",
+        "currentSha256": "cfa18d5574a3505243477411884fa7fe3bdc5029d2dfb52b44e6c32c9bc4e9f3"
+      }
+    ],
+    "previousManifest": {
+      "path": "research/experiments/exp-01-f4-v1/manifest-before-checksum-refresh-20261209.json",
+      "sha256": "dd3e10eeff19ccf4f1c982eb4b87a38faf4a185483eef3ff13af82d900be02b2"
+    },
+    "previousVerification": {
+      "path": "research/experiments/exp-01-f4-v1/verification-before-checksum-refresh-20261209.json",
+      "sha256": "6c2a336011ab7f983a5e08389964b6eaa56fd4e10cf0895e9dd760151527bb55"
+    },
+    "previousPlan": {
+      "directory": "artifacts/exp-01-f4/discovery-20261209",
+      "planSha256": "dd42e9f3e2c60cb25e2c675c4c03370f31095eaa8176f183ad35f8f2b3a17555",
+      "serverConfigSha256": "8f8f1154f3783b4de77943a7c3fb49fdc02d9837a436bd5facdfd75848261ae1",
+      "privateArtifacts": {
+        "plan.json": "05eb63b5e3507e2c7ec1263ed3362008c4f2f06c2dc83937f63dba6cb3aa844f",
+        "manifest.json": "0f711ad1b635fcb6b08de8b1d21bb19008573fe1b3d3182cc20398eb096469c0",
+        "server-config.json": "f16b98fb0563b69e7270fe9265c3d79b60a61e50e6ba1f98672dfbb5e1c81ee0",
+        "environment.json": "7c30e344036fea651026b2168a3be5a4db8fc85ad4cf1409726326c95da0f844"
+      }
+    },
+    "protocolUnchanged": true,
+    "gridUnchanged": true,
+    "historicalPlanModified": false,
+    "providerCalls": 0,
+    "priorBroadChecksApplyToPreviousSourceSnapshot": true,
+    "activePlanSha256": "44d8519ea00d589acd9badb0d93f5ddeaeff2496bdb1bfcd3c21f039935b96ea",
+    "activeConfigSha256": "f5a90d5801b323f2867f5182baae70b873842c1f6391d296eda3fdcea8807112",
+    "checks": [
+      {
+        "command": "node --import tsx tests/unit/experiments/f4-calibration.test.ts",
+        "result": "PASS",
+        "tests": 4,
+        "log": "docs/research/evidence/exp-01-f4-20261209/checksum-refresh-calibration-tests.log"
+      },
+      {
+        "command": "node --import tsx tests/unit/pipelines/router-f4.test.ts",
+        "result": "PASS",
+        "tests": 6,
+        "log": "docs/research/evidence/exp-01-f4-20261209/checksum-refresh-router-tests.log"
+      },
+      {
+        "command": "npm run typecheck",
+        "result": "PASS",
+        "log": "docs/research/evidence/exp-01-f4-20261209/checksum-refresh-typecheck.log"
+      },
+      {
+        "command": "eslint five user-named files",
+        "result": "PASS",
+        "log": "docs/research/evidence/exp-01-f4-20261209/checksum-refresh-lint.log"
+      },
+      {
+        "command": "exp01-f4-local.ts prepare discovery-20261209-r2",
+        "result": "PASS_PREPARED_NOT_EXECUTED",
+        "log": "docs/research/evidence/exp-01-f4-20261209/checksum-refresh-prepare.log"
+      },
+      {
+        "command": "Audit checksum aktif, validasi plan/review dan penolakan binding plan lama",
+        "result": "PASS",
+        "log": "docs/research/evidence/exp-01-f4-20261209/checksum-refresh-binding-audit.log"
+      }
+    ]
+  },
+  "checksSourceSnapshot": {
+    "scope": "Checks pada bagian checks adalah bukti source sebelum penyuntingan; checks pada checksumRefresh memakai source terbaru.",
+    "previousManifestSha256": "dd3e10eeff19ccf4f1c982eb4b87a38faf4a185483eef3ff13af82d900be02b2"
+  },
+  "executionPlanCompleted": true,
+  "liveExecution": {
+    "consent": {
+      "consentPath": "research/experiments/exp-01-f4-v1/explicit-provider-consent-20261209.json",
+      "consentSha256": "216e274adb2111e2bd083e2149e071767d59812b295128f68d098f460f34c9a2",
+      "financialCeilingUsd": null,
+      "financialCeilingPolicy": "NO_DOLLAR_CEILING_EXPLICITLY_AUTHORIZED",
+      "maxCombinedDispatches": 192,
+      "usedDispatches": 192,
+      "scopeExhausted": true
+    },
+    "cohorts": {
+      "discovery": {
+        "planSha256": "44d8519ea00d589acd9badb0d93f5ddeaeff2496bdb1bfcd3c21f039935b96ea",
+        "parentOutcomes": {
+          "DOMAIN_VALID_SUCCESS": 66,
+          "EXPECTED_REJECTION": 6
+        },
+        "actualAttempts": {
+          "count": 145,
+          "byPurpose": {
+            "evaluate": 24,
+            "generate": 21,
+            "normalize": 21,
+            "query": 58,
+            "recommend": 21
+          }
+        },
+        "reconciliation": {
+          "scheduledParents": 72,
+          "scheduledSlots": 96,
+          "counts": {
+            "DOMAIN_VALID_SUCCESS": 87,
+            "EXPECTED_REJECTION": 9,
+            "FAILED": 0,
+            "TIMEOUT": 0,
+            "UNKNOWN": 0,
+            "NOT_EXECUTED": 0
+          },
+          "packetCounts": {
+            "DOMAIN_VALID_SUCCESS": 87,
+            "EXPECTED_REJECTION": 9,
+            "FAILED": 0,
+            "TIMEOUT": 0,
+            "UNKNOWN": 0,
+            "NOT_EXECUTED": 0
+          },
+          "preparedWithoutAttemptIds": [],
+          "unaccountedAttemptIds": [],
+          "problems": [],
+          "resourceInventoryComplete": false
+        },
+        "generatorTranscripts": 87,
+        "context": {
+          "count": 58,
+          "statuses": {
+            "READY": 58
+          },
+          "selectedChunkMin": 3,
+          "selectedChunkMax": 5,
+          "maxEvidenceUnits": 7880,
+          "maxTotalReservedUnits": 21260,
+          "allWithinBudget": true,
+          "counter": "utf8-bytes-v1_NOT_BILLED_TOKENS"
+        },
+        "executionBounds": {
+          "maxRetrievalStages": 1,
+          "maxActualRewrites": 0
+        }
+      },
+      "validation": {
+        "planSha256": "4b2f169650d958f7dbdc1b9659ecb7eaebdb4cecd477d42765f9263fb63b23de",
+        "parentOutcomes": {
+          "DOMAIN_VALID_SUCCESS": 66,
+          "EXPECTED_REJECTION": 6
+        },
+        "actualAttempts": {
+          "count": 149,
+          "byPurpose": {
+            "evaluate": 24,
+            "generate": 21,
+            "normalize": 21,
+            "query": 59,
+            "recommend": 21,
+            "rerank": 3
+          }
+        },
+        "reconciliation": {
+          "scheduledParents": 72,
+          "scheduledSlots": 96,
+          "counts": {
+            "DOMAIN_VALID_SUCCESS": 87,
+            "EXPECTED_REJECTION": 9,
+            "FAILED": 0,
+            "TIMEOUT": 0,
+            "UNKNOWN": 0,
+            "NOT_EXECUTED": 0
+          },
+          "packetCounts": {
+            "DOMAIN_VALID_SUCCESS": 87,
+            "EXPECTED_REJECTION": 9,
+            "FAILED": 0,
+            "TIMEOUT": 0,
+            "UNKNOWN": 0,
+            "NOT_EXECUTED": 0
+          },
+          "preparedWithoutAttemptIds": [],
+          "unaccountedAttemptIds": [],
+          "problems": [],
+          "resourceInventoryComplete": false
+        },
+        "generatorTranscripts": 87,
+        "context": {
+          "count": 59,
+          "statuses": {
+            "READY": 59
+          },
+          "selectedChunkMin": 3,
+          "selectedChunkMax": 5,
+          "maxEvidenceUnits": 7880,
+          "maxTotalReservedUnits": 21260,
+          "allWithinBudget": true,
+          "counter": "utf8-bytes-v1_NOT_BILLED_TOKENS"
+        },
+        "executionBounds": {
+          "maxRetrievalStages": 2,
+          "maxActualRewrites": 0
+        }
+      }
+    },
+    "combined": {
+      "scheduledParents": 144,
+      "operationSlots": 192,
+      "dispatchedOperations": 192,
+      "actualModelAttempts": 294,
+      "knownTariffSubtotalUsd": "0.74490931",
+      "fullCostUsd": null,
+      "hostingCostUsd": null,
+      "paidJudgeCalls": 0,
+      "indexingCalls": 0
+    },
+    "decision": {
+      "validationMacroF1": 0.3555555555555555,
+      "macroF1Target": 0.8,
+      "macroF1TargetMet": false,
+      "validationEscalationSuccess": 1,
+      "escalationSuccessTarget": 0.8,
+      "escalationSuccessTargetMet": true,
+      "actualDeepRerankerObserved": true,
+      "defaultRouterChanged": false,
+      "selectedPolicyStatus": "PROVISIONAL_NOT_PROMOTED",
+      "furtherTuningRequiresNewReviewedVersion": true
+    },
+    "initialParityAudit": {
+      "discovery": {
+        "comparedInitialPairs": 29,
+        "preAdmissionRejectionPairsExcluded": 3,
+        "comparisons": {
+          "retrievalConfigEqual": 29,
+          "scopeEqual": 29,
+          "queryHashEqual": 29,
+          "rankedCandidatesEqual": 29,
+          "contextConfigEqual": 29,
+          "initialSelectedContextEqual": 29,
+          "initialContextBudgetEqual": 29
+        },
+        "mismatches": [],
+        "nullExecutionRejectionEvents": 9
+      },
+      "validation": {
+        "comparedInitialPairs": 29,
+        "preAdmissionRejectionPairsExcluded": 3,
+        "comparisons": {
+          "retrievalConfigEqual": 29,
+          "scopeEqual": 29,
+          "queryHashEqual": 29,
+          "rankedCandidatesEqual": 29,
+          "contextConfigEqual": 29,
+          "initialSelectedContextEqual": 29,
+          "initialContextBudgetEqual": 29
+        },
+        "mismatches": [],
+        "nullExecutionRejectionEvents": 9
+      }
+    },
+    "validationDeepAudit": [
+      {
+        "parentId": "pilot-006:ADAPTIVE:1",
+        "executionId": "4f45bbe7-63bd-402b-bdce-72b4eecc84ed",
+        "stage2Succeeded": true,
+        "successfulRerankAttempts": 3,
+        "rerankMapped": true,
+        "domainValid": true,
+        "scopePreserved": true,
+        "retrievalConfigPreserved": true,
+        "stages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "resumeZeroDispatch": {
+      "planSha256": "4b2f169650d958f7dbdc1b9659ecb7eaebdb4cecd477d42765f9263fb63b23de",
+      "dispatched": 0,
+      "skippedStarted": 96,
+      "usedDispatchBudget": 96,
+      "scheduled": 96,
+      "transportCalls": 0,
+      "status": "PASS_ZERO_ADDITIONAL_DISPATCH"
+    },
+    "automaticApprovalHistory": {
+      "initialCommandRejectedBeforeProcessCreation": true,
+      "reason": "Missing explicit payload and both external destinations in initial authorization.",
+      "explicitConfirmationReceived": true,
+      "subsequentDiscoveryAndValidationCommandsApproved": true,
+      "providerCallsFromRejectedCommand": 0
+    },
+    "analysisCorrection": {
+      "defect": "Null executionId pre-admission rejection events were grouped across modes.",
+      "originalBoundAnalyzerPath": "research/experiments/exp-01-f4-v1/analysis-before-null-rejection-fix.ts",
+      "originalBoundAnalyzerSha256": "615bdc6dc04f7365e5fdd0ee0779d4188c42ef6f93a362bbc5754aea9d56a6ff",
+      "discoveryAnalyzerPath": "research/experiments/exp-01-f4-v1/analyze-null-rejection-fix.ts",
+      "discoveryAnalyzerSha256": "f542651d2fac09456d3166c6ee206ab78732093d7d0c647961ac8055d011fba2",
+      "runtimeSourceUnchanged": true,
+      "paidInferenceRepeated": false
+    },
+    "currentSourceBindingMismatches": {
+      "discovery": [
+        "tools/exp-00/f4-analyze.ts"
+      ],
+      "validation": []
+    },
+    "checks": [
+      {
+        "command": "discovery execute/export/analyze through recorded null-rejection adapter",
+        "result": "PASS_96_DISPATCHES_COMPLETE",
+        "logs": [
+          "discovery-execution.log",
+          "discovery-export.log",
+          "discovery-analysis-fixed.log"
+        ]
+      },
+      {
+        "command": "validation execute/export/f4-analyze",
+        "result": "PASS_96_DISPATCHES_COMPLETE",
+        "logs": [
+          "validation-execution.log",
+          "validation-export.log",
+          "validation-analysis.log"
+        ]
+      },
+      {
+        "command": "validation resume with guarded transport",
+        "result": "PASS_ZERO_EXTRA_DISPATCH",
+        "log": "validation-resume-zero.log"
+      },
+      {
+        "command": "typecheck/lint/format after analyzer correction",
+        "result": "PASS",
+        "logs": [
+          "live-analysis-fix-typecheck.log",
+          "live-analysis-fix-lint.log",
+          "live-analysis-fix-format.log"
+        ]
+      },
+      {
+        "command": "live stage1 parity, bounds, scope, archive and actual-attempt accounting audit",
+        "result": "PASS",
+        "logs": [
+          "live-invariants.log",
+          "results-summary.log"
+        ]
+      },
+      {
+        "command": "Final active-public/private-tree/plan/review/source-binding audit",
+        "result": "PASS",
+        "privateFiles": 1318,
+        "log": "docs/research/evidence/exp-01-f4-20261209/final-binding-audit.log"
+      }
+    ],
+    "privateArchive": {
+      "path": "research/experiments/exp-01-f4-v1/private-archive-checksums.json",
+      "sha256": "c5019a25859d785c37642ffb83d9456344ebd0823b2fc64d43b0e17fe1c55e1e",
+      "fileCounts": {
+        "artifacts/exp-01-f4/discovery-20261209-r2": 659,
+        "artifacts/exp-01-f4/validation-20261209": 659
+      }
+    }
+  }
+}

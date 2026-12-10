@@ -6,7 +6,7 @@ import type { RetrievedEvidence, ScoreType } from '@/modules/rag/domain/models/r
 import { ConfigError } from '@/shared/errors/config-error';
 import { GenerationError } from '@/shared/errors/generation-error';
 
-export interface RouterPolicy {
+export interface LegacyRouterPolicy {
   readonly version: 'adp-01-router-v1';
 
   readonly calibrationStatus: 'PROVISIONAL';
@@ -18,7 +18,7 @@ export interface RouterPolicy {
   readonly minSkillCoverage: number;
 }
 
-export interface RouterFeatures {
+export interface LegacyRouterFeatures {
   readonly version: 'adp-01-features-v1';
 
   readonly uniqueCandidateCount: number;
@@ -38,12 +38,35 @@ export interface RouterFeatures {
   readonly topGap: number | null;
 }
 
+export interface CandidateRouterPolicy extends Omit<LegacyRouterPolicy, 'version'> {
+  readonly version: 'exp01-f4-router-v2';
+
+  readonly minTargetSelectedSupport: number;
+
+  readonly minWeakestTargetCosine: number | null;
+}
+
+export interface CandidateRouterFeatures extends Omit<LegacyRouterFeatures, 'version'> {
+  readonly version: 'exp01-f4-features-v2';
+
+  readonly minTargetSelectedSupport: number;
+
+  readonly weakestTargetBestSelectedCosine: number | null;
+}
+
+export type RouterPolicy = LegacyRouterPolicy | CandidateRouterPolicy;
+
+export type RouterFeatures = LegacyRouterFeatures | CandidateRouterFeatures;
+
 export type RouteReason =
   | 'EMPTY_RETRIEVAL'
   | 'EMPTY_CONTEXT'
   | 'TOO_FEW_UNIQUE_CANDIDATES'
   | 'TOO_FEW_SELECTED_CHUNKS'
   | 'LOW_SKILL_COVERAGE'
+  | 'LOW_TARGET_SELECTED_SUPPORT'
+  | 'MISSING_TARGET_COSINE'
+  | 'LOW_WEAKEST_TARGET_COSINE'
   | 'INITIAL_EVIDENCE_SUFFICIENT';
 
 export interface RoutingDecision {
@@ -79,7 +102,7 @@ const object = (properties: Record<string, unknown>) => ({
   additionalProperties: false,
 });
 
-export const routerPolicySchema = object({
+const legacyRouterPolicySchema = object({
   version: { const: 'adp-01-router-v1' },
   calibrationStatus: { const: 'PROVISIONAL' },
   minUniqueCandidates: { ...count, minimum: 1 },
@@ -87,7 +110,7 @@ export const routerPolicySchema = object({
   minSkillCoverage: { type: 'number', exclusiveMinimum: 0, maximum: 1 },
 });
 
-export const routerFeaturesSchema = object({
+const legacyRouterFeaturesSchema = object({
   version: { const: 'adp-01-features-v1' },
   uniqueCandidateCount: count,
   selectedChunkCount: count,
@@ -98,6 +121,32 @@ export const routerFeaturesSchema = object({
   topScore: { type: ['number', 'null'] },
   topGap: { anyOf: [{ type: 'number', minimum: 0 }, { type: 'null' }] },
 });
+
+export const routerPolicySchema = {
+  anyOf: [
+    legacyRouterPolicySchema,
+    object({
+      ...legacyRouterPolicySchema.properties,
+      version: { const: 'exp01-f4-router-v2' },
+      minTargetSelectedSupport: { ...count, minimum: 1 },
+      minWeakestTargetCosine: {
+        anyOf: [{ type: 'number', minimum: -1, maximum: 1 }, { type: 'null' }],
+      },
+    }),
+  ],
+};
+
+export const routerFeaturesSchema = {
+  anyOf: [
+    legacyRouterFeaturesSchema,
+    object({
+      ...legacyRouterFeaturesSchema.properties,
+      version: { const: 'exp01-f4-features-v2' },
+      minTargetSelectedSupport: count,
+      weakestTargetBestSelectedCosine: { type: ['number', 'null'] },
+    }),
+  ],
+};
 
 const ajv = new Ajv({ strict: true, coerceTypes: false, useDefaults: false });
 const validPolicy = ajv.compile<RouterPolicy>(routerPolicySchema);
@@ -122,12 +171,34 @@ export function readRouterPolicy(env: Readonly<Record<string, unknown>> = {}): R
     return Number(raw);
   };
 
+  const version = env.ADAPTIVE_ROUTER_POLICY_VERSION ?? 'adp-01-router-v1';
+
+  if (version !== 'adp-01-router-v1' && version !== 'exp01-f4-router-v2') {
+    throw new ConfigError(['ADAPTIVE_ROUTER_POLICY_VERSION']);
+  }
+
+  const rawCosine = env.ADAPTIVE_MIN_WEAKEST_TARGET_COSINE ?? 'DISABLED';
+
+  if (
+    version === 'exp01-f4-router-v2' &&
+    (typeof rawCosine !== 'string' ||
+      (rawCosine !== 'DISABLED' && !/^-?(?:0|[1-9]\d*)(?:\.\d+)?$/.test(rawCosine)))
+  ) {
+    throw new ConfigError(['ADAPTIVE_MIN_WEAKEST_TARGET_COSINE']);
+  }
+
   return parseRouterPolicy({
-    version: 'adp-01-router-v1',
+    version,
     calibrationStatus: 'PROVISIONAL',
     minUniqueCandidates: numeric('ADAPTIVE_MIN_UNIQUE_CANDIDATES', '1'),
     minSelectedChunks: numeric('ADAPTIVE_MIN_SELECTED_CHUNKS', '1'),
     minSkillCoverage: numeric('ADAPTIVE_MIN_SKILL_COVERAGE', '1'),
+    ...(version === 'exp01-f4-router-v2'
+      ? {
+          minTargetSelectedSupport: numeric('ADAPTIVE_MIN_TARGET_SELECTED_SUPPORT', '1'),
+          minWeakestTargetCosine: rawCosine === 'DISABLED' ? null : Number(rawCosine),
+        }
+      : {}),
   });
 }
 
@@ -141,7 +212,15 @@ export function parseRouterFeatures(value: unknown): RouterFeatures {
     (value.uniqueCandidateCount === 0
       ? value.scoreType !== null || value.topScore !== null || value.topGap !== null
       : value.scoreType === null || value.topScore === null) ||
-    (value.uniqueCandidateCount < 2 ? value.topGap !== null : value.topGap === null)
+    (value.uniqueCandidateCount < 2 ? value.topGap !== null : value.topGap === null) ||
+    (value.version === 'exp01-f4-features-v2' &&
+      (value.minTargetSelectedSupport > value.selectedChunkCount ||
+        (value.minTargetSelectedSupport === 0) !==
+          (value.weakestTargetBestSelectedCosine === null) ||
+        (value.minTargetSelectedSupport > 0 && value.skillCoverage !== 1) ||
+        (value.scoreType !== null && value.scoreType !== 'cosine') ||
+        (value.weakestTargetBestSelectedCosine !== null &&
+          (value.topScore === null || value.weakestTargetBestSelectedCosine > value.topScore))))
   ) {
     throw new GenerationError('INVALID_INPUT');
   }
@@ -153,7 +232,7 @@ export function extractRouterFeatures(
   targetSkillCodes: readonly string[],
   candidates: readonly RetrievedEvidence[],
   built: BuiltContext,
-): RouterFeatures {
+): LegacyRouterFeatures {
   const targets = new Set(targetSkillCodes);
   const covered = new Set(built.trace.coverage.coveredSkillCodes);
   const unique = [...new Map(candidates.map((row) => [row.chunkId, row])).values()].sort(
@@ -186,7 +265,7 @@ export function extractRouterFeatures(
   }
 
   // No query text, learner profile, domain answer or evaluation field enters this boundary.
-  return parseRouterFeatures({
+  const features = parseRouterFeatures({
     version: 'adp-01-features-v1',
     uniqueCandidateCount: unique.length,
     selectedChunkCount: selected.size,
@@ -197,6 +276,53 @@ export function extractRouterFeatures(
     topScore: top?.score ?? null,
     topGap: top && second ? top.score - second.score : null,
   });
+
+  if (features.version !== 'adp-01-features-v1') {
+    throw new GenerationError('INVALID_INPUT');
+  }
+
+  return features;
+}
+
+// Candidate features use only selected syllabus evidence; rubric guidance cannot add support.
+export function extractCandidateRouterFeatures(
+  targetSkillCodes: readonly string[],
+  candidates: readonly RetrievedEvidence[],
+  built: BuiltContext,
+): CandidateRouterFeatures {
+  const base = extractRouterFeatures(targetSkillCodes, candidates, built);
+
+  if (base.scoreType !== null && base.scoreType !== 'cosine') {
+    throw new GenerationError('INVALID_INPUT');
+  }
+
+  const selected = new Set(built.evidence.map((row) => row.chunkId));
+  const rows = [...new Map(candidates.map((row) => [row.chunkId, row])).values()].filter(
+    (row) => selected.has(row.chunkId) && row.rubric === undefined,
+  );
+  const supports = targetSkillCodes.map((skill) => {
+    const matches = rows.filter((row) => row.skillCodes.includes(skill));
+
+    return {
+      count: new Set(matches.map((row) => row.contentChecksum)).size,
+      best: matches.length ? Math.max(...matches.map((row) => row.score)) : null,
+    };
+  });
+  const best = supports.map((row) => row.best);
+  const result = parseRouterFeatures({
+    ...base,
+    version: 'exp01-f4-features-v2',
+    minTargetSelectedSupport: Math.min(...supports.map((row) => row.count)),
+    weakestTargetBestSelectedCosine: best.every((score) => score !== null)
+      ? Math.min(...best)
+      : null,
+  });
+
+  if (result.version !== 'exp01-f4-features-v2') {
+    throw new GenerationError('INVALID_INPUT');
+  }
+
+  return result;
 }
 
 export function routeInitialEvidence(
@@ -205,6 +331,11 @@ export function routeInitialEvidence(
 ): Pick<RoutingDecision, 'initialDecision' | 'reasons'> {
   policy = parseRouterPolicy(policy);
   features = parseRouterFeatures(features);
+
+  if ((policy.version === 'exp01-f4-router-v2') !== (features.version === 'exp01-f4-features-v2')) {
+    throw new GenerationError('INVALID_INPUT');
+  }
+
   const reasons: RouteReason[] = [];
 
   if (features.uniqueCandidateCount === 0) {
@@ -227,6 +358,20 @@ export function routeInitialEvidence(
     reasons.push('LOW_SKILL_COVERAGE');
   }
 
+  if (policy.version === 'exp01-f4-router-v2' && features.version === 'exp01-f4-features-v2') {
+    if (features.minTargetSelectedSupport < policy.minTargetSelectedSupport) {
+      reasons.push('LOW_TARGET_SELECTED_SUPPORT');
+    }
+
+    if (policy.minWeakestTargetCosine !== null) {
+      if (features.weakestTargetBestSelectedCosine === null) {
+        reasons.push('MISSING_TARGET_COSINE');
+      } else if (features.weakestTargetBestSelectedCosine < policy.minWeakestTargetCosine) {
+        reasons.push('LOW_WEAKEST_TARGET_COSINE');
+      }
+    }
+  }
+
   return reasons.length
     ? { initialDecision: 'DEEP', reasons }
     : { initialDecision: 'FAST', reasons: ['INITIAL_EVIDENCE_SUFFICIENT'] };
@@ -242,6 +387,12 @@ export function routerConfigurationHash(policy: RouterPolicy): string {
         minUniqueCandidates: policy.minUniqueCandidates,
         minSelectedChunks: policy.minSelectedChunks,
         minSkillCoverage: policy.minSkillCoverage,
+        ...(policy.version === 'exp01-f4-router-v2'
+          ? {
+              minTargetSelectedSupport: policy.minTargetSelectedSupport,
+              minWeakestTargetCosine: policy.minWeakestTargetCosine,
+            }
+          : {}),
       }),
     )
     .digest('hex');

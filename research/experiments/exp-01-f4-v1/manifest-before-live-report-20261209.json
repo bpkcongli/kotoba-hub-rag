@@ -1,0 +1,152 @@
+{
+  "version": "exp01-f4-manifest-v1",
+  "date": "2026-12-09",
+  "task": "EXP01-F4",
+  "status": "DESIGN_APPROVED_SOURCE_BINDINGS_REFRESHED_AWAITING_NEW_PAID_SCOPE",
+  "taskComplete": false,
+  "calibrationStatus": "UNCALIBRATED",
+  "runtimeReadyForMain": false,
+  "historicalCohortModified": false,
+  "mainSetUsed": false,
+  "providerCalls": 0,
+  "researcherAcceptance": {
+    "path": "research/experiments/exp-01-f4-v1/design-acceptance-20261209.json",
+    "sha256": "277a9ca54b155aecef92cea55039153842b9fd82f2eb9e4c65135b41f82c621d",
+    "paidExecutionAuthorized": false
+  },
+  "paidScope": null,
+  "privateRunRoot": "artifacts/exp-01-f4/discovery-20261209-r2",
+  "planSha256": "44d8519ea00d589acd9badb0d93f5ddeaeff2496bdb1bfcd3c21f039935b96ea",
+  "serverConfigSha256": "f5a90d5801b323f2867f5182baae70b873842c1f6391d296eda3fdcea8807112",
+  "protocolSha256": "376dfe150912e877d9c4823485de9326205aab73a2e48051a7b32b20806eef9e",
+  "gridSha256": "7b089e6832236b421173c485679f888b636a5a70e60be420a49a5466c73211e2",
+  "phase": "discovery",
+  "scheduledParents": 72,
+  "scheduledSlots": 96,
+  "dispatches": 0,
+  "proposedValidationSlots": 96,
+  "validationPlan": null,
+  "privateArtifacts": {
+    "environment.json": "197b8e412b0b9ac65900eb75208e022773051acf6317fb43efeba3060abae321",
+    "manifest.json": "111aa08ad9b1214964017ecd1263aa8d199def3a3e3bb3998c62aaeda49dc518",
+    "plan.json": "16cc941e017975467da00952229dc514e20bc062ebb805be758d01f305bc898c",
+    "researcher-review.json": "1ed6238a384fff1eead6a7c8fa4ece0fc5caa5a9660eac07aeb23e47a2e06e15",
+    "server-config.json": "95201c540c7460d83313f7ab30bb0df10d378d079e3450e7bc3b2a724d71ec26"
+  },
+  "publicFiles": {
+    "PRD.md": "260b6f8d1005da606b13f5ac0268ff7870a287a3c551d9a466764219600964ee",
+    "ARCHITECTURE.md": "ddebe3a27a794139c15c358403c92d090d7e6805dd29816615f5a3fe1e7fd4e9",
+    "TASK_BREAKDOWN.md": "122b54f35e297762224025af6fc83c213d0b305ce8cf1d54a83c4e83a65810e1",
+    "docs/research/ADP-01-router-calibration.md": "a51d3ad341bbb3fdb77aaff261acfbec093c67f2a53b3100601fd5004284fd1f",
+    "docs/research/EXP-01-F4-router-calibration.md": "00fb8e0ab783a2c5f1a23c6737e7377a8ae49838aa9823e5f094e5f8d1c8b5e3",
+    "research/experiments/exp-01-f4-v1/protocol.json": "376dfe150912e877d9c4823485de9326205aab73a2e48051a7b32b20806eef9e",
+    "research/experiments/exp-01-f4-v1/discovery-policy.json": "f3ce1266f00877a439da62765828e825d709b48db61b59169c822dd3cf28d46a",
+    "src/modules/rag/application/pipelines/router.ts": "bf25c66e2f57df597e7379cce6f17dd3e86f3115efc13b481625071a25185fdb",
+    "src/modules/rag/application/pipelines/adaptive-initial.ts": "9f8564be2d165188ee6a9dbe3c763fd2bfc3c9e8a1157c2fc1033b8881b3e233",
+    "src/modules/observability/application/event-contracts/routing-v1.ts": "333aea4be73d79a3f003a28bac4755a49df626c0c7662b5a6044e7545316b2b3",
+    "src/modules/observability/application/routing-event.ts": "ad4fda38d80c434dc745719021b88f635e781dc4a9343a407544a2638ca2f6f3",
+    "tools/exp-00/exp01-f4-local.ts": "5473435a6732dca8ba3e53404d83fd1552f626e5f7d3b80bfd090ad17e917e28",
+    "tools/exp-00/f4-calibration.ts": "02e4d39098ec10246edef4888ef81190860ba517fb51b7c0eded22bbaaba6f9f",
+    "tools/exp-00/f4-analyze.ts": "615bdc6dc04f7365e5fdd0ee0779d4188c42ef6f93a362bbc5754aea9d56a6ff",
+    "tests/unit/pipelines/router-f4.test.ts": "767010c44e8955c493d80cf11ff7a851993aac52b2db5d637eb134236bce2a75",
+    "tests/unit/experiments/f4-calibration.test.ts": "cfa18d5574a3505243477411884fa7fe3bdc5029d2dfb52b44e6c32c9bc4e9f3",
+    "tests/integration/pipelines/adaptive.integration.ts": "c14ed1292650ec37f44d51ea0e7fe5d8a872d4c54f7465c9c2a9f7e64b48149c",
+    "research/experiments/exp-01-f4-v1/design-acceptance-20261209.json": "277a9ca54b155aecef92cea55039153842b9fd82f2eb9e4c65135b41f82c621d"
+  },
+  "evidenceLogs": {
+    "docs/research/evidence/exp-01-f4-20261209/adp02-integration.log": "3dfaf8fdfa20efeaea12f1f53bad17e5f2f7e2308f1390d02c3f0ed2e048a0db",
+    "docs/research/evidence/exp-01-f4-20261209/architecture.log": "7729542391d77262dc6008e07753029847157de7a91758f865fceee0b37a720f",
+    "docs/research/evidence/exp-01-f4-20261209/build.log": "98fc9f74af460e987965f00c13a0c385f47fde2189b2e8b9c275a7901a110bd2",
+    "docs/research/evidence/exp-01-f4-20261209/checksum-refresh-calibration-tests.log": "b947625bef2a476e54794a086d432fd06bbb193273c0d1a7e8bf350df84c3221",
+    "docs/research/evidence/exp-01-f4-20261209/checksum-refresh-lint.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/research/evidence/exp-01-f4-20261209/checksum-refresh-prepare.log": "168b0269dbebf3b267694a79c0a89ec56ecebbd85851d292f60fb79ae53509f6",
+    "docs/research/evidence/exp-01-f4-20261209/checksum-refresh-router-tests.log": "57193d1669c0593dcbefa29417d8d30c52032e35f43edf0b7c819d851721018b",
+    "docs/research/evidence/exp-01-f4-20261209/checksum-refresh-typecheck.log": "15aad52618d9e2ed18984ff05780bdd0c217d5eb9254d51656da475b06c2c66c",
+    "docs/research/evidence/exp-01-f4-20261209/exp-verify.log": "3666d7137c24a266068a1618c381e8b6dffa0a22bd9f4d08369a028f53ee6677",
+    "docs/research/evidence/exp-01-f4-20261209/format.log": "17aa973d3f004560237d9a95171210b0671deff23d61628eecf7322ff5938f20",
+    "docs/research/evidence/exp-01-f4-20261209/lint.log": "7a98bf6b182b66c2d94298ad79c4ae4046afbdae4d257ec332a000107d47f53f",
+    "docs/research/evidence/exp-01-f4-20261209/plan-check.log": "2f9587a1475d04cea420e2a45a438c283b8a30d339c6e4f6f49fb6cc64cb86de",
+    "docs/research/evidence/exp-01-f4-20261209/prepare.log": "8935b961d8b48e2dcf40b7b954da4261c9359b37ce00b36233958077a8a856e4",
+    "docs/research/evidence/exp-01-f4-20261209/typecheck.log": "15aad52618d9e2ed18984ff05780bdd0c217d5eb9254d51656da475b06c2c66c",
+    "docs/research/evidence/exp-01-f4-20261209/unit-unsandboxed.log": "6b403e4ac6b8c496061aca7b7ccff40b346bced9259a9c8540a941ac5271e4c7",
+    "docs/research/evidence/exp-01-f4-20261209/unit.log": "0c8db7fe5edc945d76bcaff9ad1d424d498dbfa3afb3ce1d43dfe442be2fcc00",
+    "docs/research/evidence/exp-01-f4-20261209/checksum-refresh-binding-audit.log": "32a126868c3134c448ce1a4361d21b7b1c39e17113e2f8c33afb921b0ea4c0b1"
+  },
+  "sourceBinding": "Plan EXP-00 mengikat source runtime/tools dan dataset saat prepare; config mengikat protokol/grid/policy. Perubahan source memerlukan plan/cohort baru.",
+  "unknowns": {
+    "actualMacroF1": null,
+    "actualEscalationSuccess": null,
+    "actualDeepRerankerEvidence": null,
+    "actualLatency": null,
+    "actualUsage": null,
+    "actualCostUsd": null,
+    "servedModelRevisionVerified": false
+  },
+  "remaining": [
+    "Scope/budget dan izin payload/provider baru untuk discovery.",
+    "Discovery aktual dan replay grid; kegagalan/missing tetap.",
+    "Validation dengan policy terpilih, plan/review/scope baru; outcome, latency, usage/cost dan bukti DEEP/reranker aktual.",
+    "Penerimaan parameter berdasarkan pilot dan bukti yang sesuai; tetap belum terkalibrasi bila target tidak terpenuhi.",
+    "EVAL02B/qrels/DS02/review akhir/freeze tetap terpisah."
+  ],
+  "sourceChecksumRefresh": {
+    "recordedAt": "2026-12-09T16:13:33Z",
+    "reason": "Penyuntingan source pengguna; refresh checksum dan plan offline tanpa inference.",
+    "changedSourceFiles": [
+      {
+        "path": "src/modules/rag/application/pipelines/router.ts",
+        "previousSha256": "a7a7b881b4efa29233984c3fcace2b12d30f0fa55420e9bfde39110341bb12bd",
+        "currentSha256": "bf25c66e2f57df597e7379cce6f17dd3e86f3115efc13b481625071a25185fdb"
+      },
+      {
+        "path": "src/modules/observability/application/event-contracts/routing-v1.ts",
+        "previousSha256": "f1d02a499d31c9df7b222feb4bccc3837109c7357d2f7d33ec4322eea5cec0bb",
+        "currentSha256": "333aea4be73d79a3f003a28bac4755a49df626c0c7662b5a6044e7545316b2b3"
+      },
+      {
+        "path": "tools/exp-00/f4-calibration.ts",
+        "previousSha256": "ca6d775ef651ab1bfac7f11e106fbf3b6f3b652e3fd71a6e8e4d34f9a4b554da",
+        "currentSha256": "02e4d39098ec10246edef4888ef81190860ba517fb51b7c0eded22bbaaba6f9f"
+      },
+      {
+        "path": "tools/exp-00/f4-analyze.ts",
+        "previousSha256": "29ff07f80d86e8ca849abebcabfd6de7fa9ef5c5256630c19a5195bf7c4ea0cb",
+        "currentSha256": "615bdc6dc04f7365e5fdd0ee0779d4188c42ef6f93a362bbc5754aea9d56a6ff"
+      },
+      {
+        "path": "tests/unit/pipelines/router-f4.test.ts",
+        "previousSha256": "5a2018412250a2bc4b9476439be3193add9bd973354857d72f4e5f5797fb5062",
+        "currentSha256": "767010c44e8955c493d80cf11ff7a851993aac52b2db5d637eb134236bce2a75"
+      },
+      {
+        "path": "tests/unit/experiments/f4-calibration.test.ts",
+        "previousSha256": "074c5ff8f79dc844cd49059bf934bcaca3f3deae02d053fb7dcf3d6322f0c926",
+        "currentSha256": "cfa18d5574a3505243477411884fa7fe3bdc5029d2dfb52b44e6c32c9bc4e9f3"
+      }
+    ],
+    "previousManifest": {
+      "path": "research/experiments/exp-01-f4-v1/manifest-before-checksum-refresh-20261209.json",
+      "sha256": "dd3e10eeff19ccf4f1c982eb4b87a38faf4a185483eef3ff13af82d900be02b2"
+    },
+    "previousVerification": {
+      "path": "research/experiments/exp-01-f4-v1/verification-before-checksum-refresh-20261209.json",
+      "sha256": "6c2a336011ab7f983a5e08389964b6eaa56fd4e10cf0895e9dd760151527bb55"
+    },
+    "previousPlan": {
+      "directory": "artifacts/exp-01-f4/discovery-20261209",
+      "planSha256": "dd42e9f3e2c60cb25e2c675c4c03370f31095eaa8176f183ad35f8f2b3a17555",
+      "serverConfigSha256": "8f8f1154f3783b4de77943a7c3fb49fdc02d9837a436bd5facdfd75848261ae1",
+      "privateArtifacts": {
+        "plan.json": "05eb63b5e3507e2c7ec1263ed3362008c4f2f06c2dc83937f63dba6cb3aa844f",
+        "manifest.json": "0f711ad1b635fcb6b08de8b1d21bb19008573fe1b3d3182cc20398eb096469c0",
+        "server-config.json": "f16b98fb0563b69e7270fe9265c3d79b60a61e50e6ba1f98672dfbb5e1c81ee0",
+        "environment.json": "7c30e344036fea651026b2168a3be5a4db8fc85ad4cf1409726326c95da0f844"
+      }
+    },
+    "protocolUnchanged": true,
+    "gridUnchanged": true,
+    "historicalPlanModified": false,
+    "providerCalls": 0,
+    "priorBroadChecksApplyToPreviousSourceSnapshot": true
+  }
+}
