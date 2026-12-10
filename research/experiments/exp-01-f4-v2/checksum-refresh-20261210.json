@@ -1,0 +1,110 @@
+{
+  "version": "exp01-f4-v3-checksum-refresh-v1",
+  "task": "EXP01-F4",
+  "recordedAt": "2026-12-10T11:57:28.077Z",
+  "reason": "Explicit user request to update checksums for four edited files; preserve all edits.",
+  "changedFiles": [
+    {
+      "path": "src/modules/rag/application/pipelines/router.ts",
+      "beforeSha256": "02fa6a29938765e0e016c82f5b51918d8642aa4fc2ebbb3a10e9e85ade3829fd",
+      "afterSha256": "03ce5b821fb1fcab7c12cb4ce04b47aaa2be33b1d182dda5e2a35d97378accb6"
+    },
+    {
+      "path": "tools/exp-00/f4-v3-calibration.ts",
+      "beforeSha256": "23b61435bd2dd9082cc36116da7b7dc81cefe4179df0dcb6324dffb3438d080d",
+      "afterSha256": "66b405e51bb42119908706a895bf8f0ac6dbfd66eb97029a45378755e4aca6e1"
+    },
+    {
+      "path": "tests/unit/pipelines/router-f4-v3.test.ts",
+      "beforeSha256": "a6e0e69a163439854af5d753c4f8fc7fcf9dd6e05da8de103da911f0415e2a69",
+      "afterSha256": "416869c2eea43ab838bcf02f4368cb7ecb43b0e2d28ad3ba87cd186e25025184"
+    },
+    {
+      "path": "tests/unit/experiments/f4-v3-calibration.test.ts",
+      "beforeSha256": "27837a82692ee2a6c3721b904535a63020916a87b6d5546ed50d90076a4378ca",
+      "afterSha256": "3c77d9d8ab17594991be8a03d347ed63317e1880e2f6f331dbd2f97b18b228a7"
+    }
+  ],
+  "previousBinding": {
+    "protocolSha256": "de493937707fb6349c863c1347ff5d788caadb1638c1e8e358444a9d9551fd0a",
+    "gridSha256": "55eb01233476a0e6406c62f6c614818c74611c03ff84af9e3e0795c9af351f8b",
+    "sourceSha256": "1a9afb91a4458481af415a060bc08f6343743f6f852d7556f33d68fccb74fe77"
+  },
+  "currentBinding": {
+    "protocolSha256": "de493937707fb6349c863c1347ff5d788caadb1638c1e8e358444a9d9551fd0a",
+    "gridSha256": "55eb01233476a0e6406c62f6c614818c74611c03ff84af9e3e0795c9af351f8b",
+    "sourceSha256": "c85e05d150d358acea7097b2bab77ecbd4580da1b2b9de1c65aa60bac2372190"
+  },
+  "approvalContinuity": {
+    "decision": "EXISTING_DESIGN_APPROVAL_REBOUND_AFTER_PROVEN_FORMAT_ONLY_SOURCE_CHANGES",
+    "originalAcceptance": "research/experiments/exp-01-f4-v2/design-acceptance-20261210.json",
+    "originalReview": "docs/research/evidence/exp-01-f4-v3-20261210/checksum-refresh/before/researcher-review.json",
+    "currentReview": "research/experiments/exp-01-f4-v2/researcher-review.json",
+    "originalReviewedAtPreserved": true,
+    "newResearcherDecisionClaimed": false,
+    "evidence": [
+      {
+        "path": "src/modules/rag/application/pipelines/router.ts",
+        "reconstructedPreviousSha256": "02fa6a29938765e0e016c82f5b51918d8642aa4fc2ebbb3a10e9e85ade3829fd",
+        "matchesApprovedSnapshot": true,
+        "transforms": [
+          "Restore blank line after Ajv import",
+          "Remove added blank line before candidateFeatureProperties"
+        ]
+      },
+      {
+        "path": "tools/exp-00/f4-v3-calibration.ts",
+        "reconstructedPreviousSha256": "23b61435bd2dd9082cc36116da7b7dc81cefe4179df0dcb6324dffb3438d080d",
+        "matchesApprovedSnapshot": true,
+        "transforms": [
+          "Restore blank line after node:fs import",
+          "Restore blank line after Ajv import"
+        ]
+      }
+    ],
+    "note": "Both changed files in f4V3Binding source inventory exactly reproduce the approved bytes by blank-line-only transformations. Test edits are retained and retested; no claim of test-byte equivalence."
+  },
+  "checks": [
+    {
+      "name": "routing",
+      "exitCode": 0,
+      "passed": 8,
+      "evidence": "docs/research/evidence/exp-01-f4-v3-20261210/checksum-refresh/routing.log",
+      "sha256": "78865fc6dbce81d5b91d0aee2234e66bbacdb9e8e3894623f6363ed6955584df"
+    },
+    {
+      "name": "replay",
+      "exitCode": 0,
+      "passed": 5,
+      "evidence": "docs/research/evidence/exp-01-f4-v3-20261210/checksum-refresh/replay.log",
+      "sha256": "15a9e89810f9e18a1960db88760937e98af9f096332b7974acb3c1b6e4fea4ba"
+    },
+    {
+      "name": "typecheck",
+      "exitCode": 0,
+      "passed": null,
+      "evidence": "docs/research/evidence/exp-01-f4-v3-20261210/checksum-refresh/typecheck.log",
+      "sha256": "15aad52618d9e2ed18984ff05780bdd0c217d5eb9254d51656da475b06c2c66c"
+    },
+    {
+      "name": "lint",
+      "exitCode": 0,
+      "passed": null,
+      "evidence": "docs/research/evidence/exp-01-f4-v3-20261210/checksum-refresh/lint.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "format",
+      "exitCode": 0,
+      "passed": null,
+      "evidence": "docs/research/evidence/exp-01-f4-v3-20261210/checksum-refresh/format.log",
+      "sha256": "17aa973d3f004560237d9a95171210b0671deff23d61628eecf7322ff5938f20"
+    }
+  ],
+  "historicalChecks": "1012 unit tests and 6 integration tests remain evidence for the pre-refresh snapshot; not rerun for this checksum refresh.",
+  "sourceFilesEditedByAgent": [],
+  "protocolGridPolicyChanged": false,
+  "calibrationExecuted": false,
+  "actualProviderCalls": 0,
+  "paidCalls": 0
+}

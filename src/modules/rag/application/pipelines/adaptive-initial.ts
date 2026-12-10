@@ -10,11 +10,13 @@ import type { RouterPolicy, RoutingDecision } from '@/modules/rag/application/pi
 import {
   extractRouterFeatures,
   extractCandidateRouterFeatures,
+  extractReasoningRouterFeatures,
   parseRouterPolicy,
   readRouterPolicy,
   routeInitialEvidence,
   routerConfigurationHash,
 } from '@/modules/rag/application/pipelines/router';
+import { extractRouterInputSignals } from '@/modules/rag/application/pipelines/router-input';
 import type { RagExecutionPort } from '@/modules/rag/application/ports/execution';
 import type {
   ContextBuilderService,
@@ -134,9 +136,16 @@ export function createAdaptiveInitialStage(
 
       try {
         const features =
-          policy.version === 'exp01-f4-router-v2'
-            ? extractCandidateRouterFeatures(plan.targetSkillCodes, retrieved.candidates, built)
-            : extractRouterFeatures(plan.targetSkillCodes, retrieved.candidates, built);
+          policy.version === 'exp01-f4-router-v3'
+            ? extractReasoningRouterFeatures(
+                plan.targetSkillCodes,
+                retrieved.candidates,
+                built,
+                extractRouterInputSignals(operation, request, plan.targetSkillCodes),
+              )
+            : policy.version === 'exp01-f4-router-v2'
+              ? extractCandidateRouterFeatures(plan.targetSkillCodes, retrieved.candidates, built)
+              : extractRouterFeatures(plan.targetSkillCodes, retrieved.candidates, built);
         const decision: RoutingDecision = {
           kind: 'routing_decided',
           policy,

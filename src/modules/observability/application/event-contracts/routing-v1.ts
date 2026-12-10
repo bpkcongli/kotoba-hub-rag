@@ -54,9 +54,30 @@ export interface CandidateRouterFeatures extends Omit<LegacyRouterFeatures, 'ver
   readonly weakestTargetBestSelectedCosine: number | null;
 }
 
-export type RouterPolicy = LegacyRouterPolicy | CandidateRouterPolicy;
+export interface ReasoningRouterPolicy extends Omit<CandidateRouterPolicy, 'version'> {
+  readonly version: 'exp01-f4-router-v3';
 
-export type RouterFeatures = LegacyRouterFeatures | CandidateRouterFeatures;
+  readonly minInputSignalCount: number | null;
+}
+
+export interface ReasoningRouterFeatures extends Omit<CandidateRouterFeatures, 'version'> {
+  readonly version: 'exp01-f4-features-v3';
+
+  readonly operation: 'generate' | 'evaluate' | 'normalize' | 'recommend';
+
+  readonly multiSkillSynthesis: boolean;
+
+  readonly conflictingLearnerSignals: boolean;
+
+  readonly ambiguousNote: boolean;
+
+  readonly compositionalAnswer: boolean;
+}
+
+export type RouterPolicy = LegacyRouterPolicy | CandidateRouterPolicy | ReasoningRouterPolicy;
+
+export type RouterFeatures =
+  LegacyRouterFeatures | CandidateRouterFeatures | ReasoningRouterFeatures;
 
 export type RouteReason =
   | 'EMPTY_RETRIEVAL'
@@ -67,6 +88,10 @@ export type RouteReason =
   | 'LOW_TARGET_SELECTED_SUPPORT'
   | 'MISSING_TARGET_COSINE'
   | 'LOW_WEAKEST_TARGET_COSINE'
+  | 'INPUT_MULTI_SKILL_SYNTHESIS'
+  | 'INPUT_CONFLICTING_LEARNER_SIGNALS'
+  | 'INPUT_AMBIGUOUS_NOTE'
+  | 'INPUT_COMPOSITIONAL_ANSWER'
   | 'INITIAL_EVIDENCE_SUFFICIENT';
 
 export interface RoutingDecision {
@@ -122,15 +147,30 @@ const legacyRouterFeaturesSchema = object({
   topGap: { anyOf: [{ type: 'number', minimum: 0 }, { type: 'null' }] },
 });
 
+const candidatePolicyProperties = {
+  ...legacyRouterPolicySchema.properties,
+  version: { const: 'exp01-f4-router-v2' },
+  minTargetSelectedSupport: { ...count, minimum: 1 },
+  minWeakestTargetCosine: {
+    anyOf: [{ type: 'number', minimum: -1, maximum: 1 }, { type: 'null' }],
+  },
+};
+const candidateFeatureProperties = {
+  ...legacyRouterFeaturesSchema.properties,
+  version: { const: 'exp01-f4-features-v2' },
+  minTargetSelectedSupport: count,
+  weakestTargetBestSelectedCosine: { type: ['number', 'null'] },
+};
+
 export const routerPolicySchema = {
   anyOf: [
     legacyRouterPolicySchema,
+    object(candidatePolicyProperties),
     object({
-      ...legacyRouterPolicySchema.properties,
-      version: { const: 'exp01-f4-router-v2' },
-      minTargetSelectedSupport: { ...count, minimum: 1 },
-      minWeakestTargetCosine: {
-        anyOf: [{ type: 'number', minimum: -1, maximum: 1 }, { type: 'null' }],
+      ...candidatePolicyProperties,
+      version: { const: 'exp01-f4-router-v3' },
+      minInputSignalCount: {
+        anyOf: [{ type: 'integer', minimum: 1, maximum: 2 }, { type: 'null' }],
       },
     }),
   ],
@@ -139,11 +179,15 @@ export const routerPolicySchema = {
 export const routerFeaturesSchema = {
   anyOf: [
     legacyRouterFeaturesSchema,
+    object(candidateFeatureProperties),
     object({
-      ...legacyRouterFeaturesSchema.properties,
-      version: { const: 'exp01-f4-features-v2' },
-      minTargetSelectedSupport: count,
-      weakestTargetBestSelectedCosine: { type: ['number', 'null'] },
+      ...candidateFeatureProperties,
+      version: { const: 'exp01-f4-features-v3' },
+      operation: { enum: ['generate', 'evaluate', 'normalize', 'recommend'] },
+      multiSkillSynthesis: { type: 'boolean' },
+      conflictingLearnerSignals: { type: 'boolean' },
+      ambiguousNote: { type: 'boolean' },
+      compositionalAnswer: { type: 'boolean' },
     }),
   ],
 };
@@ -171,14 +215,19 @@ export function parseRouterFeatures(value: unknown): RouterFeatures {
       ? value.scoreType !== null || value.topScore !== null || value.topGap !== null
       : value.scoreType === null || value.topScore === null) ||
     (value.uniqueCandidateCount < 2 ? value.topGap !== null : value.topGap === null) ||
-    (value.version === 'exp01-f4-features-v2' &&
+    (value.version !== 'adp-01-features-v1' &&
       (value.minTargetSelectedSupport > value.selectedChunkCount ||
         (value.minTargetSelectedSupport === 0) !==
           (value.weakestTargetBestSelectedCosine === null) ||
         (value.minTargetSelectedSupport > 0 && value.skillCoverage !== 1) ||
         (value.scoreType !== null && value.scoreType !== 'cosine') ||
         (value.weakestTargetBestSelectedCosine !== null &&
-          (value.topScore === null || value.weakestTargetBestSelectedCosine > value.topScore))))
+          (value.topScore === null || value.weakestTargetBestSelectedCosine > value.topScore)))) ||
+    (value.version === 'exp01-f4-features-v3' &&
+      ((value.ambiguousNote && value.operation !== 'normalize') ||
+        (value.compositionalAnswer && value.operation !== 'evaluate') ||
+        (value.multiSkillSynthesis &&
+          (!['generate', 'recommend'].includes(value.operation) || value.targetSkillCount < 2))))
   ) {
     throw new GenerationError('INVALID_INPUT');
   }
@@ -193,7 +242,11 @@ export function routeInitialEvidence(
   policy = parseRouterPolicy(policy);
   features = parseRouterFeatures(features);
 
-  if ((policy.version === 'exp01-f4-router-v2') !== (features.version === 'exp01-f4-features-v2')) {
+  if (
+    (policy.version === 'adp-01-router-v1' && features.version !== 'adp-01-features-v1') ||
+    (policy.version === 'exp01-f4-router-v2' && features.version !== 'exp01-f4-features-v2') ||
+    (policy.version === 'exp01-f4-router-v3' && features.version !== 'exp01-f4-features-v3')
+  ) {
     throw new GenerationError('INVALID_INPUT');
   }
 
@@ -219,7 +272,7 @@ export function routeInitialEvidence(
     reasons.push('LOW_SKILL_COVERAGE');
   }
 
-  if (policy.version === 'exp01-f4-router-v2' && features.version === 'exp01-f4-features-v2') {
+  if (policy.version !== 'adp-01-router-v1' && features.version !== 'adp-01-features-v1') {
     if (features.minTargetSelectedSupport < policy.minTargetSelectedSupport) {
       reasons.push('LOW_TARGET_SELECTED_SUPPORT');
     }
@@ -230,6 +283,34 @@ export function routeInitialEvidence(
       } else if (features.weakestTargetBestSelectedCosine < policy.minWeakestTargetCosine) {
         reasons.push('LOW_WEAKEST_TARGET_COSINE');
       }
+    }
+  }
+
+  if (
+    policy.version === 'exp01-f4-router-v3' &&
+    features.version === 'exp01-f4-features-v3' &&
+    policy.minInputSignalCount !== null
+  ) {
+    const inputReasons: RouteReason[] = [];
+
+    if (features.multiSkillSynthesis) {
+      inputReasons.push('INPUT_MULTI_SKILL_SYNTHESIS');
+    }
+
+    if (features.conflictingLearnerSignals) {
+      inputReasons.push('INPUT_CONFLICTING_LEARNER_SIGNALS');
+    }
+
+    if (features.ambiguousNote) {
+      inputReasons.push('INPUT_AMBIGUOUS_NOTE');
+    }
+
+    if (features.compositionalAnswer) {
+      inputReasons.push('INPUT_COMPOSITIONAL_ANSWER');
+    }
+
+    if (inputReasons.length >= policy.minInputSignalCount) {
+      reasons.push(...inputReasons);
     }
   }
 
@@ -248,10 +329,13 @@ export function routerConfigurationHash(policy: RouterPolicy): string {
         minUniqueCandidates: policy.minUniqueCandidates,
         minSelectedChunks: policy.minSelectedChunks,
         minSkillCoverage: policy.minSkillCoverage,
-        ...(policy.version === 'exp01-f4-router-v2'
+        ...(policy.version !== 'adp-01-router-v1'
           ? {
               minTargetSelectedSupport: policy.minTargetSelectedSupport,
               minWeakestTargetCosine: policy.minWeakestTargetCosine,
+              ...(policy.version === 'exp01-f4-router-v3'
+                ? { minInputSignalCount: policy.minInputSignalCount }
+                : {}),
             }
           : {}),
       }),

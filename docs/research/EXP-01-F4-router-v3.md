@@ -1,0 +1,136 @@
+# EXP01-F4 — Kandidat router v3 berbasis input dan evidence
+
+Tanggal: 10 Desember 2026. Status: implementasi kandidat tersedia; **belum terkalibrasi**.
+Peneliti menyetujui rancangan dan grid v3 melalui jawaban eksplisit
+“Setujui rancangan dan grid v3” pada 10 Desember 2026. [Catatan acceptance](../../research/experiments/exp-01-f4-v2/design-acceptance-20261210.json)
+dan [review terikat hash](../../research/experiments/exp-01-f4-v2/researcher-review.json)
+memenuhi review desain sebelum kalibrasi, sesuai acceptance EXP01-F4.
+Hasil validation sebelumnya tetap macro-F1 0,355556 dan recall DEEP 1/17, sebagaimana
+[laporan live historis](EXP-01-F4-live-pilot.md). Belum ada skor pilot v3.
+
+## Perubahan dan alasan
+
+Router v2 melihat dukungan selected evidence dan cosine per skill, tetapi tidak
+menerima sinyal kebutuhan penalaran dari input. Dua request dengan evidence sama
+akan memperoleh keputusan sama. Kandidat `exp01-f4-router-v3` mempertahankan gate
+evidence v2 dan menambahkan extractor input murni sebelum keputusan routing.
+
+| Sinyal | Kondisi yang diamati | Pengaman FAST |
+| --- | --- | --- |
+| `multiSkillSynthesis` | Generate dengan questionCount ≥2 atau recommend, sedikitnya dua weak target skill yang tersebar pada sedikitnya dua lesson | Ukuran katalog, jumlah soal, atau beberapa skill dalam satu lesson saja tidak memicu sinyal |
+| `conflictingLearnerSignals` | Mastered target skill juga muncul sebagai weak skill atau recent mistake | Hanya target planner; konflik di luar scope tidak memicu sinyal; profil tidak dimutasi |
+| `ambiguousNote` | Normalize dengan penanda ketidakpastian eksplisit EN/ID/JA | Panjang note dan kata kontras saja tidak memicu; negasi umum seperti “tidak pernah bingung” dan “not at all confused” ditangani |
+| `compositionalAnswer` | Evaluate dengan perbedaan permukaan jawaban terhadap reference domain serta ≥2 segmen kalimat pada source/reference/jawaban | Perbedaan jawaban saja tidak memicu; jawaban sama setelah normalisasi spasi/tanda baca tetap tanpa sinyal; singkatan umum seperti Mr./Dr. tidak dihitung sebagai kalimat tambahan |
+
+Extractor memakai input domain yang telah lolos admission. Ia mengembalikan empat
+boolean dan operation melalui allowlist. Trace tidak menyalin note, jawaban, profil,
+ID learner/request/case atau experiment metadata. Expected route, complexity, qrels,
+answer key penelitian dan judge tidak masuk extractor. Reference pada request
+`evaluate` adalah kontrak domain yang juga dipakai planner, berbeda dari answer key
+penelitian. Generate tidak mempunyai instruksi bebas pada kontrak saat ini;
+implementasi tidak mengasumsikan adanya field tersebut.
+
+Semua sinyal adalah heuristik kebutuhan penalaran, bukan penilaian semantik,
+probabilitas atau bukti evidence yang tidak memadai. Teks kutipan, negasi yang belum
+tercakup, kalimat majemuk tanpa pemisah, serta variasi kana/kanji/parafrasa masih
+dapat menghasilkan false positive atau false negative. Weak/mastered yang
+bertumpang tindih juga dapat mencerminkan perubahan kemampuan yang sah.
+
+## Policy dan kompatibilitas
+
+Aktivasi eksplisit:
+
+```text
+ADAPTIVE_ROUTER_POLICY_VERSION=exp01-f4-router-v3
+ADAPTIVE_MIN_TARGET_SELECTED_SUPPORT=1
+ADAPTIVE_MIN_WEAKEST_TARGET_COSINE=DISABLED
+ADAPTIVE_MIN_INPUT_SIGNAL_COUNT=1
+```
+
+Ini kandidat awal PROVISIONAL, belum parameter pilihan pilot. Minimum sinyal
+menerima `1`, `2`, atau `DISABLED`. Operasi hanya dapat mengaktifkan sinyal konflik
+ditambah satu sinyal khusus operasi, sehingga nilai 3/4 ditolak. Jika jumlah
+sinyal mencapai minimum secara inklusif, seluruh alasan input aktif dicatat dalam
+urutan tetap. Gate evidence tetap independen: input yang sederhana tetap DEEP
+jika evidence tidak mencukupi, termasuk saat sinyal input dinonaktifkan.
+
+Default service tetap `adp-01-router-v1`. Hash dan keputusan v1/v2 dipertahankan;
+policy v3 memerlukan fitur `exp01-f4-features-v3`. Parser trace independen mendukung
+ketiga versi dan mengikat operation fitur v3 pada operation envelope. Alasan,
+hash, pasangan policy/fitur dan field tambahan divalidasi ketat.
+
+Initial retrieval dan context builder tetap sama dengan SINGLE_STAGE; extractor
+berjalan setelah initial context selesai. Model, provider, prompt/schema generator,
+validator, hard filters, top-k, chunking, cap context, retry dan batas dua stages/
+satu actual rewrite tetap. Tidak ada tambahan model call untuk klasifikasi input.
+Dengan rewrite nonaktif, DEEP memakai query/filter yang sama pada stage 2; manfaat
+tambahan masih bergantung pada reranking dan pemilihan konteks.
+
+## Kalibrasi berikutnya
+
+[Protokol v2](../../research/experiments/exp-01-f4-v2/protocol.json) dan
+[grid](../../research/experiments/exp-01-f4-v2/grid.json) menyiapkan delapan kandidat:
+baseline v1, kandidat v2 support2/cosine disabled, serta enam kombinasi v3 support
+{1,2} × minimum sinyal {disabled,1,2}, dengan cosine disabled. Ini membandingkan
+penambahan sinyal dan kebutuhan dukungan evidence tanpa memaksa kuota DEEP.
+
+Seleksi memakai macro-F1 tertinggi; jika seri, pilih false escalation FAST paling
+rendah, lalu predikat tambahan paling sedikit, lalu ID. Recall DEEP dan false
+escalation FAST dilaporkan dengan numerator/denominator. Missing tetap FN kelas
+yang diharapkan; NONE dilaporkan terpisah. Metrik primer tetap macro-F1 ≥0,80 dan
+escalation success ≥0,80 sesuai RES-01.
+
+Escalation success RES-01 tetap untuk eskalasi karena evidence awal tidak memadai.
+Saat analisis live v3 kelak, alasan evidence, input-only, dan campuran harus
+dipisahkan; input-only tidak otomatis masuk denominator evidence-driven.
+Keberhasilan input-only DEEP dilaporkan sebagai diagnostik tersendiri.
+Analyzer live F4 v1 belum mendukung pemisahan tersebut dan bukan analyzer v3.
+
+Tool [replay v3](../../tools/exp-00/f4-v3-calibration.ts) memeriksa review peneliti
+terikat hash protocol/grid/source aktual sebelum mengevaluasi rows. Review asli
+sudah dicatat dari persetujuan pengguna; test tetap memakai reviewer sintetis
+hanya di memori fixture. Parameter
+replay menghasilkan usulan, bukan status calibrated; counterfactual mutu, latency,
+usage, biaya dan escalation success tetap null.
+
+Pengumpulan fitur pilot v3 memerlukan plan/config/review/scope baru. Trace v2 lama
+tidak diubah menjadi fitur v3 buatan. Protokol mengusulkan discovery dan validation
+pada 24 kasus pilot yang sama × tiga mode × satu repetition; belum ada plan/run.
+Ini bukan holdout independen. Main set tidak dibaca; 1.800 main outcomes tidak
+dijalankan. Izin dua cohort F4 lama telah dipakai dan tidak diperluas oleh dokumen
+ini. Review desain sudah terpenuhi; persiapan plan dan izin eksekusi tetap
+langkah terpisah. Snapshot `protocol.json` mempertahankan status proposal dan
+hash yang disetujui; catatan acceptance terpisah merekam keputusan terbaru.
+
+## Verifikasi
+
+Test sintetis menguji input sederhana/komposit dengan evidence identik, batas
+minimum sinyal, scoped profile, negasi EN/ID/JA, singkatan, jawaban salah sederhana,
+metadata isolation, parsing trace dan manipulasi operation/hash/label. Fixture
+runner menguji FAST tanpa deep calls serta input-driven DEEP dengan parity stage1,
+scope stage2, cap context dan actual-attempt accounting.
+
+Bukti pemeriksaan akhir dicatat pada
+[verifikasi v3](EXP-01-F4-v3-verification.json): 1.012 unit test, delapan test router
+v3, lima test replay, dan enam integrasi Qdrant sementara lulus. Dua integrasi
+terakhir memakai v3, provider fixture dan cleanup otomatis. Typecheck, lint,
+dependency boundaries, build, kontrak/OpenAPI, format TypeScript terdampak dan
+`exp:verify` lulus pada Node 24.22.1; pin 24.22.3 belum diuji. `npm run check`
+keseluruhan tidak dijalankan. Hasil fixture tidak membuktikan
+recall pilot meningkat. Task EXP01-F4 tetap IN_PROGRESS dan runtime tetap
+NOT_READY_FOR_MAIN sampai target serta gate penelitian yang relevan terpenuhi.
+
+Artefak penelitian F4 v1 dan laporannya tidak diubah. Hash source dalam plan lama
+tetap merekam source saat run lama, sehingga tidak dicocokkan ulang dengan source
+v3. Manifest baru mencatat binding desain, persetujuan dan bukti versi ini;
+belum ada plan, scope berbayar atau hasil kalibrasi baru.
+
+Pembaruan checksum 10 Desember mempertahankan suntingan pengguna pada router,
+tooling kalibrasi dan kedua test v3. Dua berkas yang masuk binding source terbukti
+hanya berubah pada baris kosong: rekonstruksi byte sebelumnya cocok dengan hash
+yang disetujui. Persetujuan desain tetap berlaku; binding source diperbarui dengan
+review/tanggal persetujuan asli dan [audit rebinding](../../research/experiments/exp-01-f4-v2/checksum-refresh-20261210.json).
+Review, manifest, verifikasi dan binding sebelumnya disimpan sebagai snapshot.
+Delapan test router, lima test replay, typecheck, lint dan format berkas terdampak
+lulus pada source terbaru. Angka 1.012 unit dan enam integrasi di atas tetap bukti
+snapshot sebelum refresh, bukan pemeriksaan yang dijalankan ulang pada refresh.

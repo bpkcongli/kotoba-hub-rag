@@ -1,0 +1,158 @@
+{
+  "version": "exp01-f4-v3-verification-v1",
+  "task": "EXP01-F4",
+  "recordedAt": "2026-12-10T03:56:54.951173+00:00",
+  "status": "CANDIDATE_IMPLEMENTED_OFFLINE_VERIFIED_UNCALIBRATED",
+  "runtimeNode": "24.22.1",
+  "projectPinNode": "24.22.3",
+  "projectPinRuntimeVerified": false,
+  "newPolicyVersion": "exp01-f4-router-v3",
+  "newFeatureVersion": "exp01-f4-features-v3",
+  "defaultPolicy": "adp-01-router-v1",
+  "candidatePromoted": false,
+  "researcherDesignReview": "APPROVED_FOR_OFFLINE_PILOT_REPLAY",
+  "binding": {
+    "protocolSha256": "de493937707fb6349c863c1347ff5d788caadb1638c1e8e358444a9d9551fd0a",
+    "gridSha256": "55eb01233476a0e6406c62f6c614818c74611c03ff84af9e3e0795c9af351f8b",
+    "sourceSha256": "1a9afb91a4458481af415a060bc08f6343743f6f852d7556f33d68fccb74fe77"
+  },
+  "checks": [
+    {
+      "name": "unit",
+      "exitCode": 0,
+      "passed": 1012,
+      "evidence": "docs/research/evidence/exp-01-f4-v3-20261210/unit.log",
+      "sha256": "51489df1a5a82c2e397b9868eb294273f506346cd30992e9e0cd9d5be932e1d8"
+    },
+    {
+      "name": "v3-routing",
+      "exitCode": 0,
+      "passed": 8,
+      "evidence": "docs/research/evidence/exp-01-f4-v3-20261210/v3-routing.log",
+      "sha256": "fe5ec42a66b0fe8fb6331653356d87ecd23a21711ba64fed09a1e89113387b59"
+    },
+    {
+      "name": "v3-replay",
+      "exitCode": 0,
+      "passed": 5,
+      "evidence": "docs/research/evidence/exp-01-f4-v3-20261210/v3-replay.log",
+      "sha256": "681117d16c227dcf5eb2165c68b85715a0665e131ee081416cc38634b4c1dc02"
+    },
+    {
+      "name": "integration",
+      "exitCode": 0,
+      "passed": 6,
+      "evidence": "docs/research/evidence/exp-01-f4-v3-20261210/integration.log",
+      "sha256": "00339d1fdc3ae1d6c64d9abd436af1036fafd258f72a11741ba8c151eb36f2fa"
+    },
+    {
+      "name": "typecheck",
+      "exitCode": 0,
+      "passed": null,
+      "evidence": "docs/research/evidence/exp-01-f4-v3-20261210/typecheck.log",
+      "sha256": "15aad52618d9e2ed18984ff05780bdd0c217d5eb9254d51656da475b06c2c66c"
+    },
+    {
+      "name": "lint",
+      "exitCode": 0,
+      "passed": null,
+      "evidence": "docs/research/evidence/exp-01-f4-v3-20261210/lint.log",
+      "sha256": "7a98bf6b182b66c2d94298ad79c4ae4046afbdae4d257ec332a000107d47f53f"
+    },
+    {
+      "name": "boundaries",
+      "exitCode": 0,
+      "passed": null,
+      "evidence": "docs/research/evidence/exp-01-f4-v3-20261210/boundaries.log",
+      "sha256": "f45b5dbca978d3b1a45907c4848f5e750c2ea7650d2a51acdaa4f39542c4edab"
+    },
+    {
+      "name": "build",
+      "exitCode": 0,
+      "passed": null,
+      "evidence": "docs/research/evidence/exp-01-f4-v3-20261210/build.log",
+      "sha256": "98fc9f74af460e987965f00c13a0c385f47fde2189b2e8b9c275a7901a110bd2"
+    },
+    {
+      "name": "contracts",
+      "exitCode": 0,
+      "passed": null,
+      "evidence": "docs/research/evidence/exp-01-f4-v3-20261210/contracts.log",
+      "sha256": "038f7a4022efe3cd7370df1729c089935f272f2f5177dc41508f990adacfe0b8"
+    },
+    {
+      "name": "format",
+      "exitCode": 0,
+      "passed": null,
+      "evidence": "docs/research/evidence/exp-01-f4-v3-20261210/format.log",
+      "sha256": "17aa973d3f004560237d9a95171210b0671deff23d61628eecf7322ff5938f20"
+    },
+    {
+      "name": "exp-verify",
+      "exitCode": 0,
+      "passed": null,
+      "evidence": "docs/research/evidence/exp-01-f4-v3-20261210/exp-verify.log",
+      "sha256": "94d415af7d438138fd79d018bf4050ef02cfc8645516cb4532d4116e0e115e48"
+    }
+  ],
+  "integration": {
+    "task": "ADP-02",
+    "startedAt": "2026-12-10T03:54:45.445Z",
+    "project": "adp02-1037165-efeed97e",
+    "server": {
+      "title": "qdrant - vector search engine",
+      "version": "1.20.2",
+      "commit": "23065a0bf6857c3e5da45f6c8939cc746cc0580e"
+    },
+    "clientVersion": "1.20.0",
+    "completedAt": "2026-12-10T03:54:52.524Z",
+    "exitCode": 0,
+    "cleanupSucceeded": true,
+    "image": "qdrant/qdrant:v1.20.2@sha256:c5e32ee251293d2e1f4dd34890ad75eeee5a4f3821a121d6d8b7e4323448b386",
+    "platform": "linux/amd64",
+    "loopbackOnly": true,
+    "newProviderCalls": 0
+  },
+  "offlineOnly": true,
+  "actualProviderCalls": 0,
+  "paidCalls": 0,
+  "actualPilotReplayExecuted": false,
+  "newPilotMacroF1": null,
+  "newPilotDeepRecall": null,
+  "priorValidation": {
+    "macroF1": 0.3555555555555555,
+    "deepRecallNumerator": 1,
+    "deepRecallDenominator": 17,
+    "unchanged": true
+  },
+  "historicalArtifactChanges": [],
+  "mainSetUsedForFeatureSelection": false,
+  "mainExperimentExecuted": false,
+  "review": {
+    "kind": "READ_ONLY_AI_CODE_REVIEW",
+    "humanValidation": false,
+    "findingsAddressed": [
+      "threshold3/4 unreachable",
+      "trace operation correlation",
+      "negated uncertainty cues",
+      "honorific abbreviation segmentation"
+    ],
+    "finalStatus": "LIMITED_INITIAL_DIFF_AND_DETERMINISTIC_PROBES_FINAL_DIFF_NOT_INDEPENDENTLY_REVIEWED",
+    "limitations": "Subagent reported no additional confirmed defects but did not finish final review of source/tests/tooling/protocol. Main agent fixed four findings and verified regressions; do not claim independent final approval or human validation."
+  },
+  "limitations": [
+    "Deterministic proxies do not establish semantic ambiguity or improved measured recall.",
+    "No new pilot features or observed macro-F1; design/grid approved, new run binding/scope still required.",
+    "No main freeze; provider revisions, qrels, semantic ratings and ICC gates remain separate.",
+    "Historical source hashes intentionally remain historical; v3 requires new plans."
+  ],
+  "verificationEnvironment": {
+    "initialSandboxAttempt": "unit-sandbox.log records EPERM for subprocess/socket fixture tests; authorized local-fixture rerun passed",
+    "integrationApproval": "First automatic review timed out before execution; one permitted retry completed",
+    "globalNpmRunCheckExecuted": false,
+    "formatScope": "Changed TypeScript files only; repository prosa/research JSON excluded by existing formatter config"
+  },
+  "researcherDesignReviewPath": "research/experiments/exp-01-f4-v2/researcher-review.json",
+  "designAcceptancePath": "research/experiments/exp-01-f4-v2/design-acceptance-20261210.json",
+  "designAcceptanceVerifiedAt": "2026-12-10T08:50:42.789368+00:00"
+}

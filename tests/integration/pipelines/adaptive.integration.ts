@@ -40,9 +40,9 @@ const retries = process.env.ADP03_RETRY_FIXTURE === 'true';
 assert.ok(url, 'Gunakan npm run test:adp02 untuk Qdrant sementara');
 assert.equal(new URL(url).hostname, '127.0.0.1');
 
-for (const candidatePolicy of [false, true]) {
+for (const candidatePolicy of ['v1', 'v2', 'v3'] as const) {
   for (const empty of [false, true]) {
-    await test(`${candidatePolicy ? 'EXP01-F4 v2 / ' : ''}${retries ? 'ADP-03 retries' : 'ADP-02'} ADAPTIVE DEEP Qdrant nyata: ${empty ? 'terminal insufficient evidence' : 'rewrite preserves scope, dedup/rerank/context/generation success'}`, async (t) => {
+    await test(`${candidatePolicy !== 'v1' ? `EXP01-F4 ${candidatePolicy} / ` : ''}${retries ? 'ADP-03 retries' : 'ADP-02'} ADAPTIVE DEEP Qdrant nyata: ${empty ? 'terminal insufficient evidence' : 'rewrite preserves scope, dedup/rerank/context/generation success'}`, async (t) => {
       const directory = await mkdtemp(
         join(tmpdir(), retries ? 'adp03-integration-' : 'adp02-integration-'),
       );
@@ -156,13 +156,15 @@ for (const candidatePolicy of [false, true]) {
         observations,
         undefined,
         readRouterPolicy(
-          candidatePolicy
-            ? {
-                ADAPTIVE_ROUTER_POLICY_VERSION: 'exp01-f4-router-v2',
-                ADAPTIVE_MIN_TARGET_SELECTED_SUPPORT: '2',
-                ADAPTIVE_MIN_WEAKEST_TARGET_COSINE: '0.4',
-              }
-            : { ADAPTIVE_MIN_UNIQUE_CANDIDATES: '2' },
+          candidatePolicy === 'v3'
+            ? { ADAPTIVE_ROUTER_POLICY_VERSION: 'exp01-f4-router-v3' }
+            : candidatePolicy === 'v2'
+              ? {
+                  ADAPTIVE_ROUTER_POLICY_VERSION: 'exp01-f4-router-v2',
+                  ADAPTIVE_MIN_TARGET_SELECTED_SUPPORT: '2',
+                  ADAPTIVE_MIN_WEAKEST_TARGET_COSINE: '0.4',
+                }
+              : { ADAPTIVE_MIN_UNIQUE_CANDIDATES: '2' },
         ),
         readDeepPolicy({ ADAPTIVE_REWRITE_ENABLED: 'true' }),
         undefined,
@@ -188,6 +190,12 @@ for (const candidatePolicy of [false, true]) {
       request.mode = 'ADAPTIVE';
       request.corpus_version = index.corpusVersion;
       request.deadline_at = new Date(Date.now() + 30000).toISOString();
+
+      if (candidatePolicy === 'v3') {
+        request.payload.context.weakSkillCodes = [skill];
+        request.payload.context.masteredSkillCodes = [skill];
+      }
+
       const id = await admit(observations, 'generate', request);
 
       if (empty) {
@@ -234,8 +242,12 @@ for (const candidatePolicy of [false, true]) {
       assert.ok(decision?.data.kind === 'routing_decided');
       assert.equal(
         decision.data.policy.version,
-        candidatePolicy ? 'exp01-f4-router-v2' : 'adp-01-router-v1',
+        candidatePolicy === 'v1' ? 'adp-01-router-v1' : `exp01-f4-router-${candidatePolicy}`,
       );
+
+      if (candidatePolicy === 'v3') {
+        assert.ok(decision.data.reasons.includes('INPUT_CONFLICTING_LEARNER_SIGNALS'));
+      }
 
       const path = events.find((row) => row.data.kind === 'adaptive_path_completed');
 

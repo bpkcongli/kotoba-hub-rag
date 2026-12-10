@@ -1,0 +1,105 @@
+{
+  "version": "exp01-f4-grid-v2",
+  "candidates": [
+    {
+      "id": "baseline-v1",
+      "policy": {
+        "version": "adp-01-router-v1",
+        "calibrationStatus": "PROVISIONAL",
+        "minUniqueCandidates": 1,
+        "minSelectedChunks": 1,
+        "minSkillCoverage": 1
+      }
+    },
+    {
+      "id": "baseline-v2-support-2-cosine-disabled",
+      "policy": {
+        "version": "exp01-f4-router-v2",
+        "calibrationStatus": "PROVISIONAL",
+        "minUniqueCandidates": 1,
+        "minSelectedChunks": 1,
+        "minSkillCoverage": 1,
+        "minTargetSelectedSupport": 2,
+        "minWeakestTargetCosine": null
+      }
+    },
+    {
+      "id": "v3-support-1-signals-disabled",
+      "policy": {
+        "version": "exp01-f4-router-v3",
+        "calibrationStatus": "PROVISIONAL",
+        "minUniqueCandidates": 1,
+        "minSelectedChunks": 1,
+        "minSkillCoverage": 1,
+        "minTargetSelectedSupport": 1,
+        "minWeakestTargetCosine": null,
+        "minInputSignalCount": null
+      }
+    },
+    {
+      "id": "v3-support-1-signals-1",
+      "policy": {
+        "version": "exp01-f4-router-v3",
+        "calibrationStatus": "PROVISIONAL",
+        "minUniqueCandidates": 1,
+        "minSelectedChunks": 1,
+        "minSkillCoverage": 1,
+        "minTargetSelectedSupport": 1,
+        "minWeakestTargetCosine": null,
+        "minInputSignalCount": 1
+      }
+    },
+    {
+      "id": "v3-support-1-signals-2",
+      "policy": {
+        "version": "exp01-f4-router-v3",
+        "calibrationStatus": "PROVISIONAL",
+        "minUniqueCandidates": 1,
+        "minSelectedChunks": 1,
+        "minSkillCoverage": 1,
+        "minTargetSelectedSupport": 1,
+        "minWeakestTargetCosine": null,
+        "minInputSignalCount": 2
+      }
+    },
+    {
+      "id": "v3-support-2-signals-disabled",
+      "policy": {
+        "version": "exp01-f4-router-v3",
+        "calibrationStatus": "PROVISIONAL",
+        "minUniqueCandidates": 1,
+        "minSelectedChunks": 1,
+        "minSkillCoverage": 1,
+        "minTargetSelectedSupport": 2,
+        "minWeakestTargetCosine": null,
+        "minInputSignalCount": null
+      }
+    },
+    {
+      "id": "v3-support-2-signals-1",
+      "policy": {
+        "version": "exp01-f4-router-v3",
+        "calibrationStatus": "PROVISIONAL",
+        "minUniqueCandidates": 1,
+        "minSelectedChunks": 1,
+        "minSkillCoverage": 1,
+        "minTargetSelectedSupport": 2,
+        "minWeakestTargetCosine": null,
+        "minInputSignalCount": 1
+      }
+    },
+    {
+      "id": "v3-support-2-signals-2",
+      "policy": {
+        "version": "exp01-f4-router-v3",
+        "calibrationStatus": "PROVISIONAL",
+        "minUniqueCandidates": 1,
+        "minSelectedChunks": 1,
+        "minSkillCoverage": 1,
+        "minTargetSelectedSupport": 2,
+        "minWeakestTargetCosine": null,
+        "minInputSignalCount": 2
+      }
+    }
+  ]
+}

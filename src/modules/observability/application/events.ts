@@ -358,6 +358,8 @@ export function parseTraceEvent(value: unknown): TraceEvent {
     event.data.kind === 'routing_decided' &&
     (event.schemaVersion !== 'obs-02-v1' ||
       event.correlation.mode !== 'ADAPTIVE' ||
+      (event.data.features.version === 'exp01-f4-features-v3' &&
+        event.data.features.operation !== event.correlation.operation) ||
       !validRoutingDecision(event.data))
   ) {
     throw new Error('Invariant routing decision tidak valid');

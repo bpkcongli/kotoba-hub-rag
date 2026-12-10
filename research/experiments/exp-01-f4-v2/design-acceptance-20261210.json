@@ -1,0 +1,19 @@
+{
+  "version": "exp01-f4-design-acceptance-v2",
+  "task": "EXP01-F4",
+  "recordedAt": "2026-12-10T08:50:16.775Z",
+  "provenance": "EXPLICIT_USER_REPLY_IN_CODEX_SESSION",
+  "question": "Implementasi dan pengujian kandidat v3 selesai. Sesuai acceptance EXP01-F4 pada TASK_BREAKDOWN.md (“peneliti meninjau rancangan sebelum kalibrasi”), apakah Anda menyetujui rancangan di docs/research/EXP-01-F4-router-v3.md dan grid baru: baseline v1/v2 serta v3 support {1,2} × minimum sinyal {disabled,1,2}, dengan cosine disabled? Persetujuan ini untuk rancangan kalibrasi; belum menjalankan cohort berbayar baru.",
+  "answer": "Setujui rancangan dan grid v3",
+  "approvedBinding": {
+    "protocolSha256": "de493937707fb6349c863c1347ff5d788caadb1638c1e8e358444a9d9551fd0a",
+    "gridSha256": "55eb01233476a0e6406c62f6c614818c74611c03ff84af9e3e0795c9af351f8b",
+    "sourceSha256": "1a9afb91a4458481af415a060bc08f6343743f6f852d7556f33d68fccb74fe77"
+  },
+  "reviewPath": "research/experiments/exp-01-f4-v2/researcher-review.json",
+  "scope": "DESIGN_AND_GRID_FOR_OFFLINE_PILOT_CALIBRATION",
+  "paidExecutionAuthorized": false,
+  "runPlanApproved": false,
+  "calibrationCompleted": false,
+  "note": "reviewedAt records when the explicit session reply was persisted; no separate message timestamp was supplied. Protocol proposal bytes are preserved; this acceptance record supplies the later decision."
+}
