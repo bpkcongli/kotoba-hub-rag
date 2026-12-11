@@ -1,0 +1,88 @@
+{
+  "task": "EXP01-F4",
+  "recordedAt": "2026-12-11T22:44:04.808288+00:00",
+  "previousManifestPath": "research/experiments/exp-01-f4-v2/history/before-full-calibration-20261212/f4-manifest.json",
+  "previousManifestSha256": "6f069eb23e47bd8bf10ef7ba2a456acff1c7b01cbb7bf478fe203ce31d685005",
+  "changes": [
+    {
+      "path": "ARCHITECTURE.md",
+      "previousSha256": "1459ef8dcad7670531adb8f8ee2b67eb2ee0782d845ce8f175e67210faa56df0",
+      "sha256": "94bf40110e463fc3ce6cbff722ff5a3a10b876553c0aeed218c3964770f1054d"
+    },
+    {
+      "path": "PRD.md",
+      "previousSha256": "9ada693a7bfbae65413caae3c719382675472dd82cd2a3e9b3d75c3e881e0fbd",
+      "sha256": "9735b2dde8765b4b1d70b181bf4aa8a1bdcf8ab0ed52799e1a6d78f9f4e93e27"
+    },
+    {
+      "path": "TASK_BREAKDOWN.md",
+      "previousSha256": "e83eb7604c0fde78684fe9f89d28f3437c3697622926e3ab8d48897440d807e2",
+      "sha256": "97345f9468b0acbdbc5b5ed43244e24a204259d747b4ea89ee39dfa2e55b45e4"
+    },
+    {
+      "path": "docs/research/EXP-01-F4-router-v3.md",
+      "previousSha256": "bcb4fd9d6ec1d0b9288b6e29db9bd37539cb3a82464a8d3e12722cc365ca0c9d",
+      "sha256": "f49d2e220230208014d2d112e1a3637d620ea838467158e8b000d7bd5beb76e4"
+    },
+    {
+      "path": "tools/exp-00/f4-v3-calibration.ts",
+      "previousSha256": "66b405e51bb42119908706a895bf8f0ac6dbfd66eb97029a45378755e4aca6e1",
+      "sha256": "33b56b1e035cc3c1405e16abd1c54c7e363d82b1d08022378b69e16ede212dd1"
+    },
+    {
+      "path": "research/datasets/ds-01-v4/manifest.json",
+      "previousSha256": "ef45f0b2fe100c7d945bb37b9e962ab44f72c78567edf87405139a38421fc15c",
+      "sha256": "3b854a4c973a77bd6ce9a81b2605aaa35aad6ce61f5d9916c25089b2713f68d7"
+    },
+    {
+      "path": "research/evaluation/eval-02-v1/manifest.json",
+      "previousSha256": "2bcfba954f312a9c4a7d2939bb6e0e7e91d2f9c783f5619c75b1669bad64ad11",
+      "sha256": "befab9fa6f50d0be94b0a60c8c43020a496bbd1bb302c3d03d690b6446a48f69"
+    },
+    {
+      "path": "docs/research/EXP-01-F4-v3-three-case-smoke.md",
+      "previousSha256": "e1223e2013917c21b79be6087625e5f9c97880cf95da50c48f31cfd4d672a1e1",
+      "sha256": "5a07bf4416e293bd147368e8444839a0621e0ffbd37a8547908daed28c8adf7c"
+    },
+    {
+      "path": "tools/exp-00/f4-v3-smoke.ts",
+      "previousSha256": "b8f59ecc40d3e3c102da49520fa16119f718e4391d22bdba2c45090675fdb588",
+      "sha256": "48fc1ddae7be66f2c4a87c8e07a280ddd60f5ea15b962b8490a0f149e703d919"
+    },
+    {
+      "path": "tools/exp-00/f4-v3-smoke-guard.ts",
+      "previousSha256": "81b2b9fe4c05fdafbc00db92a87d6f5cbf852da6ef234f51505f1fc0dbdcafad",
+      "sha256": "cacbfab34d22a3b29a6780c95264b3be2232f3e0474199752ea3e3fdf03f78e9"
+    },
+    {
+      "path": "tools/exp-00/f4-v3-smoke-analyze.ts",
+      "previousSha256": "629a408c273d6de63a7bb67f7f73af2351d5bd5f17e2c9acb4aa065f59878529",
+      "sha256": "f80a242d0395fbc5e766d5f79ebb5f54fc2065c014e78841f73d9cba15ed20b9"
+    },
+    {
+      "path": "tests/unit/experiments/f4-v3-smoke-guard.test.ts",
+      "previousSha256": "53d146f48d908e4521e6566fa0a7d6c96573165c0ca03798d2ad89b4a260ea1d",
+      "sha256": "2f78f148126d189bf2f62c712a50af28fe12bd878dcff4cabc0c12ba17dadebd"
+    }
+  ],
+  "addedFiles": [
+    "research/experiments/exp-01-f4-v2/calibration-results-20261212.json",
+    "research/experiments/exp-01-f4-v2/calibration-researcher-review-20261212.json",
+    "research/experiments/exp-01-f4-v2/calibration-consent-20261212.json",
+    "research/experiments/exp-01-f4-v2/calibration-selection-20261212.json",
+    "research/experiments/exp-01-f4-v2/calibration-binding-repair-20261212.json",
+    "research/experiments/exp-01-f4-v2/calibration-explicit-provider-consent-20261212.json",
+    "research/experiments/exp-01-f4-v2/validation-policy-20261212.json",
+    "tools/exp-00/f4-v3-local.ts",
+    "tools/exp-00/f4-v3-analyze.ts",
+    "tools/exp-00/f4-v3-live-metrics.ts",
+    "tests/unit/experiments/f4-v3-live-metrics.test.ts",
+    "docs/research/EXP-01-F4-v3-calibration.md",
+    "docs/research/EXP-01-F4-v3-calibration-live-verification.json",
+    "docs/research/evidence/exp-01-f4-v3-calibration-20261212/audit.mjs"
+  ],
+  "currentManifestSha256": "4f7734818d4a6bf825721bd1f9c515b2eb2c2299375ce1ec7b47d5402563dfc5",
+  "historicalResultsModified": false,
+  "currentReviewReplacesHistoricalBinding": true,
+  "datasetPayloadAndLabelsModified": false
+}

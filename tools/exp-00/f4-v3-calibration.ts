@@ -73,6 +73,9 @@ export function f4V3Binding(): F4V3Binding {
     'src/modules/observability/application/routing-event.ts',
     'src/modules/observability/application/events.ts',
     'tools/exp-00/f4-v3-calibration.ts',
+    'tools/exp-00/f4-v3-local.ts',
+    'tools/exp-00/f4-v3-analyze.ts',
+    'tools/exp-00/f4-v3-live-metrics.ts',
     'tools/eval-01/routing.ts',
     'tools/eval-01/metric.ts',
   ].map((path) => ({ path, sha256: hash(readFileSync(path, 'utf8')) }));

@@ -1,0 +1,59 @@
+{
+  "version": "exp01-f4-final-acceptance-v1",
+  "task": "EXP01-F4",
+  "recordedAt": "2026-12-11T22:54:31.305397+00:00",
+  "acceptedBy": "PENGGUNA_PENELITI_MELALUI_INSTRUKSI_EKSPLISIT",
+  "instruction": "Oke, tolong tandai EXP01-F4 sudah DONE",
+  "decision": "ACCEPTED_AND_TASK_DONE",
+  "scope": "Kalibrasi dan validation router v3 pada 24 kasus pilot DS-01 v4.",
+  "routerVersion": "exp01-f4-router-v3",
+  "selectedCandidateId": "v3-support-1-signals-1",
+  "acceptedEvidence": {
+    "research/experiments/exp-01-f4-v2/calibration-results-20261212.json": {
+      "path": "research/experiments/exp-01-f4-v2/history/before-final-acceptance-20261212/research/experiments/exp-01-f4-v2/calibration-results-20261212.json",
+      "sha256": "e2c610dbe660bacc8c6a8d182fc103bff3c3a437a58ae03dd815a92b1b534333"
+    },
+    "docs/research/EXP-01-F4-v3-calibration.md": {
+      "path": "research/experiments/exp-01-f4-v2/history/before-final-acceptance-20261212/docs/research/EXP-01-F4-v3-calibration.md",
+      "sha256": "6a388e1e363bd455fd74bdb935f67622517accee033a31bf9b1c4eb34e65aea1"
+    },
+    "research/experiments/exp-01-f4-v2/calibration-selection-20261212.json": {
+      "path": "research/experiments/exp-01-f4-v2/calibration-selection-20261212.json",
+      "sha256": "121425582fc82e7ee4348852bc6bb0317dbf598ca85dd953830687f969f829e0"
+    },
+    "research/experiments/exp-01-f4-v2/validation-policy-20261212.json": {
+      "path": "research/experiments/exp-01-f4-v2/validation-policy-20261212.json",
+      "sha256": "71abd601fd92935f53bcedcbb41ff6f5f8fee87b5f323237dd6972d2798e8008"
+    },
+    "docs/research/EXP-01-F4-v3-calibration-live-verification.json": {
+      "path": "docs/research/EXP-01-F4-v3-calibration-live-verification.json",
+      "sha256": "e640774cd7612fa38c801f90c54268897faa05cc87f8a468671655f289a125e9"
+    },
+    "research/experiments/exp-01-f4-v2/protocol.json": {
+      "path": "research/experiments/exp-01-f4-v2/protocol.json",
+      "sha256": "c079b900446498580be2c4cee78f1ef14dd12afe9e5d4e48955ff0469b6fd3b9"
+    },
+    "research/experiments/exp-01-f4-v2/grid.json": {
+      "path": "research/experiments/exp-01-f4-v2/grid.json",
+      "sha256": "55eb01233476a0e6406c62f6c614818c74611c03ff84af9e3e0795c9af351f8b"
+    }
+  },
+  "runPlanSha256": {
+    "discovery": "251cd31ec39a0b740eee2427c56c69433b9c226f49a14767c697f97036d01efc",
+    "validation": "8fd6d4ed85b9169a9da3e1475c5f2cabbc1b03f01899146e8b3bd388d84b5e6f"
+  },
+  "technicalValidationAccepted": true,
+  "historicalFailuresRetained": true,
+  "defaultPolicyPromoted": false,
+  "runtimePolicyMetadata": "PROVISIONAL",
+  "runtimeReadyForMain": false,
+  "experimentFrozen": false,
+  "additionalProviderCalls": 0,
+  "separateGates": [
+    "Final qrels",
+    "Judge/rating/ICC",
+    "DS-02",
+    "Provider revision verification",
+    "EXP-02 freeze"
+  ]
+}

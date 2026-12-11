@@ -1,0 +1,34 @@
+{
+  "task": "EXP01-F4",
+  "recordedAt": "2026-12-11T22:21:19.009336+00:00",
+  "reason": "Preexisting stale tooling pins discovered before full-calibration preparation. Audited active DS-01 v4 test and archived verify script; no dataset input/label/reference/rubric or historical script bytes edited. Archived script remains historical and is not executed as current verification.",
+  "changes": [
+    {
+      "manifest": "research/datasets/ds-01-v4/manifest.json",
+      "path": "tools/ds-01/dataset.test.mjs",
+      "previousSha256": "f1f3923d59dd87177dcc494db0b7c99b55ecb706d931a7d263184d0d54027913",
+      "sha256": "3938913c20d82c8882be110de078605f4a3c756c7d4ece0dbee87461c2b6d3a9"
+    },
+    {
+      "manifest": "research/datasets/ds-01-v4/manifest.json",
+      "path": "research/datasets/ds-01-v4/history/before-runner-binding-20261212/verify-v4.mjs",
+      "previousSha256": "8d954d414f2ff75902513831cdc4ebb2b87a21a3af57ef8541ed69e513dd75bf",
+      "sha256": "405ac3936a96756ef377aa85a41e2628cd0960bfa5f5c70b1946877e1b04cfc8"
+    },
+    {
+      "manifest": "research/evaluation/eval-02-v1/manifest.json",
+      "path": "research/datasets/ds-01-v4/manifest.json",
+      "previousSha256": "ef45f0b2fe100c7d945bb37b9e962ab44f72c78567edf87405139a38421fc15c",
+      "sha256": "3b854a4c973a77bd6ce9a81b2605aaa35aad6ce61f5d9916c25089b2713f68d7"
+    },
+    {
+      "manifest": "research/evaluation/eval-02-v1/manifest.json",
+      "path": "tools/ds-01/dataset.test.mjs",
+      "previousSha256": "f1f3923d59dd87177dcc494db0b7c99b55ecb706d931a7d263184d0d54027913",
+      "sha256": "3938913c20d82c8882be110de078605f4a3c756c7d4ece0dbee87461c2b6d3a9"
+    }
+  ],
+  "datasetInputsModified": false,
+  "historicalResultsModified": false,
+  "providerCalls": 0
+}

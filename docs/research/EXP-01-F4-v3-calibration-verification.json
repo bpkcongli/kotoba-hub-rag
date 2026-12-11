@@ -1,0 +1,115 @@
+{
+  "task": "EXP01-F4",
+  "recordedAt": "2026-12-11T22:44:04.808288+00:00",
+  "node": "v24.22.1",
+  "pinnedNode": "24.22.3_NOT_RETESTED",
+  "status": "TECHNICAL_PILOT_VALIDATION_VERIFIED_AND_RESEARCHER_ACCEPTED",
+  "checks": [
+    {
+      "command": "npm run exp:test",
+      "result": "PASS_7_SUITE_FILES"
+    },
+    {
+      "command": "npm run ds:check",
+      "result": "PASS_12_TESTS_AND_ACTIVE_V4_AUDIT"
+    },
+    {
+      "command": "node --import tsx --test tests/unit/pipelines/router-f4-v3.test.ts tests/unit/pipelines/router-f4.test.ts",
+      "result": "PASS_2_SUITE_FILES"
+    },
+    {
+      "command": "npm run typecheck",
+      "result": "PASS_NODE_24_FINAL"
+    },
+    {
+      "command": "npx eslint tools/exp-00/f4-v3-local.ts tools/exp-00/f4-v3-analyze.ts tools/exp-00/f4-v3-live-metrics.ts tools/exp-00/f4-v3-calibration.ts tests/unit/experiments/f4-v3-live-metrics.test.ts",
+      "result": "PASS"
+    },
+    {
+      "command": "npm run architecture:check",
+      "result": "PASS_161_SOURCE_TYPESCRIPT_FILES_NO_CYCLES"
+    },
+    {
+      "command": "npm run build",
+      "result": "PASS"
+    },
+    {
+      "command": "npm run exp:verify",
+      "result": "PASS_72_PARENTS_96_UNEXECUTED_SLOTS_NO_PROVIDER_CALLS"
+    },
+    {
+      "command": "prettier --check on changed tooling/test/audit files",
+      "result": "PASS"
+    },
+    {
+      "command": "git diff --check",
+      "result": "PASS"
+    },
+    {
+      "command": "node docs/research/evidence/exp-01-f4-v3-calibration-20261212/audit.mjs docs/research/EXP-01-F4-v3-calibration-live-verification.json",
+      "result": "PASS_418_ATTEMPTS_192_REQUEST_IDS_174_TRANSCRIPTS"
+    },
+    {
+      "command": "offline runExperiment resume with transport that throws on any dispatch, both cohorts",
+      "result": "PASS_0_DISPATCH_96_SKIPPED_PER_COHORT"
+    }
+  ],
+  "fullRepositorySuiteRun": false,
+  "disposableQdrantIntegrationRepeated": false,
+  "liveLocalExistingIndexUsed": true,
+  "independentSubagentRepositoryReviewAvailable": false,
+  "reviewLimitation": "Assigned subagent had no filesystem/tool access. Main agent performed inspection; no human validation claim.",
+  "files": {
+    "research/experiments/exp-01-f4-v2/calibration-results-20261212.json": "21929037ffb9eb550e0fe8b511c05fb6323244694a17211f44ebf1d6ffadb79f",
+    "research/experiments/exp-01-f4-v2/calibration-researcher-review-20261212.json": "fb88578afffba76daa78c9b145cb9defb472b2e7f1b5e3ec7142540f1e4ff1f5",
+    "research/experiments/exp-01-f4-v2/calibration-consent-20261212.json": "cc67555906f8a749548fdc40de66520032a01c1c0e2d94f1936d3cc6d56c4431",
+    "research/experiments/exp-01-f4-v2/calibration-selection-20261212.json": "121425582fc82e7ee4348852bc6bb0317dbf598ca85dd953830687f969f829e0",
+    "research/experiments/exp-01-f4-v2/calibration-binding-repair-20261212.json": "9cb4061862b90f2a4f642b0efbb5e562dd09bf44e4ec2c4d8c3fd3721b176545",
+    "research/experiments/exp-01-f4-v2/calibration-explicit-provider-consent-20261212.json": "f77fbf5711dc0dd3d9916b5f9f323a72d3b01c202cb7ec67e2695e45aaa78f5f",
+    "research/experiments/exp-01-f4-v2/validation-policy-20261212.json": "71abd601fd92935f53bcedcbb41ff6f5f8fee87b5f323237dd6972d2798e8008",
+    "tools/exp-00/f4-v3-local.ts": "7d02592ac8f4bebf3f58e2c46e001eb8315d4dff140acf00005bf46b7b1e88d3",
+    "tools/exp-00/f4-v3-analyze.ts": "d4cd61bc68324c9f66a4449a4d90ff8b56f6fe6f829be9b8807b5c5890c05876",
+    "tools/exp-00/f4-v3-live-metrics.ts": "05bd1107e14606d5b15ddbbe23fdd8116b4e62062ed74f6fb0ecf722d799c423",
+    "tests/unit/experiments/f4-v3-live-metrics.test.ts": "d483dcba980aba023e76f98d0afcabe7bf2e9b07478479c4a634cab24ada9dd7",
+    "docs/research/EXP-01-F4-v3-calibration.md": "29b9755765b5f123427b6c7dbcb682c534382a6c2193ba92eb961d14dddfa81e",
+    "docs/research/EXP-01-F4-v3-calibration-live-verification.json": "e640774cd7612fa38c801f90c54268897faa05cc87f8a468671655f289a125e9",
+    "docs/research/evidence/exp-01-f4-v3-calibration-20261212/audit.mjs": "56d5e8b6ed8a5491095452f607985265167bafcb9ba50f9ca8a1f6fd991fbb2f",
+    "research/experiments/exp-01-f4-v2/manifest.json": "8c169e0c0b0165ca94fad47b45e56f2f0bd930527e42db6ef70bd9946556ef14",
+    "research/experiments/exp-01-f4-v2/calibration-manifest-refresh-20261212.json": "bc6fc71acfbb924e538306a198df4791bf60549fe331dd09748b8cf25d842bd2",
+    "research/experiments/exp-01-f4-v2/calibration-final-acceptance-20261212.json": "bd6f083d288ecfbc97947df0d1c4ca7aa7116a6cf74fdf7751aa351f8ffa0437",
+    "research/experiments/exp-01-f4-v2/calibration-closure-refresh-20261212.json": "2183d4ad764987318a760e61686a0cda8a1d37e22e7ac96927c5d04967869a8b"
+  },
+  "historicalManifestSnapshots": [
+    "research/experiments/exp-01-f4-v2/history/before-full-calibration-20261212/eval02-manifest.json",
+    "research/experiments/exp-01-f4-v2/history/before-full-calibration-20261212/f4-manifest.json",
+    "research/experiments/exp-01-f4-v2/history/before-full-calibration-20261212/ds01-manifest.json"
+  ],
+  "paidExecutionFinished": true,
+  "formalCalibrationAcceptanceRecorded": true,
+  "runtimeReadyForMain": false,
+  "experimentFrozen": false,
+  "finalAcceptance": "research/experiments/exp-01-f4-v2/calibration-final-acceptance-20261212.json",
+  "closureRecordedAt": "2026-12-11T22:54:31.305397+00:00",
+  "closureScope": "Documentation, acceptance and checksum verification only; technical checks retain their original recordedAt.",
+  "previousVerification": {
+    "path": "research/experiments/exp-01-f4-v2/history/before-final-acceptance-20261212/docs/research/EXP-01-F4-v3-calibration-verification.json",
+    "sha256": "48ace5f0cfa33f1fbe18ff0de9c79987ef5def517aaf60871ef2cd84c36c3197"
+  },
+  "sourceChecksumRefresh": {
+    "recordedAt": "2026-12-11T23:16:03.754875+00:00",
+    "reason": "User requested checksum refresh after editing f4-v3-analyze.ts; no new history.",
+    "path": "tools/exp-00/f4-v3-analyze.ts",
+    "previousSha256": "198667536f5a895d6014da4671f2089e0e06cf80e9582ef4370bfd19f83f5441",
+    "sha256": "d4cd61bc68324c9f66a4449a4d90ff8b56f6fe6f829be9b8807b5c5890c05876",
+    "sourceSha256": "10428cd94427ef894e72cd41c84fca76278b1cc890c4bef2552dc67d22d848cf",
+    "runArtifactsOrResultsModified": false,
+    "additionalProviderCalls": 0,
+    "additionalChecksumUpdates": [
+      {
+        "path": "docs/research/evidence/exp-01-f4-v3-calibration-20261212/audit.mjs",
+        "previousSha256": "c14b1753f5b46042b73a40a46d640b27bf35997f1df90c745c083405d5b80117",
+        "sha256": "56d5e8b6ed8a5491095452f607985265167bafcb9ba50f9ca8a1f6fd991fbb2f"
+      }
+    ]
+  }
+}

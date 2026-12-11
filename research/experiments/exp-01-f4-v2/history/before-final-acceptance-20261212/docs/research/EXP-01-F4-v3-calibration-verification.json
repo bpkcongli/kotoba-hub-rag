@@ -1,0 +1,89 @@
+{
+  "task": "EXP01-F4",
+  "recordedAt": "2026-12-11T22:44:04.808288+00:00",
+  "node": "v24.22.1",
+  "pinnedNode": "24.22.3_NOT_RETESTED",
+  "status": "TECHNICAL_PILOT_VALIDATION_VERIFIED_PENDING_RESEARCHER_ACCEPTANCE",
+  "checks": [
+    {
+      "command": "npm run exp:test",
+      "result": "PASS_7_SUITE_FILES"
+    },
+    {
+      "command": "npm run ds:check",
+      "result": "PASS_12_TESTS_AND_ACTIVE_V4_AUDIT"
+    },
+    {
+      "command": "node --import tsx --test tests/unit/pipelines/router-f4-v3.test.ts tests/unit/pipelines/router-f4.test.ts",
+      "result": "PASS_2_SUITE_FILES"
+    },
+    {
+      "command": "npm run typecheck",
+      "result": "PASS_NODE_24_FINAL"
+    },
+    {
+      "command": "npx eslint tools/exp-00/f4-v3-local.ts tools/exp-00/f4-v3-analyze.ts tools/exp-00/f4-v3-live-metrics.ts tools/exp-00/f4-v3-calibration.ts tests/unit/experiments/f4-v3-live-metrics.test.ts",
+      "result": "PASS"
+    },
+    {
+      "command": "npm run architecture:check",
+      "result": "PASS_161_SOURCE_TYPESCRIPT_FILES_NO_CYCLES"
+    },
+    {
+      "command": "npm run build",
+      "result": "PASS"
+    },
+    {
+      "command": "npm run exp:verify",
+      "result": "PASS_72_PARENTS_96_UNEXECUTED_SLOTS_NO_PROVIDER_CALLS"
+    },
+    {
+      "command": "prettier --check on changed tooling/test/audit files",
+      "result": "PASS"
+    },
+    {
+      "command": "git diff --check",
+      "result": "PASS"
+    },
+    {
+      "command": "node docs/research/evidence/exp-01-f4-v3-calibration-20261212/audit.mjs docs/research/EXP-01-F4-v3-calibration-live-verification.json",
+      "result": "PASS_418_ATTEMPTS_192_REQUEST_IDS_174_TRANSCRIPTS"
+    },
+    {
+      "command": "offline runExperiment resume with transport that throws on any dispatch, both cohorts",
+      "result": "PASS_0_DISPATCH_96_SKIPPED_PER_COHORT"
+    }
+  ],
+  "fullRepositorySuiteRun": false,
+  "disposableQdrantIntegrationRepeated": false,
+  "liveLocalExistingIndexUsed": true,
+  "independentSubagentRepositoryReviewAvailable": false,
+  "reviewLimitation": "Assigned subagent had no filesystem/tool access. Main agent performed inspection; no human validation claim.",
+  "files": {
+    "research/experiments/exp-01-f4-v2/calibration-results-20261212.json": "e2c610dbe660bacc8c6a8d182fc103bff3c3a437a58ae03dd815a92b1b534333",
+    "research/experiments/exp-01-f4-v2/calibration-researcher-review-20261212.json": "fb88578afffba76daa78c9b145cb9defb472b2e7f1b5e3ec7142540f1e4ff1f5",
+    "research/experiments/exp-01-f4-v2/calibration-consent-20261212.json": "cc67555906f8a749548fdc40de66520032a01c1c0e2d94f1936d3cc6d56c4431",
+    "research/experiments/exp-01-f4-v2/calibration-selection-20261212.json": "121425582fc82e7ee4348852bc6bb0317dbf598ca85dd953830687f969f829e0",
+    "research/experiments/exp-01-f4-v2/calibration-binding-repair-20261212.json": "9cb4061862b90f2a4f642b0efbb5e562dd09bf44e4ec2c4d8c3fd3721b176545",
+    "research/experiments/exp-01-f4-v2/calibration-explicit-provider-consent-20261212.json": "f77fbf5711dc0dd3d9916b5f9f323a72d3b01c202cb7ec67e2695e45aaa78f5f",
+    "research/experiments/exp-01-f4-v2/validation-policy-20261212.json": "71abd601fd92935f53bcedcbb41ff6f5f8fee87b5f323237dd6972d2798e8008",
+    "tools/exp-00/f4-v3-local.ts": "7d02592ac8f4bebf3f58e2c46e001eb8315d4dff140acf00005bf46b7b1e88d3",
+    "tools/exp-00/f4-v3-analyze.ts": "198667536f5a895d6014da4671f2089e0e06cf80e9582ef4370bfd19f83f5441",
+    "tools/exp-00/f4-v3-live-metrics.ts": "05bd1107e14606d5b15ddbbe23fdd8116b4e62062ed74f6fb0ecf722d799c423",
+    "tests/unit/experiments/f4-v3-live-metrics.test.ts": "d483dcba980aba023e76f98d0afcabe7bf2e9b07478479c4a634cab24ada9dd7",
+    "docs/research/EXP-01-F4-v3-calibration.md": "6a388e1e363bd455fd74bdb935f67622517accee033a31bf9b1c4eb34e65aea1",
+    "docs/research/EXP-01-F4-v3-calibration-live-verification.json": "e640774cd7612fa38c801f90c54268897faa05cc87f8a468671655f289a125e9",
+    "docs/research/evidence/exp-01-f4-v3-calibration-20261212/audit.mjs": "c14b1753f5b46042b73a40a46d640b27bf35997f1df90c745c083405d5b80117",
+    "research/experiments/exp-01-f4-v2/manifest.json": "4f7734818d4a6bf825721bd1f9c515b2eb2c2299375ce1ec7b47d5402563dfc5",
+    "research/experiments/exp-01-f4-v2/calibration-manifest-refresh-20261212.json": "bc6fc71acfbb924e538306a198df4791bf60549fe331dd09748b8cf25d842bd2"
+  },
+  "historicalManifestSnapshots": [
+    "research/experiments/exp-01-f4-v2/history/before-full-calibration-20261212/eval02-manifest.json",
+    "research/experiments/exp-01-f4-v2/history/before-full-calibration-20261212/f4-manifest.json",
+    "research/experiments/exp-01-f4-v2/history/before-full-calibration-20261212/ds01-manifest.json"
+  ],
+  "paidExecutionFinished": true,
+  "formalCalibrationAcceptanceRecorded": false,
+  "runtimeReadyForMain": false,
+  "experimentFrozen": false
+}

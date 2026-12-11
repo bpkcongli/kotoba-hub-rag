@@ -1,5 +1,7 @@
 # EXP01-F4 — Kandidat router v3 berbasis input dan evidence
 
+Kelanjutan 12 Desember 2026: [kalibrasi penuh v3](EXP-01-F4-v3-calibration.md) telah menyelesaikan discovery dan validation pada 24 kasus DS-01 v4. Grid memilih support 1/sinyal 1/cosine nonaktif; macro-F1 1,00 dan escalation success evidence-driven 3/3 pada kedua cohort. EXP01-F4 DONE setelah [acceptance akhir peneliti](../../research/experiments/exp-01-f4-v2/calibration-final-acceptance-20261212.json) pada 12 Desember 2026; metadata policy PROVISIONAL/default v1. Catatan smoke dan rancangan di bawah mempertahankan kondisi historis sebelum kalibrasi.
+
 Pembaruan binding dan tes nyata, 12 Desember 2026: loader dataset, evaluator dan
 input plan kini memakai DS-01 v4 yang disetujui peneliti. [Tes tiga kasus](EXP-01-F4-v3-three-case-smoke.md)
 mengamati DEEP aktual pada pilot-003/generate, pilot-015/evaluate dan kedua operasi

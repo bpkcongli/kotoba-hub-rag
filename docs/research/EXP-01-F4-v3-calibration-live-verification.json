@@ -1,0 +1,111 @@
+{
+  "task": "EXP01-F4",
+  "recordedAt": "2026-12-11T22:40:01.841Z",
+  "status": "LIVE_ARTIFACTS_VERIFIED",
+  "scriptSha256": "c14b1753f5b46042b73a40a46d640b27bf35997f1df90c745c083405d5b80117",
+  "phases": [
+    {
+      "phase": "discovery",
+      "runId": "v3-discovery-20261212-01",
+      "planSha256": "251cd31ec39a0b740eee2427c56c69433b9c226f49a14767c697f97036d01efc",
+      "snapshotRouter": {
+        "version": "exp01-f4-router-v3",
+        "calibrationStatus": "PROVISIONAL",
+        "minUniqueCandidates": 1,
+        "minSelectedChunks": 1,
+        "minSkillCoverage": 1,
+        "minTargetSelectedSupport": 1,
+        "minWeakestTargetCosine": null,
+        "minInputSignalCount": 1
+      },
+      "initialPairsEqual": 29,
+      "rejectedPairsWithoutRetrieval": 3,
+      "admittedTraceAndResponseValid": 87,
+      "rerankPoolBijectionsVerified": 17,
+      "pathCountersWithinBounds": 29,
+      "retries": 0,
+      "actualAttempts": 209,
+      "generatorTranscripts": 87,
+      "deepExecutionsVerified": 17,
+      "retainedFailures": [
+        {
+          "slotId": "pilot-007:SINGLE_STAGE:1/generate",
+          "executionId": "85c9b161-b0ef-410a-83e1-cfa39c3e55b8",
+          "validation": [
+            {
+              "kind": "generation_validated",
+              "version": "exp01-f3-v1",
+              "validationOrdinal": 1,
+              "outcome": "DOMAIN_INVALID",
+              "reason": "SOURCE_LANGUAGE_INVALID",
+              "questionIndex": 13
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "phase": "validation",
+      "runId": "v3-validation-20261212-01",
+      "planSha256": "8fd6d4ed85b9169a9da3e1475c5f2cabbc1b03f01899146e8b3bd388d84b5e6f",
+      "snapshotRouter": {
+        "version": "exp01-f4-router-v3",
+        "calibrationStatus": "PROVISIONAL",
+        "minUniqueCandidates": 1,
+        "minSelectedChunks": 1,
+        "minSkillCoverage": 1,
+        "minTargetSelectedSupport": 1,
+        "minWeakestTargetCosine": null,
+        "minInputSignalCount": 1
+      },
+      "initialPairsEqual": 29,
+      "rejectedPairsWithoutRetrieval": 3,
+      "admittedTraceAndResponseValid": 87,
+      "rerankPoolBijectionsVerified": 17,
+      "pathCountersWithinBounds": 29,
+      "retries": 0,
+      "actualAttempts": 209,
+      "generatorTranscripts": 87,
+      "deepExecutionsVerified": 17,
+      "retainedFailures": []
+    }
+  ],
+  "uniqueDispatchRequestIds": 192,
+  "uniqueActualAttemptIds": 418,
+  "artifactHashes": {
+    "artifacts/exp-01-f4/v3-discovery-20261212-01/export/eval02-input.json": "d31284eade6a8c55d2625fce501108837d075f05b2fe458580b7f719a7c8390c",
+    "artifacts/exp-01-f4/v3-discovery-20261212-01/export/operation-outcomes.json": "2adddc565d04988a2cb25739e681a122206a2f5593a3c9d2365792dfb3d7ce09",
+    "artifacts/exp-01-f4/v3-discovery-20261212-01/export/terminal-outcomes.json": "f3582d256862b6cbcc21f3c613938e12cb7dbe308cc491d3ef08046bf9769c4c",
+    "artifacts/exp-01-f4/v3-discovery-20261212-01/export/accounting-input.json": "5edf742434f5a9031235bce19107e1580f3eb774c710ec4cff2f2f0bec722499",
+    "artifacts/exp-01-f4/v3-discovery-20261212-01/export/model-calls.json": "a927e5e5495d596579e9d509bb5dbf3864194aab12659b676afa7f62c9f0446a",
+    "artifacts/exp-01-f4/v3-discovery-20261212-01/export/retrieval-traces.json": "5a8e57d2240b2195d35ee25b939813ecd0ce598ebfd1907a585998a697c10b97",
+    "artifacts/exp-01-f4/v3-discovery-20261212-01/export/events.json": "a7c9921d6062361aa443dbd1ffe85a6a7eb863db0550c4418d2279341a80508e",
+    "artifacts/exp-01-f4/v3-discovery-20261212-01/export/generator-transcripts.json": "7055a9e42382ce88c19a96d84f95df296ae341cbf5e83e947951834fdfc330ec",
+    "artifacts/exp-01-f4/v3-discovery-20261212-01/export/reconciliation.json": "fedf40ab2067ac654cc8d8b26b4db03f2949161f9552c3ba1b313a8203b1de7f",
+    "artifacts/exp-01-f4/v3-discovery-20261212-01/plan.json": "afd34214b17191c8843ae93ad6cadfa79e9adc9ae47945b6c2f908a77ba160e2",
+    "artifacts/exp-01-f4/v3-discovery-20261212-01/manifest.json": "de7eeff6f56537fce3885e67691fb1e607ed4b9520dce1b1d1ea15d9724795a5",
+    "artifacts/exp-01-f4/v3-discovery-20261212-01/server-config.json": "6dc92fb6a73c2896108c0172290da69987cde751a199ab697e18b10e1d2be7ba",
+    "artifacts/exp-01-f4/v3-discovery-20261212-01/environment.json": "95e9ca5aa6acd86b06093cbe0800486cad5e6253f95db50f4d34d644005f65a0",
+    "artifacts/exp-01-f4/v3-discovery-20261212-01/researcher-review.json": "fb88578afffba76daa78c9b145cb9defb472b2e7f1b5e3ec7142540f1e4ff1f5",
+    "artifacts/exp-01-f4/v3-discovery-20261212-01/approved-scope.json": "b8bb5614a6c7b4197de8cf0655cbdc6494dc75c7730c5297b25189539a982de0",
+    "artifacts/exp-01-f4/v3-discovery-20261212-01/analysis.json": "ab480762afa28571e68ec4e998bf4d61478863b0c6e58258484709a3887361a2",
+    "artifacts/exp-01-f4/v3-validation-20261212-01/export/eval02-input.json": "7df91a27e9f884fe2facb8a9aecf40bc9c05ee9ddfa86f5100236e87c4c5f012",
+    "artifacts/exp-01-f4/v3-validation-20261212-01/export/operation-outcomes.json": "371d35037e0deeadcad6124a8c2b35001a7121b8fbe82fed3bee6d1cd6b17866",
+    "artifacts/exp-01-f4/v3-validation-20261212-01/export/terminal-outcomes.json": "0119250db0811a036e50bac1f408eb3083daf2376b9e8c6a8ed5ff5060189e3c",
+    "artifacts/exp-01-f4/v3-validation-20261212-01/export/accounting-input.json": "8cc7f65a22fac6e421b28966caa8ebfa714aab0778b8349963a5627d5f0d2acf",
+    "artifacts/exp-01-f4/v3-validation-20261212-01/export/model-calls.json": "247ee2f5354579bc9759fd54f0f5e82dcd370593c62adb0c1a12281c7e02fbb3",
+    "artifacts/exp-01-f4/v3-validation-20261212-01/export/retrieval-traces.json": "5a8e57d2240b2195d35ee25b939813ecd0ce598ebfd1907a585998a697c10b97",
+    "artifacts/exp-01-f4/v3-validation-20261212-01/export/events.json": "477dd0436f086b8db7384cf682d51152a2c828e07ebade98a7c37d121e8ece86",
+    "artifacts/exp-01-f4/v3-validation-20261212-01/export/generator-transcripts.json": "f7cab981c5ab0aff3ffd986902b51dc490de00224f9b550f0990796020a8d17e",
+    "artifacts/exp-01-f4/v3-validation-20261212-01/export/reconciliation.json": "f72215f355afbe6715e489204db115a0d8bbca69fa2d974d11890442394de58a",
+    "artifacts/exp-01-f4/v3-validation-20261212-01/plan.json": "295115c744c9e939f9e4eb6628668aae59b34299e6fe1949ff8b0d1c6d14efd8",
+    "artifacts/exp-01-f4/v3-validation-20261212-01/manifest.json": "2c30ac719ea54d10dba0b19a310ab379f870bcfa638973876d8af42afeeec826",
+    "artifacts/exp-01-f4/v3-validation-20261212-01/server-config.json": "4be5bc3672501d7d0802ed0a2c0567fdfdae9a94fae4de75cdea9407ddb65837",
+    "artifacts/exp-01-f4/v3-validation-20261212-01/environment.json": "1ed858e62e4e699e3303a14a4fe224765a0c46ea3dd447305ab318c99a1e55f1",
+    "artifacts/exp-01-f4/v3-validation-20261212-01/researcher-review.json": "52a5f8fc5a5013688842485ec7e343d0fb7e25111b4e4e827cc50cfc728af8e0",
+    "artifacts/exp-01-f4/v3-validation-20261212-01/approved-scope.json": "68b6e21a5d4d63af1c8a8a4ae75529347c53bb6c901e54f5d06c1e4e0ad65c1b",
+    "artifacts/exp-01-f4/v3-validation-20261212-01/analysis.json": "3cce55c3cd9fddc51a227119ed039ecced4947587c7475984e4f41ec8d1e21bd"
+  },
+  "providerCallsFromAudit": 0,
+  "historicalResultsModified": false
+}
