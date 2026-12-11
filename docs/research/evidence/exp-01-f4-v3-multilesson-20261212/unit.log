@@ -1,0 +1,205 @@
+tests/unit/pipelines/adaptive.test.ts
+✔ ADAPTIVE FAST/DEEP four operations and EN-ID/N5-N4 fixtures use shared generator and terminal schema (11430.474968ms)
+✔ one actual rewrite changes stage2 query only; original filters and domain generation input remain intact (228.420311ms)
+✔ merge interleaves stages, removes duplicate chunks/content, bounds pool, and rejects conflicting identity/scope (0.536609ms)
+✔ cross-encoder mapping is bijective, handles unordered IDs/negative logits and stable ties (0.23929ms)
+✔ deep pool cap and dedup bound actual HF rerank batch attempts (210.490431ms)
+✔ empty and inadequate final evidence produce terminal failure with bounded stages and no generator (519.496024ms)
+✔ rewrite schema failures and 429 stop after one actual call without stage2, fallback or retry (479.457336ms)
+✔ invalid rerank ID/score mapping fails without domain generation (158.515742ms)
+✔ deep config rejects topology/model drift, malformed thresholds and unvalidated frozen claim (0.272964ms)
+✔ rewrite output is parsed strictly, never accepted as arbitrary object or empty query (0.199355ms)
+✔ adaptive trace cannot forge actual path/counters, pool membership or score ranks (201.538099ms)
+✔ partial rerank batch failure retains both attempts and unknown billing, without generator or retry (170.832469ms)
+✔ trace sink failures at rerank/path/terminal leave UNKNOWN without inference replay (576.834649ms)
+✔ invalid requests/corpus and pre-cancellation stop before any inference with terminal records (632.843836ms)
+✔ monotonic budget during stage2 embedding prevents rerank/generation and closes TIMEOUT (155.983281ms)
+✔ execution replay and concurrent invocation cannot exceed one deep sequence (158.995224ms)
+ℹ tests 16
+ℹ suites 0
+ℹ pass 16
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 14934.747737
+
+tests/unit/pipelines/execution.test.ts
+✔ execution policy defaults keep retries opt-in and strict config rejects invalid/extra/overbudget values (1.312728ms)
+✔ schema regeneration is identical across all paths and operations, with unchanged evidence/prompt/model/schema (4907.883653ms)
+✔ provider then schema retry share one global budget; failed usage/cost remain unknown in every path (969.78838ms)
+✔ schema then transient failure does not multiply nested provider/schema budgets (946.029571ms)
+✔ global retry exhaustion preserves final failure and never changes requested mode (825.299342ms)
+✔ query embedding retry stays within one retrieval stage and same hard filters (211.506025ms)
+✔ rerank retries only failed batch; successful batch and stage1 are never repeated (221.744605ms)
+✔ rewrite cannot retry even when provider/schema/global budgets remain (376.753916ms)
+✔ Retry-After and jitter use remaining deadline, and cancellation during backoff prevents new HTTP (455.5891ms)
+✔ Retry-After exceeding deadline is not truncated into another paid call (200.292332ms)
+✔ model call cap allows first call and refuses additional work across generation and deep path (362.541395ms)
+✔ auth/refusal/unknown network and invalid provider output do not trigger transient retry (903.912731ms)
+✔ HF transport failures terminate both RAG modes with one accounted unknown attempt even with retries enabled (510.49907ms)
+✔ HF transient HTTP exhaustion respects retry budget and accounts each actual attempt once (314.894382ms)
+✔ deadline after domain generation prevents success and preserves paid attempt accounting (273.156249ms)
+✔ retry event or terminal sink failure leaves UNKNOWN and does not repeat inference (501.571226ms)
+✔ strict execution events reject forged config/hash, retry kind/reason and legacy versions (215.306081ms)
+✔ mode integrity control refuses baseline semantic calls and cross-execution context before HTTP (211.020393ms)
+ℹ tests 18
+ℹ suites 0
+ℹ pass 18
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 12415.747113
+
+tests/unit/pipelines/locale-guidance.test.ts
+✔ UC-02 locale: full SINGLE_STAGE pipeline locale/level 0 binds global guide and real skill coverage (333.427829ms)
+✔ UC-02 locale: full SINGLE_STAGE pipeline locale/level 1 binds global guide and real skill coverage (234.46884ms)
+✔ UC-02 locale: full SINGLE_STAGE pipeline locale/level 2 binds global guide and real skill coverage (267.245005ms)
+✔ UC-02 locale: full SINGLE_STAGE pipeline locale/level 3 binds global guide and real skill coverage (226.642195ms)
+✔ UC-02 locale: full FAST pipeline locale/level 0 binds global guide and real skill coverage (218.987934ms)
+✔ UC-02 locale: full FAST pipeline locale/level 1 binds global guide and real skill coverage (208.383195ms)
+✔ UC-02 locale: full FAST pipeline locale/level 2 binds global guide and real skill coverage (206.09889ms)
+✔ UC-02 locale: full FAST pipeline locale/level 3 binds global guide and real skill coverage (230.134813ms)
+✔ UC-02 locale: full DEEP pipeline locale/level 0 binds global guide and real skill coverage (219.538921ms)
+✔ UC-02 locale: full DEEP pipeline locale/level 1 binds global guide and real skill coverage (218.669416ms)
+✔ UC-02 locale: full DEEP pipeline locale/level 2 binds global guide and real skill coverage (217.744126ms)
+✔ UC-02 locale: full DEEP pipeline locale/level 3 binds global guide and real skill coverage (256.415605ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2843.433253
+
+tests/unit/pipelines/rag-service.test.ts
+✔ RAG facade dispatches each explicit mode once with the original operation and execution context (1.128632ms)
+✔ an unavailable requested mode fails without invoking another mode (0.232347ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5.614707
+
+tests/unit/pipelines/request-fingerprint.test.ts
+✔ fingerprint preserves the existing canonical digest across key order and Japanese text (0.948283ms)
+✔ fingerprinting rejects non-JSON values before any persistence or inference (0.264618ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 6.18023
+
+tests/unit/pipelines/router-f4-v3.test.ts
+✔ identical sufficient evidence distinguishes conflicting target learner signals from ordinary FAST requests (67.92982ms)
+✔ multi-skill synthesis needs active weaknesses across lessons; catalog size, difficulty, batch size and same-lesson practice alone stay FAST (58.832736ms)
+✔ normalize detects explicit uncertainty in EN/ID/JA, while negated cues, contrast words and length alone stay FAST (76.829242ms)
+✔ evaluate surface mismatch needs composition; short wrong answers and canonical multi-sentence answers stay FAST (102.635923ms)
+✔ normalize and evaluate escalate for distinct catalogue skills across lessons without requiring weak skills or their text-specific signal (204.802764ms)
+✔ multi-lesson requests retain OR behavior for text signals and accept three simultaneous v3 reasons in runtime and replay (160.769906ms)
+✔ actual initial stages persist cross-lesson normalize/evaluate decisions while evaluate retrieval stays on the question skill and old v3 traces remain readable (1007.575076ms)
+✔ recommend uses scoped active needs; unrelated learner signals, identities and experiment metadata do not change routing features (82.698608ms)
+✔ v3 parsers reject leaked labels, impossible operation flags, noncosine, invalid thresholds and all mismatched feature versions (39.577723ms)
+✔ combined signals meet inclusive threshold2; disabling input signals never disables evidence safeguards (39.141243ms)
+✔ input-driven DEEP preserves initial parity, hard filters, budgets, two stages and actual-call accounting; ordinary v3 FAST skips deep calls (687.818661ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2533.599879
+
+tests/unit/pipelines/router-f4.test.ts
+✔ v2 weakest selected skill score has inclusive boundary; v1 default and legacy hash stay unchanged (67.447894ms)
+✔ only selected distinct syllabus content supports targets; guidance/dropped chunks cannot inflate features (190.097587ms)
+✔ missing selected support remains null/zero and empty retrieval has valid seven-reason trace replay (43.70308ms)
+✔ strict v2 config/feature parsing rejects labels, mismatched versions, invalid numbers and HYBRID scores (43.88915ms)
+✔ v2 stage1 parity and actual fixture DEEP obey original filters, budgets, two stages and one rewrite (511.035738ms)
+✔ v2 FAST opt-in records replayable trace and makes no deep calls (205.058377ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1064.62755
+
+tests/unit/pipelines/router.test.ts
+✔ router inclusive threshold boundaries and stricter provisional configurations (129.167519ms)
+✔ empty retrieval, empty selected budget, partial coverage choose DEEP without invented scores (138.054307ms)
+✔ dedup and selected coverage, rather than repeated chunks or raw candidate metadata, drive route (46.6555ms)
+✔ raw cosine/fusion scores and gap are diagnostics without universal confidence thresholds (45.758996ms)
+✔ policy parser rejects invalid, nonfinite, extra and claimed calibrated configurations (0.595609ms)
+✔ feature boundary rejects evaluator labels, missing and inconsistent values rather than coercing zero (48.621677ms)
+✔ conflicting target/context and fixed input overflow reject without a routing decision (44.431499ms)
+✔ ADAPTIVE initial retrieval/context matches SINGLE_STAGE across four operations and locale/level fixtures (3036.860445ms)
+✔ initial helper rejects invalid mode, label leakage and contradictory domain constraints before inference (728.991841ms)
+✔ initial helper emits DEEP for empty or partial evidence without rewrite/rerank/generation (246.586108ms)
+✔ strict route trace rejects forged decisions, thresholds, reason codes, labels and legacy/mode mismatch (121.266093ms)
+✔ policy is validated before calls and snapshotted, cancellation/deadline prevent inference (123.26427ms)
+✔ claimed context coverage must match selected evidence metadata (38.195685ms)
+✔ failed retrieval preserves attempt accounting and has no fabricated route or generation (133.243903ms)
+✔ routing event/span sink failures preserve TRACE_WRITE_FAILED and UNKNOWN without repeating inference (247.631474ms)
+✔ monotonic deadline during embedding stops before routing with unchanged wall clock (135.194542ms)
+ℹ tests 16
+ℹ suites 0
+ℹ pass 16
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5270.393503
+
+tests/unit/pipelines/single-stage.test.ts
+✔ SINGLE_STAGE four operations/EN-ID use one round, shared generator and selected sources (3541.20046ms)
+✔ empty/low evidence closes INSUFFICIENT_EVIDENCE without generator or fallback (371.994763ms)
+✔ fixed input overflow is INVALID_INPUT, not empty success or ungrounded generation (84.456484ms)
+✔ evidence gate counts selected unique chunks after dedup and preserves uncovered skills (85.065099ms)
+✔ unrecorded generator attempts cannot become trace-complete success (161.403701ms)
+✔ request validation, mode, scope size and pinned corpus fail before provider calls (692.178172ms)
+✔ planner parity uses domain fields only and grade scope stays on question skill (74.817282ms)
+✔ embedding failure and Qdrant outage retain failed attempt costs and never retry (175.25806ms)
+✔ schema/domain invalid generator output terminates without schema retry (338.013763ms)
+✔ missing LLM usage keeps all aggregate usage and online total unknown (132.036726ms)
+✔ monotonic deadline stops after embedding or generation even when wall clock is unchanged (231.388537ms)
+✔ unreadable attempt ledger becomes UNKNOWN instead of trace-complete failure (130.43256ms)
+✔ cancelled input stops before embedding; generation timeout aborts and preserves attempts (1174.20403ms)
+✔ fingerprint mismatch, concurrent execution and terminal replay never cause extra calls (194.449544ms)
+✔ sink failure during context or terminal leaves UNKNOWN without mode fallback (377.755006ms)
+✔ evidence policy and trace enforce counts/reasons without pretending score confidence (171.527036ms)
+ℹ tests 16
+ℹ suites 0
+ℹ pass 16
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 7943.393934
+
+tests/unit/experiments/f4-v3-calibration.test.ts
+✔ F4 v3 exact proposed grid has two baselines and six provisional input/evidence policies (2.582265ms)
+✔ F4 v3 replay requires current source/protocol/grid approval before any rows are evaluated (5.474964ms)
+✔ F4 v3 source amendment invalidates the previous design binding and replays the new operation flags with a current synthetic review (10.625628ms)
+✔ F4 v3 retains missing and NONE while exposing DEEP recall and FAST false escalation denominators (1.070172ms)
+✔ F4 v3 equal macro-F1 prefers lower false escalation before complexity and does not impose DEEP quotas (2.709224ms)
+✔ F4 v3 refuses historical/fabricated feature shapes and never fabricates scores for absent classes (2.474282ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 30.288829
+

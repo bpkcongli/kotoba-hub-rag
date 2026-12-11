@@ -78,6 +78,47 @@ await test('F4 v3 replay requires current source/protocol/grid approval before a
   }
 });
 
+await test('F4 v3 source amendment invalidates the previous design binding and replays the new operation flags with a current synthetic review', () => {
+  const previous: unknown = JSON.parse(
+    readFileSync(
+      'docs/research/evidence/exp-01-f4-v3-multilesson-20261212/before/researcher-review.json',
+      'utf8',
+    ),
+  );
+
+  assert.throws(() => parseF4V3DesignReview(previous, f4V3Binding()));
+
+  const result = replayF4V3Candidates(
+    [
+      { unitId: 'ordinary', expected: 'FAST', features },
+      {
+        unitId: 'normalize',
+        expected: 'DEEP',
+        features: { ...features, operation: 'normalize', multiSkillSynthesis: true },
+      },
+      {
+        unitId: 'evaluate',
+        expected: 'DEEP',
+        features: {
+          ...features,
+          operation: 'evaluate',
+          targetSkillCount: 1,
+          coveredSkillCount: 1,
+          multiSkillSynthesis: true,
+        },
+      },
+    ],
+    reviewFixture(),
+  );
+  const candidate = result.candidates.find((row) => row.id === 'v3-support-1-signals-1');
+
+  assert.ok(candidate);
+  assert.deepEqual(candidate.confusionMatrix, {
+    FAST: { FAST: 1, DEEP: 0, MISSING: 0 },
+    DEEP: { FAST: 0, DEEP: 2, MISSING: 0 },
+  });
+});
+
 await test('F4 v3 retains missing and NONE while exposing DEEP recall and FAST false escalation denominators', () => {
   const rows: F4V3ReplayRow[] = [
     { unitId: 'fast', expected: 'FAST', features },

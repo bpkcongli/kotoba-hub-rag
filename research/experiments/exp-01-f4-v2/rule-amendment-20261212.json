@@ -1,0 +1,65 @@
+{
+  "version": "exp01-f4-rule-amendment-v1",
+  "task": "EXP01-F4",
+  "date": "2026-12-12",
+  "recordedAt": "2026-12-11T20:50:31.000Z",
+  "source": "EXPLICIT_USER_REQUIREMENTS_IN_CODEX_SESSION",
+  "policyVersion": "exp01-f4-router-v3",
+  "featureVersion": "exp01-f4-features-v3",
+  "newRouterVersionCreated": false,
+  "requirements": {
+    "normalize": "Recognized uncertainty in note OR >=2 distinct input catalogue skills spanning >=2 lessons.",
+    "evaluate": "Surface mismatch against domain reference AND >=2 sentence segments in source/reference/submission, OR >=2 distinct input catalogue skills spanning >=2 lessons.",
+    "scope": "For normalize/evaluate, skillCode and lessonSlug come from admitted payload.context.catalog without requiring weakSkillCodes. For generate/recommend existing weak-target rules remain.",
+    "retrieval": "Evaluate keeps its single question.skillCode retrieval filter and targetSkillCount; catalogue breadth affects the input reasoning flag only.",
+    "configuration": "OR semantics at default v3 minInputSignalCount=1. Existing grid controls min2/DISABLED remain explicit ablations; max3 simultaneous signals is supported without adding a threshold3 grid candidate."
+  },
+  "implementationAuthorized": true,
+  "priorDesignBinding": {
+    "protocolSha256": "de493937707fb6349c863c1347ff5d788caadb1638c1e8e358444a9d9551fd0a",
+    "gridSha256": "55eb01233476a0e6406c62f6c614818c74611c03ff84af9e3e0795c9af351f8b",
+    "sourceSha256": "c85e05d150d358acea7097b2bab77ecbd4580da1b2b9de1c65aa60bac2372190"
+  },
+  "currentDesignBinding": {
+    "protocolSha256": "f1c8d6fe664343d750ac09ab5b44efc73902f736cafa3b3413c4919f60764e55",
+    "gridSha256": "55eb01233476a0e6406c62f6c614818c74611c03ff84af9e3e0795c9af351f8b",
+    "sourceSha256": "35493269689c749e7d73610191a21b72db2de52fec80b3ac025d99912d9cb45b"
+  },
+  "priorDesignReview": "research/experiments/exp-01-f4-v2/researcher-review.json",
+  "currentReplayReviewStatus": "PREVIOUS_BINDING_REJECTED_REVIEW_REFRESH_REQUIRED_BEFORE_CALIBRATION",
+  "historicalApprovalsRewritten": false,
+  "beforeSnapshots": {
+    "docs/research/evidence/exp-01-f4-v3-multilesson-20261212/before/manifest.json": "f89aee60d827fa01898f73bcdccfd7cd7a44f47a7204a898ded879659a22a355",
+    "docs/research/evidence/exp-01-f4-v3-multilesson-20261212/before/protocol.json": "de493937707fb6349c863c1347ff5d788caadb1638c1e8e358444a9d9551fd0a",
+    "docs/research/evidence/exp-01-f4-v3-multilesson-20261212/before/researcher-review.json": "e165f84d6944ea7c605d7e2ccad485d28355d52b45585d3b113ea2d8988a747e",
+    "docs/research/evidence/exp-01-f4-v3-multilesson-20261212/before/router-f4-v3.test.ts": "416869c2eea43ab838bcf02f4368cb7ecb43b0e2d28ad3ba87cd186e25025184",
+    "docs/research/evidence/exp-01-f4-v3-multilesson-20261212/before/router-input.ts": "71028c0a0fbf59233c27b06d8797e5a0e588b1739d7be0a31cbeee20cc67c54b",
+    "docs/research/evidence/exp-01-f4-v3-multilesson-20261212/before/router.ts": "03ce5b821fb1fcab7c12cb4ce04b47aaa2be33b1d182dda5e2a35d97378accb6",
+    "docs/research/evidence/exp-01-f4-v3-multilesson-20261212/before/routing-v1.ts": "144d5dde2968bf87e686bc3311549c225cfa21c585b49fd9465f022292febd2c"
+  },
+  "datasetPath": "research/datasets/ds-01-v4/pilot.json",
+  "datasetSha256": "eff987e8cadb48018ceebe82bc85a9f9514b088fab2c5c4d21a108cfb1ab2de1",
+  "reviewSha256": "c7151d78e4cb8e04af8c90bb512e5d28fb4f5be01140d673b25962db3086b150",
+  "unchangedApprovedDatasetLabelsRequiringReview": [
+    {
+      "caseId": "pilot-021",
+      "operation": "normalize",
+      "datasetExpectedRoute": "FAST",
+      "inputEscalationAtThreshold1": true
+    },
+    {
+      "caseId": "pilot-023",
+      "operation": "normalize",
+      "datasetExpectedRoute": "FAST",
+      "inputEscalationAtThreshold1": true
+    }
+  ],
+  "datasetV4BoundToRunner": false,
+  "activeDefaultPolicyPromoted": false,
+  "routerCalibrated": false,
+  "actualPilotReplayExecuted": false,
+  "pilotRunAuthorized": false,
+  "paidExecutionAuthorized": false,
+  "providerCalls": 0,
+  "databaseWrites": 0
+}

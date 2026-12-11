@@ -9,6 +9,7 @@ import {
   secondSkill,
 } from '@tests/__fixtures__/context-fixture';
 import { admit, clock, requestFor, signal } from '@tests/__fixtures__/generation-fixture';
+import { hit } from '@tests/__fixtures__/retrieval-fixture';
 import { trace } from '@tests/__fixtures__/single-stage-fixture';
 import type { Requests } from '@/contracts/types';
 import {
@@ -18,7 +19,9 @@ import {
 import { parseTraceEvent } from '@/modules/observability/application/events';
 import { buildContext } from '@/modules/rag/application/context/builder';
 import { createAdaptiveRunner } from '@/modules/rag/application/pipelines/adaptive';
+import { createAdaptiveInitialStage } from '@/modules/rag/application/pipelines/adaptive-initial';
 import { readDeepPolicy } from '@/modules/rag/application/pipelines/deep-config';
+import { retrievalPlan } from '@/modules/rag/application/pipelines/retrieval-plan';
 import { createQueryRewriter } from '@/modules/rag/application/pipelines/rewrite';
 import {
   extractReasoningRouterFeatures,
@@ -189,6 +192,204 @@ await test('evaluate surface mismatch needs composition; short wrong answers and
   assert.equal(features('evaluate', request).compositionalAnswer, false);
 });
 
+await test('normalize and evaluate escalate for distinct catalogue skills across lessons without requiring weak skills or their text-specific signal', () => {
+  for (const operation of ['normalize', 'evaluate'] as const) {
+    const request = requestFor(operation);
+    const first = request.payload.context.catalog[0];
+
+    assert.ok(first);
+
+    request.payload.context.weakSkillCodes = [];
+    request.payload.context.masteredSkillCodes = [];
+    request.payload.context.recentMistakes = [];
+
+    if ('note' in request.payload) {
+      request.payload.note = 'I recognize this pattern.';
+    }
+    if ('question' in request.payload) {
+      request.payload.userAnswer.normalizedKanji = request.payload.question.referenceAnswer;
+    }
+
+    // Lesson understanding entries alone are not participating catalogue skills.
+    request.payload.context.lessonUnderstanding.push({ lessonSlug: 'other-lesson', level: 1 });
+
+    assert.equal(
+      routeInitialEvidence(policy(), features(operation, request)).initialDecision,
+      'FAST',
+    );
+
+    request.payload.context.catalog.push({ ...first, skillCode: secondSkill });
+
+    assert.equal(
+      routeInitialEvidence(policy(), features(operation, request)).initialDecision,
+      'FAST',
+    );
+
+    const second = request.payload.context.catalog[1];
+
+    assert.ok(second);
+
+    second.lessonSlug = 'other-lesson';
+    const extracted = features(operation, request);
+    const decision = routeInitialEvidence(policy(), extracted);
+
+    assert.equal(extracted.multiSkillSynthesis, true);
+    assert.equal(extracted.ambiguousNote, false);
+    assert.equal(extracted.compositionalAnswer, false);
+    assert.equal(extracted.targetSkillCount, operation === 'evaluate' ? 1 : 2);
+    assert.deepEqual(decision, {
+      initialDecision: 'DEEP',
+      reasons: ['INPUT_MULTI_SKILL_SYNTHESIS'],
+    });
+    assert.deepEqual(replay(policy(), extracted), decision);
+
+    const poisoned = structuredClone(request);
+    poisoned.experiment = { experiment_id: 'PRIVATE', case_id: 'FAST', repetition: 99 };
+    poisoned.payload.metadata.userId = 'PRIVATE_LEARNER';
+
+    assert.deepEqual(features(operation, poisoned), extracted);
+    assert.throws(() =>
+      extractRouterInputSignals(operation, request, [first.skillCode, first.skillCode]),
+    );
+
+    // Duplicate skill IDs cannot manufacture a cross-lesson request.
+    second.skillCode = first.skillCode;
+
+    assert.throws(() => features(operation, request));
+  }
+});
+
+await test('multi-lesson requests retain OR behavior for text signals and accept three simultaneous v3 reasons in runtime and replay', () => {
+  for (const operation of ['normalize', 'evaluate'] as const) {
+    const request = requestFor(operation);
+    const first = request.payload.context.catalog[0];
+
+    assert.ok(first);
+
+    request.payload.context.catalog.push({
+      ...first,
+      skillCode: secondSkill,
+      lessonSlug: 'other-lesson',
+    });
+    request.payload.context.weakSkillCodes = [first.skillCode];
+    request.payload.context.masteredSkillCodes = [first.skillCode];
+
+    if ('note' in request.payload) {
+      request.payload.note = 'Saya masih ragu saat memakai pola ini.';
+    }
+    if ('question' in request.payload) {
+      request.payload.question.sourceSentence = 'I am a student. I study every day.';
+      request.payload.question.referenceAnswer = '私は学生です。毎日勉強します。';
+      request.payload.userAnswer.normalizedKana = 'がくせいです。まいにちべんきょうします。';
+      request.payload.userAnswer.normalizedKanji = null;
+    }
+
+    const extracted = features(operation, request);
+    const decision = routeInitialEvidence(policy(), extracted);
+
+    assert.deepEqual(decision.reasons, [
+      'INPUT_MULTI_SKILL_SYNTHESIS',
+      'INPUT_CONFLICTING_LEARNER_SIGNALS',
+      operation === 'normalize' ? 'INPUT_AMBIGUOUS_NOTE' : 'INPUT_COMPOSITIONAL_ANSWER',
+    ]);
+    assert.equal(decision.initialDecision, 'DEEP');
+    assert.deepEqual(replay(policy(), extracted), decision);
+    assert.deepEqual(replay(policy({ ADAPTIVE_MIN_INPUT_SIGNAL_COUNT: '2' }), extracted), decision);
+  }
+});
+
+await test('actual initial stages persist cross-lesson normalize/evaluate decisions while evaluate retrieval stays on the question skill and old v3 traces remain readable', async (t) => {
+  for (const operation of ['normalize', 'evaluate'] as const) {
+    const state = await setupAdaptive(t, {
+      operation,
+      fast: true,
+      points: (index) => [
+        hit(index, 2, 0.8, { skill_codes: [skill, secondSkill], jlpt_level: 'JLPT_N5' }),
+      ],
+    });
+    const request = state.request;
+    const first = request.payload.context.catalog[0];
+
+    assert.ok(first);
+
+    request.payload.context.catalog.push({
+      ...first,
+      skillCode: secondSkill,
+      lessonSlug: 'other-lesson',
+    });
+    request.payload.context.weakSkillCodes = [];
+    request.payload.context.masteredSkillCodes = [];
+    request.payload.context.recentMistakes = [];
+
+    if ('note' in request.payload) {
+      request.payload.note = 'I recognize this pattern.';
+    }
+    if ('question' in request.payload) {
+      request.payload.userAnswer.normalizedKanji = request.payload.question.referenceAnswer;
+    }
+
+    const id = await admit(state.observations, operation, request);
+    const initial = createAdaptiveInitialStage(
+      state.index,
+      state.stage,
+      state.build,
+      state.observations,
+      policy(),
+      clock,
+    );
+
+    const result = await initial(operation, request, {
+      executionId: id,
+      signal,
+      deadlineAt: request.deadline_at,
+    });
+    const events = await trace(state.directory, id);
+    const route = events.find((event) => event.data.kind === 'routing_decided');
+
+    assert.ok(route?.data.kind === 'routing_decided');
+    const routeData = route.data;
+
+    assert.deepEqual(route.data.reasons, ['INPUT_MULTI_SKILL_SYNTHESIS']);
+    assert.equal(route.data.initialDecision, 'DEEP');
+    assert.deepEqual(result.plan, retrievalPlan(operation, request));
+    assert.deepEqual(
+      result.plan.filter.skillCodes,
+      operation === 'evaluate' ? [first.skillCode] : [first.skillCode, secondSkill],
+    );
+    assert.equal(state.requests.generation.length, 0);
+    assert.doesNotThrow(() =>
+      parseTraceEvent({
+        ...route,
+        data: {
+          ...routeData,
+          features: {
+            ...routeData.features,
+            conflictingLearnerSignals: true,
+            ambiguousNote: operation === 'normalize',
+            compositionalAnswer: operation === 'evaluate',
+          },
+          reasons: [
+            'INPUT_MULTI_SKILL_SYNTHESIS',
+            'INPUT_CONFLICTING_LEARNER_SIGNALS',
+            operation === 'normalize' ? 'INPUT_AMBIGUOUS_NOTE' : 'INPUT_COMPOSITIONAL_ANSWER',
+          ],
+        },
+      }),
+    );
+    assert.doesNotThrow(() =>
+      parseTraceEvent({
+        ...route,
+        data: {
+          ...routeData,
+          features: { ...routeData.features, multiSkillSynthesis: false },
+          initialDecision: 'FAST',
+          reasons: ['INITIAL_EVIDENCE_SUFFICIENT'],
+        },
+      }),
+    );
+  }
+});
+
 await test('recommend uses scoped active needs; unrelated learner signals, identities and experiment metadata do not change routing features', () => {
   const request = ragRequest('recommend');
   request.payload.context.weakSkillCodes = [skill, secondSkill];
@@ -224,6 +425,7 @@ await test('v3 parsers reject leaked labels, impossible operation flags, noncosi
     { note: 'private' },
     { ambiguousNote: true },
     { compositionalAnswer: true },
+    { multiSkillSynthesis: true },
     { scoreType: 'rrf_k60_zero_based' },
   ]) {
     assert.throws(() => parseRouterFeatures({ ...extracted, ...extra }));

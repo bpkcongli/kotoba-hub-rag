@@ -1,5 +1,44 @@
 # EXP01-F4 — Kandidat router v3 berbasis input dan evidence
 
+Amendemen aturan 12 Desember 2026: sesuai requirement pengguna, `multiSkillSynthesis`
+juga berlaku pada normalize/evaluate dengan sedikitnya dua skill unik dari
+`payload.context.catalog` yang tersebar pada sedikitnya dua lesson. Weak skills
+tidak menjadi syarat untuk dua operasi ini. Policy tetap `exp01-f4-router-v3`
+dan fitur tetap `exp01-f4-features-v3`; tidak ada versi router baru.
+
+Dengan default parameter v3 `minInputSignalCount=1`, normalize menjadi DEEP jika
+ada ketidakpastian **atau** kebutuhan lintas lesson; evaluate menjadi DEEP jika
+ada perbedaan permukaan beserta ≥2 segmen kalimat **atau** kebutuhan lintas lesson.
+Gate evidence dan konflik learner yang sudah ada tetap dapat memicu DEEP.
+Threshold 2 dan DISABLED tetap merupakan kontrol ablasi eksplisit pada grid lama,
+bukan konfigurasi untuk aturan OR yang diminta. Default service tetap router v1.
+
+Evaluate tetap melakukan retrieval hanya untuk `question.skillCode`. Katalog
+request dipakai untuk sinyal penalaran, bukan untuk memperluas filter retrieval.
+Parser runtime dan parser trace independen menerima flag lintas lesson pada
+evaluate dengan `targetSkillCount=1`; jumlah itu tetap menghitung target retrieval.
+Trace v3 lama tetap terbaca dengan nilai fitur yang dahulu dicatat.
+
+[Audit input v4](EXP-01-F4-v3-multilesson-input-audit.json) menemukan perubahan
+flag pada tujuh operasi, tanpa membuat fitur retrieval atau skor pilot sintetis.
+Normalize pilot-021 dan pilot-023 kini memenuhi gate input DEEP, sedangkan label
+v4 yang telah disetujui masih FAST. Dataset/review tidak diedit pada task router;
+perbedaan tersebut perlu ditinjau sebelum binding v4. Tidak ada macro-F1 baru.
+
+Source/protocol berubah secara semantik. Review desain 10 Desember tetap menjadi
+bukti historis dan ditolak oleh guard hash saat dipakai terhadap source saat ini.
+[Catatan amendemen](../../research/experiments/exp-01-f4-v2/rule-amendment-20261212.json)
+dan [verifikasi terbaru](EXP-01-F4-v3-multilesson-verification.json) memisahkan
+requirement implementasi pengguna dari review binding replay yang perlu diperbarui.
+Pernyataan persetujuan dan hasil 10 Desember di bawah berlaku pada snapshot lama.
+
+Verifikasi amendemen meluluskan 105 test pipeline/replay terkait, 11 test router
+terarah yang dijalankan ulang setelah perapian tipe fixture, dan enam integrasi
+ADP-02 dengan Qdrant sementara. Typecheck, lint, dependency boundaries, kontrak,
+build dan format berkas TypeScript terdampak lulus pada Node 24.22.1; pin 24.22.3
+belum diuji. Integrasi memakai provider fixture dan cleanup berhasil. Tidak ada
+paid call, metrik kualitas/pilot baru, atau klaim full suite repository lulus.
+
 Pembaruan 12 Desember 2026: [DS-01 v4](DS-01-v4-input-revision.md) merevisi input
 berdasarkan 14 keputusan operasi yang dibuka kembali oleh peneliti. Seluruh 24
 case v4 telah disetujui peneliti, tetapi binding v4 belum dipromosikan ke runner/evaluator;
@@ -25,7 +64,8 @@ evidence v2 dan menambahkan extractor input murni sebelum keputusan routing.
 
 | Sinyal | Kondisi yang diamati | Pengaman FAST |
 | --- | --- | --- |
-| `multiSkillSynthesis` | Generate dengan questionCount ≥2 atau recommend, sedikitnya dua weak target skill yang tersebar pada sedikitnya dua lesson | Ukuran katalog, jumlah soal, atau beberapa skill dalam satu lesson saja tidak memicu sinyal |
+| `multiSkillSynthesis` (generate/recommend) | Generate dengan questionCount ≥2 atau recommend, sedikitnya dua weak target skill yang tersebar pada sedikitnya dua lesson | Ukuran katalog, jumlah soal, atau beberapa skill dalam satu lesson saja tidak memicu sinyal |
+| `multiSkillSynthesis` (normalize/evaluate) | Sedikitnya dua skill unik pada katalog request yang tersebar pada sedikitnya dua lesson, tanpa syarat weak/mastered | Beberapa skill dalam satu lesson atau tambahan `lessonUnderstanding` saja tidak cukup; retrieval evaluate tetap hanya skill soal |
 | `conflictingLearnerSignals` | Mastered target skill juga muncul sebagai weak skill atau recent mistake | Hanya target planner; konflik di luar scope tidak memicu sinyal; profil tidak dimutasi |
 | `ambiguousNote` | Normalize dengan penanda ketidakpastian eksplisit EN/ID/JA | Panjang note dan kata kontras saja tidak memicu; negasi umum seperti “tidak pernah bingung” dan “not at all confused” ditangani |
 | `compositionalAnswer` | Evaluate dengan perbedaan permukaan jawaban terhadap reference domain serta ≥2 segmen kalimat pada source/reference/jawaban | Perbedaan jawaban saja tidak memicu; jawaban sama setelah normalisasi spasi/tanda baca tetap tanpa sinyal; singkatan umum seperti Mr./Dr. tidak dihitung sebagai kalimat tambahan |
@@ -56,8 +96,10 @@ ADAPTIVE_MIN_INPUT_SIGNAL_COUNT=1
 ```
 
 Ini kandidat awal PROVISIONAL, belum parameter pilihan pilot. Minimum sinyal
-menerima `1`, `2`, atau `DISABLED`. Operasi hanya dapat mengaktifkan sinyal konflik
-ditambah satu sinyal khusus operasi, sehingga nilai 3/4 ditolak. Jika jumlah
+menerima `1`, `2`, atau `DISABLED`. Normalize/evaluate kini dapat mengaktifkan
+tiga sinyal sekaligus: lintas lesson, konflik learner dan sinyal teks operasi.
+Pilihan threshold pada grid tetap 1/2/DISABLED; nilai 3/4 tetap di luar konfigurasi
+yang disetujui sebelumnya, bukan karena tiga sinyal mustahil. Jika jumlah
 sinyal mencapai minimum secara inklusif, seluruh alasan input aktif dicatat dalam
 urutan tetap. Gate evidence tetap independen: input yang sederhana tetap DEEP
 jika evidence tidak mencukupi, termasuk saat sinyal input dinonaktifkan.

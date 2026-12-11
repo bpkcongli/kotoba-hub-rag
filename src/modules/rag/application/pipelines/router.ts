@@ -282,7 +282,8 @@ export function parseRouterFeatures(value: unknown): RouterFeatures {
       ((value.ambiguousNote && value.operation !== 'normalize') ||
         (value.compositionalAnswer && value.operation !== 'evaluate') ||
         (value.multiSkillSynthesis &&
-          (!['generate', 'recommend'].includes(value.operation) || value.targetSkillCount < 2))))
+          value.operation !== 'evaluate' &&
+          value.targetSkillCount < 2)))
   ) {
     throw new GenerationError('INVALID_INPUT');
   }

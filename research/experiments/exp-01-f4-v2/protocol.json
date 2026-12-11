@@ -1,7 +1,7 @@
 {
   "version": "exp01-f4-protocol-v2",
   "task": "EXP01-F4",
-  "date": "2026-12-10",
+  "date": "2026-12-12",
   "status": "PROPOSED_NOT_CALIBRATED",
   "researcherAccepted": false,
   "calibrationStatus": "UNCALIBRATED",
@@ -15,7 +15,8 @@
       "allowlisted operation-specific runtime primitives",
       "planner targetSkillCodes",
       "stage1 candidates metadata and raw cosine",
-      "selected context chunk IDs"
+      "selected context chunk IDs",
+      "admitted context.catalog skillCode and lessonSlug for evaluate/normalize input scope; does not expand retrieval filters"
     ],
     "minTargetSelectedSupport": "Minimum distinct contentChecksum count among selected non-rubric chunks for each target skill; zero if any target lacks support",
     "weakestTargetBestSelectedCosine": "Minimum across targets of maximum raw cosine among selected non-rubric chunks supporting each target; null if any target lacks support",
@@ -29,11 +30,11 @@
       "case/request/learner identifiers"
     ],
     "interpretation": "Deterministic input signals are reasoning proxies; not proof of semantic ambiguity/conflict, quality or calibrated probability.",
-    "multiSkillSynthesis": "Generate with questionCount >=2 or recommend: >=2 weak target skills across >=2 lessonSlug values; target count alone does not trigger this flag.",
+    "multiSkillSynthesis": "Generate with questionCount >=2 or recommend: >=2 weak planner-target skills across >=2 lessons. Normalize or evaluate: >=2 distinct skills in the admitted request context.catalog across >=2 lessonSlug values, independent of weakSkillCodes. Evaluate retrieval remains scoped to question.skillCode; targetSkillCount still counts retrieval targets.",
     "conflictingLearnerSignals": "Any operation: runtime mastered target skill overlaps runtime weak target skills or recent mistakes. No learner identifier or evaluator field.",
     "ambiguousNote": "Normalize only: explicit bounded EN/ID/JA uncertainty patterns in runtime note, with specified negation guards. Ordinary note length does not trigger this flag.",
     "compositionalAnswer": "Evaluate only: no surface-equivalent user normalized answer to runtime domain question.referenceAnswer AND >=2 clauses in runtime source sentence/reference answer/user normalized answer. The operation contract referenceAnswer is allowed domain input; dataset evaluator answer keys are forbidden.",
-    "inputSignalCount": "Sum of four booleans; operation guards allow at most conflict plus one operation-specific signal (0..2). minInputSignalCount supports null,1,2; values3/4 rejected.",
+    "inputSignalCount": "Sum of four booleans. Normalize/evaluate can have up to3 simultaneous signals (cross-lesson + scoped learner conflict + operation text signal); generate/recommend up to2. Existing experimental grid and config keep minInputSignalCount null,1,2; no threshold3/4 is added. Default/candidate threshold1 implements OR; threshold2 and disabled remain explicit ablation controls.",
     "limitations": [
       "Signals are deterministic proxies; semantic ambiguity/conflict and equivalent Japanese answers remain imperfectly captured.",
       "Finite lexical cues and clause segmentation have false positives/negatives; synthetic fixture passage is not measured DEEP recall.",
@@ -175,7 +176,7 @@
   "implementationAuthorized": true,
   "candidatePolicyPath": "research/experiments/exp-01-f4-v2/candidate-policy.json",
   "priorEvidence": "exp-01-f4-v1 validation macro-F1 0.355556; DEEP recall 1/17. Historical results and approvals remain unchanged.",
-  "requestInterpretation": "Permintaan 10 Desember mengizinkan implementasi kandidat. Threshold belum dipilih dan rancangan baru belum disetujui untuk kalibrasi atau panggilan berbayar.",
+  "requestInterpretation": "Permintaan 10 Desember mengizinkan implementasi kandidat. Threshold belum dipilih dan rancangan baru belum disetujui untuk kalibrasi atau panggilan berbayar. Amendemen 12 Desember meminta tambahan lintas lesson untuk normalize/evaluate dalam router v3 yang sama, sebelum binding v4. Implementasi offline diotorisasi; review hash source/protocol baru tetap diperlukan sebelum replay kalibrasi, tanpa izin run berbayar atau binding dataset baru.",
   "mainProtocol": {
     "pilotSeparateCases": 24,
     "mainUniqueCases": 120,
@@ -194,5 +195,6 @@
     ],
     "primaryOutcomesUnchanged": true,
     "generatorPromptSchemaUnchanged": true
-  }
+  },
+  "ruleAmendment": "research/experiments/exp-01-f4-v2/rule-amendment-20261212.json"
 }

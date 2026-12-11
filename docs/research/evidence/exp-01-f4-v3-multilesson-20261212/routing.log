@@ -1,0 +1,19 @@
+✔ identical sufficient evidence distinguishes conflicting target learner signals from ordinary FAST requests (122.775848ms)
+✔ multi-skill synthesis needs active weaknesses across lessons; catalog size, difficulty, batch size and same-lesson practice alone stay FAST (90.561836ms)
+✔ normalize detects explicit uncertainty in EN/ID/JA, while negated cues, contrast words and length alone stay FAST (82.86833ms)
+✔ evaluate surface mismatch needs composition; short wrong answers and canonical multi-sentence answers stay FAST (85.000558ms)
+✔ normalize and evaluate escalate for distinct catalogue skills across lessons without requiring weak skills or their text-specific signal (157.660283ms)
+✔ multi-lesson requests retain OR behavior for text signals and accept three simultaneous v3 reasons in runtime and replay (160.258167ms)
+✔ actual initial stages persist cross-lesson normalize/evaluate decisions while evaluate retrieval stays on the question skill and old v3 traces remain readable (886.487947ms)
+✔ recommend uses scoped active needs; unrelated learner signals, identities and experiment metadata do not change routing features (131.272114ms)
+✔ v3 parsers reject leaked labels, impossible operation flags, noncosine, invalid thresholds and all mismatched feature versions (89.364585ms)
+✔ combined signals meet inclusive threshold2; disabling input signals never disables evidence safeguards (105.365972ms)
+✔ input-driven DEEP preserves initial parity, hard filters, budgets, two stages and actual-call accounting; ordinary v3 FAST skips deep calls (1228.057601ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3146.398395

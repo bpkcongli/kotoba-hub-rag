@@ -1,0 +1,827 @@
+{
+  "task": "EXP01-F4",
+  "date": "2026-12-12",
+  "policyVersion": "exp01-f4-router-v3",
+  "featureVersion": "exp01-f4-features-v3",
+  "status": "INPUT_ONLY_DIAGNOSTIC_NOT_ROUTING_CALIBRATION",
+  "binding": {
+    "protocolSha256": "f1c8d6fe664343d750ac09ab5b44efc73902f736cafa3b3413c4919f60764e55",
+    "gridSha256": "55eb01233476a0e6406c62f6c614818c74611c03ff84af9e3e0795c9af351f8b",
+    "sourceSha256": "35493269689c749e7d73610191a21b72db2de52fec80b3ac025d99912d9cb45b"
+  },
+  "datasetPath": "research/datasets/ds-01-v4/pilot.json",
+  "datasetSha256": "eff987e8cadb48018ceebe82bc85a9f9514b088fab2c5c4d21a108cfb1ab2de1",
+  "reviewSha256": "c7151d78e4cb8e04af8c90bb512e5d28fb4f5be01140d673b25962db3086b150",
+  "operationCount": 29,
+  "changedInputSignals": [
+    {
+      "caseId": "pilot-011",
+      "operation": "evaluate",
+      "datasetExpectedRoute": "DEEP",
+      "retrievalTargetSkillCount": 1,
+      "before": {
+        "operation": "evaluate",
+        "multiSkillSynthesis": false,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": true
+      },
+      "after": {
+        "operation": "evaluate",
+        "multiSkillSynthesis": true,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": true
+      },
+      "inputEscalationAtThreshold1": true
+    },
+    {
+      "caseId": "pilot-012",
+      "operation": "evaluate",
+      "datasetExpectedRoute": "DEEP",
+      "retrievalTargetSkillCount": 1,
+      "before": {
+        "operation": "evaluate",
+        "multiSkillSynthesis": false,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": true
+      },
+      "after": {
+        "operation": "evaluate",
+        "multiSkillSynthesis": true,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": true
+      },
+      "inputEscalationAtThreshold1": true
+    },
+    {
+      "caseId": "pilot-016",
+      "operation": "evaluate",
+      "datasetExpectedRoute": "DEEP",
+      "retrievalTargetSkillCount": 1,
+      "before": {
+        "operation": "evaluate",
+        "multiSkillSynthesis": false,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": true
+      },
+      "after": {
+        "operation": "evaluate",
+        "multiSkillSynthesis": true,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": true
+      },
+      "inputEscalationAtThreshold1": true
+    },
+    {
+      "caseId": "pilot-019",
+      "operation": "normalize",
+      "datasetExpectedRoute": "DEEP",
+      "retrievalTargetSkillCount": 4,
+      "before": {
+        "operation": "normalize",
+        "multiSkillSynthesis": false,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": true,
+        "compositionalAnswer": false
+      },
+      "after": {
+        "operation": "normalize",
+        "multiSkillSynthesis": true,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": true,
+        "compositionalAnswer": false
+      },
+      "inputEscalationAtThreshold1": true
+    },
+    {
+      "caseId": "pilot-020",
+      "operation": "normalize",
+      "datasetExpectedRoute": "DEEP",
+      "retrievalTargetSkillCount": 4,
+      "before": {
+        "operation": "normalize",
+        "multiSkillSynthesis": false,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": true,
+        "compositionalAnswer": false
+      },
+      "after": {
+        "operation": "normalize",
+        "multiSkillSynthesis": true,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": true,
+        "compositionalAnswer": false
+      },
+      "inputEscalationAtThreshold1": true
+    },
+    {
+      "caseId": "pilot-021",
+      "operation": "normalize",
+      "datasetExpectedRoute": "FAST",
+      "retrievalTargetSkillCount": 3,
+      "before": {
+        "operation": "normalize",
+        "multiSkillSynthesis": false,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": false
+      },
+      "after": {
+        "operation": "normalize",
+        "multiSkillSynthesis": true,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": false
+      },
+      "inputEscalationAtThreshold1": true
+    },
+    {
+      "caseId": "pilot-023",
+      "operation": "normalize",
+      "datasetExpectedRoute": "FAST",
+      "retrievalTargetSkillCount": 4,
+      "before": {
+        "operation": "normalize",
+        "multiSkillSynthesis": false,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": false
+      },
+      "after": {
+        "operation": "normalize",
+        "multiSkillSynthesis": true,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": false
+      },
+      "inputEscalationAtThreshold1": true
+    }
+  ],
+  "expectedFastWithInputEscalation": [
+    {
+      "caseId": "pilot-021",
+      "operation": "normalize",
+      "datasetExpectedRoute": "FAST",
+      "retrievalTargetSkillCount": 3,
+      "before": {
+        "operation": "normalize",
+        "multiSkillSynthesis": false,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": false
+      },
+      "after": {
+        "operation": "normalize",
+        "multiSkillSynthesis": true,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": false
+      },
+      "inputEscalationAtThreshold1": true
+    },
+    {
+      "caseId": "pilot-023",
+      "operation": "normalize",
+      "datasetExpectedRoute": "FAST",
+      "retrievalTargetSkillCount": 4,
+      "before": {
+        "operation": "normalize",
+        "multiSkillSynthesis": false,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": false
+      },
+      "after": {
+        "operation": "normalize",
+        "multiSkillSynthesis": true,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": false
+      },
+      "inputEscalationAtThreshold1": true
+    }
+  ],
+  "rows": [
+    {
+      "caseId": "pilot-001",
+      "operation": "generate",
+      "datasetExpectedRoute": "FAST",
+      "retrievalTargetSkillCount": 1,
+      "before": {
+        "operation": "generate",
+        "multiSkillSynthesis": false,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": false
+      },
+      "after": {
+        "operation": "generate",
+        "multiSkillSynthesis": false,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": false
+      },
+      "inputEscalationAtThreshold1": false
+    },
+    {
+      "caseId": "pilot-002",
+      "operation": "generate",
+      "datasetExpectedRoute": "FAST",
+      "retrievalTargetSkillCount": 1,
+      "before": {
+        "operation": "generate",
+        "multiSkillSynthesis": false,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": false
+      },
+      "after": {
+        "operation": "generate",
+        "multiSkillSynthesis": false,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": false
+      },
+      "inputEscalationAtThreshold1": false
+    },
+    {
+      "caseId": "pilot-003",
+      "operation": "generate",
+      "datasetExpectedRoute": "DEEP",
+      "retrievalTargetSkillCount": 4,
+      "before": {
+        "operation": "generate",
+        "multiSkillSynthesis": true,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": false
+      },
+      "after": {
+        "operation": "generate",
+        "multiSkillSynthesis": true,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": false
+      },
+      "inputEscalationAtThreshold1": true
+    },
+    {
+      "caseId": "pilot-004",
+      "operation": "generate",
+      "datasetExpectedRoute": "DEEP",
+      "retrievalTargetSkillCount": 4,
+      "before": {
+        "operation": "generate",
+        "multiSkillSynthesis": true,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": false
+      },
+      "after": {
+        "operation": "generate",
+        "multiSkillSynthesis": true,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": false
+      },
+      "inputEscalationAtThreshold1": true
+    },
+    {
+      "caseId": "pilot-005",
+      "operation": "generate",
+      "datasetExpectedRoute": "DEEP",
+      "retrievalTargetSkillCount": 3,
+      "before": {
+        "operation": "generate",
+        "multiSkillSynthesis": true,
+        "conflictingLearnerSignals": true,
+        "ambiguousNote": false,
+        "compositionalAnswer": false
+      },
+      "after": {
+        "operation": "generate",
+        "multiSkillSynthesis": true,
+        "conflictingLearnerSignals": true,
+        "ambiguousNote": false,
+        "compositionalAnswer": false
+      },
+      "inputEscalationAtThreshold1": true
+    },
+    {
+      "caseId": "pilot-006",
+      "operation": "generate",
+      "datasetExpectedRoute": "DEEP",
+      "retrievalTargetSkillCount": 2,
+      "before": {
+        "operation": "generate",
+        "multiSkillSynthesis": true,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": false
+      },
+      "after": {
+        "operation": "generate",
+        "multiSkillSynthesis": true,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": false
+      },
+      "inputEscalationAtThreshold1": true
+    },
+    {
+      "caseId": "pilot-007",
+      "operation": "generate",
+      "datasetExpectedRoute": "DEEP",
+      "retrievalTargetSkillCount": 4,
+      "before": {
+        "operation": "generate",
+        "multiSkillSynthesis": true,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": false
+      },
+      "after": {
+        "operation": "generate",
+        "multiSkillSynthesis": true,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": false
+      },
+      "inputEscalationAtThreshold1": true
+    },
+    {
+      "caseId": "pilot-009",
+      "operation": "evaluate",
+      "datasetExpectedRoute": "FAST",
+      "retrievalTargetSkillCount": 1,
+      "before": {
+        "operation": "evaluate",
+        "multiSkillSynthesis": false,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": false
+      },
+      "after": {
+        "operation": "evaluate",
+        "multiSkillSynthesis": false,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": false
+      },
+      "inputEscalationAtThreshold1": false
+    },
+    {
+      "caseId": "pilot-010",
+      "operation": "evaluate",
+      "datasetExpectedRoute": "FAST",
+      "retrievalTargetSkillCount": 1,
+      "before": {
+        "operation": "evaluate",
+        "multiSkillSynthesis": false,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": false
+      },
+      "after": {
+        "operation": "evaluate",
+        "multiSkillSynthesis": false,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": false
+      },
+      "inputEscalationAtThreshold1": false
+    },
+    {
+      "caseId": "pilot-011",
+      "operation": "evaluate",
+      "datasetExpectedRoute": "DEEP",
+      "retrievalTargetSkillCount": 1,
+      "before": {
+        "operation": "evaluate",
+        "multiSkillSynthesis": false,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": true
+      },
+      "after": {
+        "operation": "evaluate",
+        "multiSkillSynthesis": true,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": true
+      },
+      "inputEscalationAtThreshold1": true
+    },
+    {
+      "caseId": "pilot-012",
+      "operation": "evaluate",
+      "datasetExpectedRoute": "DEEP",
+      "retrievalTargetSkillCount": 1,
+      "before": {
+        "operation": "evaluate",
+        "multiSkillSynthesis": false,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": true
+      },
+      "after": {
+        "operation": "evaluate",
+        "multiSkillSynthesis": true,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": true
+      },
+      "inputEscalationAtThreshold1": true
+    },
+    {
+      "caseId": "pilot-013",
+      "operation": "evaluate",
+      "datasetExpectedRoute": "FAST",
+      "retrievalTargetSkillCount": 1,
+      "before": {
+        "operation": "evaluate",
+        "multiSkillSynthesis": false,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": false
+      },
+      "after": {
+        "operation": "evaluate",
+        "multiSkillSynthesis": false,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": false
+      },
+      "inputEscalationAtThreshold1": false
+    },
+    {
+      "caseId": "pilot-014",
+      "operation": "evaluate",
+      "datasetExpectedRoute": "FAST",
+      "retrievalTargetSkillCount": 1,
+      "before": {
+        "operation": "evaluate",
+        "multiSkillSynthesis": false,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": false
+      },
+      "after": {
+        "operation": "evaluate",
+        "multiSkillSynthesis": false,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": false
+      },
+      "inputEscalationAtThreshold1": false
+    },
+    {
+      "caseId": "pilot-015",
+      "operation": "evaluate",
+      "datasetExpectedRoute": "DEEP",
+      "retrievalTargetSkillCount": 1,
+      "before": {
+        "operation": "evaluate",
+        "multiSkillSynthesis": false,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": true
+      },
+      "after": {
+        "operation": "evaluate",
+        "multiSkillSynthesis": false,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": true
+      },
+      "inputEscalationAtThreshold1": true
+    },
+    {
+      "caseId": "pilot-016",
+      "operation": "evaluate",
+      "datasetExpectedRoute": "DEEP",
+      "retrievalTargetSkillCount": 1,
+      "before": {
+        "operation": "evaluate",
+        "multiSkillSynthesis": false,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": true
+      },
+      "after": {
+        "operation": "evaluate",
+        "multiSkillSynthesis": true,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": true
+      },
+      "inputEscalationAtThreshold1": true
+    },
+    {
+      "caseId": "pilot-017",
+      "operation": "normalize",
+      "datasetExpectedRoute": "FAST",
+      "retrievalTargetSkillCount": 1,
+      "before": {
+        "operation": "normalize",
+        "multiSkillSynthesis": false,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": false
+      },
+      "after": {
+        "operation": "normalize",
+        "multiSkillSynthesis": false,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": false
+      },
+      "inputEscalationAtThreshold1": false
+    },
+    {
+      "caseId": "pilot-017",
+      "operation": "recommend",
+      "datasetExpectedRoute": "FAST",
+      "retrievalTargetSkillCount": 1,
+      "before": {
+        "operation": "recommend",
+        "multiSkillSynthesis": false,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": false
+      },
+      "after": {
+        "operation": "recommend",
+        "multiSkillSynthesis": false,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": false
+      },
+      "inputEscalationAtThreshold1": false
+    },
+    {
+      "caseId": "pilot-018",
+      "operation": "normalize",
+      "datasetExpectedRoute": "FAST",
+      "retrievalTargetSkillCount": 1,
+      "before": {
+        "operation": "normalize",
+        "multiSkillSynthesis": false,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": false
+      },
+      "after": {
+        "operation": "normalize",
+        "multiSkillSynthesis": false,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": false
+      },
+      "inputEscalationAtThreshold1": false
+    },
+    {
+      "caseId": "pilot-018",
+      "operation": "recommend",
+      "datasetExpectedRoute": "FAST",
+      "retrievalTargetSkillCount": 1,
+      "before": {
+        "operation": "recommend",
+        "multiSkillSynthesis": false,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": false
+      },
+      "after": {
+        "operation": "recommend",
+        "multiSkillSynthesis": false,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": false
+      },
+      "inputEscalationAtThreshold1": false
+    },
+    {
+      "caseId": "pilot-019",
+      "operation": "normalize",
+      "datasetExpectedRoute": "DEEP",
+      "retrievalTargetSkillCount": 4,
+      "before": {
+        "operation": "normalize",
+        "multiSkillSynthesis": false,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": true,
+        "compositionalAnswer": false
+      },
+      "after": {
+        "operation": "normalize",
+        "multiSkillSynthesis": true,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": true,
+        "compositionalAnswer": false
+      },
+      "inputEscalationAtThreshold1": true
+    },
+    {
+      "caseId": "pilot-019",
+      "operation": "recommend",
+      "datasetExpectedRoute": "DEEP",
+      "retrievalTargetSkillCount": 4,
+      "before": {
+        "operation": "recommend",
+        "multiSkillSynthesis": true,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": false
+      },
+      "after": {
+        "operation": "recommend",
+        "multiSkillSynthesis": true,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": false
+      },
+      "inputEscalationAtThreshold1": true
+    },
+    {
+      "caseId": "pilot-020",
+      "operation": "normalize",
+      "datasetExpectedRoute": "DEEP",
+      "retrievalTargetSkillCount": 4,
+      "before": {
+        "operation": "normalize",
+        "multiSkillSynthesis": false,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": true,
+        "compositionalAnswer": false
+      },
+      "after": {
+        "operation": "normalize",
+        "multiSkillSynthesis": true,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": true,
+        "compositionalAnswer": false
+      },
+      "inputEscalationAtThreshold1": true
+    },
+    {
+      "caseId": "pilot-020",
+      "operation": "recommend",
+      "datasetExpectedRoute": "DEEP",
+      "retrievalTargetSkillCount": 4,
+      "before": {
+        "operation": "recommend",
+        "multiSkillSynthesis": true,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": false
+      },
+      "after": {
+        "operation": "recommend",
+        "multiSkillSynthesis": true,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": false
+      },
+      "inputEscalationAtThreshold1": true
+    },
+    {
+      "caseId": "pilot-021",
+      "operation": "normalize",
+      "datasetExpectedRoute": "FAST",
+      "retrievalTargetSkillCount": 3,
+      "before": {
+        "operation": "normalize",
+        "multiSkillSynthesis": false,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": false
+      },
+      "after": {
+        "operation": "normalize",
+        "multiSkillSynthesis": true,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": false
+      },
+      "inputEscalationAtThreshold1": true
+    },
+    {
+      "caseId": "pilot-021",
+      "operation": "recommend",
+      "datasetExpectedRoute": "DEEP",
+      "retrievalTargetSkillCount": 3,
+      "before": {
+        "operation": "recommend",
+        "multiSkillSynthesis": true,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": false
+      },
+      "after": {
+        "operation": "recommend",
+        "multiSkillSynthesis": true,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": false
+      },
+      "inputEscalationAtThreshold1": true
+    },
+    {
+      "caseId": "pilot-022",
+      "operation": "normalize",
+      "datasetExpectedRoute": "FAST",
+      "retrievalTargetSkillCount": 2,
+      "before": {
+        "operation": "normalize",
+        "multiSkillSynthesis": false,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": false
+      },
+      "after": {
+        "operation": "normalize",
+        "multiSkillSynthesis": false,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": false
+      },
+      "inputEscalationAtThreshold1": false
+    },
+    {
+      "caseId": "pilot-022",
+      "operation": "recommend",
+      "datasetExpectedRoute": "FAST",
+      "retrievalTargetSkillCount": 2,
+      "before": {
+        "operation": "recommend",
+        "multiSkillSynthesis": false,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": false
+      },
+      "after": {
+        "operation": "recommend",
+        "multiSkillSynthesis": false,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": false
+      },
+      "inputEscalationAtThreshold1": false
+    },
+    {
+      "caseId": "pilot-023",
+      "operation": "normalize",
+      "datasetExpectedRoute": "FAST",
+      "retrievalTargetSkillCount": 4,
+      "before": {
+        "operation": "normalize",
+        "multiSkillSynthesis": false,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": false
+      },
+      "after": {
+        "operation": "normalize",
+        "multiSkillSynthesis": true,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": false
+      },
+      "inputEscalationAtThreshold1": true
+    },
+    {
+      "caseId": "pilot-023",
+      "operation": "recommend",
+      "datasetExpectedRoute": "DEEP",
+      "retrievalTargetSkillCount": 4,
+      "before": {
+        "operation": "recommend",
+        "multiSkillSynthesis": true,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": false
+      },
+      "after": {
+        "operation": "recommend",
+        "multiSkillSynthesis": true,
+        "conflictingLearnerSignals": false,
+        "ambiguousNote": false,
+        "compositionalAnswer": false
+      },
+      "inputEscalationAtThreshold1": true
+    }
+  ],
+  "historicalDesignReviewRejectedByCurrentSourceGuard": true,
+  "actualInitialRoutingMeasured": false,
+  "syntheticRetrievalFeaturesFabricated": false,
+  "actualPilotReplayExecuted": false,
+  "measuredRoutingMacroF1": null,
+  "providerCalls": 0,
+  "databaseWrites": 0
+}

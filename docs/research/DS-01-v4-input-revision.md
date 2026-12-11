@@ -1,5 +1,12 @@
 # DS-01 v4 — Revisi input pilot setelah review routing
 
+Catatan aturan router, 12 Desember 2026: [amendemen v3 lintas lesson](EXP-01-F4-router-v3.md)
+mengaktifkan gate input lintas lesson pada normalize/evaluate. Input dan approval
+24 case v4 di laporan ini dipertahankan; label FAST untuk normalize pilot-021 dan
+pilot-023 kini berbeda dari gate input DEEP aturan terbaru. Dua label tersebut
+perlu ditinjau sebelum binding v4. Approval dataset tetap merujuk byte yang telah
+disetujui, bukan perubahan label otomatis untuk menyesuaikan hasil router.
+
 Tanggal: 12 Desember 2026. Task: DS-01 / EXP01-F4. Status: seluruh 24 case
 disetujui peneliti untuk pilot; binding runner/evaluator v4 belum diaktifkan. Dependensi: DS-01 v3, kontrak
 CON-01/API-01, corpus evaluasi `uc-02-rubric-v3`, dan desain router v3 existing.

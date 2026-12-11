@@ -82,11 +82,16 @@ export function extractRouterInputSignals(
   const weakLessons = new Set(
     catalog.filter((skill) => weak.has(skill.skillCode)).map((skill) => skill.lessonSlug),
   );
+  // Evaluate retrieves only question.skillCode. Its reasoning signal, like normalize,
+  // describes the admitted input catalogue without widening the retrieval scope.
+  const inputSkills = new Map(context.catalog.map((skill) => [skill.skillCode, skill]));
+  const inputLessons = new Set([...inputSkills.values()].map((skill) => skill.lessonSlug));
   const multiSkillSynthesis =
-    (operation === 'recommend' ||
-      (operation === 'generate' && 'questionCount' in payload && payload.questionCount >= 2)) &&
-    weak.size >= 2 &&
-    weakLessons.size >= 2;
+    operation === 'evaluate' || operation === 'normalize'
+      ? inputSkills.size >= 2 && inputLessons.size >= 2
+      : (operation === 'recommend' || ('questionCount' in payload && payload.questionCount >= 2)) &&
+        weak.size >= 2 &&
+        weakLessons.size >= 2;
   const conflictingLearnerSignals = [...mastered].some(
     (skill) => weak.has(skill) || recent.has(skill),
   );

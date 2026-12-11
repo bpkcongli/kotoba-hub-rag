@@ -1,0 +1,148 @@
+{
+  "version": "exp01-f4-v3-multilesson-verification-v1",
+  "task": "EXP01-F4",
+  "recordedAt": "2026-12-11T20:50:31.000Z",
+  "status": "V3_RULE_AMENDMENT_OFFLINE_VERIFIED_UNCALIBRATED",
+  "policyVersion": "exp01-f4-router-v3",
+  "featureVersion": "exp01-f4-features-v3",
+  "node": "v24.22.1",
+  "pinnedNode": "24.22.3",
+  "pinnedNodeVerified": false,
+  "binding": {
+    "protocolSha256": "f1c8d6fe664343d750ac09ab5b44efc73902f736cafa3b3413c4919f60764e55",
+    "gridSha256": "55eb01233476a0e6406c62f6c614818c74611c03ff84af9e3e0795c9af351f8b",
+    "sourceSha256": "35493269689c749e7d73610191a21b72db2de52fec80b3ac025d99912d9cb45b"
+  },
+  "ruleAmendment": "research/experiments/exp-01-f4-v2/rule-amendment-20261212.json",
+  "checks": [
+    {
+      "name": "unit",
+      "exitCode": 0,
+      "passed": 105,
+      "evidence": "docs/research/evidence/exp-01-f4-v3-multilesson-20261212/unit.log",
+      "sha256": "ea393f3f7d418eeed97c3fdbfd8751f4cbae886ac013c53be66a6195a2a2ef26",
+      "scope": "All nine pipeline unit files plus replay; fresh routing run follows fixture type/curly cleanup. Other suites unchanged."
+    },
+    {
+      "name": "routing",
+      "exitCode": 0,
+      "passed": 11,
+      "evidence": "docs/research/evidence/exp-01-f4-v3-multilesson-20261212/routing.log",
+      "sha256": "7930bbe0c816add94032e4de3683c108a7df8ffb793b60c6e86e53b183c9db66"
+    },
+    {
+      "name": "replay",
+      "exitCode": 0,
+      "passed": 6,
+      "evidence": "docs/research/evidence/exp-01-f4-v3-multilesson-20261212/replay.log",
+      "sha256": "3d4c43a0dddad6d9697d11c1e3e41f1f34feb5613a6c1dd45fd173b5294d27cd"
+    },
+    {
+      "name": "integration",
+      "exitCode": 0,
+      "passed": 6,
+      "evidence": "docs/research/evidence/exp-01-f4-v3-multilesson-20261212/integration.log",
+      "sha256": "9a67ae6175b1e5400d4c976e0a10d0d8d1d6cbd43e29ab19f62427a705d622d7"
+    },
+    {
+      "name": "typecheck",
+      "exitCode": 0,
+      "passed": null,
+      "evidence": "docs/research/evidence/exp-01-f4-v3-multilesson-20261212/typecheck.log",
+      "sha256": "15aad52618d9e2ed18984ff05780bdd0c217d5eb9254d51656da475b06c2c66c"
+    },
+    {
+      "name": "lint",
+      "exitCode": 0,
+      "passed": null,
+      "evidence": "docs/research/evidence/exp-01-f4-v3-multilesson-20261212/lint.log",
+      "sha256": "7a98bf6b182b66c2d94298ad79c4ae4046afbdae4d257ec332a000107d47f53f"
+    },
+    {
+      "name": "boundaries",
+      "exitCode": 0,
+      "passed": null,
+      "evidence": "docs/research/evidence/exp-01-f4-v3-multilesson-20261212/boundaries.log",
+      "sha256": "f45b5dbca978d3b1a45907c4848f5e750c2ea7650d2a51acdaa4f39542c4edab"
+    },
+    {
+      "name": "contracts",
+      "exitCode": 0,
+      "passed": null,
+      "evidence": "docs/research/evidence/exp-01-f4-v3-multilesson-20261212/contracts.log",
+      "sha256": "038f7a4022efe3cd7370df1729c089935f272f2f5177dc41508f990adacfe0b8"
+    },
+    {
+      "name": "build",
+      "exitCode": 0,
+      "passed": null,
+      "evidence": "docs/research/evidence/exp-01-f4-v3-multilesson-20261212/build.log",
+      "sha256": "98fc9f74af460e987965f00c13a0c385f47fde2189b2e8b9c275a7901a110bd2"
+    },
+    {
+      "name": "format",
+      "exitCode": 0,
+      "passed": null,
+      "evidence": "docs/research/evidence/exp-01-f4-v3-multilesson-20261212/format.log",
+      "sha256": "17aa973d3f004560237d9a95171210b0671deff23d61628eecf7322ff5938f20"
+    }
+  ],
+  "integration": {
+    "task": "ADP-02",
+    "startedAt": "2026-12-11T20:48:14.383Z",
+    "project": "adp02-1203905-4bd55dcb",
+    "server": {
+      "title": "qdrant - vector search engine",
+      "version": "1.20.2",
+      "commit": "23065a0bf6857c3e5da45f6c8939cc746cc0580e"
+    },
+    "clientVersion": "1.20.0",
+    "completedAt": "2026-12-11T20:48:22.107Z",
+    "exitCode": 0,
+    "cleanupSucceeded": true,
+    "image": "qdrant/qdrant:v1.20.2@sha256:c5e32ee251293d2e1f4dd34890ad75eeee5a4f3821a121d6d8b7e4323448b386",
+    "platform": "linux/amd64",
+    "loopbackOnly": true,
+    "newProviderCalls": 0
+  },
+  "inputAudit": "docs/research/EXP-01-F4-v3-multilesson-input-audit.json",
+  "changedInputSignalOperations": 7,
+  "expectedFastWithInputEscalation": [
+    {
+      "caseId": "pilot-021",
+      "operation": "normalize"
+    },
+    {
+      "caseId": "pilot-023",
+      "operation": "normalize"
+    }
+  ],
+  "inputAuditIsMeasuredRoutingOrQuality": false,
+  "actualPilotReplayExecuted": false,
+  "newPilotMacroF1": null,
+  "newPilotEscalationSuccess": null,
+  "historicalDesignReviewAcceptedForCurrentBinding": false,
+  "historicalRunResultsOrApprovalsModified": false,
+  "datasetInputAndLabelsModified": false,
+  "runnerEvaluatorBoundToV4": false,
+  "defaultPolicy": "adp-01-router-v1",
+  "defaultPolicyPromoted": false,
+  "maxStages": 2,
+  "maxActualRewriteCalls": 1,
+  "paidExecutionAuthorized": false,
+  "providerCalls": 0,
+  "databaseWrites": 0,
+  "independentCodeReviewCompleted": false,
+  "verificationLimits": [
+    "Tests use provider fixtures; no new live inference or measured pilot quality.",
+    "Full repository suite/check not rerun; selected pipeline/replay, integration, typecheck, lint, boundaries, contracts, build and format checks passed.",
+    "Review agent lacked filesystem tools; no independent source review is claimed."
+  ],
+  "environment": "Initial sandbox Docker access was denied before startup. Authorized local temporary Qdrant retry completed and cleanup succeeded.",
+  "datasetApprovalVerificationAfterAmendment": {
+    "command": "node --import tsx tools/ds-01/verify-v4.mjs",
+    "exitCode": 0,
+    "approvedCases": 24,
+    "originalApprovalArtifactRewritten": false
+  }
+}

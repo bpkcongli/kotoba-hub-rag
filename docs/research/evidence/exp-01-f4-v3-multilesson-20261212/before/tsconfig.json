@@ -1,0 +1,4 @@
+{
+  "extends": "../../../../../tsconfig.json",
+  "include": ["router-f4-v3.test.ts", "router-input.ts", "router.ts", "routing-v1.ts"]
+}
