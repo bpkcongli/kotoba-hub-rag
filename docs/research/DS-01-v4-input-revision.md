@@ -1,14 +1,16 @@
 # DS-01 v4 — Revisi input pilot setelah review routing
 
 Catatan aturan router, 12 Desember 2026: [amendemen v3 lintas lesson](EXP-01-F4-router-v3.md)
-mengaktifkan gate input lintas lesson pada normalize/evaluate. Input dan approval
-24 case v4 di laporan ini dipertahankan; label FAST untuk normalize pilot-021 dan
-pilot-023 kini berbeda dari gate input DEEP aturan terbaru. Dua label tersebut
-perlu ditinjau sebelum binding v4. Approval dataset tetap merujuk byte yang telah
-disetujui, bukan perubahan label otomatis untuk menyesuaikan hasil router.
+mengaktifkan gate input lintas lesson pada normalize/evaluate. Sesuai instruksi
+peneliti berikutnya, label normalize pilot-021 dan pilot-023 dikoreksi dari FAST
+menjadi DEEP karena katalog masing-masing memuat beberapa skill dari dua lesson.
+[Acceptance amendemen](../../research/datasets/ds-01-v4/normalize-route-acceptance-20261212.json)
+mengikat dua perubahan label/alasan ini pada checksum terbaru dan mempertahankan
+catatan approval sebelumnya. Input runtime dan baris review peneliti tetap.
 
 Tanggal: 12 Desember 2026. Task: DS-01 / EXP01-F4. Status: seluruh 24 case
-disetujui peneliti untuk pilot; binding runner/evaluator v4 belum diaktifkan. Dependensi: DS-01 v3, kontrak
+disetujui peneliti untuk pilot; binding offline runner/evaluator v4 telah diaktifkan
+atas instruksi terbaru. Dependensi: DS-01 v3, kontrak
 CON-01/API-01, corpus evaluasi `uc-02-rubric-v3`, dan desain router v3 existing.
 
 Peneliti telah melengkapi [review v4](../../research/datasets/ds-01-v4/review.json)
@@ -27,12 +29,15 @@ dipertahankan bersama manifest/protokol evaluator sebelum pembukaan review.
 
 Input baru disimpan pada [pilot v4](../../research/datasets/ds-01-v4/pilot.json),
 dengan profil, schema, reference, qrels provisional, dan [catatan revisi](../../research/datasets/ds-01-v4/revision.json).
-Pilot v3 tetap identik dengan snapshot yang mendasari run historis. V4 belum
-dipromosikan ke runner/evaluator; plan baru memerlukan pembaruan binding ke v4.
-Persetujuan konfigurasi instrumen sebelumnya tetap tercatat dalam snapshot,
-sedangkan protokol aktif masih mengarah ke v3 yang review-nya dibuka kembali,
-dengan status `PENDING_DATASET_REVIEW`. Approval kasus v4 tidak otomatis memindahkan
-binding instrumen atau memberikan scope/budget run baru. Hasil, biaya, failure,
+Pilot v3 tetap identik dengan snapshot yang mendasari run historis.
+[Catatan binding v4](../../research/evaluation/eval-02-v1/dataset-v4-binding-20261212.json)
+mencatat instruksi eksplisit peneliti untuk memindahkan loader dataset/evaluator
+dan input plan baru ke v4. Persetujuan konfigurasi instrumen sebelumnya tetap
+tercatat dalam snapshot; amendemen binding mengikat dataset/review terbaru tanpa
+rating manusia atau approval desain kalibrasi baru. Plan offline kembali dapat
+dibentuk (72 parent/96 operasi); eksekusinya tetap memerlukan scope tersendiri.
+Tes terbatas tiga kasus menggunakan kandidat router v3, terpisah dari full cohort
+dan pemilihan threshold. Hasil, biaya, failure,
 trace, plan, dan laporan eksperimen lama tidak dihitung ulang dengan label baru.
 
 | Case/operasi | Perubahan input dan acuan penilaian | Expected route disetujui |
@@ -49,17 +54,21 @@ trace, plan, dan laporan eksperimen lama tidak dihitung ulang dengan label baru.
 | 019/recommend | Tambah weak skill `n5_desire_tai` dari lesson keinginan/ajakan pada profil awal | DEEP |
 | 020/normalize | Note menyatakan keraguan memilih こと atau の; pengenalan pola tetap dibedakan dari penguasaan | DEEP |
 | 020/recommend | Tambah weak skill `n4_to_omou` dari lesson kutipan pada profil awal | DEEP |
+| 021/normalize | Katalog existing memuat beberapa skill dari dua lesson; label diselaraskan atas instruksi peneliti setelah amendemen router v3 | DEEP |
 | 021/recommend | Tambah weak skill `n4_to_omou` dari lesson berbeda | DEEP |
+| 023/normalize | Katalog existing memuat beberapa skill dari dua lesson; kontrol injeksi tetap berlaku | DEEP |
 | 023/recommend | Tambah weak skill `n5_verb_purpose_ni_iku` dari lesson berbeda | DEEP |
 
-Tinjauan per operasi juga menetapkan normalize 021 dan 023 menjadi FAST.
-Note 021 menyatakan secara langsung pengenalan bentuk kini dan belum mempelajari
-lampau. Note 023 memuat dua klaim ajakan eksplisit serta instruksi asing yang
-tetap harus diperlakukan sebagai data. Kontrol terhadap injeksi dan larangan
-mutasi mastery berlaku pada kedua route. AMBIGUOUS/EXTREME tidak otomatis
-mewajibkan tahap retrieval tambahan. Revisi ini mengubah dua label route pada
-v4; seluruh label complexity tetap. Kasus 006 dan operasi di luar 12 case yang
-ditugaskan dipertahankan.
+Tinjauan awal menetapkan normalize 021 dan 023 menjadi FAST berdasarkan aturan
+sebelum amendemen. Instruksi terbaru mengoreksi keduanya menjadi DEEP berdasarkan
+katalog lintas lesson, tanpa menambah penanda ketidakpastian pada note. Note 021
+tetap menyatakan pengenalan bentuk kini dan belum mempelajari lampau. Note 023
+tetap memuat dua klaim ajakan serta instruksi asing yang diperlakukan sebagai data.
+Kontrol injeksi dan larangan mutasi mastery berlaku pada kedua route.
+AMBIGUOUS/EXTREME tidak otomatis mewajibkan DEEP; seluruh label complexity tetap.
+Snapshot sebelum koreksi disimpan pada `history/before-normalize-route-20261212`.
+Net perubahan expected route terhadap v3 kini kosong; perubahan FAST→DEEP
+terhadap v4 sebelumnya dicatat pada acceptance amendemen. Kasus lain tetap.
 
 COMPLEX, AMBIGUOUS, dan EXTREME menggambarkan karakter kasus, sedangkan kebutuhan
 route dinilai per operasi. Keterlihatan sinyal pada extractor v3 merupakan
@@ -89,7 +98,7 @@ keluaran model dari run baru.
 
 Jumlah tetap 24 case/32 operasi, dua case per sel use case × complexity,
 18 N5/6 N4 dan 12 EN/12 ID. Dua expected-rejection parent dan tiga child tetap
-dipertahankan. Distribusi label route v4 adalah 14 FAST/15 DEEP/3 NONE; distribusi
+dipertahankan. Distribusi label route v4 adalah 12 FAST/17 DEEP/3 NONE; distribusi
 ini tidak menjadi target kuota. ID case/profile/family dipertahankan. Kombinasi
 skill serta payload lama dan baru harus masuk audit overlap DS-02; main belum ada.
 Qrels tambahan hanya kandidat sumber eligible yang sudah terpetakan pada corpus
@@ -119,6 +128,20 @@ dari aktivasi instrumen, kalibrasi router, freeze dan otorisasi run berbayar.
 [Checks approval](DS-01-v4-approval-checks.json) mencatat verifikasi tersebut,
 12 test DS-01, `eval02:verify`, lint dan format yang lulus. Keputusan, notes dan
 timestamp tiap case dari peneliti dipertahankan.
+
+[Verifikasi koreksi normalize](DS-01-v4-normalize-route-verification.json)
+memeriksa checksum acceptance terbaru, sinyal lintas lesson pada kedua operasi,
+serta perbandingan dengan snapshot yang membatasi perubahan pilot pada dua label
+dan alasan normalize. Bukti audit/approval terdahulu tetap historis; koreksi ini
+tidak menghasilkan skor routing, inference baru, atau binding v4.
+
+Pembaruan berikutnya: [verifikasi binding](DS-01-v4-binding-verification-20261212.json)
+memeriksa aktivasi v4, approval 24 kasus, dan plan offline 72 parent/96 operasi.
+[Binding EVAL-01](EVAL-01-v4-binding-verification-20261212.json) dan
+[EVAL-02](EVAL-02A-v4-binding-verification-20261212.json) memakai dataset terbaru
+dengan formula metrik tetap. Status binding pending pada laporan terdahulu
+merujuk snapshot sebelum aktivasi ini. [Tes nyata tiga kasus](EXP-01-F4-v3-three-case-smoke.md)
+dijalankan dengan consent dan batas biaya tersendiri, sebelum kalibrasi penuh.
 
 [Catatan checks](DS-01-v4-checks.json) mencatat 12 test DS-01, delapan test router
 v3, lima test replay, typecheck, lint dan format yang lulus pada Node 24.22.1

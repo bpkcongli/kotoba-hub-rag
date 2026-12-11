@@ -56,7 +56,7 @@ const report = {
 const encoded = JSON.stringify(report, null, 2) + '\n';
 
 if (process.argv.includes('--write')) {
-  await writeFile('docs/research/DS-01-verification-v3.json', encoded);
+  await writeFile('docs/research/DS-01-verification-v4-active.json', encoded);
 }
 
 console.log(encoded);

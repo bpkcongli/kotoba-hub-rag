@@ -36,20 +36,7 @@
     "pilot-021": "n4_to_omou",
     "pilot-023": "n5_verb_purpose_ni_iku"
   },
-  "routeLabelChanges": [
-    {
-      "caseId": "pilot-021",
-      "operation": "normalize",
-      "from": "DEEP",
-      "to": "FAST"
-    },
-    {
-      "caseId": "pilot-023",
-      "operation": "normalize",
-      "from": "DEEP",
-      "to": "FAST"
-    }
-  ],
+  "routeLabelChanges": [],
   "rationale": "Input diperbaiki sesuai kekurangan yang ditinjau peneliti. Route dinilai per operasi; complexity bukan jaminan DEEP. Heuristik v3 dipakai sebagai pemeriksaan keterlihatan sinyal, bukan ground truth atau bukti manfaat DEEP.",
   "profileChanges": "Kedua child onboarding tetap memakai snapshot context yang identik, tanpa chaining. Penambahan katalog untuk recommend juga terlihat oleh normalize, tetapi tidak menambah expected claims yang tidak disebut note.",
   "provisionalQrels": "Qrels lama dipertahankan; kandidat tambahan diambil dari sumber eligible pada index/corpus existing. Review kasus v4 disetujui peneliti; adjudikasi qrels final tetap gate terpisah.",
@@ -80,7 +67,7 @@
   "indexChanged": false,
   "runtimeRouterChanged": false,
   "historicalResultsModified": false,
-  "activeRunnerPromoted": false,
+  "activeRunnerPromoted": true,
   "researcherApprovalClaimed": true,
   "providerCalls": 0,
   "databaseWrites": 0,
@@ -148,5 +135,7 @@
       "contentChecksum": "5e60f35d320898c4b0fa65f2f174ad659141f182d292c55e3496182460e3783d"
     }
   ],
-  "caseReviewAcceptance": "research/datasets/ds-01-v4/case-review-acceptance-20261212.json"
+  "caseReviewAcceptance": "research/datasets/ds-01-v4/normalize-route-acceptance-20261212.json",
+  "normalizeRouteAmendment": "research/datasets/ds-01-v4/normalize-route-acceptance-20261212.json",
+  "activeBindingRecord": "research/evaluation/eval-02-v1/dataset-v4-binding-20261212.json"
 }

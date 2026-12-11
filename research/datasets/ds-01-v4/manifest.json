@@ -50,10 +50,10 @@
     "research/datasets/ds-01-v3/review-reopening-20261212.json": "8c8269f50856be419dcfb4c17d554cf20c62a7c2e034d1a673ec497e974b69ae",
     "research/datasets/ds-01-v4/dataset.schema.json": "5473bb066bc1aaee66ef0795f640c9131f873393641ce73ae5b1c8d96df61d64",
     "research/datasets/ds-01-v4/evidence-map.json": "782d78fe7215b050d23a602123407d4abcaf78233743f239a8b1eaad4dbb33f8",
-    "research/datasets/ds-01-v4/pilot.json": "eff987e8cadb48018ceebe82bc85a9f9514b088fab2c5c4d21a108cfb1ab2de1",
+    "research/datasets/ds-01-v4/pilot.json": "ea479dde520e019e3d93f17a42e777c2ca3144486cdb57ed4be8817c449fdec7",
     "research/datasets/ds-01-v4/profiles.json": "1f240955d60cbaf426926a87052f9f92b8e9ab7215ef26506b6bef238fca3964",
     "research/datasets/ds-01-v4/review.json": "c7151d78e4cb8e04af8c90bb512e5d28fb4f5be01140d673b25962db3086b150",
-    "research/datasets/ds-01-v4/revision.json": "51067e48832e8d60fcb6860f0210e44968d7f60530c8fdc32dac375cd0b7f0c6",
+    "research/datasets/ds-01-v4/revision.json": "b4f9fa4e7645c9c64a23d0e6245b8cad3ec7c23edb1f215f9ec5ac442e72f332",
     "research/datasets/ds-01-v4/rubric.json": "5bca9533a34760d29cabfe87ac05f9fc4e9f0bc1842936340afb147585100a81",
     "research/rubrics/uc-02-v3/bundle.json": "e437414b83779a496a2f937174db96f199c1e1b84cfe77dace94e4e618d02adf",
     "research/rubrics/uc-02-v3/guidance-en.json": "56e110e64da85d4141352beaffb4bbded89ed61286f8d8a4e9ccd4e9de86c4f9",
@@ -65,16 +65,25 @@
     "src/modules/rag/application/validation.ts": "44d4aafe2ad62ea85d2a44d02856ef77825ef223ccdda4e51066c3ec82684732",
     "src/modules/rag/interface/primary/rest/controller.ts": "3b1c7839bb5a572f66672f6b3ce3530dd21a21400020497e1fd9976d0c8a6fe5",
     "src/modules/rag/interface/primary/rest/http-contract.ts": "ec0b191353427258d0a2aa25e76ca8bae9a48c359ae84a26f409dacd8d5ee5c0",
-    "tools/ds-01/dataset.mjs": "7fd78a7247b7fde116fda034ec5ad5484ddb8794456c06dd033d8113e30898bf",
-    "tools/ds-01/dataset.test.mjs": "6b56fa8e0f4b229e65ebb86645844106195a1825abac011a8e9034e4e366c253",
+    "tools/ds-01/dataset.mjs": "e875d772cb08322ba7a075c3e1e720e7f37330f712273034eab0c1773a4e6869",
+    "tools/ds-01/dataset.test.mjs": "f1f3923d59dd87177dcc494db0b7c99b55ecb706d931a7d263184d0d54027913",
     "tools/ds-01/refresh.mjs": "38b6af49a2bfae98add3b1d2168bdac71f1fe150732ed67f7b49f7177beef6f5",
-    "tools/ds-01/verify.mjs": "fc651be5c0210b35c176cbd81556a4308c0369a72501ce8385e2541ab0503265",
-    "tools/ds-01/verify-v4.mjs": "3bfeab93da1181b6998567886d67d30a3f26886db8e9f0893e3ea5f7a3dffe34",
+    "tools/ds-01/verify.mjs": "108293cabc3363550c281f195338508ca3c131be2a6e2aaa3e0415c060db0821",
+    "tools/ds-01/verify-v4.mjs": "9fcb79270ae82e364ddeee80599084cec441796566b0c81eb7e031418d1dd338",
     "research/datasets/ds-01-v4/case-review-acceptance-20261212.json": "5f0cf56541ed62b536a08066ae9503f4725f7767dac55a93576932ac21de4a65",
     "research/datasets/ds-01-v4/history/before-approval-20261212/verify-v4.mjs": "868e1ab00effe4f2a052768b1ff63f0e89a50682c5d152fc89c7df01a42f3d2a",
     "research/datasets/ds-01-v4/history/before-approval-20261212/manifest.json": "672824004f3496c4a16f0f1d1b3fb516651fecad58f07bad1636a89528886dc5",
     "research/datasets/ds-01-v4/history/before-approval-20261212/review.json": "72b97989df31b95f8700f8f1d3ef487fe8f699d2fe687520e529631ff6099164",
-    "research/datasets/ds-01-v4/history/before-approval-20261212/revision.json": "1315d3ddf56144597305cf112df9698e4c3111d1d978200594b967821fa5bee0"
+    "research/datasets/ds-01-v4/history/before-approval-20261212/revision.json": "1315d3ddf56144597305cf112df9698e4c3111d1d978200594b967821fa5bee0",
+    "research/datasets/ds-01-v4/normalize-route-acceptance-20261212.json": "2e78eca1dbde89f4be041bc92dced54e95a5a80fb16e654c5a0fe2b4c55db213",
+    "research/datasets/ds-01-v4/history/before-normalize-route-20261212/verify-v4.mjs": "3bfeab93da1181b6998567886d67d30a3f26886db8e9f0893e3ea5f7a3dffe34",
+    "research/datasets/ds-01-v4/history/before-normalize-route-20261212/manifest.json": "003d47ff27b22a879e91bb47bb3f235ee2b081b268ee6d0f7c83637a23e7b847",
+    "research/datasets/ds-01-v4/history/before-normalize-route-20261212/revision.json": "51067e48832e8d60fcb6860f0210e44968d7f60530c8fdc32dac375cd0b7f0c6",
+    "research/datasets/ds-01-v4/history/before-normalize-route-20261212/pilot.json": "eff987e8cadb48018ceebe82bc85a9f9514b088fab2c5c4d21a108cfb1ab2de1",
+    "research/evaluation/eval-02-v1/dataset-v4-binding-20261212.json": "7f33cf5652787570531f1f53faa3280561b121fc8f6dec5449dc050864237759",
+    "research/datasets/ds-01-v4/history/before-runner-binding-20261212/verify-v4.mjs": "8d954d414f2ff75902513831cdc4ebb2b87a21a3af57ef8541ed69e513dd75bf",
+    "research/datasets/ds-01-v4/history/before-runner-binding-20261212/manifest.json": "ef0ada75a4b781e0950dbd80f432bff6133d3cd80790b8ef92af62dd6b692b85",
+    "research/datasets/ds-01-v4/history/before-runner-binding-20261212/revision.json": "17a89a9a622aeb19f798bdc3c53ff49d0006f7e12ff18b7ed4594f113decec84"
   },
   "reference_sources": {
     "thesis_path": "docs/Andrian_41522120004_TA_Draft.docx",
@@ -101,8 +110,8 @@
     "new_independent_human_review_claimed": false,
     "reviewer": "ADR",
     "date": "2026-12-12",
-    "acceptance_record": "research/datasets/ds-01-v4/case-review-acceptance-20261212.json",
-    "embedded_human_review": "Authoring fields in pilot.json remain historical PENDING; current case approval is recorded in review.json and case-review-acceptance-20261212.json."
+    "acceptance_record": "research/datasets/ds-01-v4/normalize-route-acceptance-20261212.json",
+    "embedded_human_review": "Authoring fields in pilot.json remain historical PENDING; case approval is recorded in review.json, with the explicit normalize-route amendment bound by acceptance_record."
   },
   "prior_corpus_refresh": {
     "date": "2026-11-29",
@@ -123,11 +132,15 @@
   },
   "input_revision": "research/datasets/ds-01-v4/revision.json",
   "activation": {
-    "status": "CASE_REVIEW_APPROVED_NOT_PROMOTED",
-    "active_runner_dataset": "ds-01-pilot-v3",
-    "active_dataset_review": "NEEDS_REVISION",
-    "new_run_blocked": true,
-    "requires": "Binding evaluator/runner/plan/config ke v4 dan scope/budget baru sebelum eksekusi.",
-    "v4_case_review": "APPROVED"
-  }
+    "status": "ACTIVE_OFFLINE_BINDING_CALIBRATION_PENDING",
+    "active_runner_dataset": "ds-01-pilot-v4",
+    "active_dataset_review": "APPROVED",
+    "new_run_blocked": false,
+    "new_run_requires": "Plan/config hash dan scope/budget eksekusi eksplisit; kalibrasi router tetap belum dijalankan.",
+    "v4_case_review": "APPROVED",
+    "binding_record": "research/evaluation/eval-02-v1/dataset-v4-binding-20261212.json",
+    "pilot_run_authorized": false,
+    "paid_execution_authorized": false
+  },
+  "verification_report": "docs/research/DS-01-v4-binding-verification-20261212.json"
 }

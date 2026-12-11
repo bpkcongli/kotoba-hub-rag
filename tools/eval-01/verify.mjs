@@ -3,7 +3,7 @@ import { createHash } from 'node:crypto';
 import { readFile, writeFile } from 'node:fs/promises';
 import { evaluateBatch } from '@eval/batch';
 import { evaluateRetrieval } from '@eval/retrieval';
-import { datasetValidator, loadArtifacts } from '../ds-01/dataset.mjs';
+import { datasetValidator, directory, loadArtifacts } from '../ds-01/dataset.mjs';
 
 const root = 'research/evaluation/eval-01-v1';
 const json = async (path) => JSON.parse(await readFile(path, 'utf8'));
@@ -124,6 +124,8 @@ const output = {
     hardRetrievalPairedCases: report.hardRetrieval.pairedRag.included.length,
   },
   ds01: {
+    datasetVersion: ds.pilot.dataset_version,
+    datasetDirectory: directory,
     cases: ds.pilot.cases.length,
     operationModeChecks: 96,
     sourceJudgmentGate: gates,
@@ -142,11 +144,13 @@ const output = {
   databaseWrites: 0,
   mainFreezeReady: false,
   dependencyBindingRefresh: await json(`${root}/ds01-binding-refresh.json`),
+  datasetV4Binding: await json(`${root}/dataset-v4-binding-20261212.json`),
+  traceValidatorBindingRefresh: await json(`${root}/trace-validator-binding-20261212.json`),
 };
 
 if (process.argv.includes('--write')) {
   await writeFile(
-    'docs/research/EVAL-01-verification.json',
+    'docs/research/EVAL-01-v4-binding-verification-20261212.json',
     JSON.stringify(output, null, 2) + '\n',
   );
 }

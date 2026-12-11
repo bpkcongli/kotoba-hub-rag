@@ -66,7 +66,7 @@ await test('EXP-00 planner covers 72 parents/96 slots, six balanced orders, stab
 
   assert.deepEqual(plan, duplicate);
   assert.equal(plan.slots.length, 96);
-  assert.equal(plan.datasetVersion, 'ds-01-pilot-v3');
+  assert.equal(plan.datasetVersion, 'ds-01-pilot-v4');
   assert.ok(plan.slots.every((s) => s.corpusVersion === 'uc-02-rubric-v3'));
   assert.equal(new Set(plan.slots.map((s) => s.requestId)).size, 96);
   assert.equal(new Set(plan.slots.map((s) => s.parentId)).size, 72);

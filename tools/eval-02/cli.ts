@@ -60,7 +60,7 @@ if (action === 'prepare' && output === undefined) {
     raw.datasetSha256 !== hash(await readFile(`${datasetRoot}/pilot.json`))
   ) {
     throw new Error(
-      'CLI kalibrasi hanya menerima binding DS-01 v3 pilot; main memakai harness frozen',
+      'CLI kalibrasi hanya menerima binding DS-01 v4 pilot; main memakai harness frozen',
     );
   }
 

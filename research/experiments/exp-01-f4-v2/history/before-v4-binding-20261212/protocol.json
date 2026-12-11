@@ -1,0 +1,200 @@
+{
+  "version": "exp01-f4-protocol-v2",
+  "task": "EXP01-F4",
+  "date": "2026-12-12",
+  "status": "PROPOSED_NOT_CALIBRATED",
+  "researcherAccepted": false,
+  "calibrationStatus": "UNCALIBRATED",
+  "runtimeReadyForMain": false,
+  "mainSetUsed": false,
+  "historicalResultsModified": false,
+  "datasetPath": "research/datasets/ds-01-v3/pilot.json",
+  "features": {
+    "version": "exp01-f4-features-v3",
+    "inputs": [
+      "allowlisted operation-specific runtime primitives",
+      "planner targetSkillCodes",
+      "stage1 candidates metadata and raw cosine",
+      "selected context chunk IDs",
+      "admitted context.catalog skillCode and lessonSlug for evaluate/normalize input scope; does not expand retrieval filters"
+    ],
+    "minTargetSelectedSupport": "Minimum distinct contentChecksum count among selected non-rubric chunks for each target skill; zero if any target lacks support",
+    "weakestTargetBestSelectedCosine": "Minimum across targets of maximum raw cosine among selected non-rubric chunks supporting each target; null if any target lacks support",
+    "scoreProfile": "DENSE_ONLY_NONCOSINE_REJECTED_NO_FALLBACK",
+    "forbidden": [
+      "expected_route",
+      "complexity",
+      "qrels",
+      "dataset answer key",
+      "judge output",
+      "case/request/learner identifiers"
+    ],
+    "interpretation": "Deterministic input signals are reasoning proxies; not proof of semantic ambiguity/conflict, quality or calibrated probability.",
+    "multiSkillSynthesis": "Generate with questionCount >=2 or recommend: >=2 weak planner-target skills across >=2 lessons. Normalize or evaluate: >=2 distinct skills in the admitted request context.catalog across >=2 lessonSlug values, independent of weakSkillCodes. Evaluate retrieval remains scoped to question.skillCode; targetSkillCount still counts retrieval targets.",
+    "conflictingLearnerSignals": "Any operation: runtime mastered target skill overlaps runtime weak target skills or recent mistakes. No learner identifier or evaluator field.",
+    "ambiguousNote": "Normalize only: explicit bounded EN/ID/JA uncertainty patterns in runtime note, with specified negation guards. Ordinary note length does not trigger this flag.",
+    "compositionalAnswer": "Evaluate only: no surface-equivalent user normalized answer to runtime domain question.referenceAnswer AND >=2 clauses in runtime source sentence/reference answer/user normalized answer. The operation contract referenceAnswer is allowed domain input; dataset evaluator answer keys are forbidden.",
+    "inputSignalCount": "Sum of four booleans. Normalize/evaluate can have up to3 simultaneous signals (cross-lesson + scoped learner conflict + operation text signal); generate/recommend up to2. Existing experimental grid and config keep minInputSignalCount null,1,2; no threshold3/4 is added. Default/candidate threshold1 implements OR; threshold2 and disabled remain explicit ablation controls.",
+    "limitations": [
+      "Signals are deterministic proxies; semantic ambiguity/conflict and equivalent Japanese answers remain imperfectly captured.",
+      "Finite lexical cues and clause segmentation have false positives/negatives; synthetic fixture passage is not measured DEEP recall.",
+      "Additional DEEP dispatch does not prove better evidence or answer quality."
+    ]
+  },
+  "grid": {
+    "gridPath": "research/experiments/exp-01-f4-v2/grid.json",
+    "legacyBaseline": "adp-01-router-v1 minima 1/1/1",
+    "priorBaseline": "exp01-f4-router-v2 support 2; cosine disabled",
+    "candidateVersion": "exp01-f4-router-v3",
+    "minTargetSelectedSupport": [
+      1,
+      2
+    ],
+    "minWeakestTargetCosine": [
+      null
+    ],
+    "minInputSignalCount": [
+      null,
+      1,
+      2
+    ],
+    "candidateCountIncludingBaselines": 8,
+    "valuesAreProposalsNotPilotSelected": true,
+    "thresholdOperator": "DEEP iff any existing enabled evidence gate fails OR enabled minInputSignalCount is reached. Signals counted as sum of four booleans; operation-specific guards preserved. Otherwise FAST.",
+    "objective": "Maximum operation-diagnostic macro-F1 FAST/DEEP; retain missing decisions as FN.",
+    "tieBreak": [
+      "Lower FAST false escalation FP_FAST_TO_DEEP / true FAST support",
+      "Fewest extra active predicates: baseline v1=0; other=1 + support>1 + cosine-enabled + signal-threshold-enabled",
+      "Candidate ID lexicographic en"
+    ],
+    "noBranchActivationQuota": true,
+    "noCostLatencyTieBreakWhenCounterfactualUnobserved": true
+  },
+  "proposedCohorts": [
+    {
+      "phase": "discovery",
+      "cases": 24,
+      "modes": [
+        "LLM_ONLY",
+        "SINGLE_STAGE",
+        "ADAPTIVE"
+      ],
+      "repetitions": 1,
+      "parents": 72,
+      "operationSlots": 96,
+      "maxDispatches": 96,
+      "policy": "candidate-policy.json, provisional support1/cosine disabled/input signals1; reviewed binding before feature collection and replay",
+      "purpose": "Collect actual v3 features in a future reviewed and authorized pilot; reviewed offline grid replay; no fabricated v3 features from archived v2 trace.",
+      "status": "FUTURE_ONLY_NO_PLAN_CREATED_NO_RUN_AUTHORIZED"
+    },
+    {
+      "phase": "validation",
+      "cases": 24,
+      "modes": [
+        "LLM_ONLY",
+        "SINGLE_STAGE",
+        "ADAPTIVE"
+      ],
+      "repetitions": 1,
+      "parents": 72,
+      "operationSlots": 96,
+      "maxDispatches": 96,
+      "policy": "Exact proposed candidate from reviewed replay; new immutable plan/config/review/scope required",
+      "purpose": "Observe actual branches and paired mode behavior on the same pilot; no holdout generalization claim or grid retuning",
+      "status": "FUTURE_ONLY_NO_PLAN_CREATED_NO_RUN_AUTHORIZED"
+    }
+  ],
+  "controls": {
+    "concurrency": 1,
+    "warmup": "NONE",
+    "responseQueryCache": "OFF",
+    "providerCache": "PROVIDER_MANAGED_OBSERVED_IN_USAGE",
+    "httpRetries": 0,
+    "providerRetries": 0,
+    "schemaRetries": 0,
+    "totalRetries": 0,
+    "retrievalProfile": "DENSE",
+    "topK": 5,
+    "candidateLimit": 20,
+    "evidenceCap": 8192,
+    "evidenceCounter": "utf8-bytes-v1_NOT_BILLED_TOKENS",
+    "chunking": "EXISTING_INDEX_UNCHANGED_NO_REINDEX",
+    "maxStages": 2,
+    "maxActualRewriteCalls": 1,
+    "rewriteEnabled": false,
+    "rerankPoolLimit": 10,
+    "initialRetrievalGeneratorPromptSchemaContextCapValidator": "SHARED_BETWEEN_RAG_MODES",
+    "hardFilters": "PUBLISHED_CORPUS_LEVEL_SKILL_LOCALE_POLICY_PRESERVED_STAGE1_AND_STAGE2",
+    "modelsProviders": "EXISTING_ADR002_AND_BASE01_PINS_NO_FALLBACK_NO_NEW_PROVIDER"
+  },
+  "acceptance": {
+    "routingMacroF1AtLeast": 0.8,
+    "actualEscalationSuccessAtLeast": 0.8,
+    "actualEscalationSuccess": "RES-01 unchanged: final evidence adequate AND domain-valid output / all actual evidence-driven escalations. Input-only DEEP must be reported separately; do not silently add it to the existing escalatedForInsufficientEvidence denominator.",
+    "requiredActualDeepEvidence": [
+      "stage2 retrieval success",
+      "actual successful BGE reranker attempt",
+      "bijective deep_reranked mapping",
+      "terminal outcome and accounting"
+    ],
+    "branchActivationTarget": null,
+    "ifNoCandidateOrTargetNotMet": "REMAIN_UNCALIBRATED_PRESERVE_ALL_FAILURES_DESIGN_NEW_VERSION_WITH_REVIEW",
+    "parameterValidation": "No claim of final retrieval/semantic superiority without final qrels and actual ratings; top-k/cap/chunking retained controls, not demonstrated optimal",
+    "mainFreeze": "EXP02_SEPARATE_WITH_REMAINING_GATES"
+  },
+  "measurement": {
+    "routingUnit": "OPERATION_DIAGNOSTIC_WITH_ONBOARDING_PARENT_CORRELATION_NOT_INDEPENDENT_CASES",
+    "confusionMatrix": "Expected FAST/DEEP rows; predicted FAST/DEEP/MISSING columns; NONE count separate",
+    "missing": "All scheduled eligible units remain denominators; missing is FN of expected class",
+    "outcomes": "ALL_SCHEDULED_SUCCESS_EXPECTED_REJECTION_FAILED_TIMEOUT_UNKNOWN_NOT_EXECUTED",
+    "latency": "Parent sums required child dispatch-through-response-body durations; overall and success/failure subsets, p50/p95 and coverage",
+    "usageCost": "OBS02 raw actual attempts once including query/rerank/rewrite/retry, separate indexing/judge/hosting; unknown null, known subtotal and coverage",
+    "replayLimit": "No counterfactual output, quality, escalation success, latency, usage or cost inferred from route replay",
+    "selectionDoesNotMeanCalibrationComplete": true,
+    "semanticQualityAndQrels": "PENDING_EVAL02B_AND_FINAL_QRELS_NO_SYNTHETIC_RATINGS",
+    "inferentialStatistics": "No main-study significance claim from operation rows or repeated pilot; case-level aggregation for eventual paired analysis",
+    "deepRecall": "TP_DEEP / all expected DEEP, including missing decisions as FN; zero support -> null.",
+    "fastFalseEscalation": "Expected FAST predicted DEEP / all expected FAST, including missing decisions in denominator; missing reported separately, zero support -> null.",
+    "macroF1": "Mean of F1_FAST and F1_DEEP; F1_class=2TP/(2TP+FP+FN); missing prediction is FN of expected class; both class supports required or null.",
+    "none": "Expected NONE is retained and excluded from eligible denominators; unexpected decisions on NONE reported separately.",
+    "selection": "Ranking is comparison, not branch quota or proof of calibration. Synthetic behavioral fixtures are not observed pilot scores.",
+    "prices": "Future immutable plan must bind actual price snapshot per attempt; unknown HF/hosting/total remains null; no price snapshot or paid scope created here.",
+    "escalationReasonStrata": "Before live v3 analysis, distinguish routing evidence reasons from INPUT_* reasons. Evidence-driven includes mixed reasons; input-only is a separate actual DEEP outcome diagnostic. Replay leaves both success metrics null. Historical F4 v1 analyzer is not a v3 live analyzer."
+  },
+  "executionGates": {
+    "researcherDesignReviewBeforeCalibration": "Exact SHA256 protocol raw bytes, grid raw bytes, and source binding (router/input/initial/trace + offline replay/metric source) checked against actual local files before any replay; reviewer nonblank and valid UTC timestamp. No review artifact generated by tooling.",
+    "immutablePlanAndConfig": true,
+    "newPaidScopePerCohort": "approved-scope.json bound to plan; explicit payload/provider permission and budget/unknown-cost acceptance required",
+    "pastPilotConsentReusable": false,
+    "paidCallsAuthorizedByThisProtocol": false,
+    "financialCeilingUsd": null,
+    "nullCeilingMeansAuthorization": false,
+    "providerRevisions": "UNKNOWN_UNVERIFIED_RECORDED_BLOCKS_MAIN_FREEZE",
+    "offlineActualPilotReplayExecuted": false,
+    "runPlanCreated": false
+  },
+  "implementationAuthorized": true,
+  "candidatePolicyPath": "research/experiments/exp-01-f4-v2/candidate-policy.json",
+  "priorEvidence": "exp-01-f4-v1 validation macro-F1 0.355556; DEEP recall 1/17. Historical results and approvals remain unchanged.",
+  "requestInterpretation": "Permintaan 10 Desember mengizinkan implementasi kandidat. Threshold belum dipilih dan rancangan baru belum disetujui untuk kalibrasi atau panggilan berbayar. Amendemen 12 Desember meminta tambahan lintas lesson untuk normalize/evaluate dalam router v3 yang sama, sebelum binding v4. Implementasi offline diotorisasi; review hash source/protocol baru tetap diperlukan sebelum replay kalibrasi, tanpa izin run berbayar atau binding dataset baru.",
+  "mainProtocol": {
+    "pilotSeparateCases": 24,
+    "mainUniqueCases": 120,
+    "mainRepetitionsPerCase": 5,
+    "modes": [
+      "LLM_ONLY",
+      "SINGLE_STAGE",
+      "ADAPTIVE"
+    ],
+    "mainTerminalParentOutcomes": 1800,
+    "repetitionsNestedWithinCases": true,
+    "mainSetUsed": false,
+    "thesisSections": [
+      "3.4.1",
+      "3.10.6"
+    ],
+    "primaryOutcomesUnchanged": true,
+    "generatorPromptSchemaUnchanged": true
+  },
+  "ruleAmendment": "research/experiments/exp-01-f4-v2/rule-amendment-20261212.json"
+}

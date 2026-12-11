@@ -1,0 +1,30 @@
+{
+  "version": "eval-01-trace-validator-binding-refresh-v1",
+  "task": "EVAL-01 / EXP01-F4",
+  "date": "2026-12-12",
+  "status": "PREEXISTING_COMMITTED_TRACE_VALIDATOR_BINDING_REFRESH",
+  "scope": "Mencatat mismatch historis events.ts secara terpisah dari aktivasi dataset v4. Perubahan dua baris menolak trace fitur v3 ketika operation berbeda dari correlation.operation; bukan perubahan formula metrik. Dependency routing snapshot kini dipin secara eksplisit.",
+  "previousPinnedEventsSha256": "8ba85d777078b7d6cfd966f7735962793265acd33015af4a2807f6c6663894d4",
+  "previousPinnedCommit": "06228c804f6478b83eca76227b3a9bb693477555",
+  "observedCommittedEventsSha256": "b427ae65a26c4a728467efc7b9232300418840b912cc1f502053c08ea4eb2864",
+  "observedCommittedCommit": "1bc4a518028ab29161dc4de9b50add9966c84ffc",
+  "committedDifference": "routing_decided invariant adds (features.version === exp01-f4-features-v3 && features.operation !== correlation.operation)",
+  "bindings": {
+    "src/modules/observability/application/events.ts": "b427ae65a26c4a728467efc7b9232300418840b912cc1f502053c08ea4eb2864",
+    "src/modules/observability/application/routing-event.ts": "b3f06376b3a2b6fd94593230f0da78ff5e9f50a2e610e70d3185b867fa6864f6",
+    "src/modules/observability/application/event-contracts/routing-v1.ts": "6b5a7eccaba0ec86306fcf08ecdb9c89a308a0841c25ba0cca54dc1d8d7e5ff0",
+    "src/modules/observability/application/event-contracts/query-policy-v1.ts": "d21ab0908901de45c9311e5c59f589b4bfb5d9cf947ba7c2363b0888638a0285",
+    "src/modules/observability/application/event-contracts/retrieval-v1.ts": "7ab7f6527a3ecfc4757d94c3f2f94f57b739b287df1e032921ca54acd9db8380",
+    "src/shared/errors/config-error.ts": "48cb021cda8c782bcfdbb060ed3e968a66d27e5ef15ca93c834d3cb30b3d16ec",
+    "src/shared/errors/generation-error.ts": "fbb5485be035b3eaf20537845fe1560af95187b465a085ee89395949a61494d9"
+  },
+  "metricPolicyChanged": false,
+  "applicabilityChanged": false,
+  "fixturesChanged": false,
+  "scoringImplementationChanged": false,
+  "runtimeSourceModifiedByThisRefresh": false,
+  "historicalResultsModified": false,
+  "paidExecutionAuthorized": false,
+  "providerCalls": 0,
+  "databaseWrites": 0
+}

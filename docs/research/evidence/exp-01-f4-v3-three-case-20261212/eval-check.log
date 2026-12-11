@@ -1,0 +1,249 @@
+
+> kotoba-hub-rag@0.1.0 eval:check
+> npm run eval:test && node --import tsx tools/eval-01/verify.mjs
+
+
+> kotoba-hub-rag@0.1.0 eval:test
+> node --import tsx tests/unit/evaluation/retrieval.test.ts && node --import tsx tests/unit/evaluation/quality-routing.test.ts && node --import tsx tests/unit/evaluation/operational-trace.test.ts && node --import tsx tests/unit/evaluation/batch.test.ts
+
+✔ retrieval: hitungan manual precision, recall, CP, nDCG dan MRR memisahkan initial/selected (1.264275ms)
+✔ retrieval: tie pada k=1 tidak memilih gain berdasarkan ejaan source ID (0.891673ms)
+✔ retrieval: tie lengkap memberi expected CP 3/4 dan IDCG memakai positive yang belum ditemukan (0.205627ms)
+✔ retrieval: tie terpotong memakai E[AP]=5/6, bukan rasio ekspektasi 7/8 (0.195318ms)
+✔ retrieval: semua enam urutan mengonfirmasi tie-aware CP, termasuk tie setelah prefix (0.735768ms)
+✔ retrieval: sumber overlap hanya mendapat kredit sekali dan guidance tidak menjadi silabus (0.241563ms)
+✔ retrieval: LLM_ONLY/abstention N/A, provisional/unjudged NE, explicit empty ranking bernilai nol (0.231243ms)
+✔ retrieval: IDCG nol dan multiple primary tidak dianggap sukses (0.192823ms)
+✔ retrieval: unknown chunk/corpus, rank invalid, mapping duplikat dan unknown source tidak disembunyikan (0.54111ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 12.795422
+✔ quality: Q berbobot empat komponen tetap; metrik sekunder tidak mengubah Q (0.740846ms)
+✔ quality: faithfulness adalah supported/assessable; kosong tidak diberi 1 (0.227837ms)
+▶ quality: applicability empat operasi × tiga mode menjaga normalize N/A dan baseline supplied context
+  ✔ generate/LLM_ONLY (0.200267ms)
+  ✔ evaluate/LLM_ONLY (0.092549ms)
+  ✔ normalize/LLM_ONLY (0.085446ms)
+  ✔ recommend/LLM_ONLY (0.08166ms)
+  ✔ generate/SINGLE_STAGE (0.08191ms)
+  ✔ evaluate/SINGLE_STAGE (0.107026ms)
+  ✔ normalize/SINGLE_STAGE (0.082561ms)
+  ✔ recommend/SINGLE_STAGE (0.07623ms)
+  ✔ generate/ADAPTIVE (0.066021ms)
+  ✔ evaluate/ADAPTIVE (0.074757ms)
+  ✔ normalize/ADAPTIVE (0.091367ms)
+  ✔ recommend/ADAPTIVE (0.075238ms)
+✔ quality: applicability empat operasi × tiga mode menjaga normalize N/A dan baseline supplied context (2.313847ms)
+✔ quality: expected rejection N/A dan failure/missing NE tidak menjadi semantic zero (0.231023ms)
+✔ quality: onboarding mean anak setara untuk komponen tersedia, Q null tanpa reweight (0.509373ms)
+✔ paired: lima repetition menjadi satu mean kasus; missing per pasangan tidak dihapus dari family (1.565437ms)
+✔ routing: missing decision adalah FN kelas benar; macro-F1 berbeda dari F1 DEEP (0.482634ms)
+✔ routing: escalation memerlukan evidence memadai DAN domain valid, termasuk semua kegagalan (0.154513ms)
+✔ operational helpers: type-7 p95, missing coverage dan denominator nol tetap eksplisit (0.266959ms)
+ℹ tests 21
+ℹ suites 0
+ℹ pass 21
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 14.046302
+✔ operational: expected rejection tetap error; error envelope bukan schema domain pass (11.47841ms)
+✔ operational: schema parse sukses berbeda dari post-validation/domain validity (0.866477ms)
+✔ operational: parent onboarding menghitung raw attempts sekali, cache subset dan judge terpisah (9.263344ms)
+✔ operational: unknown query billing tidak menjadi nol; token LLM tetap terukur (2.418859ms)
+✔ operational: dua hosted attempts pada satu resource tidak menggandakan charge (2.591435ms)
+✔ operational: missing child/retry/duration dipertahankan; parent tidak menjadi sukses parsial (0.65017ms)
+✔ operational: rasio p95 mencakup failure dan menolak missing/unpaired schedule (1.678594ms)
+✔ operational: duplicate units, mismatch mode/purpose/execution dan invalid retry ditolak (1.51799ms)
+✔ trace adapter: runner ADAPTIVE FAST aktual dengan provider fixture (409.577037ms)
+✔ trace adapter: runner ADAPTIVE DEEP aktual dengan provider fixture (310.695875ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 755.423573
+✔ batch: contoh offline menghitung Q=0,875, parent onboarding null dan missing cost tetap null (9.735098ms)
+✔ batch: schema strict menolak fields/model score/raw similarity yang tidak menjadi kontrak evaluator (1.24472ms)
+✔ batch: duplicate/missing schedule bindings, child omission dan per-mode applicability drift ditolak (0.711272ms)
+✔ batch: missing retrieval child tidak dirata-ratakan sebagai parent hard-retrieval sukses (1.84037ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 19.333507
+{
+  "task": "EVAL-01",
+  "status": "OFFLINE_METRIC_IMPLEMENTATION_VERIFIED_NOT_EXPERIMENT_FREEZE",
+  "node": "v24.22.1",
+  "manifestSha256": "316fc8a9899ccc76da2863412318e71f8092e876ec13cf9c14d78b60c8d13130",
+  "example": {
+    "provenance": "SYNTHETIC_HAND_CALCULATION",
+    "parents": 6,
+    "retrievalOperations": 9,
+    "generationQ": 0.875,
+    "onboardingQ": null,
+    "hardRetrievalPairedCases": 2
+  },
+  "ds01": {
+    "datasetVersion": "ds-01-pilot-v4",
+    "datasetDirectory": "research/datasets/ds-01-v4",
+    "cases": 24,
+    "operationModeChecks": 96,
+    "sourceJudgmentGate": {
+      "OK": 0,
+      "NOT_APPLICABLE": 38,
+      "NOT_EVALUABLE": 58
+    },
+    "finalRetrievalScoresProduced": 0,
+    "note": "k=4 hanya fixture gate, bukan hasil pemilihan pilot. Isi kasus/qrels DS01 tetap provisional dan tidak dimutasi; binding tooling diperbaiki dengan audit terpisah."
+  },
+  "decisions": {
+    "hardRetrieval": "SELECTED_SOURCE_NDCG_AT_K",
+    "contextRecall": "DIAGNOSTIC",
+    "normalizeDifficulty": "NOT_APPLICABLE",
+    "onboardingComposite": "NULL_NO_REWEIGHT"
+  },
+  "pilotRun": false,
+  "judgeCalls": 0,
+  "paidProviderCalls": 0,
+  "databaseWrites": 0,
+  "mainFreezeReady": false,
+  "dependencyBindingRefresh": {
+    "task": "EVAL-01",
+    "date": "2026-11-29",
+    "scope": "PREEXISTING_COMMITTED_TOOLING_BINDING_MISMATCH",
+    "baselineCommit": "b7c4bb831363a2f7fc91bfdfadfeb2e8716eaa5b",
+    "previousManifestSha256": "6e9279f6d1e0c8a19975c5e441dc527707a58f1e49d522601ce7321d4672d2e6",
+    "files": [
+      {
+        "path": "tools/ds-01/dataset.mjs",
+        "previousPinnedSha256": "b517e830623567048a46149f1f26e2ac1af40273bbf58b51294f47d27dac29ad",
+        "observedCommittedSha256": "fefcb2c4dfa9ade062cfdc2043a90c15807d0e8b74ad6126813c15c7f399d8cb"
+      },
+      {
+        "path": "tools/ds-01/dataset.test.mjs",
+        "previousPinnedSha256": "d94b0f63ca5080e968ef2851c8a82f175b0acf13dd3c262cf301491d73844661",
+        "observedCommittedSha256": "55039849c4da4d91b0cf12233960d64850943ecc0fd97afa28d70356544676e2"
+      },
+      {
+        "path": "tools/ds-01/verify.mjs",
+        "previousPinnedSha256": "d03a20a31ffeb1dfeec118e4c685927bfe53dc08544b7f515c4a266228a53d04",
+        "observedCommittedSha256": "78226a8eba90ffd5b4f04768805a8ed573eb45e6368b95b4ab4a39c8be510767"
+      }
+    ],
+    "evidence": "10 DS-01 behavior tests pass; all non-tooling pinned files match; tooling reviewed; ds:check baseline fails stale hashes.",
+    "datasetContentChanged": false,
+    "labelsReferencesQrelsChanged": false,
+    "historicalVerificationChanged": false,
+    "refreshedManifestSha256": "f6bb3c914b7376e9111d0b075c31f7f16e8ce63c6b408196809ff42d6f9a8932"
+  },
+  "datasetV4Binding": {
+    "version": "eval-01-dataset-binding-v1",
+    "task": "EVAL-01 / DS-01 / EXP01-F4",
+    "date": "2026-12-12",
+    "status": "OFFLINE_USER_AUTHORIZED_V4_BINDING",
+    "source": "EXPLICIT_USER_LATEST_PILOT_BINDING_INSTRUCTION",
+    "datasetVersion": "ds-01-pilot-v4",
+    "activationRecord": "research/evaluation/eval-02-v1/dataset-v4-binding-20261212.json",
+    "previousManifest": {
+      "path": "research/evaluation/eval-01-v1/history/before-v4-binding-20261212/manifest.json",
+      "sha256": "cf8b08c2b15d74eb8568a3b693ba8fc682736d1b406b6ac16b79fa584be46f55"
+    },
+    "changes": [
+      {
+        "priorPath": "research/datasets/ds-01-v3/evidence-map.json",
+        "path": "research/datasets/ds-01-v4/evidence-map.json",
+        "priorSha256": "782d78fe7215b050d23a602123407d4abcaf78233743f239a8b1eaad4dbb33f8",
+        "sha256": "782d78fe7215b050d23a602123407d4abcaf78233743f239a8b1eaad4dbb33f8"
+      },
+      {
+        "priorPath": "research/datasets/ds-01-v3/manifest.json",
+        "path": "research/datasets/ds-01-v4/manifest.json",
+        "priorSha256": "0d35e691e8cb16288244f174db9d4316a0aa89c7430a219f29c85a468587999c",
+        "sha256": "ef45f0b2fe100c7d945bb37b9e962ab44f72c78567edf87405139a38421fc15c"
+      },
+      {
+        "priorPath": "research/datasets/ds-01-v3/pilot.json",
+        "path": "research/datasets/ds-01-v4/pilot.json",
+        "priorSha256": "eb77ddca2425875b6759728e148889d68c4aa39d6bcab0e7fcefc2ff3c1920e2",
+        "sha256": "ea479dde520e019e3d93f17a42e777c2ca3144486cdb57ed4be8817c449fdec7"
+      },
+      {
+        "priorPath": "research/datasets/ds-01-v3/rubric.json",
+        "path": "research/datasets/ds-01-v4/rubric.json",
+        "priorSha256": "5bca9533a34760d29cabfe87ac05f9fc4e9f0bc1842936340afb147585100a81",
+        "sha256": "5bca9533a34760d29cabfe87ac05f9fc4e9f0bc1842936340afb147585100a81"
+      }
+    ],
+    "unchangedMetricBindings": {
+      "research/evaluation/eval-01-v1/applicability.json": "5cb30876a8f16f00d753d0c712993f6779b76d165f49bc540407d38bf1a509a9",
+      "research/evaluation/eval-01-v1/example-input.json": "3a5774b719c780f2cf210cf85d9405ba985e9ffaf62efff9abb519e13a5266f0",
+      "research/evaluation/eval-01-v1/fixture-dataset.json": "b61bb5d8181ec571c8fa10be008e7b50a7845707fb69740e22662a6ce6984f6a",
+      "research/evaluation/eval-01-v1/metric-policy.json": "d6f31263f6a683a7d0fe148fbcde19256c073ab4d1e28aafd06042812156db3f",
+      "tests/__fixtures__/offline-evaluation-fixture.ts": "ef0d9ff55f2ac74b4ea6429368e60cdb3af9d49e8c2fb137bd30e1f8e85c82a7",
+      "tests/unit/evaluation/batch.test.ts": "2cfeafc3001b8cea5e6b9fbfb5d1722f4f3fc2af8678bccb1d254f1a37dd6941",
+      "tests/unit/evaluation/operational-trace.test.ts": "2a717e0bad2306125cc97c6bdbc4ee1d941c30ccb99318a3aea9edeefbd32673",
+      "tests/unit/evaluation/quality-routing.test.ts": "a012623fe5749e8a1a90d6c62d5ddb9ac3482e37b830a9d4374577352bbbddfe",
+      "tests/unit/evaluation/retrieval.test.ts": "3c49ffba9d1084647c504215a7230f217c0c6a202fbcf7cfdcf739b9d55e7b15",
+      "tools/eval-01/batch.ts": "ffeeea4d69812c31f096602f146b71d5af382787ba4ba5f6e58d98b641397485",
+      "tools/eval-01/cli.ts": "7a9b7b6804741ab0a6930e10600d6790ec16ade0793f69cd3869cb331bb9007b",
+      "tools/eval-01/input.schema.json": "903a8fc2482f6f9af81729abfe3641570eeb3f1d61eb821f7a1eab2d829305f6",
+      "tools/eval-01/metric.ts": "792325e756ff46b7fc860dd57eadcbb94eaf07a97b55a7b566882dd9ddf5ae7f",
+      "tools/eval-01/operational.ts": "07ba5bb8b3af1f187a0a2d34385a8ea7ad1a53bf837485c60a0344107102f302",
+      "tools/eval-01/quality.ts": "98cac9d7446de95246b507db9131a3c0b83d36f3af39c74e04bb2a7b0dabe2c1",
+      "tools/eval-01/retrieval.ts": "e4e91624e0dbad5090bc55db3906c57c23dfd57baf18611a9c8583da771d80a4",
+      "tools/eval-01/routing.ts": "64f4559e0c84eb4c2ed08da0777c6e023e0fa5482d958fd72d48d72d61204ef9",
+      "tools/eval-01/trace.ts": "a36cf604b587d4f97cbaacac67a192dff54fe3518725c4a17ede055af84fb7da"
+    },
+    "scope": "Mengikat evaluator aktif ke kasus pilot v4 yang disetujui. Formula, denominator, missing/failure policy, applicability, fixture dan implementasi scoring dipertahankan.",
+    "traceValidatorRefreshSeparateRecord": "research/evaluation/eval-01-v1/trace-validator-binding-20261212.json",
+    "historicalResultsModified": false,
+    "humanRatingsClaimed": false,
+    "experimentFrozen": false,
+    "paidExecutionAuthorized": false,
+    "providerCalls": 0,
+    "databaseWrites": 0
+  },
+  "traceValidatorBindingRefresh": {
+    "version": "eval-01-trace-validator-binding-refresh-v1",
+    "task": "EVAL-01 / EXP01-F4",
+    "date": "2026-12-12",
+    "status": "PREEXISTING_COMMITTED_TRACE_VALIDATOR_BINDING_REFRESH",
+    "scope": "Mencatat mismatch historis events.ts secara terpisah dari aktivasi dataset v4. Perubahan dua baris menolak trace fitur v3 ketika operation berbeda dari correlation.operation; bukan perubahan formula metrik. Dependency routing snapshot kini dipin secara eksplisit.",
+    "previousPinnedEventsSha256": "8ba85d777078b7d6cfd966f7735962793265acd33015af4a2807f6c6663894d4",
+    "previousPinnedCommit": "06228c804f6478b83eca76227b3a9bb693477555",
+    "observedCommittedEventsSha256": "b427ae65a26c4a728467efc7b9232300418840b912cc1f502053c08ea4eb2864",
+    "observedCommittedCommit": "1bc4a518028ab29161dc4de9b50add9966c84ffc",
+    "committedDifference": "routing_decided invariant adds (features.version === exp01-f4-features-v3 && features.operation !== correlation.operation)",
+    "bindings": {
+      "src/modules/observability/application/events.ts": "b427ae65a26c4a728467efc7b9232300418840b912cc1f502053c08ea4eb2864",
+      "src/modules/observability/application/routing-event.ts": "b3f06376b3a2b6fd94593230f0da78ff5e9f50a2e610e70d3185b867fa6864f6",
+      "src/modules/observability/application/event-contracts/routing-v1.ts": "6b5a7eccaba0ec86306fcf08ecdb9c89a308a0841c25ba0cca54dc1d8d7e5ff0",
+      "src/modules/observability/application/event-contracts/query-policy-v1.ts": "d21ab0908901de45c9311e5c59f589b4bfb5d9cf947ba7c2363b0888638a0285",
+      "src/modules/observability/application/event-contracts/retrieval-v1.ts": "7ab7f6527a3ecfc4757d94c3f2f94f57b739b287df1e032921ca54acd9db8380",
+      "src/shared/errors/config-error.ts": "48cb021cda8c782bcfdbb060ed3e968a66d27e5ef15ca93c834d3cb30b3d16ec",
+      "src/shared/errors/generation-error.ts": "fbb5485be035b3eaf20537845fe1560af95187b465a085ee89395949a61494d9"
+    },
+    "metricPolicyChanged": false,
+    "applicabilityChanged": false,
+    "fixturesChanged": false,
+    "scoringImplementationChanged": false,
+    "runtimeSourceModifiedByThisRefresh": false,
+    "historicalResultsModified": false,
+    "paidExecutionAuthorized": false,
+    "providerCalls": 0,
+    "databaseWrites": 0
+  }
+}

@@ -11,7 +11,7 @@ import {
   toHttpBody,
 } from '@/modules/rag/interface/primary/rest/http-contract';
 
-export const directory = 'research/datasets/ds-01-v3';
+export const directory = 'research/datasets/ds-01-v4';
 export const useCases = ['PRACTICE_GENERATION', 'ANSWER_EVALUATION', 'ONBOARDING'];
 export const complexities = ['SIMPLE', 'COMPLEX', 'AMBIGUOUS', 'EXTREME'];
 export const modes = ['LLM_ONLY', 'SINGLE_STAGE', 'ADAPTIVE'];

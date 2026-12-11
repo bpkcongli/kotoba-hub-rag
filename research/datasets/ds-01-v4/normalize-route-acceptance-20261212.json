@@ -1,0 +1,90 @@
+{
+  "version": "ds-01-normalize-route-acceptance-v1",
+  "task": "DS-01 / EXP01-F4",
+  "recordedAt": "2026-12-12T04:24:31+07:00",
+  "source": "EXPLICIT_USER_REQUEST_TO_ALIGN_NORMALIZE_ROUTES_WITH_ROUTER_V3_AMENDMENT",
+  "statement": "Tolong sesuaikan case normalize pilot-021/023 sesuai dengan requirement router v3 hasil amandemen terbaru.",
+  "datasetVersion": "ds-01-pilot-v4",
+  "status": "APPROVED_FOR_PILOT_CASE_REVIEW",
+  "reviewer": "ADR",
+  "approvedCases": 24,
+  "caseIds": [
+    "pilot-001",
+    "pilot-002",
+    "pilot-003",
+    "pilot-004",
+    "pilot-005",
+    "pilot-006",
+    "pilot-007",
+    "pilot-008",
+    "pilot-009",
+    "pilot-010",
+    "pilot-011",
+    "pilot-012",
+    "pilot-013",
+    "pilot-014",
+    "pilot-015",
+    "pilot-016",
+    "pilot-017",
+    "pilot-018",
+    "pilot-019",
+    "pilot-020",
+    "pilot-021",
+    "pilot-022",
+    "pilot-023",
+    "pilot-024"
+  ],
+  "bindings": {
+    "research/datasets/ds-01-v4/pilot.json": "ea479dde520e019e3d93f17a42e777c2ca3144486cdb57ed4be8817c449fdec7",
+    "research/datasets/ds-01-v4/profiles.json": "1f240955d60cbaf426926a87052f9f92b8e9ab7215ef26506b6bef238fca3964",
+    "research/datasets/ds-01-v4/rubric.json": "5bca9533a34760d29cabfe87ac05f9fc4e9f0bc1842936340afb147585100a81",
+    "research/datasets/ds-01-v4/dataset.schema.json": "5473bb066bc1aaee66ef0795f640c9131f873393641ce73ae5b1c8d96df61d64",
+    "research/datasets/ds-01-v4/evidence-map.json": "782d78fe7215b050d23a602123407d4abcaf78233743f239a8b1eaad4dbb33f8",
+    "research/datasets/ds-01-v4/review.json": "c7151d78e4cb8e04af8c90bb512e5d28fb4f5be01140d673b25962db3086b150"
+  },
+  "reviewMetadataPolicy": "Individual researcher decisions, notes, and timestamps preserved. Only the stale top-level review status was synchronized.",
+  "priorState": {
+    "research/datasets/ds-01-v4/history/before-approval-20261212/manifest.json": "672824004f3496c4a16f0f1d1b3fb516651fecad58f07bad1636a89528886dc5",
+    "research/datasets/ds-01-v4/history/before-approval-20261212/review.json": "72b97989df31b95f8700f8f1d3ef487fe8f699d2fe687520e529631ff6099164",
+    "research/datasets/ds-01-v4/history/before-approval-20261212/revision.json": "1315d3ddf56144597305cf112df9698e4c3111d1d978200594b967821fa5bee0",
+    "research/datasets/ds-01-v4/history/before-approval-20261212/verify-v4.mjs": "868e1ab00effe4f2a052768b1ff63f0e89a50682c5d152fc89c7df01a42f3d2a"
+  },
+  "priorReviewSnapshotContainsUserApprovedRowsAndPendingHeader": true,
+  "scope": "Pilot case input, per-operation route labels, references and provisional relevance review. Does not finalize qrels or authorize an experiment run.",
+  "humanReviewOfRevisedContentCompleted": true,
+  "independentHumanValidationClaimed": false,
+  "finalQrelsAdjudicationAsserted": false,
+  "routerCalibrated": false,
+  "activeRunnerPromoted": false,
+  "experimentFrozen": false,
+  "pilotRunAuthorized": false,
+  "paidExecutionAuthorized": false,
+  "providerCalls": 0,
+  "databaseWrites": 0,
+  "priorApprovalRecord": {
+    "path": "research/datasets/ds-01-v4/case-review-acceptance-20261212.json",
+    "sha256": "5f0cf56541ed62b536a08066ae9503f4725f7767dac55a93576932ac21de4a65"
+  },
+  "approvalScope": "Persetujuan 24 kasus sebelumnya dipertahankan; permintaan terbaru secara eksplisit mengotorisasi koreksi label/alasan normalize pada dua kasus. Tidak mengklaim review manusia baru.",
+  "routeLabelChanges": [
+    {
+      "caseId": "pilot-021",
+      "operation": "normalize",
+      "from": "FAST",
+      "to": "DEEP"
+    },
+    {
+      "caseId": "pilot-023",
+      "operation": "normalize",
+      "from": "FAST",
+      "to": "DEEP"
+    }
+  ],
+  "previousPilot": {
+    "path": "research/datasets/ds-01-v4/history/before-normalize-route-20261212/pilot.json",
+    "sha256": "eff987e8cadb48018ceebe82bc85a9f9514b088fab2c5c4d21a108cfb1ab2de1"
+  },
+  "runtimeInputsChanged": false,
+  "reviewRowsChanged": false,
+  "newIndependentHumanReviewClaimed": false
+}

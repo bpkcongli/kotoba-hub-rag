@@ -45,6 +45,9 @@ test('24 cases retain 32 children, quota, rejected requests and candidate eligib
   const report = auditDataset(original, inventory);
 
   assert.ok(validate(original.pilot), JSON.stringify(validate.errors));
+  assert.equal(original.pilot.dataset_version, 'ds-01-pilot-v4');
+  assert.equal(original.review.status, 'APPROVED');
+  assert.equal(original.review.cases.filter((row) => row.decision === 'APPROVED').length, 24);
   assert.equal(report.children, 32);
   assert.equal(report.rejectionParents, 2);
   assert.equal(report.rejectionChildren, 3);
@@ -52,9 +55,10 @@ test('24 cases retain 32 children, quota, rejected requests and candidate eligib
   assert.equal(report.plannedAllRequestErrorFloor, 2 / 24);
 });
 
-test('corpus refresh preserves every domain input, judgment and reference from v1', async () => {
+test('historical v3 corpus refresh preserves every domain input, judgment and reference from v1', async () => {
   const previous = JSON.parse(await readFile('research/datasets/ds-01-v1/pilot.json', 'utf8'));
-  const rebound = structuredClone(original.pilot);
+  const historical = JSON.parse(await readFile('research/datasets/ds-01-v3/pilot.json', 'utf8'));
+  const rebound = structuredClone(historical);
 
   rebound.dataset_version = previous.dataset_version;
 
@@ -274,7 +278,8 @@ test('actual API rejects all three invalid children in every mode before enterin
 
 test('approved v3 amendment changes only version/corpus binding and preserves v2 case review and evidence content', async () => {
   const prior = JSON.parse(await readFile('research/datasets/ds-01-v2/pilot.json', 'utf8'));
-  const rebound = structuredClone(original.pilot);
+  const historical = JSON.parse(await readFile('research/datasets/ds-01-v3/pilot.json', 'utf8'));
+  const rebound = structuredClone(historical);
   rebound.dataset_version = prior.dataset_version;
 
   for (const [index, item] of rebound.cases.entries()) {
@@ -299,9 +304,17 @@ test('approved v3 amendment changes only version/corpus binding and preserves v2
   );
 
   assert.deepEqual(priorReview, await readFile('research/datasets/ds-01-v2/review.json'));
-  assert.equal(original.review.status, 'NEEDS_REVISION');
-  assert.equal(original.review.cases.filter((row) => row.decision === 'NEEDS_REVISION').length, 12);
-  assert.equal(original.review.cases.filter((row) => row.decision === 'APPROVED').length, 12);
+
+  const historicalReview = JSON.parse(
+    await readFile('research/datasets/ds-01-v3/review.json', 'utf8'),
+  );
+
+  assert.equal(historicalReview.status, 'NEEDS_REVISION');
+  assert.equal(
+    historicalReview.cases.filter((row) => row.decision === 'NEEDS_REVISION').length,
+    12,
+  );
+  assert.equal(historicalReview.cases.filter((row) => row.decision === 'APPROVED').length, 12);
 
   const oldMap = JSON.parse(await readFile('research/datasets/ds-01-v2/evidence-map.json', 'utf8'));
   const content = (rows) =>

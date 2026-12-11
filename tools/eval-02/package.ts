@@ -9,7 +9,7 @@ import addFormats from 'ajv-formats';
 import type { Requests } from '@/contracts/types';
 
 export const root = 'research/evaluation/eval-02-v1';
-export const datasetRoot = 'research/datasets/ds-01-v3';
+export const datasetRoot = 'research/datasets/ds-01-v4';
 export const hash = (body: string | Buffer): string =>
   createHash('sha256').update(body).digest('hex');
 
@@ -80,6 +80,7 @@ export interface PilotDataset {
       readonly operations: readonly {
         readonly child_id: string;
         readonly expected_outcome: string;
+        readonly expected_route: 'FAST' | 'DEEP' | 'NONE';
       }[];
       readonly references: readonly {
         readonly operation: Operation;
@@ -104,7 +105,7 @@ export async function loadPilot(): Promise<PilotDataset> {
   );
   const raw = await readJson(`${datasetRoot}/pilot.json`);
 
-  if (!validate(raw) || raw.dataset_version !== 'ds-01-pilot-v3') {
+  if (!validate(raw) || raw.dataset_version !== 'ds-01-pilot-v4') {
     throw new Error('Dataset pilot tidak sesuai schema atau versi EVAL-02');
   }
 
@@ -174,7 +175,21 @@ export async function loadPilotReadiness(pilot: PilotDataset) {
   );
 
   if (readiness.instrumentApproval === 'APPROVED_FOR_PILOT') {
-    const bindings = object(object(protocol.researcherDecision).instrumentBindings);
+    const amendment = protocol.datasetBindingAmendment
+      ? object(protocol.datasetBindingAmendment)
+      : null;
+
+    if (protocol.datasetVersion !== pilot.dataset_version) {
+      throw new Error('Binding versi dataset berbeda dari instrumen pilot');
+    }
+
+    if (amendment && amendment.datasetVersion !== pilot.dataset_version) {
+      throw new Error('Amendemen dataset berbeda dari pilot aktif');
+    }
+
+    const bindings = object(
+      amendment?.instrumentBindings ?? object(protocol.researcherDecision).instrumentBindings,
+    );
 
     for (const [path, expected] of Object.entries(bindings)) {
       if (typeof expected !== 'string' || expected !== hash(await readFile(path))) {

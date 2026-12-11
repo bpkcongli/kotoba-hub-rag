@@ -1,0 +1,67 @@
+{
+  "version": "eval-01-dataset-binding-v1",
+  "task": "EVAL-01 / DS-01 / EXP01-F4",
+  "date": "2026-12-12",
+  "status": "OFFLINE_USER_AUTHORIZED_V4_BINDING",
+  "source": "EXPLICIT_USER_LATEST_PILOT_BINDING_INSTRUCTION",
+  "datasetVersion": "ds-01-pilot-v4",
+  "activationRecord": "research/evaluation/eval-02-v1/dataset-v4-binding-20261212.json",
+  "previousManifest": {
+    "path": "research/evaluation/eval-01-v1/history/before-v4-binding-20261212/manifest.json",
+    "sha256": "cf8b08c2b15d74eb8568a3b693ba8fc682736d1b406b6ac16b79fa584be46f55"
+  },
+  "changes": [
+    {
+      "priorPath": "research/datasets/ds-01-v3/evidence-map.json",
+      "path": "research/datasets/ds-01-v4/evidence-map.json",
+      "priorSha256": "782d78fe7215b050d23a602123407d4abcaf78233743f239a8b1eaad4dbb33f8",
+      "sha256": "782d78fe7215b050d23a602123407d4abcaf78233743f239a8b1eaad4dbb33f8"
+    },
+    {
+      "priorPath": "research/datasets/ds-01-v3/manifest.json",
+      "path": "research/datasets/ds-01-v4/manifest.json",
+      "priorSha256": "0d35e691e8cb16288244f174db9d4316a0aa89c7430a219f29c85a468587999c",
+      "sha256": "ef45f0b2fe100c7d945bb37b9e962ab44f72c78567edf87405139a38421fc15c"
+    },
+    {
+      "priorPath": "research/datasets/ds-01-v3/pilot.json",
+      "path": "research/datasets/ds-01-v4/pilot.json",
+      "priorSha256": "eb77ddca2425875b6759728e148889d68c4aa39d6bcab0e7fcefc2ff3c1920e2",
+      "sha256": "ea479dde520e019e3d93f17a42e777c2ca3144486cdb57ed4be8817c449fdec7"
+    },
+    {
+      "priorPath": "research/datasets/ds-01-v3/rubric.json",
+      "path": "research/datasets/ds-01-v4/rubric.json",
+      "priorSha256": "5bca9533a34760d29cabfe87ac05f9fc4e9f0bc1842936340afb147585100a81",
+      "sha256": "5bca9533a34760d29cabfe87ac05f9fc4e9f0bc1842936340afb147585100a81"
+    }
+  ],
+  "unchangedMetricBindings": {
+    "research/evaluation/eval-01-v1/applicability.json": "5cb30876a8f16f00d753d0c712993f6779b76d165f49bc540407d38bf1a509a9",
+    "research/evaluation/eval-01-v1/example-input.json": "3a5774b719c780f2cf210cf85d9405ba985e9ffaf62efff9abb519e13a5266f0",
+    "research/evaluation/eval-01-v1/fixture-dataset.json": "b61bb5d8181ec571c8fa10be008e7b50a7845707fb69740e22662a6ce6984f6a",
+    "research/evaluation/eval-01-v1/metric-policy.json": "d6f31263f6a683a7d0fe148fbcde19256c073ab4d1e28aafd06042812156db3f",
+    "tests/__fixtures__/offline-evaluation-fixture.ts": "ef0d9ff55f2ac74b4ea6429368e60cdb3af9d49e8c2fb137bd30e1f8e85c82a7",
+    "tests/unit/evaluation/batch.test.ts": "2cfeafc3001b8cea5e6b9fbfb5d1722f4f3fc2af8678bccb1d254f1a37dd6941",
+    "tests/unit/evaluation/operational-trace.test.ts": "2a717e0bad2306125cc97c6bdbc4ee1d941c30ccb99318a3aea9edeefbd32673",
+    "tests/unit/evaluation/quality-routing.test.ts": "a012623fe5749e8a1a90d6c62d5ddb9ac3482e37b830a9d4374577352bbbddfe",
+    "tests/unit/evaluation/retrieval.test.ts": "3c49ffba9d1084647c504215a7230f217c0c6a202fbcf7cfdcf739b9d55e7b15",
+    "tools/eval-01/batch.ts": "ffeeea4d69812c31f096602f146b71d5af382787ba4ba5f6e58d98b641397485",
+    "tools/eval-01/cli.ts": "7a9b7b6804741ab0a6930e10600d6790ec16ade0793f69cd3869cb331bb9007b",
+    "tools/eval-01/input.schema.json": "903a8fc2482f6f9af81729abfe3641570eeb3f1d61eb821f7a1eab2d829305f6",
+    "tools/eval-01/metric.ts": "792325e756ff46b7fc860dd57eadcbb94eaf07a97b55a7b566882dd9ddf5ae7f",
+    "tools/eval-01/operational.ts": "07ba5bb8b3af1f187a0a2d34385a8ea7ad1a53bf837485c60a0344107102f302",
+    "tools/eval-01/quality.ts": "98cac9d7446de95246b507db9131a3c0b83d36f3af39c74e04bb2a7b0dabe2c1",
+    "tools/eval-01/retrieval.ts": "e4e91624e0dbad5090bc55db3906c57c23dfd57baf18611a9c8583da771d80a4",
+    "tools/eval-01/routing.ts": "64f4559e0c84eb4c2ed08da0777c6e023e0fa5482d958fd72d48d72d61204ef9",
+    "tools/eval-01/trace.ts": "a36cf604b587d4f97cbaacac67a192dff54fe3518725c4a17ede055af84fb7da"
+  },
+  "scope": "Mengikat evaluator aktif ke kasus pilot v4 yang disetujui. Formula, denominator, missing/failure policy, applicability, fixture dan implementasi scoring dipertahankan.",
+  "traceValidatorRefreshSeparateRecord": "research/evaluation/eval-01-v1/trace-validator-binding-20261212.json",
+  "historicalResultsModified": false,
+  "humanRatingsClaimed": false,
+  "experimentFrozen": false,
+  "paidExecutionAuthorized": false,
+  "providerCalls": 0,
+  "databaseWrites": 0
+}

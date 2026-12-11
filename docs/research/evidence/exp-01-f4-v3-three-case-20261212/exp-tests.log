@@ -1,0 +1,18 @@
+
+> kotoba-hub-rag@0.1.0 exp:test
+> node --import tsx --test tests/unit/experiments/*.test.ts
+
+✔ tests/unit/experiments/f4-calibration.test.ts (672.142029ms)
+✔ tests/unit/experiments/f4-v3-calibration.test.ts (682.619374ms)
+✔ tests/unit/experiments/f4-v3-smoke-guard.test.ts (203.189027ms)
+✔ tests/unit/experiments/harness.test.ts (42145.701245ms)
+✔ tests/unit/experiments/schedule.test.ts (369.712569ms)
+✔ tests/unit/experiments/transcript.test.ts (2110.402054ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 42169.528194

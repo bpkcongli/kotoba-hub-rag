@@ -1,0 +1,4 @@
+{
+  "extends": "../../../../../tsconfig.json",
+  "include": ["f4-v3-smoke-guard.test.ts", "f4-v3-smoke-guard.ts", "f4-v3-smoke.ts"]
+}

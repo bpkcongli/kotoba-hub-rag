@@ -1,5 +1,12 @@
 # EXP01-F4 — Kandidat router v3 berbasis input dan evidence
 
+Pembaruan binding dan tes nyata, 12 Desember 2026: loader dataset, evaluator dan
+input plan kini memakai DS-01 v4 yang disetujui peneliti. [Tes tiga kasus](EXP-01-F4-v3-three-case-smoke.md)
+mengamati DEEP aktual pada pilot-003/generate, pilot-015/evaluate dan kedua operasi
+pilot-021. Satu kegagalan evaluate akibat guard harness dipertahankan; recovery
+memakai izin tambahan yang eksplisit. Ini diagnostik sebelum kalibrasi, tanpa
+grid replay atau pemilihan threshold. Review hash desain kalibrasi tetap pending.
+
 Amendemen aturan 12 Desember 2026: sesuai requirement pengguna, `multiSkillSynthesis`
 juga berlaku pada normalize/evaluate dengan sedikitnya dua skill unik dari
 `payload.context.catalog` yang tersebar pada sedikitnya dua lesson. Weak skills
@@ -21,9 +28,13 @@ Trace v3 lama tetap terbaca dengan nilai fitur yang dahulu dicatat.
 
 [Audit input v4](EXP-01-F4-v3-multilesson-input-audit.json) menemukan perubahan
 flag pada tujuh operasi, tanpa membuat fitur retrieval atau skor pilot sintetis.
-Normalize pilot-021 dan pilot-023 kini memenuhi gate input DEEP, sedangkan label
-v4 yang telah disetujui masih FAST. Dataset/review tidak diedit pada task router;
-perbedaan tersebut perlu ditinjau sebelum binding v4. Tidak ada macro-F1 baru.
+Saat audit tersebut, normalize pilot-021 dan pilot-023 memenuhi gate input DEEP
+tetapi label v4 masih FAST. Instruksi peneliti berikutnya mengoreksi kedua label
+menjadi DEEP melalui [acceptance amendemen dataset](../../research/datasets/ds-01-v4/normalize-route-acceptance-20261212.json).
+[Verifikasi koreksi](DS-01-v4-normalize-route-verification.json) memastikan hanya
+dua label/alasan normalize berubah; input dan review tetap. Audit awal dipertahankan
+sebagai bukti historis. Tidak ada macro-F1 baru; binding v4 kemudian diaktifkan
+melalui instruksi terpisah sebagaimana pembaruan di atas.
 
 Source/protocol berubah secara semantik. Review desain 10 Desember tetap menjadi
 bukti historis dan ditolak oleh guard hash saat dipakai terhadap source saat ini.
@@ -41,8 +52,8 @@ paid call, metrik kualitas/pilot baru, atau klaim full suite repository lulus.
 
 Pembaruan 12 Desember 2026: [DS-01 v4](DS-01-v4-input-revision.md) merevisi input
 berdasarkan 14 keputusan operasi yang dibuka kembali oleh peneliti. Seluruh 24
-case v4 telah disetujui peneliti, tetapi binding v4 belum dipromosikan ke runner/evaluator;
-protokol aktif masih menahan plan baru. Implementasi/grid
+case v4 telah disetujui peneliti. Saat revisi awal, binding belum dipromosikan;
+aktivasi berikutnya dicatat pada pembaruan di atas. Implementasi/grid
 router serta hasil historis tetap. Complexity bukan jaminan DEEP; sinyal v3 hanya
 diagnostik teknis dan bukan ground truth. Angka historis di bawah berlaku pada
 snapshot input/label sebelumnya, bukan revisi v4.

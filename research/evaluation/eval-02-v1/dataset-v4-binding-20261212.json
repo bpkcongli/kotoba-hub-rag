@@ -1,0 +1,32 @@
+{
+  "version": "ds-01-v4-active-binding-v1",
+  "task": "DS-01 / EVAL-02A / EXP01-F4",
+  "date": "2026-12-12",
+  "status": "USER_AUTHORIZED_OFFLINE_BINDING_CALIBRATION_PENDING",
+  "source": "EXPLICIT_USER_INSTRUCTION_IN_CODEX_SESSION",
+  "statement": "Tolong binding case pilot terbaru ke router v3 agar bisa dilakukan kalibrasi router. Namun sebelum melakukan kalibrasi, lakukan tes nyata terhadap router v3 menggunakan kasus pilot terbaru dengan expected_route DEEP yang sebelumnya gagal dicapai oleh router v2? Mungkin coba tes tiga kasus pilot dulu.",
+  "datasetVersion": "ds-01-pilot-v4",
+  "routerVersion": "exp01-f4-router-v3",
+  "caseReviewAcceptance": "research/datasets/ds-01-v4/normalize-route-acceptance-20261212.json",
+  "instrumentConfigurationChanged": false,
+  "newHumanRatingsClaimed": false,
+  "newRouterDesignApprovalClaimed": false,
+  "fullCalibrationAuthorized": false,
+  "pilotRunAuthorized": false,
+  "paidExecutionAuthorized": false,
+  "providerCalls": 0,
+  "databaseWrites": 0,
+  "scope": "Aktivasi binding offline dataset, evaluator dan plan. Diagnostic tiga kasus dicatat terpisah; tidak memberi izin full replay/kalibrasi atau 96 dispatch.",
+  "priorFiles": {
+    "research/evaluation/eval-02-v1/history/before-v4-binding-20261212/protocol.json": "6c9ec566c553e42ba83d0d0a48e964f519372781c8dd035d3692914b9896b5db",
+    "research/evaluation/eval-02-v1/history/before-v4-binding-20261212/manifest.json": "1c9873cf14e596230476e7e2afe3520d129134f9ac311e5a9bbf0ff263a9c736",
+    "research/evaluation/eval-02-v1/history/before-v4-binding-20261212/pilot-plan.json": "31aad8fb219476e0f73bbceac553c4e3f499de6229201a987e87f414dea36de4"
+  },
+  "bindings": {
+    "research/datasets/ds-01-v4/pilot.json": "ea479dde520e019e3d93f17a42e777c2ca3144486cdb57ed4be8817c449fdec7",
+    "research/datasets/ds-01-v4/review.json": "c7151d78e4cb8e04af8c90bb512e5d28fb4f5be01140d673b25962db3086b150",
+    "research/datasets/ds-01-v4/normalize-route-acceptance-20261212.json": "2e78eca1dbde89f4be041bc92dced54e95a5a80fb16e654c5a0fe2b4c55db213",
+    "research/evaluation/eval-02-v1/protocol.json": "f4fae930174b40912588b2ec5d53adf38d394902680ec82dc57e21f2f59d0a3b",
+    "research/evaluation/eval-02-v1/pilot-plan.json": "3918bd2338608e1868ff5414046fadf2dca20bd4b0cc4934961d283fe9882958"
+  }
+}

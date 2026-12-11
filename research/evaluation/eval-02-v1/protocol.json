@@ -1,8 +1,8 @@
 {
   "schemaVersion": "eval-02-protocol-v1",
-  "status": "PENDING_DATASET_REVIEW",
+  "status": "APPROVED_FOR_PILOT_CALIBRATION_PENDING",
   "date": "2026-11-30",
-  "datasetVersion": "ds-01-pilot-v3",
+  "datasetVersion": "ds-01-pilot-v4",
   "calibrationSplit": "PILOT_ONLY",
   "pilot": {
     "cases": 24,
@@ -129,5 +129,30 @@
     "priorInstrumentApprovalRemainsHistorical": true,
     "newPilotPlanBlockedUntilDatasetReapproval": true,
     "newDatasetApprovalClaimed": false
+  },
+  "datasetBindingAmendment": {
+    "status": "USER_APPROVED_BINDING_ONLY",
+    "date": "2026-12-12",
+    "datasetVersion": "ds-01-pilot-v4",
+    "record": "research/evaluation/eval-02-v1/dataset-v4-binding-20261212.json",
+    "priorProtocol": "research/evaluation/eval-02-v1/history/before-v4-binding-20261212/protocol.json",
+    "priorInstrumentApprovalRemainsHistorical": true,
+    "instrumentConfigurationChanged": false,
+    "newHumanValidationClaimed": false,
+    "pilotRunAuthorized": false,
+    "paidExecutionAuthorized": false,
+    "instrumentBindings": {
+      "research/datasets/ds-01-v4/pilot.json": "ea479dde520e019e3d93f17a42e777c2ca3144486cdb57ed4be8817c449fdec7",
+      "research/datasets/ds-01-v4/review.json": "c7151d78e4cb8e04af8c90bb512e5d28fb4f5be01140d673b25962db3086b150",
+      "research/evaluation/eval-02-v1/rubric.json": "2b6ccea22be2e8e8ecc15f3920f0025cef3de0c73de739ac8f2738d4d5b69b80",
+      "research/evaluation/eval-02-v1/judge-config.json": "0f76a4064a62ff5b1b419c2b37ef671fefac9ba5702ea6476a11ac3a4ed0eb2f",
+      "research/evaluation/eval-02-v1/judge-prompt.txt": "c7abc949147716520aec5eef43f62305f9c982838e36373d5bfe82881072a44d",
+      "tools/eval-02/judge-response.schema.json": "11f08bf4a64498ddbf75c5840b1a8beb649d0215341b7fcef652e27023809843",
+      "research/evaluation/eval-02-v1/pilot-plan.json": "3918bd2338608e1868ff5414046fadf2dca20bd4b0cc4934961d283fe9882958",
+      "research/evaluation/eval-01-v1/metric-policy.json": "d6f31263f6a683a7d0fe148fbcde19256c073ab4d1e28aafd06042812156db3f",
+      "research/evaluation/eval-01-v1/applicability.json": "5cb30876a8f16f00d753d0c712993f6779b76d165f49bc540407d38bf1a509a9",
+      "research/datasets/ds-01-v3/corpus-decision.json": "3a5503f4f87f5f68ea6bf4a5e3ae92d58617a1a47d75530feef3cc18ad5cae1e",
+      "research/datasets/ds-01-v4/normalize-route-acceptance-20261212.json": "2e78eca1dbde89f4be041bc92dced54e95a5a80fb16e654c5a0fe2b4c55db213"
+    }
   }
 }

@@ -36,7 +36,7 @@ assert.ok(handCalculation.value !== null && Math.abs(handCalculation.value - 10 
 
 const report = {
   task: 'EVAL-02',
-  date: '2026-12-09',
+  date: '2026-12-12',
   status: 'OFFLINE_INSTRUMENT_VERIFIED_CALIBRATION_PENDING',
   ...readiness,
   node: process.version,
@@ -96,7 +96,7 @@ const report = {
 
 if (process.argv.includes('--write')) {
   await writeFile(
-    'docs/research/EVAL-02A-verification-20261209.json',
+    'docs/research/EVAL-02A-v4-binding-verification-20261212.json',
     JSON.stringify(report, null, 2) + '\n',
   );
 }

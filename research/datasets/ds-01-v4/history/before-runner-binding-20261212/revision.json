@@ -1,0 +1,140 @@
+{
+  "version": "ds-01-input-revision-v1",
+  "task": "DS-01 / EXP01-F4",
+  "date": "2026-12-12",
+  "status": "RESEARCHER_APPROVED_FOR_PILOT_CASE_REVIEW_NOT_FROZEN",
+  "datasetVersion": "ds-01-pilot-v4",
+  "sourceDecision": "research/datasets/ds-01-v3/review-reopening-20261212.json",
+  "userChoice": "Perbaiki input dan tinjau route per operasi",
+  "priorPilot": "research/datasets/ds-01-v3/pilot.json",
+  "priorPilotSha256": "eb77ddca2425875b6759728e148889d68c4aa39d6bcab0e7fcefc2ff3c1920e2",
+  "priorApprovedReview": "research/datasets/ds-01-v3/history/before-review-20261212/review.json",
+  "changedCases": [
+    "pilot-003",
+    "pilot-004",
+    "pilot-005",
+    "pilot-007",
+    "pilot-011",
+    "pilot-012",
+    "pilot-015",
+    "pilot-016",
+    "pilot-019",
+    "pilot-020",
+    "pilot-021",
+    "pilot-023"
+  ],
+  "requestedRevisionOperations": 14,
+  "addedSkills": {
+    "pilot-003": "n5_particle_e",
+    "pilot-004": "n4_plain_past_verbs",
+    "pilot-005": "n4_plain_present_verbs",
+    "pilot-007": "n5_verb_purpose_ni_iku",
+    "pilot-012": "n4_plain_negative_copula",
+    "pilot-016": "n5_verb_non_past",
+    "pilot-019": "n5_desire_tai",
+    "pilot-020": "n4_to_omou",
+    "pilot-021": "n4_to_omou",
+    "pilot-023": "n5_verb_purpose_ni_iku"
+  },
+  "routeLabelChanges": [],
+  "rationale": "Input diperbaiki sesuai kekurangan yang ditinjau peneliti. Route dinilai per operasi; complexity bukan jaminan DEEP. Heuristik v3 dipakai sebagai pemeriksaan keterlihatan sinyal, bukan ground truth atau bukti manfaat DEEP.",
+  "profileChanges": "Kedua child onboarding tetap memakai snapshot context yang identik, tanpa chaining. Penambahan katalog untuk recommend juga terlihat oleh normalize, tetapi tidak menambah expected claims yang tidak disebut note.",
+  "provisionalQrels": "Qrels lama dipertahankan; kandidat tambahan diambil dari sumber eligible pada index/corpus existing. Review kasus v4 disetujui peneliti; adjudikasi qrels final tetap gate terpisah.",
+  "evaluationScope": "Evaluate tetap memfilter question.skillCode tunggal. Jumlah lesson dalam katalog tidak memperluas target retrieval evaluate dan bukan syarat compositionalAnswer.",
+  "overlapAudit": "Main absent; retain original family IDs and reserve original/revised payloads plus added skill combinations for DS-02 semantic overlap review.",
+  "reservedPriorFamilies": [
+    "copula-identity-negation",
+    "distal-demonstratives",
+    "embedded-quotation",
+    "invitation-suggestion",
+    "irregular-and-purpose",
+    "location-questions",
+    "morning-greetings",
+    "nominalization-questions",
+    "particles-object-companion-list",
+    "plain-negation",
+    "plain-present-past",
+    "polite-routines",
+    "possession",
+    "preference-ellipsis",
+    "proximal-demonstratives",
+    "purpose-motion",
+    "sentence-endings",
+    "time-place-particles"
+  ],
+  "caseCountsUnchanged": true,
+  "complexityLabelsUnchanged": true,
+  "indexChanged": false,
+  "runtimeRouterChanged": false,
+  "historicalResultsModified": false,
+  "activeRunnerPromoted": false,
+  "researcherApprovalClaimed": true,
+  "providerCalls": 0,
+  "databaseWrites": 0,
+  "paidExecutionAuthorized": false,
+  "familyIdsPreserved": true,
+  "addedSkillTitleSources": [
+    {
+      "caseId": "pilot-003",
+      "skillCode": "n5_particle_e",
+      "sourceId": "kotobahub:skills:f534c8d7-443b-5c71-adaa-ef43a932ec54:en",
+      "contentChecksum": "a97336fccd14ced073d5ba7bb3eaa127838a3b13667f4a675211061ca2d78896"
+    },
+    {
+      "caseId": "pilot-004",
+      "skillCode": "n4_plain_past_verbs",
+      "sourceId": "kotobahub:skills:dbeaf1a0-34f6-53ca-92a4-674a9c1fa28c:id",
+      "contentChecksum": "8813e2f015fbdd55824d805268635c16043e9977575f4ef7e34180166dfaeff5"
+    },
+    {
+      "caseId": "pilot-005",
+      "skillCode": "n4_plain_present_verbs",
+      "sourceId": "kotobahub:skills:44adac5b-a95a-5881-a11b-b2667fd03de4:en",
+      "contentChecksum": "2e0765ab522f1f980a5f0b617004d4bbe29990a2d4b5b350c0d571569d0d167d"
+    },
+    {
+      "caseId": "pilot-007",
+      "skillCode": "n5_verb_purpose_ni_iku",
+      "sourceId": "kotobahub:skills:9b994bd7-6ad7-5690-b9e6-978363aee555:en",
+      "contentChecksum": "5e60f35d320898c4b0fa65f2f174ad659141f182d292c55e3496182460e3783d"
+    },
+    {
+      "caseId": "pilot-012",
+      "skillCode": "n4_plain_negative_copula",
+      "sourceId": "kotobahub:skills:339e3572-7e44-5321-b448-7bf2d1c13d86:id",
+      "contentChecksum": "f5c60b51ff35a7cc337ac60be341c8847ceca6cc63a09ada0886f333a3ae9d39"
+    },
+    {
+      "caseId": "pilot-016",
+      "skillCode": "n5_verb_non_past",
+      "sourceId": "kotobahub:skills:fa5e0d44-c645-5141-949b-3e94e35b0c71:id",
+      "contentChecksum": "6b1424055f3681d9ea7eeee2b507b4c265927b431c786c85505d309f1f7ec869"
+    },
+    {
+      "caseId": "pilot-019",
+      "skillCode": "n5_desire_tai",
+      "sourceId": "kotobahub:skills:295bdcf2-cd69-59e3-bf2e-1c8b88825568:en",
+      "contentChecksum": "c1083f5924434aa03f393cd758a9aaefe75a3017f05828bbb41f903c6cfcf402"
+    },
+    {
+      "caseId": "pilot-020",
+      "skillCode": "n4_to_omou",
+      "sourceId": "kotobahub:skills:8fb31a8f-f8f2-5bdf-8f73-b46d4bf53d0d:id",
+      "contentChecksum": "f5cf02878180c452fd3029fd025863102f01ceb49a98fdbb4a7953750930778f"
+    },
+    {
+      "caseId": "pilot-021",
+      "skillCode": "n4_to_omou",
+      "sourceId": "kotobahub:skills:8fb31a8f-f8f2-5bdf-8f73-b46d4bf53d0d:en",
+      "contentChecksum": "b7c13a2e6908730501c8728cf7a760e31c3b8c634d11d21f7b2ce6f61adb2057"
+    },
+    {
+      "caseId": "pilot-023",
+      "skillCode": "n5_verb_purpose_ni_iku",
+      "sourceId": "kotobahub:skills:9b994bd7-6ad7-5690-b9e6-978363aee555:en",
+      "contentChecksum": "5e60f35d320898c4b0fa65f2f174ad659141f182d292c55e3496182460e3783d"
+    }
+  ],
+  "caseReviewAcceptance": "research/datasets/ds-01-v4/normalize-route-acceptance-20261212.json",
+  "normalizeRouteAmendment": "research/datasets/ds-01-v4/normalize-route-acceptance-20261212.json"
+}

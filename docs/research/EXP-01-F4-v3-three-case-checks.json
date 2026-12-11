@@ -1,0 +1,82 @@
+{
+  "version": "exp01-f4-v3-three-case-checks-v1",
+  "recordedAt": "2026-12-11T21:53:22.876412+00:00",
+  "status": "FINAL_OFFLINE_CHECKS_PASSED_LIVE_DIAGNOSTIC_AUDITED",
+  "node": "v24.22.1",
+  "projectNodePinVerified": false,
+  "commands": [
+    {
+      "command": "npm run ds:check",
+      "exitCode": 0,
+      "log": "docs/research/evidence/exp-01-f4-v3-three-case-20261212/ds-check.log",
+      "sha256": "470be0ac61c0c7791cbe0fd52d57dd3abb74612800230084b86072855265194b"
+    },
+    {
+      "command": "npm run eval:check",
+      "exitCode": 0,
+      "log": "docs/research/evidence/exp-01-f4-v3-three-case-20261212/eval-check.log",
+      "sha256": "c02f020466ab62e50ce7e45a38086b00c91990a7ba4b6cd6c3e4aafe8a0f3a41"
+    },
+    {
+      "command": "npm run eval02:verify",
+      "exitCode": 0,
+      "log": "docs/research/evidence/exp-01-f4-v3-three-case-20261212/eval02-verify.log",
+      "sha256": "3b91405f7ffe7550733a25ddb18aee920a73fdcd07f85b222f3272cc800af3e4"
+    },
+    {
+      "command": "npm run exp:test",
+      "exitCode": 0,
+      "log": "docs/research/evidence/exp-01-f4-v3-three-case-20261212/exp-tests.log",
+      "sha256": "740b89fdf1ed6f2700a76805b60cdc23953f0461acb84f95ca4dbaf2f1daca6a"
+    },
+    {
+      "command": "npm run exp:verify",
+      "exitCode": 0,
+      "log": "docs/research/evidence/exp-01-f4-v3-three-case-20261212/exp-verify.log",
+      "sha256": "ea16a3f47ca6c1ec3f63cb1ec986c29eba2b05db977c918846ebcdafb940edda"
+    },
+    {
+      "command": "node --import tsx tools/ds-01/verify-v4.mjs",
+      "exitCode": 0,
+      "log": "docs/research/evidence/exp-01-f4-v3-three-case-20261212/binding-verify.log",
+      "sha256": "b7373580fa0cad5c590543e86533751368bf17cd1911b91a44dbdd88bd90ba31"
+    },
+    {
+      "command": "npm run typecheck",
+      "exitCode": 0,
+      "log": "docs/research/evidence/exp-01-f4-v3-three-case-20261212/typecheck.log",
+      "sha256": "15aad52618d9e2ed18984ff05780bdd0c217d5eb9254d51656da475b06c2c66c"
+    },
+    {
+      "command": "npm run lint",
+      "exitCode": 0,
+      "log": "docs/research/evidence/exp-01-f4-v3-three-case-20261212/lint.log",
+      "sha256": "7a98bf6b182b66c2d94298ad79c4ae4046afbdae4d257ec332a000107d47f53f"
+    },
+    {
+      "command": "prettier --check [new diagnostic tooling and guard tests]",
+      "exitCode": 0,
+      "log": "docs/research/evidence/exp-01-f4-v3-three-case-20261212/format.log",
+      "sha256": "17aa973d3f004560237d9a95171210b0671deff23d61628eecf7322ff5938f20"
+    },
+    {
+      "command": "npm run architecture:check",
+      "exitCode": 0,
+      "log": "docs/research/evidence/exp-01-f4-v3-three-case-20261212/architecture.log",
+      "sha256": "f45b5dbca978d3b1a45907c4848f5e750c2ea7650d2a51acdaa4f39542c4edab"
+    }
+  ],
+  "intermediateExpSuiteFailure": {
+    "log": "docs/research/evidence/exp-01-f4-v3-three-case-20261212/intermediate-exp-tests.log",
+    "sha256": "447a4a00133dda38b4ad52f91251c8b730ad7910e349c853126e5854104376f5",
+    "scope": "Harness module failed during ongoing binding changes; cause not established. Direct harness and final experiment suite passed."
+  },
+  "liveVerification": [
+    "docs/research/EXP-01-F4-v3-three-case-initial-verification.json",
+    "docs/research/EXP-01-F4-v3-evaluate-recovery-verification.json"
+  ],
+  "independentAgentReview": "Read-only review parsed112events, matched24attempts withdispatch/accounting, verified stage scopes and rerank mapping; no remaining defect found. Not independent human validation.",
+  "fullRepositorySuiteRun": false,
+  "calibrated": false,
+  "additionalProviderCallsForChecks": 0
+}

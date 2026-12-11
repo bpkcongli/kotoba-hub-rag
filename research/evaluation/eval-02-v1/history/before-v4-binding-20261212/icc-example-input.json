@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "eval-02-agreement-input-v1",
+  "phase": "PILOT_CALIBRATION",
+  "provenance": "SYNTHETIC_TEST",
+  "datasetSha256": "eb77ddca2425875b6759728e148889d68c4aa39d6bcab0e7fcefc2ff3c1920e2",
+  "rubricSha256": "2b6ccea22be2e8e8ecc15f3920f0025cef3de0c73de739ac8f2738d4d5b69b80",
+  "judgeConfigSha256": "0f76a4064a62ff5b1b419c2b37ef671fefac9ba5702ea6476a11ac3a4ed0eb2f",
+  "humanRaterId": "SYNTHETIC_FIXTURE_NOT_HUMAN",
+  "humanFrozenBeforeJudgeDisclosure": true,
+  "operation": "PARENT",
+  "metric": "Q",
+  "rows": [
+    {
+      "unitId": "fixture-0",
+      "caseId": "pilot-001",
+      "mode": "LLM_ONLY",
+      "repetition": 1,
+      "stratum": "PRACTICE_GENERATION/SIMPLE",
+      "human": {
+        "status": "OK",
+        "value": 0,
+        "numerator": null,
+        "denominator": null,
+        "reason": null
+      },
+      "judge": {
+        "status": "OK",
+        "value": 0.25,
+        "numerator": null,
+        "denominator": null,
+        "reason": null
+      }
+    },
+    {
+      "unitId": "fixture-1",
+      "caseId": "pilot-001",
+      "mode": "SINGLE_STAGE",
+      "repetition": 1,
+      "stratum": "PRACTICE_GENERATION/SIMPLE",
+      "human": {
+        "status": "OK",
+        "value": 0.25,
+        "numerator": null,
+        "denominator": null,
+        "reason": null
+      },
+      "judge": {
+        "status": "OK",
+        "value": 0.5,
+        "numerator": null,
+        "denominator": null,
+        "reason": null
+      }
+    },
+    {
+      "unitId": "fixture-2",
+      "caseId": "pilot-002",
+      "mode": "LLM_ONLY",
+      "repetition": 1,
+      "stratum": "PRACTICE_GENERATION/SIMPLE",
+      "human": {
+        "status": "OK",
+        "value": 0.5,
+        "numerator": null,
+        "denominator": null,
+        "reason": null
+      },
+      "judge": {
+        "status": "OK",
+        "value": 0.75,
+        "numerator": null,
+        "denominator": null,
+        "reason": null
+      }
+    },
+    {
+      "unitId": "fixture-3",
+      "caseId": "pilot-002",
+      "mode": "SINGLE_STAGE",
+      "repetition": 1,
+      "stratum": "PRACTICE_GENERATION/SIMPLE",
+      "human": {
+        "status": "OK",
+        "value": 0.75,
+        "numerator": null,
+        "denominator": null,
+        "reason": null
+      },
+      "judge": {
+        "status": "OK",
+        "value": 1,
+        "numerator": null,
+        "denominator": null,
+        "reason": null
+      }
+    }
+  ]
+}

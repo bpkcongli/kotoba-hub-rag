@@ -346,7 +346,7 @@ await test('EVAL02 strict judge output rejects malformed claims/rating and failu
   );
 });
 
-await test('EVAL02 actual DS01 v3 preparation retains all24 cases/72 parents/96 children with private mapping', async (t) => {
+await test('EVAL02 actual DS01 v4 preparation retains all24 cases/72 parents/96 children with private mapping', async (t) => {
   const directory = await mkdtemp(join(tmpdir(), 'eval02-'));
   t.after(() => rm(directory, { recursive: true, force: true }));
   const out = join(directory, 'pilot');
@@ -380,7 +380,7 @@ await test('Pilot instrument approval rejects incomplete review and execution au
   const protocol: unknown = JSON.parse(
     await readFile('research/evaluation/eval-02-v1/protocol.json', 'utf8'),
   );
-  const review = JSON.parse(await readFile('research/datasets/ds-01-v3/review.json', 'utf8')) as {
+  const review = JSON.parse(await readFile('research/datasets/ds-01-v4/review.json', 'utf8')) as {
     cases: { decision: string }[];
   };
   const pilot = await loadPilot();
@@ -480,8 +480,34 @@ await test('Corpus amendment preserves approved evaluator settings and the origi
     await readFile('research/experiments/exp-00-v1/prior-ds01-v2/eval02-protocol.json', 'utf8'),
   );
   const active: unknown = JSON.parse(
-    await readFile('research/evaluation/eval-02-v1/protocol.json', 'utf8'),
+    await readFile(
+      'research/datasets/ds-01-v3/history/before-review-20261212/eval02-protocol.json',
+      'utf8',
+    ),
   );
 
   assert.deepEqual(normalize(active), normalize(prior));
+});
+
+await test('V4 activation preserves original instrument approval and method, with separate dataset binding', async () => {
+  const prior = JSON.parse(
+    await readFile(
+      'research/evaluation/eval-02-v1/history/before-v4-binding-20261212/protocol.json',
+      'utf8',
+    ),
+  ) as Record<string, unknown>;
+  const active = JSON.parse(
+    await readFile('research/evaluation/eval-02-v1/protocol.json', 'utf8'),
+  ) as Record<string, unknown>;
+  const restored = structuredClone(active);
+
+  restored.status = prior.status;
+  restored.datasetVersion = prior.datasetVersion;
+  delete restored.datasetBindingAmendment;
+
+  assert.deepEqual(restored, prior);
+  assert.equal(active.datasetVersion, 'ds-01-pilot-v4');
+  assert.equal(active.status, 'APPROVED_FOR_PILOT_CALIBRATION_PENDING');
+  assert.deepEqual(active.researcherDecision, prior.researcherDecision);
+  assert.equal(active.paidExecutionAuthorized, false);
 });

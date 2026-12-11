@@ -8,7 +8,7 @@
   "runtimeReadyForMain": false,
   "mainSetUsed": false,
   "historicalResultsModified": false,
-  "datasetPath": "research/datasets/ds-01-v3/pilot.json",
+  "datasetPath": "research/datasets/ds-01-v4/pilot.json",
   "features": {
     "version": "exp01-f4-features-v3",
     "inputs": [
@@ -176,7 +176,7 @@
   "implementationAuthorized": true,
   "candidatePolicyPath": "research/experiments/exp-01-f4-v2/candidate-policy.json",
   "priorEvidence": "exp-01-f4-v1 validation macro-F1 0.355556; DEEP recall 1/17. Historical results and approvals remain unchanged.",
-  "requestInterpretation": "Permintaan 10 Desember mengizinkan implementasi kandidat. Threshold belum dipilih dan rancangan baru belum disetujui untuk kalibrasi atau panggilan berbayar. Amendemen 12 Desember meminta tambahan lintas lesson untuk normalize/evaluate dalam router v3 yang sama, sebelum binding v4. Implementasi offline diotorisasi; review hash source/protocol baru tetap diperlukan sebelum replay kalibrasi, tanpa izin run berbayar atau binding dataset baru.",
+  "requestInterpretation": "Permintaan 10 Desember mengizinkan implementasi kandidat. Threshold belum dipilih dan rancangan baru belum disetujui untuk kalibrasi atau panggilan berbayar. Amendemen 12 Desember meminta tambahan lintas lesson untuk normalize/evaluate dalam router v3 yang sama, sebelum binding v4. Implementasi offline diotorisasi; review hash source/protocol baru tetap diperlukan sebelum replay kalibrasi, tanpa izin run berbayar atau binding dataset baru. Permintaan berikutnya secara eksplisit mengotorisasi binding pilot terbaru ke router v3 dan tes nyata tiga kasus sebelum kalibrasi. Dataset aktif kini v4; diagnostik dibatasi plan/scope tersendiri. Permintaan ini tidak dicatat sebagai review grid kalibrasi atau izin menjalankan seluruh cohort.",
   "mainProtocol": {
     "pilotSeparateCases": 24,
     "mainUniqueCases": 120,
@@ -196,5 +196,24 @@
     "primaryOutcomesUnchanged": true,
     "generatorPromptSchemaUnchanged": true
   },
-  "ruleAmendment": "research/experiments/exp-01-f4-v2/rule-amendment-20261212.json"
+  "ruleAmendment": "research/experiments/exp-01-f4-v2/rule-amendment-20261212.json",
+  "datasetBindingAmendment": "research/evaluation/eval-02-v1/dataset-v4-binding-20261212.json",
+  "preCalibrationDiagnostic": {
+    "status": "EXECUTED_WITH_RETAINED_INITIAL_FAILURE_AND_AUTHORIZED_RECOVERY",
+    "cases": [
+      "pilot-003",
+      "pilot-015",
+      "pilot-021"
+    ],
+    "mode": "ADAPTIVE",
+    "repetitions": 1,
+    "parents": 3,
+    "operations": 4,
+    "candidatePolicy": "candidate-policy.json",
+    "fullCalibrationAuthorized": false,
+    "designReviewForCalibrationRemainsRequired": true,
+    "comparison": "Historical v2 FAST observations on previous inputs; latest inputs differ; no identical-input causal A/B claim.",
+    "record": "research/experiments/exp-01-f4-v2/diagnostic-20261212.json",
+    "calibrated": false
+  }
 }

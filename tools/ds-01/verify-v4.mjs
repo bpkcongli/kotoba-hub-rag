@@ -17,6 +17,7 @@ const artifacts = Object.fromEntries(
 );
 const revision = await readJson(`${directory}/revision.json`);
 const caseReviewApproved = artifacts.review.status === 'APPROVED';
+const acceptancePath = artifacts.manifest.review_approval.acceptance_record;
 const prior = await readJson(`${priorDirectory}/pilot.json`);
 const decisions = await readJson(`${priorDirectory}/review-reopening-20261212.json`);
 const inventory = (await readFile('research/corpus/data-01-v3/source-inventory.jsonl', 'utf8'))
@@ -59,6 +60,7 @@ const signals = [];
 const changedCases = [];
 const routeChanges = [];
 const requestedSignals = [];
+const normalizeAmendmentSignals = [];
 
 for (const [index, item] of artifacts.pilot.cases.entries()) {
   const old = prior.cases[index];
@@ -101,6 +103,15 @@ for (const [index, item] of artifacts.pilot.cases.entries()) {
     });
     const plan = retrievalPlan(child.operation, request);
     const inputSignals = extractRouterInputSignals(child.operation, request, plan.targetSkillCodes);
+
+    if (['pilot-021', 'pilot-023'].includes(item.case_id) && child.operation === 'normalize') {
+      assert.equal(inputSignals.multiSkillSynthesis, true);
+      assert.equal(inputSignals.ambiguousNote, false);
+      assert.equal(label.expected_route, 'DEEP');
+
+      normalizeAmendmentSignals.push({ caseId: item.case_id, ...inputSignals });
+    }
+
     const poisoned = structuredClone(item);
     poisoned.evaluation = { expected_route: 'PRIVATE', answerKey: 'EVALUATOR_SECRET' };
     const poisonedRequest = materialize(poisoned, child.child_id, {
@@ -175,12 +186,13 @@ const candidate = pilotReadiness(
   artifacts.pilot.cases.map((item) => item.case_id),
 );
 
-assert.equal(active.datasetReview, 'PENDING_RESEARCHER');
+assert.equal(active.datasetReview, 'APPROVED');
+assert.equal(activeProtocol.datasetVersion, artifacts.pilot.dataset_version);
 assert.equal(candidate.datasetReview, caseReviewApproved ? 'APPROVED' : 'PENDING_RESEARCHER');
 assert.equal(candidate.approvedCases, caseReviewApproved ? 24 : 12);
 
 if (caseReviewApproved) {
-  const acceptance = await readJson(`${directory}/case-review-acceptance-20261212.json`);
+  const acceptance = await readJson(acceptancePath);
 
   assert.equal(acceptance.status, 'APPROVED_FOR_PILOT_CASE_REVIEW');
   assert.deepEqual(
@@ -197,6 +209,44 @@ if (caseReviewApproved) {
     assert.equal(hash(await readFile(path)), expected, `Case approval binding changed: ${path}`);
   }
 
+  if (revision.normalizeRouteAmendment) {
+    assert.equal(revision.normalizeRouteAmendment, acceptancePath);
+    assert.equal(
+      hash(await readFile(acceptance.priorApprovalRecord.path)),
+      acceptance.priorApprovalRecord.sha256,
+    );
+    assert.equal(
+      hash(await readFile(acceptance.previousPilot.path)),
+      acceptance.previousPilot.sha256,
+    );
+
+    const previousPilot = await readJson(acceptance.previousPilot.path);
+    const restored = structuredClone(artifacts.pilot);
+    const amendmentChanges = [];
+
+    for (const [index, item] of restored.cases.entries()) {
+      if (!['pilot-021', 'pilot-023'].includes(item.case_id)) continue;
+
+      const label = item.evaluation.operations.find((row) => row.child_id === 'normalize');
+      const previousLabel = previousPilot.cases[index].evaluation.operations.find(
+        (row) => row.child_id === 'normalize',
+      );
+
+      amendmentChanges.push({
+        caseId: item.case_id,
+        operation: 'normalize',
+        from: previousLabel.expected_route,
+        to: label.expected_route,
+      });
+      label.expected_route = previousLabel.expected_route;
+      label.route_rationale = previousLabel.route_rationale;
+    }
+
+    assert.deepEqual(amendmentChanges, acceptance.routeLabelChanges);
+    assert.deepEqual(restored, previousPilot, 'Changes exceed two normalize labels/rationales');
+    assert.equal(normalizeAmendmentSignals.length, 2);
+  }
+
   for (const mutate of [
     (review) => {
       review.cases[0].decision = 'PENDING';
@@ -211,31 +261,57 @@ if (caseReviewApproved) {
     const incomplete = structuredClone(artifacts.review);
     mutate(incomplete);
 
-    assert.equal(
-      pilotReadiness(activeProtocol, incomplete, acceptance.caseIds).datasetReview,
-      'PENDING_RESEARCHER',
+    assert.throws(
+      () => pilotReadiness(activeProtocol, incomplete, acceptance.caseIds),
+      /Persetujuan instrumen pilot memerlukan review lengkap/,
       'Incomplete, undated or duplicate case review must not remain approved',
     );
   }
 }
 
-await assert.rejects(
-  createPilotPlan({
-    runId: 'ds01-v4-must-not-run',
-    createdAt: '2026-12-12T00:00:00Z',
-    baseUrl: 'http://127.0.0.1:3000',
-    serviceId: 'offline-only',
-    timeoutMs: 30000,
-    serverConfigSha256: null,
-  }),
-  /Instrumen\/dataset pilot belum disetujui/,
-);
+const offlinePlan = await createPilotPlan({
+  runId: 'ds01-v4-binding-only',
+  createdAt: '2026-12-12T00:00:00Z',
+  baseUrl: 'http://127.0.0.1:3000',
+  serviceId: 'offline-only',
+  timeoutMs: 30000,
+  serverConfigSha256: null,
+});
+
+assert.equal(offlinePlan.datasetVersion, 'ds-01-pilot-v4');
+assert.equal(offlinePlan.parentCount, 72);
+assert.equal(offlinePlan.slots.length, 96);
+assert.doesNotMatch(JSON.stringify(offlinePlan.slots), /expected_route|qrels|route_rationale/);
+
+for (const item of artifacts.pilot.cases) {
+  const adaptive = offlinePlan.slots.filter(
+    (slot) => slot.caseId === item.case_id && slot.mode === 'ADAPTIVE',
+  );
+
+  for (const child of item.runtime_input.operations) {
+    const slot = adaptive.find((row) => row.operation === child.operation);
+
+    assert.ok(slot);
+
+    const actual = structuredClone(slot.payload);
+    const expected = structuredClone(child.payload);
+
+    delete actual.metadata;
+    delete expected.metadata;
+
+    assert.deepEqual(
+      actual,
+      expected,
+      `Active plan has stale input: ${item.case_id}/${child.operation}`,
+    );
+  }
+}
 
 const report = {
   task: 'DS-01 / EXP01-F4',
   date: '2026-12-12',
   status: caseReviewApproved
-    ? 'OFFLINE_INPUT_REVISION_VERIFIED_CASE_REVIEW_APPROVED_NOT_PROMOTED'
+    ? 'OFFLINE_V4_BINDING_VERIFIED_CALIBRATION_PENDING'
     : 'OFFLINE_INPUT_REVISION_VERIFIED_PENDING_RESEARCHER',
   node: process.version,
   dataset: artifacts.pilot.dataset_version,
@@ -247,17 +323,21 @@ const report = {
   requestedOperationsWithRevisedSignals: requestedSignals,
   operationSignals: signals,
   proposedRouteChanges: routeChanges,
+  normalizeAmendmentSignals,
   runtimeSchemaChecks: audit.children * 3,
   metadataIsolationChecks: audit.children - audit.rejectionChildren,
   activeReadiness: active,
   candidateReadiness: candidate,
   historicalApprovalPreserved: historicalApproval,
-  newPilotPlanRejected: true,
+  newPilotPlanRejected: false,
+  offlinePlanParents: offlinePlan.parentCount,
+  offlinePlanSlots: offlinePlan.slots.length,
+  activeRunnerPromoted: true,
+  pilotRunAuthorized: false,
+  paidExecutionAuthorized: false,
   inputSignalsAreNotGroundTruthOrCalibration: true,
   humanReviewOfRevisedContentCompleted: caseReviewApproved,
-  caseReviewAcceptance: caseReviewApproved
-    ? `${directory}/case-review-acceptance-20261212.json`
-    : null,
+  caseReviewAcceptance: caseReviewApproved ? acceptancePath : null,
   invalidCaseApprovalChecks: caseReviewApproved ? 3 : 0,
   measuredRoutingMacroF1: null,
   measuredEscalationSuccess: null,
@@ -267,9 +347,10 @@ const report = {
 
 if (process.argv.includes('--write')) {
   await writeFile(
-    caseReviewApproved
-      ? 'docs/research/DS-01-v4-approval-verification.json'
-      : 'docs/research/DS-01-v4-verification.json',
+    artifacts.manifest.verification_report ??
+      (caseReviewApproved
+        ? 'docs/research/DS-01-v4-approval-verification.json'
+        : 'docs/research/DS-01-v4-verification.json'),
     JSON.stringify(report, null, 2) + '\n',
   );
 }
