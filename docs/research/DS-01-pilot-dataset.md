@@ -1,5 +1,12 @@
 # DS-01 — Dataset pilot berversi
 
+Pembaruan 12 Desember 2026: [revisi input v4](DS-01-v4-input-revision.md) menindaklanjuti
+14 keputusan operasi pada 12 case. Review v3 dibuka kembali; input v3 dan hasil eksperimen lama dipertahankan.
+Seluruh 24 case v4 telah disetujui peneliti melalui review dan konfirmasi eksplisit;
+v4 belum dipromosikan ke runner/evaluator. Pembuatan plan baru memerlukan binding
+instrumen/runner ke v4 serta config dan scope/budget baru. Complexity dinilai terpisah dari
+expected route setiap operasi.
+
 Amendemen 9 Desember 2026: [pilihan corpus tunggal](EXP-00-single-corpus.md) mengaktifkan DS-01 v3 dengan `uc-02-rubric-v3` untuk seluruh operasi. Isi kasus/review/instrumen tetap; binding versi diperbarui dengan keputusan pengguna terpisah. Catatan di bawah mempertahankan bukti tahap sebelumnya.
 
 

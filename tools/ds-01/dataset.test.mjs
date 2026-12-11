@@ -287,12 +287,21 @@ test('approved v3 amendment changes only version/corpus binding and preserves v2
 
   assert.deepEqual(rebound, prior);
 
-  for (const name of ['profiles', 'review', 'rubric']) {
+  for (const name of ['profiles', 'rubric']) {
     assert.deepEqual(
       await readFile(`research/datasets/ds-01-v3/${name}.json`),
       await readFile(`research/datasets/ds-01-v2/${name}.json`),
     );
   }
+
+  const priorReview = await readFile(
+    'research/datasets/ds-01-v3/history/before-review-20261212/review.json',
+  );
+
+  assert.deepEqual(priorReview, await readFile('research/datasets/ds-01-v2/review.json'));
+  assert.equal(original.review.status, 'NEEDS_REVISION');
+  assert.equal(original.review.cases.filter((row) => row.decision === 'NEEDS_REVISION').length, 12);
+  assert.equal(original.review.cases.filter((row) => row.decision === 'APPROVED').length, 12);
 
   const oldMap = JSON.parse(await readFile('research/datasets/ds-01-v2/evidence-map.json', 'utf8'));
   const content = (rows) =>

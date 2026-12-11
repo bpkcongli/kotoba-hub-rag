@@ -1,6 +1,6 @@
 {
   "schemaVersion": "eval-02-protocol-v1",
-  "status": "APPROVED_FOR_PILOT_CALIBRATION_PENDING",
+  "status": "PENDING_DATASET_REVIEW",
   "date": "2026-11-30",
   "datasetVersion": "ds-01-pilot-v3",
   "calibrationSplit": "PILOT_ONLY",
@@ -120,5 +120,14 @@
     "priorProtocolSha256": "44485bf9ccd9eaf5909277f70380e6625ac5e65f62cbeb52b9c46682d7fcbac3",
     "caseReviewCarriedForwardForUnchangedContent": true,
     "newHumanValidationClaimed": false
+  },
+  "datasetReviewReopening": {
+    "date": "2026-12-12",
+    "decision": "research/datasets/ds-01-v3/review-reopening-20261212.json",
+    "priorApprovedProtocol": "research/datasets/ds-01-v3/history/before-review-20261212/eval02-protocol.json",
+    "instrumentConfigurationChanged": false,
+    "priorInstrumentApprovalRemainsHistorical": true,
+    "newPilotPlanBlockedUntilDatasetReapproval": true,
+    "newDatasetApprovalClaimed": false
   }
 }

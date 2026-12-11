@@ -1,5 +1,13 @@
 # EXP01-F4 — Kandidat router v3 berbasis input dan evidence
 
+Pembaruan 12 Desember 2026: [DS-01 v4](DS-01-v4-input-revision.md) merevisi input
+berdasarkan 14 keputusan operasi yang dibuka kembali oleh peneliti. Seluruh 24
+case v4 telah disetujui peneliti, tetapi binding v4 belum dipromosikan ke runner/evaluator;
+protokol aktif masih menahan plan baru. Implementasi/grid
+router serta hasil historis tetap. Complexity bukan jaminan DEEP; sinyal v3 hanya
+diagnostik teknis dan bukan ground truth. Angka historis di bawah berlaku pada
+snapshot input/label sebelumnya, bukan revisi v4.
+
 Tanggal: 10 Desember 2026. Status: implementasi kandidat tersedia; **belum terkalibrasi**.
 Peneliti menyetujui rancangan dan grid v3 melalui jawaban eksplisit
 “Setujui rancangan dan grid v3” pada 10 Desember 2026. [Catatan acceptance](../../research/experiments/exp-01-f4-v2/design-acceptance-20261210.json)

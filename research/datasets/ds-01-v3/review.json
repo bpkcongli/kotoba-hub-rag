@@ -1,6 +1,6 @@
 {
   "schema_version": "ds-01-review-v1",
-  "status": "APPROVED",
+  "status": "NEEDS_REVISION",
   "review_scope": [
     "input",
     "complexity",
@@ -27,24 +27,24 @@
     },
     {
       "case_id": "pilot-003",
-      "decision": "APPROVED",
+      "decision": "NEEDS_REVISION",
       "reviewer": "ADR",
-      "reviewed_at": "2026-12-05T18:59:43+0700",
-      "notes": "Already reviewed and approved by ADR. No further review needed."
+      "reviewed_at": "2026-12-12T01:57:02+0700",
+      "notes": "Multiple skills within a single lesson are not sufficient to justify the DEEP route."
     },
     {
       "case_id": "pilot-004",
-      "decision": "APPROVED",
+      "decision": "NEEDS_REVISION",
       "reviewer": "ADR",
-      "reviewed_at": "2026-12-05T19:05:16+0700",
-      "notes": "Already reviewed and approved by ADR. No further review needed."
+      "reviewed_at": "2026-12-12T01:57:02+0700",
+      "notes": "Multiple skills within a single lesson are not sufficient to justify the DEEP route."
     },
     {
       "case_id": "pilot-005",
-      "decision": "APPROVED",
+      "decision": "NEEDS_REVISION",
       "reviewer": "ADR",
-      "reviewed_at": "2026-12-05T19:09:36+0700",
-      "notes": "Already reviewed and approved by ADR. No further review needed."
+      "reviewed_at": "2026-12-12T01:57:02+0700",
+      "notes": "Multiple skills within a single lesson are not sufficient to justify the DEEP route."
     },
     {
       "case_id": "pilot-006",
@@ -55,10 +55,10 @@
     },
     {
       "case_id": "pilot-007",
-      "decision": "APPROVED",
+      "decision": "NEEDS_REVISION",
       "reviewer": "ADR",
-      "reviewed_at": "2026-12-06T21:12:25+0700",
-      "notes": "Already reviewed and approved by ADR. No further review needed."
+      "reviewed_at": "2026-12-12T01:57:02+0700",
+      "notes": "Multiple skills within a single lesson are not sufficient to justify the DEEP route."
     },
     {
       "case_id": "pilot-008",
@@ -83,17 +83,17 @@
     },
     {
       "case_id": "pilot-011",
-      "decision": "APPROVED",
+      "decision": "NEEDS_REVISION",
       "reviewer": "ADR",
-      "reviewed_at": "2026-12-06T23:38:30+0700",
-      "notes": "Already reviewed and approved by ADR. No further review needed."
+      "reviewed_at": "2026-12-12T01:57:02+0700",
+      "notes": "The cross-lesson requirement is satisfied, but reasoning within a single sentence is not sufficient to justify the DEEP route."
     },
     {
       "case_id": "pilot-012",
-      "decision": "APPROVED",
+      "decision": "NEEDS_REVISION",
       "reviewer": "ADR",
-      "reviewed_at": "2026-12-09T05:48:17+0700",
-      "notes": "Already reviewed and approved by ADR. No further review needed."
+      "reviewed_at": "2026-12-12T01:57:02+0700",
+      "notes": "Multiple skills within a single lesson are not sufficient to justify the DEEP route."
     },
     {
       "case_id": "pilot-013",
@@ -111,17 +111,17 @@
     },
     {
       "case_id": "pilot-015",
-      "decision": "APPROVED",
+      "decision": "NEEDS_REVISION",
       "reviewer": "ADR",
-      "reviewed_at": "2026-12-09T06:04:30+0700",
-      "notes": "Already reviewed and approved by ADR. No further review needed."
+      "reviewed_at": "2026-12-12T01:57:02+0700",
+      "notes": "The answer differs from the domain reference at the surface level, but the source, reference, and answer do not contain at least two sentence segments, so this is not sufficient to justify the DEEP route."
     },
     {
       "case_id": "pilot-016",
-      "decision": "APPROVED",
+      "decision": "NEEDS_REVISION",
       "reviewer": "ADR",
-      "reviewed_at": "2026-12-09T06:06:34+0700",
-      "notes": "Already reviewed and approved by ADR. No further review needed."
+      "reviewed_at": "2026-12-12T01:57:02+0700",
+      "notes": "Multiple skills within a single lesson are not sufficient to justify the DEEP route."
     },
     {
       "case_id": "pilot-017",
@@ -139,24 +139,24 @@
     },
     {
       "case_id": "pilot-019",
-      "decision": "APPROVED",
+      "decision": "NEEDS_REVISION",
       "reviewer": "ADR",
-      "reviewed_at": "2026-12-09T06:19:52+0700",
-      "notes": "Already reviewed and approved by ADR. No further review needed."
+      "reviewed_at": "2026-12-12T01:57:02+0700",
+      "notes": "normalize: The note does not contain a recognized uncertainty marker. recommend: There are at least two weak target skills, but they do not span at least two lessons, so they are not sufficient to justify the DEEP route."
     },
     {
       "case_id": "pilot-020",
-      "decision": "APPROVED",
+      "decision": "NEEDS_REVISION",
       "reviewer": "ADR",
-      "reviewed_at": "2026-12-09T06:22:52+0700",
-      "notes": "Already reviewed and approved by ADR. No further review needed."
+      "reviewed_at": "2026-12-12T01:57:02+0700",
+      "notes": "normalize: The note does not contain a recognized uncertainty marker. recommend: There are at least two weak target skills, but they do not span at least two lessons, so they are not sufficient to justify the DEEP route."
     },
     {
       "case_id": "pilot-021",
-      "decision": "APPROVED",
+      "decision": "NEEDS_REVISION",
       "reviewer": "ADR",
-      "reviewed_at": "2026-12-09T06:28:16+0700",
-      "notes": "Already reviewed and approved by ADR. No further review needed."
+      "reviewed_at": "2026-12-12T01:57:02+0700",
+      "notes": "recommend: There are at least two weak target skills, but they do not span at least two lessons, so they are not sufficient to justify the DEEP route."
     },
     {
       "case_id": "pilot-022",
@@ -167,10 +167,10 @@
     },
     {
       "case_id": "pilot-023",
-      "decision": "APPROVED",
+      "decision": "NEEDS_REVISION",
       "reviewer": "ADR",
-      "reviewed_at": "2026-12-09T06:36:25+0700",
-      "notes": "Already reviewed and approved by ADR. No further review needed."
+      "reviewed_at": "2026-12-12T01:57:02+0700",
+      "notes": "recommend: There are at least two weak target skills, but they do not span at least two lessons, so they are not sufficient to justify the DEEP route."
     },
     {
       "case_id": "pilot-024",

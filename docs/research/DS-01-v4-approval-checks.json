@@ -1,0 +1,45 @@
+{
+  "task": "DS-01 / EXP01-F4",
+  "recordedAt": "2026-12-12T03:28:09+07:00",
+  "scope": "Record researcher approval of all DS-01 v4 cases without promoting the active dataset or dispatching a pilot.",
+  "node": "v24.22.1",
+  "checks": [
+    {
+      "command": "node --import tsx tools/ds-01/verify-v4.mjs --write",
+      "exitCode": 0,
+      "coverage": "24 approved cases with valid dates and bound input hashes; three invalid approval controls rejected; active v3 plan remains blocked."
+    },
+    {
+      "command": "npm run ds:check",
+      "exitCode": 0,
+      "tests": 12
+    },
+    {
+      "command": "npm run eval02:verify",
+      "exitCode": 0,
+      "scope": "Existing active v3 bindings remain pending; no v4 activation asserted."
+    },
+    {
+      "command": "npx eslint tools/ds-01/verify-v4.mjs",
+      "exitCode": 0
+    },
+    {
+      "command": "npx prettier --check tools/ds-01/verify-v4.mjs",
+      "exitCode": 0
+    },
+    {
+      "command": "git diff --check",
+      "exitCode": 0
+    }
+  ],
+  "individualReviewDecisionsNotesAndTimestampsPreserved": true,
+  "inputProfileReferenceAndQrelsUnchanged": true,
+  "caseReviewApproved": true,
+  "activeRunnerPromoted": false,
+  "routerCalibrated": false,
+  "finalQrelsAdjudicationAsserted": false,
+  "paidExecutionAuthorized": false,
+  "providerCalls": 0,
+  "databaseWrites": 0,
+  "fullRepositorySuiteRerun": false
+}

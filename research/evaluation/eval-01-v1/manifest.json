@@ -24,7 +24,7 @@
     "docs/research/RES-01-protocol.md": "5a46c8ab75d7006fec980c977244f46f4ea023cf93fbedffb9a503a2b0827cf9",
     "docs/research/RES-02-dense-amendment.md": "7d9b8f6b0c0e4befcfdb8cdca27cce7ce7f04d9e75a316c3d78d9c7730bfa111",
     "research/datasets/ds-01-v3/evidence-map.json": "782d78fe7215b050d23a602123407d4abcaf78233743f239a8b1eaad4dbb33f8",
-    "research/datasets/ds-01-v3/manifest.json": "32682fead6f6fc2fd614f98ce0f8394e072a55ad6345ffd015ff218b1ef595c7",
+    "research/datasets/ds-01-v3/manifest.json": "0d35e691e8cb16288244f174db9d4316a0aa89c7430a219f29c85a468587999c",
     "research/datasets/ds-01-v3/pilot.json": "eb77ddca2425875b6759728e148889d68c4aa39d6bcab0e7fcefc2ff3c1920e2",
     "research/datasets/ds-01-v3/rubric.json": "5bca9533a34760d29cabfe87ac05f9fc4e9f0bc1842936340afb147585100a81",
     "research/evaluation/eval-01-v1/applicability.json": "5cb30876a8f16f00d753d0c712993f6779b76d165f49bc540407d38bf1a509a9",
@@ -53,8 +53,10 @@
     "research/evaluation/eval-01-v1/corpus-refresh-binding.json": "a5d1955fa898fc482bd7f515b15465620487f1cd304a1bdcf4adb9cbdb2f3dd8",
     "research/datasets/ds-01-v3/corpus-decision.json": "3a5503f4f87f5f68ea6bf4a5e3ae92d58617a1a47d75530feef3cc18ad5cae1e",
     "src/modules/observability/application/event-contracts/transport-v1.ts": "15ee58dffbb3e043ef058f7139383af5fdf2fa7ba51dcca6124289b060289d67",
-    "src/modules/observability/application/event-contracts/generation-validation-v1.ts": "4a2d5e038b457b22f1895fd2f67eaa6157a268056ab0cfe40a5ffc11eef2d173"
+    "src/modules/observability/application/event-contracts/generation-validation-v1.ts": "4a2d5e038b457b22f1895fd2f67eaa6157a268056ab0cfe40a5ffc11eef2d173",
+    "research/datasets/ds-01-v3/review-reopening-20261212.json": "8c8269f50856be419dcfb4c17d554cf20c62a7c2e034d1a673ec497e974b69ae"
   },
   "corpusRefreshBinding": "research/evaluation/eval-01-v1/corpus-refresh-binding.json",
-  "corpusBindingAmendment": "research/datasets/ds-01-v3/corpus-decision.json"
+  "corpusBindingAmendment": "research/datasets/ds-01-v3/corpus-decision.json",
+  "datasetReviewReopening": "research/datasets/ds-01-v3/review-reopening-20261212.json"
 }

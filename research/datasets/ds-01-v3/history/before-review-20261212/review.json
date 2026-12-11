@@ -1,0 +1,183 @@
+{
+  "schema_version": "ds-01-review-v1",
+  "status": "APPROVED",
+  "review_scope": [
+    "input",
+    "complexity",
+    "route_per_child",
+    "references_and_Japanese_equivalence",
+    "all_positive_and_default_zero_qrels",
+    "semantic_family",
+    "primary_eligibility"
+  ],
+  "cases": [
+    {
+      "case_id": "pilot-001",
+      "decision": "APPROVED",
+      "reviewer": "ADR",
+      "reviewed_at": "2026-12-05T18:15:58+0700",
+      "notes": "Already reviewed and approved by ADR. No further review needed."
+    },
+    {
+      "case_id": "pilot-002",
+      "decision": "APPROVED",
+      "reviewer": "ADR",
+      "reviewed_at": "2026-12-05T18:32:51+0700",
+      "notes": "Already reviewed and approved by ADR. No further review needed."
+    },
+    {
+      "case_id": "pilot-003",
+      "decision": "APPROVED",
+      "reviewer": "ADR",
+      "reviewed_at": "2026-12-05T18:59:43+0700",
+      "notes": "Already reviewed and approved by ADR. No further review needed."
+    },
+    {
+      "case_id": "pilot-004",
+      "decision": "APPROVED",
+      "reviewer": "ADR",
+      "reviewed_at": "2026-12-05T19:05:16+0700",
+      "notes": "Already reviewed and approved by ADR. No further review needed."
+    },
+    {
+      "case_id": "pilot-005",
+      "decision": "APPROVED",
+      "reviewer": "ADR",
+      "reviewed_at": "2026-12-05T19:09:36+0700",
+      "notes": "Already reviewed and approved by ADR. No further review needed."
+    },
+    {
+      "case_id": "pilot-006",
+      "decision": "APPROVED",
+      "reviewer": "ADR",
+      "reviewed_at": "2026-12-05T19:19:28+0700",
+      "notes": "Already reviewed and approved by ADR. No further review needed."
+    },
+    {
+      "case_id": "pilot-007",
+      "decision": "APPROVED",
+      "reviewer": "ADR",
+      "reviewed_at": "2026-12-06T21:12:25+0700",
+      "notes": "Already reviewed and approved by ADR. No further review needed."
+    },
+    {
+      "case_id": "pilot-008",
+      "decision": "APPROVED",
+      "reviewer": "ADR",
+      "reviewed_at": "2026-12-06T21:27:54+0700",
+      "notes": "Already reviewed and approved by ADR. No further review needed."
+    },
+    {
+      "case_id": "pilot-009",
+      "decision": "APPROVED",
+      "reviewer": "ADR",
+      "reviewed_at": "2026-12-06T21:31:10+0700",
+      "notes": "Already reviewed and approved by ADR. No further review needed."
+    },
+    {
+      "case_id": "pilot-010",
+      "decision": "APPROVED",
+      "reviewer": "ADR",
+      "reviewed_at": "2026-12-06T21:41:44+0700",
+      "notes": "Already reviewed and approved by ADR. No further review needed."
+    },
+    {
+      "case_id": "pilot-011",
+      "decision": "APPROVED",
+      "reviewer": "ADR",
+      "reviewed_at": "2026-12-06T23:38:30+0700",
+      "notes": "Already reviewed and approved by ADR. No further review needed."
+    },
+    {
+      "case_id": "pilot-012",
+      "decision": "APPROVED",
+      "reviewer": "ADR",
+      "reviewed_at": "2026-12-09T05:48:17+0700",
+      "notes": "Already reviewed and approved by ADR. No further review needed."
+    },
+    {
+      "case_id": "pilot-013",
+      "decision": "APPROVED",
+      "reviewer": "ADR",
+      "reviewed_at": "2026-12-09T05:58:17+0700",
+      "notes": "Already reviewed and approved by ADR. No further review needed."
+    },
+    {
+      "case_id": "pilot-014",
+      "decision": "APPROVED",
+      "reviewer": "ADR",
+      "reviewed_at": "2026-12-09T06:00:30+0700",
+      "notes": "Already reviewed and approved by ADR. No further review needed."
+    },
+    {
+      "case_id": "pilot-015",
+      "decision": "APPROVED",
+      "reviewer": "ADR",
+      "reviewed_at": "2026-12-09T06:04:30+0700",
+      "notes": "Already reviewed and approved by ADR. No further review needed."
+    },
+    {
+      "case_id": "pilot-016",
+      "decision": "APPROVED",
+      "reviewer": "ADR",
+      "reviewed_at": "2026-12-09T06:06:34+0700",
+      "notes": "Already reviewed and approved by ADR. No further review needed."
+    },
+    {
+      "case_id": "pilot-017",
+      "decision": "APPROVED",
+      "reviewer": "ADR",
+      "reviewed_at": "2026-12-09T06:11:34+0700",
+      "notes": "Already reviewed and approved by ADR. No further review needed."
+    },
+    {
+      "case_id": "pilot-018",
+      "decision": "APPROVED",
+      "reviewer": "ADR",
+      "reviewed_at": "2026-12-09T06:15:17+0700",
+      "notes": "Already reviewed and approved by ADR. No further review needed."
+    },
+    {
+      "case_id": "pilot-019",
+      "decision": "APPROVED",
+      "reviewer": "ADR",
+      "reviewed_at": "2026-12-09T06:19:52+0700",
+      "notes": "Already reviewed and approved by ADR. No further review needed."
+    },
+    {
+      "case_id": "pilot-020",
+      "decision": "APPROVED",
+      "reviewer": "ADR",
+      "reviewed_at": "2026-12-09T06:22:52+0700",
+      "notes": "Already reviewed and approved by ADR. No further review needed."
+    },
+    {
+      "case_id": "pilot-021",
+      "decision": "APPROVED",
+      "reviewer": "ADR",
+      "reviewed_at": "2026-12-09T06:28:16+0700",
+      "notes": "Already reviewed and approved by ADR. No further review needed."
+    },
+    {
+      "case_id": "pilot-022",
+      "decision": "APPROVED",
+      "reviewer": "ADR",
+      "reviewed_at": "2026-12-09T06:33:05+0700",
+      "notes": "Already reviewed and approved by ADR. No further review needed."
+    },
+    {
+      "case_id": "pilot-023",
+      "decision": "APPROVED",
+      "reviewer": "ADR",
+      "reviewed_at": "2026-12-09T06:36:25+0700",
+      "notes": "Already reviewed and approved by ADR. No further review needed."
+    },
+    {
+      "case_id": "pilot-024",
+      "decision": "APPROVED",
+      "reviewer": "ADR",
+      "reviewed_at": "2026-12-09T06:41:52+0700",
+      "notes": "Already reviewed and approved by ADR. No further review needed."
+    }
+  ]
+}

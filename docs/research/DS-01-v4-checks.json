@@ -1,0 +1,74 @@
+{
+  "task": "DS-01 / EXP01-F4",
+  "recordedAt": "2026-12-12T02:07:53+0700",
+  "node": "v24.22.1",
+  "pinnedNode": "24.22.3",
+  "checks": [
+    {
+      "command": "npm run ds:check",
+      "exitCode": 0,
+      "tests": 12,
+      "coverage": "Historical v3 identity, review snapshot, quota, request/HTTP validation, rejection before RAG."
+    },
+    {
+      "command": "node --import tsx tools/ds-01/verify-v4.mjs --write",
+      "exitCode": 0,
+      "coverage": "V4 schema, 96 input-mode checks, 29 metadata-isolation checks, 14 revised input signals, per-operation routes, immutable v3 pilot, review reopening and blocked plan."
+    },
+    {
+      "command": "npm run eval02:verify",
+      "exitCode": 0,
+      "coverage": "Current manifest and pending dataset/instrument readiness; not judge calibration."
+    },
+    {
+      "command": "node --import tsx tests/unit/pipelines/router-f4-v3.test.ts",
+      "exitCode": 0,
+      "tests": 8
+    },
+    {
+      "command": "node --import tsx tests/unit/experiments/f4-v3-calibration.test.ts",
+      "exitCode": 0,
+      "tests": 5
+    },
+    {
+      "command": "npm run typecheck",
+      "exitCode": 0
+    },
+    {
+      "command": "npx eslint tools/ds-01/dataset.test.mjs tools/ds-01/verify-v4.mjs",
+      "exitCode": 0
+    },
+    {
+      "command": "npx prettier --check tools/ds-01/dataset.test.mjs tools/ds-01/verify-v4.mjs",
+      "exitCode": 0
+    },
+    {
+      "command": "git diff --check",
+      "exitCode": 0
+    },
+    {
+      "command": "npm run eval:check",
+      "exitCode": 1,
+      "metricTestsPassed": 44,
+      "failure": "EVAL-01 baseline binding mismatch: src/modules/observability/application/events.ts",
+      "expected": "8ba85d777078b7d6cfd966f7735962793265acd33015af4a2807f6c6663894d4",
+      "actual": "b427ae65a26c4a728467efc7b9232300418840b912cc1f502053c08ea4eb2864",
+      "mismatchAlreadyPresentAtHEAD": true,
+      "sourceUnchangedByThisTask": true
+    }
+  ],
+  "notRun": {
+    "fullCheck": "Not run; no claim that npm run check or all repository tests pass.",
+    "liveInference": "No provider calls authorized or performed for this revision."
+  },
+  "aiAssistedContentReview": {
+    "scope": "Four revised evaluate pairs and two appended uncertainty notes supplied as text to a Japanese-content reviewer agent.",
+    "fileAndFullRubricReviewPerformedByChild": false,
+    "humanExpertValidationClaimed": false,
+    "findings": "No concrete JA/kana mismatch in supplied samples; profile-only new weak skills must not become note claims. Score49 requires the actual UC-02 meaning cap, checked by the dataset audit."
+  },
+  "humanReviewOfRevisedContentCompleted": false,
+  "providerCalls": 0,
+  "databaseWrites": 0,
+  "historicalResultsModified": false
+}

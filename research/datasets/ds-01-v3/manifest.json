@@ -2,7 +2,7 @@
   "schema_version": "ds-01-manifest-v1",
   "dataset_version": "ds-01-pilot-v3",
   "task": "DS-01",
-  "status": "RESEARCHER_REVIEWED_FOR_PILOT_NOT_FROZEN",
+  "status": "RESEARCHER_REVIEW_REOPENED_NOT_FROZEN",
   "created_date": "2026-12-09",
   "experiment_frozen": false,
   "main_split_status": "NOT_AUTHORED_DS02",
@@ -30,7 +30,7 @@
     "parent_count": 8
   },
   "runtime_input_format": "Internal CON-01 payload; materialize envelope lalu mapper HTTP API-01 camelCase. Tidak membaca evaluation/profiles/review.",
-  "researcher_signoff": "APPROVED_FOR_PILOT_CASE_REVIEW",
+  "researcher_signoff": "NEEDS_REVISION",
   "pilot_run_authorized": false,
   "paid_calls": 0,
   "database_writes": 0,
@@ -49,7 +49,7 @@
     "research/datasets/ds-01-v3/evidence-map.json": "782d78fe7215b050d23a602123407d4abcaf78233743f239a8b1eaad4dbb33f8",
     "research/datasets/ds-01-v3/pilot.json": "eb77ddca2425875b6759728e148889d68c4aa39d6bcab0e7fcefc2ff3c1920e2",
     "research/datasets/ds-01-v3/profiles.json": "9a5553bf168d4f9f716b7db149a32d4dd40f518db4cc64313e51a30513fce1de",
-    "research/datasets/ds-01-v3/review.json": "02bc98908e7062f207752b8be29320dfd82fce05ccdecb130d168ced979c07a0",
+    "research/datasets/ds-01-v3/review.json": "1823df63a0767a7f6d50a616a508bb779d16234d15c6391200af686bb00601f1",
     "research/datasets/ds-01-v3/rubric.json": "5bca9533a34760d29cabfe87ac05f9fc4e9f0bc1842936340afb147585100a81",
     "research/rubrics/uc-02-v3/bundle.json": "e437414b83779a496a2f937174db96f199c1e1b84cfe77dace94e4e618d02adf",
     "research/rubrics/uc-02-v3/guidance-en.json": "56e110e64da85d4141352beaffb4bbded89ed61286f8d8a4e9ccd4e9de86c4f9",
@@ -61,11 +61,17 @@
     "src/modules/rag/interface/primary/rest/controller.ts": "3b1c7839bb5a572f66672f6b3ce3530dd21a21400020497e1fd9976d0c8a6fe5",
     "src/modules/rag/interface/primary/rest/http-contract.ts": "ec0b191353427258d0a2aa25e76ca8bae9a48c359ae84a26f409dacd8d5ee5c0",
     "tools/ds-01/dataset.mjs": "7fd78a7247b7fde116fda034ec5ad5484ddb8794456c06dd033d8113e30898bf",
-    "tools/ds-01/dataset.test.mjs": "c96d3b8b83381f18494cfca79d2253b5d909bfd23ee64a43b65443b7b924f908",
+    "tools/ds-01/dataset.test.mjs": "6b56fa8e0f4b229e65ebb86645844106195a1825abac011a8e9034e4e366c253",
     "tools/ds-01/refresh.mjs": "38b6af49a2bfae98add3b1d2168bdac71f1fe150732ed67f7b49f7177beef6f5",
     "tools/ds-01/verify.mjs": "fc651be5c0210b35c176cbd81556a4308c0369a72501ce8385e2541ab0503265",
     "research/datasets/ds-01-v3/corpus-decision.json": "3a5503f4f87f5f68ea6bf4a5e3ae92d58617a1a47d75530feef3cc18ad5cae1e",
-    "src/modules/rag/application/generation/question.ts": "e489230bbd6ba4efc9265f69e26317484b7fb1790d687aaf977a7dd7b400d0a7"
+    "src/modules/rag/application/generation/question.ts": "e489230bbd6ba4efc9265f69e26317484b7fb1790d687aaf977a7dd7b400d0a7",
+    "research/datasets/ds-01-v3/review-reopening-20261212.json": "8c8269f50856be419dcfb4c17d554cf20c62a7c2e034d1a673ec497e974b69ae",
+    "research/datasets/ds-01-v3/history/before-review-20261212/manifest.json": "32682fead6f6fc2fd614f98ce0f8394e072a55ad6345ffd015ff218b1ef595c7",
+    "research/datasets/ds-01-v3/history/before-review-20261212/eval01-manifest.json": "849fb9513d52da2f84ce2e422c79f9f3e43e8dd5bc6e78fd55b646500a99f26f",
+    "research/datasets/ds-01-v3/history/before-review-20261212/eval02-manifest.json": "2f33f9165aac893aad31745e32bafff99abee3d10859c8436d99a6ab9db7fd04",
+    "research/datasets/ds-01-v3/history/before-review-20261212/review.json": "02bc98908e7062f207752b8be29320dfd82fce05ccdecb130d168ced979c07a0",
+    "research/datasets/ds-01-v3/history/before-review-20261212/eval02-protocol.json": "f083ab3787d2bebc0878bce5f5227fb5fb6773740e3650f3f5f83c17e7c3cd4e"
   },
   "reference_sources": {
     "thesis_path": "docs/Andrian_41522120004_TA_Draft.docx",
@@ -85,11 +91,27 @@
   "review_approval": {
     "date": "2026-12-09",
     "reviewer": "ADR",
-    "approved_cases": 24,
+    "approved_cases": 12,
     "record": "research/datasets/ds-01-v3/review.json",
     "final_qrels_adjudication_asserted": false,
-    "embedded_human_review": "Historical authoring fields in pilot.json remain PENDING; review.json is the completed researcher review record.",
-    "corpus_binding_amendment": "research/datasets/ds-01-v3/corpus-decision.json"
+    "embedded_human_review": "Historical authoring fields in pilot.json remain PENDING; review.json now records 12 approved cases and 12 cases reopened by the researcher. The original 24-case approval is preserved in history/before-review-20261212/review.json.",
+    "corpus_binding_amendment": "research/datasets/ds-01-v3/corpus-decision.json",
+    "status": "NEEDS_REVISION",
+    "reopened_date": "2026-12-12",
+    "reopened_cases": [
+      "pilot-003",
+      "pilot-004",
+      "pilot-005",
+      "pilot-007",
+      "pilot-011",
+      "pilot-012",
+      "pilot-015",
+      "pilot-016",
+      "pilot-019",
+      "pilot-020",
+      "pilot-021",
+      "pilot-023"
+    ]
   },
   "prior_corpus_refresh": {
     "date": "2026-11-29",
@@ -107,5 +129,6 @@
     "scope": "Only dataset version and 24 non-evaluate child corpus bindings changed; active mapping projects existing 392 syllabus/2 guidance chunks from the evaluation corpus. Labels/references/qrels/content unchanged.",
     "source_universe": 2986,
     "final_qrels_require_expanded_universe_review": true
-  }
+  },
+  "review_reopening": "research/datasets/ds-01-v3/review-reopening-20261212.json"
 }

@@ -1,0 +1,64 @@
+{
+  "version": "ds-01-review-reopening-v1",
+  "task": "DS-01 / EXP01-F4",
+  "date": "2026-12-12",
+  "source": "EXPLICIT_USER_DECISIONS_IN_CODEX_CONVERSATION",
+  "status": "NEEDS_REVISION",
+  "datasetVersion": "ds-01-pilot-v3",
+  "caseCount": 12,
+  "operationCount": 14,
+  "operations": {
+    "pilot-003": [
+      "generate"
+    ],
+    "pilot-004": [
+      "generate"
+    ],
+    "pilot-005": [
+      "generate"
+    ],
+    "pilot-007": [
+      "generate"
+    ],
+    "pilot-011": [
+      "evaluate"
+    ],
+    "pilot-012": [
+      "evaluate"
+    ],
+    "pilot-015": [
+      "evaluate"
+    ],
+    "pilot-016": [
+      "evaluate"
+    ],
+    "pilot-019": [
+      "normalize",
+      "recommend"
+    ],
+    "pilot-020": [
+      "normalize",
+      "recommend"
+    ],
+    "pilot-021": [
+      "recommend"
+    ],
+    "pilot-023": [
+      "recommend"
+    ]
+  },
+  "reviewNotesLanguage": "en",
+  "priorSnapshots": {
+    "research/datasets/ds-01-v3/history/before-review-20261212/eval01-manifest.json": "849fb9513d52da2f84ce2e422c79f9f3e43e8dd5bc6e78fd55b646500a99f26f",
+    "research/datasets/ds-01-v3/history/before-review-20261212/eval02-manifest.json": "2f33f9165aac893aad31745e32bafff99abee3d10859c8436d99a6ab9db7fd04",
+    "research/datasets/ds-01-v3/history/before-review-20261212/eval02-protocol.json": "f083ab3787d2bebc0878bce5f5227fb5fb6773740e3650f3f5f83c17e7c3cd4e",
+    "research/datasets/ds-01-v3/history/before-review-20261212/manifest.json": "32682fead6f6fc2fd614f98ce0f8394e072a55ad6345ffd015ff218b1ef595c7",
+    "research/datasets/ds-01-v3/history/before-review-20261212/review.json": "02bc98908e7062f207752b8be29320dfd82fce05ccdecb130d168ced979c07a0"
+  },
+  "complexityDoesNotImplyDeep": true,
+  "historicalResultsModified": false,
+  "newCaseApprovalClaimed": false,
+  "paidExecutionAuthorized": false,
+  "providerCalls": 0,
+  "databaseWrites": 0
+}
