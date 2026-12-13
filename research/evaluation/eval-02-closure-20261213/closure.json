@@ -1,0 +1,172 @@
+{
+  "schemaVersion": "eval-02-parent-closure-v1",
+  "task": "EVAL-02",
+  "status": "DONE",
+  "recordedAt": "2026-12-13T09:30:37Z",
+  "authority": {
+    "request": "Tolong selesaikan task EVAL-02",
+    "source": "EXPLICIT_USER_REQUEST_IN_CURRENT_CONVERSATION",
+    "priorCalibrationAcceptance": "research/evaluation/eval-02-v2/acceptance-20261213/decision.json"
+  },
+  "scope": "PILOT_INSTRUMENT_CALIBRATION_ACCEPTANCE_AND_ANALYSIS_HANDOFF",
+  "subtasks": {
+    "EVAL-02A": "DONE",
+    "EVAL-02B": "DONE"
+  },
+  "selectedInstrument": {
+    "version": "eval-02-v2",
+    "model": "gpt-6.1-sol",
+    "reasoningEffort": "medium",
+    "status": "ACCEPTED_PILOT_CALIBRATION_MAIN_FREEZE_PENDING",
+    "files": [
+      "research/evaluation/eval-02-v2/rubric.json",
+      "research/evaluation/eval-02-v2/scoring-guide.md",
+      "research/evaluation/eval-02-v2/judge-prompt.txt",
+      "research/evaluation/eval-02-v2/judge-config.json",
+      "research/evaluation/eval-02-v2/protocol.json",
+      "research/evaluation/eval-02-v2/reference-overrides.json",
+      "tools/eval-02/judge-response.schema.json",
+      "tools/eval-02/sampling.ts",
+      "tools/eval-02/icc.ts",
+      "tools/eval-02/v2-workflow.ts",
+      "tools/eval-02/v2-sessions.ts",
+      "research/evaluation/eval-01-v1/applicability.json",
+      "research/evaluation/eval-01-v1/metric-policy.json"
+    ],
+    "legacyCliDefaults": "V1_UNCHANGED_USE_EXPLICIT_V2_WORKFLOW",
+    "preparationStatusFields": "HISTORICAL_NOT_CURRENT_ACCEPTANCE"
+  },
+  "calibration": {
+    "source": "research/evaluation/eval-02-v2/execution-20261213/results.json",
+    "acceptance": "research/evaluation/eval-02-v2/acceptance-20261213/decision.json",
+    "iccForm": "TWO_WAY_MIXED_ABSOLUTE_AGREEMENT_SINGLE_ICC_A1",
+    "pointThreshold": 0.75,
+    "thresholdBasis": "POINT_ESTIMATE",
+    "parentQ": {
+      "icc": 0.8651188281409237,
+      "ci95": [
+        0.7607678130144411,
+        0.9401618730123459
+      ],
+      "completePairs": 45,
+      "criterion": "POINT_ICC_AT_LEAST_0_75"
+    },
+    "componentThresholdCounts": {
+      "defined": 15,
+      "pointMeets075": 9,
+      "pointBelow075": 6,
+      "notEvaluableOrNotApplicable": 13
+    },
+    "invalidAssessments": 1,
+    "v1DisclosureRetained": true,
+    "allComponentsReliable": false
+  },
+  "mainReview": {
+    "scheduledParents": 1800,
+    "fraction": 0.2,
+    "selectedParents": 360,
+    "selectedChildSlots": 480,
+    "strata": 36,
+    "scheduledParentsPerStratum": 50,
+    "selectedDistinctCasesPerStratum": 10,
+    "seed": "eval-02-v1-main-review-proposed-20261130",
+    "algorithm": "SHA256(seed,caseId) orders ten cases per usecase/complexity; assign repetitions 1..5 twice; same repetition in all three modes.",
+    "selectedFailuresReplaced": false,
+    "identityKey": "Private cryptographic random key, HMAC-SHA256 IDs, separate human sheet without mapping or judge scores",
+    "humanRatingsFrozenBeforeJudgeDisclosure": true,
+    "outputPackets": "Pending EXP00 observed outputs/evidence, presentation scrub and leakage review",
+    "scoreBlindingLimitation": "Source/citation/style may reveal treatment indirectly; never alter meaning to conceal it."
+  },
+  "manualFallback": {
+    "status": "NOT_ACTIVATED_FOR_ACCEPTED_PILOT_PARENT_Q",
+    "onMainInadequateOrUndefinedICC": "NO_MAIN_RETUNING_MANUAL_SCORING_OR_NOT_EVALUABLE",
+    "coverage": "ALL_OUTPUTS_REQUIRING_AFFECTED_QUALITY_SCORES_NOT_JUST_REVIEW_SAMPLE",
+    "maximumScheduledParents": 1800,
+    "maximumScheduledChildSlots": 2400,
+    "secondsPerChild": null,
+    "totalHours": null,
+    "capacityConfirmed": false,
+    "formula": "2400 * measured_seconds_per_child / 3600",
+    "reuseFrozenHumanRatingsWithProvenance": true,
+    "selectedFailuresReplaced": false
+  },
+  "analysisHandoff": {
+    "owner": "EXP-02",
+    "review": "REVIEW-01",
+    "status": "DELIVERED_DECISIONS_PENDING_BEFORE_MAIN",
+    "fixed": {
+      "qualityWeights": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "onboardingQ": "NULL_NO_REWEIGHT",
+      "normalizeDifficulty": "NOT_APPLICABLE",
+      "pairedMeans": "ALL_FIVE_REPETITIONS_SCOREABLE_IN_BOTH_MODES_PER_CASE",
+      "familyOfQComparisons": 3,
+      "missingFailure": "RETAIN_NOT_ZERO_NO_REPLACEMENT"
+    },
+    "pending": [
+      {
+        "id": "PRIMARY_ELIGIBILITY",
+        "owner": "DS-02 / EXP-02",
+        "requirement": "Freeze primary eligible list/estimand and paired populations; onboarding Q remains null without reweight."
+      },
+      {
+        "id": "EFFECT_EQUIVALENCE",
+        "owner": "EXP-02",
+        "requirement": "Researcher decides nonparametric effect rule; rank-biserial 0.30 is not automatically paired dz 0.30. No approval inferred."
+      },
+      {
+        "id": "TEST_DIAGNOSTICS",
+        "owner": "EXP-02",
+        "requirement": "Preregister paired-difference assumptions, symmetry/ties/zeros/degenerate handling, exact/permutation/sensitivity and multiplicity families; no selection by favorable p."
+      },
+      {
+        "id": "MAIN_REVIEW_POPULATION",
+        "owner": "DS-02 / EXP-02",
+        "requirement": "Bind 120 actual cases, family/overlap audit, 360 parent/480 child review schedule and blinding before observing main outcomes; fixture is not actual main selection."
+      },
+      {
+        "id": "COMPONENT_LIMITS_AND_MANUAL_CAPACITY",
+        "owner": "REVIEW-01 / EXP-02",
+        "requirement": "Review six below-threshold and 13 NE/N/A groups; define treatment before main. If manual fallback is selected, measure active human time and confirm capacity; otherwise affected unsupported quality claims remain NE."
+      },
+      {
+        "id": "REPRODUCIBILITY_AND_AUTHORIZATION",
+        "owner": "REVIEW-01 / EXP-02",
+        "requirement": "Resolve source binding drift, explicit v2 consumer path, served revision and freeze config/accounting; record judge usage/cost null when unknown. Separate scope/budget required for inference."
+      }
+    ]
+  },
+  "historicalSnapshotsPreserved": true,
+  "numericalArtifactsChanged": false,
+  "runtimeChanged": false,
+  "additionalInferencePerformed": false,
+  "mainDatasetSelected": false,
+  "mainFreezeReady": false,
+  "mainExperimentAuthorized": false,
+  "sourceBindings": {
+    "research/evaluation/eval-02-v2/acceptance-20261213/decision.json": "42a4b034a12b2e8df17913bd8b19d3674986895b6d7bd1111efe97d2fa870280",
+    "research/evaluation/eval-02-v2/execution-20261213/results.json": "0b65c22c239265cec9b37be8c8cb54f183aa98a9a55ee03dc2c80ff0f69bebf3",
+    "research/evaluation/eval-02-v2/current.json": "e056a1728bb9efc6fd4ecbc04244d690ce175e86f9ecc4ddafff5dc8fd375fc4",
+    "docs/research/EVAL-02A-pilot-readiness.md": "16b92a0770e1397c3fa41912a197a9545d39b5d6025ef54108848ff8f4ba0f7a",
+    "research/evaluation/eval-02-v1/protocol.json": "f4fae930174b40912588b2ec5d53adf38d394902680ec82dc57e21f2f59d0a3b",
+    "docs/research/RES-01-protocol.md": "5a46c8ab75d7006fec980c977244f46f4ea023cf93fbedffb9a503a2b0827cf9",
+    "research/evaluation/eval-02-v2/execution-20261213/verification.json": "88c4b733051be3fac77244afa06b1018662ee4c7e37dc6ec5270a2cac88fa6c2",
+    "research/evaluation/eval-02-v2/rubric.json": "2ae109d1a6aca12abc61e1a41fa2d5efbb4c1acdafd33131200d969b8f8350ad",
+    "research/evaluation/eval-02-v2/scoring-guide.md": "b5c51f21d49122c47fe34f2914a77546eed0594b3e26e0c132441c50d0195d7f",
+    "research/evaluation/eval-02-v2/judge-prompt.txt": "cc0659b494ecdba42a3e64105fd3209a1a5b26620db0a425fbdd5f927fb96e79",
+    "research/evaluation/eval-02-v2/judge-config.json": "86af4532630fb777b851b6ce9db87b354dccba6ac0d051f90ba4fea282220279",
+    "research/evaluation/eval-02-v2/protocol.json": "d2bf91b95d8cd3b60bb4ed018b77292d293c6734af1646daa4bb561d30cc34f4",
+    "research/evaluation/eval-02-v2/reference-overrides.json": "dd04b740c199a8cb2faee258b3ca376f8f4cb599b2d827beb0c2805fc2f992fc",
+    "tools/eval-02/judge-response.schema.json": "11f08bf4a64498ddbf75c5840b1a8beb649d0215341b7fcef652e27023809843",
+    "tools/eval-02/sampling.ts": "5c9ab42fcaf9385bb00a106d793da67b221d6eb2f21c1201c6bfa9584080fb70",
+    "tools/eval-02/icc.ts": "f69f1e2f6edb8ed8e6e4c18c51e31fd54d359b67fc5d289812ee6c3c9a4708bf",
+    "tools/eval-02/v2-workflow.ts": "ff6ddc23d2e10ae81617d9ccdcdca37aba20fc380b0e7a1c472916059dcd10cb",
+    "tools/eval-02/v2-sessions.ts": "3743b228360ea3fded6f33f7d3f4ffc627af4aeb0e31e4b3c8bbaa8189601ee6",
+    "research/evaluation/eval-01-v1/applicability.json": "5cb30876a8f16f00d753d0c712993f6779b76d165f49bc540407d38bf1a509a9",
+    "research/evaluation/eval-01-v1/metric-policy.json": "d6f31263f6a683a7d0fe148fbcde19256c073ab4d1e28aafd06042812156db3f"
+  }
+}

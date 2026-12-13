@@ -1,5 +1,10 @@
 # EVAL-02 — Instrumen judge, penilaian manusia dan ICC
 
+Pembaruan 13 Desember 2026: **EVAL-02 DONE** untuk instrumen, kalibrasi pilot
+yang diterima peneliti dan handoff analisis. [Laporan penutupan](EVAL-02-closure.md)
+memuat status terkini, versi v2, batas komponen dan gate REVIEW-01/EXP-02.
+Uraian bertanggal sebelumnya di bawah dipertahankan sebagai riwayat.
+
 Tanggal: 30 November 2026. Status: **instrumen offline tersedia; kalibrasi aktual dan acceptance EVAL-02 belum selesai**. Dependensi DS-01 v2 dan EVAL-01 tersedia sebagai kandidat dataset serta implementasi metrik. Kedua index refresh telah [dipromosikan dengan asumsi revision HF](../data/index-promotion-20261130.md). Pengguna memilih “Biarkan model pending dahulu” dan menyatakan output pilot/rating manusia “Belum tersedia”. Tidak ada panggilan provider atau perubahan index dalam EVAL-02 ini.
 
 Pembaruan 5 Desember 2026: pengguna mengoreksi pilihan menjadi **Codex dengan GPT-6.1 Sol, penilaian di sesi terpisah lalu impor JSON**. [Adapter dan pembentuk paket output](EVAL-02-judge-adapter.md) kini tersedia; pemilihan model menggantikan keputusan pending di bawah. Default konfigurasi masih perlu pilot, tidak ada inference berbayar atau rating/ICC aktual. Bagian bertanggal 30 November berikut menjelaskan instrumen awal; batas belum adanya adapter/paket aktual telah dilanjutkan pada laporan baru. Acceptance tetap terbuka.

@@ -1,5 +1,16 @@
 # Architecture — KotobaHub RAG
 
+[Penutupan EVAL-02, 13 Desember 2026](docs/research/EVAL-02-closure.md): **DONE**
+untuk instrumen, kalibrasi pilot yang diterima dan handoff analisis. EVAL-02A/B
+sudah selesai; instrumen v2 dan bukti ICC Q 0,865119 diikat pada
+[catatan penutupan](research/evaluation/eval-02-closure-20261213/closure.json).
+Enam ICC komponen di bawah ambang, kelompok NE/N/A dan paparan skor v1 tetap
+menjadi batas hasil. Sampling review manusia 360 parent/480 child dan aturan
+fallback dipertahankan; kapasitas manual belum terukur. Keputusan estimand/effect,
+preregistrasi analisis, jadwal DS-02 aktual dan gate reproducibility diserahkan ke
+REVIEW-01/EXP-02 sebelum main. Penelitian belum freeze; catatan pending EVAL-02
+di bawah merupakan riwayat sebelum penutupan ini.
+
 [Kalibrasi EVAL-02B v2, 13 Desember 2026](docs/research/EVAL-02B-v2-calibration.md) selesai pada output validation v3 DS-01 v4 yang sama. Rating ADR v2 disetujui dan dikunci sebelum judge v2, dengan paparan skor v1 dicatat. Seluruh 87 sesi Codex GPT-6.1 Sol medium ditutup: 86 assessment diterima dan satu invalid hash, tanpa failure proses, retry, fallback atau tool events; sembilan expected rejection tetap pada 96 slot. ICC(A,1) Q parent 0,865119, CI95% [0,760768; 0,940162], 45 pasangan, memenuhi ambang point 0,75. Sembilan dari 15 ICC komponen terdefinisi mencapai 0,75; enam di bawahnya, 13 kelompok NE/N/A, dan enam CI ditahan karena draw undefined. Faithfulness evaluate tetap berbeda. [Hasil dan audit](research/evaluation/eval-02-v2/execution-20261213/results.json) memakai binding pelaksanaan terpisah; instrumen/arsip lama dipertahankan. Peneliti menerima hasil kalibrasi v2 dan menutup **EVAL-02B DONE pada 13 Desember 2026**, berdasarkan [catatan penerimaan](research/evaluation/eval-02-v2/acceptance-20261213/decision.json). Keterbatasan komponen tetap dicatat; EVAL-02 dan freeze EXP-02 ditangani pada task masing-masing. Catatan pending di bawah adalah riwayat sebelum penerimaan v2.
 
 Versi 0.53 · 13 Desember 2026 · Status: desain dengan fondasi runtime BOOT-01 dan adapter HTTP HF INF-02 serta Compose/lifecycle Qdrant STORE-01 opt-in dan preparation corpus offline DATA-02. [ADR-002](docs/ADR-002-hf-dense-optional-sparse.md) memilih HF Serverless, dense wajib/sparse opsional; [protokol v2-dense](docs/research/RES-02-dense-amendment.md) belum freeze. SINGLE_STAGE internal tersedia pada RAG-03; router ADP-01 dan runner/deep path internal ADP-02 tersedia; lifecycle/retry terpadu ADP-03 tersedia; endpoint operasi terautentikasi tersedia pada API-01; INF-01 DONE menurut acceptance pengguna 24 November 2026; metadata provider yang belum terkonfirmasi tetap unknown. Boundary DDD REF-01 dan endpoint/replay HTTP API-01 tersedia. Pilot EXP-01 sudah diukur; hasilnya belum memenuhi kesiapan main.
