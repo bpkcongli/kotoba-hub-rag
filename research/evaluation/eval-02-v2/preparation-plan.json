@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "eval-02-realignment-preparation-plan-v2",
+  "task": "EVAL-02B",
+  "date": "2026-12-13",
+  "status": "OFFLINE_INSTRUMENT_PREPARATION_ONLY",
+  "sourceInput": "artifacts/exp-01-f4/v3-validation-20261212-01/export/eval02-input.json",
+  "sourceInputSha256": "7df91a27e9f884fe2facb8a9aecf40bc9c05ee9ddfa86f5100236e87c4c5f012",
+  "sourceInputCanonicalSha256": "02be24a57faf505d9a205dccb55a2d63d813da79b1918e3195e08b0681d12793",
+  "sourceCohort": "EXP01_F4_V3_VALIDATION_DS01_V4_ONLY",
+  "sourceDataset": "ds-01-pilot-v4",
+  "outputBundle": "artifacts/eval-02/eval02b-instrument-v2-preparation-20261213",
+  "expected": {
+    "cases": 24,
+    "parents": 72,
+    "childSlots": 96,
+    "scoreableSlots": 87,
+    "unavailableSlots": 9,
+    "recommendReferencesAdjusted": 21
+  },
+  "protectedHistoricalFiles": {
+    "research/evaluation/eval-02-v1/protocol.json": "f4fae930174b40912588b2ec5d53adf38d394902680ec82dc57e21f2f59d0a3b",
+    "research/evaluation/eval-02-v1/rubric.json": "2b6ccea22be2e8e8ecc15f3920f0025cef3de0c73de739ac8f2738d4d5b69b80",
+    "research/evaluation/eval-02-v1/manifest.json": "befab9fa6f50d0be94b0a60c8c43020a496bbd1bb302c3d03d690b6446a48f69",
+    "research/evaluation/eval-02-v1/dataset-v4-binding-20261212.json": "7f33cf5652787570531f1f53faa3280561b121fc8f6dec5449dc050864237759",
+    "research/evaluation/eval-02-v1/judge-prompt.txt": "c7abc949147716520aec5eef43f62305f9c982838e36373d5bfe82881072a44d",
+    "research/evaluation/eval-02-v1/judge-config.json": "0f76a4064a62ff5b1b419c2b37ef671fefac9ba5702ea6476a11ac3a4ed0eb2f",
+    "research/evaluation/eval-02-v1/pilot-plan.json": "3918bd2338608e1868ff5414046fadf2dca20bd4b0cc4934961d283fe9882958",
+    "research/evaluation/eval-02-v1/packet-example.json": "b3e6fe7166af4fb92149d3418db01241572272bf950f2d9cc8ce286d446032a1",
+    "research/evaluation/eval-02-v1/icc-example-input.json": "31a0cbca683f72295eb37f418c6de25db53ce98ab1f4ebbbcf50781a471d9cc8",
+    "research/evaluation/eval-02b-v1/calibration-results-20261213.json": "25a903a73c447f76e89ab58551618cd7c2d04b47e72b823fcd62429c5c7bf5f9",
+    "research/datasets/ds-01-v4/pilot.json": "ea479dde520e019e3d93f17a42e777c2ca3144486cdb57ed4be8817c449fdec7",
+    "artifacts/eval-02/eval02b-human-frozen-20261212/rating-sheet.json": "bbff80a233c2602b2314acf693e73edd08f4d7441de22d942f56c7be3f899350",
+    "artifacts/eval-02/eval02b-v3-validation-20261212/human/working/rating-sheet.json": "7cd52b2106af3847354e4535136e278fe825eae479523a01edffcdac6554ea70",
+    "artifacts/exp-01-f4/v3-validation-20261212-01/export/eval02-input.json": "7df91a27e9f884fe2facb8a9aecf40bc9c05ee9ddfa86f5100236e87c4c5f012"
+  },
+  "paidExecutionAuthorized": false,
+  "generatorRunAuthorized": false,
+  "humanRatingsObserved": 0,
+  "judgeRatingsObserved": 0,
+  "finalCalibrationApproved": false
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "eval-02-reference-overlay-v2",
+  "scope": "EVALUATOR_ONLY_ALL_RECOMMEND_PACKETS",
+  "datasetModified": false,
+  "rules": [
+    {
+      "operation": "recommend",
+      "requirementFrom": "Pilih lesson/unit/track dari katalog awal dan jelaskan prioritas weak skills yang tersedia; tidak memakai note atau hasil normalize.",
+      "requirementTo": "Pilih lesson/unit/track dari katalog awal dengan prioritas weak skills yang dapat dibenarkan dari snapshot awal; tidak memakai note atau hasil normalize. Output DTO tidak diwajibkan memuat alasan tertulis.",
+      "policyFrom": "Utamakan weak skill awal; jawaban lain yang sah perlu alasan eksplisit.",
+      "policyTo": "Utamakan weak skill awal. Alternatif sah dinilai berdasarkan katalog, snapshot awal dan batas reference; penilai menjelaskan dasar penerimaannya dalam rationale assessment, tanpa menuntut field alasan pada output DTO."
+    }
+  ],
+  "unchanged": [
+    "allowed_lesson_slugs",
+    "target_skill_codes",
+    "difficulty_band",
+    "difficulty_role",
+    "domainInput",
+    "domainOutput",
+    "suppliedEvidence",
+    "expected_route",
+    "expected_outcome"
+  ]
+}

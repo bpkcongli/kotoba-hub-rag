@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "eval-02-human-rating-impact-verification-v1",
+  "date": "2026-12-13",
+  "task": "EVAL-02B",
+  "status": "SOURCE_AND_WORKSPACE_INTEGRITY_VERIFIED_NOT_NEW_HUMAN_VALIDATION",
+  "bundle": "artifacts/eval-02/eval02b-v2-human-audit-20261213",
+  "bundleBindingsSha256": "cfe128f5cbe1dca7dadab323cc698ddcd3bd1c4f54d8bf149940a2ff178a9581",
+  "componentPositions": 609,
+  "numericSourcePositions": 587,
+  "sourceNotApplicable": 21,
+  "sourceNotEvaluable": 1,
+  "counts": {
+    "RETAINABLE": 497,
+    "CONFIRM": 42,
+    "REVISE": 70
+  },
+  "pendingActions": 112,
+  "prefilledNumericScores": 475,
+  "sourceScoreAndRationaleCopiedExactlyWhereRetained": true,
+  "sourceInventoryCopiedWithRetainedFaithfulness": true,
+  "pendingRatingsAndClaimsNotFilledByAgent": true,
+  "unavailableChildrenRetained": 9,
+  "unavailablePositionsExcluded": 63,
+  "v1FrozenSheetWorkingSheetAndCalibrationResultsUnchanged": true,
+  "noHumanApprovalOrNewFreezeFabricated": true,
+  "judgeScoresUsed": false,
+  "newJudgeSessions": 0,
+  "newHumanReviewsObserved": 0,
+  "icc": null,
+  "ci95": null,
+  "finalCalibrationApproved": false
+}

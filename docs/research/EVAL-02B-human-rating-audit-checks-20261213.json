@@ -1,0 +1,99 @@
+{
+  "schemaVersion": "eval-02-human-rating-audit-checks-v1",
+  "task": "EVAL-02B",
+  "date": "2026-12-13",
+  "status": "ASSIGNED_BEHAVIOR_AND_INTEGRITY_CHECKS_PASS",
+  "environment": {
+    "node": "v24.22.1",
+    "npm": "11.19.1",
+    "projectNodePin": "24.22.3",
+    "note": "Exact pinned patch unavailable; existing Node24 patch used."
+  },
+  "commands": [
+    {
+      "command": "npm test",
+      "exitCode": 0,
+      "log": "docs/research/evidence/eval-02b-human-rating-audit-20261213/unit-tests.log",
+      "logSha256": "96367d356ca7c613fdf63eaf02de91ca0ba433c8b507080e8f8d4cac3afbbd9a",
+      "tests": 1048,
+      "passed": 1048,
+      "failed": 0,
+      "sandbox": "escalated for local HTTP/subprocess fixtures; no paid provider calls"
+    },
+    {
+      "command": "node --import tsx tests/unit/evaluation/rating-impact.test.ts",
+      "exitCode": 0,
+      "log": "docs/research/evidence/eval-02b-human-rating-audit-20261213/rating-impact-tests.log",
+      "logSha256": "4d405e081b934ef5f2e4736c31d72bdd66162c68084391b514de24ac7a8e5587",
+      "tests": 8,
+      "passed": 8,
+      "failed": 0
+    },
+    {
+      "command": "npm run typecheck",
+      "exitCode": 0,
+      "log": "docs/research/evidence/eval-02b-human-rating-audit-20261213/typecheck.log",
+      "logSha256": "15aad52618d9e2ed18984ff05780bdd0c217d5eb9254d51656da475b06c2c66c"
+    },
+    {
+      "command": "npm run lint",
+      "exitCode": 0,
+      "log": "docs/research/evidence/eval-02b-human-rating-audit-20261213/lint.log",
+      "logSha256": "7a98bf6b182b66c2d94298ad79c4ae4046afbdae4d257ec332a000107d47f53f"
+    },
+    {
+      "command": "npm run build",
+      "exitCode": 0,
+      "log": "docs/research/evidence/eval-02b-human-rating-audit-20261213/build.log",
+      "logSha256": "98fc9f74af460e987965f00c13a0c385f47fde2189b2e8b9c275a7901a110bd2"
+    },
+    {
+      "command": "npm run architecture:check",
+      "exitCode": 0,
+      "log": "docs/research/evidence/eval-02b-human-rating-audit-20261213/architecture-check.log",
+      "logSha256": "f45b5dbca978d3b1a45907c4848f5e750c2ea7650d2a51acdaa4f39542c4edab"
+    },
+    {
+      "command": "npm run eval02:verify",
+      "exitCode": 0,
+      "log": "docs/research/evidence/eval-02b-human-rating-audit-20261213/eval02-verify.log",
+      "logSha256": "91475543aa09104d82ee9799e6ff3ab1dc34e6120c6183991303c82cdb7d478c"
+    },
+    {
+      "command": "rating-audit-cli.ts inspect active-human-workspace",
+      "exitCode": 0,
+      "log": "docs/research/evidence/eval-02b-human-rating-audit-20261213/inspect.log",
+      "logSha256": "81e37092b265745126eb6a10eff81d9cc13191ae65d193c4ebab95f11c39ec8d"
+    },
+    {
+      "command": "assert pending resolve rejects without creating output",
+      "exitCode": 0,
+      "log": "docs/research/evidence/eval-02b-human-rating-audit-20261213/pending-resolution-rejection.log",
+      "logSha256": "08f0b93159a0fa3e3375539506d236e7da4eef5149671acbdfa61615d05067cb"
+    },
+    {
+      "command": "prettier --check assigned audit source, policy, manifest and reports",
+      "exitCode": 0,
+      "log": "docs/research/evidence/eval-02b-human-rating-audit-20261213/targeted-format-check.log",
+      "logSha256": "17aa973d3f004560237d9a95171210b0671deff23d61628eecf7322ff5938f20"
+    }
+  ],
+  "integrity": {
+    "instrumentManifestFilesMatch": true,
+    "workspaceBindingsMatchBeforeHumanWork": true,
+    "frozenV1WorkingV1AndCalibrationResultsUnchanged": true,
+    "initialV2ManifestArchivedExactly": true
+  },
+  "limitations": [
+    "Fixture and integrity checks do not establish human semantic validation or improved ICC.",
+    "No independent filesystem code review claimed; supplied-text policy review only.",
+    "Global npm run check not rerun: existing EVAL-01 dataset hash and unrelated Modernize formatting blockers are recorded in prior instrument checks."
+  ],
+  "priorGlobalChecks": "docs/research/EVAL-02B-instrument-v2-checks-20261213.json",
+  "paidInferenceCalls": 0,
+  "newJudgeSessions": 0,
+  "newHumanReviewsObserved": 0,
+  "icc": null,
+  "ci95": null,
+  "finalCalibrationApproved": false
+}

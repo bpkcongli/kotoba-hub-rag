@@ -1,0 +1,118 @@
+
+> kotoba-hub-rag@0.1.0 test
+> node --import tsx --test "tests/unit/**/*.test.ts"
+
+✖ tests/unit/adapters/hf-config.test.ts (4675.408517ms)
+✖ tests/unit/adapters/hf-http.test.ts (2508.081155ms)
+✔ tests/unit/adapters/hf-inference.test.ts (2407.283163ms)
+✖ tests/unit/adapters/openai-responses.test.ts (8991.569852ms)
+✖ tests/unit/app/api.test.ts (34885.605249ms)
+✔ tests/unit/app/app.test.ts (7177.502312ms)
+✔ tests/unit/app/onboarding.test.ts (41100.317829ms)
+✔ tests/unit/context/context.test.ts (6693.344041ms)
+✔ tests/unit/contracts/contracts.test.ts (1294.831234ms)
+✔ tests/unit/evaluation/batch.test.ts (1122.382563ms)
+✔ tests/unit/evaluation/calibration-analysis.test.ts (605.127361ms)
+✔ tests/unit/evaluation/calibration-cli.test.ts (4119.478437ms)
+✔ tests/unit/evaluation/calibration.test.ts (6005.761966ms)
+✔ tests/unit/evaluation/human-rating.test.ts (2782.635495ms)
+✔ tests/unit/evaluation/judge.test.ts (8172.657599ms)
+✔ tests/unit/evaluation/operational-trace.test.ts (4434.679168ms)
+✔ tests/unit/evaluation/packets.test.ts (4590.618105ms)
+✔ tests/unit/evaluation/quality-routing.test.ts (524.825018ms)
+✔ tests/unit/evaluation/realignment.test.ts (2838.117586ms)
+✔ tests/unit/evaluation/retrieval.test.ts (271.696431ms)
+✔ tests/unit/evaluation/runtime-accounting.test.ts (12006.376372ms)
+✔ tests/unit/experiments/f4-calibration.test.ts (1076.76012ms)
+✔ tests/unit/experiments/f4-v3-calibration.test.ts (1172.280642ms)
+✔ tests/unit/experiments/f4-v3-live-metrics.test.ts (340.215624ms)
+✔ tests/unit/experiments/f4-v3-smoke-guard.test.ts (288.85025ms)
+✔ tests/unit/experiments/harness.test.ts (91154.431136ms)
+✔ tests/unit/experiments/schedule.test.ts (560.910007ms)
+✔ tests/unit/experiments/transcript.test.ts (3624.483967ms)
+✔ tests/unit/generation/evaluation.test.ts (24076.686446ms)
+✔ tests/unit/generation/generation-smoke.test.ts (1946.250186ms)
+✔ tests/unit/generation/generation-validation.test.ts (10582.100419ms)
+✔ tests/unit/generation/generation.test.ts (16171.868434ms)
+✔ tests/unit/generation/onboarding.test.ts (6945.818572ms)
+✔ tests/unit/generation/practice.test.ts (27920.99108ms)
+✔ tests/unit/generation/rubric.test.ts (15605.077287ms)
+✔ tests/unit/ingestion/indexing.test.ts (2018.9027ms)
+✔ tests/unit/ingestion/ingestion-loader.test.ts (593.897654ms)
+✔ tests/unit/ingestion/ingestion.test.ts (661.303231ms)
+✔ tests/unit/ingestion/rubric-ingestion.test.ts (1183.038216ms)
+✔ tests/unit/ingestion/rubric.test.ts (1644.407459ms)
+✖ tests/unit/observability/accounting.test.ts (3183.53944ms)
+✖ tests/unit/observability/observability.test.ts (4175.855514ms)
+✔ tests/unit/observability/onboarding-parent.test.ts (1196.926833ms)
+✔ tests/unit/operations/deployment-check.test.ts (3249.815506ms)
+✔ tests/unit/operations/readiness.test.ts (608.839777ms)
+✔ tests/unit/pipelines/adaptive.test.ts (30455.957796ms)
+✔ tests/unit/pipelines/execution.test.ts (28610.13388ms)
+✔ tests/unit/pipelines/locale-guidance.test.ts (11887.205736ms)
+✔ tests/unit/pipelines/rag-service.test.ts (302.023768ms)
+✔ tests/unit/pipelines/request-fingerprint.test.ts (306.768653ms)
+✔ tests/unit/pipelines/router-f4-v3.test.ts (7702.059452ms)
+✔ tests/unit/pipelines/router-f4.test.ts (5439.264981ms)
+✔ tests/unit/pipelines/router.test.ts (17445.946857ms)
+✔ tests/unit/pipelines/single-stage.test.ts (20638.617733ms)
+✔ tests/unit/retrieval/locale-guidance.test.ts (2520.674621ms)
+✔ tests/unit/retrieval/retrieval.test.ts (1824.908424ms)
+✔ tests/unit/security/failures.test.ts (10612.629122ms)
+✔ tests/unit/security/http-boundaries.test.ts (6843.343308ms)
+✔ tests/unit/security/injection-isolation.test.ts (15390.282562ms)
+✖ tests/unit/shared/config.test.ts (2556.468473ms)
+✔ tests/unit/storage/promotion-acceptance.test.ts (1050.091917ms)
+✖ tests/unit/storage/store.test.ts (4236.455614ms)
+✖ tests/unit/tooling/backend-boundaries.test.ts (2422.041628ms)
+✖ tests/unit/tooling/import-aliases.test.ts (6389.51402ms)
+ℹ tests 64
+ℹ suites 0
+ℹ pass 54
+ℹ fail 10
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 95272.454283
+
+✖ failing tests:
+
+test at tests/unit/adapters/hf-config.test.ts:1:1
+✖ tests/unit/adapters/hf-config.test.ts (4675.408517ms)
+  'test failed'
+
+test at tests/unit/adapters/hf-http.test.ts:1:1
+✖ tests/unit/adapters/hf-http.test.ts (2508.081155ms)
+  'test failed'
+
+test at tests/unit/adapters/openai-responses.test.ts:1:1
+✖ tests/unit/adapters/openai-responses.test.ts (8991.569852ms)
+  'test failed'
+
+test at tests/unit/app/api.test.ts:1:1
+✖ tests/unit/app/api.test.ts (34885.605249ms)
+  'test failed'
+
+test at tests/unit/observability/accounting.test.ts:1:1
+✖ tests/unit/observability/accounting.test.ts (3183.53944ms)
+  'test failed'
+
+test at tests/unit/observability/observability.test.ts:1:1
+✖ tests/unit/observability/observability.test.ts (4175.855514ms)
+  'test failed'
+
+test at tests/unit/shared/config.test.ts:1:1
+✖ tests/unit/shared/config.test.ts (2556.468473ms)
+  'test failed'
+
+test at tests/unit/storage/store.test.ts:1:1
+✖ tests/unit/storage/store.test.ts (4236.455614ms)
+  'test failed'
+
+test at tests/unit/tooling/backend-boundaries.test.ts:1:1
+✖ tests/unit/tooling/backend-boundaries.test.ts (2422.041628ms)
+  'test failed'
+
+test at tests/unit/tooling/import-aliases.test.ts:1:1
+✖ tests/unit/tooling/import-aliases.test.ts (6389.51402ms)
+  'test failed'

@@ -1,5 +1,18 @@
 # EVAL-02B — Kalibrasi judge dari pilot aktual
 
+Lanjutan 13 Desember 2026: [audit rating manusia v1 ke v2](EVAL-02B-human-rating-audit.md)
+menandai 609 posisi: 497 dapat dipertahankan sebagai usulan, 42 perlu dikonfirmasi
+dan 70 perlu direvisi. Workspace baru menyediakan 112 komponen untuk diperiksa,
+dengan skor asal, rationale dan inventaris sebagai bahan awal. Rating v1 tetap
+utuh; review/penilaian manusia v2, sign-off dan ICC baru belum tersedia.
+
+Pembaruan 13 Desember 2026: [instrumen v2](EVAL-02B-instrument-v2.md) memperjelas
+reference recommend, unit klaim/evidence dan anchor bersama manusia–Codex untuk
+kalibrasi berikutnya. Paket offline baru mempertahankan 72 parent/96 slot dengan
+87 output scoreable dan sembilan expected rejection. Hasil dan rating v1 di bawah
+tetap historis; belum ada penilaian atau ICC v2. Review semantik peneliti,
+pemilihan penilai dan scope pelaksanaan berikutnya masih pending.
+
 Tanggal: 13 Desember 2026. Status: **hasil ICC/CI dan audit tersedia; keputusan
 akhir peneliti belum dicatat**. ICC parent Q mencapai 0,752064 dengan CI 95%
 [0,670941; 0,807555] pada 42 pasangan lengkap. Point estimate melewati ambang

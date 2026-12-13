@@ -1,0 +1,70 @@
+TAP version 13
+# Subtest: /home/user/Testing/kotoba-hub-rag/tests/unit/evaluation/batch.test.ts
+ok 1 - /home/user/Testing/kotoba-hub-rag/tests/unit/evaluation/batch.test.ts
+  ---
+  duration_ms: 1542.178836
+  ...
+# Subtest: /home/user/Testing/kotoba-hub-rag/tests/unit/evaluation/calibration-analysis.test.ts
+ok 2 - /home/user/Testing/kotoba-hub-rag/tests/unit/evaluation/calibration-analysis.test.ts
+  ---
+  duration_ms: 874.368256
+  ...
+# Subtest: /home/user/Testing/kotoba-hub-rag/tests/unit/evaluation/calibration-cli.test.ts
+ok 3 - /home/user/Testing/kotoba-hub-rag/tests/unit/evaluation/calibration-cli.test.ts
+  ---
+  duration_ms: 3290.010419
+  ...
+# Subtest: /home/user/Testing/kotoba-hub-rag/tests/unit/evaluation/calibration.test.ts
+ok 4 - /home/user/Testing/kotoba-hub-rag/tests/unit/evaluation/calibration.test.ts
+  ---
+  duration_ms: 4171.570148
+  ...
+# Subtest: /home/user/Testing/kotoba-hub-rag/tests/unit/evaluation/human-rating.test.ts
+ok 5 - /home/user/Testing/kotoba-hub-rag/tests/unit/evaluation/human-rating.test.ts
+  ---
+  duration_ms: 2296.723356
+  ...
+# Subtest: /home/user/Testing/kotoba-hub-rag/tests/unit/evaluation/judge.test.ts
+ok 6 - /home/user/Testing/kotoba-hub-rag/tests/unit/evaluation/judge.test.ts
+  ---
+  duration_ms: 3625.320188
+  ...
+# Subtest: /home/user/Testing/kotoba-hub-rag/tests/unit/evaluation/operational-trace.test.ts
+ok 7 - /home/user/Testing/kotoba-hub-rag/tests/unit/evaluation/operational-trace.test.ts
+  ---
+  duration_ms: 3115.437267
+  ...
+# Subtest: /home/user/Testing/kotoba-hub-rag/tests/unit/evaluation/packets.test.ts
+ok 8 - /home/user/Testing/kotoba-hub-rag/tests/unit/evaluation/packets.test.ts
+  ---
+  duration_ms: 3008.59051
+  ...
+# Subtest: /home/user/Testing/kotoba-hub-rag/tests/unit/evaluation/quality-routing.test.ts
+ok 9 - /home/user/Testing/kotoba-hub-rag/tests/unit/evaluation/quality-routing.test.ts
+  ---
+  duration_ms: 927.544106
+  ...
+# Subtest: /home/user/Testing/kotoba-hub-rag/tests/unit/evaluation/realignment.test.ts
+ok 10 - /home/user/Testing/kotoba-hub-rag/tests/unit/evaluation/realignment.test.ts
+  ---
+  duration_ms: 2542.166226
+  ...
+# Subtest: /home/user/Testing/kotoba-hub-rag/tests/unit/evaluation/retrieval.test.ts
+ok 11 - /home/user/Testing/kotoba-hub-rag/tests/unit/evaluation/retrieval.test.ts
+  ---
+  duration_ms: 657.32043
+  ...
+# Subtest: /home/user/Testing/kotoba-hub-rag/tests/unit/evaluation/runtime-accounting.test.ts
+ok 12 - /home/user/Testing/kotoba-hub-rag/tests/unit/evaluation/runtime-accounting.test.ts
+  ---
+  duration_ms: 5615.670077
+  ...
+1..12
+# tests 12
+# suites 0
+# pass 12
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 5679.689091

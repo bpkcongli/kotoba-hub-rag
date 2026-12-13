@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "eval-02-instrument-manifest-v2",
+  "task": "EVAL-02B",
+  "date": "2026-12-13",
+  "status": "PREPARED_FOR_REVIEW_NOT_EMPIRICALLY_CALIBRATED",
+  "files": {
+    "research/evaluation/eval-02-v2/rubric.json": "2ae109d1a6aca12abc61e1a41fa2d5efbb4c1acdafd33131200d969b8f8350ad",
+    "research/evaluation/eval-02-v2/judge-prompt.txt": "cc0659b494ecdba42a3e64105fd3209a1a5b26620db0a425fbdd5f927fb96e79",
+    "research/evaluation/eval-02-v2/judge-config.json": "86af4532630fb777b851b6ce9db87b354dccba6ac0d051f90ba4fea282220279",
+    "research/evaluation/eval-02-v2/scoring-guide.md": "8ff02bd3b862b4ba57ee8a6e9a1cd66c45fb24c1dc244193452c5b4a74b0e6cd",
+    "research/evaluation/eval-02-v2/protocol.json": "7aa7b453d84763969659d179c63892e5ce57fd1c0c9d873bbc657a88061dd604",
+    "research/evaluation/eval-02-v2/reference-overrides.json": "dd04b740c199a8cb2faee258b3ca376f8f4cb599b2d827beb0c2805fc2f992fc",
+    "research/evaluation/eval-02-v2/preparation-plan.json": "b37e822fa2cc8fe5bed38f7f2e0e5e3422d4cf8ae2bb5038b42382024688975e",
+    "tools/eval-02/realignment.ts": "a06887fcfaca06fa6382c115fd56a627e11cc672ae048ba2216ea7743c2e0d45",
+    "tools/eval-02/realignment-cli.ts": "6ff024d67985bd61f9b8dc4c688f8560d5daddf55b0de882664a69078b77af1f",
+    "tests/unit/evaluation/realignment.test.ts": "26d3cbc64141a96bad1dfebff4608ad6fdf13d12559a6c1d5bbd37e6b22b9d8b",
+    "research/evaluation/eval-02-v1/manifest.json": "befab9fa6f50d0be94b0a60c8c43020a496bbd1bb302c3d03d690b6446a48f69",
+    "contracts/v1/domain.schema.json": "dd30836f920f73d62e65621569ec5162acef00a5d5fc03e5494c43b76dc64e6c",
+    "tools/eval-02/judge-response.schema.json": "11f08bf4a64498ddbf75c5840b1a8beb649d0215341b7fcef652e27023809843"
+  },
+  "paidExecutionAuthorized": false,
+  "finalCalibrationApproved": false,
+  "mainFreezeReady": false
+}

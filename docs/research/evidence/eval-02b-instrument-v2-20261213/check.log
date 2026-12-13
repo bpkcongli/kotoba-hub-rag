@@ -1,0 +1,659 @@
+
+> kotoba-hub-rag@0.1.0 check
+> npm run inf:check && npm run data:test && npm run ds:check && npm run eval:check && npm run eval02:verify && npm run exp:verify && npm run contracts:check && npm run architecture:check && npm run typecheck && npm run lint && npm run format:check && npm test && npm run build
+
+
+> kotoba-hub-rag@0.1.0 inf:check
+> node tools/inf-01/audit.test.mjs && node tools/inf-01/smoke.test.mjs && node tools/inf-01/verify.mjs && node tools/inf-01/capture.mjs
+
+TAP version 13
+# Subtest: capture hybrid: cardinality, dense-only, finite values dan sparse vocabulary
+ok 1 - capture hybrid: cardinality, dense-only, finite values dan sparse vocabulary
+  ---
+  duration_ms: 10.71895
+  ...
+# Subtest: rerank memakai ID bijektif, menerima logit negatif dan urutan provider berbeda
+ok 2 - rerank memakai ID bijektif, menerima logit negatif dan urutan provider berbeda
+  ---
+  duration_ms: 1.495121
+  ...
+# Subtest: discovery GET allowlist tanpa auth/body/redirect/retry dan tanpa panggilan saat import
+ok 3 - discovery GET allowlist tanpa auth/body/redirect/retry dan tanpa panggilan saat import
+  ---
+  duration_ms: 17.899121
+  ...
+# Subtest: failed metadata tidak hilang atau menyimpan raw error; tidak lolos verifier
+ok 4 - failed metadata tidak hilang atau menyimpan raw error; tidak lolos verifier
+  ---
+  duration_ms: 4.938171
+  ...
+# Subtest: manifest audit tidak dapat mengklaim smoke, served revision, final provider atau freeze
+ok 5 - manifest audit tidak dapat mengklaim smoke, served revision, final provider atau freeze
+  ---
+  duration_ms: 8.80803
+  ...
+# Subtest: DENSE menerima sparse absen; HYBRID tetap wajib dan sparse malformed selalu gagal
+ok 6 - DENSE menerima sparse absen; HYBRID tetap wajib dan sparse malformed selalu gagal
+  ---
+  duration_ms: 1.960422
+  ...
+# Subtest: parser HF dense memeriksa batch/dimensi/finite; similarity scores bukan embedding
+ok 7 - parser HF dense memeriksa batch/dimensi/finite; similarity scores bukan embedding
+  ---
+  duration_ms: 2.030353
+  ...
+# Subtest: keputusan HF dense tidak menghapus reranker, parity, revision gates atau metrik penelitian
+ok 8 - keputusan HF dense tidak menghapus reranker, parity, revision gates atau metrik penelitian
+  ---
+  duration_ms: 5.405266
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 57.94062
+TAP version 13
+# Subtest: plan fixed HF only: six dense, six rerank pairs, one explicit sparse diagnostic
+ok 1 - plan fixed HF only: six dense, six rerank pairs, one explicit sparse diagnostic
+  ---
+  duration_ms: 0.938798
+  ...
+# Subtest: invoke auth/TLS route/no redirects, vectors valid; secrets and unknown cost retained safely
+ok 2 - invoke auth/TLS route/no redirects, vectors valid; secrets and unknown cost retained safely
+  ---
+  duration_ms: 16.502875
+  ...
+ja-query: HTTP 422, HTTP_ERROR
+rerank-ja-time: HTTP 422, HTTP_ERROR
+# Subtest: runner stops failed operations, retains 13 slots and rejects replay; no retry or fallback
+ok 3 - runner stops failed operations, retains 13 slots and rejects replay; no retry or fallback
+  ---
+  duration_ms: 9.629699
+  ...
+# Subtest: 429 and timeout are single attempts; unsupported sparse is not claimed as valid
+ok 4 - 429 and timeout are single attempts; unsupported sparse is not claimed as valid
+  ---
+  duration_ms: 6.085409
+  ...
+# Subtest: pair diagnostic uses Transformers text/text_pair and input-order mapping; no fake ranking IDs
+ok 5 - pair diagnostic uses Transformers text/text_pair and input-order mapping; no fake ranking IDs
+  ---
+  duration_ms: 0.686245
+  ...
+# Subtest: outer HF classification batch maps to IDs without an extra paid call
+ok 6 - outer HF classification batch maps to IDs without an extra paid call
+  ---
+  duration_ms: 1.040429
+  ...
+pair-en-0: HTTP 200, SHAPE_VALID
+pair-en-1: HTTP 200, SHAPE_VALID
+pair-id-0: HTTP 200, SHAPE_VALID
+pair-id-1: HTTP 200, SHAPE_VALID
+# Subtest: continuation reanalyzes saved JA offline, spends only four slots and cannot replay
+ok 7 - continuation reanalyzes saved JA offline, spends only four slots and cannot replay
+  ---
+  duration_ms: 10.555062
+  ...
+1..7
+# tests 7
+# suites 0
+# pass 7
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 49.517352
+Snapshot historis INF-01 v1/v2 valid: audit/keputusan sebelum smoke (0 calls pada snapshot tersebut). Capture aktual diperiksa terpisah.
+Capture INF-01 v3 valid: 13 POST unik, 0 retry; dense/pair rerank valid, sparse belum terbukti; freeze tetap diblokir.
+
+> kotoba-hub-rag@0.1.0 data:test
+> node tools/data-01/audit.test.mjs && node tools/data-01/seed-audit.test.mjs
+
+TAP version 13
+# Subtest: published bilingual snapshot retains canonical Japanese and holds unapproved candidates
+ok 1 - published bilingual snapshot retains canonical Japanese and holds unapproved candidates
+  ---
+  duration_ms: 8.052214
+  ...
+# Subtest: unpublished or unsupported ancestors cannot expose published descendants
+ok 2 - unpublished or unsupported ancestors cannot expose published descendants
+  ---
+  duration_ms: 0.361988
+  ...
+# Subtest: stale English ancestor or owner is excluded; stale Indonesian is never relabelled fallback
+ok 3 - stale English ancestor or owner is excluded; stale Indonesian is never relabelled fallback
+  ---
+  duration_ms: 0.469199
+  ...
+# Subtest: standalone group, level mismatch and unpublished skills stay outside lesson corpus
+ok 4 - standalone group, level mismatch and unpublished skills stay outside lesson corpus
+  ---
+  duration_ms: 1.055027
+  ...
+# Subtest: nested evaluator keys, learner fields and comprehension answers are removed
+ok 5 - nested evaluator keys, learner fields and comprehension answers are removed
+  ---
+  duration_ms: 0.150762
+  ...
+# Subtest: identity and content checksum are stable under source row order and object key order
+ok 6 - identity and content checksum are stable under source row order and object key order
+  ---
+  duration_ms: 0.458599
+  ...
+# Subtest: current locale requires published schema v2 and matching positive revisions
+ok 7 - current locale requires published schema v2 and matching positive revisions
+  ---
+  duration_ms: 0.118161
+  ...
+# Subtest: N4 reading keeps passage and translations while excluding canonical and localized checks
+ok 8 - N4 reading keeps passage and translations while excluding canonical and localized checks
+  ---
+  duration_ms: 0.266699
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 18.570719
+TAP version 13
+# Subtest: seed comparison accepts reading projection without treating removed answer checks as drift
+ok 1 - seed comparison accepts reading projection without treating removed answer checks as drift
+  ---
+  duration_ms: 1.89
+  ...
+# Subtest: wrong parent, unpublished ancestor, stale translation and content changes cannot pass seed evidence
+ok 2 - wrong parent, unpublished ancestor, stale translation and content changes cannot pass seed evidence
+  ---
+  duration_ms: 0.502802
+  ...
+# Subtest: multiple tracks are mapped explicitly and duplicate owner IDs fail
+ok 3 - multiple tracks are mapped explicitly and duplicate owner IDs fail
+  ---
+  duration_ms: 0.490058
+  ...
+1..3
+# tests 3
+# suites 0
+# pass 3
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 8.680051
+
+> kotoba-hub-rag@0.1.0 ds:check
+> node --import tsx tools/ds-01/dataset.test.mjs && node --import tsx tools/ds-01/verify.mjs
+
+TAP version 13
+# Subtest: 24 cases retain 32 children, quota, rejected requests and candidate eligibility
+ok 1 - 24 cases retain 32 children, quota, rejected requests and candidate eligibility
+  ---
+  duration_ms: 43.718619
+  ...
+# Subtest: historical v3 corpus refresh preserves every domain input, judgment and reference from v1
+ok 2 - historical v3 corpus refresh preserves every domain input, judgment and reference from v1
+  ---
+  duration_ms: 12.08023
+  ...
+# Subtest: strict dataset schema rejects labels inserted into runtime payload and unknown evaluator fields
+ok 3 - strict dataset schema rejects labels inserted into runtime payload and unknown evaluator fields
+  ---
+  duration_ms: 9.314119
+  ...
+# Subtest: serialized HTTP requests stay identical when evaluation fields are replaced
+ok 4 - serialized HTTP requests stay identical when evaluation fields are replaced
+  ---
+  duration_ms: 5.431505
+  ...
+# Subtest: repeated materialization assigns fresh envelope IDs/deadlines without altering fixed input or corpus
+ok 5 - repeated materialization assigns fresh envelope IDs/deadlines without altering fixed input or corpus
+  ---
+  duration_ms: 0.237085
+  ...
+# Subtest: both onboarding children keep fixed profiles even after expected rejection
+ok 6 - both onboarding children keep fixed profiles even after expected rejection
+  ---
+  duration_ms: 0.202289
+  ...
+# Subtest: quota drift, duplicate IDs, profile drift and relabelled invalid input are rejected
+ok 7 - quota drift, duplicate IDs, profile drift and relabelled invalid input are rejected
+  ---
+  duration_ms: 14.614878
+  ...
+# Subtest: nonexistent, duplicate, wrong-locale and wrong-skill qrels are rejected
+ok 8 - nonexistent, duplicate, wrong-locale and wrong-skill qrels are rejected
+  ---
+  duration_ms: 11.34345
+  ...
+# Subtest: main split rejects reused IDs, semantic family and normalized payload across renamed cases
+ok 9 - main split rejects reused IDs, semantic family and normalized payload across renamed cases
+  ---
+  duration_ms: 1.30776
+  ...
+# Subtest: scores inconsistent with approved policy and unjudged evidence silently zeroed are rejected
+ok 10 - scores inconsistent with approved policy and unjudged evidence silently zeroed are rejected
+  ---
+  duration_ms: 11.256297
+  ...
+# Subtest: actual API rejects all three invalid children in every mode before entering RAG service
+ok 11 - actual API rejects all three invalid children in every mode before entering RAG service
+  ---
+  duration_ms: 247.715742
+  ...
+# Subtest: approved v3 amendment changes only version/corpus binding and preserves v2 case review and evidence content
+ok 12 - approved v3 amendment changes only version/corpus binding and preserves v2 case review and evidence content
+  ---
+  duration_ms: 18.938408
+  ...
+1..12
+# tests 12
+# suites 0
+# pass 12
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 379.766676
+{
+  "task": "DS-01",
+  "status": "OFFLINE_CANDIDATE_VERIFIED_NOT_FROZEN",
+  "node": "v20.20.0",
+  "manifestSha256": "3b854a4c973a77bd6ce9a81b2605aaa35aad6ce61f5d9916c25089b2713f68d7",
+  "audit": {
+    "cases": 24,
+    "children": 32,
+    "cells": {
+      "PRACTICE_GENERATION/SIMPLE": 2,
+      "PRACTICE_GENERATION/COMPLEX": 2,
+      "PRACTICE_GENERATION/AMBIGUOUS": 2,
+      "PRACTICE_GENERATION/EXTREME": 2,
+      "ANSWER_EVALUATION/SIMPLE": 2,
+      "ANSWER_EVALUATION/COMPLEX": 2,
+      "ANSWER_EVALUATION/AMBIGUOUS": 2,
+      "ANSWER_EVALUATION/EXTREME": 2,
+      "ONBOARDING/SIMPLE": 2,
+      "ONBOARDING/COMPLEX": 2,
+      "ONBOARDING/AMBIGUOUS": 2,
+      "ONBOARDING/EXTREME": 2
+    },
+    "levels": {
+      "JLPT_N5": 18,
+      "JLPT_N4": 6
+    },
+    "locales": {
+      "en": 12,
+      "id": 12
+    },
+    "cross": {
+      "PRACTICE_GENERATION/SIMPLE/JLPT_N5/en": 1,
+      "PRACTICE_GENERATION/SIMPLE/JLPT_N5/id": 1,
+      "PRACTICE_GENERATION/COMPLEX/JLPT_N5/en": 1,
+      "PRACTICE_GENERATION/COMPLEX/JLPT_N4/id": 1,
+      "PRACTICE_GENERATION/AMBIGUOUS/JLPT_N4/en": 1,
+      "PRACTICE_GENERATION/AMBIGUOUS/JLPT_N5/id": 1,
+      "PRACTICE_GENERATION/EXTREME/JLPT_N5/en": 1,
+      "PRACTICE_GENERATION/EXTREME/JLPT_N5/id": 1,
+      "ANSWER_EVALUATION/SIMPLE/JLPT_N5/en": 1,
+      "ANSWER_EVALUATION/SIMPLE/JLPT_N5/id": 1,
+      "ANSWER_EVALUATION/COMPLEX/JLPT_N5/en": 1,
+      "ANSWER_EVALUATION/COMPLEX/JLPT_N4/id": 1,
+      "ANSWER_EVALUATION/AMBIGUOUS/JLPT_N4/en": 1,
+      "ANSWER_EVALUATION/AMBIGUOUS/JLPT_N5/id": 1,
+      "ANSWER_EVALUATION/EXTREME/JLPT_N5/en": 1,
+      "ANSWER_EVALUATION/EXTREME/JLPT_N5/id": 1,
+      "ONBOARDING/SIMPLE/JLPT_N5/en": 1,
+      "ONBOARDING/SIMPLE/JLPT_N5/id": 1,
+      "ONBOARDING/COMPLEX/JLPT_N5/en": 1,
+      "ONBOARDING/COMPLEX/JLPT_N4/id": 1,
+      "ONBOARDING/AMBIGUOUS/JLPT_N4/en": 1,
+      "ONBOARDING/AMBIGUOUS/JLPT_N5/id": 1,
+      "ONBOARDING/EXTREME/JLPT_N5/en": 1,
+      "ONBOARDING/EXTREME/JLPT_N5/id": 1
+    },
+    "routes": {
+      "FAST": 12,
+      "DEEP": 17,
+      "NONE": 3
+    },
+    "rejectionParents": 2,
+    "rejectionChildren": 3,
+    "primaryCandidates": 22,
+    "plannedAllRequestErrorFloor": 0.08333333333333333,
+    "plannedDomainSchemaSuccessCeiling": 0.9166666666666666
+  },
+  "split": {
+    "status": "DEFERRED_MAIN_ABSENT",
+    "reservedPilotFamilies": [
+      "copula-identity-negation",
+      "distal-demonstratives",
+      "embedded-quotation",
+      "invitation-suggestion",
+      "irregular-and-purpose",
+      "location-questions",
+      "morning-greetings",
+      "nominalization-questions",
+      "particles-object-companion-list",
+      "plain-negation",
+      "plain-present-past",
+      "polite-routines",
+      "possession",
+      "preference-ellipsis",
+      "proximal-demonstratives",
+      "purpose-motion",
+      "sentence-endings",
+      "time-place-particles"
+    ]
+  },
+  "humanReview": "APPROVED",
+  "humanReviewRecord": "research/datasets/ds-01-v4/review.json",
+  "finalQrels": "BLOCKED_PENDING_RESEARCHER_JUDGMENTS",
+  "mainOverlap": "NOT_VERIFIED_MAIN_ABSENT",
+  "providerCalls": 0,
+  "databaseWrites": 0,
+  "runtimeSchemaChecks": 96,
+  "allRequestReliability": {
+    "pilotExpectedRejectionFloor": 0.08333333333333333,
+    "pilotDomainSchemaSuccessCeiling": 0.9166666666666666,
+    "mainCases": 120,
+    "mainRepetitions": 5,
+    "mainMaxRejectionCasesForErrorCeiling": 2,
+    "mainMaxRejectionCasesForDomainSchemaSuccess": 1,
+    "caveat": "Batas ideal bila tidak ada failure tambahan; error-envelope JSON valid bukan domain-schema pass. Komposisi main ditentukan DS-02 sebelum freeze."
+  }
+}
+
+
+> kotoba-hub-rag@0.1.0 eval:check
+> npm run eval:test && node --import tsx tools/eval-01/verify.mjs
+
+
+> kotoba-hub-rag@0.1.0 eval:test
+> node --import tsx tests/unit/evaluation/retrieval.test.ts && node --import tsx tests/unit/evaluation/quality-routing.test.ts && node --import tsx tests/unit/evaluation/operational-trace.test.ts && node --import tsx tests/unit/evaluation/batch.test.ts
+
+TAP version 13
+# Subtest: retrieval: hitungan manual precision, recall, CP, nDCG dan MRR memisahkan initial/selected
+ok 1 - retrieval: hitungan manual precision, recall, CP, nDCG dan MRR memisahkan initial/selected
+  ---
+  duration_ms: 1.043655
+  ...
+# Subtest: retrieval: tie pada k=1 tidak memilih gain berdasarkan ejaan source ID
+ok 2 - retrieval: tie pada k=1 tidak memilih gain berdasarkan ejaan source ID
+  ---
+  duration_ms: 0.711473
+  ...
+# Subtest: retrieval: tie lengkap memberi expected CP 3/4 dan IDCG memakai positive yang belum ditemukan
+ok 3 - retrieval: tie lengkap memberi expected CP 3/4 dan IDCG memakai positive yang belum ditemukan
+  ---
+  duration_ms: 0.198382
+  ...
+# Subtest: retrieval: tie terpotong memakai E[AP]=5/6, bukan rasio ekspektasi 7/8
+ok 4 - retrieval: tie terpotong memakai E[AP]=5/6, bukan rasio ekspektasi 7/8
+  ---
+  duration_ms: 0.222597
+  ...
+# Subtest: retrieval: semua enam urutan mengonfirmasi tie-aware CP, termasuk tie setelah prefix
+ok 5 - retrieval: semua enam urutan mengonfirmasi tie-aware CP, termasuk tie setelah prefix
+  ---
+  duration_ms: 0.751468
+  ...
+# Subtest: retrieval: sumber overlap hanya mendapat kredit sekali dan guidance tidak menjadi silabus
+ok 6 - retrieval: sumber overlap hanya mendapat kredit sekali dan guidance tidak menjadi silabus
+  ---
+  duration_ms: 0.165791
+  ...
+# Subtest: retrieval: LLM_ONLY/abstention N/A, provisional/unjudged NE, explicit empty ranking bernilai nol
+ok 7 - retrieval: LLM_ONLY/abstention N/A, provisional/unjudged NE, explicit empty ranking bernilai nol
+  ---
+  duration_ms: 0.755115
+  ...
+# Subtest: retrieval: IDCG nol dan multiple primary tidak dianggap sukses
+ok 8 - retrieval: IDCG nol dan multiple primary tidak dianggap sukses
+  ---
+  duration_ms: 0.230672
+  ...
+# Subtest: retrieval: unknown chunk/corpus, rank invalid, mapping duplikat dan unknown source tidak disembunyikan
+ok 9 - retrieval: unknown chunk/corpus, rank invalid, mapping duplikat dan unknown source tidak disembunyikan
+  ---
+  duration_ms: 0.424966
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 11.740444
+TAP version 13
+# Subtest: quality: Q berbobot empat komponen tetap; metrik sekunder tidak mengubah Q
+ok 1 - quality: Q berbobot empat komponen tetap; metrik sekunder tidak mengubah Q
+  ---
+  duration_ms: 0.721391
+  ...
+# Subtest: quality: faithfulness adalah supported/assessable; kosong tidak diberi 1
+ok 2 - quality: faithfulness adalah supported/assessable; kosong tidak diberi 1
+  ---
+  duration_ms: 0.133911
+  ...
+# Subtest: quality: applicability empat operasi × tiga mode menjaga normalize N/A dan baseline supplied context
+    # Subtest: generate/LLM_ONLY
+    ok 1 - generate/LLM_ONLY
+      ---
+      duration_ms: 0.199123
+      ...
+    # Subtest: evaluate/LLM_ONLY
+    ok 2 - evaluate/LLM_ONLY
+      ---
+      duration_ms: 0.078517
+      ...
+    # Subtest: normalize/LLM_ONLY
+    ok 3 - normalize/LLM_ONLY
+      ---
+      duration_ms: 0.070392
+      ...
+    # Subtest: recommend/LLM_ONLY
+    ok 4 - recommend/LLM_ONLY
+      ---
+      duration_ms: 0.071293
+      ...
+    # Subtest: generate/SINGLE_STAGE
+    ok 5 - generate/SINGLE_STAGE
+      ---
+      duration_ms: 0.0748
+      ...
+    # Subtest: evaluate/SINGLE_STAGE
+    ok 6 - evaluate/SINGLE_STAGE
+      ---
+      duration_ms: 0.064962
+      ...
+    # Subtest: normalize/SINGLE_STAGE
+    ok 7 - normalize/SINGLE_STAGE
+      ---
+      duration_ms: 0.11774
+      ...
+    # Subtest: recommend/SINGLE_STAGE
+    ok 8 - recommend/SINGLE_STAGE
+      ---
+      duration_ms: 0.066134
+      ...
+    # Subtest: generate/ADAPTIVE
+    ok 9 - generate/ADAPTIVE
+      ---
+      duration_ms: 0.124253
+      ...
+    # Subtest: evaluate/ADAPTIVE
+    ok 10 - evaluate/ADAPTIVE
+      ---
+      duration_ms: 0.119714
+      ...
+    # Subtest: normalize/ADAPTIVE
+    ok 11 - normalize/ADAPTIVE
+      ---
+      duration_ms: 0.077555
+      ...
+    # Subtest: recommend/ADAPTIVE
+    ok 12 - recommend/ADAPTIVE
+      ---
+      duration_ms: 0.062517
+      ...
+    1..12
+ok 3 - quality: applicability empat operasi × tiga mode menjaga normalize N/A dan baseline supplied context
+  ---
+  duration_ms: 2.311841
+  ...
+# Subtest: quality: expected rejection N/A dan failure/missing NE tidak menjadi semantic zero
+ok 4 - quality: expected rejection N/A dan failure/missing NE tidak menjadi semantic zero
+  ---
+  duration_ms: 0.207639
+  ...
+# Subtest: quality: onboarding mean anak setara untuk komponen tersedia, Q null tanpa reweight
+ok 5 - quality: onboarding mean anak setara untuk komponen tersedia, Q null tanpa reweight
+  ---
+  duration_ms: 0.332633
+  ...
+# Subtest: paired: lima repetition menjadi satu mean kasus; missing per pasangan tidak dihapus dari family
+ok 6 - paired: lima repetition menjadi satu mean kasus; missing per pasangan tidak dihapus dari family
+  ---
+  duration_ms: 0.780001
+  ...
+# Subtest: routing: missing decision adalah FN kelas benar; macro-F1 berbeda dari F1 DEEP
+ok 7 - routing: missing decision adalah FN kelas benar; macro-F1 berbeda dari F1 DEEP
+  ---
+  duration_ms: 0.327163
+  ...
+# Subtest: routing: escalation memerlukan evidence memadai DAN domain valid, termasuk semua kegagalan
+ok 8 - routing: escalation memerlukan evidence memadai DAN domain valid, termasuk semua kegagalan
+  ---
+  duration_ms: 0.143569
+  ...
+# Subtest: operational helpers: type-7 p95, missing coverage dan denominator nol tetap eksplisit
+ok 9 - operational helpers: type-7 p95, missing coverage dan denominator nol tetap eksplisit
+  ---
+  duration_ms: 0.332693
+  ...
+1..9
+# tests 21
+# suites 0
+# pass 21
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 16.627729
+TAP version 13
+# Subtest: operational: expected rejection tetap error; error envelope bukan schema domain pass
+ok 1 - operational: expected rejection tetap error; error envelope bukan schema domain pass
+  ---
+  duration_ms: 9.794508
+  ...
+# Subtest: operational: schema parse sukses berbeda dari post-validation/domain validity
+ok 2 - operational: schema parse sukses berbeda dari post-validation/domain validity
+  ---
+  duration_ms: 0.595145
+  ...
+# Subtest: operational: parent onboarding menghitung raw attempts sekali, cache subset dan judge terpisah
+ok 3 - operational: parent onboarding menghitung raw attempts sekali, cache subset dan judge terpisah
+  ---
+  duration_ms: 6.357099
+  ...
+# Subtest: operational: unknown query billing tidak menjadi nol; token LLM tetap terukur
+ok 4 - operational: unknown query billing tidak menjadi nol; token LLM tetap terukur
+  ---
+  duration_ms: 2.073494
+  ...
+# Subtest: operational: dua hosted attempts pada satu resource tidak menggandakan charge
+ok 5 - operational: dua hosted attempts pada satu resource tidak menggandakan charge
+  ---
+  duration_ms: 1.856138
+  ...
+# Subtest: operational: missing child/retry/duration dipertahankan; parent tidak menjadi sukses parsial
+ok 6 - operational: missing child/retry/duration dipertahankan; parent tidak menjadi sukses parsial
+  ---
+  duration_ms: 0.403897
+  ...
+# Subtest: operational: rasio p95 mencakup failure dan menolak missing/unpaired schedule
+ok 7 - operational: rasio p95 mencakup failure dan menolak missing/unpaired schedule
+  ---
+  duration_ms: 1.299524
+  ...
+# Subtest: operational: duplicate units, mismatch mode/purpose/execution dan invalid retry ditolak
+ok 8 - operational: duplicate units, mismatch mode/purpose/execution dan invalid retry ditolak
+  ---
+  duration_ms: 0.858418
+  ...
+# Subtest: trace adapter: runner ADAPTIVE FAST aktual dengan provider fixture
+ok 9 - trace adapter: runner ADAPTIVE FAST aktual dengan provider fixture
+  ---
+  duration_ms: 329.755575
+  ...
+# Subtest: trace adapter: runner ADAPTIVE DEEP aktual dengan provider fixture
+ok 10 - trace adapter: runner ADAPTIVE DEEP aktual dengan provider fixture
+  ---
+  duration_ms: 249.325032
+  ...
+1..10
+# tests 10
+# suites 0
+# pass 10
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 610.402784
+TAP version 13
+# Subtest: batch: contoh offline menghitung Q=0,875, parent onboarding null dan missing cost tetap null
+ok 1 - batch: contoh offline menghitung Q=0,875, parent onboarding null dan missing cost tetap null
+  ---
+  duration_ms: 7.691209
+  ...
+# Subtest: batch: schema strict menolak fields/model score/raw similarity yang tidak menjadi kontrak evaluator
+ok 2 - batch: schema strict menolak fields/model score/raw similarity yang tidak menjadi kontrak evaluator
+  ---
+  duration_ms: 2.543184
+  ...
+# Subtest: batch: duplicate/missing schedule bindings, child omission dan per-mode applicability drift ditolak
+ok 3 - batch: duplicate/missing schedule bindings, child omission dan per-mode applicability drift ditolak
+  ---
+  duration_ms: 0.56041
+  ...
+# Subtest: batch: missing retrieval child tidak dirata-ratakan sebagai parent hard-retrieval sukses
+ok 4 - batch: missing retrieval child tidak dirata-ratakan sebagai parent hard-retrieval sukses
+  ---
+  duration_ms: 0.980997
+  ...
+1..4
+# tests 4
+# suites 0
+# pass 4
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 16.826573
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: EVAL-01 binding changed: research/datasets/ds-01-v4/manifest.json
++ actual - expected
+
++ '3b854a4c973a77bd6ce9a81b2605aaa35aad6ce61f5d9916c25089b2713f68d7'
+- 'ef45f0b2fe100c7d945bb37b9e962ab44f72c78567edf87405139a38421fc15c'
+    at file:///home/user/Testing/kotoba-hub-rag/tools/eval-01/verify.mjs:14:10 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: '3b854a4c973a77bd6ce9a81b2605aaa35aad6ce61f5d9916c25089b2713f68d7',
+  expected: 'ef45f0b2fe100c7d945bb37b9e962ab44f72c78567edf87405139a38421fc15c',
+  operator: 'strictEqual'
+}
+
+Node.js v20.20.0

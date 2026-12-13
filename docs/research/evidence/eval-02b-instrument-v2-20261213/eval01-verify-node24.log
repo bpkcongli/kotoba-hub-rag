@@ -1,0 +1,20 @@
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: EVAL-01 binding changed: research/datasets/ds-01-v4/manifest.json
++ actual - expected
+
++ '3b854a4c973a77bd6ce9a81b2605aaa35aad6ce61f5d9916c25089b2713f68d7'
+- 'ef45f0b2fe100c7d945bb37b9e962ab44f72c78567edf87405139a38421fc15c'
+
+    at file:///home/user/Testing/kotoba-hub-rag/tools/eval-01/verify.mjs:14:10 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: '3b854a4c973a77bd6ce9a81b2605aaa35aad6ce61f5d9916c25089b2713f68d7',
+  expected: 'ef45f0b2fe100c7d945bb37b9e962ab44f72c78567edf87405139a38421fc15c',
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.22.1

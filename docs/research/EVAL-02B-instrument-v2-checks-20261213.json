@@ -1,0 +1,134 @@
+{
+  "schemaVersion": "eval-02-instrument-v2-checks-v1",
+  "date": "2026-12-13",
+  "task": "EVAL-02B",
+  "status": "TARGETED_CHECKS_PASS_GLOBAL_CHECKS_HAVE_EXISTING_BLOCKERS",
+  "environment": {
+    "node": "v24.22.1",
+    "npm": "11.19.1",
+    "projectNodePin": "24.22.3",
+    "note": "Available Node24 used; exact project patch unavailable. Initial shell Node20 diagnostics retained separately."
+  },
+  "commands": [
+    {
+      "command": "npm test",
+      "node": "v24.22.1",
+      "sandbox": "escalated for subprocess/local HTTP fixtures",
+      "exitCode": 0,
+      "tests": 1040,
+      "passed": 1040,
+      "failed": 0,
+      "log": "docs/research/evidence/eval-02b-instrument-v2-20261213/unit-tests-node24-unsandboxed.log"
+    },
+    {
+      "command": "node --import tsx tests/unit/evaluation/realignment.test.ts",
+      "node": "v20.20.0",
+      "exitCode": 0,
+      "tests": 6,
+      "log": "docs/research/evidence/eval-02b-instrument-v2-20261213/realignment-tests.log",
+      "note": "Also included in final full Node24 suite."
+    },
+    {
+      "command": "npm run typecheck",
+      "node": "v24.22.1",
+      "exitCode": 0,
+      "log": "docs/research/evidence/eval-02b-instrument-v2-20261213/typecheck-node24.log"
+    },
+    {
+      "command": "npm run lint",
+      "node": "v24.22.1",
+      "exitCode": 0,
+      "log": "docs/research/evidence/eval-02b-instrument-v2-20261213/lint-node24.log"
+    },
+    {
+      "command": "npm run build",
+      "node": "v24.22.1",
+      "exitCode": 0,
+      "log": "docs/research/evidence/eval-02b-instrument-v2-20261213/build-node24.log"
+    },
+    {
+      "command": "npm run architecture:check",
+      "node": "v24.22.1",
+      "exitCode": 0,
+      "log": "docs/research/evidence/eval-02b-instrument-v2-20261213/architecture-check-node24.log"
+    },
+    {
+      "command": "npm run eval02:verify",
+      "node": "v24.22.1",
+      "exitCode": 0,
+      "log": "docs/research/evidence/eval-02b-instrument-v2-20261213/eval02-verify-node24.log"
+    },
+    {
+      "command": "npx prettier --ignore-path /dev/null --check research/evaluation/eval-02-v2 docs/research/EVAL-02B-instrument-v2.md",
+      "exitCode": 0,
+      "log": "docs/research/evidence/eval-02b-instrument-v2-20261213/instrument-format-check.log"
+    },
+    {
+      "command": "v1 loadJudgeBundle rejects actual v2 bundle",
+      "exitCode": 0,
+      "log": "docs/research/evidence/eval-02b-instrument-v2-20261213/v1-loader-rejection.log"
+    },
+    {
+      "command": "node --import tsx tools/eval-01/verify.mjs",
+      "node": "v24.22.1",
+      "exitCode": 1,
+      "reason": "PREEXISTING_EVAL01_DS01_V4_MANIFEST_HASH_MISMATCH",
+      "log": "docs/research/evidence/eval-02b-instrument-v2-20261213/eval01-verify-node24.log"
+    },
+    {
+      "command": "npm run format:check",
+      "node": "v24.22.1",
+      "exitCode": 1,
+      "reason": "EXISTING_MODERNIZE_RUNTIME_HOOK_FORMATTING_OUTSIDE_SCOPE",
+      "log": "docs/research/evidence/eval-02b-instrument-v2-20261213/format-check-node24.log"
+    },
+    {
+      "command": "npm run check",
+      "node": "v20.20.0",
+      "exitCode": 1,
+      "reason": "Stopped at same preexisting EVAL01 binding; individual later-stage checks run on Node24.",
+      "log": "docs/research/evidence/eval-02b-instrument-v2-20261213/check.log"
+    }
+  ],
+  "preexistingBinding": {
+    "path": "research/datasets/ds-01-v4/manifest.json",
+    "actualSha256": "3b854a4c973a77bd6ce9a81b2605aaa35aad6ce61f5d9916c25089b2713f68d7",
+    "eval01ExpectedSha256": "ef45f0b2fe100c7d945bb37b9e962ab44f72c78567edf87405139a38421fc15c",
+    "bothFilesUnchangedFromHEAD": true
+  },
+  "limitations": [
+    "Offline fixtures and package integrity do not establish semantic agreement or a new ICC.",
+    "First Node24 sandbox unit run failed; complete unsandboxed rerun passed without production-code changes.",
+    "Exact Node24.22.3 patch not available; tests used existing Node24.22.1.",
+    "Subagents could review supplied text only; no independent filesystem code review or human validation claimed."
+  ],
+  "evidenceHashes": {
+    "docs/research/evidence/eval-02b-instrument-v2-20261213/architecture-check-node24.log": "f45b5dbca978d3b1a45907c4848f5e750c2ea7650d2a51acdaa4f39542c4edab",
+    "docs/research/evidence/eval-02b-instrument-v2-20261213/architecture-check.log": "f45b5dbca978d3b1a45907c4848f5e750c2ea7650d2a51acdaa4f39542c4edab",
+    "docs/research/evidence/eval-02b-instrument-v2-20261213/build-node24.log": "98fc9f74af460e987965f00c13a0c385f47fde2189b2e8b9c275a7901a110bd2",
+    "docs/research/evidence/eval-02b-instrument-v2-20261213/build.log": "98fc9f74af460e987965f00c13a0c385f47fde2189b2e8b9c275a7901a110bd2",
+    "docs/research/evidence/eval-02b-instrument-v2-20261213/check.log": "398cb16d2ab83b03d1e8c6bd8c0a2ef6dbccc3608b9940a214f052a0a98edcea",
+    "docs/research/evidence/eval-02b-instrument-v2-20261213/eval01-verify-node24.log": "6c166853952f980ce946e66be263e6a22eaf0fa4ddb93b9541a7dcf5a1b77371",
+    "docs/research/evidence/eval-02b-instrument-v2-20261213/eval02-verify-node24.log": "91475543aa09104d82ee9799e6ff3ab1dc34e6120c6183991303c82cdb7d478c",
+    "docs/research/evidence/eval-02b-instrument-v2-20261213/eval02-verify.log": "73fa9fc1884c436c39aedd95a0f396fb379d667281acd232ffe758042da0505a",
+    "docs/research/evidence/eval-02b-instrument-v2-20261213/evaluation-tests.log": "66845febbc30e060a2966d0a939fc2775ca2ae5699e44fece6e0b339ec786109",
+    "docs/research/evidence/eval-02b-instrument-v2-20261213/format-check-node24.log": "7a3b38010ac10b2ceab0d0d4cc905942f014891c3a258ff0b8152020779c63ec",
+    "docs/research/evidence/eval-02b-instrument-v2-20261213/format-check.log": "7a3b38010ac10b2ceab0d0d4cc905942f014891c3a258ff0b8152020779c63ec",
+    "docs/research/evidence/eval-02b-instrument-v2-20261213/instrument-format-check.log": "17aa973d3f004560237d9a95171210b0671deff23d61628eecf7322ff5938f20",
+    "docs/research/evidence/eval-02b-instrument-v2-20261213/lint-node24.log": "7a98bf6b182b66c2d94298ad79c4ae4046afbdae4d257ec332a000107d47f53f",
+    "docs/research/evidence/eval-02b-instrument-v2-20261213/lint.log": "7a98bf6b182b66c2d94298ad79c4ae4046afbdae4d257ec332a000107d47f53f",
+    "docs/research/evidence/eval-02b-instrument-v2-20261213/realignment-tests.log": "f7e26f47e360768b908dc113cdd6f46e7b9353680e63348d1d200aa7aa9a4b89",
+    "docs/research/evidence/eval-02b-instrument-v2-20261213/typecheck-node24.log": "15aad52618d9e2ed18984ff05780bdd0c217d5eb9254d51656da475b06c2c66c",
+    "docs/research/evidence/eval-02b-instrument-v2-20261213/typecheck.log": "15aad52618d9e2ed18984ff05780bdd0c217d5eb9254d51656da475b06c2c66c",
+    "docs/research/evidence/eval-02b-instrument-v2-20261213/unit-tests-expanded.log": "3cc254672a9910530591731b356956753a3d3891d8e88cbfd4feef3726939a0d",
+    "docs/research/evidence/eval-02b-instrument-v2-20261213/unit-tests-node24-unsandboxed.log": "bd5f524f2f01c6e3ca3c44f4f82945366eeadedfa3d613089a9191b3cca82ec7",
+    "docs/research/evidence/eval-02b-instrument-v2-20261213/unit-tests-node24.log": "34689c0ab7e90ad4782514c51a91d2caed3d16e8f49b7b98506fa6d849666ca7",
+    "docs/research/evidence/eval-02b-instrument-v2-20261213/unit-tests.log": "9eec9cceca9352034ffb36ae2f18bc7b48eddb360c883eb28430c123a35da24d",
+    "docs/research/evidence/eval-02b-instrument-v2-20261213/v1-loader-rejection.log": "03f822ecfef78206c580335c54f5e49ccd54f3ec8d499c064534bc15de135ab4"
+  },
+  "paidInferenceCalls": 0,
+  "judgeSessionsExecuted": 0,
+  "humanRatingsObserved": 0,
+  "finalCalibrationApproved": false,
+  "mainFreezeReady": false
+}

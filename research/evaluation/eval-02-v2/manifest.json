@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "eval-02-instrument-manifest-v2",
+  "task": "EVAL-02B",
+  "date": "2026-12-13",
+  "status": "PREPARED_FOR_REVIEW_NOT_EMPIRICALLY_CALIBRATED",
+  "files": {
+    "research/evaluation/eval-02-v2/rubric.json": "2ae109d1a6aca12abc61e1a41fa2d5efbb4c1acdafd33131200d969b8f8350ad",
+    "research/evaluation/eval-02-v2/judge-prompt.txt": "cc0659b494ecdba42a3e64105fd3209a1a5b26620db0a425fbdd5f927fb96e79",
+    "research/evaluation/eval-02-v2/judge-config.json": "86af4532630fb777b851b6ce9db87b354dccba6ac0d051f90ba4fea282220279",
+    "research/evaluation/eval-02-v2/scoring-guide.md": "b5c51f21d49122c47fe34f2914a77546eed0594b3e26e0c132441c50d0195d7f",
+    "research/evaluation/eval-02-v2/protocol.json": "d2bf91b95d8cd3b60bb4ed018b77292d293c6734af1646daa4bb561d30cc34f4",
+    "research/evaluation/eval-02-v2/reference-overrides.json": "dd04b740c199a8cb2faee258b3ca376f8f4cb599b2d827beb0c2805fc2f992fc",
+    "research/evaluation/eval-02-v2/preparation-plan.json": "b37e822fa2cc8fe5bed38f7f2e0e5e3422d4cf8ae2bb5038b42382024688975e",
+    "tools/eval-02/realignment.ts": "a06887fcfaca06fa6382c115fd56a627e11cc672ae048ba2216ea7743c2e0d45",
+    "tools/eval-02/realignment-cli.ts": "6ff024d67985bd61f9b8dc4c688f8560d5daddf55b0de882664a69078b77af1f",
+    "tests/unit/evaluation/realignment.test.ts": "26d3cbc64141a96bad1dfebff4608ad6fdf13d12559a6c1d5bbd37e6b22b9d8b",
+    "research/evaluation/eval-02-v1/manifest.json": "befab9fa6f50d0be94b0a60c8c43020a496bbd1bb302c3d03d690b6446a48f69",
+    "contracts/v1/domain.schema.json": "dd30836f920f73d62e65621569ec5162acef00a5d5fc03e5494c43b76dc64e6c",
+    "tools/eval-02/judge-response.schema.json": "11f08bf4a64498ddbf75c5840b1a8beb649d0215341b7fcef652e27023809843",
+    "research/evaluation/eval-02-v2/human-rating-audit-policy.json": "b54b75d941e13c27986368d49debdd03350d902835518d1432a7efb0bb540203",
+    "tools/eval-02/rating-impact.ts": "c4f8ee14874d46d440ae0d04fb5475acba9b8562fea8185400ae27685d0024b0",
+    "tools/eval-02/rating-audit-workspace.ts": "6b3d766d5e76d298b94dc9bc044c65b2458ae97df63358093a23fb47ba500a03",
+    "tools/eval-02/rating-audit-review.ts": "26fc8e737b12df3ea0a6da3d2b6e258f41b7ff50752bf73301865e6b552df4c2",
+    "tools/eval-02/rating-audit-cli.ts": "c0587b63cd8df437ae283efcdf50f6efb46b7d2955ffc9508307133436b5ab39",
+    "tests/unit/evaluation/rating-impact.test.ts": "1d0579046993f55af0f337b631517e6e418f6ee2667fb3e39256c2a51d8d9dbc"
+  },
+  "paidExecutionAuthorized": false,
+  "finalCalibrationApproved": false,
+  "mainFreezeReady": false,
+  "humanRatingPolicyAmendment": "IMPACT_AUDIT_WITH_EXPLICIT_CARRY_FORWARD_SIGNOFF"
+}

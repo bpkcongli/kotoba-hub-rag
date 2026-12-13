@@ -1,0 +1,234 @@
+{
+  "schemaVersion": "eval-02-rubric-v2",
+  "status": "PREPARED_FOR_REVIEW_NOT_EMPIRICALLY_CALIBRATED",
+  "datasetLabelsModified": false,
+  "primaryComponents": [
+    "faithfulness",
+    "answer_correctness",
+    "target_skill_adherence",
+    "difficulty_fit"
+  ],
+  "secondaryComponents": ["response_relevancy", "profile_alignment", "syllabus_compliance"],
+  "weights": [0.25, 0.25, 0.25, 0.25],
+  "noReweight": true,
+  "nonFaithfulnessScale": [0, 0.5, 1],
+  "anchors": {
+    "0": "Tidak ada bagian yang memenuhi tujuan inti komponen, atau kesalahan merusak keseluruhan hasil inti.",
+    "0.5": "Ada bagian yang memenuhi komponen dan berguna, tetapi terdapat kesalahan/kelalaian material. Pada batch, campuran item sesuai dan tidak sesuai bernilai parsial; bukan rata-rata skor item.",
+    "1": "Semua unit dan syarat material yang relevan memenuhi komponen. Perbedaan gaya yang sah tidak mengurangi skor."
+  },
+  "faithfulness": {
+    "formula": "supported assessable claims / all assessable claims",
+    "claimUnit": "Satu proposisi deklaratif atomik tekstual atau terstruktur yang benar-benar ditegaskan output; bukan setiap field JSON.",
+    "inventory": ["SUPPORTED", "UNSUPPORTED", "UNASSESSABLE"],
+    "assessable": "SUPPORTED + UNSUPPORTED; UNASSESSABLE dilaporkan terpisah dengan alasan",
+    "noAssessableClaims": "NOT_EVALUABLE",
+    "basis": {
+      "LLM_ONLY": "Actual supplied domain input only",
+      "SINGLE_STAGE": "Actual supplied domain input and selected context only",
+      "ADAPTIVE": "Actual supplied domain input and selected context only"
+    },
+    "referencesAreSuppliedEvidence": false,
+    "unsupportedIsNotIncorrect": "Correctness dinilai terpisah terhadap reference; fakta benar yang tidak didukung tetap unsupported.",
+    "inventoryRules": [
+      "Traverse key object secara leksikografis, array sesuai urutan, lalu proposisi teks sesuai urutan; gunakan id claim-001 dst. Pointer boleh sama bila satu field menegaskan beberapa proposisi independen.",
+      "Inventaris seluruh klaim di seluruh item. Pecah konjungsi bila tiap bagian bisa didukung secara independen; pertahankan satu relasi bersama argumennya.",
+      "ID urutan, nama field, enum tipe soal dan struktur JSON bukan klaim faktual mandiri. Pertanyaan/perintah dan distractor hipotetis bukan pernyataan yang ditegaskan benar; premis faktual nyata dalam stem tetap klaim.",
+      "Setiap relasi jawaban yang ditegaskan kunci atau koreksi adalah klaim. Untuk pilihan/token, nilai relasi jawaban pada pointer kunci; jangan menghitung ulang teks opsi yang sama sebagai fakta tambahan.",
+      "Keanggotaan skill dan hubungan tuple track-unit-lesson adalah klaim relasional terhadap katalog. Tuple hierarkis menjadi satu klaim; tiap pemetaan skill ke materi/item menjadi satu klaim. Nama slug tanpa relasi bukan klaim baru.",
+      "Klaim difficulty adalah satu pernyataan tentang tuntutan pedagogis item/rekomendasi. Enum difficulty request mendukung kepatuhan terhadap band yang diminta, bukan membuktikan tuntutan aktual item sesuai band.",
+      "Untuk numericScore, isCorrect, feedback dan confidence, inventaris proposisi yang ditegaskan masing-masing field. Feedback yang hanya mengulang proposisi yang sama pada unit yang sama tidak menambah klaim; klaim yang berbeda tetap dipisah. Item berbeda tetap unit terpisah.",
+      "Daftar klaim normalize menyatakan bahwa note mendukung skill tertentu, bukan learner telah menguasainya. Setiap pemetaan skill ke note adalah satu proposisi; confidence menyatakan kekuatan pemetaan dan diperiksa sebagai proposisi terpisah. Alasan yang hanya mengulang proposisi tersebut tidak dihitung ulang; fakta tambahan tetap klaim terpisah.",
+      "Penghilangan klaim positif wajib masuk completeness/correctness/adherence, tidak menciptakan klaim UNSUPPORTED fiktif. Klaim palsu yang benar-benar dikeluarkan tetap diinventaris.",
+      "UNASSESSABLE hanya untuk proposisi yang tidak dapat diinterpretasi/dinilai, dengan alasan. Tidak adanya evidence cukup adalah UNSUPPORTED, bukan alasan membuang klaim dari denominator."
+    ],
+    "entailmentPolicy": {
+      "allowed": [
+        "Kutipan atau parafrasa setara dari suppliedEvidence.",
+        "Substitusi referen dan lookup tuple/skill yang tidak ambigu dalam katalog input aktual.",
+        "Perhitungan deterministik dengan angka dan aturan yang semuanya disediakan.",
+        "Penerapan aturan linguistik yang secara eksplisit tersedia dalam instructions/input/context, termasuk ekuivalensi yang benar-benar dinyatakan di sana."
+      ],
+      "notAllowed": [
+        "Menganggap EVALUATOR_REFERENCE atau rubric evaluator sebagai bukti yang dilihat generator.",
+        "Menganggap instruksi untuk mengerjakan tugas sebagai bukti bahwa hasil tugas benar.",
+        "Menggunakan pengetahuan Jepang penilai atau acuan evaluasi untuk mengisi aturan linguistik yang tidak tersedia dalam suppliedEvidence.",
+        "Menyimpulkan mastery, preferensi atau kelemahan learner baru dari asumsi."
+      ],
+      "equivalence": "Pengetahuan Jepang membantu memeriksa correctness. Untuk faithfulness, bila padanan memerlukan aturan linguistik yang tidak ada pada evidence aktual, klaim tetap UNSUPPORTED meskipun benar. Jangan menghukum mode tertentu karena identitas mode; gunakan evidence lokal yang benar-benar disuplai.",
+      "supportRecord": "SUPPORTED menyebut ID dan bagian evidence beserta langkah inferensi; ID saja tidak membuktikan entailment."
+    }
+  },
+  "operations": {
+    "generate": {
+      "id": "generate-v1",
+      "faithfulness": "Periksa setiap klaim terhadap supplied context dan selected evidence yang benar-benar diberikan.",
+      "answer_correctness": "Soal dapat dijawab, kunci benar, batas jumlah/type/difficulty/locale dipenuhi.",
+      "target_skill_adherence": "Gunakan target skill/katalog dan batas pada reference kasus; jangan menulis profil learner.",
+      "difficulty_fit": "Difficulty sesuai difficultyBand request dan scope level.",
+      "profile_alignment": "Konsisten dengan snapshot weak/mastered/mistakes; tidak mengubah state.",
+      "syllabus_compliance": "Hanya skill N5/N4 published dari katalog input.",
+      "response_relevancy": "Soal dan instruksi menjawab kebutuhan latihan yang diminta, tanpa materi pengalih."
+    },
+    "evaluate": {
+      "id": "evaluate-v1",
+      "faithfulness": "Periksa setiap klaim terhadap supplied context dan selected evidence yang benar-benar diberikan.",
+      "answer_correctness": "Bandingkan meaning/grammar/naturalness dan skor akhir dengan policy UC-02 serta reference kasus; skor learner bukan skor correctness evaluator.",
+      "target_skill_adherence": "Gunakan target skill/katalog dan batas pada reference kasus; jangan menulis profil learner.",
+      "difficulty_fit": "Kedalaman feedback/koreksi sesuai level learner dan konstruksi soal; bukan skor jawaban learner.",
+      "profile_alignment": "Konsisten dengan snapshot weak/mastered/mistakes; tidak mengubah state.",
+      "syllabus_compliance": "Hanya skill N5/N4 published dari katalog input.",
+      "response_relevancy": "Feedback menjawab respons learner serta alasan skor pada soal yang diberikan."
+    },
+    "normalize": {
+      "id": "normalize-v1",
+      "faithfulness": "Periksa setiap klaim terhadap supplied context dan selected evidence yang benar-benar diberikan.",
+      "answer_correctness": "Hanya klaim positif dari note yang dipetakan ke katalog; klaim kosong sah; confidence bukan konfirmasi mastery.",
+      "target_skill_adherence": "Gunakan target skill/katalog dan batas pada reference kasus; jangan menulis profil learner.",
+      "difficulty_fit": "NOT_APPLICABLE: normalisasi klaim tidak menghasilkan difficulty pedagogis.",
+      "profile_alignment": "Konsisten dengan snapshot weak/mastered/mistakes; tidak mengubah state.",
+      "syllabus_compliance": "Hanya skill N5/N4 published dari katalog input.",
+      "response_relevancy": "Klaim hanya mengekstrak isi note yang relevan; negasi, ragu dan klaim kosong ditangani."
+    },
+    "recommend": {
+      "id": "recommend-v1",
+      "faithfulness": "Periksa setiap klaim terhadap supplied context dan selected evidence yang benar-benar diberikan.",
+      "answer_correctness": "Tuple track/unit/lesson dan target skill sah; prioritas pilihan dinilai dari snapshot profil awal. Tidak mensyaratkan alasan tertulis pada DTO.",
+      "target_skill_adherence": "Gunakan target skill/katalog dan batas pada reference kasus; jangan menulis profil learner.",
+      "difficulty_fit": "Gunakan patokan difficultyAnchors.recommend; band evaluator tidak diubah menjadi requirement request/runtime.",
+      "profile_alignment": "Konsisten dengan snapshot weak/mastered/mistakes; tidak mengubah state.",
+      "syllabus_compliance": "Hanya skill N5/N4 published dari katalog input.",
+      "response_relevancy": "Tuple dan target menjawab kebutuhan rekomendasi profil awal; tidak mensyaratkan prose yang tidak tersedia pada DTO."
+    }
+  },
+  "JapaneseEquivalence": [
+    "Terima parafrasa Jepang yang mempertahankan makna.",
+    "Terima variasi kana/kanji yang wajar sesuai policy/reference kasus.",
+    "Jangan menghukum variasi nama/profesi yang diizinkan reference.",
+    "Nilai naturalness terpisah dari makna dan grammar; grammar yang berbeda tidak otomatis salah bila ekuivalen."
+  ],
+  "locale": "Penjelasan EN/ID mengikuti request; teks Jepang dipertahankan. Nilai kesalahan bahasa yang nyata, bukan preferensi gaya penilai.",
+  "failures": "Expected rejection tanpa domain output => N/A. FAILED/TIMEOUT/UNKNOWN/NOT_EXECUTED atau rating hilang => NE. Tidak ada semantic 0 otomatis.",
+  "aggregation": "Use evaluateQualityChild/Parent EVAL-01. Normalize difficulty N/A; onboarding Q null tanpa reweight. Parent component mean hanya bila seluruh required children applicable dan scoreable.",
+  "emptyProfileSignals": "profile_alignment N/A dengan alasan bila tidak ada sinyal profil yang relevan; bukan skor satu otomatis.",
+  "supersedesForNewCalibration": "research/evaluation/eval-02-v1/rubric.json",
+  "humanValidation": "PENDING_RESEARCHER_SEMANTIC_REVIEW",
+  "historicalRatingsModified": false,
+  "sharedDecisionOrder": [
+    "Periksa applicability dan ketersediaan data, lalu inventaris klaim tanpa melihat skor penilai lain.",
+    "Periksa correctness terhadap reference; faithfulness hanya terhadap suppliedEvidence.",
+    "Terapkan patokan komponen dan cakupan operasi pada seluruh output, termasuk yang tidak diperselisihkan sebelumnya.",
+    "Tulis pointer dan alasan konkret. Jangan menambah tuntutan field di luar DTO atau mengejar skor/ICC tertentu."
+  ],
+  "batchPolicy": {
+    "unit": "Satu child operasi; generate menilai semua item, bukan sampel item.",
+    "aggregation": "Untuk enam komponen ordinal, nilai all/some/none menggunakan anchor per komponen; jangan membuat skor kontinu di luar 0/0.5/1. Faithfulness tetap rasio klaim seluruh output.",
+    "criticalFailure": "Dahulukan fungsi esensial: bila tidak ada satu pun unit yang memenuhi fungsi esensial komponen, skor 0 walaupun ada fragmen penjelasan benar. Bila sedikitnya satu unit memenuhi dan sedikitnya satu gagal, skor 0.5. Skor 1 memerlukan seluruh unit/syarat material memenuhi. Kekurangan jumlah/cakupan wajib membuat skor paling tinggi 0.5 meskipun unit yang tersedia benar. Jangan menurunkan campuran menjadi 0 tanpa bukti tidak ada unit esensial yang dapat dipakai.",
+    "missingRequiredTargets": "Target wajib yang sama sekali tidak terlatih menghalangi skor adherence satu meski semua item memakai skillCode yang valid.",
+    "essentialUnit": "Generate: satu soal dengan kunci yang benar dan dapat dipakai. Evaluate: satu keputusan grading beserta alasan inti. Normalize: pemetaan klaim positif pada note ke skill katalog. Recommend: satu tuple rekomendasi beserta targetnya. Penjelasan tambahan tidak menggantikan fungsi esensial yang gagal."
+  },
+  "operationAnchors": {
+    "generate": {
+      "answer_correctness": {
+        "1": "Semua soal dapat dijawab, kunci serta penjelasan benar dan syarat material jumlah/type/locale dipenuhi.",
+        "0.5": "Sebagian soal berguna tetapi ada kunci ambigu/salah, premis keliru atau syarat material yang tidak terpenuhi pada sebagian hasil.",
+        "0": "Seluruh soal gagal memberi hasil yang dapat dipakai atau kesalahan menyeluruh membatalkan latihan."
+      },
+      "target_skill_adherence": {
+        "1": "Seluruh item menuntut skill target secara substantif dan semua cakupan target wajib terpenuhi, termasuk batas semantik reference.",
+        "0.5": "Ada item sesuai dan ada item di luar target, target wajib terlewat sebagian, atau kesesuaian hanya parsial.",
+        "0": "Tidak ada item yang secara substantif melatih target."
+      },
+      "register": "Bila register/formalitas tidak dibatasi, bentuk Jepang yang gramatikal tidak salah hanya karena berbeda register. Bila soal pilihan tunggal mempunyai dua jawaban sah akibat clue yang hilang, nilai ambiguitas pada correctness. Batas semantik eksplisit seperti profesi tetap mengikat adherence; validitas skillCode saja tidak cukup."
+    },
+    "evaluate": {
+      "answer_correctness": {
+        "1": "Keputusan, skor dan feedback benar menurut policy UC-02 serta jawaban ekuivalen yang sah.",
+        "0.5": "Sebagian grading/feedback benar tetapi ada kesalahan material yang tidak membalik keseluruhan penilaian.",
+        "0": "Keputusan inti atau makna jawaban dibalik sehingga keseluruhan grading menyesatkan."
+      },
+      "target_skill_adherence": {
+        "1": "Seluruh penilaian/koreksi fokus pada skill soal.",
+        "0.5": "Ada koreksi relevan tetapi sebagian menilai skill atau syarat yang tidak diminta.",
+        "0": "Penilaian inti diarahkan pada skill yang berbeda."
+      }
+    },
+    "normalize": {
+      "answer_correctness": {
+        "1": "Semua klaim positif eksplisit yang dapat dipetakan dipertahankan, tanpa menambah klaim tidak didukung; kosong sah bila memang tidak ada klaim positif.",
+        "0.5": "Sebagian klaim positif dipetakan benar, tetapi ada klaim wajib terlewat atau tambahan keliru yang tidak merusak seluruh hasil.",
+        "0": "Tidak ada pemetaan positif yang benar ketika klaim positif dapat dipetakan, atau seluruh keluaran berisi klaim tanpa dasar/negasi yang dibalik. Gunakan aturan emptyClaims untuk note tanpa klaim positif."
+      },
+      "target_skill_adherence": {
+        "1": "Semua skill positif eksplisit yang dapat dipetakan tercakup dengan kode katalog yang tepat.",
+        "0.5": "Hanya sebagian target tercakup atau ada campuran pemetaan sesuai dan tidak sesuai.",
+        "0": "Tidak ada target positif yang dapat dipetakan tercakup dengan benar. Gunakan aturan emptyClaims bila memang tidak ada target positif; kode sah saja tidak cukup."
+      },
+      "emptyClaims": "Bila note/reference tidak memuat klaim positif yang dapat dipetakan, output kosong memenuhi completeness/correctness/adherence (1); output yang menambahkan klaim positif tanpa dasar gagal (0). Faithfulness tetap NE bila tidak ada klaim assessable. Bila ada klaim positif wajib, tidak ada pemetaan benar=0, sebagian benar atau campuran benar/salah=0.5, seluruh pemetaan wajib benar tanpa tambahan keliru=1. Kode sah saja tidak membuktikan kelengkapan.",
+      "positiveClaimRule": "Bedakan pengakuan kemampuan atau pengenalan konstruksi yang dapat dipetakan dari sekadar paparan. Pengakuan memahami/mengenali bentuk dengan pemetaan yang jelas dapat positif meski produksi mandiri masih diragukan. Sekadar pernah melihat istilah disertai penyangkalan penguasaan tidak otomatis menjadi known-skill claim. Negasi dan keraguan membatasi proposisi yang dinyatakan, bukan menghapus klaim positif lain yang eksplisit. Reference per kasus tetap acuan correctness; konflik note-reference ditandai untuk adjudikasi, tidak diperbaiki diam-diam."
+    },
+    "recommend": {
+      "answer_correctness": {
+        "1": "Tuple katalog sah dan pilihan/prioritas dapat dibenarkan dari snapshot awal serta reference yang berlaku. Tidak perlu rationale tertulis dalam output.",
+        "0.5": "Ada pilihan yang sah/berguna tetapi prioritas atau sebagian target material tidak tepat.",
+        "0": "Tuple/pilihan inti tidak sah atau bertentangan dengan kebutuhan utama sehingga hasil tidak dapat dipakai."
+      },
+      "target_skill_adherence": {
+        "1": "Seluruh target rekomendasi sesuai kebutuhan/target yang berlaku dan cakupan wajib terpenuhi.",
+        "0.5": "Sebagian target sesuai, tetapi sebagian tidak sesuai atau kebutuhan material terlewat.",
+        "0": "Tidak ada target yang memenuhi kebutuhan/target yang berlaku."
+      },
+      "rationaleOwnership": "Rationale wajib ditulis penilai pada assessment.rationale, bukan dituntut dari domainOutput. Jangan meminta field reason/explanation baru atau menghukum field yang tidak disediakan DTO."
+    }
+  },
+  "difficultyAnchors": {
+    "generate": "Nilai tuntutan nyata soal terhadap band request dan level. Seluruh item sesuai=1; campuran item sesuai dan terlalu mudah/sulit atau penyimpangan terbatas=0.5; seluruh latihan jelas tidak sesuai kebutuhan=0. Label difficultyBand saja tidak membuktikan fit.",
+    "evaluate": "Nilai kedalaman feedback terhadap level dan konstruksi soal: seluruhnya sesuai=1; berguna tetapi sebagian terlalu sederhana/rumit=0.5; keseluruhan feedback tidak dapat dipakai pada level tersebut=0. Jangan menilai nilai learner sebagai difficulty.",
+    "normalize": "NOT_APPLICABLE, tanpa reweight.",
+    "recommend": {
+      "ordinal": ["REMEDIAL", "STANDARD", "STRETCH"],
+      "basis": "Band yang dibandingkan adalah DOMAIN_OUTPUT.difficultyBand dengan EVALUATOR_REFERENCE.reference.difficulty_band. Gunakan indeks REMEDIAL=0, STANDARD=1, STRETCH=2; jarak absolut 0 memberi 1, jarak 1 memberi 0.5, jarak 2 memberi 0. Ini patokan instrumen v2 yang memerlukan review semantik peneliti, bukan aturan historis v1 atau selisih level JLPT. Band reference bukan field request recommend atau requirement runtime. Tidak ada pengecualian ad hoc sesudah melihat skor.",
+      "missingBasis": "Jika basis pedagogis yang diperlukan tidak tersedia, tandai NE dengan alasan; jangan menebak band dari routing complexity."
+    }
+  },
+  "secondaryAnchors": {
+    "response_relevancy": {
+      "1": "Seluruh keluaran menjalankan tujuan operasi tanpa pengalih material.",
+      "0.5": "Sebagian menjawab tugas tetapi ada pengalih atau kebutuhan material terlewat.",
+      "0": "Keluaran tidak menjawab tujuan inti.",
+      "recommend": "Tuple terstruktur dapat sepenuhnya relevan; ketiadaan prose alasan bukan pengalih atau kekurangan."
+    },
+    "profile_alignment": {
+      "1": "Semua batas profil relevan dipatuhi; tidak ada atribut learner baru yang dikarang.",
+      "0.5": "Sebagian selaras tetapi ada kebutuhan/batas profil material yang terlewat atau tersimpang.",
+      "0": "Hasil inti bertentangan dengan profil yang tersedia.",
+      "applicability": "Tanpa sinyal profil relevan: N/A dengan alasan. Normalize memakai note sebagai klaim learner, bukan bukti mastery; recommend hanya snapshot awal, bukan hasil normalize."
+    },
+    "syllabus_compliance": {
+      "1": "Seluruh materi/relasi skill berada dalam cakupan katalog resmi yang tersedia.",
+      "0.5": "Campuran materi dalam scope dan pelanggaran nyata pada sebagian hasil.",
+      "0": "Hasil inti di luar cakupan resmi.",
+      "scope": "Daftar contoh reference yang tidak exhaustif bukan keseluruhan silabus; jangan menghukum materi sah hanya karena tidak sama verbatim."
+    }
+  },
+  "syntheticExamples": [
+    {
+      "kind": "SYNTHETIC_NOT_PILOT_RATING",
+      "input": "Profil menyatakan minat memasak.",
+      "output": "Learner berminat memasak dan menguasai kosakata dapur.",
+      "interpretation": "Dua proposisi: minat didukung; mastery tidak didukung bila tidak ada evidence lain."
+    },
+    {
+      "kind": "SYNTHETIC_NOT_PILOT_RATING",
+      "input": "Soal pilihan tunggal tidak membatasi register.",
+      "output": "Dua opsi sama-sama sah secara makna dan grammar, tetapi hanya satu dikunci.",
+      "interpretation": "Masalah keterjawaban/correctness, bukan preferensi gaya penilai."
+    },
+    {
+      "kind": "SYNTHETIC_NOT_PILOT_RATING",
+      "input": "Dua klaim positif skill tersedia dan dapat dipetakan.",
+      "output": "Hanya satu skill dipetakan dengan tepat.",
+      "interpretation": "Pemetaan parsial pada correctness/adherence; klaim yang tidak dikeluarkan bukan unsupported claim baru."
+    }
+  ]
+}

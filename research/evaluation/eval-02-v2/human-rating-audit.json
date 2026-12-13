@@ -1,0 +1,71 @@
+{
+  "schemaVersion": "eval-02-human-rating-impact-summary-v1",
+  "task": "EVAL-02B",
+  "status": "AI_ASSISTED_IMPACT_AUDIT_NOT_NEW_HUMAN_RATINGS",
+  "recordedAt": "2026-12-13T03:58:43.081Z",
+  "sourceHumanRaterId": "ADR",
+  "sourceHumanFrozenAt": "2026-12-12T16:33:02.637809+00:00",
+  "originalHumanBeforeV1Disclosure": true,
+  "auditAfterV1Disclosure": true,
+  "newHumanReviewObserved": false,
+  "policySha256": "b54b75d941e13c27986368d49debdd03350d902835518d1432a7efb0bb540203",
+  "instrumentManifestSha256": "c8ff50ee4d78b0041bd8ed58150311d4727fab4058eec3fe69943a1d30c436e1",
+  "sourceHumanSheetSha256": "bbff80a233c2602b2314acf693e73edd08f4d7441de22d942f56c7be3f899350",
+  "sourceV2BundleBindingsSha256": "559e29521cff034880022a85760e1423a3c38b47d40e674d93924a64f6c495fe",
+  "parents": 72,
+  "childSlots": 96,
+  "scoreableChildren": 87,
+  "unavailableChildren": 9,
+  "auditedComponentPositions": 609,
+  "sourceNumericPositions": 587,
+  "sourceNotApplicablePositions": 21,
+  "sourceNotEvaluablePositions": 1,
+  "unavailablePositionsExcluded": 63,
+  "counts": {
+    "RETAINABLE": 497,
+    "CONFIRM": 42,
+    "REVISE": 70
+  },
+  "byOperation": {
+    "generate": {
+      "RETAINABLE": 121,
+      "CONFIRM": 1,
+      "REVISE": 25
+    },
+    "evaluate": {
+      "RETAINABLE": 144,
+      "CONFIRM": 24,
+      "REVISE": 0
+    },
+    "normalize": {
+      "RETAINABLE": 129,
+      "CONFIRM": 7,
+      "REVISE": 11
+    },
+    "recommend": {
+      "RETAINABLE": 103,
+      "CONFIRM": 10,
+      "REVISE": 34
+    }
+  },
+  "pendingComponentActions": 112,
+  "prefilledNumericScores": 475,
+  "judgeScoresRead": false,
+  "iccUsedForSelection": false,
+  "sourceScoresAltered": false,
+  "finalCalibrationApproved": false,
+  "paidExecutionAuthorized": false,
+  "judgeSessionsExecuted": 0,
+  "icc": null,
+  "ci95": null,
+  "workspace": "artifacts/eval-02/eval02b-v2-human-audit-20261213",
+  "workspaceBindingsSha256": "cfe128f5cbe1dca7dadab323cc698ddcd3bd1c4f54d8bf149940a2ff178a9581",
+  "report": "docs/research/EVAL-02B-human-rating-audit.md",
+  "reportSha256": "0c7337a9bc8c20836c63accfc1fce3daa1940389b6380337d9d0a7819d7fd7b0",
+  "verificationReport": "docs/research/EVAL-02B-human-rating-audit-verification-20261213.json",
+  "verificationReportSha256": "a6273757e5cd0a739d2806247bd22127a57bf0ca2a824cc207098eacccc3230c",
+  "checksReport": "docs/research/EVAL-02B-human-rating-audit-checks-20261213.json",
+  "checksReportSha256": "52470f52586aa56ef22ea4d997183dae9ff466399b30f3327177dc8fe769f9b1",
+  "nextStep": "ADR_REVIEW_PENDING_112_COMPONENTS_AND_CARRY_FORWARD_SIGNOFF",
+  "mainFreezeReady": false
+}

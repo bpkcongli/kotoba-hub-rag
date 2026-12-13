@@ -1,0 +1,40 @@
+TAP version 13
+# Subtest: v2 changes only recommend evaluator requirements/policy and preserves domain evidence
+ok 1 - v2 changes only recommend evaluator requirements/policy and preserves domain evidence
+  ---
+  duration_ms: 78.338872
+  ...
+# Subtest: v2 fails closed for stale recommend references or invalid overlays; other operations stay identical
+ok 2 - v2 fails closed for stale recommend references or invalid overlays; other operations stay identical
+  ---
+  duration_ms: 1.47355
+  ...
+# Subtest: v2 creates fresh unscored human/judge pairs with all72 parents/96 slots retained
+ok 3 - v2 creates fresh unscored human/judge pairs with all72 parents/96 slots retained
+  ---
+  duration_ms: 232.25443
+  ...
+# Subtest: v2 refuses an observed cohort not bound to the preparation plan
+ok 4 - v2 refuses an observed cohort not bound to the preparation plan
+  ---
+  duration_ms: 130.571099
+  ...
+# Subtest: v2 request hashes prevent reuse of v1 assessments
+ok 5 - v2 request hashes prevent reuse of v1 assessments
+  ---
+  duration_ms: 130.602899
+  ...
+# Subtest: v2 writer gives both raters identical rubric/guide and protects an existing bundle
+ok 6 - v2 writer gives both raters identical rubric/guide and protects an existing bundle
+  ---
+  duration_ms: 259.048928
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 836.592519

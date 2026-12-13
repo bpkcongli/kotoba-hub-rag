@@ -1,5 +1,17 @@
 # EVAL-02B — Panduan penilaian manusia
 
+Untuk melanjutkan review manusia v2 pada cohort yang sama, gunakan
+[workspace audit dampak](EVAL-02B-human-rating-audit.md): 497 posisi dapat dibawa
+sebagai usulan dan 112 komponen memerlukan konfirmasi/revisi. Mulai dari
+`artifacts/eval-02/eval02b-v2-human-audit-20261213/human/START_HERE.md`, bukan lembar
+v1 atau template v2 kosong. Tidak ada skor pengganti yang ditentukan agent.
+
+Untuk penilaian ulang setelah audit 13 Desember 2026, gunakan
+[panduan bersama v2](../../research/evaluation/eval-02-v2/scoring-guide.md) dan
+[paket baru](EVAL-02B-instrument-v2.md). Panduan di bawah adalah prosedur paket v1;
+jangan mengubah lembar kerja atau arsip frozen v1 untuk menerapkan aturan v2.
+Rating ulang ADR harus mencatat bahwa hasil Codex v1 sudah terlihat.
+
 Nilai 87 output yang tersedia pada 72 paket anonim. Jadwal memuat 96 slot;
 sembilan slot tanpa output tetap dipertahankan. Rating manusia belum diisi.
 Gunakan `index.md` untuk membuka satu paket pada satu waktu dan `rubric.json`

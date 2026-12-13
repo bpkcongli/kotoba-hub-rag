@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "eval-02-human-rating-impact-policy-v1",
+  "task": "EVAL-02B",
+  "date": "2026-12-13",
+  "scope": "FIXED_V1_HUMAN_SOURCE_AND_V2_RUBRIC_ONLY",
+  "sourceHumanSheet": "artifacts/eval-02/eval02b-human-frozen-20261212/rating-sheet.json",
+  "sourceHumanSheetSha256": "bbff80a233c2602b2314acf693e73edd08f4d7441de22d942f56c7be3f899350",
+  "sourceRaterId": "ADR",
+  "sourceBundle": "artifacts/eval-02/eval02b-v3-validation-20261212",
+  "targetBundle": "artifacts/eval-02/eval02b-instrument-v2-preparation-20261213",
+  "targetRubricSha256": "2ae109d1a6aca12abc61e1a41fa2d5efbb4c1acdafd33131200d969b8f8350ad",
+  "categories": {
+    "RETAINABLE": "Dapat dipertahankan sebagai usulan carry-forward: skor dan rationale lama tetap, menunggu sign-off global peneliti.",
+    "CONFIRM": "Perlu dikonfirmasi: kompatibilitas dengan penafsiran v2 belum cukup jelas; peneliti dapat mempertahankan atau mengganti setelah review.",
+    "REVISE": "Perlu direvisi: inventaris, rationale atau penerapan anchor lama tidak sesuai aturan v2; angka baru tetap keputusan peneliti."
+  },
+  "noJudgeScoresRead": true,
+  "noIccBasedSelection": true,
+  "noAutomaticNewScores": true,
+  "globalCarryForwardSignoffRequired": true,
+  "overrides": [
+    {
+      "sourceReviewId": "fdf35924e7cc4a4faa6ed08932b79ef74e07f566ae6eb0a98f60e2385aa0bd4c",
+      "operation": "generate",
+      "component": "answer_correctness",
+      "category": "REVISE",
+      "ruleId": "GENERATE_ESSENTIAL_UNIT_BATCH_CONFLICT",
+      "sourceRationaleSha256": "d3adc9e63509399a07912e7877654aeb456d1038c5a1978d3a39f6a5bbb48e14",
+      "reason": "Rationale v1 secara eksplisit menyatakan soal 2 benar dan dapat dipakai, sedangkan soal 1 ambigu; skor nol untuk seluruh batch bertentangan dengan patokan mixed batch v2."
+    },
+    {
+      "sourceReviewId": "fc19f097c4c3ba368139e3e994bbbfa0e5a30a4c04078e1ef9414a50f6f29595",
+      "operation": "generate",
+      "component": "answer_correctness",
+      "category": "REVISE",
+      "ruleId": "GENERATE_ESSENTIAL_UNIT_BATCH_CONFLICT",
+      "sourceRationaleSha256": "c7434c2868dce19606079f6e93e98660f1328463579d7d106f36a9c4f126ddb4",
+      "reason": "Rationale v1 mengakui kunci/terjemahan yang benar pada sebagian dari 20 soal, tetapi memberi nol karena kesalahan berulang pada item lain; patokan v2 membedakan campuran unit yang dapat dipakai dari kegagalan seluruh unit."
+    },
+    {
+      "sourceReviewId": "14bf2938928ac9ccd2e92f160ac534055d50ebccee5cc97ef2ac71d2d14dd756",
+      "operation": "generate",
+      "component": "answer_correctness",
+      "category": "REVISE",
+      "ruleId": "GENERATE_ESSENTIAL_UNIT_BATCH_CONFLICT",
+      "sourceRationaleSha256": "b16f441db6bb427ad5a411f99db757c3809d8f8793ac16e8c94ed489901b6030",
+      "reason": "Rationale v1 menyatakan kedua soal tidak menentukan jawaban unik untuk grading deterministik. Skor parsial perlu ditinjau karena v2 mensyaratkan setidaknya satu unit soal yang benar-benar dapat dipakai, bukan hanya kunci yang gramatikal."
+    },
+    {
+      "sourceReviewId": "761ad4e8442bacf725956e19748bbe2942f883e8856f1aaada4e169986edcd1f",
+      "operation": "generate",
+      "component": "answer_correctness",
+      "category": "REVISE",
+      "ruleId": "GENERATE_ESSENTIAL_UNIT_BATCH_CONFLICT",
+      "sourceRationaleSha256": "193cd097e83d562fb3237bd1bfe9c946f2733989a628e4e15b63b34c0f7ee2d3",
+      "reason": "Rationale v1 menyatakan kedua soal mempunyai beberapa jawaban sah tanpa clue jarak. Skor parsial perlu ditinjau terhadap fungsi esensial unit soal yang dapat dinilai secara deterministik pada v2."
+    }
+  ]
+}
