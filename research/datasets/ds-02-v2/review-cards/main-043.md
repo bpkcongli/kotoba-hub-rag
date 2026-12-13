@@ -1,0 +1,290 @@
+# main-043 (DS-02 v2)
+
+Status: PENDING review peneliti. Use case: ANSWER_EVALUATION; complexity: SIMPLE; level/locale: JLPT_N5/id.
+
+Family: lesson-family:na-adjective-core-usage. Primary: CANDIDATE_PENDING_FREEZE.
+
+Alasan complexity: Perpindahan keterangan waktu tidak mengubah makna.
+
+[Indeks review](../REVIEW.md) | [Keputusan v2](../review.json) | [Review ADR v1](../prior-review.json) | [Jejak revisi](../revisions.json)
+
+## Tanggapan review sebelumnya
+
+Tambahkan batas penilaian yang disampaikan peneliti ke requirements evaluator; pertahankan input/reference yang tidak diminta berubah.
+
+Catatan ground truth ADR v1:
+
+Pemindahan 夜 ke awal tidak mengubah makna jalan sepi pada malam hari; 100 didukung.
+
+## evaluate: input runtime
+
+```json
+{
+  "context": {
+    "targetLevel": "JLPT_N5",
+    "currentLevel": "BEGINNER",
+    "currentUnitSlug": "n5-descriptions-and-preferences",
+    "catalog": [
+      {
+        "skillCode": "n5_na_adjective_predicate",
+        "title": "Predikat Kata Sifat na",
+        "lessonSlug": "na-adjective-core-usage",
+        "unitSlug": "n5-descriptions-and-preferences",
+        "trackSlug": "jlpt-n5-foundation"
+      }
+    ],
+    "weakSkillCodes": [
+      "n5_na_adjective_predicate"
+    ],
+    "masteredSkillCodes": [],
+    "recentMistakes": [
+      {
+        "skillCode": "n5_na_adjective_predicate",
+        "summary": "Pelajar sintetis melatih skill katalog ini; jawaban yang dikirim dinilai secara terpisah."
+      }
+    ],
+    "lessonUnderstanding": [
+      {
+        "lessonSlug": "na-adjective-core-usage",
+        "level": 1
+      }
+    ],
+    "allowedQuestionTypes": [
+      "FREE_RESPONSE"
+    ]
+  },
+  "language": {
+    "instructionLocale": "id",
+    "feedbackLocale": "id",
+    "translationLocale": "id"
+  },
+  "metadata": {
+    "requestId": "91000000-0000-4000-8000-000000000086"
+  },
+  "question": {
+    "skillCode": "n5_na_adjective_predicate",
+    "questionType": "FREE_RESPONSE",
+    "promptLanguage": "ID",
+    "answerLanguage": "JA",
+    "sourceSentence": "Jalan ini sepi pada malam hari.",
+    "referenceAnswer": "この道は夜、静かです。"
+  },
+  "userAnswer": {
+    "rawInputRomaji": "",
+    "normalizedKana": "よる、このみちはしずかです。",
+    "normalizedKanji": "夜、この道は静かです。"
+  }
+}
+```
+
+Expected: DOMAIN_VALID_SUCCESS. Route usulan: FAST. Perpindahan keterangan waktu tidak mengubah makna. Label FAST/DEEP tetap kandidat kebutuhan evidence per operasi; tidak dituning dari hasil main.
+
+### Ground truth
+
+Reference dan requirements berikut untuk evaluator. Reference soal dalam input domain adalah contoh terjemahan; kunci dataset, assessment dan catatan review tidak dikirim ke runtime.
+
+```json
+{
+  "operation": "evaluate",
+  "requirements": [
+    "Pemindahan 夜 ke awal tidak mengubah makna jalan sepi pada malam hari; 100 didukung.",
+    "Acuan anchor: UC-02 v3 policy.json dan gradingInstructions; materialSourceAmbiguity tetap UNGRADABLE, feedback mengikuti locale, reference hanya contoh non-eksklusif.",
+    "Perpindahan keterangan waktu tidak mengubah makna.",
+    "Skor memakai policy FREE_RESPONSE UC-02 v3; feedback mengikuti locale. Reference input adalah contoh non-eksklusif."
+  ],
+  "reference": {
+    "expected_numeric_score": 100,
+    "expected_is_correct": true,
+    "assessment": {
+      "meaning": 60,
+      "grammar": 30,
+      "naturalness": 10
+    },
+    "equivalent_submitted_answers": [
+      "夜、この道は静かです。",
+      "よる、このみちはしずかです。"
+    ],
+    "reference_answer_role": "NON_EXHAUSTIVE_EXAMPLE"
+  },
+  "rubric_id": "evaluate-v1"
+}
+```
+
+### Qrels
+
+17 sumber dari 2 chunk eligible; 9 gain positif dan 8 gain 0. V1: 2 judgment; v2: 17. Seluruh gain v2 adalah usulan berbantuan AI yang menunggu adjudikasi peneliti. Lengkap secara universe bukan berarti sudah tervalidasi manusia.
+
+Gain 2 = definisi skill utama; gain 1 = evidence pendukung; gain 0 = sumber yang dinilai tidak membantu kebutuhan kasus ini. Alasan disusun dari isi sumber, bukan metadata lesson saja. Periksa juga sumber yang diberi 0. Sumber yang tidak tercantum tetap UNJUDGED (gain null), bukan otomatis 0. Guidance resmi terpisah dari denominator silabus.
+
+Filter aktual dan daftar source/chunk lengkap: [qrels-universes.json](../qrels-universes.json). Evaluate memakai locale ID dan skill utama soal. Sumber pendamping yang berada di chunk eligible tetap dinilai menurut kebutuhan isi kasus.
+
+#### Evidence gain positif
+
+##### Gain 1: kotobahub:lesson_content_blocks:291d76cb-3755-5839-89b9-e901194dd8d9:id
+
+Usulan v2 menunggu adjudikasi peneliti. Teks mendukung n5_na_adjective_predicate: きれい: pretty or clean. Uraian membahas n5_na_adjective_noun_modifier, n5_na_adjective_predicate. Isi yang ditinjau: きれい（綺麗） describes beauty or cleanliness: きれいな花 is ‘a pretty flower,’ while 部屋はきれいです can mean ‘The room is clean.’ Although its reading ends in い, it is a な-adjective: use きれいな before a noun and きれいです as a polite predicate.
+
+Sumber ID, lesson na-adjective-core-usage; checksum d0c5b99241ff8d62c8d55d0e79380bcbce2c81788e0be0d44fab9c3de546848b. [Katalog sumber](../SOURCES.md#source-b10486d370b492d50f25).
+
+```json
+{
+  "body": "<p>きれい（綺麗） menjelaskan keindahan atau kebersihan: きれいな花 berarti ‘bunga yang cantik,’ sedangkan 部屋はきれいです dapat berarti ‘Kamarnya bersih.’ Meskipun bacaannya berakhir dengan い, kata ini termasuk kata sifat な: gunakan きれいな sebelum kata benda dan きれいです sebagai predikat sopan.</p>",
+  "title": "きれい: cantik atau bersih"
+}
+```
+
+##### Gain 1: kotobahub:lesson_content_blocks:899d218c-e0ac-5151-a07f-7a96b5301f83:id
+
+Usulan v2 menunggu adjudikasi peneliti. Teks mendukung n5_na_adjective_predicate: 有名: famous. Uraian membahas n5_na_adjective_noun_modifier, n5_na_adjective_predicate. Isi yang ditinjau: 有名（ゆうめい） describes someone or something known by many people. 有名な店 is ‘a famous shop.’ 店は有名です means ‘The shop is famous.’
+
+Sumber ID, lesson na-adjective-core-usage; checksum efcc40d8bd33e93f52ea72313b60e8c72b010b9456e2389d37763f6cfd1497c9. [Katalog sumber](../SOURCES.md#source-bc37c97c18cfe91ec37e).
+
+```json
+{
+  "body": "<p>有名（ゆうめい） menjelaskan seseorang atau sesuatu yang dikenal banyak orang. 有名な店 berarti ‘toko yang terkenal.’ 店は有名です berarti ‘Toko itu terkenal.’</p>",
+  "title": "有名: terkenal"
+}
+```
+
+##### Gain 1: kotobahub:lesson_content_blocks:94638551-7080-523d-af75-0a4312964d51:id
+
+Usulan v2 menunggu adjudikasi peneliti. Teks mendukung n5_na_adjective_predicate: 元気: healthy or energetic. Uraian membahas n5_na_adjective_noun_modifier, n5_na_adjective_predicate. Isi yang ditinjau: 元気（げんき） can describe someone who is well, lively, or energetic. 元気な子ども means ‘an energetic child.’ 子どもは元気です can describe the child as well or energetic, depending on the situation.
+
+Sumber ID, lesson na-adjective-core-usage; checksum 248e8f27762415ff03fced0b726242302c7d7486e405d367ff42edec45b9e8a7. [Katalog sumber](../SOURCES.md#source-985f07dab4147b8274a3).
+
+```json
+{
+  "body": "<p>元気（げんき） dapat menjelaskan seseorang yang sehat, lincah, atau bersemangat. 元気な子ども berarti ‘anak yang bersemangat.’ 子どもは元気です dapat menjelaskan bahwa anak itu sehat atau bersemangat, sesuai situasinya.</p>",
+  "title": "元気: sehat atau bersemangat"
+}
+```
+
+##### Gain 1: kotobahub:lesson_content_blocks:df575bff-f778-53d1-b6bf-7fae5c63ce75:id
+
+Usulan v2 menunggu adjudikasi peneliti. Terapkan usulan gain 1 dari review ADR v1: Contoh 静かな部屋 versus 部屋は静かです menjelaskan kapan な digunakan dan kapan tidak. Teks 静か: tenang atau sunyi: 静か（しずか） menjelaskan tempat yang tenang atau sunyi. 静かな部屋 berarti ‘kamar yang tenang.’ Sebagai predikat sopan, gunakan 部屋は静かです. Bentuk dasarnya adalah 静か; tambahkan な penghubung hanya sebelum kata benda. Sumber eligible, terpetakan, dan sesuai level/locale/skill; saat ini belum tercantum dalam qrels operasi.
+
+Sumber ID, lesson na-adjective-core-usage; checksum c8f57a2a5baa7f538be99b4d41abd522ac608c9add5a9f8780910e6f38d8e703. [Katalog sumber](../SOURCES.md#source-5deabb1f5bddd08bb2fd).
+
+```json
+{
+  "body": "<p>静か（しずか） menjelaskan tempat yang tenang atau sunyi. 静かな部屋 berarti ‘kamar yang tenang.’ Sebagai predikat sopan, gunakan 部屋は静かです. Bentuk dasarnya adalah 静か; tambahkan な penghubung hanya sebelum kata benda.</p>",
+  "title": "静か: tenang atau sunyi"
+}
+```
+
+##### Gain 1: kotobahub:lesson_content_blocks:e77e7080-3947-5834-ab30-f749cd1f75bc:id
+
+Usulan v2 menunggu adjudikasi peneliti. Teks mendukung n5_na_adjective_predicate: 便利: convenient or useful. Uraian membahas n5_na_adjective_noun_modifier, n5_na_adjective_predicate. Isi yang ditinjau: 便利（べんり） describes something that makes a task or daily life easier. 便利な道具 means ‘a useful tool,’ and この駅は便利です means ‘This station is convenient.’ Choose ‘useful’ or ‘convenient’ to fit the situation.
+
+Sumber ID, lesson na-adjective-core-usage; checksum 7311db538719ce6c1f35f079199da2b71e93312acd9745e661b503841699e691. [Katalog sumber](../SOURCES.md#source-396bb470d53e5f1f41da).
+
+```json
+{
+  "body": "<p>便利（べんり） menjelaskan sesuatu yang memudahkan pekerjaan atau kehidupan sehari-hari. 便利な道具 berarti ‘alat yang berguna,’ sedangkan この駅は便利です berarti ‘Stasiun ini praktis.’ Pilih ‘berguna’ atau ‘praktis’ sesuai situasinya.</p>",
+  "title": "便利: praktis atau berguna"
+}
+```
+
+##### Gain 1: kotobahub:lesson_content_blocks:ed5c7db3-3f0f-53dc-a53c-0244392bd256:id
+
+Usulan v2 menunggu adjudikasi peneliti. Terapkan usulan gain 1 dari review ADR v1: Struktur/contoh: Gunakan bentuk dasar kata sifat dengan です untuk pernyataan sopan: この町は静かです berarti ‘Kota ini tenang.’ Pernyataan biasa dengan だ adalah この町は静かだ. Jangan menambahkan な sebelum だ atau です. Dalam percakapan santai, bentuk dasar dapat berdiri sendiri; sertakan だ jika latihan meminta bentuk dengan だ. 話題は ＋ な形容詞の語幹 ＋ だ／です。 Bentuk/contoh membantu penalaran pola yang diminta; gain1 sebagai pendukung dapat dipertahankan.
+
+Sumber ID, lesson na-adjective-core-usage; checksum 8f08a1b6bbb7a48a2fe0ba888deb66b59671541756c176072ecfa89678fa81ac. [Katalog sumber](../SOURCES.md#source-ab549ef05006012e4323).
+
+```json
+{
+  "skillCode": "n5_na_adjective_predicate",
+  "ALL": "<p>Gunakan bentuk dasar kata sifat dengan です untuk pernyataan sopan: この町は静かです berarti ‘Kota ini tenang.’ Pernyataan biasa dengan だ adalah この町は静かだ. Jangan menambahkan な sebelum だ atau です. Dalam percakapan santai, bentuk dasar dapat berdiri sendiri; sertakan だ jika latihan meminta bentuk dengan だ.</p><p>話題は ＋ な形容詞の語幹 ＋ だ／です。</p>",
+  "POLITE": null,
+  "STANDARD": null
+}
+```
+
+##### Gain 1: kotobahub:lesson_content_blocks:efbecb2e-5439-527b-bf1e-c437908901e6:id
+
+Usulan v2 menunggu adjudikasi peneliti. Teks mendukung n5_na_adjective_predicate: Describe people, places, and situations. Uraian membahas n5_na_adjective_noun_modifier, n5_na_adjective_predicate. Isi yang ditinjau: Use a な-adjective to describe someone or something. The connection changes with its position: at the end of a sentence or directly before a noun.
+
+Sumber ID, lesson na-adjective-core-usage; checksum 43f9e298ece3d466bbcdb8427a2c4ce9dfb579233823ab995488d75eaf351c23. [Katalog sumber](../SOURCES.md#source-cec269c3619249f5c9ba).
+
+```json
+{
+  "body": "<p>Gunakan kata sifat な untuk menjelaskan seseorang atau sesuatu. Penghubungnya berubah sesuai posisinya: di akhir kalimat atau tepat sebelum kata benda.</p>",
+  "title": "Menjelaskan orang, tempat, dan keadaan"
+}
+```
+
+##### Gain 1: kotobahub:lesson_content_blocks:f41562fe-d53f-5583-b00f-535639e213b8:id
+
+Usulan v2 menunggu adjudikasi peneliti. Teks mendukung n5_na_adjective_predicate: Contoh Jepang memperagakan n5_na_adjective_predicate. Isi yang ditinjau: この駅は便利です。
+
+Sumber ID, lesson na-adjective-core-usage; checksum 24244e3e014d0d3e66458c356a84520a4d22f6b4e9dd62e03f51938ef5ed71da. [Katalog sumber](../SOURCES.md#source-db3960eda8df4bafd918).
+
+```json
+{
+  "japaneseSentence": "<p>この駅は便利です。</p>",
+  "translation": "<p>Stasiun ini praktis.</p>"
+}
+```
+
+##### Gain 2: kotobahub:skills:706265a9-bf98-5242-a658-30c73c312967:id
+
+Usulan v2 menunggu adjudikasi peneliti. Terapkan usulan gain 2 dari review ADR v1: Definisi: Deskripsikan topik dengan kata sifat na yang diikuti だ atau です. Definisi menjelaskan fungsi skill yang diperlukan dalam kasus ini; gain2 mengikuti definisi lokal evidence-map, bukan skor kualitas retrieval.
+
+Sumber ID, lesson na-adjective-core-usage; checksum 816df922945d78f3d0ece33cd740272ca407e6837c3155caf5b346c117a8c98b. [Katalog sumber](../SOURCES.md#source-9207fb36e3ddc98c68fc).
+
+```json
+{
+  "canonical": {
+    "grammar": {
+      "pattern": "NA Adjective Predicate",
+      "register": "GENERAL",
+      "bunproLevel": "N5",
+      "structureLines": [
+        "NA Adjective Predicate"
+      ]
+    }
+  },
+  "canonical_language": "JA with source EN metadata",
+  "localized": {
+    "title": "Predikat Kata Sifat na",
+    "description": "Deskripsikan topik dengan kata sifat na yang diikuti だ atau です.",
+    "grammar": {
+      "meaning": "Deskripsikan topik dengan kata sifat na yang diikuti だ atau です."
+    }
+  },
+  "localized_language": "ID"
+}
+```
+
+#### Evidence gain 0
+
+Teks asli tersedia melalui tautan tiap sumber. Semua baris berikut adalah keputusan usulan eksplisit yang perlu diperiksa, bukan pengisian otomatis untuk sumber yang belum dibaca.
+
+| Sumber | Alasan usulan gain 0 |
+| --- | --- |
+| [kotobahub:lesson_content_blocks:557e8fd2-0e3b-5877-bf89-1af2f62daf1d:id](../SOURCES.md#source-dcc5ea631dcd5116f181) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_na_adjective_noun_modifier, bukan fungsi skill yang diperlukan pada operasi ini: Aturan bentuk untuk n5_na_adjective_noun_modifier: Use な to connect the adjective stem to a following noun: 静かな町 means ‘a quiet town.’ Compare この町は静かです, ‘This town is quiet,’ with これは静かな町です, ‘This is a quiet town.’ な comes before the noun, not before sentence-ending です. な形容詞の語幹 ＋ な ＋ 名詞 |
+| [kotobahub:lesson_content_blocks:d7ff88ca-734d-573c-94ab-93464c002efd:id](../SOURCES.md#source-9a981214e1864c5e2c82) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_na_adjective_noun_modifier, bukan fungsi skill yang diperlukan pada operasi ini: Contoh Jepang memperagakan n5_na_adjective_noun_modifier. Isi yang ditinjau: これは有名な店です。 |
+| [kotobahub:skills:0a797f11-700a-58a7-9561-f84a156e0e10:id](../SOURCES.md#source-6ce6775138c440209076) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_na_adjective_inventory_basic_benri, bukan fungsi skill yang diperlukan pada operasi ini: Definisi kosakata 便利: convenient; handy; useful. Identitas fungsi berasal dari isi definisi skill ini. |
+| [kotobahub:skills:2107833a-6c7f-56b9-9708-87741fd7b3ad:id](../SOURCES.md#source-a5b8080f69c23417eca1) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_na_adjective_inventory_basic_yuumei, bukan fungsi skill yang diperlukan pada operasi ini: Definisi kosakata 有名: famous; well-known. Identitas fungsi berasal dari isi definisi skill ini. |
+| [kotobahub:skills:523e223e-8829-5775-a93a-ad0a4df37f8a:id](../SOURCES.md#source-153964d4170b736997a6) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_na_adjective_noun_modifier, bukan fungsi skill yang diperlukan pada operasi ini: Definisi skill NA Adjective Noun Modifier: Describe a noun with a na-adjective followed by な.. Identitas fungsi berasal dari isi definisi skill ini. |
+| [kotobahub:skills:5ed44a97-0195-5c29-990d-224f03f157b8:id](../SOURCES.md#source-66ffc548c2c079c583cd) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_na_adjective_inventory_basic_genki, bukan fungsi skill yang diperlukan pada operasi ini: Definisi kosakata 元気: lively; full of spirit; energetic. Identitas fungsi berasal dari isi definisi skill ini. |
+| [kotobahub:skills:9070586f-5750-50ca-9875-1bbea1b58a40:id](../SOURCES.md#source-567ee344001fde566168) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_na_adjective_inventory_basic_kirei, bukan fungsi skill yang diperlukan pada operasi ini: Definisi kosakata 綺麗: pretty; lovely; beautiful. Identitas fungsi berasal dari isi definisi skill ini. |
+| [kotobahub:skills:b65263e3-f783-5e66-9684-7d0c06edcf06:id](../SOURCES.md#source-0f80aee2738809387bde) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_na_adjective_inventory_basic_shizuka, bukan fungsi skill yang diperlukan pada operasi ini: Definisi kosakata 静か: quiet; silent; slow. Identitas fungsi berasal dari isi definisi skill ini. |
+
+## Split semantics
+
+Catatan ADR v1:
+
+TIDAK DITEMUKAN DUPLIKASI MAKNA LANGSUNG dalam pembandingan input/reference/note DS-01 v1, v2, v3, v4; bukan bukti statistik independensi. Sumber, contoh reference dan submitted dibandingkan dengan pilot-009–016 pada v1–v4. Tidak ditemukan terjemahan/parafrasa proposisi pilot; partikel dasar, kopula, atau negasi yang muncul sebagai prasyarat tidak otomatis menjadi target pedagogis yang diulang. Family lesson-family:na-adjective-core-usage tetap memerlukan adjudikasi manusia dan keputusan dependensi 45 tuple/11 kelompok lesson pada EXP-02.
+
+Tanggapan v2:
+
+Catatan perbandingan peneliti pada v1 dipertahankan sebagai bukti review sebelumnya, bukan approval v2 atau bukti independensi statistik. Dependensi family masih menunggu EXP-02.
+
+Audit otomatis memeriksa ID, katalog lesson, family, proyeksi input dan reference terhadap seluruh versi pilot. Audit ini tidak membuktikan tidak ada parafrasa atau pola setara. Periksa overlap proposisi/target/prasyarat secara manual.
+
+Main tetap 45 tuple family dan 11 kelompok lesson terhubung. Keputusan dependensi/analisis family menunggu EXP-02; 120 ID tidak berarti 120 family independen.
+
+## Keputusan peneliti
+
+Isi baris main-043 pada [review.json](../review.json): status, reviewer, reviewed_at, ground_truth_approved, qrels_approved, split_semantics_approved dan notes. Keputusan v1 tidak dipindahkan sebagai approval v2. Koreksi konten/label melalui versi dan binding baru sebelum persetujuan, lalu jalankan npm run ds02:v2:check. Review 120 kartu adalah review dataset sebelum main; sampling 20% menilai keluaran main pada tahap berikutnya.

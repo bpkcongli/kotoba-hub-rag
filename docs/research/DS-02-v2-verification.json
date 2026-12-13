@@ -1,0 +1,242 @@
+{
+  "schema_version": "ds02-v2-session-verification-v1",
+  "task": "DS-02",
+  "recorded_at": "2026-12-13T22:28:39.592Z",
+  "status": "REVISION_DELIVERED_PENDING_RESEARCHER_REVIEW",
+  "node_version": "v24.22.1",
+  "repository_node_pin": "24.22.3",
+  "environment_limit": "Node 24.22.3 is not installed; offline checks used available Node 24.22.1.",
+  "commands": [
+    {
+      "command": "npm run ds02:v2:test",
+      "exit_code": 0,
+      "tests": 16,
+      "pass": 16,
+      "fail": 0
+    },
+    {
+      "command": "npm run ds02:test",
+      "exit_code": 0,
+      "tests": 11,
+      "pass": 11,
+      "fail": 0
+    },
+    {
+      "command": "npm run ds:check",
+      "exit_code": 0,
+      "tests": 12,
+      "pass": 12,
+      "fail": 0
+    },
+    {
+      "command": "node --import tsx tools/ds-02-v2/verify.mjs --write",
+      "exit_code": 0,
+      "immutable_bindings": 308,
+      "input_validations": 2400
+    },
+    {
+      "command": "npm run typecheck",
+      "exit_code": 0
+    },
+    {
+      "command": "npm run lint",
+      "exit_code": 0
+    },
+    {
+      "command": "prettier --check tools/ds-02-v2/*.mjs package.json eslint.config.mjs",
+      "exit_code": 0
+    },
+    {
+      "command": "git diff --check",
+      "exit_code": 0
+    },
+    {
+      "command": "npm run ds02:check",
+      "exit_code": 1,
+      "classification": "PREEXISTING_HISTORICAL_V1_MANIFEST_BINDING_DRIFT",
+      "details": [
+        {
+          "path": "research/datasets/ds-02-v1/quota-decision.json",
+          "historical_manifest_sha256": "f83f9cccaee262f13a172acd9a8a2ffbc88a1c11cf7b35c80c4a4c31e1e6b439",
+          "current_sha256": "fa681691b2cbb70ed1fbb8f21e5b4ea0112ed9aaaa976681627be9f75ad46345"
+        },
+        {
+          "path": "tools/ds-02/build.mjs",
+          "historical_manifest_sha256": "87bdf3dd764865a6e942ee48093111ee611ff6c722f64cf99b05db832d694dca",
+          "current_sha256": "0fbb44ed31e7b338dc16b26338f97bcda8eb310486ccc7aa1783e323e5931b17"
+        },
+        {
+          "path": "tools/ds-02/dataset.mjs",
+          "historical_manifest_sha256": "69beba46e9f795d45913e4147f03ce114828a9673f5a1f3e8ee0d2cf06269dbf",
+          "current_sha256": "c516e24c1bc224b9bbc874d4fe3611f2ef74d457fc49b68648b5a7936acf16e7"
+        },
+        {
+          "path": "tools/ds-02/dataset.test.mjs",
+          "historical_manifest_sha256": "3989b2a4ef72104177c37f3d81b50f0c0e56a44958a5716aa0dd415e1192be32",
+          "current_sha256": "4b972f9ae865428f0ed9c65245ce33e9768fd09079ad9968a4559db218128817"
+        }
+      ]
+    }
+  ],
+  "v2_verification_sha256": "8a2d533bbb1ee414ec79174a46ddac556d3d095bed93d110e0e4690a140c57bd",
+  "prior_review_sha256": "68fd819cae28e4e445ffedc41015f6566c4aa1928b5da95100daf08f70c7d96b",
+  "current_v1_review_sha256": "68fd819cae28e4e445ffedc41015f6566c4aa1928b5da95100daf08f70c7d96b",
+  "dataset_summary": {
+    "cases": 120,
+    "childOperations": 160,
+    "cells": {
+      "PRACTICE_GENERATION/SIMPLE": {
+        "total": 10,
+        "JLPT_N5": 5,
+        "JLPT_N4": 5,
+        "en": 5,
+        "id": 5
+      },
+      "PRACTICE_GENERATION/COMPLEX": {
+        "total": 10,
+        "JLPT_N5": 5,
+        "JLPT_N4": 5,
+        "en": 5,
+        "id": 5
+      },
+      "PRACTICE_GENERATION/AMBIGUOUS": {
+        "total": 10,
+        "JLPT_N5": 5,
+        "JLPT_N4": 5,
+        "en": 5,
+        "id": 5
+      },
+      "PRACTICE_GENERATION/EXTREME": {
+        "total": 10,
+        "JLPT_N5": 5,
+        "JLPT_N4": 5,
+        "en": 5,
+        "id": 5
+      },
+      "ANSWER_EVALUATION/SIMPLE": {
+        "total": 10,
+        "JLPT_N5": 5,
+        "JLPT_N4": 5,
+        "en": 5,
+        "id": 5
+      },
+      "ANSWER_EVALUATION/COMPLEX": {
+        "total": 10,
+        "JLPT_N5": 5,
+        "JLPT_N4": 5,
+        "en": 5,
+        "id": 5
+      },
+      "ANSWER_EVALUATION/AMBIGUOUS": {
+        "total": 10,
+        "JLPT_N5": 5,
+        "JLPT_N4": 5,
+        "en": 5,
+        "id": 5
+      },
+      "ANSWER_EVALUATION/EXTREME": {
+        "total": 10,
+        "JLPT_N5": 5,
+        "JLPT_N4": 5,
+        "en": 5,
+        "id": 5
+      },
+      "ONBOARDING/SIMPLE": {
+        "total": 10,
+        "JLPT_N5": 5,
+        "JLPT_N4": 5,
+        "en": 5,
+        "id": 5
+      },
+      "ONBOARDING/COMPLEX": {
+        "total": 10,
+        "JLPT_N5": 5,
+        "JLPT_N4": 5,
+        "en": 5,
+        "id": 5
+      },
+      "ONBOARDING/AMBIGUOUS": {
+        "total": 10,
+        "JLPT_N5": 5,
+        "JLPT_N4": 5,
+        "en": 5,
+        "id": 5
+      },
+      "ONBOARDING/EXTREME": {
+        "total": 10,
+        "JLPT_N5": 5,
+        "JLPT_N4": 5,
+        "en": 5,
+        "id": 5
+      }
+    },
+    "levels": {
+      "JLPT_N5": 60,
+      "JLPT_N4": 60
+    },
+    "locales": {
+      "en": 60,
+      "id": 60
+    },
+    "routes": {
+      "FAST": 73,
+      "DEEP": 87
+    },
+    "qrelsJudgments": 6347,
+    "gains": {
+      "0": 3596,
+      "1": 2333,
+      "2": 418
+    },
+    "offlineInputValidations": 2400,
+    "scheduledParents": 1800,
+    "scheduledChildOperations": 2400,
+    "primaryQualityCandidates": 80,
+    "onboardingQualityNotApplicable": 40,
+    "primaryPopulationFrozen": false
+  },
+  "revision_summary": {
+    "revisedCards": 120,
+    "sourceClarifications": 5,
+    "assessmentCorrections": 9,
+    "researcherAdditionsInUniverse": 233,
+    "researcherAdditionsOutsideUniverse": 8,
+    "gainChangesFromV1": 20,
+    "addedPositive": 2239,
+    "addedZero": 3596,
+    "semanticTopicOwners": 585,
+    "uniqueUniverseSources": 1167,
+    "outsideRuntimeDecision": {
+      "status": "APPROVED_SCOPE_ONLY",
+      "source": "EXPLICIT_USER_REPLY_2026-12-14",
+      "statement": "Pertahankan filter; review 8 evidence sebagai catatan di luar cakupan (disarankan)",
+      "content_approval": false
+    }
+  },
+  "researcher_review": {
+    "approvedCases": 0,
+    "pendingCases": 120,
+    "readyForTaskClosure": false
+  },
+  "source_access": {
+    "immutable_snapshot": true,
+    "database_reads": 0,
+    "database_writes": 0,
+    "credentials_read": false,
+    "paid_model_calls": 0
+  },
+  "runtime_or_runner_defaults_changed": false,
+  "main_experiment_executed": false,
+  "experiment_frozen": false,
+  "git_head_at_verification": "2659be12839e43a2e3247d776b8eb615e5e5f17d",
+  "independent_ai_review": {
+    "status": "NO_REMAINING_CONFIRMED_CORRECTNESS_FINDINGS",
+    "read_only": true,
+    "artifact_verifier_exit_code": 0,
+    "bindings_checked": 308,
+    "review_cards_checked": 120,
+    "source_anchors_checked": 1167,
+    "local_links_resolve": true,
+    "human_validation": false
+  }
+}

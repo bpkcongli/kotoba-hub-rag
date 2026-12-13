@@ -1,0 +1,5398 @@
+{
+  "schema_version": "ds-02-profiles-v2",
+  "profiles": [
+    {
+      "profile_id": "ds02-synthetic-001",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-descriptions-and-preferences",
+        "catalog": [
+          {
+            "skillCode": "n5_i_adjective_predicate",
+            "title": "I Adjective Predicate",
+            "lessonSlug": "i-adjective-core-usage",
+            "unitSlug": "n5-descriptions-and-preferences",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_i_adjective_predicate"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_i_adjective_predicate",
+            "summary": "The learner sometimes puts な after an i-adjective at the end of a sentence."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "i-adjective-core-usage",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-002",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-descriptions-and-preferences",
+        "catalog": [
+          {
+            "skillCode": "n5_na_adjective_noun_modifier",
+            "title": "Kata Sifat na Sebelum Kata Benda",
+            "lessonSlug": "na-adjective-core-usage",
+            "unitSlug": "n5-descriptions-and-preferences",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_na_adjective_noun_modifier"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_na_adjective_noun_modifier",
+            "summary": "Pelajar menghilangkan な saat menjelaskan kamar yang tenang sebelum nomina."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "na-adjective-core-usage",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SLOT_FILL"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-003",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-movement-existence-and-location",
+        "catalog": [
+          {
+            "skillCode": "n5_existence_iru",
+            "title": "Existence Iru",
+            "lessonSlug": "existence-of-things-and-people",
+            "unitSlug": "n5-movement-existence-and-location",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_existence_iru"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_existence_iru",
+            "summary": "The learner uses ある for a person waiting in a classroom."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "existence-of-things-and-people",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-004",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-time-counting-and-schedules",
+        "catalog": [
+          {
+            "skillCode": "n5_before_mae_ni",
+            "title": "Sebelum dengan 前に",
+            "lessonSlug": "before-after-and-status-checks",
+            "unitSlug": "n5-time-counting-and-schedules",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_before_mae_ni"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_before_mae_ni",
+            "summary": "Pelajar memakai verba lampau sebelum 前に saat menjelaskan cuci tangan sebelum makan."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "before-after-and-status-checks",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "ARRANGE_TOKEN"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-005",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-te-form-and-everyday-functions",
+        "catalog": [
+          {
+            "skillCode": "n5_permission_te_mo_ii",
+            "title": "Permission TE MO II",
+            "lessonSlug": "requests-permission-and-prohibition",
+            "unitSlug": "n5-te-form-and-everyday-functions",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_permission_te_mo_ii"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_permission_te_mo_ii",
+            "summary": "The learner confuses asking permission to take a photograph with requesting that someone take it."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "requests-permission-and-prohibition",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "SLOT_FILL"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-006",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-intention-ability-and-experience",
+        "catalog": [
+          {
+            "skillCode": "n4_koto_ga_dekiru",
+            "title": "Kemampuan dengan ことができる",
+            "lessonSlug": "ability-and-potential",
+            "unitSlug": "n4-intention-ability-and-experience",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_koto_ga_dekiru"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_koto_ga_dekiru",
+            "summary": "Pelajar memakai verba sopan sebelum ことができる saat menjelaskan kemampuan memasak."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "ability-and-potential",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-007",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-intention-ability-and-experience",
+        "catalog": [
+          {
+            "skillCode": "n4_te_miru",
+            "title": "TE Miru",
+            "lessonSlug": "plans-intentions-and-trying",
+            "unitSlug": "n4-intention-ability-and-experience",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_te_miru"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_te_miru",
+            "summary": "The learner confuses trying a new food with merely looking at it."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "plans-intentions-and-trying",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SLOT_FILL"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-008",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-sequencing-and-ongoing-actions",
+        "catalog": [
+          {
+            "skillCode": "n4_teoku",
+            "title": "Persiapan dengan ておく",
+            "lessonSlug": "preparation-result-state-and-movement",
+            "unitSlug": "n4-sequencing-and-ongoing-actions",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_teoku"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_teoku",
+            "summary": "Pelajar belum dapat menyatakan menyiapkan salinan sebelum rapat."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "preparation-result-state-and-movement",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-009",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-state-changes-and-viewpoint-shifts",
+        "catalog": [
+          {
+            "skillCode": "n4_yasui",
+            "title": "Yasui",
+            "lessonSlug": "ease-difficulty-and-emotional-signals",
+            "unitSlug": "n4-state-changes-and-viewpoint-shifts",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_yasui"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_yasui",
+            "summary": "The learner attaches やすい to the dictionary form rather than the verb stem."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "ease-difficulty-and-emotional-signals",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "ARRANGE_TOKEN"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-010",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-conditions-reasons-and-advice",
+        "catalog": [
+          {
+            "skillCode": "n4_nakutemo_ii",
+            "title": "Tidak Harus dengan なくてもいい",
+            "lessonSlug": "necessity-prohibition-and-allowance",
+            "unitSlug": "n4-conditions-reasons-and-advice",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_nakutemo_ii"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_nakutemo_ii",
+            "summary": "Pelajar menafsirkan tidak wajib hadir sebagai larangan hadir."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "necessity-prohibition-and-allowance",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE",
+          "SLOT_FILL"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-011",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-descriptions-and-preferences",
+        "catalog": [
+          {
+            "skillCode": "n5_i_adjective_past",
+            "title": "Lampau Kata Sifat i",
+            "lessonSlug": "adjective-past-negative-and-joining",
+            "unitSlug": "n5-descriptions-and-preferences",
+            "trackSlug": "jlpt-n5-foundation"
+          },
+          {
+            "skillCode": "n5_na_adjective_predicate",
+            "title": "Predikat Kata Sifat na",
+            "lessonSlug": "na-adjective-core-usage",
+            "unitSlug": "n5-descriptions-and-preferences",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_i_adjective_past"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_i_adjective_past",
+            "summary": "Pelajar menjelaskan hotel kemarin yang mahal tetapi tenang dan mencampur akhiran adjektiva-i dan na."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "adjective-past-negative-and-joining",
+            "level": 1
+          },
+          {
+            "lessonSlug": "na-adjective-core-usage",
+            "level": 3
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE",
+          "SLOT_FILL"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-012",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-movement-existence-and-location",
+        "catalog": [
+          {
+            "skillCode": "n5_existence_aru",
+            "title": "Existence Aru",
+            "lessonSlug": "existence-of-things-and-people",
+            "unitSlug": "n5-movement-existence-and-location",
+            "trackSlug": "jlpt-n5-foundation"
+          },
+          {
+            "skillCode": "n5_existence_iru",
+            "title": "Existence Iru",
+            "lessonSlug": "existence-of-things-and-people",
+            "unitSlug": "n5-movement-existence-and-location",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_existence_aru"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_existence_aru",
+            "summary": "The learner describes objects and animals in a park but chooses the same existence verb for both."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "existence-of-things-and-people",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "ARRANGE_TOKEN"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-013",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-te-form-and-everyday-functions",
+        "catalog": [
+          {
+            "skillCode": "n5_te_kara_sequence",
+            "title": "Urutan kegiatan dengan てから",
+            "lessonSlug": "ongoing-state-and-sequencing",
+            "unitSlug": "n5-te-form-and-everyday-functions",
+            "trackSlug": "jlpt-n5-foundation"
+          },
+          {
+            "skillCode": "n5_before_mae_ni",
+            "title": "Sebelum dengan 前に",
+            "lessonSlug": "before-after-and-status-checks",
+            "unitSlug": "n5-time-counting-and-schedules",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_te_kara_sequence"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_te_kara_sequence",
+            "summary": "Pelajar membalik urutan membeli bahan, memasak, dan membersihkan sebelum pergi."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "ongoing-state-and-sequencing",
+            "level": 1
+          },
+          {
+            "lessonSlug": "before-after-and-status-checks",
+            "level": 3
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-014",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-te-form-and-everyday-functions",
+        "catalog": [
+          {
+            "skillCode": "n5_request_te_kudasai",
+            "title": "Request TE Kudasai",
+            "lessonSlug": "requests-permission-and-prohibition",
+            "unitSlug": "n5-te-form-and-everyday-functions",
+            "trackSlug": "jlpt-n5-foundation"
+          },
+          {
+            "skillCode": "n5_prohibition_te_wa_ikenai",
+            "title": "Prohibition TE WA Ikenai",
+            "lessonSlug": "requests-permission-and-prohibition",
+            "unitSlug": "n5-te-form-and-everyday-functions",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_request_te_kudasai"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_request_te_kudasai",
+            "summary": "The learner confuses a library request to close a door with its rule against eating."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "requests-permission-and-prohibition",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SLOT_FILL",
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-015",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-movement-existence-and-location",
+        "catalog": [
+          {
+            "skillCode": "n5_giving_ageru",
+            "title": "Giving Ageru",
+            "lessonSlug": "giving-and-receiving-basics",
+            "unitSlug": "n5-movement-existence-and-location",
+            "trackSlug": "jlpt-n5-foundation"
+          },
+          {
+            "skillCode": "n5_receiving_morau",
+            "title": "Receiving Morau",
+            "lessonSlug": "giving-and-receiving-basics",
+            "unitSlug": "n5-movement-existence-and-location",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_giving_ageru"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_giving_ageru",
+            "summary": "Pelajar mengubah sudut pandang saat menjelaskan pertukaran hadiah antara dua teman."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "giving-and-receiving-basics",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "ARRANGE_TOKEN"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-016",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-intention-ability-and-experience",
+        "catalog": [
+          {
+            "skillCode": "n4_potential_form",
+            "title": "Potential Form",
+            "lessonSlug": "ability-and-potential",
+            "unitSlug": "n4-intention-ability-and-experience",
+            "trackSlug": "jlpt-n4-expansion"
+          },
+          {
+            "skillCode": "n4_koto_ga_dekiru",
+            "title": "Koto GA Dekiru",
+            "lessonSlug": "ability-and-potential",
+            "unitSlug": "n4-intention-ability-and-experience",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_potential_form"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_potential_form",
+            "summary": "The learner compares two ways of describing swimming ability and confuses potential conjugation."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "ability-and-potential",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE",
+          "SLOT_FILL"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-017",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-sequencing-and-ongoing-actions",
+        "catalog": [
+          {
+            "skillCode": "n4_tearu",
+            "title": "Keadaan Hasil dengan てある",
+            "lessonSlug": "preparation-result-state-and-movement",
+            "unitSlug": "n4-sequencing-and-ongoing-actions",
+            "trackSlug": "jlpt-n4-expansion"
+          },
+          {
+            "skillCode": "n4_teoku",
+            "title": "Persiapan dengan ておく",
+            "lessonSlug": "preparation-result-state-and-movement",
+            "unitSlug": "n4-sequencing-and-ongoing-actions",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_tearu"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_tearu",
+            "summary": "Pelajar belum membedakan ruangan yang sudah disiapkan dari tindakan menyiapkannya terlebih dahulu."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "preparation-result-state-and-movement",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-018",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-giving-receiving-and-favors",
+        "catalog": [
+          {
+            "skillCode": "n4_te_kureru",
+            "title": "TE Kureru",
+            "lessonSlug": "giving-receiving-core",
+            "unitSlug": "n4-giving-receiving-and-favors",
+            "trackSlug": "jlpt-n4-expansion"
+          },
+          {
+            "skillCode": "n4_te_morau",
+            "title": "TE Morau",
+            "lessonSlug": "giving-receiving-core",
+            "unitSlug": "n4-giving-receiving-and-favors",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_te_kureru"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_te_kureru",
+            "summary": "The learner changes the helper and beneficiary while describing a neighbor repairing a bicycle."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "giving-receiving-core",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "SLOT_FILL"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-019",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-conditions-reasons-and-advice",
+        "catalog": [
+          {
+            "skillCode": "n4_tara_conditional",
+            "title": "Jika atau Ketika dengan たら",
+            "lessonSlug": "if-when-and-possible-cases",
+            "unitSlug": "n4-conditions-reasons-and-advice",
+            "trackSlug": "jlpt-n4-expansion"
+          },
+          {
+            "skillCode": "n4_yotei_da",
+            "title": "Rencana dengan 予定だ",
+            "lessonSlug": "plans-intentions-and-trying",
+            "unitSlug": "n4-intention-ability-and-experience",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_tara_conditional"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_tara_conditional",
+            "summary": "Pelajar menggabungkan syarat cuaca dengan jadwal acara luar ruang tetapi menghilangkan hubungan syarat."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "if-when-and-possible-cases",
+            "level": 1
+          },
+          {
+            "lessonSlug": "plans-intentions-and-trying",
+            "level": 3
+          }
+        ],
+        "allowedQuestionTypes": [
+          "ARRANGE_TOKEN",
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-020",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-sequencing-and-ongoing-actions",
+        "catalog": [
+          {
+            "skillCode": "n4_nagara",
+            "title": "Nagara",
+            "lessonSlug": "while-during-and-in-the-middle",
+            "unitSlug": "n4-sequencing-and-ongoing-actions",
+            "trackSlug": "jlpt-n4-expansion"
+          },
+          {
+            "skillCode": "n4_teiru_aida_ni",
+            "title": "Teiru Aida NI",
+            "lessonSlug": "while-during-and-in-the-middle",
+            "unitSlug": "n4-sequencing-and-ongoing-actions",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_nagara"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_nagara",
+            "summary": "The learner mixes actions by the same person with an event occurring during another person's activity."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "while-during-and-in-the-middle",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-021",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-time-counting-and-schedules",
+        "catalog": [
+          {
+            "skillCode": "n5_not_yet_mada_te_imasen",
+            "title": "Not Yet Mada TE Imasen",
+            "lessonSlug": "before-after-and-status-checks",
+            "unitSlug": "n5-time-counting-and-schedules",
+            "trackSlug": "jlpt-n5-foundation"
+          },
+          {
+            "skillCode": "n5_already_mou",
+            "title": "Already Mou",
+            "lessonSlug": "before-after-and-status-checks",
+            "unitSlug": "n5-time-counting-and-schedules",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_not_yet_mada_te_imasen"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_not_yet_mada_te_imasen",
+            "summary": "The learner reports a task as both already finished and not yet finished in separate practice answers."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "before-after-and-status-checks",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-022",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-reasons-comparisons-and-short-reading",
+        "catalog": [
+          {
+            "skillCode": "n5_choice_ni_suru",
+            "title": "Pilihan dengan ni suru",
+            "lessonSlug": "becoming-and-evaluating",
+            "unitSlug": "n5-reasons-comparisons-and-short-reading",
+            "trackSlug": "jlpt-n5-foundation"
+          },
+          {
+            "skillCode": "n5_becoming_ni_naru_ku_naru",
+            "title": "Perubahan dengan ni naru dan ku naru",
+            "lessonSlug": "becoming-and-evaluating",
+            "unitSlug": "n5-reasons-comparisons-and-short-reading",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_choice_ni_suru"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_choice_ni_suru",
+            "summary": "Pelajar tertukar antara memilih minuman dan menjelaskan perubahan suhu."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "becoming-and-evaluating",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SLOT_FILL",
+          "SHORT_FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-023",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-reasons-comparisons-and-short-reading",
+        "catalog": [
+          {
+            "skillCode": "n5_reason_kara",
+            "title": "Reason Kara",
+            "lessonSlug": "reasons-and-soft-explanations",
+            "unitSlug": "n5-reasons-comparisons-and-short-reading",
+            "trackSlug": "jlpt-n5-foundation"
+          },
+          {
+            "skillCode": "n5_reason_node",
+            "title": "Reason Node",
+            "lessonSlug": "reasons-and-soft-explanations",
+            "unitSlug": "n5-reasons-comparisons-and-short-reading",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_reason_kara"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_reason_kara",
+            "summary": "The learner treats both reason connectors as interchangeable without considering a polite explanation to staff."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "reasons-and-soft-explanations",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-024",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-descriptions-and-preferences",
+        "catalog": [
+          {
+            "skillCode": "n5_adjective_te_joining",
+            "title": "Sambung Kata Sifat i",
+            "lessonSlug": "adjective-past-negative-and-joining",
+            "unitSlug": "n5-descriptions-and-preferences",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_adjective_te_joining"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_adjective_te_joining",
+            "summary": "Pelajar membaca dua deskripsi positif yang dihubungkan sebagai pertentangan, padahal hanya diminta penambahan."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "adjective-past-negative-and-joining",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "ARRANGE_TOKEN",
+          "SLOT_FILL"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-025",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-te-form-and-everyday-functions",
+        "catalog": [
+          {
+            "skillCode": "n5_te_iru_progressive",
+            "title": "TE Iru Progressive",
+            "lessonSlug": "ongoing-state-and-sequencing",
+            "unitSlug": "n5-te-form-and-everyday-functions",
+            "trackSlug": "jlpt-n5-foundation"
+          },
+          {
+            "skillCode": "n5_te_iru_result_state",
+            "title": "TE Iru Result State",
+            "lessonSlug": "ongoing-state-and-sequencing",
+            "unitSlug": "n5-te-form-and-everyday-functions",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_te_iru_progressive"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_te_iru_progressive",
+            "summary": "The learner interprets every ている as an action in progress, including an already open door."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "ongoing-state-and-sequencing",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-026",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-state-changes-and-viewpoint-shifts",
+        "catalog": [
+          {
+            "skillCode": "n4_sou",
+            "title": "Kesan dengan そう",
+            "lessonSlug": "becoming-seeming-and-looking",
+            "unitSlug": "n4-state-changes-and-viewpoint-shifts",
+            "trackSlug": "jlpt-n4-expansion"
+          },
+          {
+            "skillCode": "n4_rashii",
+            "title": "Informasi Tidak Langsung dengan らしい",
+            "lessonSlug": "becoming-seeming-and-looking",
+            "unitSlug": "n4-state-changes-and-viewpoint-shifts",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_sou"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_sou",
+            "summary": "Pelajar mencampur tanda hujan yang terlihat dengan informasi yang disimpulkan dari laporan orang lain."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "becoming-seeming-and-looking",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-027",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-comparison-quantity-and-limits",
+        "catalog": [
+          {
+            "skillCode": "n4_shika_nai",
+            "title": "Shika Nai",
+            "lessonSlug": "only-except-and-not-much",
+            "unitSlug": "n4-comparison-quantity-and-limits",
+            "trackSlug": "jlpt-n4-expansion"
+          },
+          {
+            "skillCode": "n4_number_shika_nai",
+            "title": "Number Shika Nai",
+            "lessonSlug": "despite-limits-and-extremes",
+            "unitSlug": "n4-multi-clause-reading-and-expression",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_shika_nai"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_shika_nai",
+            "summary": "The learner interprets a small remaining quantity as a positive abundance statement."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "only-except-and-not-much",
+            "level": 1
+          },
+          {
+            "lessonSlug": "despite-limits-and-extremes",
+            "level": 3
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SLOT_FILL",
+          "ARRANGE_TOKEN"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-028",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-explanations-hearsay-and-uncertainty",
+        "catalog": [
+          {
+            "skillCode": "n4_kamoshirenai",
+            "title": "Kemungkinan dengan かもしれない",
+            "lessonSlug": "guessing-probability-and-uncertainty",
+            "unitSlug": "n4-explanations-hearsay-and-uncertainty",
+            "trackSlug": "jlpt-n4-expansion"
+          },
+          {
+            "skillCode": "n4_hazu_da",
+            "title": "Perkiraan Beralasan dengan はずだ",
+            "lessonSlug": "guessing-probability-and-uncertainty",
+            "unitSlug": "n4-explanations-hearsay-and-uncertainty",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_kamoshirenai"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_kamoshirenai",
+            "summary": "Pelajar menyatakan kemungkinan sebagai perkiraan berdasar bukti tentang kedatangan kereta."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "guessing-probability-and-uncertainty",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-029",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-state-changes-and-viewpoint-shifts",
+        "catalog": [
+          {
+            "skillCode": "n4_nikui",
+            "title": "Nikui",
+            "lessonSlug": "ease-difficulty-and-emotional-signals",
+            "unitSlug": "n4-state-changes-and-viewpoint-shifts",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_nikui"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_nikui",
+            "summary": "The learner confuses a hard-to-read label with a rule forbidding reading it."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "ease-difficulty-and-emotional-signals",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-030",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-sequencing-and-ongoing-actions",
+        "catalog": [
+          {
+            "skillCode": "n4_tekuru",
+            "title": "Mendekat atau Berubah dengan てくる",
+            "lessonSlug": "preparation-result-state-and-movement",
+            "unitSlug": "n4-sequencing-and-ongoing-actions",
+            "trackSlug": "jlpt-n4-expansion"
+          },
+          {
+            "skillCode": "n4_teiku",
+            "title": "Menjauh atau Berlanjut dengan ていく",
+            "lessonSlug": "preparation-result-state-and-movement",
+            "unitSlug": "n4-sequencing-and-ongoing-actions",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_tekuru"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_tekuru",
+            "summary": "Pelajar mengubah sudut pandang antara membawa benda ke sini dan membawanya pergi."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "preparation-result-state-and-movement",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE",
+          "SLOT_FILL"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-031",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-descriptions-and-preferences",
+        "catalog": [
+          {
+            "skillCode": "n5_i_adjective_noun_modifier",
+            "title": "Kata Sifat i Sebelum Kata Benda",
+            "lessonSlug": "i-adjective-core-usage",
+            "unitSlug": "n5-descriptions-and-preferences",
+            "trackSlug": "jlpt-n5-foundation"
+          },
+          {
+            "skillCode": "n5_na_adjective_predicate",
+            "title": "Predikat Kata Sifat na",
+            "lessonSlug": "na-adjective-core-usage",
+            "unitSlug": "n5-descriptions-and-preferences",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_i_adjective_noun_modifier"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_i_adjective_noun_modifier",
+            "summary": "Dalam latihan campuran panjang, pelajar mempertahankan pangkal adjektiva tetapi berulang kali menukar akhiran atributif dan predikat."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "i-adjective-core-usage",
+            "level": 1
+          },
+          {
+            "lessonSlug": "na-adjective-core-usage",
+            "level": 3
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "SLOT_FILL",
+          "ARRANGE_TOKEN",
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-032",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-te-form-and-everyday-functions",
+        "catalog": [
+          {
+            "skillCode": "n5_advice_nai_hou_ga_ii",
+            "title": "Advice Nai Hou GA II",
+            "lessonSlug": "obligation-and-better-not",
+            "unitSlug": "n5-te-form-and-everyday-functions",
+            "trackSlug": "jlpt-n5-foundation"
+          },
+          {
+            "skillCode": "n5_obligation_nakute_wa_ikenai",
+            "title": "Obligation Nakute WA Ikenai",
+            "lessonSlug": "obligation-and-better-not",
+            "unitSlug": "n5-te-form-and-everyday-functions",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_advice_nai_hou_ga_ii"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_advice_nai_hou_ga_ii",
+            "summary": "The learner must distinguish advice against exercising while ill from a rule requiring a health check."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "obligation-and-better-not",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE",
+          "SLOT_FILL"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-033",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-descriptions-and-preferences",
+        "catalog": [
+          {
+            "skillCode": "n5_yori_no_hou_ga",
+            "title": "Perbandingan dengan より dan のほうが",
+            "lessonSlug": "likes-dislikes-skill-and-comparison",
+            "unitSlug": "n5-descriptions-and-preferences",
+            "trackSlug": "jlpt-n5-foundation"
+          },
+          {
+            "skillCode": "n5_naka_de_ichiban",
+            "title": "Paling di Dalam Kelompok",
+            "lessonSlug": "likes-dislikes-skill-and-comparison",
+            "unitSlug": "n5-descriptions-and-preferences",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_yori_no_hou_ga"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_yori_no_hou_ga",
+            "summary": "Pelajar membandingkan dua pilihan perjalanan lalu memilih satu dari kelompok lebih besar dan sering membalik perbandingan."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "likes-dislikes-skill-and-comparison",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "ARRANGE_TOKEN",
+          "SHORT_FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-034",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-descriptions-and-preferences",
+        "catalog": [
+          {
+            "skillCode": "n5_i_adjective_negative",
+            "title": "I Adjective Negative",
+            "lessonSlug": "adjective-past-negative-and-joining",
+            "unitSlug": "n5-descriptions-and-preferences",
+            "trackSlug": "jlpt-n5-foundation"
+          },
+          {
+            "skillCode": "n5_na_adjective_noun_modifier",
+            "title": "NA Adjective Noun Modifier",
+            "lessonSlug": "na-adjective-core-usage",
+            "unitSlug": "n5-descriptions-and-preferences",
+            "trackSlug": "jlpt-n5-foundation"
+          },
+          {
+            "skillCode": "n5_existence_aru",
+            "title": "Existence Aru",
+            "lessonSlug": "existence-of-things-and-people",
+            "unitSlug": "n5-movement-existence-and-location",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_i_adjective_negative"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_i_adjective_negative",
+            "summary": "The learner describes a room's available objects and negative qualities in a dense exercise with three target patterns."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "adjective-past-negative-and-joining",
+            "level": 1
+          },
+          {
+            "lessonSlug": "na-adjective-core-usage",
+            "level": 3
+          },
+          {
+            "lessonSlug": "existence-of-things-and-people",
+            "level": 3
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-035",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-te-form-and-everyday-functions",
+        "catalog": [
+          {
+            "skillCode": "n5_request_negative_naide_kudasai",
+            "title": "Permintaan negatif dengan ないでください",
+            "lessonSlug": "requests-permission-and-prohibition",
+            "unitSlug": "n5-te-form-and-everyday-functions",
+            "trackSlug": "jlpt-n5-foundation"
+          },
+          {
+            "skillCode": "n5_permission_te_mo_ii",
+            "title": "Izin dengan てもいい",
+            "lessonSlug": "requests-permission-and-prohibition",
+            "unitSlug": "n5-te-form-and-everyday-functions",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_request_negative_naide_kudasai"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_request_negative_naide_kudasai",
+            "summary": "Pelajar membedakan permintaan sopan agar tidak menyentuh pameran dari izin memotret di tempat yang sama."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "requests-permission-and-prohibition",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SLOT_FILL",
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-036",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-state-changes-and-viewpoint-shifts",
+        "catalog": [
+          {
+            "skillCode": "n4_passive_form",
+            "title": "Passive Form",
+            "lessonSlug": "causative-and-passive",
+            "unitSlug": "n4-state-changes-and-viewpoint-shifts",
+            "trackSlug": "jlpt-n4-expansion"
+          },
+          {
+            "skillCode": "n4_causative_form",
+            "title": "Causative Form",
+            "lessonSlug": "causative-and-passive",
+            "unitSlug": "n4-state-changes-and-viewpoint-shifts",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_passive_form"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_passive_form",
+            "summary": "The learner repeatedly swaps the affected person and the person making someone act across a long viewpoint exercise."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "causative-and-passive",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE",
+          "ARRANGE_TOKEN"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-037",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-giving-receiving-and-favors",
+        "catalog": [
+          {
+            "skillCode": "n4_te_shimau",
+            "title": "Hasil Tindakan dengan てしまう",
+            "lessonSlug": "gratitude-and-unintended-outcome",
+            "unitSlug": "n4-giving-receiving-and-favors",
+            "trackSlug": "jlpt-n4-expansion"
+          },
+          {
+            "skillCode": "n4_te_yokatta",
+            "title": "Syukur atau Lega dengan てよかった",
+            "lessonSlug": "advice-wishes-and-regret",
+            "unitSlug": "n4-conditions-reasons-and-advice",
+            "trackSlug": "jlpt-n4-expansion"
+          },
+          {
+            "skillCode": "n4_ba_yokatta",
+            "title": "Penyesalan dengan ばよかった",
+            "lessonSlug": "advice-wishes-and-regret",
+            "unitSlug": "n4-conditions-reasons-and-advice",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_te_shimau"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_te_shimau",
+            "summary": "Pelajar membedakan kesalahan tak disengaja, rasa lega setelah bertindak, dan penyesalan atas tindakan yang tidak dilakukan."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "gratitude-and-unintended-outcome",
+            "level": 1
+          },
+          {
+            "lessonSlug": "advice-wishes-and-regret",
+            "level": 3
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "SLOT_FILL"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-038",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-sequencing-and-ongoing-actions",
+        "catalog": [
+          {
+            "skillCode": "n4_atode",
+            "title": "Atode",
+            "lessonSlug": "after-before-and-order-of-actions",
+            "unitSlug": "n4-sequencing-and-ongoing-actions",
+            "trackSlug": "jlpt-n4-expansion"
+          },
+          {
+            "skillCode": "n4_ta_tokoro_da",
+            "title": "TA Tokoro DA",
+            "lessonSlug": "after-before-and-order-of-actions",
+            "unitSlug": "n4-sequencing-and-ongoing-actions",
+            "trackSlug": "jlpt-n4-expansion"
+          },
+          {
+            "skillCode": "n4_teiru_tokoro_da",
+            "title": "Teiru Tokoro DA",
+            "lessonSlug": "while-during-and-in-the-middle",
+            "unitSlug": "n4-sequencing-and-ongoing-actions",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_atode"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_atode",
+            "summary": "The learner distinguishes an event after a meal, one just completed, and one still in progress in a packed schedule."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "after-before-and-order-of-actions",
+            "level": 1
+          },
+          {
+            "lessonSlug": "while-during-and-in-the-middle",
+            "level": 3
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-039",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-conditions-reasons-and-advice",
+        "catalog": [
+          {
+            "skillCode": "n4_ba_conditional",
+            "title": "Syarat dengan ば",
+            "lessonSlug": "if-when-and-possible-cases",
+            "unitSlug": "n4-conditions-reasons-and-advice",
+            "trackSlug": "jlpt-n4-expansion"
+          },
+          {
+            "skillCode": "n4_to_conditional",
+            "title": "Hasil yang Biasa Terjadi dengan と",
+            "lessonSlug": "if-when-and-possible-cases",
+            "unitSlug": "n4-conditions-reasons-and-advice",
+            "trackSlug": "jlpt-n4-expansion"
+          },
+          {
+            "skillCode": "n4_baai_wa",
+            "title": "Dalam Keadaan Tertentu dengan 場合は",
+            "lessonSlug": "if-when-and-possible-cases",
+            "unitSlug": "n4-conditions-reasons-and-advice",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_ba_conditional"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_ba_conditional",
+            "summary": "Pelajar menerapkan akhiran syarat yang sama pada hasil otomatis, saran hipotetis, dan prosedur darurat."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "if-when-and-possible-cases",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE",
+          "SLOT_FILL"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-040",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-conditions-reasons-and-advice",
+        "catalog": [
+          {
+            "skillCode": "n4_nakereba_naranai",
+            "title": "Nakereba Naranai",
+            "lessonSlug": "necessity-prohibition-and-allowance",
+            "unitSlug": "n4-conditions-reasons-and-advice",
+            "trackSlug": "jlpt-n4-expansion"
+          },
+          {
+            "skillCode": "n4_nakutemo_ii",
+            "title": "Nakutemo II",
+            "lessonSlug": "necessity-prohibition-and-allowance",
+            "unitSlug": "n4-conditions-reasons-and-advice",
+            "trackSlug": "jlpt-n4-expansion"
+          },
+          {
+            "skillCode": "n4_te_itadakemasenka",
+            "title": "TE Itadakemasenka",
+            "lessonSlug": "requests-and-help-in-context",
+            "unitSlug": "n4-giving-receiving-and-favors",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_nakereba_naranai"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_nakereba_naranai",
+            "summary": "The learner separates mandatory registration, optional attendance, and a polite request to an event organizer."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "necessity-prohibition-and-allowance",
+            "level": 1
+          },
+          {
+            "lessonSlug": "requests-and-help-in-context",
+            "level": 3
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "ARRANGE_TOKEN",
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-041",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-descriptions-and-preferences",
+        "catalog": [
+          {
+            "skillCode": "n5_i_adjective_predicate",
+            "title": "Predikat Kata Sifat i",
+            "lessonSlug": "i-adjective-core-usage",
+            "unitSlug": "n5-descriptions-and-preferences",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_i_adjective_predicate"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_i_adjective_predicate",
+            "summary": "Pelajar sintetis melatih skill katalog ini; jawaban yang dikirim dinilai secara terpisah."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "i-adjective-core-usage",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-042",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-descriptions-and-preferences",
+        "catalog": [
+          {
+            "skillCode": "n5_i_adjective_noun_modifier",
+            "title": "I Adjective Noun Modifier",
+            "lessonSlug": "i-adjective-core-usage",
+            "unitSlug": "n5-descriptions-and-preferences",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_i_adjective_noun_modifier"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_i_adjective_noun_modifier",
+            "summary": "Synthetic learner is practising this catalog skill; the submitted answer is assessed separately."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "i-adjective-core-usage",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-043",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-descriptions-and-preferences",
+        "catalog": [
+          {
+            "skillCode": "n5_na_adjective_predicate",
+            "title": "Predikat Kata Sifat na",
+            "lessonSlug": "na-adjective-core-usage",
+            "unitSlug": "n5-descriptions-and-preferences",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_na_adjective_predicate"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_na_adjective_predicate",
+            "summary": "Pelajar sintetis melatih skill katalog ini; jawaban yang dikirim dinilai secara terpisah."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "na-adjective-core-usage",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-044",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-descriptions-and-preferences",
+        "catalog": [
+          {
+            "skillCode": "n5_na_adjective_noun_modifier",
+            "title": "NA Adjective Noun Modifier",
+            "lessonSlug": "na-adjective-core-usage",
+            "unitSlug": "n5-descriptions-and-preferences",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_na_adjective_noun_modifier"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_na_adjective_noun_modifier",
+            "summary": "Synthetic learner is practising this catalog skill; the submitted answer is assessed separately."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "na-adjective-core-usage",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-045",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-descriptions-and-preferences",
+        "catalog": [
+          {
+            "skillCode": "n5_i_adjective_past",
+            "title": "Lampau Kata Sifat i",
+            "lessonSlug": "adjective-past-negative-and-joining",
+            "unitSlug": "n5-descriptions-and-preferences",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_i_adjective_past"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_i_adjective_past",
+            "summary": "Pelajar sintetis melatih skill katalog ini; jawaban yang dikirim dinilai secara terpisah."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "adjective-past-negative-and-joining",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-046",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-intention-ability-and-experience",
+        "catalog": [
+          {
+            "skillCode": "n4_potential_form",
+            "title": "Potential Form",
+            "lessonSlug": "ability-and-potential",
+            "unitSlug": "n4-intention-ability-and-experience",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_potential_form"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_potential_form",
+            "summary": "Synthetic learner is practising this catalog skill; the submitted answer is assessed separately."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "ability-and-potential",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-047",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-intention-ability-and-experience",
+        "catalog": [
+          {
+            "skillCode": "n4_koto_ga_dekiru",
+            "title": "Kemampuan dengan ことができる",
+            "lessonSlug": "ability-and-potential",
+            "unitSlug": "n4-intention-ability-and-experience",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_koto_ga_dekiru"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_koto_ga_dekiru",
+            "summary": "Pelajar sintetis melatih skill katalog ini; jawaban yang dikirim dinilai secara terpisah."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "ability-and-potential",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-048",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-intention-ability-and-experience",
+        "catalog": [
+          {
+            "skillCode": "n4_te_miru",
+            "title": "TE Miru",
+            "lessonSlug": "plans-intentions-and-trying",
+            "unitSlug": "n4-intention-ability-and-experience",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_te_miru"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_te_miru",
+            "summary": "Synthetic learner is practising this catalog skill; the submitted answer is assessed separately."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "plans-intentions-and-trying",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-049",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-intention-ability-and-experience",
+        "catalog": [
+          {
+            "skillCode": "n4_yotei_da",
+            "title": "Rencana dengan 予定だ",
+            "lessonSlug": "plans-intentions-and-trying",
+            "unitSlug": "n4-intention-ability-and-experience",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_yotei_da"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_yotei_da",
+            "summary": "Pelajar sintetis melatih skill katalog ini; jawaban yang dikirim dinilai secara terpisah."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "plans-intentions-and-trying",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-050",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-intention-ability-and-experience",
+        "catalog": [
+          {
+            "skillCode": "n4_you_to_omou",
+            "title": "You TO Omou",
+            "lessonSlug": "plans-intentions-and-trying",
+            "unitSlug": "n4-intention-ability-and-experience",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_you_to_omou"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_you_to_omou",
+            "summary": "Synthetic learner is practising this catalog skill; the submitted answer is assessed separately."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "plans-intentions-and-trying",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-051",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-descriptions-and-preferences",
+        "catalog": [
+          {
+            "skillCode": "n5_adjective_te_joining",
+            "title": "Adjective TE Joining",
+            "lessonSlug": "adjective-past-negative-and-joining",
+            "unitSlug": "n5-descriptions-and-preferences",
+            "trackSlug": "jlpt-n5-foundation"
+          },
+          {
+            "skillCode": "n5_i_adjective_predicate",
+            "title": "I Adjective Predicate",
+            "lessonSlug": "i-adjective-core-usage",
+            "unitSlug": "n5-descriptions-and-preferences",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_adjective_te_joining"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_adjective_te_joining",
+            "summary": "Synthetic learner is practising this catalog skill; the submitted answer is assessed separately."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "adjective-past-negative-and-joining",
+            "level": 1
+          },
+          {
+            "lessonSlug": "i-adjective-core-usage",
+            "level": 3
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-052",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-time-counting-and-schedules",
+        "catalog": [
+          {
+            "skillCode": "n5_before_mae_ni",
+            "title": "Sebelum dengan 前に",
+            "lessonSlug": "before-after-and-status-checks",
+            "unitSlug": "n5-time-counting-and-schedules",
+            "trackSlug": "jlpt-n5-foundation"
+          },
+          {
+            "skillCode": "n5_request_te_kudasai",
+            "title": "Permintaan dengan てください",
+            "lessonSlug": "requests-permission-and-prohibition",
+            "unitSlug": "n5-te-form-and-everyday-functions",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_before_mae_ni"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_before_mae_ni",
+            "summary": "Pelajar sintetis melatih skill katalog ini; jawaban yang dikirim dinilai secara terpisah."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "before-after-and-status-checks",
+            "level": 1
+          },
+          {
+            "lessonSlug": "requests-permission-and-prohibition",
+            "level": 3
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-053",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-movement-existence-and-location",
+        "catalog": [
+          {
+            "skillCode": "n5_existence_iru",
+            "title": "Existence Iru",
+            "lessonSlug": "existence-of-things-and-people",
+            "unitSlug": "n5-movement-existence-and-location",
+            "trackSlug": "jlpt-n5-foundation"
+          },
+          {
+            "skillCode": "n5_existence_aru",
+            "title": "Existence Aru",
+            "lessonSlug": "existence-of-things-and-people",
+            "unitSlug": "n5-movement-existence-and-location",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_existence_iru"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_existence_iru",
+            "summary": "Synthetic learner is practising this catalog skill; the submitted answer is assessed separately."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "existence-of-things-and-people",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-054",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-te-form-and-everyday-functions",
+        "catalog": [
+          {
+            "skillCode": "n5_te_iru_progressive",
+            "title": "Kegiatan yang berlangsung dengan ている",
+            "lessonSlug": "ongoing-state-and-sequencing",
+            "unitSlug": "n5-te-form-and-everyday-functions",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_te_iru_progressive"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_te_iru_progressive",
+            "summary": "Pelajar sintetis melatih skill katalog ini; jawaban yang dikirim dinilai secara terpisah."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "ongoing-state-and-sequencing",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-055",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-te-form-and-everyday-functions",
+        "catalog": [
+          {
+            "skillCode": "n5_te_kara_sequence",
+            "title": "TE Kara Sequence",
+            "lessonSlug": "ongoing-state-and-sequencing",
+            "unitSlug": "n5-te-form-and-everyday-functions",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_te_kara_sequence"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_te_kara_sequence",
+            "summary": "Synthetic learner is practising this catalog skill; the submitted answer is assessed separately."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "ongoing-state-and-sequencing",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-056",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-sequencing-and-ongoing-actions",
+        "catalog": [
+          {
+            "skillCode": "n4_teoku",
+            "title": "Persiapan dengan ておく",
+            "lessonSlug": "preparation-result-state-and-movement",
+            "unitSlug": "n4-sequencing-and-ongoing-actions",
+            "trackSlug": "jlpt-n4-expansion"
+          },
+          {
+            "skillCode": "n4_yotei_da",
+            "title": "Rencana dengan 予定だ",
+            "lessonSlug": "plans-intentions-and-trying",
+            "unitSlug": "n4-intention-ability-and-experience",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_teoku"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_teoku",
+            "summary": "Pelajar sintetis melatih skill katalog ini; jawaban yang dikirim dinilai secara terpisah."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "preparation-result-state-and-movement",
+            "level": 1
+          },
+          {
+            "lessonSlug": "plans-intentions-and-trying",
+            "level": 3
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-057",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-sequencing-and-ongoing-actions",
+        "catalog": [
+          {
+            "skillCode": "n4_tearu",
+            "title": "Tearu",
+            "lessonSlug": "preparation-result-state-and-movement",
+            "unitSlug": "n4-sequencing-and-ongoing-actions",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_tearu"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_tearu",
+            "summary": "Synthetic learner is practising this catalog skill; the submitted answer is assessed separately."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "preparation-result-state-and-movement",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-058",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-sequencing-and-ongoing-actions",
+        "catalog": [
+          {
+            "skillCode": "n4_tekuru",
+            "title": "Mendekat atau Berubah dengan てくる",
+            "lessonSlug": "preparation-result-state-and-movement",
+            "unitSlug": "n4-sequencing-and-ongoing-actions",
+            "trackSlug": "jlpt-n4-expansion"
+          },
+          {
+            "skillCode": "n4_teiku",
+            "title": "Menjauh atau Berlanjut dengan ていく",
+            "lessonSlug": "preparation-result-state-and-movement",
+            "unitSlug": "n4-sequencing-and-ongoing-actions",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_tekuru"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_tekuru",
+            "summary": "Pelajar sintetis melatih skill katalog ini; jawaban yang dikirim dinilai secara terpisah."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "preparation-result-state-and-movement",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-059",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-sequencing-and-ongoing-actions",
+        "catalog": [
+          {
+            "skillCode": "n4_nagara",
+            "title": "Nagara",
+            "lessonSlug": "while-during-and-in-the-middle",
+            "unitSlug": "n4-sequencing-and-ongoing-actions",
+            "trackSlug": "jlpt-n4-expansion"
+          },
+          {
+            "skillCode": "n4_nikui",
+            "title": "Nikui",
+            "lessonSlug": "ease-difficulty-and-emotional-signals",
+            "unitSlug": "n4-state-changes-and-viewpoint-shifts",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_nagara"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_nagara",
+            "summary": "Synthetic learner is practising this catalog skill; the submitted answer is assessed separately."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "while-during-and-in-the-middle",
+            "level": 1
+          },
+          {
+            "lessonSlug": "ease-difficulty-and-emotional-signals",
+            "level": 3
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-060",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-sequencing-and-ongoing-actions",
+        "catalog": [
+          {
+            "skillCode": "n4_teiru_aida_ni",
+            "title": "Kejadian Selama Aksi Lain",
+            "lessonSlug": "while-during-and-in-the-middle",
+            "unitSlug": "n4-sequencing-and-ongoing-actions",
+            "trackSlug": "jlpt-n4-expansion"
+          },
+          {
+            "skillCode": "n4_te_shimau",
+            "title": "Hasil Tindakan dengan てしまう",
+            "lessonSlug": "gratitude-and-unintended-outcome",
+            "unitSlug": "n4-giving-receiving-and-favors",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_teiru_aida_ni"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_teiru_aida_ni",
+            "summary": "Pelajar sintetis melatih skill katalog ini; jawaban yang dikirim dinilai secara terpisah."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "while-during-and-in-the-middle",
+            "level": 1
+          },
+          {
+            "lessonSlug": "gratitude-and-unintended-outcome",
+            "level": 3
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-061",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-te-form-and-everyday-functions",
+        "catalog": [
+          {
+            "skillCode": "n5_permission_te_mo_ii",
+            "title": "Izin dengan てもいい",
+            "lessonSlug": "requests-permission-and-prohibition",
+            "unitSlug": "n5-te-form-and-everyday-functions",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_permission_te_mo_ii"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_permission_te_mo_ii",
+            "summary": "Pelajar sintetis melatih skill katalog ini; jawaban yang dikirim dinilai secara terpisah."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "requests-permission-and-prohibition",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-062",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-movement-existence-and-location",
+        "catalog": [
+          {
+            "skillCode": "n5_giving_ageru",
+            "title": "Giving Ageru",
+            "lessonSlug": "giving-and-receiving-basics",
+            "unitSlug": "n5-movement-existence-and-location",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_giving_ageru"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_giving_ageru",
+            "summary": "Synthetic learner is practising this catalog skill; the submitted answer is assessed separately."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "giving-and-receiving-basics",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-063",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-movement-existence-and-location",
+        "catalog": [
+          {
+            "skillCode": "n5_receiving_morau",
+            "title": "Receiving Morau",
+            "lessonSlug": "giving-and-receiving-basics",
+            "unitSlug": "n5-movement-existence-and-location",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_receiving_morau"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_receiving_morau",
+            "summary": "Pelajar sintetis melatih skill katalog ini; jawaban yang dikirim dinilai secara terpisah."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "giving-and-receiving-basics",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-064",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-reasons-comparisons-and-short-reading",
+        "catalog": [
+          {
+            "skillCode": "n5_reason_kara",
+            "title": "Reason Kara",
+            "lessonSlug": "reasons-and-soft-explanations",
+            "unitSlug": "n5-reasons-comparisons-and-short-reading",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_reason_kara"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_reason_kara",
+            "summary": "Synthetic learner is practising this catalog skill; the submitted answer is assessed separately."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "reasons-and-soft-explanations",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-065",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-reasons-comparisons-and-short-reading",
+        "catalog": [
+          {
+            "skillCode": "n5_choice_ni_suru",
+            "title": "Pilihan dengan ni suru",
+            "lessonSlug": "becoming-and-evaluating",
+            "unitSlug": "n5-reasons-comparisons-and-short-reading",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_choice_ni_suru"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_choice_ni_suru",
+            "summary": "Pelajar sintetis melatih skill katalog ini; jawaban yang dikirim dinilai secara terpisah."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "becoming-and-evaluating",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-066",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-conditions-reasons-and-advice",
+        "catalog": [
+          {
+            "skillCode": "n4_tara_conditional",
+            "title": "Tara Conditional",
+            "lessonSlug": "if-when-and-possible-cases",
+            "unitSlug": "n4-conditions-reasons-and-advice",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_tara_conditional"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_tara_conditional",
+            "summary": "Synthetic learner is practising this catalog skill; the submitted answer is assessed separately."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "if-when-and-possible-cases",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-067",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-conditions-reasons-and-advice",
+        "catalog": [
+          {
+            "skillCode": "n4_ba_conditional",
+            "title": "Syarat dengan ば",
+            "lessonSlug": "if-when-and-possible-cases",
+            "unitSlug": "n4-conditions-reasons-and-advice",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_ba_conditional"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_ba_conditional",
+            "summary": "Pelajar sintetis melatih skill katalog ini; jawaban yang dikirim dinilai secara terpisah."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "if-when-and-possible-cases",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-068",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-conditions-reasons-and-advice",
+        "catalog": [
+          {
+            "skillCode": "n4_to_conditional",
+            "title": "TO Conditional",
+            "lessonSlug": "if-when-and-possible-cases",
+            "unitSlug": "n4-conditions-reasons-and-advice",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_to_conditional"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_to_conditional",
+            "summary": "Synthetic learner is practising this catalog skill; the submitted answer is assessed separately."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "if-when-and-possible-cases",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-069",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-explanations-hearsay-and-uncertainty",
+        "catalog": [
+          {
+            "skillCode": "n4_kamoshirenai",
+            "title": "Kemungkinan dengan かもしれない",
+            "lessonSlug": "guessing-probability-and-uncertainty",
+            "unitSlug": "n4-explanations-hearsay-and-uncertainty",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_kamoshirenai"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_kamoshirenai",
+            "summary": "Pelajar sintetis melatih skill katalog ini; jawaban yang dikirim dinilai secara terpisah."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "guessing-probability-and-uncertainty",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-070",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-state-changes-and-viewpoint-shifts",
+        "catalog": [
+          {
+            "skillCode": "n4_sou",
+            "title": "Sou",
+            "lessonSlug": "becoming-seeming-and-looking",
+            "unitSlug": "n4-state-changes-and-viewpoint-shifts",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_sou"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_sou",
+            "summary": "Synthetic learner is practising this catalog skill; the submitted answer is assessed separately."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "becoming-seeming-and-looking",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-071",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-time-counting-and-schedules",
+        "catalog": [
+          {
+            "skillCode": "n5_already_mou",
+            "title": "Already Mou",
+            "lessonSlug": "before-after-and-status-checks",
+            "unitSlug": "n5-time-counting-and-schedules",
+            "trackSlug": "jlpt-n5-foundation"
+          },
+          {
+            "skillCode": "n5_not_yet_mada_te_imasen",
+            "title": "Not Yet Mada TE Imasen",
+            "lessonSlug": "before-after-and-status-checks",
+            "unitSlug": "n5-time-counting-and-schedules",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_already_mou"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_already_mou",
+            "summary": "Synthetic learner is practising this catalog skill; the submitted answer is assessed separately."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "before-after-and-status-checks",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-072",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-time-counting-and-schedules",
+        "catalog": [
+          {
+            "skillCode": "n5_not_yet_mada_te_imasen",
+            "title": "Belum dengan まだ〜ていません",
+            "lessonSlug": "before-after-and-status-checks",
+            "unitSlug": "n5-time-counting-and-schedules",
+            "trackSlug": "jlpt-n5-foundation"
+          },
+          {
+            "skillCode": "n5_before_mae_ni",
+            "title": "Sebelum dengan 前に",
+            "lessonSlug": "before-after-and-status-checks",
+            "unitSlug": "n5-time-counting-and-schedules",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_not_yet_mada_te_imasen"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_not_yet_mada_te_imasen",
+            "summary": "Pelajar sintetis melatih skill katalog ini; jawaban yang dikirim dinilai secara terpisah."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "before-after-and-status-checks",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-073",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-te-form-and-everyday-functions",
+        "catalog": [
+          {
+            "skillCode": "n5_prohibition_te_wa_ikenai",
+            "title": "Prohibition TE WA Ikenai",
+            "lessonSlug": "requests-permission-and-prohibition",
+            "unitSlug": "n5-te-form-and-everyday-functions",
+            "trackSlug": "jlpt-n5-foundation"
+          },
+          {
+            "skillCode": "n5_permission_te_mo_ii",
+            "title": "Permission TE MO II",
+            "lessonSlug": "requests-permission-and-prohibition",
+            "unitSlug": "n5-te-form-and-everyday-functions",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_prohibition_te_wa_ikenai"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_prohibition_te_wa_ikenai",
+            "summary": "Synthetic learner is practising this catalog skill; the submitted answer is assessed separately."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "requests-permission-and-prohibition",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-074",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-te-form-and-everyday-functions",
+        "catalog": [
+          {
+            "skillCode": "n5_advice_nai_hou_ga_ii",
+            "title": "Saran dengan ないほうがいい",
+            "lessonSlug": "obligation-and-better-not",
+            "unitSlug": "n5-te-form-and-everyday-functions",
+            "trackSlug": "jlpt-n5-foundation"
+          },
+          {
+            "skillCode": "n5_reason_node",
+            "title": "Alasan dengan node",
+            "lessonSlug": "reasons-and-soft-explanations",
+            "unitSlug": "n5-reasons-comparisons-and-short-reading",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_advice_nai_hou_ga_ii"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_advice_nai_hou_ga_ii",
+            "summary": "Pelajar sintetis melatih skill katalog ini; jawaban yang dikirim dinilai secara terpisah."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "obligation-and-better-not",
+            "level": 1
+          },
+          {
+            "lessonSlug": "reasons-and-soft-explanations",
+            "level": 3
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-075",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-descriptions-and-preferences",
+        "catalog": [
+          {
+            "skillCode": "n5_yori_no_hou_ga",
+            "title": "Yori NO Hou GA",
+            "lessonSlug": "likes-dislikes-skill-and-comparison",
+            "unitSlug": "n5-descriptions-and-preferences",
+            "trackSlug": "jlpt-n5-foundation"
+          },
+          {
+            "skillCode": "n5_naka_de_ichiban",
+            "title": "Naka DE Ichiban",
+            "lessonSlug": "likes-dislikes-skill-and-comparison",
+            "unitSlug": "n5-descriptions-and-preferences",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_yori_no_hou_ga"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_yori_no_hou_ga",
+            "summary": "Synthetic learner is practising this catalog skill; the submitted answer is assessed separately."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "likes-dislikes-skill-and-comparison",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-076",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-explanations-hearsay-and-uncertainty",
+        "catalog": [
+          {
+            "skillCode": "n4_hazu_da",
+            "title": "Perkiraan Beralasan dengan はずだ",
+            "lessonSlug": "guessing-probability-and-uncertainty",
+            "unitSlug": "n4-explanations-hearsay-and-uncertainty",
+            "trackSlug": "jlpt-n4-expansion"
+          },
+          {
+            "skillCode": "n4_te_shimau",
+            "title": "Hasil Tindakan dengan てしまう",
+            "lessonSlug": "gratitude-and-unintended-outcome",
+            "unitSlug": "n4-giving-receiving-and-favors",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_hazu_da"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_hazu_da",
+            "summary": "Pelajar sintetis melatih skill katalog ini; jawaban yang dikirim dinilai secara terpisah."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "guessing-probability-and-uncertainty",
+            "level": 1
+          },
+          {
+            "lessonSlug": "gratitude-and-unintended-outcome",
+            "level": 3
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-077",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-state-changes-and-viewpoint-shifts",
+        "catalog": [
+          {
+            "skillCode": "n4_rashii",
+            "title": "Rashii",
+            "lessonSlug": "becoming-seeming-and-looking",
+            "unitSlug": "n4-state-changes-and-viewpoint-shifts",
+            "trackSlug": "jlpt-n4-expansion"
+          },
+          {
+            "skillCode": "n4_te_kureru",
+            "title": "TE Kureru",
+            "lessonSlug": "giving-receiving-core",
+            "unitSlug": "n4-giving-receiving-and-favors",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_rashii"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_rashii",
+            "summary": "Synthetic learner is practising this catalog skill; the submitted answer is assessed separately."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "becoming-seeming-and-looking",
+            "level": 1
+          },
+          {
+            "lessonSlug": "giving-receiving-core",
+            "level": 3
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-078",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-comparison-quantity-and-limits",
+        "catalog": [
+          {
+            "skillCode": "n4_shika_nai",
+            "title": "Hanya dengan しか dan Bentuk Negatif",
+            "lessonSlug": "only-except-and-not-much",
+            "unitSlug": "n4-comparison-quantity-and-limits",
+            "trackSlug": "jlpt-n4-expansion"
+          },
+          {
+            "skillCode": "n4_amari_nai",
+            "title": "Tidak Terlalu dengan あまり dan Bentuk Negatif",
+            "lessonSlug": "only-except-and-not-much",
+            "unitSlug": "n4-comparison-quantity-and-limits",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_shika_nai"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_shika_nai",
+            "summary": "Pelajar sintetis melatih skill katalog ini; jawaban yang dikirim dinilai secara terpisah."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "only-except-and-not-much",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-079",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-state-changes-and-viewpoint-shifts",
+        "catalog": [
+          {
+            "skillCode": "n4_passive_form",
+            "title": "Passive Form",
+            "lessonSlug": "causative-and-passive",
+            "unitSlug": "n4-state-changes-and-viewpoint-shifts",
+            "trackSlug": "jlpt-n4-expansion"
+          },
+          {
+            "skillCode": "n4_causative_form",
+            "title": "Causative Form",
+            "lessonSlug": "causative-and-passive",
+            "unitSlug": "n4-state-changes-and-viewpoint-shifts",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_passive_form"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_passive_form",
+            "summary": "Synthetic learner is practising this catalog skill; the submitted answer is assessed separately."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "causative-and-passive",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-080",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-sequencing-and-ongoing-actions",
+        "catalog": [
+          {
+            "skillCode": "n4_ta_tokoro_da",
+            "title": "Baru Saja Selesai",
+            "lessonSlug": "after-before-and-order-of-actions",
+            "unitSlug": "n4-sequencing-and-ongoing-actions",
+            "trackSlug": "jlpt-n4-expansion"
+          },
+          {
+            "skillCode": "n4_atode",
+            "title": "Sesudah dengan あとで",
+            "lessonSlug": "after-before-and-order-of-actions",
+            "unitSlug": "n4-sequencing-and-ongoing-actions",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_ta_tokoro_da"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_ta_tokoro_da",
+            "summary": "Pelajar sintetis melatih skill katalog ini; jawaban yang dikirim dinilai secara terpisah."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "after-before-and-order-of-actions",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-081",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-descriptions-and-preferences",
+        "catalog": [
+          {
+            "skillCode": "n5_i_adjective_predicate",
+            "title": "I Adjective Predicate",
+            "lessonSlug": "i-adjective-core-usage",
+            "unitSlug": "n5-descriptions-and-preferences",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [],
+        "masteredSkillCodes": [
+          "n5_i_adjective_predicate"
+        ],
+        "recentMistakes": [],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "i-adjective-core-usage",
+            "level": 3
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "SLOT_FILL",
+          "ARRANGE_TOKEN",
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-082",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-te-form-and-everyday-functions",
+        "catalog": [
+          {
+            "skillCode": "n5_request_te_kudasai",
+            "title": "Permintaan dengan てください",
+            "lessonSlug": "requests-permission-and-prohibition",
+            "unitSlug": "n5-te-form-and-everyday-functions",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [],
+        "masteredSkillCodes": [
+          "n5_request_te_kudasai"
+        ],
+        "recentMistakes": [],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "requests-permission-and-prohibition",
+            "level": 3
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "SLOT_FILL",
+          "ARRANGE_TOKEN",
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-083",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-movement-existence-and-location",
+        "catalog": [
+          {
+            "skillCode": "n5_existence_aru",
+            "title": "Existence Aru",
+            "lessonSlug": "existence-of-things-and-people",
+            "unitSlug": "n5-movement-existence-and-location",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_existence_aru"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_existence_aru",
+            "summary": "The initial profile records this skill for review."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "existence-of-things-and-people",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "SLOT_FILL",
+          "ARRANGE_TOKEN",
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-084",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-time-counting-and-schedules",
+        "catalog": [
+          {
+            "skillCode": "n5_before_mae_ni",
+            "title": "Sebelum dengan 前に",
+            "lessonSlug": "before-after-and-status-checks",
+            "unitSlug": "n5-time-counting-and-schedules",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [],
+        "masteredSkillCodes": [
+          "n5_before_mae_ni"
+        ],
+        "recentMistakes": [],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "before-after-and-status-checks",
+            "level": 3
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "SLOT_FILL",
+          "ARRANGE_TOKEN",
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-085",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-reasons-comparisons-and-short-reading",
+        "catalog": [
+          {
+            "skillCode": "n5_choice_ni_suru",
+            "title": "Choice NI Suru",
+            "lessonSlug": "becoming-and-evaluating",
+            "unitSlug": "n5-reasons-comparisons-and-short-reading",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_choice_ni_suru"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_choice_ni_suru",
+            "summary": "The initial profile records this skill for review."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "becoming-and-evaluating",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "SLOT_FILL",
+          "ARRANGE_TOKEN",
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-086",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-intention-ability-and-experience",
+        "catalog": [
+          {
+            "skillCode": "n4_te_miru",
+            "title": "Mencoba dengan てみる",
+            "lessonSlug": "plans-intentions-and-trying",
+            "unitSlug": "n4-intention-ability-and-experience",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [],
+        "masteredSkillCodes": [
+          "n4_te_miru"
+        ],
+        "recentMistakes": [],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "plans-intentions-and-trying",
+            "level": 3
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "SLOT_FILL",
+          "ARRANGE_TOKEN",
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-087",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-sequencing-and-ongoing-actions",
+        "catalog": [
+          {
+            "skillCode": "n4_teoku",
+            "title": "Teoku",
+            "lessonSlug": "preparation-result-state-and-movement",
+            "unitSlug": "n4-sequencing-and-ongoing-actions",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_teoku"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_teoku",
+            "summary": "The initial profile records this skill for review."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "preparation-result-state-and-movement",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "SLOT_FILL",
+          "ARRANGE_TOKEN",
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-088",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-explanations-hearsay-and-uncertainty",
+        "catalog": [
+          {
+            "skillCode": "n4_kamoshirenai",
+            "title": "Kemungkinan dengan かもしれない",
+            "lessonSlug": "guessing-probability-and-uncertainty",
+            "unitSlug": "n4-explanations-hearsay-and-uncertainty",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [],
+        "masteredSkillCodes": [
+          "n4_kamoshirenai"
+        ],
+        "recentMistakes": [],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "guessing-probability-and-uncertainty",
+            "level": 3
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "SLOT_FILL",
+          "ARRANGE_TOKEN",
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-089",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-conditions-reasons-and-advice",
+        "catalog": [
+          {
+            "skillCode": "n4_nakutemo_ii",
+            "title": "Nakutemo II",
+            "lessonSlug": "necessity-prohibition-and-allowance",
+            "unitSlug": "n4-conditions-reasons-and-advice",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_nakutemo_ii"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_nakutemo_ii",
+            "summary": "The initial profile records this skill for review."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "necessity-prohibition-and-allowance",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "SLOT_FILL",
+          "ARRANGE_TOKEN",
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-090",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-state-changes-and-viewpoint-shifts",
+        "catalog": [
+          {
+            "skillCode": "n4_yasui",
+            "title": "Mudah Dilakukan dengan やすい",
+            "lessonSlug": "ease-difficulty-and-emotional-signals",
+            "unitSlug": "n4-state-changes-and-viewpoint-shifts",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [],
+        "masteredSkillCodes": [
+          "n4_yasui"
+        ],
+        "recentMistakes": [],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "ease-difficulty-and-emotional-signals",
+            "level": 3
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "SLOT_FILL",
+          "ARRANGE_TOKEN",
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-091",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-descriptions-and-preferences",
+        "catalog": [
+          {
+            "skillCode": "n5_i_adjective_noun_modifier",
+            "title": "Kata Sifat i Sebelum Kata Benda",
+            "lessonSlug": "i-adjective-core-usage",
+            "unitSlug": "n5-descriptions-and-preferences",
+            "trackSlug": "jlpt-n5-foundation"
+          },
+          {
+            "skillCode": "n5_na_adjective_noun_modifier",
+            "title": "Kata Sifat na Sebelum Kata Benda",
+            "lessonSlug": "na-adjective-core-usage",
+            "unitSlug": "n5-descriptions-and-preferences",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_na_adjective_noun_modifier"
+        ],
+        "masteredSkillCodes": [
+          "n5_i_adjective_noun_modifier"
+        ],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_na_adjective_noun_modifier",
+            "summary": "Profil awal mencatat skill ini untuk diulang."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "i-adjective-core-usage",
+            "level": 3
+          },
+          {
+            "lessonSlug": "na-adjective-core-usage",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "SLOT_FILL",
+          "ARRANGE_TOKEN",
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-092",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-descriptions-and-preferences",
+        "catalog": [
+          {
+            "skillCode": "n5_i_adjective_past",
+            "title": "I Adjective Past",
+            "lessonSlug": "adjective-past-negative-and-joining",
+            "unitSlug": "n5-descriptions-and-preferences",
+            "trackSlug": "jlpt-n5-foundation"
+          },
+          {
+            "skillCode": "n5_i_adjective_negative",
+            "title": "I Adjective Negative",
+            "lessonSlug": "adjective-past-negative-and-joining",
+            "unitSlug": "n5-descriptions-and-preferences",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_i_adjective_negative"
+        ],
+        "masteredSkillCodes": [
+          "n5_i_adjective_past"
+        ],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_i_adjective_negative",
+            "summary": "The initial profile records this skill for review."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "adjective-past-negative-and-joining",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "SLOT_FILL",
+          "ARRANGE_TOKEN",
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-093",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-time-counting-and-schedules",
+        "catalog": [
+          {
+            "skillCode": "n5_already_mou",
+            "title": "Sudah dengan もう",
+            "lessonSlug": "before-after-and-status-checks",
+            "unitSlug": "n5-time-counting-and-schedules",
+            "trackSlug": "jlpt-n5-foundation"
+          },
+          {
+            "skillCode": "n5_not_yet_mada_te_imasen",
+            "title": "Belum dengan まだ〜ていません",
+            "lessonSlug": "before-after-and-status-checks",
+            "unitSlug": "n5-time-counting-and-schedules",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_not_yet_mada_te_imasen"
+        ],
+        "masteredSkillCodes": [
+          "n5_already_mou"
+        ],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_not_yet_mada_te_imasen",
+            "summary": "Profil awal mencatat skill ini untuk diulang."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "before-after-and-status-checks",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "SLOT_FILL",
+          "ARRANGE_TOKEN",
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-094",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-te-form-and-everyday-functions",
+        "catalog": [
+          {
+            "skillCode": "n5_permission_te_mo_ii",
+            "title": "Permission TE MO II",
+            "lessonSlug": "requests-permission-and-prohibition",
+            "unitSlug": "n5-te-form-and-everyday-functions",
+            "trackSlug": "jlpt-n5-foundation"
+          },
+          {
+            "skillCode": "n5_prohibition_te_wa_ikenai",
+            "title": "Prohibition TE WA Ikenai",
+            "lessonSlug": "requests-permission-and-prohibition",
+            "unitSlug": "n5-te-form-and-everyday-functions",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_prohibition_te_wa_ikenai"
+        ],
+        "masteredSkillCodes": [
+          "n5_permission_te_mo_ii"
+        ],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_prohibition_te_wa_ikenai",
+            "summary": "The initial profile records this skill for review."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "requests-permission-and-prohibition",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "SLOT_FILL",
+          "ARRANGE_TOKEN",
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-095",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-descriptions-and-preferences",
+        "catalog": [
+          {
+            "skillCode": "n5_yori_no_hou_ga",
+            "title": "Perbandingan dengan より dan のほうが",
+            "lessonSlug": "likes-dislikes-skill-and-comparison",
+            "unitSlug": "n5-descriptions-and-preferences",
+            "trackSlug": "jlpt-n5-foundation"
+          },
+          {
+            "skillCode": "n5_naka_de_ichiban",
+            "title": "Paling di Dalam Kelompok",
+            "lessonSlug": "likes-dislikes-skill-and-comparison",
+            "unitSlug": "n5-descriptions-and-preferences",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_naka_de_ichiban"
+        ],
+        "masteredSkillCodes": [
+          "n5_yori_no_hou_ga"
+        ],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_naka_de_ichiban",
+            "summary": "Profil awal mencatat skill ini untuk diulang."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "likes-dislikes-skill-and-comparison",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "SLOT_FILL",
+          "ARRANGE_TOKEN",
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-096",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-intention-ability-and-experience",
+        "catalog": [
+          {
+            "skillCode": "n4_koto_ga_dekiru",
+            "title": "Koto GA Dekiru",
+            "lessonSlug": "ability-and-potential",
+            "unitSlug": "n4-intention-ability-and-experience",
+            "trackSlug": "jlpt-n4-expansion"
+          },
+          {
+            "skillCode": "n4_potential_form",
+            "title": "Potential Form",
+            "lessonSlug": "ability-and-potential",
+            "unitSlug": "n4-intention-ability-and-experience",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_potential_form"
+        ],
+        "masteredSkillCodes": [
+          "n4_koto_ga_dekiru"
+        ],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_potential_form",
+            "summary": "The initial profile records this skill for review."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "ability-and-potential",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "SLOT_FILL",
+          "ARRANGE_TOKEN",
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-097",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-intention-ability-and-experience",
+        "catalog": [
+          {
+            "skillCode": "n4_yotei_da",
+            "title": "Rencana dengan 予定だ",
+            "lessonSlug": "plans-intentions-and-trying",
+            "unitSlug": "n4-intention-ability-and-experience",
+            "trackSlug": "jlpt-n4-expansion"
+          },
+          {
+            "skillCode": "n4_you_to_omou",
+            "title": "Niat dengan Bentuk Volisional dan と思う",
+            "lessonSlug": "plans-intentions-and-trying",
+            "unitSlug": "n4-intention-ability-and-experience",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_you_to_omou"
+        ],
+        "masteredSkillCodes": [
+          "n4_yotei_da"
+        ],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_you_to_omou",
+            "summary": "Profil awal mencatat skill ini untuk diulang."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "plans-intentions-and-trying",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "SLOT_FILL",
+          "ARRANGE_TOKEN",
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-098",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-sequencing-and-ongoing-actions",
+        "catalog": [
+          {
+            "skillCode": "n4_nagara",
+            "title": "Nagara",
+            "lessonSlug": "while-during-and-in-the-middle",
+            "unitSlug": "n4-sequencing-and-ongoing-actions",
+            "trackSlug": "jlpt-n4-expansion"
+          },
+          {
+            "skillCode": "n4_teiru_aida_ni",
+            "title": "Teiru Aida NI",
+            "lessonSlug": "while-during-and-in-the-middle",
+            "unitSlug": "n4-sequencing-and-ongoing-actions",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_teiru_aida_ni"
+        ],
+        "masteredSkillCodes": [
+          "n4_nagara"
+        ],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_teiru_aida_ni",
+            "summary": "The initial profile records this skill for review."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "while-during-and-in-the-middle",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "SLOT_FILL",
+          "ARRANGE_TOKEN",
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-099",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-conditions-reasons-and-advice",
+        "catalog": [
+          {
+            "skillCode": "n4_tara_conditional",
+            "title": "Jika atau Ketika dengan たら",
+            "lessonSlug": "if-when-and-possible-cases",
+            "unitSlug": "n4-conditions-reasons-and-advice",
+            "trackSlug": "jlpt-n4-expansion"
+          },
+          {
+            "skillCode": "n4_ba_conditional",
+            "title": "Syarat dengan ば",
+            "lessonSlug": "if-when-and-possible-cases",
+            "unitSlug": "n4-conditions-reasons-and-advice",
+            "trackSlug": "jlpt-n4-expansion"
+          },
+          {
+            "skillCode": "n4_to_conditional",
+            "title": "Hasil yang Biasa Terjadi dengan と",
+            "lessonSlug": "if-when-and-possible-cases",
+            "unitSlug": "n4-conditions-reasons-and-advice",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_ba_conditional",
+          "n4_to_conditional"
+        ],
+        "masteredSkillCodes": [
+          "n4_tara_conditional"
+        ],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_ba_conditional",
+            "summary": "Profil awal mencatat skill ini untuk diulang."
+          },
+          {
+            "skillCode": "n4_to_conditional",
+            "summary": "Profil awal mencatat skill ini untuk diulang."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "if-when-and-possible-cases",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "SLOT_FILL",
+          "ARRANGE_TOKEN",
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-100",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-giving-receiving-and-favors",
+        "catalog": [
+          {
+            "skillCode": "n4_te_kureru",
+            "title": "TE Kureru",
+            "lessonSlug": "giving-receiving-core",
+            "unitSlug": "n4-giving-receiving-and-favors",
+            "trackSlug": "jlpt-n4-expansion"
+          },
+          {
+            "skillCode": "n4_te_morau",
+            "title": "TE Morau",
+            "lessonSlug": "giving-receiving-core",
+            "unitSlug": "n4-giving-receiving-and-favors",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_te_morau"
+        ],
+        "masteredSkillCodes": [
+          "n4_te_kureru"
+        ],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_te_morau",
+            "summary": "The initial profile records this skill for review."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "giving-receiving-core",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "SLOT_FILL",
+          "ARRANGE_TOKEN",
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-101",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-descriptions-and-preferences",
+        "catalog": [
+          {
+            "skillCode": "n5_na_adjective_predicate",
+            "title": "NA Adjective Predicate",
+            "lessonSlug": "na-adjective-core-usage",
+            "unitSlug": "n5-descriptions-and-preferences",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_na_adjective_predicate"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_na_adjective_predicate",
+            "summary": "The initial profile records this skill for review."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "na-adjective-core-usage",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "SLOT_FILL",
+          "ARRANGE_TOKEN",
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-102",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-descriptions-and-preferences",
+        "catalog": [
+          {
+            "skillCode": "n5_adjective_te_joining",
+            "title": "Sambung Kata Sifat i",
+            "lessonSlug": "adjective-past-negative-and-joining",
+            "unitSlug": "n5-descriptions-and-preferences",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_adjective_te_joining"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_adjective_te_joining",
+            "summary": "Profil awal mencatat skill ini untuk diulang."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "adjective-past-negative-and-joining",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "SLOT_FILL",
+          "ARRANGE_TOKEN",
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-103",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-te-form-and-everyday-functions",
+        "catalog": [
+          {
+            "skillCode": "n5_te_iru_progressive",
+            "title": "TE Iru Progressive",
+            "lessonSlug": "ongoing-state-and-sequencing",
+            "unitSlug": "n5-te-form-and-everyday-functions",
+            "trackSlug": "jlpt-n5-foundation"
+          },
+          {
+            "skillCode": "n5_te_iru_result_state",
+            "title": "TE Iru Result State",
+            "lessonSlug": "ongoing-state-and-sequencing",
+            "unitSlug": "n5-te-form-and-everyday-functions",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_te_iru_progressive",
+          "n5_te_iru_result_state"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_te_iru_progressive",
+            "summary": "The initial profile records this skill for review."
+          },
+          {
+            "skillCode": "n5_te_iru_result_state",
+            "summary": "The initial profile records this skill for review."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "ongoing-state-and-sequencing",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "SLOT_FILL",
+          "ARRANGE_TOKEN",
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-104",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-reasons-comparisons-and-short-reading",
+        "catalog": [
+          {
+            "skillCode": "n5_reason_kara",
+            "title": "Alasan dengan kara",
+            "lessonSlug": "reasons-and-soft-explanations",
+            "unitSlug": "n5-reasons-comparisons-and-short-reading",
+            "trackSlug": "jlpt-n5-foundation"
+          },
+          {
+            "skillCode": "n5_reason_node",
+            "title": "Alasan dengan node",
+            "lessonSlug": "reasons-and-soft-explanations",
+            "unitSlug": "n5-reasons-comparisons-and-short-reading",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_reason_kara",
+          "n5_reason_node"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_reason_kara",
+            "summary": "Profil awal mencatat skill ini untuk diulang."
+          },
+          {
+            "skillCode": "n5_reason_node",
+            "summary": "Profil awal mencatat skill ini untuk diulang."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "reasons-and-soft-explanations",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "SLOT_FILL",
+          "ARRANGE_TOKEN",
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-105",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-movement-existence-and-location",
+        "catalog": [
+          {
+            "skillCode": "n5_giving_ageru",
+            "title": "Giving Ageru",
+            "lessonSlug": "giving-and-receiving-basics",
+            "unitSlug": "n5-movement-existence-and-location",
+            "trackSlug": "jlpt-n5-foundation"
+          },
+          {
+            "skillCode": "n5_receiving_morau",
+            "title": "Receiving Morau",
+            "lessonSlug": "giving-and-receiving-basics",
+            "unitSlug": "n5-movement-existence-and-location",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_giving_ageru",
+          "n5_receiving_morau"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_giving_ageru",
+            "summary": "The initial profile records this skill for review."
+          },
+          {
+            "skillCode": "n5_receiving_morau",
+            "summary": "The initial profile records this skill for review."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "giving-and-receiving-basics",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "SLOT_FILL",
+          "ARRANGE_TOKEN",
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-106",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-state-changes-and-viewpoint-shifts",
+        "catalog": [
+          {
+            "skillCode": "n4_sou",
+            "title": "Kesan dengan そう",
+            "lessonSlug": "becoming-seeming-and-looking",
+            "unitSlug": "n4-state-changes-and-viewpoint-shifts",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_sou"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_sou",
+            "summary": "Profil awal mencatat skill ini untuk diulang."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "becoming-seeming-and-looking",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "SLOT_FILL",
+          "ARRANGE_TOKEN",
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-107",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-explanations-hearsay-and-uncertainty",
+        "catalog": [
+          {
+            "skillCode": "n4_hazu_da",
+            "title": "Hazu DA",
+            "lessonSlug": "guessing-probability-and-uncertainty",
+            "unitSlug": "n4-explanations-hearsay-and-uncertainty",
+            "trackSlug": "jlpt-n4-expansion"
+          },
+          {
+            "skillCode": "n4_rashii",
+            "title": "Rashii",
+            "lessonSlug": "becoming-seeming-and-looking",
+            "unitSlug": "n4-state-changes-and-viewpoint-shifts",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_hazu_da",
+          "n4_rashii"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_hazu_da",
+            "summary": "The initial profile records this skill for review."
+          },
+          {
+            "skillCode": "n4_rashii",
+            "summary": "The initial profile records this skill for review."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "guessing-probability-and-uncertainty",
+            "level": 1
+          },
+          {
+            "lessonSlug": "becoming-seeming-and-looking",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "SLOT_FILL",
+          "ARRANGE_TOKEN",
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-108",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-comparison-quantity-and-limits",
+        "catalog": [
+          {
+            "skillCode": "n4_shika_nai",
+            "title": "Hanya dengan しか dan Bentuk Negatif",
+            "lessonSlug": "only-except-and-not-much",
+            "unitSlug": "n4-comparison-quantity-and-limits",
+            "trackSlug": "jlpt-n4-expansion"
+          },
+          {
+            "skillCode": "n4_amari_nai",
+            "title": "Tidak Terlalu dengan あまり dan Bentuk Negatif",
+            "lessonSlug": "only-except-and-not-much",
+            "unitSlug": "n4-comparison-quantity-and-limits",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_shika_nai",
+          "n4_amari_nai"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_shika_nai",
+            "summary": "Profil awal mencatat skill ini untuk diulang."
+          },
+          {
+            "skillCode": "n4_amari_nai",
+            "summary": "Profil awal mencatat skill ini untuk diulang."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "only-except-and-not-much",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "SLOT_FILL",
+          "ARRANGE_TOKEN",
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-109",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-state-changes-and-viewpoint-shifts",
+        "catalog": [
+          {
+            "skillCode": "n4_passive_form",
+            "title": "Passive Form",
+            "lessonSlug": "causative-and-passive",
+            "unitSlug": "n4-state-changes-and-viewpoint-shifts",
+            "trackSlug": "jlpt-n4-expansion"
+          },
+          {
+            "skillCode": "n4_causative_form",
+            "title": "Causative Form",
+            "lessonSlug": "causative-and-passive",
+            "unitSlug": "n4-state-changes-and-viewpoint-shifts",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_passive_form",
+          "n4_causative_form"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_passive_form",
+            "summary": "The initial profile records this skill for review."
+          },
+          {
+            "skillCode": "n4_causative_form",
+            "summary": "The initial profile records this skill for review."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "causative-and-passive",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "SLOT_FILL",
+          "ARRANGE_TOKEN",
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-110",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-sequencing-and-ongoing-actions",
+        "catalog": [
+          {
+            "skillCode": "n4_atode",
+            "title": "Sesudah dengan あとで",
+            "lessonSlug": "after-before-and-order-of-actions",
+            "unitSlug": "n4-sequencing-and-ongoing-actions",
+            "trackSlug": "jlpt-n4-expansion"
+          },
+          {
+            "skillCode": "n4_ta_tokoro_da",
+            "title": "Baru Saja Selesai",
+            "lessonSlug": "after-before-and-order-of-actions",
+            "unitSlug": "n4-sequencing-and-ongoing-actions",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_atode",
+          "n4_ta_tokoro_da"
+        ],
+        "masteredSkillCodes": [],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_atode",
+            "summary": "Profil awal mencatat skill ini untuk diulang."
+          },
+          {
+            "skillCode": "n4_ta_tokoro_da",
+            "summary": "Profil awal mencatat skill ini untuk diulang."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "after-before-and-order-of-actions",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "SLOT_FILL",
+          "ARRANGE_TOKEN",
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-111",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-movement-existence-and-location",
+        "catalog": [
+          {
+            "skillCode": "n5_existence_aru",
+            "title": "Existence Aru",
+            "lessonSlug": "existence-of-things-and-people",
+            "unitSlug": "n5-movement-existence-and-location",
+            "trackSlug": "jlpt-n5-foundation"
+          },
+          {
+            "skillCode": "n5_existence_iru",
+            "title": "Existence Iru",
+            "lessonSlug": "existence-of-things-and-people",
+            "unitSlug": "n5-movement-existence-and-location",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_existence_iru"
+        ],
+        "masteredSkillCodes": [
+          "n5_existence_aru"
+        ],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_existence_iru",
+            "summary": "Profil awal mencatat skill ini untuk diulang."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "existence-of-things-and-people",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "SLOT_FILL",
+          "ARRANGE_TOKEN",
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-112",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-time-counting-and-schedules",
+        "catalog": [
+          {
+            "skillCode": "n5_before_mae_ni",
+            "title": "Before Mae NI",
+            "lessonSlug": "before-after-and-status-checks",
+            "unitSlug": "n5-time-counting-and-schedules",
+            "trackSlug": "jlpt-n5-foundation"
+          },
+          {
+            "skillCode": "n5_te_kara_sequence",
+            "title": "TE Kara Sequence",
+            "lessonSlug": "ongoing-state-and-sequencing",
+            "unitSlug": "n5-te-form-and-everyday-functions",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_te_kara_sequence"
+        ],
+        "masteredSkillCodes": [
+          "n5_before_mae_ni"
+        ],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_te_kara_sequence",
+            "summary": "The initial profile records this skill for review."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "before-after-and-status-checks",
+            "level": 3
+          },
+          {
+            "lessonSlug": "ongoing-state-and-sequencing",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "SLOT_FILL",
+          "ARRANGE_TOKEN",
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-113",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-te-form-and-everyday-functions",
+        "catalog": [
+          {
+            "skillCode": "n5_prohibition_te_wa_ikenai",
+            "title": "Larangan dengan てはいけない",
+            "lessonSlug": "requests-permission-and-prohibition",
+            "unitSlug": "n5-te-form-and-everyday-functions",
+            "trackSlug": "jlpt-n5-foundation"
+          },
+          {
+            "skillCode": "n5_advice_nai_hou_ga_ii",
+            "title": "Saran dengan ないほうがいい",
+            "lessonSlug": "obligation-and-better-not",
+            "unitSlug": "n5-te-form-and-everyday-functions",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_advice_nai_hou_ga_ii"
+        ],
+        "masteredSkillCodes": [
+          "n5_prohibition_te_wa_ikenai"
+        ],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_advice_nai_hou_ga_ii",
+            "summary": "Profil awal mencatat skill ini untuk diulang."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "requests-permission-and-prohibition",
+            "level": 3
+          },
+          {
+            "lessonSlug": "obligation-and-better-not",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "SLOT_FILL",
+          "ARRANGE_TOKEN",
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-114",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-reasons-comparisons-and-short-reading",
+        "catalog": [
+          {
+            "skillCode": "n5_reason_kara",
+            "title": "Reason Kara",
+            "lessonSlug": "reasons-and-soft-explanations",
+            "unitSlug": "n5-reasons-comparisons-and-short-reading",
+            "trackSlug": "jlpt-n5-foundation"
+          },
+          {
+            "skillCode": "n5_reason_node",
+            "title": "Reason Node",
+            "lessonSlug": "reasons-and-soft-explanations",
+            "unitSlug": "n5-reasons-comparisons-and-short-reading",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_reason_node"
+        ],
+        "masteredSkillCodes": [
+          "n5_reason_kara"
+        ],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_reason_node",
+            "summary": "The initial profile records this skill for review."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "reasons-and-soft-explanations",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "SLOT_FILL",
+          "ARRANGE_TOKEN",
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-115",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N5",
+        "currentLevel": "BEGINNER",
+        "currentUnitSlug": "n5-movement-existence-and-location",
+        "catalog": [
+          {
+            "skillCode": "n5_giving_ageru",
+            "title": "Giving Ageru",
+            "lessonSlug": "giving-and-receiving-basics",
+            "unitSlug": "n5-movement-existence-and-location",
+            "trackSlug": "jlpt-n5-foundation"
+          },
+          {
+            "skillCode": "n5_receiving_morau",
+            "title": "Receiving Morau",
+            "lessonSlug": "giving-and-receiving-basics",
+            "unitSlug": "n5-movement-existence-and-location",
+            "trackSlug": "jlpt-n5-foundation"
+          }
+        ],
+        "weakSkillCodes": [
+          "n5_receiving_morau"
+        ],
+        "masteredSkillCodes": [
+          "n5_giving_ageru"
+        ],
+        "recentMistakes": [
+          {
+            "skillCode": "n5_receiving_morau",
+            "summary": "Profil awal mencatat skill ini untuk diulang."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "giving-and-receiving-basics",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "SLOT_FILL",
+          "ARRANGE_TOKEN",
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-116",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-sequencing-and-ongoing-actions",
+        "catalog": [
+          {
+            "skillCode": "n4_teoku",
+            "title": "Teoku",
+            "lessonSlug": "preparation-result-state-and-movement",
+            "unitSlug": "n4-sequencing-and-ongoing-actions",
+            "trackSlug": "jlpt-n4-expansion"
+          },
+          {
+            "skillCode": "n4_tearu",
+            "title": "Tearu",
+            "lessonSlug": "preparation-result-state-and-movement",
+            "unitSlug": "n4-sequencing-and-ongoing-actions",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_tearu"
+        ],
+        "masteredSkillCodes": [
+          "n4_teoku"
+        ],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_tearu",
+            "summary": "The initial profile records this skill for review."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "preparation-result-state-and-movement",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "SLOT_FILL",
+          "ARRANGE_TOKEN",
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-117",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-sequencing-and-ongoing-actions",
+        "catalog": [
+          {
+            "skillCode": "n4_tekuru",
+            "title": "Mendekat atau Berubah dengan てくる",
+            "lessonSlug": "preparation-result-state-and-movement",
+            "unitSlug": "n4-sequencing-and-ongoing-actions",
+            "trackSlug": "jlpt-n4-expansion"
+          },
+          {
+            "skillCode": "n4_teiku",
+            "title": "Menjauh atau Berlanjut dengan ていく",
+            "lessonSlug": "preparation-result-state-and-movement",
+            "unitSlug": "n4-sequencing-and-ongoing-actions",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_teiku"
+        ],
+        "masteredSkillCodes": [
+          "n4_tekuru"
+        ],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_teiku",
+            "summary": "Profil awal mencatat skill ini untuk diulang."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "preparation-result-state-and-movement",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "SLOT_FILL",
+          "ARRANGE_TOKEN",
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-118",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-state-changes-and-viewpoint-shifts",
+        "catalog": [
+          {
+            "skillCode": "n4_yasui",
+            "title": "Yasui",
+            "lessonSlug": "ease-difficulty-and-emotional-signals",
+            "unitSlug": "n4-state-changes-and-viewpoint-shifts",
+            "trackSlug": "jlpt-n4-expansion"
+          },
+          {
+            "skillCode": "n4_nikui",
+            "title": "Nikui",
+            "lessonSlug": "ease-difficulty-and-emotional-signals",
+            "unitSlug": "n4-state-changes-and-viewpoint-shifts",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_nikui"
+        ],
+        "masteredSkillCodes": [
+          "n4_yasui"
+        ],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_nikui",
+            "summary": "The initial profile records this skill for review."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "ease-difficulty-and-emotional-signals",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "SLOT_FILL",
+          "ARRANGE_TOKEN",
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-119",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-sequencing-and-ongoing-actions",
+        "catalog": [
+          {
+            "skillCode": "n4_ta_tokoro_da",
+            "title": "Baru Saja Selesai",
+            "lessonSlug": "after-before-and-order-of-actions",
+            "unitSlug": "n4-sequencing-and-ongoing-actions",
+            "trackSlug": "jlpt-n4-expansion"
+          },
+          {
+            "skillCode": "n4_te_shimau",
+            "title": "Hasil Tindakan dengan てしまう",
+            "lessonSlug": "gratitude-and-unintended-outcome",
+            "unitSlug": "n4-giving-receiving-and-favors",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_te_shimau"
+        ],
+        "masteredSkillCodes": [
+          "n4_ta_tokoro_da"
+        ],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_te_shimau",
+            "summary": "Profil awal mencatat skill ini untuk diulang."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "after-before-and-order-of-actions",
+            "level": 3
+          },
+          {
+            "lessonSlug": "gratitude-and-unintended-outcome",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "SLOT_FILL",
+          "ARRANGE_TOKEN",
+          "FREE_RESPONSE"
+        ]
+      }
+    },
+    {
+      "profile_id": "ds02-synthetic-120",
+      "synthetic": true,
+      "personal_data": false,
+      "context": {
+        "targetLevel": "JLPT_N4",
+        "currentLevel": "JLPT_N5",
+        "currentUnitSlug": "n4-state-changes-and-viewpoint-shifts",
+        "catalog": [
+          {
+            "skillCode": "n4_passive_form",
+            "title": "Passive Form",
+            "lessonSlug": "causative-and-passive",
+            "unitSlug": "n4-state-changes-and-viewpoint-shifts",
+            "trackSlug": "jlpt-n4-expansion"
+          },
+          {
+            "skillCode": "n4_causative_form",
+            "title": "Causative Form",
+            "lessonSlug": "causative-and-passive",
+            "unitSlug": "n4-state-changes-and-viewpoint-shifts",
+            "trackSlug": "jlpt-n4-expansion"
+          }
+        ],
+        "weakSkillCodes": [
+          "n4_causative_form"
+        ],
+        "masteredSkillCodes": [
+          "n4_passive_form"
+        ],
+        "recentMistakes": [
+          {
+            "skillCode": "n4_causative_form",
+            "summary": "The initial profile records this skill for review."
+          }
+        ],
+        "lessonUnderstanding": [
+          {
+            "lessonSlug": "causative-and-passive",
+            "level": 1
+          }
+        ],
+        "allowedQuestionTypes": [
+          "SHORT_FREE_RESPONSE",
+          "SLOT_FILL",
+          "ARRANGE_TOKEN",
+          "FREE_RESPONSE"
+        ]
+      }
+    }
+  ]
+}

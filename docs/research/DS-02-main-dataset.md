@@ -1,5 +1,7 @@
 # DS-02 — Kandidat dataset utama v1
 
+Pembaruan 14 Desember 2026: ADR menandai seluruh 120 kasus v1 NEEDS_REVISION. [Kandidat revisi v2](DS-02-v2-revision.md) dan [120 kartu baru](../../research/datasets/ds-02-v2/REVIEW.md) menanggapi review tersebut. V1 dan review pengguna dipertahankan sebagai riwayat. Status dan hasil di bawah adalah snapshot penyiapan v1, bukan status review terbaru; DS-02 tetap IN_PROGRESS.
+
 Tanggal: 13 Desember 2026. Status: **IN_PROGRESS, kandidat lengkap untuk review peneliti**. DS-01 v4 telah disetujui untuk isi kasus pilot. DS-02 menghasilkan 120 kasus utama dan audit offline; persetujuan seluruh ground truth, relevansi evidence dan independensi semantik lintas split masih diperlukan sebelum task ditutup. Penelitian belum freeze.
 
 ## Scope dan artefak

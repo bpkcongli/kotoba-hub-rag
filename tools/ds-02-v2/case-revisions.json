@@ -1,0 +1,58 @@
+{
+  "schema_version": "ds02-case-revisions-v1",
+  "status": "PROPOSED_PENDING_RESEARCHER",
+  "cases": {
+    "main-042": {"rationale": "Pesan utama yang dinilai adalah membawa tas ke sekolah; berat/ringan diperlakukan sebagai modifier pendukung, bukan predikasi inti sejajar seperti murah/mahal pada main-051. Meaning40 dan skor79 dipertahankan dengan batas interpretasi ini untuk diperiksa peneliti."},
+    "main-048": {"assessment": [20,30,10], "rationale": "着ます menghilangkan tindakan mencoba pada try on; predikat utama berubah. Anchor meaning20, bukan detail pendukung meaning40; grammar/naturalness menilai kalimat yang benar-benar disampaikan."},
+    "main-051": {"assessment": [20,30,10], "rationale": "Murah menjadi mahal membalik salah satu predikasi inti yang sejajar dengan baru dan luas. Anchor meaning20 berlaku walaupun informasi lain benar."},
+    "main-053": {"assessment": [60,10,5], "rationale": "ある/いる tertukar pada dua klausa, tetapi referen, jumlah dan lokasi masih dapat dipahami. Dua penggantian verba memulihkan kalimat; naturalness5 sesuai kejanggalan yang dapat dipahami, bukan rekonstruksi besar naturalness0. Grammar10 untuk beberapa kesalahan tetap; usulan skor75 menunggu peneliti."},
+    "main-054": {"assessment": [20,30,10], "rationale": "Ayah sedang membaca berubah menjadi ayah tidak membaca. Negasi proposisi inti berubah, sehingga anchor meaning20 berlaku meskipun klausa ibu benar."},
+    "main-056": {"assessment": [20,30,10], "rationale": "Persiapan yang akan dilakukan berubah menjadi tindakan yang sedang berlangsung. Fase/waktu tindakan utama berubah; anchor meaning20."},
+    "main-059": {"assessment": [20,30,10], "rationale": "Hubungan simultan mendengarkan radio sambil memasak berubah menjadi urutan setelah mendengarkan radio. Hubungan waktu inti berubah; anchor meaning20."},
+    "main-061": {
+      "source_en": "You may use this seat. You can sit here.",
+      "source_id": "Kamu boleh memakai tempat duduk ini. Kamu bisa duduk di sini.",
+      "reference": "この席を使ってもいいです。ここに座ってもいいです。",
+      "submitted": "この席を使ってもいいです。ここに座ってもいいです。",
+      "kana": "このせきをつかってもいいです。ここにすわってもいいです。",
+      "rationale": "Konteks izin pada kalimat pertama menyelesaikan fungsi can/bisa pada kalimat kedua. Seluruh dua kalimat diterjemahkan. AMBIGUOUS berarti disambiguasi leksikal melalui konteks yang dinyatakan; tidak menyisakan ambiguitas material izin versus kemampuan. Policy UNGRADABLE tetap berlaku bila sumber aktual ambigu material."
+    },
+    "main-064": {
+      "source_en": "Because it was raining, I did not go out with my sister.",
+      "source_id": "Karena sedang hujan, saya tidak pergi keluar bersama saudara perempuan saya.",
+      "reference": "雨が降っていたから、姉と出かけませんでした。",
+      "submitted": "雨が降っていたから、妹と出かけませんでした。",
+      "kana": "あめがふっていたから、いもうととでかけませんでした。",
+      "rationale": "Hubungan sebab dinyatakan eksplisit; ketidakspesifikan yang tersisa hanya usia saudara perempuan, seperti main-062. 姉 dan 妹 sama-sama konsisten dengan sister. Tidak menambahkan kesimpulan bahwa penutur pasti tinggal di rumah. AMBIGUOUS merujuk variasi leksikal usia yang sah, bukan lingkup negasi yang tidak pasti."
+    },
+    "main-066": {
+      "source_en": "Anna says, 'If I meet Emi tomorrow, I will call you.'",
+      "source_id": "Anna berkata, 'Jika saya bertemu Emi besok, saya akan meneleponmu.'",
+      "reference": "アンナさんは「明日エミさんに会ったら、あなたに電話します」と言っています。",
+      "submitted": "アンナさんは「明日エミさんに会ったら、あなたに電話します」と言っています。",
+      "kana": "アンナさんは「あしたエミさんにあったら、あなたにでんわします」といっています。",
+      "rationale": "Speaker Anna yang eksplisit menyelesaikan rujukan I/saya dan pelaku menelepon. Seluruh ujaran dan klausa Anna says diterjemahkan. AMBIGUOUS menguji pemetaan sudut pandang melalui konteks ujaran yang tersedia, bukan menerima antecedent berbeda tanpa dasar. たら tetap target; と言う adalah bahasa pendamping, tidak dipaksakan sebagai satu-satunya bentuk terjemahan. Prasyarat ujaran beririsan dengan pilot dan perlu review split ulang, bukan dianggap family baru yang independen otomatis."
+    },
+    "main-067": {
+      "source_en": "Hana says, 'If Yui helps me, I will finish early.'",
+      "source_id": "Hana berkata, 'Jika Yui membantu saya, saya akan selesai lebih awal.'",
+      "reference": "ハナさんは「ユイさんが私を手伝えば、私は早く終わります」と言っています。",
+      "submitted": "ハナさんは「ユイさんが私を手伝えば、私は早く終わります」と言っています。",
+      "kana": "ハナさんは「ユイさんがわたしをてつだえば、わたしははやくおわります」といっています。",
+      "rationale": "Speaker Hana menetapkan penerima bantuan dan pihak yang selesai lebih awal. Seluruh klausa Hana says ikut diterjemahkan. AMBIGUOUS menguji pemetaan pronomina dalam ujaran bersyarat yang dapat diselesaikan dari konteks eksplisit; bukan ambiguitas peran material yang tetap tidak terselesaikan. ば tetap target, ujaran bahasa pendamping; irisan prasyarat ujaran dengan pilot memerlukan review split ulang."
+    },
+    "main-068": {
+      "source_en": "Yui says, 'When Haru calls me, I laugh.'",
+      "source_id": "Yui berkata, 'Ketika Haru menelepon saya, saya tertawa.'",
+      "reference": "ユイさんは「ハルさんが私に電話すると、私は笑います」と言っています。",
+      "submitted": "ユイさんは「ハルさんが私に電話すると、私は笑います」と言っています。",
+      "kana": "ユイさんは「ハルさんがわたしにでんわすると、わたしはわらいます」といっています。",
+      "rationale": "Speaker Yui menetapkan penerima telepon dan pihak yang tertawa. Seluruh Yui says diterjemahkan. AMBIGUOUS berarti pemetaan sudut pandang lewat konteks ujaran eksplisit; tidak menyisakan dua pelaku tertawa yang belum pasti. と kondisional tetap target, ujaran bahasa pendamping; irisan prasyarat dengan pilot dicatat untuk review split ulang."
+    },
+    "main-075": {"assessment": [20,30,10], "rationale": "Arah merah lebih murah daripada biru terbalik menjadi biru lebih murah daripada merah. Proposisi inti berubah; anchor meaning20 meskipun superlatif hijau benar."},
+    "main-079": {"assessment": [20,30,10], "rationale": "Pemberi perintah dan pihak yang lembur tertukar. Anchor meaning20 secara eksplisit mencakup perubahan peran; klausa pujian yang benar tidak menghapus pembalikan ini."},
+    "main-080": {"assessment": [20,30,10], "rationale": "Baru selesai mencuci menjadi baru mulai mencuci. Fase waktu kejadian utama berubah; anchor meaning20 meskipun urutan membereskan lalu menelepon balik benar."},
+    "main-084": {"recommend_difficulty": "STANDARD", "rationale": "Preferensi harder hanya pada note normalize, bukan input recommend. Snapshot mastered tanpa weak mendukung reinforcement; STANDARD dan STRETCH adalah alternatif pedagogis yang sah, tidak memaksa STRETCH dari preferensi tersembunyi dan tidak menambah chaining."},
+    "main-088": {"recommend_difficulty": "STANDARD", "rationale": "Preferensi menantang hanya pada note normalize. Recommend memakai snapshot mastered tanpa weak: STANDARD maupun STRETCH dapat sah; difficulty bukan kewajiban DTO dan tidak bergantung pada note atau keluaran normalize."}
+  }
+}

@@ -46,7 +46,7 @@ export default tseslint.config(
     },
   },
   {
-    files: ['tools/ds-01/**/*.mjs', 'tools/ds-02/**/*.mjs'],
+    files: ['tools/ds-01/**/*.mjs', 'tools/ds-02/**/*.mjs', 'tools/ds-02-v2/**/*.mjs'],
     languageOptions: { globals: { structuredClone: 'readonly' } },
   },
   {
@@ -54,6 +54,7 @@ export default tseslint.config(
       'tools/data-01/**/*.mjs',
       'tools/ds-01/**/*.mjs',
       'tools/ds-02/**/*.mjs',
+      'tools/ds-02-v2/**/*.mjs',
       'tools/eval-01/**/*.mjs',
       'tools/test-01/**/*.mjs',
       'tools/test-02/**/*.mjs',

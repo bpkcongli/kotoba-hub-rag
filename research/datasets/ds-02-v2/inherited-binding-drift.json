@@ -1,0 +1,29 @@
+{
+  "schema_version": "ds02-inherited-binding-audit-v1",
+  "status": "HISTORICAL_V1_BINDINGS_STALE_NEW_V2_BINDINGS_EXPLICIT",
+  "historical_manifest": "research/datasets/ds-02-v1/manifest.json",
+  "historical_manifest_sha256": "09c8cfbc410f2e3aa6f9fafe12914d31e5b6f63b4d9f7fc94f57ed4d9afa6a1b",
+  "action": "Preserve historical v1 unchanged; bind current inputs explicitly in v2. This is not a repair of historical v1 verification.",
+  "files": [
+    {
+      "path": "research/datasets/ds-02-v1/quota-decision.json",
+      "historical_manifest_sha256": "f83f9cccaee262f13a172acd9a8a2ffbc88a1c11cf7b35c80c4a4c31e1e6b439",
+      "current_sha256": "fa681691b2cbb70ed1fbb8f21e5b4ea0112ed9aaaa976681627be9f75ad46345"
+    },
+    {
+      "path": "tools/ds-02/build.mjs",
+      "historical_manifest_sha256": "87bdf3dd764865a6e942ee48093111ee611ff6c722f64cf99b05db832d694dca",
+      "current_sha256": "0fbb44ed31e7b338dc16b26338f97bcda8eb310486ccc7aa1783e323e5931b17"
+    },
+    {
+      "path": "tools/ds-02/dataset.mjs",
+      "historical_manifest_sha256": "69beba46e9f795d45913e4147f03ce114828a9673f5a1f3e8ee0d2cf06269dbf",
+      "current_sha256": "c516e24c1bc224b9bbc874d4fe3611f2ef74d457fc49b68648b5a7936acf16e7"
+    },
+    {
+      "path": "tools/ds-02/dataset.test.mjs",
+      "historical_manifest_sha256": "3989b2a4ef72104177c37f3d81b50f0c0e56a44958a5716aa0dd415e1192be32",
+      "current_sha256": "4b972f9ae865428f0ed9c65245ce33e9768fd09079ad9968a4559db218128817"
+    }
+  ]
+}

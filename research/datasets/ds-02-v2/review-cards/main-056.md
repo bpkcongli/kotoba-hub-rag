@@ -1,0 +1,294 @@
+# main-056 (DS-02 v2)
+
+Status: PENDING review peneliti. Use case: ANSWER_EVALUATION; complexity: COMPLEX; level/locale: JLPT_N4/id.
+
+Family: lesson-family:plans-intentions-and-trying+preparation-result-state-and-movement. Primary: CANDIDATE_PENDING_FREEZE.
+
+Alasan complexity: Persiapan yang akan dilakukan berubah menjadi kegiatan berlangsung; perlu memeriksa jadwal, waktu dan aspek.
+
+[Indeks review](../REVIEW.md) | [Keputusan v2](../review.json) | [Review ADR v1](../prior-review.json) | [Jejak revisi](../revisions.json)
+
+## Tanggapan review sebelumnya
+
+Persiapan yang akan dilakukan berubah menjadi tindakan yang sedang berlangsung. Fase/waktu tindakan utama berubah; anchor meaning20.
+
+Catatan ground truth ADR v1:
+
+REVISI: rencana menyalin sebagai persiapan berubah menjadi kegiatan menyalin yang sedang berlangsung. Fase/waktu tindakan utama berubah; usulkan meaning20/final49, bukan40/79.
+
+## evaluate: input runtime
+
+```json
+{
+  "context": {
+    "targetLevel": "JLPT_N4",
+    "currentLevel": "JLPT_N5",
+    "currentUnitSlug": "n4-sequencing-and-ongoing-actions",
+    "catalog": [
+      {
+        "skillCode": "n4_teoku",
+        "title": "Persiapan dengan ておく",
+        "lessonSlug": "preparation-result-state-and-movement",
+        "unitSlug": "n4-sequencing-and-ongoing-actions",
+        "trackSlug": "jlpt-n4-expansion"
+      },
+      {
+        "skillCode": "n4_yotei_da",
+        "title": "Rencana dengan 予定だ",
+        "lessonSlug": "plans-intentions-and-trying",
+        "unitSlug": "n4-intention-ability-and-experience",
+        "trackSlug": "jlpt-n4-expansion"
+      }
+    ],
+    "weakSkillCodes": [
+      "n4_teoku"
+    ],
+    "masteredSkillCodes": [],
+    "recentMistakes": [
+      {
+        "skillCode": "n4_teoku",
+        "summary": "Pelajar sintetis melatih skill katalog ini; jawaban yang dikirim dinilai secara terpisah."
+      }
+    ],
+    "lessonUnderstanding": [
+      {
+        "lessonSlug": "preparation-result-state-and-movement",
+        "level": 1
+      },
+      {
+        "lessonSlug": "plans-intentions-and-trying",
+        "level": 3
+      }
+    ],
+    "allowedQuestionTypes": [
+      "FREE_RESPONSE"
+    ]
+  },
+  "language": {
+    "instructionLocale": "id",
+    "feedbackLocale": "id",
+    "translationLocale": "id"
+  },
+  "metadata": {
+    "requestId": "91000000-0000-4000-8000-000000000112"
+  },
+  "question": {
+    "skillCode": "n4_teoku",
+    "questionType": "FREE_RESPONSE",
+    "promptLanguage": "ID",
+    "answerLanguage": "JA",
+    "sourceSentence": "Rapat dijadwalkan besok, jadi saya akan menggandakan materi hari ini sebagai persiapan.",
+    "referenceAnswer": "明日は会議の予定なので、今日資料をコピーしておきます。"
+  },
+  "userAnswer": {
+    "rawInputRomaji": "",
+    "normalizedKana": "あしたはかいぎのよていなので、きょうしりょうをコピーしています。",
+    "normalizedKanji": "明日は会議の予定なので、今日資料をコピーしています。"
+  }
+}
+```
+
+Expected: DOMAIN_VALID_SUCCESS. Route usulan: DEEP. Persiapan yang akan dilakukan berubah menjadi tindakan yang sedang berlangsung. Fase/waktu tindakan utama berubah; anchor meaning20. Label FAST/DEEP tetap kandidat kebutuhan evidence per operasi; tidak dituning dari hasil main.
+
+### Ground truth
+
+Reference dan requirements berikut untuk evaluator. Reference soal dalam input domain adalah contoh terjemahan; kunci dataset, assessment dan catatan review tidak dikirim ke runtime.
+
+```json
+{
+  "operation": "evaluate",
+  "requirements": [
+    "Persiapan yang akan dilakukan berubah menjadi tindakan yang sedang berlangsung. Fase/waktu tindakan utama berubah; anchor meaning20.",
+    "Acuan anchor: UC-02 v3 policy.json dan gradingInstructions; materialSourceAmbiguity tetap UNGRADABLE, feedback mengikuti locale, reference hanya contoh non-eksklusif."
+  ],
+  "reference": {
+    "expected_numeric_score": 49,
+    "expected_is_correct": false,
+    "assessment": {
+      "meaning": 20,
+      "grammar": 30,
+      "naturalness": 10
+    },
+    "equivalent_submitted_answers": [
+      "明日は会議の予定なので、今日資料をコピーしています。",
+      "あしたはかいぎのよていなので、きょうしりょうをコピーしています。"
+    ],
+    "reference_answer_role": "NON_EXHAUSTIVE_EXAMPLE"
+  },
+  "rubric_id": "evaluate-v1"
+}
+```
+
+### Qrels
+
+23 sumber dari 2 chunk eligible; 7 gain positif dan 16 gain 0. V1: 2 judgment; v2: 23. Seluruh gain v2 adalah usulan berbantuan AI yang menunggu adjudikasi peneliti. Lengkap secara universe bukan berarti sudah tervalidasi manusia.
+
+Gain 2 = definisi skill utama; gain 1 = evidence pendukung; gain 0 = sumber yang dinilai tidak membantu kebutuhan kasus ini. Alasan disusun dari isi sumber, bukan metadata lesson saja. Periksa juga sumber yang diberi 0. Sumber yang tidak tercantum tetap UNJUDGED (gain null), bukan otomatis 0. Guidance resmi terpisah dari denominator silabus.
+
+Filter aktual dan daftar source/chunk lengkap: [qrels-universes.json](../qrels-universes.json). Evaluate memakai locale ID dan skill utama soal. Sumber pendamping yang berada di chunk eligible tetap dinilai menurut kebutuhan isi kasus.
+
+#### Evidence gain positif
+
+##### Gain 1: kotobahub:lesson_content_blocks:2f6ef3bf-eb75-5efb-b1b5-7f69fad7994c:id
+
+Usulan v2 menunggu adjudikasi peneliti. Terapkan usulan gain 1 dari review ADR v1: Struktur/contoh: Kata kerja bentuk te + おきます 読んでおきます | Kata kerja bentuk te + おく 読む → 読んでおく Bentuk/contoh membantu penalaran pola yang diminta; gain1 sebagai pendukung dapat dipertahankan.
+
+Sumber ID, lesson preparation-result-state-and-movement; checksum 688775cd576853c1ea51491eca74612a338173116a50bd2b93d1de5d44551abd. [Katalog sumber](../SOURCES.md#source-d5401d53c70246839db0).
+
+```json
+{
+  "skillCode": "n4_teoku",
+  "ALL": null,
+  "POLITE": "<p>Kata kerja bentuk te + おきます<br>読んでおきます</p>",
+  "STANDARD": "<p>Kata kerja bentuk te + おく<br>読む → 読んでおく</p>"
+}
+```
+
+##### Gain 1: kotobahub:lesson_content_blocks:3d37d700-88c8-5546-8407-19a1a775fe76:id
+
+Usulan v2 menunggu adjudikasi peneliti. Teks mendukung n4_teoku: Contoh Jepang memperagakan n4_teoku, n5_request_te_kudasai, n5_reason_node. Isi yang ditinjau: まだ使うので、電気はつけておいてください。
+
+Sumber ID, lesson preparation-result-state-and-movement; checksum 10d614dd2be0446ad9840c51a24f186dae1b83fd602d6bf4f3415a718319a219. [Katalog sumber](../SOURCES.md#source-0f3f71deab9c993fe632).
+
+```json
+{
+  "japaneseSentence": "<p>まだ使うので、電気はつけておいてください。</p>",
+  "translation": "<p>Lampunya masih diperlukan, jadi tolong biarkan menyala.</p>"
+}
+```
+
+##### Gain 1: kotobahub:lesson_content_blocks:5f99dbeb-7273-53c7-a463-1d71dae13ca6:id
+
+Usulan v2 menunggu adjudikasi peneliti. Teks mendukung n4_teoku: Contoh Jepang memperagakan n4_teoku, n5_before_mae_ni. Isi yang ditinjau: 会議の前に資料を読んでおきます。
+
+Sumber ID, lesson preparation-result-state-and-movement; checksum e62ed91f72c5882063c3bc28a99181cc1dca0b648c7972b0331dadd1fd7da6ac. [Katalog sumber](../SOURCES.md#source-c2406c861cbcd1c1b240).
+
+```json
+{
+  "japaneseSentence": "<p>会議の前に資料を読んでおきます。</p>",
+  "translation": "<p>Saya akan membaca materinya sebelum rapat agar siap.</p>"
+}
+```
+
+##### Gain 1: kotobahub:lesson_content_blocks:8d97b003-8cbb-51cd-81aa-7af70f6283f2:id
+
+Usulan v2 menunggu adjudikasi peneliti. Teks mendukung n4_teoku: Casual contractions. Uraian membahas n4_teoku. Isi yang ditinjau: In casual speech, ておく becomes とく and でおく becomes どく: 買っておく → 買っとく; 読んでおく → 読んどく. Use the full form in formal situations. The request 置いておいて can become 置いといて.
+
+Sumber ID, lesson preparation-result-state-and-movement; checksum 5dd6d2921f24a13b57dec927e6c521fb2b148de57a0a6b839097de71cb59515b. [Katalog sumber](../SOURCES.md#source-171b15cee48c9addc154).
+
+```json
+{
+  "body": "<p>Dalam percakapan santai, ておく menjadi とく dan でおく menjadi どく: 買っておく → 買っとく; 読んでおく → 読んどく. Gunakan bentuk lengkap dalam situasi formal. Permintaan 置いておいて dapat menjadi 置いといて.</p>",
+  "title": "Bentuk singkat dalam percakapan santai"
+}
+```
+
+##### Gain 1: kotobahub:lesson_content_blocks:9afa14f6-43c2-5a68-83e7-e14b297e0cf4:id
+
+Usulan v2 menunggu adjudikasi peneliti. Teks mendukung n4_teoku: Prepare, describe a result, and follow a change. Uraian membahas n4_teoku, n4_tearu, n4_teiku, n4_tekuru. Isi yang ditinjau: Japanese distinguishes doing something in advance, describing a state left by an intentional action, and following movement or change from a reference point. Compare what someone does with what is already ready.
+
+Sumber ID, lesson preparation-result-state-and-movement; checksum 33933b7d8863886950174163772bc407b1c02364ccd03f79ddacea0375400c41. [Katalog sumber](../SOURCES.md#source-815ccc575e674a252d66).
+
+```json
+{
+  "body": "<p>Bahasa Jepang membedakan tindakan persiapan, keadaan hasil tindakan yang disengaja, serta gerakan atau perubahan dari suatu titik acuan. Bandingkan tindakan seseorang dengan hal yang sudah siap.</p>",
+  "title": "Bersiap, menjelaskan hasil, dan mengikuti perubahan"
+}
+```
+
+##### Gain 1: kotobahub:lesson_content_blocks:afbcd9b3-b3fd-5481-a17b-bbd19cf770e3:id
+
+Usulan v2 menunggu adjudikasi peneliti. Terapkan usulan gain 1 dari review ADR v1: Menjelaskan tindakan untuk keperluan nanti atau sengaja membiarkan suatu keadaan. Teks Melakukan sesuatu untuk nanti: Gunakan bentuk te + おく untuk melakukan sesuatu demi keperluan nanti. Pola ini juga menyatakan sengaja membiarkan sesuatu dalam keadaan semula. Tujuannya dapat disebutkan atau dipahami dari situasi. Sumber eligible, terpetakan, dan sesuai level/locale/skill; saat ini belum tercantum dalam qrels operasi.
+
+Sumber ID, lesson preparation-result-state-and-movement; checksum 269a8368a4363884f83f01d6b7befe6e65c832a2c9c3a7303180431612765b88. [Katalog sumber](../SOURCES.md#source-a9dbf97667b298536833).
+
+```json
+{
+  "body": "<p>Gunakan bentuk te + おく untuk melakukan sesuatu demi keperluan nanti. Pola ini juga menyatakan sengaja membiarkan sesuatu dalam keadaan semula. Tujuannya dapat disebutkan atau dipahami dari situasi.</p>",
+  "title": "Melakukan sesuatu untuk nanti"
+}
+```
+
+##### Gain 2: kotobahub:skills:7fccf0b5-934d-5655-bc53-4363d20d08ef:id
+
+Usulan v2 menunggu adjudikasi peneliti. Terapkan usulan gain 2 dari review ADR v1: Definisi: Melakukan sesuatu sebagai persiapan untuk nanti, atau membiarkan keadaan tetap seperti semula, dengan bentuk te + おく. Definisi menjelaskan fungsi skill yang diperlukan dalam kasus ini; gain2 mengikuti definisi lokal evidence-map, bukan skor kualitas retrieval.
+
+Sumber ID, lesson preparation-result-state-and-movement; checksum e745d201382d3bb689d667b2b0fd7be70a0594e2ef62e67164edfc52644e2e44. [Katalog sumber](../SOURCES.md#source-ea125da859ce54fbbbf5).
+
+```json
+{
+  "canonical": {
+    "grammar": {
+      "pattern": "Teoku",
+      "register": "GENERAL",
+      "bunproLevel": "N4",
+      "structureLines": [
+        "Teoku"
+      ]
+    }
+  },
+  "canonical_language": "JA with source EN metadata",
+  "localized": {
+    "title": "Persiapan dengan ておく",
+    "description": "Melakukan sesuatu sebagai persiapan untuk nanti, atau membiarkan keadaan tetap seperti semula, dengan bentuk te + おく.",
+    "grammar": {
+      "meaning": "Melakukan sesuatu sebagai persiapan untuk nanti, atau membiarkan keadaan tetap seperti semula, dengan bentuk te + おく."
+    }
+  },
+  "localized_language": "ID"
+}
+```
+
+#### Evidence gain 0
+
+Teks asli tersedia melalui tautan tiap sumber. Semua baris berikut adalah keputusan usulan eksplisit yang perlu diperiksa, bukan pengisian otomatis untuk sumber yang belum dibaca.
+
+| Sumber | Alasan usulan gain 0 |
+| --- | --- |
+| [kotobahub:lesson_content_blocks:0dbfcd2f-d062-5dc7-96ec-9abbf811c40e:id](../SOURCES.md#source-a0c6e8ad3463ab112b9d) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_tearu, bukan fungsi skill yang diperlukan pada operasi ini: Aturan bentuk untuk n4_tearu: Transitive verbて + あります 地図が貼ってあります Transitive verbて + ある 地図が貼ってある |
+| [kotobahub:lesson_content_blocks:226bc411-05df-5f1e-8c3b-af87f825f465:id](../SOURCES.md#source-e7bd341f01668da40fa1) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_tekuru, bukan fungsi skill yang diperlukan pada operasi ini: Aturan bentuk untuk n4_tekuru: Verbて + きます / きました 走ってきます / 慣れてきました Verbて + くる / きた 走ってくる / 慣れてきた |
+| [kotobahub:lesson_content_blocks:49cb61d9-88ed-54b7-8fca-6eafffe1aeb4:id](../SOURCES.md#source-cdd7c75b1e8bd1fba266) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_teiku, bukan fungsi skill yang diperlukan pada operasi ini: Contoh Jepang memperagakan n4_teiku. Isi yang ditinjau: ここから駅まで歩いていきます。 |
+| [kotobahub:lesson_content_blocks:60641636-d036-57c3-a155-09e576f7f51a:id](../SOURCES.md#source-431460a6acf7867cbed8) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_tekuru, bukan fungsi skill yang diperlukan pada operasi ini: Contoh Jepang memperagakan n4_tekuru. Isi yang ditinjau: 妹がこちらへ走ってきます。 |
+| [kotobahub:lesson_content_blocks:77ffbe27-0319-5e01-b892-03afbdb070d1:id](../SOURCES.md#source-feba7cd6ac9b6004f346) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_teiku, bukan fungsi skill yang diperlukan pada operasi ini: Contoh Jepang memperagakan n4_teiku. Isi yang ditinjau: これから、町の人口は少しずつ増えていきます。 |
+| [kotobahub:lesson_content_blocks:8ef65753-f978-5267-ba21-fd0e902e98e6:id](../SOURCES.md#source-2429b5043fb169d9bdcf) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_tearu, bukan fungsi skill yang diperlukan pada operasi ini: Contoh Jepang memperagakan n4_tearu. Isi yang ditinjau: 会議室には、いすが十脚並べてあります。 |
+| [kotobahub:lesson_content_blocks:941a8f99-c041-5f6e-b1ed-5d504f46bc1f:id](../SOURCES.md#source-d1730da539c52ec19544) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_teiku, bukan fungsi skill yang diperlukan pada operasi ini: Aturan bentuk untuk n4_teiku: Verbて + いきます 増えていきます Verbて + いく 歩いていく |
+| [kotobahub:lesson_content_blocks:97e65c61-c6e3-5343-ad02-6c44d6c240b6:id](../SOURCES.md#source-8cf3d795339826b28abf) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_tearu, bukan fungsi skill yang diperlukan pada operasi ini: Contoh Jepang memperagakan n4_tearu. Isi yang ditinjau: 入口に地図が貼ってあります。 |
+| [kotobahub:lesson_content_blocks:ae6adbb0-43c3-55b2-9995-6e9dc07883ff:id](../SOURCES.md#source-c596071413afc0b84e92) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_tekuru, n5_becoming_ni_naru_ku_naru, bukan fungsi skill yang diperlukan pada operasi ini: Contoh Jepang memperagakan n4_tekuru, n5_becoming_ni_naru_ku_naru. Isi yang ditinjau: 少し寒くなってきました。 |
+| [kotobahub:lesson_content_blocks:b4139a3c-a88b-549a-bbce-f61e6e9ae5fb:id](../SOURCES.md#source-491426d86f3009185641) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_tearu, n5_te_iru_result_state, bukan fungsi skill yang diperlukan pada operasi ini: What is already in place. Uraian membahas n4_tearu, n5_te_iru_result_state. Isi yang ditinjau: Use a transitive verb in the te-form + ある for a state resulting from an intentional action. A transitive verb describes an action done to something, such as 貼る, to put something up. が focuses on the resulting state; を is also possible when describing preparations. Do not replace every ている with てある: the intentional action and its remaining result matter. |
+| [kotobahub:lesson_content_blocks:c2479260-db92-5bdd-803a-958b57d3d714:id](../SOURCES.md#source-27b54fc4995c4ce5c52d) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_teiku, bukan fungsi skill yang diperlukan pada operasi ini: Away and onward. Uraian membahas n4_teiku. Isi yang ditinjau: Verbて + いく can describe movement away from a reference point, often the speaker. With change, it follows development from that point onward. Not every use means physically walking away. |
+| [kotobahub:lesson_content_blocks:e705351f-dd69-54c7-ba14-b34de8e61ba3:id](../SOURCES.md#source-f0c7637effac051e8156) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_tekuru, bukan fungsi skill yang diperlukan pada operasi ini: Contoh Jepang memperagakan n4_tekuru. Isi yang ditinjau: この町で一年暮らして、生活に慣れてきました。 |
+| [kotobahub:lesson_content_blocks:fdd41d6f-e570-59b7-a48f-7cb505e79da1:id](../SOURCES.md#source-fbf8d697219e1e1c17eb) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_tekuru, n4_teiku, bukan fungsi skill yang diperlukan pada operasi ini: Toward us and up to now. Uraian membahas n4_tekuru, n4_teiku. Isi yang ditinjau: Verbて + くる can describe movement toward a reference point, or going to do something and returning. With change, it follows development up to the reference point, often now, or a change beginning to become noticeable. Compare これから増えていく, increase from now onward, with 今まで増えてきた, increase leading up to now. |
+| [kotobahub:skills:2f15d59a-a5f1-5145-b8a7-7dfc66e21b8f:id](../SOURCES.md#source-04cf65cc97add076ccb9) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_tekuru, bukan fungsi skill yang diperlukan pada operasi ini: Definisi skill Tekuru: Describe movement toward the speaker or change leading up to a reference point, using the te-form + くる.. Identitas fungsi berasal dari isi definisi skill ini. |
+| [kotobahub:skills:cbfefe80-324d-57cf-a693-e25f974ae088:id](../SOURCES.md#source-8efde280838e4e548025) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_teiku, bukan fungsi skill yang diperlukan pada operasi ini: Definisi skill Teiku: Describe movement away or development onward from a reference point, using the te-form + いく.. Identitas fungsi berasal dari isi definisi skill ini. |
+| [kotobahub:skills:d33ee947-6a60-523d-864c-9574603220e0:id](../SOURCES.md#source-cbb7bfcd66c2233243af) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_tearu, bukan fungsi skill yang diperlukan pada operasi ini: Definisi skill Tearu: Describe a state resulting from an intentional action using a transitive verb in the te-form + ある.. Identitas fungsi berasal dari isi definisi skill ini. |
+
+#### Evidence pendamping di luar filter runtime
+
+Sesuai keputusan pengguna 14 Desember 2026, filter evaluate tetap. Evidence berikut dari review ADR disimpan untuk penilaian pedagogis, terpisah dari universe dan denominator retrieval. Sumber ini tidak dianggap gain 0.
+
+- Usulan ADR gain 1: [kotobahub:lesson_content_blocks:75b27661-fadc-52e1-bc5f-a5d60b4835ff:id](../SOURCES.md#source-532e25cd9744abfc0f9c). Membedakan rencana terjadwal dari niat yang masih dipikirkan. Teks Rencana dalam jadwal: 予定だ menyatakan rencana yang sudah dijadwalkan atau diatur. Letakkan kata kerja bentuk biasa nonlampau sebelum 予定, atau hubungkan kata benda dengan の. Jadwal keberangkatan, janji, atau susunan perjalanan yang sudah disepakati memberi konteks yang sesuai untuk bentuk ini. Bedakan niat yang sedang dipikirkan dengan tanggal atau kegiatan yang sudah masuk jadwal. Gunakan 予定でした untuk menyampaikan rencana pada masa lalu; kejadian sebenarnya dapat berbeda dari rencana tersebut. Sumber eligible, terpetakan, dan sesuai level/locale/skill; saat ini belum tercantum dalam qrels operasi.
+
+```json
+{
+  "body": "<p>予定だ menyatakan rencana yang sudah dijadwalkan atau diatur. Letakkan kata kerja bentuk biasa nonlampau sebelum 予定, atau hubungkan kata benda dengan の. Jadwal keberangkatan, janji, atau susunan perjalanan yang sudah disepakati memberi konteks yang sesuai untuk bentuk ini. Bedakan niat yang sedang dipikirkan dengan tanggal atau kegiatan yang sudah masuk jadwal. Gunakan 予定でした untuk menyampaikan rencana pada masa lalu; kejadian sebenarnya dapat berbeda dari rencana tersebut.</p>",
+  "title": "Rencana dalam jadwal"
+}
+```
+
+## Split semantics
+
+Catatan ADR v1:
+
+TIDAK DITEMUKAN DUPLIKASI MAKNA LANGSUNG dalam pembandingan input/reference/note DS-01 v1, v2, v3, v4; bukan bukti statistik independensi. Sumber, contoh reference dan submitted dibandingkan dengan pilot-009–016 pada v1–v4. Tidak ditemukan terjemahan/parafrasa proposisi pilot; partikel dasar, kopula, atau negasi yang muncul sebagai prasyarat tidak otomatis menjadi target pedagogis yang diulang. Family lesson-family:plans-intentions-and-trying+preparation-result-state-and-movement tetap memerlukan adjudikasi manusia dan keputusan dependensi 45 tuple/11 kelompok lesson pada EXP-02.
+
+Tanggapan v2:
+
+Catatan perbandingan peneliti pada v1 dipertahankan sebagai bukti review sebelumnya, bukan approval v2 atau bukti independensi statistik. Dependensi family masih menunggu EXP-02.
+
+Audit otomatis memeriksa ID, katalog lesson, family, proyeksi input dan reference terhadap seluruh versi pilot. Audit ini tidak membuktikan tidak ada parafrasa atau pola setara. Periksa overlap proposisi/target/prasyarat secara manual.
+
+Main tetap 45 tuple family dan 11 kelompok lesson terhubung. Keputusan dependensi/analisis family menunggu EXP-02; 120 ID tidak berarti 120 family independen.
+
+## Keputusan peneliti
+
+Isi baris main-056 pada [review.json](../review.json): status, reviewer, reviewed_at, ground_truth_approved, qrels_approved, split_semantics_approved dan notes. Keputusan v1 tidak dipindahkan sebagai approval v2. Koreksi konten/label melalui versi dan binding baru sebelum persetujuan, lalu jalankan npm run ds02:v2:check. Review 120 kartu adalah review dataset sebelum main; sampling 20% menilai keluaran main pada tahap berikutnya.
