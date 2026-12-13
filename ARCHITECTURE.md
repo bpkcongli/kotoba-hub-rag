@@ -1,5 +1,7 @@
 # Architecture — KotobaHub RAG
 
+[DS-02 v1, 13 Desember 2026](docs/research/DS-02-main-dataset.md) menambahkan kandidat dataset utama dan tooling offline pada `tools/ds-02`, dengan 120 kasus/160 input operasi terikat corpus `uc-02-rubric-v3`. Kuota pengguna 60 N5/60 N4 dipenuhi per sel; EN/ID 60/60 dan desain ekstrem valid masih usulan. Payload runtime dipisahkan dari label/reference evaluator; normalize/recommend memakai snapshot tetap tanpa chaining. Manifest mengikat 156 artefak/sumber, termasuk kartu review, kontrak, empat versi pilot dan sampling 360 parent/480 child. Sebelas test dan 2.400 validasi input offline lulus; seluruh 120 keputusan peneliti, qrels final, audit semantik dan keputusan atas 11 kelompok lesson terhubung masih pending. DS-02 IN_PROGRESS; loader/default runtime/runner tetap pada pilot, tanpa main run, tuning, indexing atau freeze.
+
 [Penutupan EVAL-02, 13 Desember 2026](docs/research/EVAL-02-closure.md): **DONE**
 untuk instrumen, kalibrasi pilot yang diterima dan handoff analisis. EVAL-02A/B
 sudah selesai; instrumen v2 dan bukti ICC Q 0,865119 diikat pada

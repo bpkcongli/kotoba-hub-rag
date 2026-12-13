@@ -1,0 +1,79 @@
+{
+  "task": "DS-02",
+  "recorded_at": "2026-12-13T10:10:38.612Z",
+  "status": "OFFLINE_CANDIDATE_VERIFIED_RESEARCHER_REVIEW_PENDING",
+  "environment": {
+    "node": "v24.22.1",
+    "project_pin": "24.22.3",
+    "exact_pin_available": false
+  },
+  "dataset": "research/datasets/ds-02-v1/main.json",
+  "manifest_sha256": "09c8cfbc410f2e3aa6f9fafe12914d31e5b6f63b4d9f7fc94f57ed4d9afa6a1b",
+  "verification_sha256": "ccea7f7603eba2e7f5750560353d268bc8877fb743045537c9082bc7c22dc837",
+  "test_source_sha256": "3989b2a4ef72104177c37f3d81b50f0c0e56a44958a5716aa0dd415e1192be32",
+  "checks": [
+    {
+      "command": "npm run ds02:test",
+      "exit_code": 0,
+      "tests": 11,
+      "passed": 11
+    },
+    {
+      "command": "npm run ds02:check",
+      "exit_code": 0,
+      "immutable_bindings": 156,
+      "offline_input_validations": 2400
+    },
+    {
+      "command": "npm run ds:check",
+      "exit_code": 0,
+      "tests": 12,
+      "passed": 12,
+      "pilot_verifier_pass": true
+    },
+    {
+      "command": "npm run lint",
+      "exit_code": 0
+    },
+    {
+      "command": "npm run typecheck",
+      "exit_code": 0
+    },
+    {
+      "command": "node node_modules/prettier/bin/prettier.cjs --check tools/ds-02/*.mjs package.json eslint.config.mjs",
+      "exit_code": 0
+    }
+  ],
+  "checks_scope": "Checks executed with Node 24.22.1 on PATH; no full npm run check, live model, database, or main execution.",
+  "cases": 120,
+  "child_operations": 160,
+  "cells": 12,
+  "levels": {
+    "JLPT_N5": 60,
+    "JLPT_N4": 60
+  },
+  "locales": {
+    "en": 60,
+    "id": 60
+  },
+  "review": {
+    "approved_cases": 0,
+    "pending_cases": 120,
+    "ready_for_task_closure": false,
+    "qrels": "PROVISIONAL",
+    "semantic_split": "PENDING_RESEARCHER",
+    "locale_and_extreme_design": "PROPOSED_PENDING_RESEARCHER",
+    "family_decision": "PENDING_RESEARCHER"
+  },
+  "ai_content_review": {
+    "source": "Seven tricky evaluation examples supplied verbatim to Japanese content reviewer in task conversation",
+    "reviewed_examples": 7,
+    "concrete_defects_reported": 0,
+    "filesystem_access": false,
+    "independent_human_validation": false,
+    "full_dataset_content_review": false
+  },
+  "paid_inference_calls": 0,
+  "database_writes": 0,
+  "experiment_frozen": false
+}
