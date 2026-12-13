@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "eval-02b-codex-execution-plan-v1",
+  "recordedAt": "2026-12-12T17:11:43.816897+00:00",
+  "status": "EXECUTING_APPROVED_SCOPE",
+  "maximumSessions": 87,
+  "maximumConcurrentSessions": 3,
+  "operatorRetries": 0,
+  "modelFallback": false,
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "medium",
+  "scoreableTasks": 87,
+  "unavailableGeneratorSlotsRetained": 9,
+  "firstSession": {
+    "clientVersion": "0.128.0",
+    "status": "FAILED_HTTP_400_MODEL_ACCESS",
+    "willBeRetried": false
+  },
+  "remainingSessions": {
+    "clientVersion": "0.177.3",
+    "gatedSecondSessionValid": true,
+    "batchTasksAfterGate": 85,
+    "temporaryClientOnly": true,
+    "configurationMutable": false
+  },
+  "accountLogin": "CHATGPT",
+  "costUsd": null,
+  "underlyingModelCalls": null,
+  "contextPolicy": "Each fresh Codex thread has a new empty cwd and only its exported anonymous prompt; no research repository, human ratings or private mapping supplied. General client instructions/tools remain; audit requires zero tool events.",
+  "inputs": {
+    "research/evaluation/eval-02b-v1/codex-execution-consent-20261212.json": "bea0178dc5931848ef8489e5d864fdff2e3618d8443a1ae9b2e487cd230f0f15",
+    "research/evaluation/eval-02b-v1/codex-client-compatibility-20261213.json": "a11897a77bc9b652538b635abbaa66db10f0c8e95c69f1350817d7e7916f095c",
+    "artifacts/eval-02/eval02b-codex-tasks-20261212/manifest.json": "ad87f4eb8234984a4a8f06a43f9fbcebc2abadc99843ce6c942fbb04ebde392f",
+    "artifacts/eval-02/eval02b-human-frozen-20261212/freeze.json": "0113d1d37a8a13b9259278ac2408c4727888b278efb08f91d473bc722442b15d",
+    "docs/research/evidence/eval-02b-codex-20261213/run_remaining.py": "c5dddb6fbb76e98fe1595eb62c3f662248be4194814df2ac0cd5115e519fe7b2",
+    "docs/research/evidence/eval-02b-codex-20261213/collect_sessions.py": "6f37bb45534411de755d47ac6e53b1848df07f6e2e08bc7128528478db270e5f"
+  },
+  "actualICC": null,
+  "finalCalibrationApproved": false,
+  "taskAcceptanceComplete": false,
+  "mainFreezeReady": false
+}

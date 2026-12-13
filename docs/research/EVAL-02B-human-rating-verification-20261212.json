@@ -1,0 +1,168 @@
+{
+  "schemaVersion": "eval-02b-human-rating-verification-v1",
+  "date": "2026-12-12",
+  "task": "EVAL-02B",
+  "status": "HUMAN_FROZEN_ANALYSIS_TOOLING_VERIFIED_JUDGE_PENDING",
+  "runtime": {
+    "node": "24.22.1",
+    "projectPin": "24.22.3",
+    "exactProjectPinVerified": false,
+    "codexCli": "0.128.0"
+  },
+  "progressRecord": "research/evaluation/eval-02b-v1/human-rating-progress-20261212.json",
+  "progressRecordSha256": "437b7870bb497b42fcf605f860f884547991b468de08485bb4aac10bdc84541c",
+  "newToolingAndTestBindings": {
+    "tools/eval-02/human-rating.ts": "d24cc79b98ca8173d665f5cf58dbc7e3fa464e34858bf0507a85aa7eb2cf4fcd",
+    "tools/eval-02/calibration-analysis.ts": "309cc5d5fd78b67af3196061e7cefe7ad3620a1f32cad8588f32d4f6e600508d",
+    "tools/eval-02/calibration-cli.ts": "90f417b4101e17ecee751df1824b0cd4e41e93046478dcfce6a92a0653565ee6",
+    "tests/unit/evaluation/human-rating.test.ts": "639a6fc420852a9205488e060122c00e776263296d73f3e182d27d85fa537a29",
+    "tests/unit/evaluation/calibration-analysis.test.ts": "df7fbf29f801a33ec6ae36b1970eb859e51821e348bd33683536fb3c14e1415b",
+    "tests/unit/evaluation/calibration-cli.test.ts": "3ea132a55a01cf2ff2cffa1e1c58cd2dee4e3ceb7de4d99328cda5a486c4a3a0"
+  },
+  "humanValidation": {
+    "schemaVersion": "eval-02b-human-validation-v1",
+    "status": "STRUCTURAL_VALIDATION_NOT_HUMAN_SEMANTIC_ADJUDICATION",
+    "freezeRecordSha256": "0113d1d37a8a13b9259278ac2408c4727888b278efb08f91d473bc722442b15d",
+    "frozenSheetSha256": "bbff80a233c2602b2314acf693e73edd08f4d7441de22d942f56c7be3f899350",
+    "humanRaterId": "ADR",
+    "frozenAt": "2026-12-12T16:33:02.637809+00:00",
+    "humanFrozenBeforeJudgeDisclosure": true,
+    "scheduledChildren": 96,
+    "observedAssessments": 87,
+    "unavailableChildren": 9,
+    "componentStatusCounts": {
+      "OK": 587,
+      "NOT_APPLICABLE": 84,
+      "NOT_EVALUABLE": 1
+    },
+    "finalCalibrationApproved": false
+  },
+  "sourcePreparationAudit": {
+    "status": "PASS_PREPARATION_NOT_CALIBRATION",
+    "sourceExportFilesVerified": 9,
+    "originalBundleFilesVerified": 6,
+    "preparationInventoryFilesVerified": 83,
+    "humanArchiveEntriesBoundAtPreparation": 81,
+    "parents": 72,
+    "scheduledSlots": 96,
+    "scoreableSlots": 87,
+    "unavailableSlots": 9,
+    "scoreableByOperation": {
+      "normalize": 21,
+      "recommend": 21,
+      "generate": 21,
+      "evaluate": 24
+    },
+    "observedHumanRatings": 0,
+    "observedJudgeRatings": 0,
+    "icc": null,
+    "finalCalibrationApproved": false
+  },
+  "sourcePreparationAuditNote": "Historical template and initial bundle remain unchanged; current working ratings are excluded from the preparation inventory by design.",
+  "checks": [
+    {
+      "command": "node --import tsx tests/unit/evaluation/calibration.test.ts",
+      "exitCode": 0,
+      "tests": 15,
+      "passed": 15,
+      "failed": 0,
+      "log": "docs/research/evidence/eval-02b-human-rating-20261212/calibration-tests.log",
+      "logSha256": "b3b267a11e649e9f938e14022c6e5d6cb9b8aabfdebf651dc0f99a151666ca24"
+    },
+    {
+      "command": "node --import tsx tests/unit/evaluation/judge.test.ts",
+      "exitCode": 0,
+      "tests": 9,
+      "passed": 9,
+      "failed": 0,
+      "log": "docs/research/evidence/eval-02b-human-rating-20261212/judge-tests.log",
+      "logSha256": "fe4e32376df198d7ac87cc47df2b0c4478f86624630a465b2e3001c87c09f557"
+    },
+    {
+      "command": "node --import tsx tests/unit/evaluation/packets.test.ts",
+      "exitCode": 0,
+      "tests": 6,
+      "passed": 6,
+      "failed": 0,
+      "log": "docs/research/evidence/eval-02b-human-rating-20261212/packets-tests.log",
+      "logSha256": "f5a97772f740253a0aa6b334c3084134abf5db409fe06cf031471940814a591f"
+    },
+    {
+      "command": "node --import tsx tests/unit/evaluation/human-rating.test.ts",
+      "exitCode": 0,
+      "tests": 4,
+      "passed": 4,
+      "failed": 0,
+      "log": "docs/research/evidence/eval-02b-human-rating-20261212/human-rating-tests.log",
+      "logSha256": "7daeba50bd204952be907cb8efff31c5661ada88bd3499ee01d707a32dadd7d2"
+    },
+    {
+      "command": "node --import tsx tests/unit/evaluation/calibration-analysis.test.ts",
+      "exitCode": 0,
+      "tests": 7,
+      "passed": 7,
+      "failed": 0,
+      "log": "docs/research/evidence/eval-02b-human-rating-20261212/calibration-analysis-tests.log",
+      "logSha256": "dd7390277957603f4aa6e3598330332306f0d86cfff8e81d596b03470d148651"
+    },
+    {
+      "command": "node --import tsx tests/unit/evaluation/calibration-cli.test.ts",
+      "exitCode": 0,
+      "tests": 1,
+      "passed": 1,
+      "failed": 0,
+      "log": "docs/research/evidence/eval-02b-human-rating-20261212/calibration-cli-tests.log",
+      "logSha256": "46c5ee76ecc56834f8b9bd28b7cd5bc1d78951fc1717b5ccced90075f2d3d6e6"
+    }
+  ],
+  "totalTestsPassed": 42,
+  "typecheck": {
+    "command": "npm run typecheck",
+    "exitCode": 0,
+    "logSha256": "15aad52618d9e2ed18984ff05780bdd0c217d5eb9254d51656da475b06c2c66c"
+  },
+  "lint": {
+    "command": "eslint (six new tooling/test files)",
+    "exitCode": 0,
+    "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "format": {
+    "command": "prettier --check (six new tooling/test files and root documentation)",
+    "exitCode": 0,
+    "logSha256": "17aa973d3f004560237d9a95171210b0671deff23d61628eecf7322ff5938f20"
+  },
+  "instrumentBindings": {
+    "command": "node --import tsx tools/eval-02/verify.ts",
+    "exitCode": 0,
+    "logSha256": "dc426bade5debf8e488c02c1cfd89380fcc2527a2fe45d413774c3ebb68c613c"
+  },
+  "diffCheck": {
+    "command": "git diff --check",
+    "exitCode": 0
+  },
+  "externalExecution": {
+    "successfulJudgeSessions": 0,
+    "acceptedJudgeAssessments": 0,
+    "automaticApprovalReview": "REJECTED_BEFORE_ESCALATED_PROCESS_START",
+    "payloadApproval": "AWAITING_USER_REPLY",
+    "modelFallback": false,
+    "usage": null,
+    "costUsd": null
+  },
+  "actualICC": null,
+  "actualCI95": null,
+  "actualDisagreementAudit": null,
+  "researcherFinalDecision": "PENDING_ACTUAL_JUDGE_EVIDENCE",
+  "finalCalibrationApproved": false,
+  "taskAcceptanceComplete": false,
+  "mainFreezeReady": false,
+  "limitations": [
+    "No successful external judge session; actual ICC/CI cannot be computed yet",
+    "No independence or semantic correctness established by structural validation",
+    "Manual fallback timing/capacity remains unknown",
+    "Isolated CLI context and tool non-use require audit of a successful session; requested flags alone are not proof",
+    "Subagent review could not access filesystem/exec and supplied no verified findings",
+    "All actual human ratings and corpus-containing packets remain in local ignored artifacts; hash records are not backups",
+    "No full runtime/integration rerun: runtime, prompt, rubric, model configuration, thresholds and corpus unchanged"
+  ]
+}

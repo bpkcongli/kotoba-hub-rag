@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "eval-02b-codex-consent-v1",
+  "recordedAt": "2026-12-12T16:55:27.707514+00:00",
+  "task": "EVAL-02B",
+  "source": "EXPLICIT_USER_REPLY_IN_CODEX_CONVERSATION",
+  "statement": "Setujui payload, layanan Codex/OpenAI, 87 sesi dan penggunaan kuota/credits Codex",
+  "payloadScope": [
+    "ANONYMOUS_SYNTHETIC_INPUT_AND_PROFILE",
+    "GENERATOR_OUTPUT",
+    "EVALUATOR_REFERENCE",
+    "INTERNAL_SYLLABUS_EVIDENCE"
+  ],
+  "excludedPayload": [
+    "HUMAN_RATINGS",
+    "PRIVATE_MODE_IDENTITY_MAPPING"
+  ],
+  "destination": "CODEX_OPENAI_USING_EXISTING_CHATGPT_LOGIN",
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "medium",
+  "maximumSessions": 87,
+  "newSessionPerPacket": true,
+  "operatorRetries": 0,
+  "modelFallback": false,
+  "codeExecutionToolsAllowed": false,
+  "repositoryContextAllowed": false,
+  "normalCodexStateWritesApproved": true,
+  "userConfigurationMutationApproved": false,
+  "usageAndActualCostUnobserved": null,
+  "codexTaskManifest": "artifacts/eval-02/eval02b-codex-tasks-20261212/manifest.json",
+  "codexTaskManifestSha256": "ad87f4eb8234984a4a8f06a43f9fbcebc2abadc99843ce6c942fbb04ebde392f"
+}

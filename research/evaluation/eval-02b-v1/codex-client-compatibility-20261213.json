@@ -1,0 +1,39 @@
+{
+  "schemaVersion": "eval-02b-codex-client-compatibility-v1",
+  "recordedAt": "2026-12-12T17:02:42.025969+00:00",
+  "originalCliVersion": "0.128.0",
+  "originalOutcome": "THREAD_CREATED_REQUEST_REJECTED_400_MODEL_NOT_IN_ACCESSIBLE_CATALOG",
+  "originalCatalogParserFailure": "unknown variant max",
+  "originalTaskRetainedAsFailed": true,
+  "originalTaskWillNotBeRetried": true,
+  "temporaryCliVersion": "0.177.3",
+  "temporaryInstall": "/tmp/eval02b-codex-client-0.177.3",
+  "globalInstallationModified": false,
+  "userConfigurationModified": false,
+  "modelChanged": false,
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "medium",
+  "accountCatalogContainsRequestedModel": true,
+  "preflight": {
+    "researchRepositoryContextPresent": false,
+    "humanRatingsPresent": false,
+    "privateModeMappingPresent": false,
+    "generalClientInstructionsRemain": true,
+    "generalPersonalCBSInstructionsRemainInertOutsideCBS": true,
+    "toolInterfacesRemainAvailableDespiteRequestedFlags": true,
+    "toolNonUseMustBeAuditedPerSession": true,
+    "isolationAttestationScope": "No research repository/history/human scores/private mapping; standard client instructions remain. No external tool use allowed."
+  },
+  "remainingSessionBudget": 86,
+  "promptRubricAndSchemaChanged": false,
+  "sourceBindings": {
+    "artifacts/eval-02/eval02b-codex-sessions-20261212/second-launch-result.json": "8e81f7546c97dc0442ff0a157daeae2db0c6d79c97ee7bd124c1a251c99bfc9d",
+    "artifacts/eval-02/eval02b-codex-sessions-20261212/cli177-account-models.json": "f964fb6dda5b7ef39404fead5ee5940035c9bc20f8cdbf7bcb37a4a777a26b2b",
+    "artifacts/eval-02/eval02b-codex-sessions-20261212/cli177-prompt-preflight.json": "ba95c1f309df6225e113d939bfad19d80f16e18ebba06ad4cce42902b19cb153",
+    "/tmp/eval02b-codex-client-0.177.3/package-lock.json": "1745041d6279ceb37cc09d44454e89aaaa05005b7dfeb95cd9c17e0044b429c5"
+  },
+  "officialSources": [
+    "https://learn.chatgpt.com/docs/models?surface=cli",
+    "https://learn.chatgpt.com/docs/changelog"
+  ]
+}

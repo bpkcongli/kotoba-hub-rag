@@ -1,0 +1,163 @@
+{
+  "schemaVersion": "eval-02b-calibration-verification-v1",
+  "recordedAt": "2026-12-12T21:37:58.575351+00:00",
+  "task": "EVAL-02B",
+  "status": "OBSERVED_CALIBRATION_VERIFIED_RESEARCHER_DECISION_PENDING",
+  "scope": "Validation router v3, DS-01 v4; seluruh 87 sesi yang disetujui selesai. Resume ini hanya verifikasi offline, tanpa inference baru.",
+  "runtime": {
+    "node": "24.22.1",
+    "projectNodePin": "24.22.3",
+    "exactProjectPinVerified": false,
+    "python": "3.14.4",
+    "scoreProducingCodexCli": "0.177.3",
+    "failedFirstSessionCli": "0.128.0"
+  },
+  "bindingVerificationCounts": {
+    "calibrationResultSources": 9,
+    "executionPlanInputs": 6,
+    "analysisInputs": 12,
+    "unchangedPreviouslyTestedTooling": 6
+  },
+  "observedSessionRecollection": {
+    "status": "PASS",
+    "rawSubmissionsDeepEqual": true,
+    "ledgerDeepEqualExceptCollectionTimestamp": true,
+    "startedSessions": 87,
+    "returnedJson": 86,
+    "externalToolEvents": 0,
+    "operatorRetries": 0,
+    "modelFallback": false
+  },
+  "checks": [
+    {
+      "command": "node docs/research/evidence/eval-02b-codex-20261213/audit_calibration.mjs artifacts/eval-02/eval02b-calibration-20261213/analysis.json artifacts/eval-02/eval02b-codex-submissions-20261213-session-ledger.json",
+      "exitCode": 0,
+      "independentIccChecks": 29,
+      "note": "Pemeriksaan arithmetic terpisah dari implementasi TypeScript; bukan reviewer manusia independen dan tidak menghitung ulang seluruh draw CI."
+    },
+    {
+      "command": "node --import tsx tools/eval-02/calibration-cli.ts human-verify artifacts/eval-02/eval02b-v3-validation-20261212 artifacts/eval-02/eval02b-human-frozen-20261212/freeze.json",
+      "exitCode": 0,
+      "observedHumanAssessments": 87,
+      "frozenAndSourceHashesUnchanged": true,
+      "workingSheetUnchanged": true
+    },
+    {
+      "command": "python3 -m unittest discover -s docs/research/evidence/eval-02b-codex-20261213 -p 'test_*.py' -v",
+      "exitCode": 0,
+      "testsPassed": 8,
+      "failed": 0,
+      "modelCalls": 0
+    },
+    {
+      "command": "collector.collect() comparison against saved submissions and session ledger",
+      "exitCode": 0,
+      "rawSessionsReaudited": 87,
+      "modelCalls": 0
+    }
+  ],
+  "priorToolingVerification": {
+    "record": "docs/research/EVAL-02B-human-rating-verification-20261212.json",
+    "historicalStatusPreserved": true,
+    "unchangedSourcesAndSixTestLogsVerified": true,
+    "testsPassed": 42,
+    "typecheckPassed": true,
+    "sixNewTypeScriptFilesLintPassed": true,
+    "formatCoverage": "Enam berkas TypeScript diperiksa. Root Markdown, docs/ dan research/ diabaikan .prettierignore; exit 0 formatter tidak membuktikan format path tersebut.",
+    "fullRuntimeChecksRerun": false
+  },
+  "observedResults": {
+    "acceptedJudgeAssessments": 83,
+    "invalidJudgeAssessments": 3,
+    "failedSessions": 1,
+    "expectedRejectionSlots": 9,
+    "scheduledParents": 72,
+    "scheduledChildren": 96,
+    "completeComponentPairs": 560,
+    "scheduledComponentPositions": 672,
+    "differingComponentPairs": 87,
+    "parentQCompletePairs": 42,
+    "parentQPointIcc": 0.7520644148235288,
+    "parentQCI95": [
+      0.6709407803403038,
+      0.8075550419629627
+    ],
+    "parentQBootstrap": {
+      "method": "STRATIFIED_CASE_CLUSTER_PERCENTILE_TYPE7",
+      "seed": "eval-02-v1-icc-bootstrap-proposed-20261130",
+      "requested": 10000,
+      "attempted": 10000,
+      "valid": 10000,
+      "undefined": 0,
+      "confidence": 0.95,
+      "interval": [
+        0.6709407803403038,
+        0.8075550419629627
+      ],
+      "reason": null
+    },
+    "componentPointThresholdCounts": {
+      "meets": 5,
+      "below": 10,
+      "notEvaluable": 13,
+      "notEvaluableNote": "12 groups have two constant rating columns; one normalize difficulty group is intrinsically N/A. NE is not semantic zero or proof of agreement."
+    },
+    "ciAvailableComponentGroups": 6
+  },
+  "limitations": [
+    "Validasi struktur dan arithmetic tidak mengadjudikasi makna seluruh rating.",
+    "General client instructions dan tool interfaces tersedia pada sesi; nol tool-use events teramati, bukan klaim tools tidak terdaftar.",
+    "Biaya credits, usage sesi gagal, jumlah underlying model calls dan actual served revision tetap unknown/null.",
+    "Kapasitas manual fallback belum diukur.",
+    "Review subagent tidak memperoleh akses filesystem/exec dan tidak menghasilkan review terverifikasi.",
+    "Artefak berisi silabus tetap lokal di artifacts/ yang diabaikan Git; hash bukan backup."
+  ],
+  "sourceBindings": {
+    "artifacts/eval-02/eval02b-codex-tasks-20261212/manifest.json": "ad87f4eb8234984a4a8f06a43f9fbcebc2abadc99843ce6c942fbb04ebde392f",
+    "artifacts/eval-02/eval02b-v3-validation-20261212/bindings.json": "bbb451da699b61df4142ab664ed1baf262407899ecd84c8b8772add3884f8d85",
+    "artifacts/eval-02/eval02b-calibration-20261213/analysis.json": "e431cb498739425774634c1c4050d1c645396ae42b50441e54b03d1aa0bc7b22",
+    "artifacts/eval-02/eval02b-calibration-20261213/disagreement-review-cards.json": "f8f119b78b2a13915e3f9890b6629bc68cb37e722d52901896e099102774ef02",
+    "artifacts/eval-02/eval02b-calibration-20261213/disagreements.csv": "fd122abd49739e25fd3733df4b27945f73d8d546fad386538b2da8430020fa47",
+    "artifacts/eval-02/eval02b-calibration-20261213/human-validation.json": "811cd26ebfb1bd4888fbf1789a0ee20472ffe7d356a959c88a5b7a53da0dfaec",
+    "artifacts/eval-02/eval02b-calibration-20261213/icc-summary.csv": "b90d05dd02d0f2883aae87a106f6b90ba543c5ba0d6b45f910eea1de12cc2fd2",
+    "artifacts/eval-02/eval02b-calibration-20261213/judge-import/report.json": "684ebe0d1ceb807c6b641424074c58509d6451ef6a07a87d0e05f27936b99f18",
+    "artifacts/eval-02/eval02b-calibration-20261213/subgroup-bias.csv": "7063e69b0fd92ae6084ff664d6eeb01e0da744982886e1a2b7e6ea3c167a5b03",
+    "artifacts/eval-02/eval02b-codex-submissions-20261213-session-ledger.json": "0441da7e798dbf50b2041c92c09f6ccd07461a55662cde88c2e1a586e17377da",
+    "artifacts/eval-02/eval02b-codex-submissions-20261213.json": "cbaa211806856970ec0eb9a4ce806a920c1f944b61598257518badc5ad4c92d3",
+    "artifacts/eval-02/eval02b-human-frozen-20261212/freeze.json": "0113d1d37a8a13b9259278ac2408c4727888b278efb08f91d473bc722442b15d",
+    "artifacts/eval-02/eval02b-human-frozen-20261212/rating-sheet.json": "bbff80a233c2602b2314acf693e73edd08f4d7441de22d942f56c7be3f899350",
+    "artifacts/eval-02/eval02b-human-frozen-20261212/source-rating-sheet.json": "7cd52b2106af3847354e4535136e278fe825eae479523a01edffcdac6554ea70",
+    "artifacts/eval-02/eval02b-v3-validation-20261212/human/working/rating-sheet.json": "7cd52b2106af3847354e4535136e278fe825eae479523a01edffcdac6554ea70",
+    "docs/research/EVAL-02B-human-rating-verification-20261212.json": "8fe1e58aa2ca8088db2babf149a67102fe1d7e9bd7a97b8459d91b7dd83b96d5",
+    "docs/research/evidence/eval-02b-codex-20261213/audit_calibration.mjs": "010e4df453f823979d4c64688e91bd9424e0f52c87d210c08ad4be4bf5e3c2a8",
+    "docs/research/evidence/eval-02b-codex-20261213/collect_sessions.py": "6f37bb45534411de755d47ac6e53b1848df07f6e2e08bc7128528478db270e5f",
+    "docs/research/evidence/eval-02b-codex-20261213/run_remaining.py": "c5dddb6fbb76e98fe1595eb62c3f662248be4194814df2ac0cd5115e519fe7b2",
+    "docs/research/evidence/eval-02b-codex-20261213/test_collect_sessions.py": "48095ca4ea0b52f43535dfbf5ed292eb150346d7bda1a131132bc8685ff3e253",
+    "docs/research/evidence/eval-02b-codex-20261213/test_run_remaining.py": "185e7d2ea6fdc7b88f1550eae3ea294d457c3811ce4936cddc06fdda9f9c4a12",
+    "docs/research/evidence/eval-02b-human-rating-20261212/calibration-analysis-tests.log": "dd7390277957603f4aa6e3598330332306f0d86cfff8e81d596b03470d148651",
+    "docs/research/evidence/eval-02b-human-rating-20261212/calibration-cli-tests.log": "46c5ee76ecc56834f8b9bd28b7cd5bc1d78951fc1717b5ccced90075f2d3d6e6",
+    "docs/research/evidence/eval-02b-human-rating-20261212/calibration-tests.log": "b3b267a11e649e9f938e14022c6e5d6cb9b8aabfdebf651dc0f99a151666ca24",
+    "docs/research/evidence/eval-02b-human-rating-20261212/human-rating-tests.log": "7daeba50bd204952be907cb8efff31c5661ada88bd3499ee01d707a32dadd7d2",
+    "docs/research/evidence/eval-02b-human-rating-20261212/judge-tests.log": "fe4e32376df198d7ac87cc47df2b0c4478f86624630a465b2e3001c87c09f557",
+    "docs/research/evidence/eval-02b-human-rating-20261212/packets-tests.log": "f5a97772f740253a0aa6b334c3084134abf5db409fe06cf031471940814a591f",
+    "research/datasets/ds-01-v4/pilot.json": "ea479dde520e019e3d93f17a42e777c2ca3144486cdb57ed4be8817c449fdec7",
+    "research/evaluation/eval-02-v1/judge-config.json": "0f76a4064a62ff5b1b419c2b37ef671fefac9ba5702ea6476a11ac3a4ed0eb2f",
+    "research/evaluation/eval-02-v1/protocol.json": "f4fae930174b40912588b2ec5d53adf38d394902680ec82dc57e21f2f59d0a3b",
+    "research/evaluation/eval-02-v1/rubric.json": "2b6ccea22be2e8e8ecc15f3920f0025cef3de0c73de739ac8f2738d4d5b69b80",
+    "research/evaluation/eval-02b-v1/calibration-results-20261213.json": "25a903a73c447f76e89ab58551618cd7c2d04b47e72b823fcd62429c5c7bf5f9",
+    "research/evaluation/eval-02b-v1/codex-client-compatibility-20261213.json": "a11897a77bc9b652538b635abbaa66db10f0c8e95c69f1350817d7e7916f095c",
+    "research/evaluation/eval-02b-v1/codex-execution-consent-20261212.json": "bea0178dc5931848ef8489e5d864fdff2e3618d8443a1ae9b2e487cd230f0f15",
+    "research/evaluation/eval-02b-v1/codex-execution-plan-20261213.json": "b5e72757052045778403968e9987f63939bf24edb5b9ab77548a03ec5a0d5785",
+    "research/evaluation/eval-02b-v1/codex-execution-result-20261213.json": "03741a444188eae5888e27836c3396379f85e635760a9a1e225d6a5fc7c6c1fa",
+    "tests/unit/evaluation/calibration-analysis.test.ts": "df7fbf29f801a33ec6ae36b1970eb859e51821e348bd33683536fb3c14e1415b",
+    "tests/unit/evaluation/calibration-cli.test.ts": "3ea132a55a01cf2ff2cffa1e1c58cd2dee4e3ceb7de4d99328cda5a486c4a3a0",
+    "tests/unit/evaluation/human-rating.test.ts": "639a6fc420852a9205488e060122c00e776263296d73f3e182d27d85fa537a29",
+    "tools/eval-02/calibration-analysis.ts": "309cc5d5fd78b67af3196061e7cefe7ad3620a1f32cad8588f32d4f6e600508d",
+    "tools/eval-02/calibration-cli.ts": "90f417b4101e17ecee751df1824b0cd4e41e93046478dcfce6a92a0653565ee6",
+    "tools/eval-02/human-rating.ts": "d24cc79b98ca8173d665f5cf58dbc7e3fa464e34858bf0507a85aa7eb2cf4fcd"
+  },
+  "researcherDecision": "PENDING_EXPLICIT_ACCEPTANCE",
+  "finalCalibrationApproved": false,
+  "taskAcceptanceComplete": false,
+  "mainFreezeReady": false
+}

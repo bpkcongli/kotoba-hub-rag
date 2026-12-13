@@ -1,0 +1,112 @@
+{
+  "schemaVersion": "eval-02b-preparation-verification-v1",
+  "date": "2026-12-12",
+  "task": "EVAL-02B",
+  "status": "PREPARATION_VERIFIED_CALIBRATION_PENDING",
+  "runtime": {
+    "node": "24.22.1",
+    "projectPin": "24.22.3",
+    "exactProjectPinVerified": false
+  },
+  "preparationRecord": "research/evaluation/eval-02b-v1/preparation.json",
+  "preparationRecordSha256": "064cc84f5e86854b0adf06250ccb6c119151e70cb4e6625539637f03ba99ebf0",
+  "audit": {
+    "command": "node docs/research/evidence/eval-02b-preparation-20261212/audit.mjs",
+    "exitCode": 0,
+    "scriptSha256": "5be94a2447b21a2cc84afd347e4dab69c36d5bf6883aed0a6e6349f03742f67a",
+    "result": {
+      "status": "PASS_PREPARATION_NOT_CALIBRATION",
+      "sourceExportFilesVerified": 9,
+      "originalBundleFilesVerified": 6,
+      "preparationInventoryFilesVerified": 83,
+      "humanArchiveEntriesBoundAtPreparation": 81,
+      "parents": 72,
+      "scheduledSlots": 96,
+      "scoreableSlots": 87,
+      "unavailableSlots": 9,
+      "scoreableByOperation": {
+        "normalize": 21,
+        "recommend": 21,
+        "generate": 21,
+        "evaluate": 24
+      },
+      "observedHumanRatings": 0,
+      "observedJudgeRatings": 0,
+      "icc": null,
+      "finalCalibrationApproved": false
+    }
+  },
+  "instrumentVerification": {
+    "command": "node --import tsx tools/eval-02/verify.ts",
+    "exitCode": 0,
+    "outputSha256": "dc426bade5debf8e488c02c1cfd89380fcc2527a2fe45d413774c3ebb68c613c",
+    "finalCalibrationApproved": false,
+    "humanRatingCount": 0,
+    "judgeRatingCount": 0,
+    "measuredPilotICC": null
+  },
+  "testChecks": [
+    {
+      "command": "node --import tsx tests/unit/evaluation/calibration.test.ts",
+      "exitCode": 0,
+      "tests": 15,
+      "passed": 15,
+      "failed": 0,
+      "log": "docs/research/evidence/eval-02b-preparation-20261212/calibration-tests.log",
+      "logSha256": "a0c8617cd17e7ab097e4380d21f51dcb61ff32e490e1f5aeb8a995de14461a52"
+    },
+    {
+      "command": "node --import tsx tests/unit/evaluation/judge.test.ts",
+      "exitCode": 0,
+      "tests": 9,
+      "passed": 9,
+      "failed": 0,
+      "log": "docs/research/evidence/eval-02b-preparation-20261212/judge-tests.log",
+      "logSha256": "9ce55166ef26a56a5f70e9dd28d85d3613062f80424690853e6050d0341f2964"
+    },
+    {
+      "command": "node --import tsx tests/unit/evaluation/packets.test.ts",
+      "exitCode": 0,
+      "tests": 6,
+      "passed": 6,
+      "failed": 0,
+      "log": "docs/research/evidence/eval-02b-preparation-20261212/packets-tests.log",
+      "logSha256": "56deb025f76bb9da2b63fa6a0f18c9d6e0cafc909f6bb0c963f79e7804d71a66"
+    }
+  ],
+  "totalTestsPassed": 30,
+  "archiveVerification": {
+    "tool": "Python standard-library zipfile/hashlib, members read without extraction",
+    "exitCode": 0,
+    "entries": 81,
+    "duplicateEntries": 0,
+    "humanOnly": true,
+    "allEntryHashesMatchPreparationRecord": true
+  },
+  "formatCheck": {
+    "command": "prettier --check (two new task documents, audit.mjs, preparation.json)",
+    "exitCode": 0
+  },
+  "diffCheck": {
+    "command": "git diff --check",
+    "exitCode": 0
+  },
+  "additionalProviderCalls": 0,
+  "observedHumanRatings": 0,
+  "observedJudgeRatings": 0,
+  "measuredICC": null,
+  "ci95": null,
+  "humanValidationPerformed": false,
+  "finalCalibrationApproved": false,
+  "taskAcceptanceComplete": false,
+  "mainFreezeReady": false,
+  "limitations": [
+    "No human ratings or freezing/blinding attestation yet",
+    "No actual Codex judge sessions or imports yet",
+    "No actual ICC/CI or disagreement/bias audit yet",
+    "Human import/ICC pair assembly remains a handoff with existing adapter",
+    "Independent subagent review unavailable: reviewer reported no filesystem/exec tools",
+    "Artifacts are local and ignored by Git; the record binds their hashes but is not a backup",
+    "Full repository/runtime checks not rerun; runtime source and research instruments unchanged"
+  ]
+}

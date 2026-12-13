@@ -1,0 +1,23 @@
+✔ EVAL02 sampling: 360 parents/480 children, 36 strata, ten distinct cases and paired balanced repetitions (4.478072ms)
+✔ EVAL02 sampling rejects wrong split, missing quota, duplicate case and dropped onboarding child (0.37373ms)
+✔ EVAL02 blinding needs private secret, conceals identity in IDs and changes with secret (6.474546ms)
+✔ EVAL02 ICC matches hand calculation 10/13 and penalizes constant rater bias (0.316369ms)
+✔ EVAL02 ICC preserves finite negatives, constant/insufficient => NE, invalid ratings rejected (0.213982ms)
+✔ EVAL02 cluster bootstrap deterministic, preserves paired modes, reports missing without semantic zero (4.77297ms)
+✔ EVAL02 bootstrap undefined draws remain counted; CI withheld and no calibration approval (0.798557ms)
+✔ EVAL02 rating source isolation rejects evaluator-only/selected evidence for LLM_ONLY (3.626142ms)
+✔ EVAL02 claim counts determine faithfulness; empty claims NE and normalize difficulty N/A (0.328152ms)
+✔ EVAL02 strict judge output rejects malformed claims/rating and failures never become semantic zero (0.613902ms)
+✔ EVAL02 actual DS01 v4 preparation retains all24 cases/72 parents/96 children with private mapping (200.539312ms)
+✔ Pilot instrument approval rejects incomplete review and execution authorization (31.532541ms)
+✔ EVAL02 CLI computes synthetic ICC but rejects main data, stale bindings and overwrites (1312.390396ms)
+✔ Corpus amendment preserves approved evaluator settings and the original researcher decision (1.005826ms)
+✔ V4 activation preserves original instrument approval and method, with separate dataset binding (0.523368ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1573.866532

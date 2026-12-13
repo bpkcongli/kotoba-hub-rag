@@ -1,0 +1,17 @@
+✔ Codex request binds exact packet/config/schema and never carries private treatment identity (2.992125ms)
+✔ Imported Codex JSON validates task/hash, rubric anchors, evidence IDs and output pointers (5.12602ms)
+✔ Export creates isolated task folders, operator template and strict schema without API dispatch (211.436171ms)
+✔ Valid manual submission produces ratings for all96 slots with unknown cost/calls preserved (165.16999ms)
+✔ Invalid assessment remains recorded with raw response and no semantic zero (141.589593ms)
+✔ Wrong/duplicate tasks, reused sessions, wrong model and inconsistent attestations are rejected (346.598469ms)
+✔ Failure/unknown/not-executed sessions remain in report and cannot become success ratings (141.538095ms)
+✔ Task export tampering is rejected while human sheet edits remain separate from judge import (153.220525ms)
+✔ CLI rejects obsolete direct-API execute invocation even with an API key present (184.133513ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1370.401262

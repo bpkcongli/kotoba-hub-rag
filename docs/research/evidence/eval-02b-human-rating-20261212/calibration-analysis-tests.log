@@ -1,0 +1,15 @@
+✔ Calibration separates operation/component groups and parent Q without inflating targets (5.451162ms)
+✔ Onboarding preserves normalize difficulty N/A and parent Q null without reweight (5.793236ms)
+✔ Expected rejection is N/A, failed/missing ratings are NE, all scheduled rows retained (1.212882ms)
+✔ Disagreement signs and subgroup denominators use complete pairs only (3.515565ms)
+✔ Missing required onboarding child keeps parent Q NE; duplicate and conflicting identities fail (2.850049ms)
+✔ Case-cluster bootstrap is reproducible; empty/constant groups never gain acceptance (5.909886ms)
+✔ A single missing metric does not remove the unit from other component populations (1.982206ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 38.674017

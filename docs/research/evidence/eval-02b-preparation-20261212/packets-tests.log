@@ -1,0 +1,14 @@
+✔ Packets preserve all72 parents/96 slots while exposing only three synthetic successes to judge (205.907968ms)
+✔ Packet import rejects stale/unbound/duplicate data, forged transcript and invalid output (365.369928ms)
+✔ Selected context must be actual transcript evidence and is forbidden for LLM_ONLY (108.854158ms)
+✔ Failure/expected rejection produce no judge packets and share unavailable human presentation (90.443626ms)
+✔ Strict public packet validation rejects identity fields, duplicate evidence and input mismatches (0.302732ms)
+✔ Packet export writes private files and portable reviewer files exclusively with checksums (150.121651ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 925.652632

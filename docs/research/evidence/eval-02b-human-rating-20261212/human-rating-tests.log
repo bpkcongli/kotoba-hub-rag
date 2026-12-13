@@ -1,0 +1,12 @@
+✔ Human import validates synthetic assessments and preserves all unavailable slots (203.504046ms)
+✔ Human import rejects missing freeze identity, altered packet/order and extra metadata (118.481101ms)
+✔ Human import rejects invalid anchors, claim counts, pointers and evidence references (114.589193ms)
+✔ Unavailable outputs cannot acquire invented human semantic scores (84.832529ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 525.700425

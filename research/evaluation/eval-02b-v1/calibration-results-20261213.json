@@ -1,0 +1,1585 @@
+{
+  "schemaVersion": "eval-02b-observed-calibration-results-v1",
+  "date": "2026-12-13",
+  "status": "COMPUTATIONAL_RESULTS_AWAIT_RESEARCHER_DECISION",
+  "cohort": "EXP01_F4_V3_VALIDATION_DS01_V4_ONLY",
+  "humanRater": "ADR",
+  "judgeModel": "gpt-6.1-sol",
+  "reasoningEffort": "medium",
+  "scoredClientVersion": "0.177.3",
+  "provider": "openai",
+  "phase": "JUDGE",
+  "scheduledParents": 72,
+  "scheduledChildSlots": 96,
+  "expectedRejectionSlots": 9,
+  "scoreableSlots": 87,
+  "startedSessions": 87,
+  "returnedJsonResponses": 86,
+  "acceptedAssessments": 83,
+  "invalidAssessments": 3,
+  "failedSessions": 1,
+  "unknownSessions": 0,
+  "notExecutedTasks": 0,
+  "operatorRetries": 0,
+  "externalToolEvents": 0,
+  "modelFallback": false,
+  "scopeCompleted": true,
+  "parentQ": {
+    "form": "TWO_WAY_MIXED_ABSOLUTE_AGREEMENT_SINGLE_ICC_A1",
+    "point": {
+      "value": 0.7520644148235288,
+      "reason": null,
+      "meanSquares": {
+        "rows": 0.035661435411904294,
+        "columns": 0.006144155586075885,
+        "error": 0.005023563911866474
+      }
+    },
+    "scheduledUnits": 72,
+    "completePairs": 42,
+    "excludedUnits": 30,
+    "cases": 24,
+    "completeCases": 15,
+    "missing": {
+      "human": 27,
+      "judge": 30,
+      "notApplicable": 26,
+      "notEvaluable": 5
+    },
+    "meanJudgeMinusHuman": 0.01710493605460682,
+    "meanAbsoluteDifference": 0.06000490186636218,
+    "bootstrap": {
+      "method": "STRATIFIED_CASE_CLUSTER_PERCENTILE_TYPE7",
+      "seed": "eval-02-v1-icc-bootstrap-proposed-20261130",
+      "requested": 10000,
+      "attempted": 10000,
+      "valid": 10000,
+      "undefined": 0,
+      "confidence": 0.95,
+      "interval": [
+        0.6709407803403038,
+        0.8075550419629627
+      ],
+      "reason": null
+    },
+    "pointMeetsThreshold": true,
+    "finalCalibrationApproved": false
+  },
+  "componentGroups": [
+    {
+      "operation": "generate",
+      "metric": "faithfulness",
+      "agreement": {
+        "form": "TWO_WAY_MIXED_ABSOLUTE_AGREEMENT_SINGLE_ICC_A1",
+        "point": {
+          "value": 0.5144266981558774,
+          "reason": null,
+          "meanSquares": {
+            "rows": 0.04497309369841963,
+            "columns": 0.02756773261618526,
+            "error": 0.013904100207050976
+          }
+        },
+        "scheduledUnits": 24,
+        "completePairs": 18,
+        "excludedUnits": 6,
+        "cases": 8,
+        "completeCases": 7,
+        "missing": {
+          "human": 3,
+          "judge": 6,
+          "notApplicable": 3,
+          "notEvaluable": 3
+        },
+        "meanJudgeMinusHuman": -0.05534511181485125,
+        "meanAbsoluteDifference": 0.09736955795408209,
+        "bootstrap": {
+          "method": "STRATIFIED_CASE_CLUSTER_PERCENTILE_TYPE7",
+          "seed": "eval-02-v1-icc-bootstrap-proposed-20261130",
+          "requested": 10000,
+          "attempted": 10000,
+          "valid": 10000,
+          "undefined": 0,
+          "confidence": 0.95,
+          "interval": [
+            0.40150235640230986,
+            0.7922735972238918
+          ],
+          "reason": null
+        },
+        "pointMeetsThreshold": false,
+        "finalCalibrationApproved": false
+      },
+      "observedHumanValues": [
+        0.6666666666666666,
+        0.7333333333333333,
+        0.7829457364341085,
+        0.8181818181818182,
+        0.8461538461538461,
+        0.8666666666666667,
+        0.8695652173913043,
+        0.9166666666666666,
+        0.9285714285714286,
+        0.9333333333333333,
+        0.9615384615384616,
+        1
+      ],
+      "observedJudgeValues": [
+        0.20202020202020202,
+        0.5,
+        0.5714285714285714,
+        0.6,
+        0.625,
+        0.7777777777777778,
+        0.875,
+        0.9090909090909091,
+        0.9166666666666666,
+        0.9210526315789473,
+        0.9310344827586207,
+        0.9428571428571428,
+        0.9565217391304348,
+        0.96,
+        0.9642857142857143,
+        1
+      ]
+    },
+    {
+      "operation": "generate",
+      "metric": "answer_correctness",
+      "agreement": {
+        "form": "TWO_WAY_MIXED_ABSOLUTE_AGREEMENT_SINGLE_ICC_A1",
+        "point": {
+          "value": 0.37696335078534043,
+          "reason": null,
+          "meanSquares": {
+            "rows": 0.10988562091503275,
+            "columns": 0.006944444444444451,
+            "error": 0.051062091503267994
+          }
+        },
+        "scheduledUnits": 24,
+        "completePairs": 18,
+        "excludedUnits": 6,
+        "cases": 8,
+        "completeCases": 7,
+        "missing": {
+          "human": 3,
+          "judge": 6,
+          "notApplicable": 3,
+          "notEvaluable": 3
+        },
+        "meanJudgeMinusHuman": 0.027777777777777776,
+        "meanAbsoluteDifference": 0.19444444444444445,
+        "bootstrap": {
+          "method": "STRATIFIED_CASE_CLUSTER_PERCENTILE_TYPE7",
+          "seed": "eval-02-v1-icc-bootstrap-proposed-20261130",
+          "requested": 10000,
+          "attempted": 10000,
+          "valid": 10000,
+          "undefined": 0,
+          "confidence": 0.95,
+          "interval": [
+            -0.03960396039603967,
+            0.5505617977528088
+          ],
+          "reason": null
+        },
+        "pointMeetsThreshold": false,
+        "finalCalibrationApproved": false
+      },
+      "observedHumanValues": [
+        0,
+        0.5,
+        1
+      ],
+      "observedJudgeValues": [
+        0,
+        0.5,
+        1
+      ]
+    },
+    {
+      "operation": "generate",
+      "metric": "target_skill_adherence",
+      "agreement": {
+        "form": "TWO_WAY_MIXED_ABSOLUTE_AGREEMENT_SINGLE_ICC_A1",
+        "point": {
+          "value": 0.049689440993788955,
+          "reason": null,
+          "meanSquares": {
+            "rows": 0.0625,
+            "columns": 0.17361111111111127,
+            "error": 0.05596405228758168
+          }
+        },
+        "scheduledUnits": 24,
+        "completePairs": 18,
+        "excludedUnits": 6,
+        "cases": 8,
+        "completeCases": 7,
+        "missing": {
+          "human": 3,
+          "judge": 6,
+          "notApplicable": 3,
+          "notEvaluable": 3
+        },
+        "meanJudgeMinusHuman": 0.1388888888888889,
+        "meanAbsoluteDifference": 0.25,
+        "bootstrap": {
+          "method": "STRATIFIED_CASE_CLUSTER_PERCENTILE_TYPE7",
+          "seed": "eval-02-v1-icc-bootstrap-proposed-20261130",
+          "requested": 10000,
+          "attempted": 10000,
+          "valid": 10000,
+          "undefined": 0,
+          "confidence": 0.95,
+          "interval": [
+            -0.1250000000000002,
+            0.2380952380952382
+          ],
+          "reason": null
+        },
+        "pointMeetsThreshold": false,
+        "finalCalibrationApproved": false
+      },
+      "observedHumanValues": [
+        0.5,
+        1
+      ],
+      "observedJudgeValues": [
+        0.5,
+        1
+      ]
+    },
+    {
+      "operation": "generate",
+      "metric": "difficulty_fit",
+      "agreement": {
+        "form": "TWO_WAY_MIXED_ABSOLUTE_AGREEMENT_SINGLE_ICC_A1",
+        "point": {
+          "value": 0.622222222222222,
+          "reason": null,
+          "meanSquares": {
+            "rows": 0.05882352941176472,
+            "columns": 0.027777777777777804,
+            "error": 0.013071895424836607
+          }
+        },
+        "scheduledUnits": 24,
+        "completePairs": 18,
+        "excludedUnits": 6,
+        "cases": 8,
+        "completeCases": 7,
+        "missing": {
+          "human": 3,
+          "judge": 6,
+          "notApplicable": 3,
+          "notEvaluable": 3
+        },
+        "meanJudgeMinusHuman": -0.05555555555555555,
+        "meanAbsoluteDifference": 0.05555555555555555,
+        "bootstrap": {
+          "method": "STRATIFIED_CASE_CLUSTER_PERCENTILE_TYPE7",
+          "seed": "eval-02-v1-icc-bootstrap-proposed-20261130",
+          "requested": 10000,
+          "attempted": 10000,
+          "valid": 9372,
+          "undefined": 628,
+          "confidence": 0.95,
+          "interval": null,
+          "reason": "UNDEFINED_POINT_OR_BOOTSTRAP_REPLICATES"
+        },
+        "pointMeetsThreshold": false,
+        "finalCalibrationApproved": false
+      },
+      "observedHumanValues": [
+        0.5,
+        1
+      ],
+      "observedJudgeValues": [
+        0.5,
+        1
+      ]
+    },
+    {
+      "operation": "generate",
+      "metric": "response_relevancy",
+      "agreement": {
+        "form": "TWO_WAY_MIXED_ABSOLUTE_AGREEMENT_SINGLE_ICC_A1",
+        "point": {
+          "value": -1.2490009027033006e-16,
+          "reason": null,
+          "meanSquares": {
+            "rows": 0.006944444444444447,
+            "columns": 0.006944444444444451,
+            "error": 0.006944444444444448
+          }
+        },
+        "scheduledUnits": 24,
+        "completePairs": 18,
+        "excludedUnits": 6,
+        "cases": 8,
+        "completeCases": 7,
+        "missing": {
+          "human": 3,
+          "judge": 6,
+          "notApplicable": 3,
+          "notEvaluable": 3
+        },
+        "meanJudgeMinusHuman": -0.027777777777777776,
+        "meanAbsoluteDifference": 0.027777777777777776,
+        "bootstrap": {
+          "method": "STRATIFIED_CASE_CLUSTER_PERCENTILE_TYPE7",
+          "seed": "eval-02-v1-icc-bootstrap-proposed-20261130",
+          "requested": 10000,
+          "attempted": 10000,
+          "valid": 7537,
+          "undefined": 2463,
+          "confidence": 0.95,
+          "interval": null,
+          "reason": "UNDEFINED_POINT_OR_BOOTSTRAP_REPLICATES"
+        },
+        "pointMeetsThreshold": false,
+        "finalCalibrationApproved": false
+      },
+      "observedHumanValues": [
+        1
+      ],
+      "observedJudgeValues": [
+        0.5,
+        1
+      ]
+    },
+    {
+      "operation": "generate",
+      "metric": "profile_alignment",
+      "agreement": {
+        "form": "TWO_WAY_MIXED_ABSOLUTE_AGREEMENT_SINGLE_ICC_A1",
+        "point": {
+          "value": 0.4687500000000001,
+          "reason": null,
+          "meanSquares": {
+            "rows": 0.03758169934640524,
+            "columns": 0.027777777777777804,
+            "error": 0.0130718954248366
+          }
+        },
+        "scheduledUnits": 24,
+        "completePairs": 18,
+        "excludedUnits": 6,
+        "cases": 8,
+        "completeCases": 7,
+        "missing": {
+          "human": 3,
+          "judge": 6,
+          "notApplicable": 3,
+          "notEvaluable": 3
+        },
+        "meanJudgeMinusHuman": -0.05555555555555555,
+        "meanAbsoluteDifference": 0.05555555555555555,
+        "bootstrap": {
+          "method": "STRATIFIED_CASE_CLUSTER_PERCENTILE_TYPE7",
+          "seed": "eval-02-v1-icc-bootstrap-proposed-20261130",
+          "requested": 10000,
+          "attempted": 10000,
+          "valid": 9388,
+          "undefined": 612,
+          "confidence": 0.95,
+          "interval": null,
+          "reason": "UNDEFINED_POINT_OR_BOOTSTRAP_REPLICATES"
+        },
+        "pointMeetsThreshold": false,
+        "finalCalibrationApproved": false
+      },
+      "observedHumanValues": [
+        0.5,
+        1
+      ],
+      "observedJudgeValues": [
+        0.5,
+        1
+      ]
+    },
+    {
+      "operation": "generate",
+      "metric": "syllabus_compliance",
+      "agreement": {
+        "form": "TWO_WAY_MIXED_ABSOLUTE_AGREEMENT_SINGLE_ICC_A1",
+        "point": {
+          "value": null,
+          "reason": "DEGENERATE_TARGET_VARIANCE",
+          "meanSquares": {
+            "rows": 0,
+            "columns": 0,
+            "error": 0
+          }
+        },
+        "scheduledUnits": 24,
+        "completePairs": 18,
+        "excludedUnits": 6,
+        "cases": 8,
+        "completeCases": 7,
+        "missing": {
+          "human": 3,
+          "judge": 6,
+          "notApplicable": 3,
+          "notEvaluable": 3
+        },
+        "meanJudgeMinusHuman": 0,
+        "meanAbsoluteDifference": 0,
+        "bootstrap": {
+          "method": "STRATIFIED_CASE_CLUSTER_PERCENTILE_TYPE7",
+          "seed": "eval-02-v1-icc-bootstrap-proposed-20261130",
+          "requested": 10000,
+          "attempted": 0,
+          "valid": 0,
+          "undefined": 0,
+          "confidence": 0.95,
+          "interval": null,
+          "reason": "UNDEFINED_POINT_OR_BOOTSTRAP_REPLICATES"
+        },
+        "pointMeetsThreshold": null,
+        "finalCalibrationApproved": false
+      },
+      "observedHumanValues": [
+        1
+      ],
+      "observedJudgeValues": [
+        1
+      ]
+    },
+    {
+      "operation": "evaluate",
+      "metric": "faithfulness",
+      "agreement": {
+        "form": "TWO_WAY_MIXED_ABSOLUTE_AGREEMENT_SINGLE_ICC_A1",
+        "point": {
+          "value": 3.5317048547855186e-16,
+          "reason": null,
+          "meanSquares": {
+            "rows": 0.02246014401466438,
+            "columns": 0.07283971613336697,
+            "error": 0.02246014401466436
+          }
+        },
+        "scheduledUnits": 24,
+        "completePairs": 24,
+        "excludedUnits": 0,
+        "cases": 8,
+        "completeCases": 8,
+        "missing": {
+          "human": 0,
+          "judge": 0,
+          "notApplicable": 0,
+          "notEvaluable": 0
+        },
+        "meanJudgeMinusHuman": 0.07791005291005292,
+        "meanAbsoluteDifference": 0.07791005291005292,
+        "bootstrap": {
+          "method": "STRATIFIED_CASE_CLUSTER_PERCENTILE_TYPE7",
+          "seed": "eval-02-v1-icc-bootstrap-proposed-20261130",
+          "requested": 10000,
+          "attempted": 10000,
+          "valid": 9851,
+          "undefined": 149,
+          "confidence": 0.95,
+          "interval": null,
+          "reason": "UNDEFINED_POINT_OR_BOOTSTRAP_REPLICATES"
+        },
+        "pointMeetsThreshold": false,
+        "finalCalibrationApproved": false
+      },
+      "observedHumanValues": [
+        0.2857142857142857,
+        0.4,
+        0.4444444444444444,
+        1
+      ],
+      "observedJudgeValues": [
+        1
+      ]
+    },
+    {
+      "operation": "evaluate",
+      "metric": "answer_correctness",
+      "agreement": {
+        "form": "TWO_WAY_MIXED_ABSOLUTE_AGREEMENT_SINGLE_ICC_A1",
+        "point": {
+          "value": null,
+          "reason": "DEGENERATE_TARGET_VARIANCE",
+          "meanSquares": {
+            "rows": 0,
+            "columns": 0,
+            "error": 0
+          }
+        },
+        "scheduledUnits": 24,
+        "completePairs": 24,
+        "excludedUnits": 0,
+        "cases": 8,
+        "completeCases": 8,
+        "missing": {
+          "human": 0,
+          "judge": 0,
+          "notApplicable": 0,
+          "notEvaluable": 0
+        },
+        "meanJudgeMinusHuman": 0,
+        "meanAbsoluteDifference": 0,
+        "bootstrap": {
+          "method": "STRATIFIED_CASE_CLUSTER_PERCENTILE_TYPE7",
+          "seed": "eval-02-v1-icc-bootstrap-proposed-20261130",
+          "requested": 10000,
+          "attempted": 0,
+          "valid": 0,
+          "undefined": 0,
+          "confidence": 0.95,
+          "interval": null,
+          "reason": "UNDEFINED_POINT_OR_BOOTSTRAP_REPLICATES"
+        },
+        "pointMeetsThreshold": null,
+        "finalCalibrationApproved": false
+      },
+      "observedHumanValues": [
+        1
+      ],
+      "observedJudgeValues": [
+        1
+      ]
+    },
+    {
+      "operation": "evaluate",
+      "metric": "target_skill_adherence",
+      "agreement": {
+        "form": "TWO_WAY_MIXED_ABSOLUTE_AGREEMENT_SINGLE_ICC_A1",
+        "point": {
+          "value": null,
+          "reason": "DEGENERATE_TARGET_VARIANCE",
+          "meanSquares": {
+            "rows": 0,
+            "columns": 0,
+            "error": 0
+          }
+        },
+        "scheduledUnits": 24,
+        "completePairs": 24,
+        "excludedUnits": 0,
+        "cases": 8,
+        "completeCases": 8,
+        "missing": {
+          "human": 0,
+          "judge": 0,
+          "notApplicable": 0,
+          "notEvaluable": 0
+        },
+        "meanJudgeMinusHuman": 0,
+        "meanAbsoluteDifference": 0,
+        "bootstrap": {
+          "method": "STRATIFIED_CASE_CLUSTER_PERCENTILE_TYPE7",
+          "seed": "eval-02-v1-icc-bootstrap-proposed-20261130",
+          "requested": 10000,
+          "attempted": 0,
+          "valid": 0,
+          "undefined": 0,
+          "confidence": 0.95,
+          "interval": null,
+          "reason": "UNDEFINED_POINT_OR_BOOTSTRAP_REPLICATES"
+        },
+        "pointMeetsThreshold": null,
+        "finalCalibrationApproved": false
+      },
+      "observedHumanValues": [
+        1
+      ],
+      "observedJudgeValues": [
+        1
+      ]
+    },
+    {
+      "operation": "evaluate",
+      "metric": "difficulty_fit",
+      "agreement": {
+        "form": "TWO_WAY_MIXED_ABSOLUTE_AGREEMENT_SINGLE_ICC_A1",
+        "point": {
+          "value": null,
+          "reason": "DEGENERATE_TARGET_VARIANCE",
+          "meanSquares": {
+            "rows": 0,
+            "columns": 0,
+            "error": 0
+          }
+        },
+        "scheduledUnits": 24,
+        "completePairs": 24,
+        "excludedUnits": 0,
+        "cases": 8,
+        "completeCases": 8,
+        "missing": {
+          "human": 0,
+          "judge": 0,
+          "notApplicable": 0,
+          "notEvaluable": 0
+        },
+        "meanJudgeMinusHuman": 0,
+        "meanAbsoluteDifference": 0,
+        "bootstrap": {
+          "method": "STRATIFIED_CASE_CLUSTER_PERCENTILE_TYPE7",
+          "seed": "eval-02-v1-icc-bootstrap-proposed-20261130",
+          "requested": 10000,
+          "attempted": 0,
+          "valid": 0,
+          "undefined": 0,
+          "confidence": 0.95,
+          "interval": null,
+          "reason": "UNDEFINED_POINT_OR_BOOTSTRAP_REPLICATES"
+        },
+        "pointMeetsThreshold": null,
+        "finalCalibrationApproved": false
+      },
+      "observedHumanValues": [
+        1
+      ],
+      "observedJudgeValues": [
+        1
+      ]
+    },
+    {
+      "operation": "evaluate",
+      "metric": "response_relevancy",
+      "agreement": {
+        "form": "TWO_WAY_MIXED_ABSOLUTE_AGREEMENT_SINGLE_ICC_A1",
+        "point": {
+          "value": null,
+          "reason": "DEGENERATE_TARGET_VARIANCE",
+          "meanSquares": {
+            "rows": 0,
+            "columns": 0,
+            "error": 0
+          }
+        },
+        "scheduledUnits": 24,
+        "completePairs": 24,
+        "excludedUnits": 0,
+        "cases": 8,
+        "completeCases": 8,
+        "missing": {
+          "human": 0,
+          "judge": 0,
+          "notApplicable": 0,
+          "notEvaluable": 0
+        },
+        "meanJudgeMinusHuman": 0,
+        "meanAbsoluteDifference": 0,
+        "bootstrap": {
+          "method": "STRATIFIED_CASE_CLUSTER_PERCENTILE_TYPE7",
+          "seed": "eval-02-v1-icc-bootstrap-proposed-20261130",
+          "requested": 10000,
+          "attempted": 0,
+          "valid": 0,
+          "undefined": 0,
+          "confidence": 0.95,
+          "interval": null,
+          "reason": "UNDEFINED_POINT_OR_BOOTSTRAP_REPLICATES"
+        },
+        "pointMeetsThreshold": null,
+        "finalCalibrationApproved": false
+      },
+      "observedHumanValues": [
+        1
+      ],
+      "observedJudgeValues": [
+        1
+      ]
+    },
+    {
+      "operation": "evaluate",
+      "metric": "profile_alignment",
+      "agreement": {
+        "form": "TWO_WAY_MIXED_ABSOLUTE_AGREEMENT_SINGLE_ICC_A1",
+        "point": {
+          "value": null,
+          "reason": "DEGENERATE_TARGET_VARIANCE",
+          "meanSquares": {
+            "rows": 0,
+            "columns": 0,
+            "error": 0
+          }
+        },
+        "scheduledUnits": 24,
+        "completePairs": 24,
+        "excludedUnits": 0,
+        "cases": 8,
+        "completeCases": 8,
+        "missing": {
+          "human": 0,
+          "judge": 0,
+          "notApplicable": 0,
+          "notEvaluable": 0
+        },
+        "meanJudgeMinusHuman": 0,
+        "meanAbsoluteDifference": 0,
+        "bootstrap": {
+          "method": "STRATIFIED_CASE_CLUSTER_PERCENTILE_TYPE7",
+          "seed": "eval-02-v1-icc-bootstrap-proposed-20261130",
+          "requested": 10000,
+          "attempted": 0,
+          "valid": 0,
+          "undefined": 0,
+          "confidence": 0.95,
+          "interval": null,
+          "reason": "UNDEFINED_POINT_OR_BOOTSTRAP_REPLICATES"
+        },
+        "pointMeetsThreshold": null,
+        "finalCalibrationApproved": false
+      },
+      "observedHumanValues": [
+        1
+      ],
+      "observedJudgeValues": [
+        1
+      ]
+    },
+    {
+      "operation": "evaluate",
+      "metric": "syllabus_compliance",
+      "agreement": {
+        "form": "TWO_WAY_MIXED_ABSOLUTE_AGREEMENT_SINGLE_ICC_A1",
+        "point": {
+          "value": null,
+          "reason": "DEGENERATE_TARGET_VARIANCE",
+          "meanSquares": {
+            "rows": 0,
+            "columns": 0,
+            "error": 0
+          }
+        },
+        "scheduledUnits": 24,
+        "completePairs": 24,
+        "excludedUnits": 0,
+        "cases": 8,
+        "completeCases": 8,
+        "missing": {
+          "human": 0,
+          "judge": 0,
+          "notApplicable": 0,
+          "notEvaluable": 0
+        },
+        "meanJudgeMinusHuman": 0,
+        "meanAbsoluteDifference": 0,
+        "bootstrap": {
+          "method": "STRATIFIED_CASE_CLUSTER_PERCENTILE_TYPE7",
+          "seed": "eval-02-v1-icc-bootstrap-proposed-20261130",
+          "requested": 10000,
+          "attempted": 0,
+          "valid": 0,
+          "undefined": 0,
+          "confidence": 0.95,
+          "interval": null,
+          "reason": "UNDEFINED_POINT_OR_BOOTSTRAP_REPLICATES"
+        },
+        "pointMeetsThreshold": null,
+        "finalCalibrationApproved": false
+      },
+      "observedHumanValues": [
+        1
+      ],
+      "observedJudgeValues": [
+        1
+      ]
+    },
+    {
+      "operation": "normalize",
+      "metric": "faithfulness",
+      "agreement": {
+        "form": "TWO_WAY_MIXED_ABSOLUTE_AGREEMENT_SINGLE_ICC_A1",
+        "point": {
+          "value": 0.9927007299270074,
+          "reason": null,
+          "meanSquares": {
+            "rows": 0.1995614035087719,
+            "columns": 0.0007309941520468252,
+            "error": 0.0007309941520467846
+          }
+        },
+        "scheduledUnits": 24,
+        "completePairs": 19,
+        "excludedUnits": 5,
+        "cases": 8,
+        "completeCases": 7,
+        "missing": {
+          "human": 4,
+          "judge": 5,
+          "notApplicable": 3,
+          "notEvaluable": 2
+        },
+        "meanJudgeMinusHuman": -0.008771929824561408,
+        "meanAbsoluteDifference": 0.008771929824561408,
+        "bootstrap": {
+          "method": "STRATIFIED_CASE_CLUSTER_PERCENTILE_TYPE7",
+          "seed": "eval-02-v1-icc-bootstrap-proposed-20261130",
+          "requested": 10000,
+          "attempted": 10000,
+          "valid": 9349,
+          "undefined": 651,
+          "confidence": 0.95,
+          "interval": null,
+          "reason": "UNDEFINED_POINT_OR_BOOTSTRAP_REPLICATES"
+        },
+        "pointMeetsThreshold": true,
+        "finalCalibrationApproved": false
+      },
+      "observedHumanValues": [
+        0,
+        0.8333333333333334,
+        1
+      ],
+      "observedJudgeValues": [
+        0,
+        0.6666666666666666,
+        1
+      ]
+    },
+    {
+      "operation": "normalize",
+      "metric": "answer_correctness",
+      "agreement": {
+        "form": "TWO_WAY_MIXED_ABSOLUTE_AGREEMENT_SINGLE_ICC_A1",
+        "point": {
+          "value": 1,
+          "reason": null,
+          "meanSquares": {
+            "rows": 0.20394736842105263,
+            "columns": 0,
+            "error": 0
+          }
+        },
+        "scheduledUnits": 24,
+        "completePairs": 20,
+        "excludedUnits": 4,
+        "cases": 8,
+        "completeCases": 7,
+        "missing": {
+          "human": 3,
+          "judge": 4,
+          "notApplicable": 3,
+          "notEvaluable": 1
+        },
+        "meanJudgeMinusHuman": 0,
+        "meanAbsoluteDifference": 0,
+        "bootstrap": {
+          "method": "STRATIFIED_CASE_CLUSTER_PERCENTILE_TYPE7",
+          "seed": "eval-02-v1-icc-bootstrap-proposed-20261130",
+          "requested": 10000,
+          "attempted": 10000,
+          "valid": 9349,
+          "undefined": 651,
+          "confidence": 0.95,
+          "interval": null,
+          "reason": "UNDEFINED_POINT_OR_BOOTSTRAP_REPLICATES"
+        },
+        "pointMeetsThreshold": true,
+        "finalCalibrationApproved": false
+      },
+      "observedHumanValues": [
+        0,
+        0.5,
+        1
+      ],
+      "observedJudgeValues": [
+        0,
+        0.5,
+        1
+      ]
+    },
+    {
+      "operation": "normalize",
+      "metric": "target_skill_adherence",
+      "agreement": {
+        "form": "TWO_WAY_MIXED_ABSOLUTE_AGREEMENT_SINGLE_ICC_A1",
+        "point": {
+          "value": 0.9191489361702128,
+          "reason": null,
+          "meanSquares": {
+            "rows": 0.14835526315789477,
+            "columns": 0.006250000000000011,
+            "error": 0.006249999999999996
+          }
+        },
+        "scheduledUnits": 24,
+        "completePairs": 20,
+        "excludedUnits": 4,
+        "cases": 8,
+        "completeCases": 7,
+        "missing": {
+          "human": 3,
+          "judge": 4,
+          "notApplicable": 3,
+          "notEvaluable": 1
+        },
+        "meanJudgeMinusHuman": 0.025,
+        "meanAbsoluteDifference": 0.025,
+        "bootstrap": {
+          "method": "STRATIFIED_CASE_CLUSTER_PERCENTILE_TYPE7",
+          "seed": "eval-02-v1-icc-bootstrap-proposed-20261130",
+          "requested": 10000,
+          "attempted": 10000,
+          "valid": 7466,
+          "undefined": 2534,
+          "confidence": 0.95,
+          "interval": null,
+          "reason": "UNDEFINED_POINT_OR_BOOTSTRAP_REPLICATES"
+        },
+        "pointMeetsThreshold": true,
+        "finalCalibrationApproved": false
+      },
+      "observedHumanValues": [
+        0,
+        1
+      ],
+      "observedJudgeValues": [
+        0,
+        0.5,
+        1
+      ]
+    },
+    {
+      "operation": "normalize",
+      "metric": "difficulty_fit",
+      "agreement": {
+        "form": "TWO_WAY_MIXED_ABSOLUTE_AGREEMENT_SINGLE_ICC_A1",
+        "point": {
+          "value": null,
+          "reason": "INSUFFICIENT_PAIRS",
+          "meanSquares": null
+        },
+        "scheduledUnits": 24,
+        "completePairs": 0,
+        "excludedUnits": 24,
+        "cases": 8,
+        "completeCases": 0,
+        "missing": {
+          "human": 24,
+          "judge": 24,
+          "notApplicable": 24,
+          "notEvaluable": 0
+        },
+        "meanJudgeMinusHuman": null,
+        "meanAbsoluteDifference": null,
+        "bootstrap": {
+          "method": "STRATIFIED_CASE_CLUSTER_PERCENTILE_TYPE7",
+          "seed": "eval-02-v1-icc-bootstrap-proposed-20261130",
+          "requested": 10000,
+          "attempted": 0,
+          "valid": 0,
+          "undefined": 0,
+          "confidence": 0.95,
+          "interval": null,
+          "reason": "UNDEFINED_POINT_OR_BOOTSTRAP_REPLICATES"
+        },
+        "pointMeetsThreshold": null,
+        "finalCalibrationApproved": false
+      },
+      "observedHumanValues": [],
+      "observedJudgeValues": []
+    },
+    {
+      "operation": "normalize",
+      "metric": "response_relevancy",
+      "agreement": {
+        "form": "TWO_WAY_MIXED_ABSOLUTE_AGREEMENT_SINGLE_ICC_A1",
+        "point": {
+          "value": 0.788888888888889,
+          "reason": null,
+          "meanSquares": {
+            "rows": 0.10657894736842105,
+            "columns": 0,
+            "error": 0.013157894736842105
+          }
+        },
+        "scheduledUnits": 24,
+        "completePairs": 20,
+        "excludedUnits": 4,
+        "cases": 8,
+        "completeCases": 7,
+        "missing": {
+          "human": 3,
+          "judge": 4,
+          "notApplicable": 3,
+          "notEvaluable": 1
+        },
+        "meanJudgeMinusHuman": 0,
+        "meanAbsoluteDifference": 0.05,
+        "bootstrap": {
+          "method": "STRATIFIED_CASE_CLUSTER_PERCENTILE_TYPE7",
+          "seed": "eval-02-v1-icc-bootstrap-proposed-20261130",
+          "requested": 10000,
+          "attempted": 10000,
+          "valid": 7466,
+          "undefined": 2534,
+          "confidence": 0.95,
+          "interval": null,
+          "reason": "UNDEFINED_POINT_OR_BOOTSTRAP_REPLICATES"
+        },
+        "pointMeetsThreshold": true,
+        "finalCalibrationApproved": false
+      },
+      "observedHumanValues": [
+        0,
+        0.5,
+        1
+      ],
+      "observedJudgeValues": [
+        0,
+        0.5,
+        1
+      ]
+    },
+    {
+      "operation": "normalize",
+      "metric": "profile_alignment",
+      "agreement": {
+        "form": "TWO_WAY_MIXED_ABSOLUTE_AGREEMENT_SINGLE_ICC_A1",
+        "point": {
+          "value": 0.4571428571428571,
+          "reason": null,
+          "meanSquares": {
+            "rows": 0.03421052631578947,
+            "columns": 0,
+            "error": 0.013157894736842105
+          }
+        },
+        "scheduledUnits": 24,
+        "completePairs": 20,
+        "excludedUnits": 4,
+        "cases": 8,
+        "completeCases": 7,
+        "missing": {
+          "human": 3,
+          "judge": 4,
+          "notApplicable": 3,
+          "notEvaluable": 1
+        },
+        "meanJudgeMinusHuman": 0,
+        "meanAbsoluteDifference": 0.05,
+        "bootstrap": {
+          "method": "STRATIFIED_CASE_CLUSTER_PERCENTILE_TYPE7",
+          "seed": "eval-02-v1-icc-bootstrap-proposed-20261130",
+          "requested": 10000,
+          "attempted": 10000,
+          "valid": 9349,
+          "undefined": 651,
+          "confidence": 0.95,
+          "interval": null,
+          "reason": "UNDEFINED_POINT_OR_BOOTSTRAP_REPLICATES"
+        },
+        "pointMeetsThreshold": false,
+        "finalCalibrationApproved": false
+      },
+      "observedHumanValues": [
+        0.5,
+        1
+      ],
+      "observedJudgeValues": [
+        0.5,
+        1
+      ]
+    },
+    {
+      "operation": "normalize",
+      "metric": "syllabus_compliance",
+      "agreement": {
+        "form": "TWO_WAY_MIXED_ABSOLUTE_AGREEMENT_SINGLE_ICC_A1",
+        "point": {
+          "value": null,
+          "reason": "DEGENERATE_TARGET_VARIANCE",
+          "meanSquares": {
+            "rows": 0,
+            "columns": 0,
+            "error": 0
+          }
+        },
+        "scheduledUnits": 24,
+        "completePairs": 20,
+        "excludedUnits": 4,
+        "cases": 8,
+        "completeCases": 7,
+        "missing": {
+          "human": 3,
+          "judge": 4,
+          "notApplicable": 3,
+          "notEvaluable": 1
+        },
+        "meanJudgeMinusHuman": 0,
+        "meanAbsoluteDifference": 0,
+        "bootstrap": {
+          "method": "STRATIFIED_CASE_CLUSTER_PERCENTILE_TYPE7",
+          "seed": "eval-02-v1-icc-bootstrap-proposed-20261130",
+          "requested": 10000,
+          "attempted": 0,
+          "valid": 0,
+          "undefined": 0,
+          "confidence": 0.95,
+          "interval": null,
+          "reason": "UNDEFINED_POINT_OR_BOOTSTRAP_REPLICATES"
+        },
+        "pointMeetsThreshold": null,
+        "finalCalibrationApproved": false
+      },
+      "observedHumanValues": [
+        1
+      ],
+      "observedJudgeValues": [
+        1
+      ]
+    },
+    {
+      "operation": "recommend",
+      "metric": "faithfulness",
+      "agreement": {
+        "form": "TWO_WAY_MIXED_ABSOLUTE_AGREEMENT_SINGLE_ICC_A1",
+        "point": {
+          "value": -1.3975506785299487e-16,
+          "reason": null,
+          "meanSquares": {
+            "rows": 0.0009326040588666853,
+            "columns": 0.005785221138756522,
+            "error": 0.0009326040588666856
+          }
+        },
+        "scheduledUnits": 24,
+        "completePairs": 21,
+        "excludedUnits": 3,
+        "cases": 8,
+        "completeCases": 7,
+        "missing": {
+          "human": 3,
+          "judge": 3,
+          "notApplicable": 3,
+          "notEvaluable": 0
+        },
+        "meanJudgeMinusHuman": -0.023472823472823475,
+        "meanAbsoluteDifference": 0.023472823472823475,
+        "bootstrap": {
+          "method": "STRATIFIED_CASE_CLUSTER_PERCENTILE_TYPE7",
+          "seed": "eval-02-v1-icc-bootstrap-proposed-20261130",
+          "requested": 10000,
+          "attempted": 10000,
+          "valid": 10000,
+          "undefined": 0,
+          "confidence": 0.95,
+          "interval": [
+            -1.2287788151241802e-15,
+            1.288869108905572e-15
+          ],
+          "reason": null
+        },
+        "pointMeetsThreshold": false,
+        "finalCalibrationApproved": false
+      },
+      "observedHumanValues": [
+        1
+      ],
+      "observedJudgeValues": [
+        0.8888888888888888,
+        0.9,
+        0.9090909090909091,
+        1
+      ]
+    },
+    {
+      "operation": "recommend",
+      "metric": "answer_correctness",
+      "agreement": {
+        "form": "TWO_WAY_MIXED_ABSOLUTE_AGREEMENT_SINGLE_ICC_A1",
+        "point": {
+          "value": null,
+          "reason": "DEGENERATE_TARGET_VARIANCE",
+          "meanSquares": {
+            "rows": 0,
+            "columns": 2.625,
+            "error": 0
+          }
+        },
+        "scheduledUnits": 24,
+        "completePairs": 21,
+        "excludedUnits": 3,
+        "cases": 8,
+        "completeCases": 7,
+        "missing": {
+          "human": 3,
+          "judge": 3,
+          "notApplicable": 3,
+          "notEvaluable": 0
+        },
+        "meanJudgeMinusHuman": -0.5,
+        "meanAbsoluteDifference": 0.5,
+        "bootstrap": {
+          "method": "STRATIFIED_CASE_CLUSTER_PERCENTILE_TYPE7",
+          "seed": "eval-02-v1-icc-bootstrap-proposed-20261130",
+          "requested": 10000,
+          "attempted": 0,
+          "valid": 0,
+          "undefined": 0,
+          "confidence": 0.95,
+          "interval": null,
+          "reason": "UNDEFINED_POINT_OR_BOOTSTRAP_REPLICATES"
+        },
+        "pointMeetsThreshold": null,
+        "finalCalibrationApproved": false
+      },
+      "observedHumanValues": [
+        1
+      ],
+      "observedJudgeValues": [
+        0.5
+      ]
+    },
+    {
+      "operation": "recommend",
+      "metric": "target_skill_adherence",
+      "agreement": {
+        "form": "TWO_WAY_MIXED_ABSOLUTE_AGREEMENT_SINGLE_ICC_A1",
+        "point": {
+          "value": null,
+          "reason": "DEGENERATE_TARGET_VARIANCE",
+          "meanSquares": {
+            "rows": 0,
+            "columns": 0,
+            "error": 0
+          }
+        },
+        "scheduledUnits": 24,
+        "completePairs": 21,
+        "excludedUnits": 3,
+        "cases": 8,
+        "completeCases": 7,
+        "missing": {
+          "human": 3,
+          "judge": 3,
+          "notApplicable": 3,
+          "notEvaluable": 0
+        },
+        "meanJudgeMinusHuman": 0,
+        "meanAbsoluteDifference": 0,
+        "bootstrap": {
+          "method": "STRATIFIED_CASE_CLUSTER_PERCENTILE_TYPE7",
+          "seed": "eval-02-v1-icc-bootstrap-proposed-20261130",
+          "requested": 10000,
+          "attempted": 0,
+          "valid": 0,
+          "undefined": 0,
+          "confidence": 0.95,
+          "interval": null,
+          "reason": "UNDEFINED_POINT_OR_BOOTSTRAP_REPLICATES"
+        },
+        "pointMeetsThreshold": null,
+        "finalCalibrationApproved": false
+      },
+      "observedHumanValues": [
+        1
+      ],
+      "observedJudgeValues": [
+        1
+      ]
+    },
+    {
+      "operation": "recommend",
+      "metric": "difficulty_fit",
+      "agreement": {
+        "form": "TWO_WAY_MIXED_ABSOLUTE_AGREEMENT_SINGLE_ICC_A1",
+        "point": {
+          "value": 0.801699716713881,
+          "reason": null,
+          "meanSquares": {
+            "rows": 0.36607142857142855,
+            "columns": 0.29166666666666674,
+            "error": 0.029166666666666667
+          }
+        },
+        "scheduledUnits": 24,
+        "completePairs": 21,
+        "excludedUnits": 3,
+        "cases": 8,
+        "completeCases": 7,
+        "missing": {
+          "human": 3,
+          "judge": 3,
+          "notApplicable": 3,
+          "notEvaluable": 0
+        },
+        "meanJudgeMinusHuman": -0.16666666666666666,
+        "meanAbsoluteDifference": 0.16666666666666666,
+        "bootstrap": {
+          "method": "STRATIFIED_CASE_CLUSTER_PERCENTILE_TYPE7",
+          "seed": "eval-02-v1-icc-bootstrap-proposed-20261130",
+          "requested": 10000,
+          "attempted": 10000,
+          "valid": 10000,
+          "undefined": 0,
+          "confidence": 0.95,
+          "interval": [
+            0.6405228758169935,
+            0.9230769230769231
+          ],
+          "reason": null
+        },
+        "pointMeetsThreshold": true,
+        "finalCalibrationApproved": false
+      },
+      "observedHumanValues": [
+        0,
+        0.5,
+        1
+      ],
+      "observedJudgeValues": [
+        0,
+        0.5,
+        1
+      ]
+    },
+    {
+      "operation": "recommend",
+      "metric": "response_relevancy",
+      "agreement": {
+        "form": "TWO_WAY_MIXED_ABSOLUTE_AGREEMENT_SINGLE_ICC_A1",
+        "point": {
+          "value": 0.23809523809523792,
+          "reason": null,
+          "meanSquares": {
+            "rows": 0.07857142857142856,
+            "columns": 0.02380952380952386,
+            "error": 0.048809523809523817
+          }
+        },
+        "scheduledUnits": 24,
+        "completePairs": 21,
+        "excludedUnits": 3,
+        "cases": 8,
+        "completeCases": 7,
+        "missing": {
+          "human": 3,
+          "judge": 3,
+          "notApplicable": 3,
+          "notEvaluable": 0
+        },
+        "meanJudgeMinusHuman": -0.047619047619047616,
+        "meanAbsoluteDifference": 0.19047619047619047,
+        "bootstrap": {
+          "method": "STRATIFIED_CASE_CLUSTER_PERCENTILE_TYPE7",
+          "seed": "eval-02-v1-icc-bootstrap-proposed-20261130",
+          "requested": 10000,
+          "attempted": 10000,
+          "valid": 10000,
+          "undefined": 0,
+          "confidence": 0.95,
+          "interval": [
+            0.08108108108108149,
+            0.34285714285714275
+          ],
+          "reason": null
+        },
+        "pointMeetsThreshold": false,
+        "finalCalibrationApproved": false
+      },
+      "observedHumanValues": [
+        0.5,
+        1
+      ],
+      "observedJudgeValues": [
+        0.5,
+        1
+      ]
+    },
+    {
+      "operation": "recommend",
+      "metric": "profile_alignment",
+      "agreement": {
+        "form": "TWO_WAY_MIXED_ABSOLUTE_AGREEMENT_SINGLE_ICC_A1",
+        "point": {
+          "value": null,
+          "reason": "DEGENERATE_TARGET_VARIANCE",
+          "meanSquares": {
+            "rows": 0,
+            "columns": 0,
+            "error": 0
+          }
+        },
+        "scheduledUnits": 24,
+        "completePairs": 21,
+        "excludedUnits": 3,
+        "cases": 8,
+        "completeCases": 7,
+        "missing": {
+          "human": 3,
+          "judge": 3,
+          "notApplicable": 3,
+          "notEvaluable": 0
+        },
+        "meanJudgeMinusHuman": 0,
+        "meanAbsoluteDifference": 0,
+        "bootstrap": {
+          "method": "STRATIFIED_CASE_CLUSTER_PERCENTILE_TYPE7",
+          "seed": "eval-02-v1-icc-bootstrap-proposed-20261130",
+          "requested": 10000,
+          "attempted": 0,
+          "valid": 0,
+          "undefined": 0,
+          "confidence": 0.95,
+          "interval": null,
+          "reason": "UNDEFINED_POINT_OR_BOOTSTRAP_REPLICATES"
+        },
+        "pointMeetsThreshold": null,
+        "finalCalibrationApproved": false
+      },
+      "observedHumanValues": [
+        1
+      ],
+      "observedJudgeValues": [
+        1
+      ]
+    },
+    {
+      "operation": "recommend",
+      "metric": "syllabus_compliance",
+      "agreement": {
+        "form": "TWO_WAY_MIXED_ABSOLUTE_AGREEMENT_SINGLE_ICC_A1",
+        "point": {
+          "value": null,
+          "reason": "DEGENERATE_TARGET_VARIANCE",
+          "meanSquares": {
+            "rows": 0,
+            "columns": 0,
+            "error": 0
+          }
+        },
+        "scheduledUnits": 24,
+        "completePairs": 21,
+        "excludedUnits": 3,
+        "cases": 8,
+        "completeCases": 7,
+        "missing": {
+          "human": 3,
+          "judge": 3,
+          "notApplicable": 3,
+          "notEvaluable": 0
+        },
+        "meanJudgeMinusHuman": 0,
+        "meanAbsoluteDifference": 0,
+        "bootstrap": {
+          "method": "STRATIFIED_CASE_CLUSTER_PERCENTILE_TYPE7",
+          "seed": "eval-02-v1-icc-bootstrap-proposed-20261130",
+          "requested": 10000,
+          "attempted": 0,
+          "valid": 0,
+          "undefined": 0,
+          "confidence": 0.95,
+          "interval": null,
+          "reason": "UNDEFINED_POINT_OR_BOOTSTRAP_REPLICATES"
+        },
+        "pointMeetsThreshold": null,
+        "finalCalibrationApproved": false
+      },
+      "observedHumanValues": [
+        1
+      ],
+      "observedJudgeValues": [
+        1
+      ]
+    }
+  ],
+  "componentPointThresholdCounts": {
+    "meets": 5,
+    "below": 10,
+    "notEvaluable": 13,
+    "notEvaluableNote": "12 groups have two constant rating columns; one normalize difficulty group is intrinsically N/A. NE is not semantic zero or proof of agreement."
+  },
+  "ciAvailableComponentGroups": 6,
+  "disagreementSummary": {
+    "scheduledComponentPairs": 672,
+    "completeComponentPairs": 560,
+    "differingComponentPairs": 87,
+    "missingOrNotApplicablePairs": 112
+  },
+  "nonzeroDifferencesByOperation": {
+    "recommend": 41,
+    "generate": 37,
+    "normalize": 6,
+    "evaluate": 3
+  },
+  "invalidAndFailed": [
+    {
+      "caseId": "pilot-019",
+      "mode": "SINGLE_STAGE",
+      "operation": "normalize",
+      "status": "FAILED",
+      "reason": "CLI_0_128_HTTP_400_MODEL_ACCESS"
+    },
+    {
+      "caseId": "pilot-001",
+      "mode": "LLM_ONLY",
+      "operation": "generate",
+      "status": "INVALID_RESPONSE",
+      "reason": "Faithfulness judge tidak cocok dengan claim inventory"
+    },
+    {
+      "caseId": "pilot-004",
+      "mode": "LLM_ONLY",
+      "operation": "generate",
+      "status": "INVALID_RESPONSE",
+      "reason": "Faithfulness judge tidak cocok dengan claim inventory"
+    },
+    {
+      "caseId": "pilot-007",
+      "mode": "ADAPTIVE",
+      "operation": "generate",
+      "status": "INVALID_RESPONSE",
+      "reason": "Faithfulness judge tidak cocok dengan claim inventory"
+    }
+  ],
+  "observedCliUsage": {
+    "input_tokens": {
+      "knownSubtotal": 1275777,
+      "coveredSessions": 86,
+      "scheduledSessions": 87,
+      "completeTotal": null
+    },
+    "cached_input_tokens": {
+      "knownSubtotal": 511104,
+      "coveredSessions": 86,
+      "scheduledSessions": 87,
+      "completeTotal": null
+    },
+    "output_tokens": {
+      "knownSubtotal": 158073,
+      "coveredSessions": 86,
+      "scheduledSessions": 87,
+      "completeTotal": null
+    },
+    "reasoning_output_tokens": {
+      "knownSubtotal": 16306,
+      "coveredSessions": 86,
+      "scheduledSessions": 87,
+      "completeTotal": null
+    }
+  },
+  "knownInputPlusOutputTokenSubtotal": 1433850,
+  "underlyingModelCalls": null,
+  "costUsd": null,
+  "sourceBindings": {
+    "artifacts/eval-02/eval02b-calibration-20261213/analysis.json": "e431cb498739425774634c1c4050d1c645396ae42b50441e54b03d1aa0bc7b22",
+    "artifacts/eval-02/eval02b-calibration-20261213/judge-import/report.json": "684ebe0d1ceb807c6b641424074c58509d6451ef6a07a87d0e05f27936b99f18",
+    "artifacts/eval-02/eval02b-codex-submissions-20261213-session-ledger.json": "0441da7e798dbf50b2041c92c09f6ccd07461a55662cde88c2e1a586e17377da",
+    "artifacts/eval-02/eval02b-calibration-20261213/icc-summary.csv": "b90d05dd02d0f2883aae87a106f6b90ba543c5ba0d6b45f910eea1de12cc2fd2",
+    "artifacts/eval-02/eval02b-calibration-20261213/disagreements.csv": "fd122abd49739e25fd3733df4b27945f73d8d546fad386538b2da8430020fa47",
+    "artifacts/eval-02/eval02b-calibration-20261213/disagreement-review-cards.json": "f8f119b78b2a13915e3f9890b6629bc68cb37e722d52901896e099102774ef02",
+    "research/evaluation/eval-02b-v1/codex-execution-consent-20261212.json": "bea0178dc5931848ef8489e5d864fdff2e3618d8443a1ae9b2e487cd230f0f15",
+    "research/evaluation/eval-02b-v1/codex-client-compatibility-20261213.json": "a11897a77bc9b652538b635abbaa66db10f0c8e95c69f1350817d7e7916f095c",
+    "research/evaluation/eval-02b-v1/codex-execution-plan-20261213.json": "b5e72757052045778403968e9987f63939bf24edb5b9ab77548a03ec5a0d5785"
+  },
+  "manualFallbackSecondsPerChild": null,
+  "manualFallbackCapacityConfirmed": false,
+  "researcherDecision": "PENDING_EXPLICIT_ACCEPTANCE",
+  "finalCalibrationApproved": false,
+  "taskAcceptanceComplete": false,
+  "mainFreezeReady": false
+}

@@ -1,0 +1,85 @@
+{
+  "schemaVersion": "eval-02b-human-rating-progress-v1",
+  "date": "2026-12-12",
+  "task": "EVAL-02B",
+  "status": "HUMAN_FROZEN_JUDGE_AWAITING_EXPLICIT_PAYLOAD_APPROVAL",
+  "cohort": "artifacts/exp-01-f4/v3-validation-20261212-01",
+  "datasetVersion": "ds-01-pilot-v4",
+  "humanFreeze": {
+    "record": "artifacts/eval-02/eval02b-human-frozen-20261212/freeze.json",
+    "sha256": "0113d1d37a8a13b9259278ac2408c4727888b278efb08f91d473bc722442b15d",
+    "humanRaterId": "ADR",
+    "recordedAt": "2026-12-12T16:33:02.637809+00:00",
+    "frozenSheet": "artifacts/eval-02/eval02b-human-frozen-20261212/rating-sheet.json",
+    "frozenSheetSha256": "bbff80a233c2602b2314acf693e73edd08f4d7441de22d942f56c7be3f899350",
+    "sourceSha256": "7cd52b2106af3847354e4535136e278fe825eae479523a01edffcdac6554ea70",
+    "originalWorkingFileModified": false,
+    "blindingAttestation": {
+      "source": "EXPLICIT_USER_REPLY_IN_CODEX_CONVERSATION",
+      "statement": "Identitas penilai: ADR, dan saya konfirmasi bahwa rating diselesaikan sebelum penilai melihat skor Codex"
+    }
+  },
+  "humanValidation": {
+    "schemaVersion": "eval-02b-human-validation-v1",
+    "status": "STRUCTURAL_VALIDATION_NOT_HUMAN_SEMANTIC_ADJUDICATION",
+    "freezeRecordSha256": "0113d1d37a8a13b9259278ac2408c4727888b278efb08f91d473bc722442b15d",
+    "frozenSheetSha256": "bbff80a233c2602b2314acf693e73edd08f4d7441de22d942f56c7be3f899350",
+    "humanRaterId": "ADR",
+    "frozenAt": "2026-12-12T16:33:02.637809+00:00",
+    "humanFrozenBeforeJudgeDisclosure": true,
+    "scheduledChildren": 96,
+    "observedAssessments": 87,
+    "unavailableChildren": 9,
+    "componentStatusCounts": {
+      "OK": 587,
+      "NOT_APPLICABLE": 84,
+      "NOT_EVALUABLE": 1
+    },
+    "finalCalibrationApproved": false
+  },
+  "humanRatingSemanticValidationByAgentClaimed": false,
+  "judgeExport": {
+    "path": "artifacts/eval-02/eval02b-codex-tasks-20261212",
+    "manifestSha256": "ad87f4eb8234984a4a8f06a43f9fbcebc2abadc99843ce6c942fbb04ebde392f",
+    "tasks": 87,
+    "containsHumanRatings": false,
+    "containsPrivateIdentityMapping": false
+  },
+  "judgeExecution": {
+    "requestedModel": "gpt-6.1-sol",
+    "reasoningEffort": "medium",
+    "client": "CODEX_CLI",
+    "clientVersion": "0.128.0",
+    "successfulSessions": 0,
+    "acceptedAssessments": 0,
+    "localLaunchAttempts": 1,
+    "localFailure": "SESSION_NOT_CREATED_READ_ONLY_CODEX_STATE",
+    "escalatedLaunchExecuted": false,
+    "automaticApprovalReview": "REJECTED",
+    "rejectionReason": "Pengiriman output/evidence internal ke layanan Codex eksternal dan akses jaringan/state ~/.codex memerlukan izin payload/destinasi yang spesifik; permintaan umum penilaian Codex dinilai belum cukup.",
+    "explicitPayloadApproval": "PENDING_USER_RESPONSE",
+    "fallbackModelUsed": false,
+    "underlyingModelCalls": null,
+    "usage": null,
+    "costUsd": null
+  },
+  "icc": null,
+  "ci95": null,
+  "disagreementAudit": "PENDING_ACTUAL_JUDGE_RATINGS",
+  "researcherFinalDecision": "PENDING_EVIDENCE_AND_EXPLICIT_RESEARCHER_ACCEPTANCE",
+  "finalCalibrationApproved": false,
+  "taskAcceptanceComplete": false,
+  "mainFreezeReady": false,
+  "newAnalysisTooling": [
+    "tools/eval-02/human-rating.ts",
+    "tools/eval-02/calibration-analysis.ts",
+    "tools/eval-02/calibration-cli.ts"
+  ],
+  "newAnalysisToolingChangesResearchMethod": false,
+  "pending": [
+    "EXPLICIT_PAYLOAD_DESTINATION_AND_CODEX_QUOTA_APPROVAL_OR_MANUAL_OPERATOR_SESSIONS",
+    "87_ISOLATED_CODEX_ASSESSMENTS_AND_VALIDATED_SUBMISSIONS",
+    "ACTUAL_ICC_CI_AND_DISAGREEMENT_AUDIT",
+    "RESEARCHER_FINAL_ACCEPTANCE_OR_MANUAL_FALLBACK_CAPACITY"
+  ]
+}

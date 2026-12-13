@@ -1,0 +1,42 @@
+{
+  "schemaVersion": "eval-02b-codex-execution-result-v1",
+  "date": "2026-12-13",
+  "status": "APPROVED_SCOPE_COMPLETED_RESULTS_AWAIT_RESEARCHER_DECISION",
+  "provider": "openai",
+  "phase": "JUDGE",
+  "requestedModel": "gpt-6.1-sol",
+  "reasoningEffort": "medium",
+  "scoreProducingClientVersion": "0.177.3",
+  "actualStartedSessions": 87,
+  "returnedJson": 86,
+  "strictlyAcceptedAssessments": 83,
+  "invalidAssessments": 3,
+  "failedSessions": 1,
+  "unknownSessions": 0,
+  "notExecutedTasks": 0,
+  "operatorRetries": 0,
+  "maximumConcurrentSessions": 3,
+  "modelFallback": false,
+  "externalToolEvents": 0,
+  "underlyingModelCalls": null,
+  "servedModelRevision": null,
+  "costUsd": null,
+  "calibrationResults": "research/evaluation/eval-02b-v1/calibration-results-20261213.json",
+  "calibrationResultsSha256": "25a903a73c447f76e89ab58551618cd7c2d04b47e72b823fcd62429c5c7bf5f9",
+  "parentQPointIcc": 0.7520644148235288,
+  "parentQCI95": [
+    0.6709407803403038,
+    0.8075550419629627
+  ],
+  "parentQCompletePairs": 42,
+  "componentThresholdCounts": {
+    "meets": 5,
+    "below": 10,
+    "notEvaluable": 13,
+    "notEvaluableNote": "12 groups have two constant rating columns; one normalize difficulty group is intrinsically N/A. NE is not semantic zero or proof of agreement."
+  },
+  "finalCalibrationApproved": false,
+  "researcherDecision": "PENDING",
+  "taskAcceptanceComplete": false,
+  "mainFreezeReady": false
+}
