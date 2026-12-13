@@ -1,0 +1,67 @@
+{
+  "schemaVersion": "eval-02b-v2-checks-v1",
+  "recordedAt": "2026-12-13T08:11:54.452257+00:00",
+  "status": "TARGETED_CHECKS_AND_ACTUAL_CALIBRATION_RECONCILIATION_PASS",
+  "environment": {
+    "workflowNode": "20.20.0",
+    "testNode": "24.22.1",
+    "projectNodePin": "24.22.3"
+  },
+  "commands": [
+    {
+      "command": "npm run typecheck",
+      "exitCode": 0
+    },
+    {
+      "command": "node node_modules/eslint/bin/eslint.js tools/eval-02/v2-workflow.ts tools/eval-02/v2-sessions.ts tests/unit/evaluation/v2-workflow.test.ts",
+      "exitCode": 0
+    },
+    {
+      "command": "node24 --import tsx tests/unit/evaluation/v2-workflow.test.ts",
+      "passed": 3,
+      "failed": 0
+    },
+    {
+      "command": "node24 --import tsx tests/unit/evaluation/calibration.test.ts",
+      "passed": 15,
+      "failed": 0
+    },
+    {
+      "command": "node24 --import tsx tests/unit/evaluation/calibration-analysis.test.ts",
+      "passed": 7,
+      "failed": 0
+    },
+    {
+      "command": "node24 --import tsx tests/unit/evaluation/human-rating.test.ts",
+      "passed": 4,
+      "failed": 0
+    },
+    {
+      "command": "node24 --import tsx tests/unit/evaluation/judge.test.ts",
+      "passed": 9,
+      "failed": 0
+    }
+  ],
+  "directTestsPassed": 38,
+  "subprocessTestRunnerLimitation": "Initial Node20 --test invocation completed after ~358s; Node24 --test completed after ~1.1s. Both reported one test file passing. The five direct Node24 invocations establish 38 individual passing tests.",
+  "independentAgentReview": {
+    "scope": "SUPPLIED_DESIGN_AND_CODE_EXCERPTS_ONLY",
+    "finding": "NO_CONCRETE_DEFECT_PROVEN_FROM_SUPPLIED_TEXT",
+    "limitations": [
+      "No filesystem access in subagent",
+      "No independent execution or ICC/bootstrap implementation verification",
+      "Test/typecheck/lint results observed by parent"
+    ]
+  },
+  "toolingBindings": {
+    "tools/eval-02/v2-workflow.ts": "bdfc72f3dea0611e2338be0b000c211899a63b1a40f5f75eec66dc558f205570",
+    "tools/eval-02/v2-sessions.ts": "8c0c6f59596959a68e6c4583ad9783765249976eeca27ad075886a61a936ea95",
+    "tests/unit/evaluation/v2-workflow.test.ts": "3c9a3f5eb28d64d21e9908d09c99d51e8909f14678311ba2dd13b0f08e087c7a"
+  },
+  "existingManifestIssue": "Six tooling hashes stale at HEAD; original manifest preserved, current source/data/packets revalidated and rebound for v2 execution. No assumption of formatting-only equivalence.",
+  "finalCalibrationApproved": false,
+  "mainFreezeReady": false,
+  "actualDataVerification": "research/evaluation/eval-02-v2/execution-20261213/verification.json",
+  "finalFormatting": "Scoped new code/tests, execution JSON/report and PRD/ARCHITECTURE/TASK_BREAKDOWN checked with Prettier; frozen source not reformatted after launch.",
+  "fullRepositorySuiteRun": false
+}

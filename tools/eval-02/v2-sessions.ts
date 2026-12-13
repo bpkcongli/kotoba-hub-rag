@@ -1,0 +1,358 @@
+import assert from 'node:assert/strict';
+import { spawn } from 'node:child_process';
+import { createWriteStream } from 'node:fs';
+import { mkdir, mkdtemp, readFile, writeFile } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import { resolve } from 'node:path';
+import { hash, readJson } from '@eval02/package';
+import { object } from '@eval02/v2-workflow';
+
+const [action, exportPath, outputPath, limitRaw = '87'] = process.argv.slice(2);
+
+assert.ok(exportPath && outputPath && ['run', 'collect', 'plan'].includes(String(action)));
+
+const binary = '/tmp/eval02b-v2-codex-client-0.177.3/node_modules/.bin/codex';
+const input = resolve(exportPath);
+const output = resolve(outputPath);
+const manifest = object(await readJson(`${input}/manifest.json`));
+
+assert.equal(manifest.schemaVersion, 'eval-02b-codex-export-v2');
+assert.equal(manifest.maximumSessions, 87);
+assert.equal(manifest.model, 'gpt-6.1-sol');
+assert.equal(manifest.reasoningEffort, 'medium');
+assert.equal(manifest.operatorRetries, 0);
+assert.ok(Array.isArray(manifest.tasks));
+
+const tasks = manifest.tasks.map((raw: unknown) => object(raw));
+
+assert.equal(tasks.length, 87);
+assert.equal(new Set(tasks.map((row) => row.taskId)).size, 87);
+
+for (const [path, expected] of Object.entries(object(manifest.files))) {
+  assert.ok(!path.startsWith('/') && !path.split('/').includes('..'));
+  assert.equal(hash(await readFile(`${input}/${path}`)), expected);
+}
+
+async function write(path: string, value: unknown) {
+  await writeFile(path, JSON.stringify(value, null, 2) + '\n', { flag: 'wx', mode: 0o600 });
+}
+
+async function exists(path: string) {
+  try {
+    await readFile(path);
+
+    return true;
+  } catch (error) {
+    if (object(error).code === 'ENOENT') {
+      return false;
+    }
+
+    throw error;
+  }
+}
+
+export async function auditEvents(path: string) {
+  const events = (await readFile(path, 'utf8'))
+    .split('\n')
+    .filter((line) => line.trim())
+    .map((line) => object(JSON.parse(line)));
+  const threads = events.filter((row) => row.type === 'thread.started');
+  const turns = events.filter((row) => row.type === 'turn.completed');
+  const tools = events.filter(
+    (row) =>
+      String(row.type).startsWith('item.') &&
+      !['agent_message', 'reasoning'].includes(String(object(row.item).type)),
+  );
+  const errors = events.filter((row) => ['error', 'turn.failed'].includes(String(row.type)));
+
+  return {
+    threadCount: threads.length,
+    sessionReference: threads.length === 1 ? threads[0]?.thread_id : null,
+    completedTurns: turns.length,
+    externalToolEvents: tools.length,
+    errorEvents: errors.length,
+    observedCliUsage: turns.at(-1)?.usage ?? null,
+  };
+}
+
+async function runTask(task: Record<string, unknown>) {
+  const id = String(task.taskId);
+
+  assert.match(id, /^[a-f0-9]{64}-(generate|evaluate|normalize|recommend)$/u);
+
+  const checkpoint = `${output}/${id}.plan.json`;
+
+  if (await exists(checkpoint)) {
+    assert.ok(
+      await exists(`${output}/${id}.result.json`),
+      `Unfinished checkpoint; no retry: ${id}`,
+    );
+
+    return object(await readJson(`${output}/${id}.result.json`));
+  }
+
+  const cwd = await mkdtemp(`${tmpdir()}/eval02b-v2-judge-`);
+  const responsePath = `${output}/${id}.response.json`;
+  const arguments_ = [
+    'exec',
+    '--ignore-user-config',
+    '--ignore-rules',
+    '--ephemeral',
+    '--skip-git-repo-check',
+    '--sandbox',
+    'read-only',
+    '--model',
+    'gpt-6.1-sol',
+    '--cd',
+    cwd,
+    '--json',
+    '--output-last-message',
+    responsePath,
+  ];
+  const settings = {
+    model_reasoning_effort: 'medium',
+    project_doc_max_bytes: 0,
+    'skills.include_instructions': false,
+    'skills.bundled.enabled': false,
+    'features.shell_tool': false,
+    'features.unified_exec': false,
+    'features.multi_agent': false,
+    'agents.enabled': false,
+    'features.plugins': false,
+    'features.memories': false,
+    'memories.use_memories': false,
+    'memories.generate_memories': false,
+    'features.apps': false,
+    'features.hooks': false,
+    web_search: 'disabled',
+    log_dir: `${cwd}/logs`,
+    sqlite_home: `${cwd}/state`,
+  };
+
+  for (const [key, value] of Object.entries(settings)) {
+    arguments_.push('-c', `${key}=${JSON.stringify(value)}`);
+  }
+  arguments_.push('-');
+
+  const plan = {
+    ...task,
+    startedAt: new Date().toISOString(),
+    binary,
+    arguments: arguments_,
+    cwd,
+    inputSha256: hash(await readFile(`${input}/${id}/prompt.txt`)),
+    exportManifestSha256: hash(await readFile(`${input}/manifest.json`)),
+    launcherSha256: hash(await readFile('tools/eval-02/v2-sessions.ts')),
+    retry: false,
+    status: 'CHECKPOINT_BEFORE_DISPATCH',
+  };
+
+  assert.ok(Date.parse(plan.startedAt) > Date.parse(String(manifest.frozenAt)));
+
+  await write(checkpoint, plan);
+
+  const eventsPath = `${output}/${id}.events.jsonl`;
+  const stderrPath = `${output}/${id}.stderr.log`;
+  const events = createWriteStream(eventsPath, { flags: 'wx', mode: 0o600 });
+  const stderr = createWriteStream(stderrPath, { flags: 'wx', mode: 0o600 });
+  const process_ = spawn(binary, arguments_, { cwd, stdio: ['pipe', 'pipe', 'pipe'] });
+  process_.stdout.pipe(events);
+  process_.stderr.pipe(stderr);
+  process_.stdin.end(await readFile(`${input}/${id}/prompt.txt`));
+
+  let timedOut = false;
+  const timer = setTimeout(() => {
+    timedOut = true;
+    process_.kill('SIGTERM');
+  }, 900_000);
+  const killTimer = setTimeout(() => process_.kill('SIGKILL'), 910_000);
+  const exitCode = await new Promise<number | null>((accept, reject) => {
+    process_.once('error', reject);
+    process_.once('close', accept);
+  }).finally(() => {
+    clearTimeout(timer);
+    clearTimeout(killTimer);
+  });
+  await Promise.all(
+    [events, stderr].map(
+      (stream) =>
+        new Promise<void>((accept, reject) => {
+          if (stream.writableFinished) {
+            accept();
+          } else {
+            stream.once('finish', accept);
+            stream.once('error', reject);
+          }
+        }),
+    ),
+  );
+
+  const audit = await auditEvents(eventsPath);
+  let responseObject = false;
+
+  if (await exists(responsePath)) {
+    try {
+      object(await readJson(responsePath));
+      responseObject = true;
+    } catch {
+      /* Retain invalid raw response. */
+    }
+  }
+
+  const safe =
+    exitCode === 0 &&
+    !timedOut &&
+    audit.threadCount === 1 &&
+    audit.completedTurns === 1 &&
+    audit.externalToolEvents === 0 &&
+    audit.errorEvents === 0 &&
+    responseObject;
+  const result = {
+    ...plan,
+    ...audit,
+    exitCode,
+    timedOut,
+    finishedAt: new Date().toISOString(),
+    status: safe ? 'SCORED_PENDING_STRICT_IMPORT' : timedOut ? 'UNKNOWN' : 'FAILED',
+    responseSha256: (await exists(responsePath)) ? hash(await readFile(responsePath)) : null,
+    eventsSha256: hash(await readFile(eventsPath)),
+    stderrSha256: hash(await readFile(stderrPath)),
+    usage: null,
+    costUsd: null,
+    servedModelRevision: null,
+  };
+  await write(`${output}/${id}.result.json`, result);
+  console.log(JSON.stringify({ taskId: id, status: result.status, finishedAt: result.finishedAt }));
+
+  return result;
+}
+
+if (action === 'plan') {
+  console.log(
+    JSON.stringify({
+      maximumSessions: 87,
+      maximumConcurrentSessions: 3,
+      operatorRetries: 0,
+      tasks: tasks.length,
+      toolingProviderCalls: 0,
+    }),
+  );
+} else if (action === 'run') {
+  assert.ok(
+    !process.env.OPENAI_API_KEY && !process.env.CODEX_API_KEY,
+    'Use existing ChatGPT login only',
+  );
+  assert.equal(object(await readJson('/home/user/.codex/auth.json')).auth_mode, 'chatgpt');
+
+  const limit = Number(limitRaw);
+
+  assert.ok(Number.isInteger(limit) && limit >= 1 && limit <= 87);
+
+  await mkdir(output, { recursive: true, mode: 0o700 });
+
+  const remaining = [];
+
+  for (const task of tasks) {
+    if (!(await exists(`${output}/${String(task.taskId)}.plan.json`))) {
+      remaining.push(task);
+    } else {
+      assert.ok(
+        await exists(`${output}/${String(task.taskId)}.result.json`),
+        'Unfinished checkpoint; do not redispatch',
+      );
+    }
+  }
+
+  const selected = remaining.slice(0, limit);
+  let cursor = 0;
+  let stopped = false;
+  await Promise.all(
+    Array.from({ length: Math.min(3, selected.length) }, async () => {
+      while (!stopped) {
+        const task = selected[cursor++];
+        if (!task) {
+          return;
+        }
+
+        const result = await runTask(task);
+        if (result.status !== 'SCORED_PENDING_STRICT_IMPORT') {
+          stopped = true;
+        }
+      }
+    }),
+  );
+
+  assert.ok(!stopped, 'Stopped after failed/unknown process; no automatic retry');
+} else {
+  const rows = [];
+  const ledger: Record<string, unknown>[] = [];
+
+  for (const task of tasks) {
+    const id = String(task.taskId);
+    let status = 'NOT_EXECUTED';
+    let session: Record<string, unknown> | null = null;
+    let response: unknown = null;
+
+    if (await exists(`${output}/${id}.result.json`)) {
+      const result = object(await readJson(`${output}/${id}.result.json`));
+      const audit = await auditEvents(`${output}/${id}.events.jsonl`);
+
+      assert.equal(result.eventsSha256, hash(await readFile(`${output}/${id}.events.jsonl`)));
+      assert.equal(result.exportManifestSha256, hash(await readFile(`${input}/manifest.json`)));
+      assert.ok(Date.parse(String(result.startedAt)) > Date.parse(String(manifest.frozenAt)));
+
+      const safe =
+        result.status === 'SCORED_PENDING_STRICT_IMPORT' &&
+        result.exitCode === 0 &&
+        audit.threadCount === 1 &&
+        audit.completedTurns === 1 &&
+        audit.externalToolEvents === 0 &&
+        audit.errorEvents === 0;
+
+      if (safe) {
+        assert.equal(result.responseSha256, hash(await readFile(`${output}/${id}.response.json`)));
+        response = await readJson(`${output}/${id}.response.json`);
+        status = 'SCORED';
+        session = {
+          model: 'gpt-6.1-sol',
+          reasoningEffort: 'medium',
+          sessionReference: audit.sessionReference,
+          referenceKind: 'CLIENT_SESSION_ID',
+          clientVersion: '0.177.3',
+          contextIsolated: true,
+          externalToolsUsed: false,
+          modelSelectionEvidence:
+            'Explicit CLI --model gpt-6.1-sol / medium; fresh empty cwd, repository instructions disabled; zero tool events. Standard client instructions/interfaces remain. Operator attestation, served revision unknown.',
+          usage: null,
+          costUsd: null,
+        };
+      } else {
+        status = result.timedOut ? 'UNKNOWN' : 'FAILED';
+      }
+
+      ledger.push({ ...task, ...result, ...audit });
+    } else {
+      assert.ok(
+        !(await exists(`${output}/${id}.plan.json`)),
+        'In-flight checkpoint; collection withheld',
+      );
+
+      ledger.push({ ...task, status });
+    }
+
+    rows.push({ ...task, status, session, response });
+  }
+
+  await write(`${output}/submissions.json`, {
+    schemaVersion: 'eval-02-codex-submissions-v1',
+    provenance: 'OBSERVED_OUTPUTS',
+    submissions: rows,
+  });
+  await write(`${output}/session-ledger.json`, ledger);
+  console.log(
+    JSON.stringify({
+      recorded: ledger.filter((row) => row.status !== 'NOT_EXECUTED').length,
+      scheduled: tasks.length,
+    }),
+  );
+}

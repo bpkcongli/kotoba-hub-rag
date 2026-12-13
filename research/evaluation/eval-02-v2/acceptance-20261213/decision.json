@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "eval-02b-v2-researcher-acceptance-v1",
+  "task": "EVAL-02B",
+  "status": "DONE",
+  "recordedAt": "2026-12-13T09:17:13Z",
+  "researcherId": "ADR",
+  "authority": "EXPLICIT_USER_MESSAGE_IN_CURRENT_CONVERSATION",
+  "statement": "Saya terima hasil kalibrasi judge, dan tolong tandai EVAL-02B sebagai DONE",
+  "decision": "ACCEPT_V2_CALIBRATION_AS_REPORTED_AND_CLOSE_EVAL_02B",
+  "instrumentVersion": "eval-02-v2",
+  "judgeModel": "gpt-6.1-sol",
+  "reasoningEffort": "medium",
+  "cohort": "EXP01_F4_V3_VALIDATION_DS01_V4_ONLY",
+  "parentQ": {
+    "icc": 0.8651188281409237,
+    "ci95": [0.7607678130144411, 0.9401618730123459],
+    "completePairs": 45,
+    "criterion": "POINT_ICC_AT_LEAST_0_75"
+  },
+  "retainedLimitations": {
+    "componentIccDefined": 15,
+    "componentPointBelow075": 6,
+    "notEvaluableOrNotApplicableGroups": 13,
+    "withheldComponentConfidenceIntervals": 6,
+    "postDisclosureOfV1JudgeScores": true,
+    "acceptedAssessments": 86,
+    "invalidAssessmentsRetained": 1,
+    "allComponentsMeetThreshold": false,
+    "servedModelRevision": null,
+    "usage": null,
+    "costUsd": null
+  },
+  "finalCalibrationApproved": true,
+  "otherTaskStatusChanged": false,
+  "mainFreezeReady": false,
+  "mainExperimentAuthorized": false,
+  "additionalInferenceAuthorized": false,
+  "numericalArtifactsChanged": false,
+  "historicalExecutionManifest": "research/evaluation/eval-02-v2/execution-20261213/manifest.json",
+  "historicalManifestResolution": {
+    "docs/research/EVAL-02B-v2-calibration.md": {
+      "archive": "research/evaluation/eval-02-v2/acceptance-20261213/before-acceptance/report.md",
+      "sha256": "39d5e564ea57934e03cfb4d07ac791a5db36a6803648c5734df5cadc99403731"
+    },
+    "research/evaluation/eval-02-v2/current.json": {
+      "archive": "research/evaluation/eval-02-v2/acceptance-20261213/before-acceptance/current.json",
+      "sha256": "c0c455b4c87deba3900c2ac9bcbdc3e3b810fb657031bf485e34909fbf173bf7"
+    }
+  },
+  "preexistingToolingBindingDrift": [
+    {
+      "path": "tools/eval-02/v2-workflow.ts",
+      "historicalSha256": "bdfc72f3dea0611e2338be0b000c211899a63b1a40f5f75eec66dc558f205570",
+      "observedSha256": "ff6ddc23d2e10ae81617d9ccdcdca37aba20fc380b0e7a1c472916059dcd10cb",
+      "status": "PREEXISTING_AT_ACCEPTANCE_NOT_MODIFIED_OR_REVALIDATED_AS_EQUIVALENT"
+    },
+    {
+      "path": "tools/eval-02/v2-sessions.ts",
+      "historicalSha256": "8c0c6f59596959a68e6c4583ad9783765249976eeca27ad075886a61a936ea95",
+      "observedSha256": "3743b228360ea3fded6f33f7d3f4ffc627af4aeb0e31e4b3c8bbaa8189601ee6",
+      "status": "PREEXISTING_AT_ACCEPTANCE_NOT_MODIFIED_OR_REVALIDATED_AS_EQUIVALENT"
+    },
+    {
+      "path": "tests/unit/evaluation/v2-workflow.test.ts",
+      "historicalSha256": "3c9a3f5eb28d64d21e9908d09c99d51e8909f14678311ba2dd13b0f08e087c7a",
+      "observedSha256": "5c74a0769a81e39e938c6125323d1165f05940f4ceee7c99369233ff35ddd33d",
+      "status": "PREEXISTING_AT_ACCEPTANCE_NOT_MODIFIED_OR_REVALIDATED_AS_EQUIVALENT"
+    }
+  ],
+  "bindings": {
+    "research/evaluation/eval-02-v2/execution-20261213/manifest.json": "a0510fb8064e02930c30140e28808b6cc687a8f60389255acc74efeddf29cecd",
+    "research/evaluation/eval-02-v2/execution-20261213/results.json": "0b65c22c239265cec9b37be8c8cb54f183aa98a9a55ee03dc2c80ff0f69bebf3",
+    "research/evaluation/eval-02-v2/execution-20261213/audit.json": "a19b33dc9d7bb62097a67d22a7f0914f22daf6a0460077f48dd57d3dbd39c8f5",
+    "research/evaluation/eval-02-v2/execution-20261213/verification.json": "88c4b733051be3fac77244afa06b1018662ee4c7e37dc6ec5270a2cac88fa6c2",
+    "research/evaluation/eval-02-v2/rubric.json": "2ae109d1a6aca12abc61e1a41fa2d5efbb4c1acdafd33131200d969b8f8350ad",
+    "research/evaluation/eval-02-v2/judge-config.json": "86af4532630fb777b851b6ce9db87b354dccba6ac0d051f90ba4fea282220279",
+    "research/evaluation/eval-02-v2/protocol.json": "d2bf91b95d8cd3b60bb4ed018b77292d293c6734af1646daa4bb561d30cc34f4"
+  }
+}

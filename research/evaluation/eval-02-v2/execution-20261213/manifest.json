@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "eval-02b-v2-execution-manifest-v1",
+  "recordedAt": "2026-12-13T08:41:05.089Z",
+  "task": "EVAL-02B",
+  "status": "SCOPE_COMPLETED_AWAIT_RESEARCHER_ACCEPTANCE",
+  "files": {
+    "research/evaluation/eval-02-v2/execution-20261213/audit.json": "a19b33dc9d7bb62097a67d22a7f0914f22daf6a0460077f48dd57d3dbd39c8f5",
+    "research/evaluation/eval-02-v2/execution-20261213/authorization-evidence.json": "3d4d035b77704271ac3f6ca775de4fb2d1997b5890f8db972fcd71528f2671fe",
+    "research/evaluation/eval-02-v2/execution-20261213/checks.json": "5f2ff9ac47db5825bb7b93171c27e2d408351fede749538fa18e63f3b7800030",
+    "research/evaluation/eval-02-v2/execution-20261213/consent.json": "8ca779fcec60adb404c81c47cf0c4ee2ab7ad7bcd59e732850fb3ee82a3274f1",
+    "research/evaluation/eval-02-v2/execution-20261213/direct-payload-consent.json": "54b4073b8cc9a868dcf1758701d41d4161cde0ae5b79ab5e6eb3c4c4c8c27138",
+    "research/evaluation/eval-02-v2/execution-20261213/execution.json": "1017fb045626bde41373b3e10960ffc4cd6c898a53a6e19b648d859f92eb7285",
+    "research/evaluation/eval-02-v2/execution-20261213/results.json": "0b65c22c239265cec9b37be8c8cb54f183aa98a9a55ee03dc2c80ff0f69bebf3",
+    "research/evaluation/eval-02-v2/execution-20261213/verification.json": "88c4b733051be3fac77244afa06b1018662ee4c7e37dc6ec5270a2cac88fa6c2",
+    "research/evaluation/eval-02-v2/current.json": "c0c455b4c87deba3900c2ac9bcbdc3e3b810fb657031bf485e34909fbf173bf7",
+    "docs/research/EVAL-02B-v2-calibration.md": "39d5e564ea57934e03cfb4d07ac791a5db36a6803648c5734df5cadc99403731",
+    "tools/eval-02/v2-workflow.ts": "bdfc72f3dea0611e2338be0b000c211899a63b1a40f5f75eec66dc558f205570",
+    "tools/eval-02/v2-sessions.ts": "8c0c6f59596959a68e6c4583ad9783765249976eeca27ad075886a61a936ea95",
+    "tests/unit/evaluation/v2-workflow.test.ts": "3c9a3f5eb28d64d21e9908d09c99d51e8909f14678311ba2dd13b0f08e087c7a",
+    "artifacts/eval-02/eval02b-v2-human-frozen-final-20261213/freeze.json": "dc9a8d94f835a40aba2eab4d09228a6aaef26b460f7fa26a5fc843a20b86baa3",
+    "artifacts/eval-02/eval02b-v2-codex-tasks-20261213/manifest.json": "dec966072d9702b415d83b3c40dd4440a4489eaf3f1b9bb9041fb123014d6558",
+    "artifacts/eval-02/eval02b-v2-codex-sessions-20261213/session-ledger.json": "e970a2d0971e60510873920692c9f0578ce78d6fc88f1201f1b95ab30fb25f8a",
+    "artifacts/eval-02/eval02b-v2-codex-sessions-20261213/submissions.json": "53a1a4710205bc36038351baf6163dd922d8204102be91d550e33937cc96d3e9",
+    "artifacts/eval-02/eval02b-v2-calibration-report-20261213/analysis.json": "c7275681cf6d0a1791782f7c7f5154bebacbfcde5d63e6436a5ddad798bf755c",
+    "artifacts/eval-02/eval02b-v2-calibration-report-20261213/judge-import.json": "a4b75cca9bc1ee15f48fc325f59e98f3248c043d141b268666641176e7dd236b",
+    "artifacts/eval-02/eval02b-v2-calibration-report-20261213/paired-units.json": "628190da6d94314f6149e0782321461912fc0c85a011ed1389eab5263dcc2d8d"
+  },
+  "artifactChain": "Session ledger binds each response/event/stderr and launch plan; source freeze and task manifest bind input evidence and instrumentation.",
+  "finalCalibrationApproved": false,
+  "mainFreezeReady": false
+}

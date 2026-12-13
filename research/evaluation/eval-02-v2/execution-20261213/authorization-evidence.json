@@ -1,0 +1,26 @@
+{
+  "recordedAt": "2026-12-13T08:09:30.220Z",
+  "priorConsentPath": "research/evaluation/eval-02b-v1/codex-execution-consent-20261212.json",
+  "priorConsentSha256": "bea0178dc5931848ef8489e5d864fdff2e3618d8443a1ae9b2e487cd230f0f15",
+  "priorStatement": "Setujui payload, layanan Codex/OpenAI, 87 sesi dan penggunaan kuota/credits Codex",
+  "priorPayloadScope": [
+    "ANONYMOUS_SYNTHETIC_INPUT_AND_PROFILE",
+    "GENERATOR_OUTPUT",
+    "EVALUATOR_REFERENCE",
+    "INTERNAL_SYLLABUS_EVIDENCE"
+  ],
+  "priorDestination": "CODEX_OPENAI_USING_EXISTING_CHATGPT_LOGIN",
+  "currentUserRequest": "Kalibrasi Codex v2 dan ICC/CI baru: Kalau iya, tolong lakukan.",
+  "newSessionScope": 87,
+  "sourceCohortUnchanged": true,
+  "packetsRevalidated": 87,
+  "domainInputOutputAndSuppliedEvidenceUnchanged": true,
+  "evaluatorReferenceOnlyAlignedToV2": true,
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "medium",
+  "humanRatingsIncluded": false,
+  "privateMappingIncluded": false,
+  "firstLaunchBlockedBeforeProcessCreation": true,
+  "newJudgeSessionsExecuted": 0,
+  "authorityInterpretation": "Prior explicit destination/payload consent plus current explicit v2 execution request; subject to automatic approval review."
+}

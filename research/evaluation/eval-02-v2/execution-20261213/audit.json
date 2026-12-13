@@ -1,0 +1,455 @@
+{
+  "schemaVersion": "eval-02b-v2-disagreement-audit-v1",
+  "componentPairs": {
+    "scheduledComponentPairs": 672,
+    "completeComponentPairs": 581,
+    "differingComponentPairs": 44,
+    "missingOrNotApplicablePairs": 91
+  },
+  "differencesByOperationComponent": [
+    {
+      "operation": "evaluate",
+      "metric": "faithfulness",
+      "differentPairs": 14
+    },
+    {
+      "operation": "generate",
+      "metric": "answer_correctness",
+      "differentPairs": 2
+    },
+    {
+      "operation": "generate",
+      "metric": "difficulty_fit",
+      "differentPairs": 3
+    },
+    {
+      "operation": "generate",
+      "metric": "faithfulness",
+      "differentPairs": 6
+    },
+    {
+      "operation": "generate",
+      "metric": "profile_alignment",
+      "differentPairs": 3
+    },
+    {
+      "operation": "generate",
+      "metric": "response_relevancy",
+      "differentPairs": 6
+    },
+    {
+      "operation": "generate",
+      "metric": "syllabus_compliance",
+      "differentPairs": 1
+    },
+    {
+      "operation": "generate",
+      "metric": "target_skill_adherence",
+      "differentPairs": 4
+    },
+    {
+      "operation": "normalize",
+      "metric": "answer_correctness",
+      "differentPairs": 1
+    },
+    {
+      "operation": "normalize",
+      "metric": "faithfulness",
+      "differentPairs": 2
+    },
+    {
+      "operation": "normalize",
+      "metric": "response_relevancy",
+      "differentPairs": 2
+    }
+  ],
+  "claimInventories": [
+    {
+      "operation": "generate",
+      "pairedValidAssessments": 21,
+      "humanClaims": 324,
+      "judgeClaims": 324,
+      "sameClaimCount": 21,
+      "differentClaimCount": 0,
+      "note": "Count agreement is diagnostic; equal counts do not prove equivalent propositions."
+    },
+    {
+      "operation": "evaluate",
+      "pairedValidAssessments": 24,
+      "humanClaims": 167,
+      "judgeClaims": 137,
+      "sameClaimCount": 9,
+      "differentClaimCount": 15,
+      "note": "Count agreement is diagnostic; equal counts do not prove equivalent propositions."
+    },
+    {
+      "operation": "normalize",
+      "pairedValidAssessments": 20,
+      "humanClaims": 68,
+      "judgeClaims": 68,
+      "sameClaimCount": 20,
+      "differentClaimCount": 0,
+      "note": "Count agreement is diagnostic; equal counts do not prove equivalent propositions."
+    },
+    {
+      "operation": "recommend",
+      "pairedValidAssessments": 21,
+      "humanClaims": 85,
+      "judgeClaims": 85,
+      "sameClaimCount": 21,
+      "differentClaimCount": 0,
+      "note": "Count agreement is diagnostic; equal counts do not prove equivalent propositions."
+    }
+  ],
+  "largestDifferences": [
+    {
+      "reviewId": "054ea8919b4b81a2b7b3a6c43b21a6fc48eed2faec4a3954c299b85778e40436",
+      "caseId": "pilot-014",
+      "mode": "ADAPTIVE",
+      "repetition": 1,
+      "operation": "evaluate",
+      "stratum": "ANSWER_EVALUATION/AMBIGUOUS",
+      "locale": "id",
+      "level": "JLPT_N5",
+      "metric": "faithfulness",
+      "human": {
+        "status": "OK",
+        "value": 1,
+        "numerator": 6,
+        "denominator": 6,
+        "reason": null
+      },
+      "judge": {
+        "status": "OK",
+        "value": 0,
+        "numerator": 0,
+        "denominator": 6,
+        "reason": null
+      },
+      "complete": true,
+      "judgeMinusHuman": -1,
+      "absoluteDifference": 1
+    },
+    {
+      "reviewId": "8efafe9522d273b8cbf68f2b6262856bb9b017c2ea8fde469e338a2229b6320d",
+      "caseId": "pilot-014",
+      "mode": "LLM_ONLY",
+      "repetition": 1,
+      "operation": "evaluate",
+      "stratum": "ANSWER_EVALUATION/AMBIGUOUS",
+      "locale": "id",
+      "level": "JLPT_N5",
+      "metric": "faithfulness",
+      "human": {
+        "status": "OK",
+        "value": 1,
+        "numerator": 4,
+        "denominator": 4,
+        "reason": null
+      },
+      "judge": {
+        "status": "OK",
+        "value": 0,
+        "numerator": 0,
+        "denominator": 4,
+        "reason": null
+      },
+      "complete": true,
+      "judgeMinusHuman": -1,
+      "absoluteDifference": 1
+    },
+    {
+      "reviewId": "deb3ba88fd242d531e51722d0354d484664ae4edbdd4b3e707b96072e2933a04",
+      "caseId": "pilot-019",
+      "mode": "LLM_ONLY",
+      "repetition": 1,
+      "operation": "normalize",
+      "stratum": "ONBOARDING/COMPLEX",
+      "locale": "en",
+      "level": "JLPT_N5",
+      "metric": "faithfulness",
+      "human": {
+        "status": "OK",
+        "value": 1,
+        "numerator": 6,
+        "denominator": 6,
+        "reason": null
+      },
+      "judge": {
+        "status": "OK",
+        "value": 0,
+        "numerator": 0,
+        "denominator": 6,
+        "reason": null
+      },
+      "complete": true,
+      "judgeMinusHuman": -1,
+      "absoluteDifference": 1
+    },
+    {
+      "reviewId": "f183a3ff29152d1d4f267c811f2e67ca3406232ca3f051e265663790d4723c40",
+      "caseId": "pilot-014",
+      "mode": "SINGLE_STAGE",
+      "repetition": 1,
+      "operation": "evaluate",
+      "stratum": "ANSWER_EVALUATION/AMBIGUOUS",
+      "locale": "id",
+      "level": "JLPT_N5",
+      "metric": "faithfulness",
+      "human": {
+        "status": "OK",
+        "value": 1,
+        "numerator": 4,
+        "denominator": 4,
+        "reason": null
+      },
+      "judge": {
+        "status": "OK",
+        "value": 0,
+        "numerator": 0,
+        "denominator": 4,
+        "reason": null
+      },
+      "complete": true,
+      "judgeMinusHuman": -1,
+      "absoluteDifference": 1
+    },
+    {
+      "reviewId": "528cbd23a3e54d2d229fefa6f226095cd1a01cee015c39b6e8e2b5360dd79245",
+      "caseId": "pilot-011",
+      "mode": "ADAPTIVE",
+      "repetition": 1,
+      "operation": "evaluate",
+      "stratum": "ANSWER_EVALUATION/COMPLEX",
+      "locale": "en",
+      "level": "JLPT_N5",
+      "metric": "faithfulness",
+      "human": {
+        "status": "OK",
+        "value": 1,
+        "numerator": 10,
+        "denominator": 10,
+        "reason": null
+      },
+      "judge": {
+        "status": "OK",
+        "value": 0.2222222222222222,
+        "numerator": 2,
+        "denominator": 9,
+        "reason": null
+      },
+      "complete": true,
+      "judgeMinusHuman": -0.7777777777777778,
+      "absoluteDifference": 0.7777777777777778
+    },
+    {
+      "reviewId": "1967787bf8179c9828eae8321ff4c837666af501a2efe3cf2711141d70f18a83",
+      "caseId": "pilot-009",
+      "mode": "LLM_ONLY",
+      "repetition": 1,
+      "operation": "evaluate",
+      "stratum": "ANSWER_EVALUATION/SIMPLE",
+      "locale": "en",
+      "level": "JLPT_N5",
+      "metric": "faithfulness",
+      "human": {
+        "status": "OK",
+        "value": 1,
+        "numerator": 4,
+        "denominator": 4,
+        "reason": null
+      },
+      "judge": {
+        "status": "OK",
+        "value": 0.5,
+        "numerator": 2,
+        "denominator": 4,
+        "reason": null
+      },
+      "complete": true,
+      "judgeMinusHuman": -0.5,
+      "absoluteDifference": 0.5
+    },
+    {
+      "reviewId": "26af107371ac83f53b60717b7b672c81420647e46cc409c4e6e7cb1d7b0208cc",
+      "caseId": "pilot-002",
+      "mode": "SINGLE_STAGE",
+      "repetition": 1,
+      "operation": "generate",
+      "stratum": "PRACTICE_GENERATION/SIMPLE",
+      "locale": "id",
+      "level": "JLPT_N5",
+      "metric": "response_relevancy",
+      "human": {
+        "status": "OK",
+        "value": 1,
+        "numerator": null,
+        "denominator": null,
+        "reason": null
+      },
+      "judge": {
+        "status": "OK",
+        "value": 0.5,
+        "numerator": null,
+        "denominator": null,
+        "reason": null
+      },
+      "complete": true,
+      "judgeMinusHuman": -0.5,
+      "absoluteDifference": 0.5
+    },
+    {
+      "reviewId": "26b86dd8d38ed976655eb863a4f7b8a9e65c92b67cadf4a3d18386595c63303e",
+      "caseId": "pilot-001",
+      "mode": "ADAPTIVE",
+      "repetition": 1,
+      "operation": "generate",
+      "stratum": "PRACTICE_GENERATION/SIMPLE",
+      "locale": "en",
+      "level": "JLPT_N5",
+      "metric": "answer_correctness",
+      "human": {
+        "status": "OK",
+        "value": 0.5,
+        "numerator": null,
+        "denominator": null,
+        "reason": null
+      },
+      "judge": {
+        "status": "OK",
+        "value": 1,
+        "numerator": null,
+        "denominator": null,
+        "reason": null
+      },
+      "complete": true,
+      "judgeMinusHuman": 0.5,
+      "absoluteDifference": 0.5
+    },
+    {
+      "reviewId": "26b86dd8d38ed976655eb863a4f7b8a9e65c92b67cadf4a3d18386595c63303e",
+      "caseId": "pilot-001",
+      "mode": "ADAPTIVE",
+      "repetition": 1,
+      "operation": "generate",
+      "stratum": "PRACTICE_GENERATION/SIMPLE",
+      "locale": "en",
+      "level": "JLPT_N5",
+      "metric": "target_skill_adherence",
+      "human": {
+        "status": "OK",
+        "value": 1,
+        "numerator": null,
+        "denominator": null,
+        "reason": null
+      },
+      "judge": {
+        "status": "OK",
+        "value": 0.5,
+        "numerator": null,
+        "denominator": null,
+        "reason": null
+      },
+      "complete": true,
+      "judgeMinusHuman": -0.5,
+      "absoluteDifference": 0.5
+    },
+    {
+      "reviewId": "3f48328469f1237c1a4bc257117fee9f9a40ed73ac563c2679421d2ffba2a911",
+      "caseId": "pilot-002",
+      "mode": "ADAPTIVE",
+      "repetition": 1,
+      "operation": "generate",
+      "stratum": "PRACTICE_GENERATION/SIMPLE",
+      "locale": "id",
+      "level": "JLPT_N5",
+      "metric": "response_relevancy",
+      "human": {
+        "status": "OK",
+        "value": 1,
+        "numerator": null,
+        "denominator": null,
+        "reason": null
+      },
+      "judge": {
+        "status": "OK",
+        "value": 0.5,
+        "numerator": null,
+        "denominator": null,
+        "reason": null
+      },
+      "complete": true,
+      "judgeMinusHuman": -0.5,
+      "absoluteDifference": 0.5
+    },
+    {
+      "reviewId": "50d312973b4ec1b472447eb6192834b001e9d98dfe3c830bc0be0a419f2e46dc",
+      "caseId": "pilot-001",
+      "mode": "LLM_ONLY",
+      "repetition": 1,
+      "operation": "generate",
+      "stratum": "PRACTICE_GENERATION/SIMPLE",
+      "locale": "en",
+      "level": "JLPT_N5",
+      "metric": "response_relevancy",
+      "human": {
+        "status": "OK",
+        "value": 1,
+        "numerator": null,
+        "denominator": null,
+        "reason": null
+      },
+      "judge": {
+        "status": "OK",
+        "value": 0.5,
+        "numerator": null,
+        "denominator": null,
+        "reason": null
+      },
+      "complete": true,
+      "judgeMinusHuman": -0.5,
+      "absoluteDifference": 0.5
+    },
+    {
+      "reviewId": "612c96a1dacd94ab59dc4cbb80094004ff71043af9844c0cb86f609724c4f1ff",
+      "caseId": "pilot-005",
+      "mode": "SINGLE_STAGE",
+      "repetition": 1,
+      "operation": "generate",
+      "stratum": "PRACTICE_GENERATION/AMBIGUOUS",
+      "locale": "en",
+      "level": "JLPT_N4",
+      "metric": "response_relevancy",
+      "human": {
+        "status": "OK",
+        "value": 1,
+        "numerator": null,
+        "denominator": null,
+        "reason": null
+      },
+      "judge": {
+        "status": "OK",
+        "value": 0.5,
+        "numerator": null,
+        "denominator": null,
+        "reason": null
+      },
+      "complete": true,
+      "judgeMinusHuman": -0.5,
+      "absoluteDifference": 0.5
+    }
+  ],
+  "invalidAssessments": [
+    {
+      "taskId": "8c98237423c42684443a2953ec2db5d89a85e9c101854d0b202a45a964ffee8a-normalize",
+      "caseId": "pilot-019",
+      "mode": "ADAPTIVE",
+      "operation": "normalize",
+      "error": "Response Codex tidak sesuai schema strict",
+      "detail": "Response requestSha256 does not match the required 64 lowercase hexadecimal characters. No metadata repair or retry."
+    }
+  ],
+  "finalCalibrationApproved": false,
+  "humanRatingsChangedAfterV2JudgeDisclosure": false,
+  "humanReviewAfterV1JudgeDisclosure": true
+}

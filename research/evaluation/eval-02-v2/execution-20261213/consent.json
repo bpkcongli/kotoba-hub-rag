@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "eval-02b-v2-execution-consent-v1",
+  "recordedAt": "2026-12-13T08:08:56.686536+00:00",
+  "task": "EVAL-02B",
+  "request": "Terkait task EVAL-02B, saya sudah melakukan koreksi penilaian manusia v2. Apakah benar langkah selanjutnya yaitu penilaian Codex v2 dan perhitungan ICC/CI baru? Kalau iya, tolong lakukan.",
+  "humanConfirmation": "Ya, seluruh pernyataan benar; catat sign-off saat saya menjawab",
+  "humanReviewer": "ADR",
+  "rubricReviewApproved": true,
+  "carryForwardApproved": true,
+  "humanExposure": "V1_DISCLOSED_V2_NOT_DISCLOSED_BEFORE_FREEZE",
+  "destination": "CODEX_OPENAI_USING_EXISTING_CHATGPT_LOGIN",
+  "payloadScope": [
+    "ANONYMOUS_SYNTHETIC_INPUT_AND_PROFILE",
+    "GENERATOR_OUTPUT",
+    "EVALUATOR_REFERENCE",
+    "SUPPLIED_EVIDENCE"
+  ],
+  "excludedPayload": ["HUMAN_RATINGS", "PRIVATE_MODE_IDENTITY_MAPPING"],
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "medium",
+  "maximumNewSessions": 87,
+  "maximumConcurrentSessions": 3,
+  "operatorRetries": 0,
+  "fallback": false,
+  "normalCodexStateWrites": true,
+  "configurationMutation": false,
+  "generatorCalls": 0,
+  "exportManifest": "artifacts/eval-02/eval02b-v2-codex-tasks-20261213/manifest.json",
+  "exportManifestSha256": "dec966072d9702b415d83b3c40dd4440a4489eaf3f1b9bb9041fb123014d6558",
+  "usage": null,
+  "costUsd": null,
+  "finalCalibrationApproved": false
+}

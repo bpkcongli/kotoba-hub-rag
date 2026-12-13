@@ -1,0 +1,21 @@
+{
+  "recordedAt": "2026-12-13T08:10:18.771697+00:00",
+  "source": "DIRECT_USER_REPLY_IN_CURRENT_CHAT",
+  "statement": "Saya menyetujui payload, destinasi Codex/OpenAI, 87 sesi v2, dan penggunaan kuota/credits Codex",
+  "payload": [
+    "ANONYMOUS_SYNTHETIC_INPUT_PROFILE",
+    "GENERATOR_OUTPUT",
+    "EVALUATOR_REFERENCE",
+    "INTERNAL_SYLLABUS_EVIDENCE"
+  ],
+  "destination": "CODEX_OPENAI_EXISTING_CHATGPT_LOGIN",
+  "maximumSessions": 87,
+  "maximumConcurrent": 3,
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "medium",
+  "operatorRetries": 0,
+  "fallback": false,
+  "externalToolsAllowed": false,
+  "humanScoresIncluded": false,
+  "privateMappingIncluded": false
+}
