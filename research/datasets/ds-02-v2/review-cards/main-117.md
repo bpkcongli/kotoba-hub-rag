@@ -16,6 +16,18 @@ Catatan ground truth ADR v1:
 
 Kemampuan temporal te kuru hingga sekarang didukung; te iku untuk perkembangan ke depan masih lemah. Jangan mengganti fokus menjadi gerak fisik yang tidak dimaksud.
 
+## Revisi qrels setelah review ADR v2
+
+Status: PENDING review ulang qrels. Approval ground truth dan split diteruskan karena isinya tetap. [Review sebelum revisi](../qrels-review-before-revision.json) menyimpan keputusan dan hash asli; [rincian revisi](../qrels-revision.json) memuat asal koreksi dan checksum sumber. Gain berikut masih menunggu keputusan peneliti.
+
+- normalize: [kotobahub:lesson_content_blocks:49cb61d9-88ed-54b7-8fca-6eafffe1aeb4:en](../SOURCES.md#source-c04fb57bc6a245cfd82e), gain 1 -> 0. Contoh hanya menyatakan berjalan ke stasiun atau berlari mendekati pembicara, tanpa perubahan temporal. Note normalize secara eksplisit mengecualikan gerak fisik dan meminta perkembangan hingga sekarang versus mulai sekarang. Kesamaan akhiran saja tidak cukup untuk gain1 pada kebutuhan ini. Gain recommend tetap1 karena snapshot recommend independen hanya menyebut skill generik, tanpa batasan temporal dari note. Asal: ADR_V2_REVIEW.
+
+- normalize: [kotobahub:lesson_content_blocks:49cb61d9-88ed-54b7-8fca-6eafffe1aeb4:id](../SOURCES.md#source-cdd7c75b1e8bd1fba266), gain 1 -> 0. Contoh hanya menyatakan berjalan ke stasiun atau berlari mendekati pembicara, tanpa perubahan temporal. Note normalize secara eksplisit mengecualikan gerak fisik dan meminta perkembangan hingga sekarang versus mulai sekarang. Kesamaan akhiran saja tidak cukup untuk gain1 pada kebutuhan ini. Gain recommend tetap1 karena snapshot recommend independen hanya menyebut skill generik, tanpa batasan temporal dari note. Asal: ADR_V2_REVIEW.
+
+- normalize: [kotobahub:lesson_content_blocks:60641636-d036-57c3-a155-09e576f7f51a:en](../SOURCES.md#source-91822433f54455318141), gain 1 -> 0. Contoh hanya menyatakan berjalan ke stasiun atau berlari mendekati pembicara, tanpa perubahan temporal. Note normalize secara eksplisit mengecualikan gerak fisik dan meminta perkembangan hingga sekarang versus mulai sekarang. Kesamaan akhiran saja tidak cukup untuk gain1 pada kebutuhan ini. Gain recommend tetap1 karena snapshot recommend independen hanya menyebut skill generik, tanpa batasan temporal dari note. Asal: ADR_V2_REVIEW.
+
+- normalize: [kotobahub:lesson_content_blocks:60641636-d036-57c3-a155-09e576f7f51a:id](../SOURCES.md#source-431460a6acf7867cbed8), gain 1 -> 0. Contoh hanya menyatakan berjalan ke stasiun atau berlari mendekati pembicara, tanpa perubahan temporal. Note normalize secara eksplisit mengecualikan gerak fisik dan meminta perkembangan hingga sekarang versus mulai sekarang. Kesamaan akhiran saja tidak cukup untuk gain1 pada kebutuhan ini. Gain recommend tetap1 karena snapshot recommend independen hanya menyebut skill generik, tanpa batasan temporal dari note. Asal: ADR_V2_REVIEW.
+
 ## normalize: input runtime
 
 ```json
@@ -105,7 +117,7 @@ Reference dan requirements berikut untuk evaluator. Reference soal dalam input d
 
 ### Qrels
 
-46 sumber dari 4 chunk eligible; 24 gain positif dan 22 gain 0. V1: 4 judgment; v2: 46. Seluruh gain v2 adalah usulan berbantuan AI yang menunggu adjudikasi peneliti. Lengkap secara universe bukan berarti sudah tervalidasi manusia.
+46 sumber dari 4 chunk eligible; 20 gain positif dan 26 gain 0. V1: 4 judgment; v2: 46. Seluruh gain v2 adalah usulan berbantuan AI yang menunggu adjudikasi peneliti. Lengkap secara universe bukan berarti sudah tervalidasi manusia.
 
 Gain 2 = definisi skill utama; gain 1 = evidence pendukung; gain 0 = sumber yang dinilai tidak membantu kebutuhan kasus ini. Alasan disusun dari isi sumber, bukan metadata lesson saja. Periksa juga sumber yang diberi 0. Sumber yang tidak tercantum tetap UNJUDGED (gain null), bukan otomatis 0. Guidance resmi terpisah dari denominator silabus.
 
@@ -140,58 +152,6 @@ Sumber ID, lesson preparation-result-state-and-movement; checksum 4fb0ddae9178c7
   "ALL": null,
   "POLITE": "<p>Kata kerja bentuk te + きます / きました<br>走ってきます / 慣れてきました</p>",
   "STANDARD": "<p>Kata kerja bentuk te + くる / きた<br>走ってくる / 慣れてきた</p>"
-}
-```
-
-##### Gain 1: kotobahub:lesson_content_blocks:49cb61d9-88ed-54b7-8fca-6eafffe1aeb4:en
-
-Usulan v2 menunggu adjudikasi peneliti. Teks mendukung n4_teiku: Contoh Jepang memperagakan n4_teiku. Isi yang ditinjau: ここから駅まで歩いていきます。
-
-Sumber EN, lesson preparation-result-state-and-movement; checksum bd31338a1620dff08c7f5f3ac587bd31e62f202b83d8f7bd439d4ac22d7bba7e. [Katalog sumber](../SOURCES.md#source-c04fb57bc6a245cfd82e).
-
-```json
-{
-  "japaneseSentence": "<p>ここから駅まで歩いていきます。</p>",
-  "translation": "<p>I will walk from here to the station.</p>"
-}
-```
-
-##### Gain 1: kotobahub:lesson_content_blocks:49cb61d9-88ed-54b7-8fca-6eafffe1aeb4:id
-
-Usulan v2 menunggu adjudikasi peneliti. Teks mendukung n4_teiku: Contoh Jepang memperagakan n4_teiku. Isi yang ditinjau: ここから駅まで歩いていきます。
-
-Sumber ID, lesson preparation-result-state-and-movement; checksum f45cb05cd8a0acd8a26076a4fb66b3321d098895deaf18f54c29cd01d537efff. [Katalog sumber](../SOURCES.md#source-cdd7c75b1e8bd1fba266).
-
-```json
-{
-  "japaneseSentence": "<p>ここから駅まで歩いていきます。</p>",
-  "translation": "<p>Saya akan berjalan dari sini ke stasiun.</p>"
-}
-```
-
-##### Gain 1: kotobahub:lesson_content_blocks:60641636-d036-57c3-a155-09e576f7f51a:en
-
-Usulan v2 menunggu adjudikasi peneliti. Teks mendukung n4_tekuru: Contoh Jepang memperagakan n4_tekuru. Isi yang ditinjau: 妹がこちらへ走ってきます。
-
-Sumber EN, lesson preparation-result-state-and-movement; checksum d4fbc93ce0e8c4a4a6907e09089fcc45ec43a8141619a0ce7516c92c023945c0. [Katalog sumber](../SOURCES.md#source-91822433f54455318141).
-
-```json
-{
-  "japaneseSentence": "<p>妹がこちらへ走ってきます。</p>",
-  "translation": "<p>My younger sister is running toward us.</p>"
-}
-```
-
-##### Gain 1: kotobahub:lesson_content_blocks:60641636-d036-57c3-a155-09e576f7f51a:id
-
-Usulan v2 menunggu adjudikasi peneliti. Teks mendukung n4_tekuru: Contoh Jepang memperagakan n4_tekuru. Isi yang ditinjau: 妹がこちらへ走ってきます。
-
-Sumber ID, lesson preparation-result-state-and-movement; checksum 04c600b4231abc3b89625166753891ea9afc8a4d60c91bcd090fdf1203b3e5a9. [Katalog sumber](../SOURCES.md#source-431460a6acf7867cbed8).
-
-```json
-{
-  "japaneseSentence": "<p>妹がこちらへ走ってきます。</p>",
-  "translation": "<p>Adik perempuan saya berlari ke arah kami.</p>"
 }
 ```
 
@@ -513,8 +473,12 @@ Teks asli tersedia melalui tautan tiap sumber. Semua baris berikut adalah keputu
 | [kotobahub:lesson_content_blocks:2f6ef3bf-eb75-5efb-b1b5-7f69fad7994c:id](../SOURCES.md#source-d5401d53c70246839db0) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_teoku, bukan fungsi skill yang diperlukan pada operasi ini: Aturan bentuk untuk n4_teoku: Verbて + おきます 読んでおきます Verbて + おく 読む → 読んでおく |
 | [kotobahub:lesson_content_blocks:3d37d700-88c8-5546-8407-19a1a775fe76:en](../SOURCES.md#source-8b890962014ec564cfc0) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_teoku, n5_request_te_kudasai, n5_reason_node, bukan fungsi skill yang diperlukan pada operasi ini: Contoh Jepang memperagakan n4_teoku, n5_request_te_kudasai, n5_reason_node. Isi yang ditinjau: まだ使うので、電気はつけておいてください。 |
 | [kotobahub:lesson_content_blocks:3d37d700-88c8-5546-8407-19a1a775fe76:id](../SOURCES.md#source-0f3f71deab9c993fe632) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_teoku, n5_request_te_kudasai, n5_reason_node, bukan fungsi skill yang diperlukan pada operasi ini: Contoh Jepang memperagakan n4_teoku, n5_request_te_kudasai, n5_reason_node. Isi yang ditinjau: まだ使うので、電気はつけておいてください。 |
+| [kotobahub:lesson_content_blocks:49cb61d9-88ed-54b7-8fca-6eafffe1aeb4:en](../SOURCES.md#source-c04fb57bc6a245cfd82e) | Revisi qrels v2, menunggu review ulang peneliti. Contoh hanya menyatakan berjalan ke stasiun atau berlari mendekati pembicara, tanpa perubahan temporal. Note normalize secara eksplisit mengecualikan gerak fisik dan meminta perkembangan hingga sekarang versus mulai sekarang. Kesamaan akhiran saja tidak cukup untuk gain1 pada kebutuhan ini. Gain recommend tetap1 karena snapshot recommend independen hanya menyebut skill generik, tanpa batasan temporal dari note. |
+| [kotobahub:lesson_content_blocks:49cb61d9-88ed-54b7-8fca-6eafffe1aeb4:id](../SOURCES.md#source-cdd7c75b1e8bd1fba266) | Revisi qrels v2, menunggu review ulang peneliti. Contoh hanya menyatakan berjalan ke stasiun atau berlari mendekati pembicara, tanpa perubahan temporal. Note normalize secara eksplisit mengecualikan gerak fisik dan meminta perkembangan hingga sekarang versus mulai sekarang. Kesamaan akhiran saja tidak cukup untuk gain1 pada kebutuhan ini. Gain recommend tetap1 karena snapshot recommend independen hanya menyebut skill generik, tanpa batasan temporal dari note. |
 | [kotobahub:lesson_content_blocks:5f99dbeb-7273-53c7-a463-1d71dae13ca6:en](../SOURCES.md#source-307fe35b0d4e8dbc8ee3) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_teoku, n5_before_mae_ni, bukan fungsi skill yang diperlukan pada operasi ini: Contoh Jepang memperagakan n4_teoku, n5_before_mae_ni. Isi yang ditinjau: 会議の前に資料を読んでおきます。 |
 | [kotobahub:lesson_content_blocks:5f99dbeb-7273-53c7-a463-1d71dae13ca6:id](../SOURCES.md#source-c2406c861cbcd1c1b240) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_teoku, n5_before_mae_ni, bukan fungsi skill yang diperlukan pada operasi ini: Contoh Jepang memperagakan n4_teoku, n5_before_mae_ni. Isi yang ditinjau: 会議の前に資料を読んでおきます。 |
+| [kotobahub:lesson_content_blocks:60641636-d036-57c3-a155-09e576f7f51a:en](../SOURCES.md#source-91822433f54455318141) | Revisi qrels v2, menunggu review ulang peneliti. Contoh hanya menyatakan berjalan ke stasiun atau berlari mendekati pembicara, tanpa perubahan temporal. Note normalize secara eksplisit mengecualikan gerak fisik dan meminta perkembangan hingga sekarang versus mulai sekarang. Kesamaan akhiran saja tidak cukup untuk gain1 pada kebutuhan ini. Gain recommend tetap1 karena snapshot recommend independen hanya menyebut skill generik, tanpa batasan temporal dari note. |
+| [kotobahub:lesson_content_blocks:60641636-d036-57c3-a155-09e576f7f51a:id](../SOURCES.md#source-431460a6acf7867cbed8) | Revisi qrels v2, menunggu review ulang peneliti. Contoh hanya menyatakan berjalan ke stasiun atau berlari mendekati pembicara, tanpa perubahan temporal. Note normalize secara eksplisit mengecualikan gerak fisik dan meminta perkembangan hingga sekarang versus mulai sekarang. Kesamaan akhiran saja tidak cukup untuk gain1 pada kebutuhan ini. Gain recommend tetap1 karena snapshot recommend independen hanya menyebut skill generik, tanpa batasan temporal dari note. |
 | [kotobahub:lesson_content_blocks:8d97b003-8cbb-51cd-81aa-7af70f6283f2:en](../SOURCES.md#source-c858236d069fe61a40f2) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_teoku, bukan fungsi skill yang diperlukan pada operasi ini: Casual contractions. Uraian membahas n4_teoku. Isi yang ditinjau: In casual speech, ておく becomes とく and でおく becomes どく: 買っておく → 買っとく; 読んでおく → 読んどく. Use the full form in formal situations. The request 置いておいて can become 置いといて. |
 | [kotobahub:lesson_content_blocks:8d97b003-8cbb-51cd-81aa-7af70f6283f2:id](../SOURCES.md#source-171b15cee48c9addc154) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_teoku, bukan fungsi skill yang diperlukan pada operasi ini: Casual contractions. Uraian membahas n4_teoku. Isi yang ditinjau: In casual speech, ておく becomes とく and でおく becomes どく: 買っておく → 買っとく; 読んでおく → 読んどく. Use the full form in formal situations. The request 置いておいて can become 置いといて. |
 | [kotobahub:lesson_content_blocks:8ef65753-f978-5267-ba21-fd0e902e98e6:en](../SOURCES.md#source-dde32c9f124635e20723) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_tearu, bukan fungsi skill yang diperlukan pada operasi ini: Contoh Jepang memperagakan n4_tearu. Isi yang ditinjau: 会議室には、いすが十脚並べてあります。 |

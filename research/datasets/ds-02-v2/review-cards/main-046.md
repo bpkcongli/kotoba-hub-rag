@@ -16,6 +16,18 @@ Catatan ground truth ADR v1:
 
 読めます dan 読むことができます menyatakan kemampuan yang sama. Policy tidak menuntut pola referensi persis; 100 didukung.
 
+## Revisi qrels setelah review ADR v2
+
+Status: PENDING review ulang qrels. Approval ground truth dan split diteruskan karena isinya tetap. [Review sebelum revisi](../qrels-review-before-revision.json) menyimpan keputusan dan hash asli; [rincian revisi](../qrels-revision.json) memuat asal koreksi dan checksum sumber. Gain berikut masih menunggu keputusan peneliti.
+
+- evaluate: [kotobahub:lesson_content_blocks:2bd4fbc0-415e-5606-bc0a-fb244b267e35:en](../SOURCES.md#source-74ede75edc87b15a558b), gain 0 -> 1. Jawaban aktual memakai 読むことができます, sementara reference memakai 読めます. Sumber menjelaskan atau memperagakan verba kamus + ことができる untuk kemampuan, sehingga membantu menerima parafrasa yang sah; tidak boleh gain0 hanya karena skill primer potential_form. Asal: ADR_V2_REVIEW.
+
+- evaluate: [kotobahub:lesson_content_blocks:ca88af41-9a3d-59db-964d-77b72214fe25:en](../SOURCES.md#source-f2bfd086b2167fd21e25), gain 0 -> 1. Jawaban aktual memakai 読むことができます, sementara reference memakai 読めます. Sumber menjelaskan atau memperagakan verba kamus + ことができる untuk kemampuan, sehingga membantu menerima parafrasa yang sah; tidak boleh gain0 hanya karena skill primer potential_form. Asal: ADR_V2_REVIEW.
+
+- evaluate: [kotobahub:lesson_content_blocks:8127d8df-b86a-5538-a101-3efe14d3fe92:en](../SOURCES.md#source-9b1e08f498d1bbff3625), gain 0 -> 1. Jawaban aktual memakai 読むことができます, sementara reference memakai 読めます. Sumber menjelaskan atau memperagakan verba kamus + ことができる untuk kemampuan, sehingga membantu menerima parafrasa yang sah; tidak boleh gain0 hanya karena skill primer potential_form. Asal: ADR_V2_REVIEW.
+
+- evaluate: [kotobahub:skills:492bbb14-80a6-52ef-8b8c-fc791563c246:en](../SOURCES.md#source-65f18a1cac91853b9767), gain 0 -> 1. Definisi kemampuan ことができる relevan langsung untuk konstruksi dalam jawaban yang dinilai. Beri gain1 sebagai evidence bentuk ekuivalen; definisi skill primer potential_form tetap evidence utama. Asal: ADR_V2_REVIEW.
+
 ## evaluate: input runtime
 
 ```json
@@ -112,7 +124,7 @@ Reference dan requirements berikut untuk evaluator. Reference soal dalam input d
 
 ### Qrels
 
-22 sumber dari 3 chunk eligible; 7 gain positif dan 15 gain 0. V1: 2 judgment; v2: 22. Seluruh gain v2 adalah usulan berbantuan AI yang menunggu adjudikasi peneliti. Lengkap secara universe bukan berarti sudah tervalidasi manusia.
+22 sumber dari 3 chunk eligible; 11 gain positif dan 11 gain 0. V1: 2 judgment; v2: 22. Seluruh gain v2 adalah usulan berbantuan AI yang menunggu adjudikasi peneliti. Lengkap secara universe bukan berarti sudah tervalidasi manusia.
 
 Gain 2 = definisi skill utama; gain 1 = evidence pendukung; gain 0 = sumber yang dinilai tidak membantu kebutuhan kasus ini. Alasan disusun dari isi sumber, bukan metadata lesson saja. Periksa juga sumber yang diberi 0. Sumber yang tidak tercantum tetap UNJUDGED (gain null), bukan otomatis 0. Guidance resmi terpisah dari denominator silabus.
 
@@ -146,6 +158,19 @@ Sumber EN, lesson ability-and-potential; checksum e85d2d31f474581cb8453f74d22120
 }
 ```
 
+##### Gain 1: kotobahub:lesson_content_blocks:2bd4fbc0-415e-5606-bc0a-fb244b267e35:en
+
+Revisi qrels v2, menunggu review ulang peneliti. Jawaban aktual memakai 読むことができます, sementara reference memakai 読めます. Sumber menjelaskan atau memperagakan verba kamus + ことができる untuk kemampuan, sehingga membantu menerima parafrasa yang sah; tidak boleh gain0 hanya karena skill primer potential_form.
+
+Sumber EN, lesson ability-and-potential; checksum 69149dd2de7a9c0f7c05e8968b2bc70d68c417d5ff9b64bbc59bc4d89286e19d. [Katalog sumber](../SOURCES.md#source-74ede75edc87b15a558b).
+
+```json
+{
+  "body": "<p>Dictionary-form verb + ことができる is another way to say that someone can do an action. Keep the verb in its dictionary form and change できる for tense, politeness, or negation: 書くことができます, 書くことができません. This construction uses こと, not の. An activity noun can also appear directly before ができる, as in 料理ができます.</p>",
+  "title": "Another way to express ability"
+}
+```
+
 ##### Gain 1: kotobahub:lesson_content_blocks:6665939a-bb64-5c34-a44e-cbfcfaa6991c:en
 
 Usulan v2 menunggu adjudikasi peneliti. Terapkan usulan gain 1 dari review ADR v1: Menjelaskan konjugasi potensial, bentuk tidak beraturan, serta が/を pada objek kemampuan. Teks Make a potential verb: A potential verb expresses being able to do an action. For ichidan verbs, replace the final る with られる: 食べる → 食べられる. For godan verbs, change the final sound to the e-row and add る: 読む → 読める, 話す → 話せる. The irregular forms are する → できる and 来る → 来られる（こられる）. Potential verbs then conjugate like ichidan verbs: 読める → 読めない → 読めます. Both が and を can mark what you can do with a potential verb; the examples here use が. Use が with standalone できる, as in 料理ができる. Sumber eligible, terpetakan, dan sesuai level/locale/skill; saat ini belum tercantum dalam qrels operasi.
@@ -159,6 +184,19 @@ Sumber EN, lesson ability-and-potential; checksum d93c66b59221c7b71aa03679a337f1
 }
 ```
 
+##### Gain 1: kotobahub:lesson_content_blocks:8127d8df-b86a-5538-a101-3efe14d3fe92:en
+
+Revisi qrels v2, menunggu review ulang peneliti. Jawaban aktual memakai 読むことができます, sementara reference memakai 読めます. Sumber menjelaskan atau memperagakan verba kamus + ことができる untuk kemampuan, sehingga membantu menerima parafrasa yang sah; tidak boleh gain0 hanya karena skill primer potential_form.
+
+Sumber EN, lesson ability-and-potential; checksum ea4690b313b27b917e97838cabdd36bbde5d42cdc12cf65088d1936a29396679. [Katalog sumber](../SOURCES.md#source-9b1e08f498d1bbff3625).
+
+```json
+{
+  "japaneseSentence": "<p>私は日本語でメールを書くことができます。</p>",
+  "translation": "<p>I can write emails in Japanese.</p>"
+}
+```
+
 ##### Gain 1: kotobahub:lesson_content_blocks:b83172de-ef19-5810-9420-8ec42044d51c:en
 
 Usulan v2 menunggu adjudikasi peneliti. Teks mendukung n4_potential_form: Contoh Jepang memperagakan n4_potential_form. Isi yang ditinjau: 私はこの漢字が読めます。
@@ -169,6 +207,21 @@ Sumber EN, lesson ability-and-potential; checksum 755c06682cab45a2fb57c081f498b8
 {
   "japaneseSentence": "<p>私はこの漢字が読めます。</p>",
   "translation": "<p>I can read this kanji.</p>"
+}
+```
+
+##### Gain 1: kotobahub:lesson_content_blocks:ca88af41-9a3d-59db-964d-77b72214fe25:en
+
+Revisi qrels v2, menunggu review ulang peneliti. Jawaban aktual memakai 読むことができます, sementara reference memakai 読めます. Sumber menjelaskan atau memperagakan verba kamus + ことができる untuk kemampuan, sehingga membantu menerima parafrasa yang sah; tidak boleh gain0 hanya karena skill primer potential_form.
+
+Sumber EN, lesson ability-and-potential; checksum 2c57f88bfb9b1a384df5de94839ecc5ef24fdc5774d26818d2d69fc39f3f407b. [Katalog sumber](../SOURCES.md#source-f2bfd086b2167fd21e25).
+
+```json
+{
+  "skillCode": "n4_koto_ga_dekiru",
+  "ALL": "<p>Dictionary-form verb + ことができる. Polite: 書くことができます. Polite negative: 書くことができません. Activity noun + ができる: 料理ができる.</p>",
+  "POLITE": null,
+  "STANDARD": null
 }
 ```
 
@@ -197,6 +250,36 @@ Sumber EN, lesson ability-and-potential; checksum 06a1098f3844cd2ee8dabff88d63ab
 {
   "body": "<p>上手（じょうず）means skilled or proficient. Use an activity + が上手です to say that someone does it well. 上手 describes skill, whereas a potential verb simply says that the action is possible.</p>",
   "title": "Being skilled: 上手"
+}
+```
+
+##### Gain 1: kotobahub:skills:492bbb14-80a6-52ef-8b8c-fc791563c246:en
+
+Revisi qrels v2, menunggu review ulang peneliti. Definisi kemampuan ことができる relevan langsung untuk konstruksi dalam jawaban yang dinilai. Beri gain1 sebagai evidence bentuk ekuivalen; definisi skill primer potential_form tetap evidence utama.
+
+Sumber EN, lesson ability-and-potential; checksum 598a31a3d1068d2a12d96b6a34fd4814aefa5533f9b13dd13ce0dd2539a8d77f. [Katalog sumber](../SOURCES.md#source-65f18a1cac91853b9767).
+
+```json
+{
+  "canonical": {
+    "grammar": {
+      "pattern": "Koto GA Dekiru",
+      "register": "GENERAL",
+      "bunproLevel": "N4",
+      "structureLines": [
+        "Koto GA Dekiru"
+      ]
+    }
+  },
+  "canonical_language": "JA with source EN metadata",
+  "localized": {
+    "title": "Koto GA Dekiru",
+    "description": "Practice the koto ga dekiru pattern in the context of the lesson objective.",
+    "grammar": {
+      "meaning": "Use a dictionary-form verb followed by ことができる to express ability or possibility."
+    }
+  },
+  "localized_language": "EN"
 }
 ```
 
@@ -237,17 +320,13 @@ Teks asli tersedia melalui tautan tiap sumber. Semua baris berikut adalah keputu
 | Sumber | Alasan usulan gain 0 |
 | --- | --- |
 | [kotobahub:lesson_content_blocks:23eebf25-7fae-5f21-9395-46bc10ae13b8:en](../SOURCES.md#source-8d9c1c2b40cb3da3aa9f) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas lexical, bukan fungsi skill yang diperlukan pada operasi ini: Contoh pemakaian kosakata: 私の趣味は読書です。 Cakupan grammar target tidak ditetapkan dari metadata lesson. |
-| [kotobahub:lesson_content_blocks:2bd4fbc0-415e-5606-bc0a-fb244b267e35:en](../SOURCES.md#source-74ede75edc87b15a558b) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_koto_ga_dekiru, bukan fungsi skill yang diperlukan pada operasi ini: Another way to express ability. Uraian membahas n4_koto_ga_dekiru. Isi yang ditinjau: Dictionary-form verb + ことができる is another way to say that someone can do an action. Keep the verb in its dictionary form and change できる for tense, politeness, or negation: 書くことができます, 書くことができません. This construction uses こと, not の. An activity noun can also appear directly before ができる, as in 料理ができます. |
 | [kotobahub:lesson_content_blocks:33fc1912-97c9-5ab4-83df-dab9f17103f7:en](../SOURCES.md#source-8135f7441354b4f1fad6) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_na_adjective_noun_modifier, bukan fungsi skill yang diperlukan pada operasi ini: Contoh Jepang memperagakan n5_na_adjective_noun_modifier. Isi yang ditinjau: 弟は得意な顔で賞状を見せました。 |
-| [kotobahub:lesson_content_blocks:8127d8df-b86a-5538-a101-3efe14d3fe92:en](../SOURCES.md#source-9b1e08f498d1bbff3625) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_koto_ga_dekiru, bukan fungsi skill yang diperlukan pada operasi ini: Contoh Jepang memperagakan n4_koto_ga_dekiru. Isi yang ditinjau: 私は日本語でメールを書くことができます。 |
 | [kotobahub:lesson_content_blocks:a48decdb-1038-5dbd-8a86-a01d0eba546b:en](../SOURCES.md#source-4f52d0ca3559e2411a6e) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_na_adjective_noun_modifier, bukan fungsi skill yang diperlukan pada operasi ini: Feeling proud: 得意. Uraian membahas n5_na_adjective_noun_modifier. Isi yang ditinjau: 得意（とくい）can express pride or satisfaction after an achievement. 得意な顔 describes a proud, pleased look. Here, な connects 得意 to the noun 顔. 賞状 means a certificate of achievement. |
 | [kotobahub:lesson_content_blocks:a54c6e50-6ecd-5f10-86c5-e32ebfd57b9b:en](../SOURCES.md#source-f4ce449e3f06b280e237) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas lexical, bukan fungsi skill yang diperlukan pada operasi ini: Contoh pemakaian kosakata: 私は歌が苦手です。 Cakupan grammar target tidak ditetapkan dari metadata lesson. |
 | [kotobahub:lesson_content_blocks:c63db895-5a60-563b-bd68-2586c1e5f38e:en](../SOURCES.md#source-b0a1bb3bdbdae43b3eb0) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas lexical, bukan fungsi skill yang diperlukan pada operasi ini: Finding something difficult: 苦手. Penjelasan makna/pemakaian kosakata: 苦手（にがて）can describe something you are not good at. An activity + が苦手です identifies the activity you find difficult. It does not necessarily mean that you cannot do it at all. Cakupan grammar target tidak ditetapkan dari metadata lesson. |
-| [kotobahub:lesson_content_blocks:ca88af41-9a3d-59db-964d-77b72214fe25:en](../SOURCES.md#source-f2bfd086b2167fd21e25) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_koto_ga_dekiru, bukan fungsi skill yang diperlukan pada operasi ini: Aturan bentuk untuk n4_koto_ga_dekiru: Dictionary-form verb + ことができる. Polite: 書くことができます. Polite negative: 書くことができません. Activity noun + ができる: 料理ができる. |
 | [kotobahub:lesson_content_blocks:dd1a9b8e-6087-5370-a0f3-92f7fe7e2315:en](../SOURCES.md#source-2bf1e571e4517875a65a) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas lexical, bukan fungsi skill yang diperlukan pada operasi ini: Talking about hobbies: 趣味. Penjelasan makna/pemakaian kosakata: 趣味（しゅみ）means a hobby or pastime. Use 趣味は〜です to name something you enjoy doing in your free time. A hobby tells us about an interest; it does not by itself say how skilled the person is. Cakupan grammar target tidak ditetapkan dari metadata lesson. |
 | [kotobahub:lesson_content_blocks:df9a5ed9-a19e-5ee9-bd73-f5841886d0b8:en](../SOURCES.md#source-2233a2d4f6b252df4b23) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas lexical, bukan fungsi skill yang diperlukan pada operasi ini: Contoh pemakaian kosakata: 兄は料理が上手です。 Cakupan grammar target tidak ditetapkan dari metadata lesson. |
 | [kotobahub:skills:35fec8ee-1e76-503a-b2c7-55e580adc34a:en](../SOURCES.md#source-007f5ba39f7dd0843ab6) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_capability_context_vocab_nigate, bukan fungsi skill yang diperlukan pada operasi ini: Definisi kosakata 苦手: poor (at); weak (in); not very good (at). Identitas fungsi berasal dari isi definisi skill ini. |
-| [kotobahub:skills:492bbb14-80a6-52ef-8b8c-fc791563c246:en](../SOURCES.md#source-65f18a1cac91853b9767) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_koto_ga_dekiru, bukan fungsi skill yang diperlukan pada operasi ini: Definisi skill Koto GA Dekiru: Use a dictionary-form verb followed by ことができる to express ability or possibility.. Identitas fungsi berasal dari isi definisi skill ini. |
 | [kotobahub:skills:6b8abdc4-8944-53ec-91a3-69f602894268:en](../SOURCES.md#source-0c9e9ed835e362f871fe) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_capability_context_vocab_tokui, bukan fungsi skill yang diperlukan pada operasi ini: Definisi kosakata 得意: satisfaction; pride; triumph. Identitas fungsi berasal dari isi definisi skill ini. |
 | [kotobahub:skills:9ec4c4e9-552a-5910-8464-f367b0b81282:en](../SOURCES.md#source-6585a2628304c982ac67) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_capability_context_vocab_shumi, bukan fungsi skill yang diperlukan pada operasi ini: Definisi kosakata 趣味: hobby; pastime; tastes. Identitas fungsi berasal dari isi definisi skill ini. |
 | [kotobahub:skills:eb3a3661-bdae-55ba-8761-ac3523ed5d06:en](../SOURCES.md#source-ed4ee197469dd1d8b252) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_capability_context_vocab_jouzu, bukan fungsi skill yang diperlukan pada operasi ini: Definisi kosakata 上手: skillful; skilled; proficient. Identitas fungsi berasal dari isi definisi skill ini. |

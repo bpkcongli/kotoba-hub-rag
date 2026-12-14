@@ -1,0 +1,75 @@
+{
+  "schema_version": "ds02-v2-qrels-verification-v1",
+  "task": "DS-02",
+  "content_revision": "v2-qrels-r1",
+  "recorded_at": "2026-12-13T23:59:55.167Z",
+  "status": "OFFLINE_REVISED_QRELS_CHECKS_PASS",
+  "node_version": "v24.22.1",
+  "node_pin": "24.22.3",
+  "node_pin_available": false,
+  "checks": [
+    {
+      "command": "npm run ds02:v2:test",
+      "exit_code": 0,
+      "tests_passed": 20
+    },
+    {
+      "command": "npm run ds02:v2:check",
+      "exit_code": 0,
+      "bindings": 315,
+      "input_validations": 2400
+    },
+    {
+      "command": "npm run typecheck",
+      "exit_code": 0
+    },
+    {
+      "command": "npx eslint tools/ds-02-v2/{build,verify,dataset.test,qrels-revision}.mjs",
+      "exit_code": 0
+    },
+    {
+      "command": "npx prettier --check tools/ds-02-v2/{build,verify,dataset.test,qrels-revision}.mjs",
+      "exit_code": 0
+    },
+    {
+      "command": "git diff --check",
+      "exit_code": 0
+    }
+  ],
+  "dataset_sha256": "2c424e92063ffa27f8c4d9df9b38e0540b4f33a789711417a81b00532e3a67cd",
+  "manifest_sha256": "8eee99471b743b74ba2afac6c80d05f957e1482a6784c17de5f6c775353e5725",
+  "review_sha256": "bf1a0d8fcf25aa30cbbc1595bed40e24184955b5748c9a47d486978eb5045a60",
+  "prior_qrels_review_sha256": "bd81cc88e633f89466fe7b990c00ba6e21b6c6f68c2a545db026bce762951d85",
+  "verification_sha256": "c086aff2639db377bc73d0aadbb1dbe2680dc75a295f9456c99557959428b0bc",
+  "cases": 120,
+  "child_operations": 160,
+  "qrels_judgments": 6347,
+  "gains": {
+    "0": 3529,
+    "1": 2400,
+    "2": 418
+  },
+  "qrels_rereview": {
+    "revisedCards": 17,
+    "explicitCorrections": 47,
+    "supplementaryCorrections": 28,
+    "approvalsPreserved": 103
+  },
+  "researcher_review": {
+    "approvedCases": 103,
+    "pendingCases": 17,
+    "readyForTaskClosure": false
+  },
+  "preexisting_tooling_binding_drift": "research/datasets/ds-02-v2/qrels-pre-revision-binding-drift.json",
+  "paid_calls": 0,
+  "database_reads": 0,
+  "database_writes": 0,
+  "main_experiment_executed": false,
+  "experiment_frozen": false,
+  "final_retrieval_metrics_allowed": false,
+  "limitations": [
+    "Qrels pada 17 kasus yang direvisi masih memerlukan review ulang peneliti; 28 koreksi tambahan adalah usulan berbantuan AI.",
+    "Keputusan family dan kuota/desain ekstrem masih PENDING; DS-02 belum dapat ditutup.",
+    "Checker DS-02 v1 memiliki binding historis stale yang dicatat pada laporan authoring awal; npm run check global tidak dijalankan ulang."
+  ]
+}

@@ -137,13 +137,13 @@
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:66a5b36b-acc2-536d-87c4-4d9d0d4d4600:en",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_i_adjective_noun_modifier, bukan fungsi skill yang diperlukan pada operasi ini: Aturan bentuk untuk n5_i_adjective_noun_modifier: Keep the adjective unchanged directly before a noun: 小さいかばん means ‘a small bag.’ Do not insert な or の. Compare このかばんは小さいです, ‘This bag is small,’ with これは小さいかばんです, ‘This is a small bag.’ い形容詞 ＋ 名詞"
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Aturan ini secara eksplisit melarang sisipan な/の dan membandingkan このかばんは小さいです dengan 小さいかばん. Bagian predikat dan perbandingan posisi membantu membetulkan kesalahan な pada profil; label skill noun_modifier tidak cukup untuk menyatakan seluruh teks tidak relevan."
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:66a5b36b-acc2-536d-87c4-4d9d0d4d4600:id",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_i_adjective_noun_modifier, bukan fungsi skill yang diperlukan pada operasi ini: Aturan bentuk untuk n5_i_adjective_noun_modifier: Keep the adjective unchanged directly before a noun: 小さいかばん means ‘a small bag.’ Do not insert な or の. Compare このかばんは小さいです, ‘This bag is small,’ with これは小さいかばんです, ‘This is a small bag.’ い形容詞 ＋ 名詞"
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Aturan ini secara eksplisit melarang sisipan な/の dan membandingkan このかばんは小さいです dengan 小さいかばん. Bagian predikat dan perbandingan posisi membantu membetulkan kesalahan な pada profil; label skill noun_modifier tidak cukup untuk menyatakan seluruh teks tidak relevan."
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:835f97df-9bf9-58bb-b074-5254ad78586d:en",
@@ -1444,13 +1444,13 @@
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:557a0ce5-85c4-5e91-a472-13b011e95a9d:en",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_request_te_kudasai, bukan fungsi skill yang diperlukan pada operasi ini: Ask someone to do something. Uraian membahas n5_request_te_kudasai. Isi yang ditinjau: Add ください to the te-form to make a polite, direct request: まつ → まってください, “please wait.” If the te-form ends in で, keep it: よむ → よんでください, “please read.” This is useful for instructions and everyday requests. Polite wording can still sound direct; it is not a promise that every request suits every social situation."
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Menjelaskan bentuk/fungsi てください sebagai permintaan tindakan lawan bicara. Profil secara eksplisit tertukar antara meminta izin memotret dan meminta orang lain memotret; sumber menjadi pembanding pendukung, meskipun skill soal tetap permission."
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:557a0ce5-85c4-5e91-a472-13b011e95a9d:id",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_request_te_kudasai, bukan fungsi skill yang diperlukan pada operasi ini: Ask someone to do something. Uraian membahas n5_request_te_kudasai. Isi yang ditinjau: Add ください to the te-form to make a polite, direct request: まつ → まってください, “please wait.” If the te-form ends in で, keep it: よむ → よんでください, “please read.” This is useful for instructions and everyday requests. Polite wording can still sound direct; it is not a promise that every request suits every social situation."
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Menjelaskan bentuk/fungsi てください sebagai permintaan tindakan lawan bicara. Profil secara eksplisit tertukar antara meminta izin memotret dan meminta orang lain memotret; sumber menjadi pembanding pendukung, meskipun skill soal tetap permission."
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:77aa6ca7-8105-5386-b008-d9c1812bbee7:en",
@@ -1524,23 +1524,23 @@
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:d22db561-a2bc-5095-aa28-8b0efa6ccf10:en",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_request_te_kudasai, bukan fungsi skill yang diperlukan pada operasi ini: Contoh Jepang memperagakan n5_request_te_kudasai. Isi yang ditinjau: ここにすわってください。"
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Contoh ここにすわってください memperlihatkan permintaan tindakan lawan bicara. Ini pembanding konkret terhadap izin melakukan tindakan sendiri yang tertukar pada profil, bukan target soal baru."
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:d22db561-a2bc-5095-aa28-8b0efa6ccf10:id",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_request_te_kudasai, bukan fungsi skill yang diperlukan pada operasi ini: Contoh Jepang memperagakan n5_request_te_kudasai. Isi yang ditinjau: ここにすわってください。"
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Contoh ここにすわってください memperlihatkan permintaan tindakan lawan bicara. Ini pembanding konkret terhadap izin melakukan tindakan sendiri yang tertukar pada profil, bukan target soal baru."
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:eee11114-b594-59d8-a907-1a40c07e5625:en",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_request_te_kudasai, bukan fungsi skill yang diperlukan pada operasi ini: Aturan bentuk untuk n5_request_te_kudasai: Verb te-form + ください かく → かいてください; よむ → よんでください"
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Menjelaskan bentuk/fungsi てください sebagai permintaan tindakan lawan bicara. Profil secara eksplisit tertukar antara meminta izin memotret dan meminta orang lain memotret; sumber menjadi pembanding pendukung, meskipun skill soal tetap permission."
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:eee11114-b594-59d8-a907-1a40c07e5625:id",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_request_te_kudasai, bukan fungsi skill yang diperlukan pada operasi ini: Aturan bentuk untuk n5_request_te_kudasai: Verb te-form + ください かく → かいてください; よむ → よんでください"
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Menjelaskan bentuk/fungsi てください sebagai permintaan tindakan lawan bicara. Profil secara eksplisit tertukar antara meminta izin memotret dan meminta orang lain memotret; sumber menjadi pembanding pendukung, meskipun skill soal tetap permission."
               },
               {
                 "evidence_id": "kotobahub:skills:237ea790-9a82-558b-909f-e1403435e808:en",
@@ -1574,13 +1574,13 @@
               },
               {
                 "evidence_id": "kotobahub:skills:9dbc4eb4-2738-5acd-8287-dd1a599b8df9:en",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_request_te_kudasai, bukan fungsi skill yang diperlukan pada operasi ini: Definisi skill Request TE Kudasai: Use verb te-form + ください to ask someone to do something.. Identitas fungsi berasal dari isi definisi skill ini."
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Definisi meminta lawan bicara melakukan tindakan membantu membedakan request dari permission yang tertukar pada profil. Gain1 sebagai pembanding, bukan gain2 atau penambahan target soal di luar katalog."
               },
               {
                 "evidence_id": "kotobahub:skills:9dbc4eb4-2738-5acd-8287-dd1a599b8df9:id",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_request_te_kudasai, bukan fungsi skill yang diperlukan pada operasi ini: Definisi skill Request TE Kudasai: Use verb te-form + ください to ask someone to do something.. Identitas fungsi berasal dari isi definisi skill ini."
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Definisi meminta lawan bicara melakukan tindakan membantu membedakan request dari permission yang tertukar pada profil. Gain1 sebagai pembanding, bukan gain2 atau penambahan target soal di luar katalog."
               }
             ],
             "guidance_ref": null
@@ -7565,13 +7565,13 @@
               },
               {
                 "evidence_id": "kotobahub:skills:c2ebe9e4-d58c-5c86-84e3-7eadc40b97c5:en",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_still_yet_mada, bukan fungsi skill yang diperlukan pada operasi ini: Definisi skill Still Yet Mada: Use まだ for a state that still continues; with a negative predicate it can mean not yet.. Identitas fungsi berasal dari isi definisi skill ini."
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Teks menyatakan まだ dengan predikat negatif dapat berarti belum. Ini langsung mendukung pembedaan sudah/belum atau perbaikan akhiran positif setelah mada. Perbedaan nama skill still_yet_mada dari not_yet_mada_te_imasen tidak menghapus relevansi isi; gain1 karena tidak menjelaskan lengkap pembentukan ていません."
               },
               {
                 "evidence_id": "kotobahub:skills:c2ebe9e4-d58c-5c86-84e3-7eadc40b97c5:id",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_still_yet_mada, bukan fungsi skill yang diperlukan pada operasi ini: Definisi skill Still Yet Mada: Use まだ for a state that still continues; with a negative predicate it can mean not yet.. Identitas fungsi berasal dari isi definisi skill ini."
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Teks menyatakan まだ dengan predikat negatif dapat berarti belum. Ini langsung mendukung pembedaan sudah/belum atau perbaikan akhiran positif setelah mada. Perbedaan nama skill still_yet_mada dari not_yet_mada_te_imasen tidak menghapus relevansi isi; gain1 karena tidak menjelaskan lengkap pembentukan ていません."
               }
             ],
             "guidance_ref": null
@@ -9407,23 +9407,23 @@
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:3f810149-00a6-56f2-99bb-39634268dda6:en",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_number_mo, bukan fungsi skill yang diperlukan pada operasi ini: Aturan bentuk untuk n4_number_mo: 十冊も借りました。 ／ 一人もいません。"
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Definisi atau contoh jumlah + も memperlihatkan kelimpahan atau perubahan makna menurut predikat, setara dengan pembanding pada paragraf koreksi ADR. Membantu menangani tafsir kelimpahan yang keliru diterapkan pada しか〜ない; tetap evidence pendukung."
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:3f810149-00a6-56f2-99bb-39634268dda6:id",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_number_mo, bukan fungsi skill yang diperlukan pada operasi ini: Aturan bentuk untuk n4_number_mo: 十冊も借りました。 ／ 一人もいません。"
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Definisi atau contoh jumlah + も memperlihatkan kelimpahan atau perubahan makna menurut predikat, setara dengan pembanding pada paragraf koreksi ADR. Membantu menangani tafsir kelimpahan yang keliru diterapkan pada しか〜ない; tetap evidence pendukung."
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:440ba461-fdec-573b-be31-e28558f73467:en",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_number_mo, bukan fungsi skill yang diperlukan pada operasi ini: . Uraian membahas n4_number_mo. Isi yang ditinjau: After a number and counter, も can show that the amount is surprisingly large: 十冊も means 'as many as ten books.' The surprise can be pleased, worried, or neutral. With a negative predicate, the meaning changes: 一人もいない means 'not even one person is there.' Check the predicate before interpreting the quantity."
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Teks membedakan jumlah afirmatif 十冊も (sampai sebanyak sepuluh) dari 一人もいない (bahkan satu pun tidak ada), serta meminta pembaca memeriksa predikat. Pembanding ini membantu menangani profil yang menafsirkan jumlah terbatas sebagai kelimpahan positif; tidak menjadikan も target soal baru."
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:440ba461-fdec-573b-be31-e28558f73467:id",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_number_mo, bukan fungsi skill yang diperlukan pada operasi ini: . Uraian membahas n4_number_mo. Isi yang ditinjau: After a number and counter, も can show that the amount is surprisingly large: 十冊も means 'as many as ten books.' The surprise can be pleased, worried, or neutral. With a negative predicate, the meaning changes: 一人もいない means 'not even one person is there.' Check the predicate before interpreting the quantity."
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Teks membedakan jumlah afirmatif 十冊も (sampai sebanyak sepuluh) dari 一人もいない (bahkan satu pun tidak ada), serta meminta pembaca memeriksa predikat. Pembanding ini membantu menangani profil yang menafsirkan jumlah terbatas sebagai kelimpahan positif; tidak menjadikan も target soal baru."
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:4943699a-6145-5f35-99a0-d14c7d253f3b:en",
@@ -9617,13 +9617,13 @@
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:d58b943a-6518-5305-aa98-3ba5963f920e:en",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_number_mo, bukan fungsi skill yang diperlukan pada operasi ini: Contoh Jepang memperagakan n4_number_mo. Isi yang ditinjau: 妹は図書館で本を十冊も借りた。"
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Definisi atau contoh jumlah + も memperlihatkan kelimpahan atau perubahan makna menurut predikat, setara dengan pembanding pada paragraf koreksi ADR. Membantu menangani tafsir kelimpahan yang keliru diterapkan pada しか〜ない; tetap evidence pendukung."
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:d58b943a-6518-5305-aa98-3ba5963f920e:id",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_number_mo, bukan fungsi skill yang diperlukan pada operasi ini: Contoh Jepang memperagakan n4_number_mo. Isi yang ditinjau: 妹は図書館で本を十冊も借りた。"
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Definisi atau contoh jumlah + も memperlihatkan kelimpahan atau perubahan makna menurut predikat, setara dengan pembanding pada paragraf koreksi ADR. Membantu menangani tafsir kelimpahan yang keliru diterapkan pada しか〜ない; tetap evidence pendukung."
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:e095398a-1474-5c02-b5e5-b47fcd3c23ce:en",
@@ -9657,13 +9657,13 @@
               },
               {
                 "evidence_id": "kotobahub:skills:2aba501e-12ce-5a0c-a47c-ae12607276d6:en",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_number_mo, bukan fungsi skill yang diperlukan pada operasi ini: Definisi skill Number MO: Emphasize a surprising quantity with number + counter + も; the predicate and context determine whether the quantity is large or below expectation.. Identitas fungsi berasal dari isi definisi skill ini."
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Definisi atau contoh jumlah + も memperlihatkan kelimpahan atau perubahan makna menurut predikat, setara dengan pembanding pada paragraf koreksi ADR. Membantu menangani tafsir kelimpahan yang keliru diterapkan pada しか〜ない; tetap evidence pendukung."
               },
               {
                 "evidence_id": "kotobahub:skills:2aba501e-12ce-5a0c-a47c-ae12607276d6:id",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_number_mo, bukan fungsi skill yang diperlukan pada operasi ini: Definisi skill Number MO: Emphasize a surprising quantity with number + counter + も; the predicate and context determine whether the quantity is large or below expectation.. Identitas fungsi berasal dari isi definisi skill ini."
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Definisi atau contoh jumlah + も memperlihatkan kelimpahan atau perubahan makna menurut predikat, setara dengan pembanding pada paragraf koreksi ADR. Membantu menangani tafsir kelimpahan yang keliru diterapkan pada しか〜ない; tetap evidence pendukung."
               },
               {
                 "evidence_id": "kotobahub:skills:33a7d182-0508-5b14-8b3b-93806950a9c4:en",
@@ -10314,13 +10314,13 @@
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:2dbe3c7b-44a1-5d95-bb48-c023cd1c210a:en",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_zurai, bukan fungsi skill yang diperlukan pada operasi ini: Contoh Jepang memperagakan n4_zurai. Isi yang ditinjau: その知らせは友だちに言いづらいです。"
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Contoh 言いづらい atau 歩きづらい beserta terjemahannya menunjukkan kesulitan melakukan tindakan, bukan larangan. Ini mendukung penjelasan makna sulit melalui konstruksi pembanding づらい yang overlap dengan にくい; target latihan tetap にくい."
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:2dbe3c7b-44a1-5d95-bb48-c023cd1c210a:id",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_zurai, bukan fungsi skill yang diperlukan pada operasi ini: Contoh Jepang memperagakan n4_zurai. Isi yang ditinjau: その知らせは友だちに言いづらいです。"
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Contoh 言いづらい atau 歩きづらい beserta terjemahannya menunjukkan kesulitan melakukan tindakan, bukan larangan. Ini mendukung penjelasan makna sulit melalui konstruksi pembanding づらい yang overlap dengan にくい; target latihan tetap にくい."
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:3229e865-1f60-5f1b-aeaf-654df96fcdec:en",
@@ -10414,23 +10414,23 @@
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:a92f414c-606c-586b-8328-bdc6d604437a:en",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_zurai, bukan fungsi skill yang diperlukan pada operasi ini: Aturan bentuk untuk n4_zurai: Attach づらい to the ます stem: 歩きます → 歩きづらい; 言います → 言いづらい. It often highlights strain, discomfort, or reluctance experienced when doing something. The burden can be physical or emotional, and usage overlaps with にくい. Write the suffix with づ, not ず."
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Uraian kesulitan fisik/emosional secara eksplisit menghubungkannya dengan にくい. Relevan parsial untuk kekeliruan makna sulit versus larangan; berbeda dari kasus yang hanya memerlukan pembentukan pangkal にくい."
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:a92f414c-606c-586b-8328-bdc6d604437a:id",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_zurai, bukan fungsi skill yang diperlukan pada operasi ini: Aturan bentuk untuk n4_zurai: Attach づらい to the ます stem: 歩きます → 歩きづらい; 言います → 言いづらい. It often highlights strain, discomfort, or reluctance experienced when doing something. The burden can be physical or emotional, and usage overlaps with にくい. Write the suffix with づ, not ず."
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Uraian kesulitan fisik/emosional secara eksplisit menghubungkannya dengan にくい. Relevan parsial untuk kekeliruan makna sulit versus larangan; berbeda dari kasus yang hanya memerlukan pembentukan pangkal にくい."
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:b93d1311-02da-569c-94e5-a0683ac16116:en",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_zurai, n5_reason_node, bukan fungsi skill yang diperlukan pada operasi ini: Contoh Jepang memperagakan n4_zurai, n5_reason_node. Isi yang ditinjau: 足をけがしているので、歩きづらいです。"
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Contoh 言いづらい atau 歩きづらい beserta terjemahannya menunjukkan kesulitan melakukan tindakan, bukan larangan. Ini mendukung penjelasan makna sulit melalui konstruksi pembanding づらい yang overlap dengan にくい; target latihan tetap にくい."
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:b93d1311-02da-569c-94e5-a0683ac16116:id",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_zurai, n5_reason_node, bukan fungsi skill yang diperlukan pada operasi ini: Contoh Jepang memperagakan n4_zurai, n5_reason_node. Isi yang ditinjau: 足をけがしているので、歩きづらいです。"
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Contoh 言いづらい atau 歩きづらい beserta terjemahannya menunjukkan kesulitan melakukan tindakan, bukan larangan. Ini mendukung penjelasan makna sulit melalui konstruksi pembanding づらい yang overlap dengan にくい; target latihan tetap にくい."
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:c531db1b-5308-5e10-92a6-b7a3a9ad8137:en",
@@ -10504,13 +10504,13 @@
               },
               {
                 "evidence_id": "kotobahub:skills:9fa47a40-865d-58f6-b019-0250fb93ad6e:en",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_zurai, bukan fungsi skill yang diperlukan pada operasi ini: Definisi skill Zurai: Verb stem + づらい emphasizes difficulty or discomfort for the person doing an action; usage overlaps with にくい.. Identitas fungsi berasal dari isi definisi skill ini."
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Definisi づらい secara eksplisit menjelaskan kesulitan melakukan tindakan dan overlap dengan にくい. Mendukung penjelasan bahwa hard-to-read berarti sulit, bukan dilarang; tidak mengizinkan penggantian target soal にくい dengan づらい."
               },
               {
                 "evidence_id": "kotobahub:skills:9fa47a40-865d-58f6-b019-0250fb93ad6e:id",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_zurai, bukan fungsi skill yang diperlukan pada operasi ini: Definisi skill Zurai: Verb stem + づらい emphasizes difficulty or discomfort for the person doing an action; usage overlaps with にくい.. Identitas fungsi berasal dari isi definisi skill ini."
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Definisi づらい secara eksplisit menjelaskan kesulitan melakukan tindakan dan overlap dengan にくい. Mendukung penjelasan bahwa hard-to-read berarti sulit, bukan dilarang; tidak mengizinkan penggantian target soal にくい dengan づらい."
               },
               {
                 "evidence_id": "kotobahub:skills:a6529bbb-d66f-59b9-b12c-3327c2d59ec3:en",
@@ -14133,13 +14133,13 @@
             "qrels": [
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:16db3644-6fae-5b89-a9f0-822c3a9e1ea9:en",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas lexical, bukan fungsi skill yang diperlukan pada operasi ini: Contoh pemakaian kosakata: 今は忙しいです。後で電話します。 Cakupan grammar target tidak ditetapkan dari metadata lesson."
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Bagian 後で menjelaskan atau memperagakan makna nanti/sesudahnya, setara dengan dukungan leksikal yang dikoreksi ADR. Mendukung identifikasi makna urutan, tanpa menggantikan aturan lengkap verba lampau + 後で atau pembeda たところだ."
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:16db3644-6fae-5b89-a9f0-822c3a9e1ea9:id",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas lexical, bukan fungsi skill yang diperlukan pada operasi ini: Contoh pemakaian kosakata: 今は忙しいです。後で電話します。 Cakupan grammar target tidak ditetapkan dari metadata lesson."
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Bagian 後で menjelaskan atau memperagakan makna nanti/sesudahnya, setara dengan dukungan leksikal yang dikoreksi ADR. Mendukung identifikasi makna urutan, tanpa menggantikan aturan lengkap verba lampau + 後で atau pembeda たところだ."
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:329e79c1-34cc-5c33-9f44-13a456b77005:en",
@@ -14163,13 +14163,13 @@
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:3aa9fccc-1569-58e6-bc2d-fa3856439206:en",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas lexical, bukan fungsi skill yang diperlukan pada operasi ini: Later and the final step. Penjelasan makna/pemakaian kosakata: Used on its own, 後で, read あとで, means later. The context supplies the starting point; it gives no exact time. 最後, read さいご, means the end or last part. Use 最後に to introduce the final step: the noun is 最後 and に connects it to the instruction. Cakupan grammar target tidak ditetapkan dari metadata lesson."
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Bagian 後で menjelaskan atau memperagakan makna nanti/sesudahnya, setara dengan dukungan leksikal yang dikoreksi ADR. Mendukung identifikasi makna urutan, tanpa menggantikan aturan lengkap verba lampau + 後で atau pembeda たところだ."
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:3aa9fccc-1569-58e6-bc2d-fa3856439206:id",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas lexical, bukan fungsi skill yang diperlukan pada operasi ini: Later and the final step. Penjelasan makna/pemakaian kosakata: Used on its own, 後で, read あとで, means later. The context supplies the starting point; it gives no exact time. 最後, read さいご, means the end or last part. Use 最後に to introduce the final step: the noun is 最後 and に connects it to the instruction. Cakupan grammar target tidak ditetapkan dari metadata lesson."
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Bagian 後で menjelaskan atau memperagakan makna nanti/sesudahnya, setara dengan dukungan leksikal yang dikoreksi ADR. Mendukung identifikasi makna urutan, tanpa menggantikan aturan lengkap verba lampau + 後で atau pembeda たところだ."
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:3b223f69-497a-5cd7-b8fc-2a8ebef22d14:en",
@@ -14413,13 +14413,13 @@
               },
               {
                 "evidence_id": "kotobahub:skills:2b217cbc-9d86-50e2-918e-4baafa9eaf04:en",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_ordering_vocab_atode, bukan fungsi skill yang diperlukan pada operasi ini: Definisi kosakata 後で: later (on); afterwards. Identitas fungsi berasal dari isi definisi skill ini."
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Kosakata 後で, bacaan あとで dan arti later/afterwards atau nanti/sesudahnya, membantu mengidentifikasi makna urutan yang menjadi target/pembanding aktual. Definisi kosakata mendukung makna, tetapi bukan aturan lengkap sambungan verba; gain1, bukan gain2."
               },
               {
                 "evidence_id": "kotobahub:skills:2b217cbc-9d86-50e2-918e-4baafa9eaf04:id",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_ordering_vocab_atode, bukan fungsi skill yang diperlukan pada operasi ini: Definisi kosakata 後で: later (on); afterwards. Identitas fungsi berasal dari isi definisi skill ini."
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Kosakata 後で, bacaan あとで dan arti later/afterwards atau nanti/sesudahnya, membantu mengidentifikasi makna urutan yang menjadi target/pembanding aktual. Definisi kosakata mendukung makna, tetapi bukan aturan lengkap sambungan verba; gain1, bukan gain2."
               },
               {
                 "evidence_id": "kotobahub:skills:2de74dbb-2342-576d-8727-7dd20e773b4a:en",
@@ -16132,8 +16132,8 @@
               },
               {
                 "evidence_id": "kotobahub:skills:b65263e3-f783-5e66-9684-7d0c06edcf06:id",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_na_adjective_inventory_basic_shizuka, bukan fungsi skill yang diperlukan pada operasi ini: Definisi kosakata 静か: quiet; silent; slow. Identitas fungsi berasal dari isi definisi skill ini."
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Definisi 静か dengan bacaan しずか serta arti tenang/sunyi membantu memverifikasi kata yang benar-benar dipakai untuk jalan sepi. Ini dukungan leksikal langsung terhadap meaning, meskipun skillCode kamus berbeda dari skill predikat."
               }
             ],
             "guidance_ref": "free-response-general-id"
@@ -16328,13 +16328,13 @@
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:f41562fe-d53f-5583-b00f-535639e213b8:en",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_na_adjective_predicate, bukan fungsi skill yang diperlukan pada operasi ini: Contoh Jepang memperagakan n5_na_adjective_predicate. Isi yang ditinjau: この駅は便利です。"
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Contoh この駅は便利です dan terjemahan convenient mendukung makna leksikal 便利 yang benar-benar dipakai pada jawaban 便利の辞書. Seperti definisi kosakata yang dikoreksi ADR, dukungannya parsial; koreksi penghubung tetap memerlukan aturan な."
               },
               {
                 "evidence_id": "kotobahub:skills:0a797f11-700a-58a7-9561-f84a156e0e10:en",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_na_adjective_inventory_basic_benri, bukan fungsi skill yang diperlukan pada operasi ini: Definisi kosakata 便利: convenient; handy; useful. Identitas fungsi berasal dari isi definisi skill ini."
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Definisi 便利 (べんり), convenient/handy/useful, termasuk kategori adjectival noun, membantu memverifikasi makna useful dan kelas kata pada jawaban 便利の辞書. Tetap memerlukan aturan modifier な untuk koreksi grammar; gain1."
               },
               {
                 "evidence_id": "kotobahub:skills:2107833a-6c7f-56b9-9708-87741fd7b3ad:en",
@@ -16760,8 +16760,8 @@
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:2bd4fbc0-415e-5606-bc0a-fb244b267e35:en",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_koto_ga_dekiru, bukan fungsi skill yang diperlukan pada operasi ini: Another way to express ability. Uraian membahas n4_koto_ga_dekiru. Isi yang ditinjau: Dictionary-form verb + ことができる is another way to say that someone can do an action. Keep the verb in its dictionary form and change できる for tense, politeness, or negation: 書くことができます, 書くことができません. This construction uses こと, not の. An activity noun can also appear directly before ができる, as in 料理ができます."
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Jawaban aktual memakai 読むことができます, sementara reference memakai 読めます. Sumber menjelaskan atau memperagakan verba kamus + ことができる untuk kemampuan, sehingga membantu menerima parafrasa yang sah; tidak boleh gain0 hanya karena skill primer potential_form."
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:33fc1912-97c9-5ab4-83df-dab9f17103f7:en",
@@ -16775,8 +16775,8 @@
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:8127d8df-b86a-5538-a101-3efe14d3fe92:en",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_koto_ga_dekiru, bukan fungsi skill yang diperlukan pada operasi ini: Contoh Jepang memperagakan n4_koto_ga_dekiru. Isi yang ditinjau: 私は日本語でメールを書くことができます。"
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Jawaban aktual memakai 読むことができます, sementara reference memakai 読めます. Sumber menjelaskan atau memperagakan verba kamus + ことができる untuk kemampuan, sehingga membantu menerima parafrasa yang sah; tidak boleh gain0 hanya karena skill primer potential_form."
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:a48decdb-1038-5dbd-8a86-a01d0eba546b:en",
@@ -16800,8 +16800,8 @@
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:ca88af41-9a3d-59db-964d-77b72214fe25:en",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_koto_ga_dekiru, bukan fungsi skill yang diperlukan pada operasi ini: Aturan bentuk untuk n4_koto_ga_dekiru: Dictionary-form verb + ことができる. Polite: 書くことができます. Polite negative: 書くことができません. Activity noun + ができる: 料理ができる."
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Jawaban aktual memakai 読むことができます, sementara reference memakai 読めます. Sumber menjelaskan atau memperagakan verba kamus + ことができる untuk kemampuan, sehingga membantu menerima parafrasa yang sah; tidak boleh gain0 hanya karena skill primer potential_form."
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:d8aafeab-d472-5a2d-b03b-1ee50e54fb0d:en",
@@ -16830,8 +16830,8 @@
               },
               {
                 "evidence_id": "kotobahub:skills:492bbb14-80a6-52ef-8b8c-fc791563c246:en",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_koto_ga_dekiru, bukan fungsi skill yang diperlukan pada operasi ini: Definisi skill Koto GA Dekiru: Use a dictionary-form verb followed by ことができる to express ability or possibility.. Identitas fungsi berasal dari isi definisi skill ini."
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Definisi kemampuan ことができる relevan langsung untuk konstruksi dalam jawaban yang dinilai. Beri gain1 sebagai evidence bentuk ekuivalen; definisi skill primer potential_form tetap evidence utama."
               },
               {
                 "evidence_id": "kotobahub:skills:6b8abdc4-8944-53ec-91a3-69f602894268:en",
@@ -17001,8 +17001,8 @@
             "qrels": [
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:1d5ee6ee-b725-5ce5-b26a-69299d47d6b3:id",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_potential_form, bukan fungsi skill yang diperlukan pada operasi ini: Contoh Jepang memperagakan n4_potential_form. Isi yang ditinjau: 今日は来られません。"
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Jawaban aktual 五十メートル泳げます memakai bentuk potensial sebagai padanan 泳ぐことができます. Penjelasan konjugasi atau contoh potensial merupakan evidence pendukung bentuk yang dinilai, walaupun skill primer koto_ga_dekiru; gain0 berbasis nama skill tidak sesuai isi."
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:23eebf25-7fae-5f21-9395-46bc10ae13b8:id",
@@ -17026,8 +17026,8 @@
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:6665939a-bb64-5c34-a44e-cbfcfaa6991c:id",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_potential_form, bukan fungsi skill yang diperlukan pada operasi ini: Make a potential verb. Uraian membahas n4_potential_form. Isi yang ditinjau: A potential verb expresses being able to do an action. For ichidan verbs, replace the final る with られる: 食べる → 食べられる. For godan verbs, change the final sound to the e-row and add る: 読む → 読める, 話す → 話せる. The irregular forms are する → できる and 来る → 来られる（こられる）. Potential verbs then conjugate like ichidan verbs: 読める → 読めない → 読めます. Both が and を can mark what you can do with a potential verb; the examples here use が. Use が with standalone できる, as in 料理ができる."
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Jawaban aktual 五十メートル泳げます memakai bentuk potensial sebagai padanan 泳ぐことができます. Penjelasan konjugasi atau contoh potensial merupakan evidence pendukung bentuk yang dinilai, walaupun skill primer koto_ga_dekiru; gain0 berbasis nama skill tidak sesuai isi."
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:8127d8df-b86a-5538-a101-3efe14d3fe92:id",
@@ -17046,8 +17046,8 @@
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:b83172de-ef19-5810-9420-8ec42044d51c:id",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_potential_form, bukan fungsi skill yang diperlukan pada operasi ini: Contoh Jepang memperagakan n4_potential_form. Isi yang ditinjau: 私はこの漢字が読めます。"
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Jawaban aktual 五十メートル泳げます memakai bentuk potensial sebagai padanan 泳ぐことができます. Penjelasan konjugasi atau contoh potensial merupakan evidence pendukung bentuk yang dinilai, walaupun skill primer koto_ga_dekiru; gain0 berbasis nama skill tidak sesuai isi."
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:c63db895-5a60-563b-bd68-2586c1e5f38e:id",
@@ -17061,8 +17061,8 @@
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:d8aafeab-d472-5a2d-b03b-1ee50e54fb0d:id",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_potential_form, bukan fungsi skill yang diperlukan pada operasi ini: Aturan bentuk untuk n4_potential_form: Ichidan: 食べる → 食べられる; godan: 読む → 読める, 話す → 話せる; irregular: する → できる, 来る → こられる. Plain: 読める / 読めない. Polite: 読めます / 読めません / 読めませんでした. Use the full られる form in these exercises; shorter forms such as 食べれる occur in casual speech."
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Jawaban aktual 五十メートル泳げます memakai bentuk potensial sebagai padanan 泳ぐことができます. Penjelasan konjugasi atau contoh potensial merupakan evidence pendukung bentuk yang dinilai, walaupun skill primer koto_ga_dekiru; gain0 berbasis nama skill tidak sesuai isi."
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:dd1a9b8e-6087-5370-a0f3-92f7fe7e2315:id",
@@ -17091,8 +17091,8 @@
               },
               {
                 "evidence_id": "kotobahub:skills:e755a88e-6c78-5c96-9337-486e6da43760:id",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_potential_form, bukan fungsi skill yang diperlukan pada operasi ini: Definisi skill Potential Form: Say that someone can do an action by changing the verb to its potential form.. Identitas fungsi berasal dari isi definisi skill ini."
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Definisi bentuk potensial menjelaskan kemampuan dalam jawaban 泳げます; diperlukan sebagai pendukung kesetaraan dengan ことができる, bukan target skill baru."
               }
             ],
             "guidance_ref": "free-response-general-id"
@@ -20997,8 +20997,8 @@
               },
               {
                 "evidence_id": "kotobahub:skills:17fc8ef2-5ecc-5550-871c-d47d59413df6:id",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_vocab_social_exchange_basic_morau, bukan fungsi skill yang diperlukan pada operasi ini: Definisi kosakata 貰う: to receive; to take; to accept. Identitas fungsi berasal dari isi definisi skill ini."
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Definisi 貰う, bacaan もらう, berarti menerima/menerima pemberian dan membantu menilai predikat aktual もらいました. Keberadaannya melalui chunk eligible sah; level leksikal sumber tidak menggantikan filter level chunk."
               },
               {
                 "evidence_id": "kotobahub:skills:28c219a4-5318-5b42-a1dd-7be9f59dd6e7:id",
@@ -22914,8 +22914,8 @@
               },
               {
                 "evidence_id": "kotobahub:skills:c2ebe9e4-d58c-5c86-84e3-7eadc40b97c5:en",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_still_yet_mada, bukan fungsi skill yang diperlukan pada operasi ini: Definisi skill Still Yet Mada: Use まだ for a state that still continues; with a negative predicate it can mean not yet.. Identitas fungsi berasal dari isi definisi skill ini."
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Teks menyatakan まだ dengan predikat negatif dapat berarti belum. Ini langsung mendukung pembedaan sudah/belum atau perbaikan akhiran positif setelah mada. Perbedaan nama skill still_yet_mada dari not_yet_mada_te_imasen tidak menghapus relevansi isi; gain1 karena tidak menjelaskan lengkap pembentukan ていません."
               }
             ],
             "guidance_ref": "free-response-general-en"
@@ -23072,8 +23072,8 @@
             "qrels": [
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:15c9af1a-cc60-570c-a427-4d924cb88c0f:id",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_already_mou, bukan fungsi skill yang diperlukan pada operasi ini: Aturan bentuk untuk n5_already_mou: もう + past phrase: already … もう + negative phrase: no longer / not … anymore"
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Aturan もう + lampau = sudah membantu membuktikan jawaban もうメールを送りました telah membalik belum menjadi sudah. Relevansi juga mencakup diagnosis jawaban salah, bukan hanya konstruksi reference."
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:17004022-deb1-5098-a1e6-ab31342658ce:id",
@@ -23107,8 +23107,8 @@
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:4f75e997-97e4-5f33-bbcf-830b896c158e:id",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_already_mou, bukan fungsi skill yang diperlukan pada operasi ini: Contoh Jepang memperagakan n5_already_mou. Isi yang ditinjau: もうしゅくだいをしました。"
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Contoh もうしゅくだいをしました beserta terjemahan sudah menunjukkan もう + lampau afirmatif, setara dengan definisi dan aturan yang dikoreksi ADR. Membantu mendiagnosis bahwa jawaban もうメールを送りました membalik belum menjadi sudah."
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:68793939-ff53-5d9d-91cb-de3397f7ec37:id",
@@ -23147,8 +23147,8 @@
               },
               {
                 "evidence_id": "kotobahub:skills:3c32aa54-bf76-5fb0-91fb-9d13667ccf6b:id",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_already_mou, bukan fungsi skill yang diperlukan pada operasi ini: Definisi skill Already Mou: Use もう with an affirmative past verb to say an action has already happened.. Identitas fungsi berasal dari isi definisi skill ini."
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Definisi もう untuk tindakan sudah terjadi menjelaskan predikat aktual yang berlawanan dengan sumber belum mengirim. Gain1 sebagai pembanding diagnostik terhadap skill primer not_yet."
               },
               {
                 "evidence_id": "kotobahub:skills:769ff1c8-6fc2-5ce8-9561-e10376daa82e:id",
@@ -23157,8 +23157,8 @@
               },
               {
                 "evidence_id": "kotobahub:skills:c2ebe9e4-d58c-5c86-84e3-7eadc40b97c5:id",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_still_yet_mada, bukan fungsi skill yang diperlukan pada operasi ini: Definisi skill Still Yet Mada: Use まだ for a state that still continues; with a negative predicate it can mean not yet.. Identitas fungsi berasal dari isi definisi skill ini."
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Teks menyatakan まだ dengan predikat negatif dapat berarti belum. Ini langsung mendukung pembedaan sudah/belum atau perbaikan akhiran positif setelah mada. Perbedaan nama skill still_yet_mada dari not_yet_mada_te_imasen tidak menghapus relevansi isi; gain1 karena tidak menjelaskan lengkap pembentukan ていません."
               }
             ],
             "guidance_ref": "free-response-general-id"
@@ -25144,13 +25144,13 @@
             "qrels": [
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:16db3644-6fae-5b89-a9f0-822c3a9e1ea9:id",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas lexical, bukan fungsi skill yang diperlukan pada operasi ini: Contoh pemakaian kosakata: 今は忙しいです。後で電話します。 Cakupan grammar target tidak ditetapkan dari metadata lesson."
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Bagian 後で menjelaskan atau memperagakan makna nanti/sesudahnya, setara dengan dukungan leksikal yang dikoreksi ADR. Mendukung identifikasi makna urutan, tanpa menggantikan aturan lengkap verba lampau + 後で atau pembeda たところだ."
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:3aa9fccc-1569-58e6-bc2d-fa3856439206:id",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas lexical, bukan fungsi skill yang diperlukan pada operasi ini: Later and the final step. Penjelasan makna/pemakaian kosakata: Used on its own, 後で, read あとで, means later. The context supplies the starting point; it gives no exact time. 最後, read さいご, means the end or last part. Use 最後に to introduce the final step: the noun is 最後 and に connects it to the instruction. Cakupan grammar target tidak ditetapkan dari metadata lesson."
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Bagian 後で menjelaskan atau memperagakan makna nanti/sesudahnya, setara dengan dukungan leksikal yang dikoreksi ADR. Mendukung identifikasi makna urutan, tanpa menggantikan aturan lengkap verba lampau + 後で atau pembeda たところだ."
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:3ff8ea53-c587-52a0-a038-9ba3c0182df6:id",
@@ -25214,8 +25214,8 @@
               },
               {
                 "evidence_id": "kotobahub:skills:2b217cbc-9d86-50e2-918e-4baafa9eaf04:id",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_ordering_vocab_atode, bukan fungsi skill yang diperlukan pada operasi ini: Definisi kosakata 後で: later (on); afterwards. Identitas fungsi berasal dari isi definisi skill ini."
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Kosakata 後で, bacaan あとで dan arti later/afterwards atau nanti/sesudahnya, membantu mengidentifikasi makna urutan yang menjadi target/pembanding aktual. Definisi kosakata mendukung makna, tetapi bukan aturan lengkap sambungan verba; gain1, bukan gain2."
               },
               {
                 "evidence_id": "kotobahub:skills:2de74dbb-2342-576d-8727-7dd20e773b4a:id",
@@ -33408,13 +33408,13 @@
               },
               {
                 "evidence_id": "kotobahub:skills:c2ebe9e4-d58c-5c86-84e3-7eadc40b97c5:en",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_still_yet_mada, bukan fungsi skill yang diperlukan pada operasi ini: Definisi skill Still Yet Mada: Use まだ for a state that still continues; with a negative predicate it can mean not yet.. Identitas fungsi berasal dari isi definisi skill ini."
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Teks menyatakan まだ dengan predikat negatif dapat berarti belum. Ini langsung mendukung pembedaan sudah/belum atau perbaikan akhiran positif setelah mada. Perbedaan nama skill still_yet_mada dari not_yet_mada_te_imasen tidak menghapus relevansi isi; gain1 karena tidak menjelaskan lengkap pembentukan ていません."
               },
               {
                 "evidence_id": "kotobahub:skills:c2ebe9e4-d58c-5c86-84e3-7eadc40b97c5:id",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_still_yet_mada, bukan fungsi skill yang diperlukan pada operasi ini: Definisi skill Still Yet Mada: Use まだ for a state that still continues; with a negative predicate it can mean not yet.. Identitas fungsi berasal dari isi definisi skill ini."
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Teks menyatakan まだ dengan predikat negatif dapat berarti belum. Ini langsung mendukung pembedaan sudah/belum atau perbaikan akhiran positif setelah mada. Perbedaan nama skill still_yet_mada dari not_yet_mada_te_imasen tidak menghapus relevansi isi; gain1 karena tidak menjelaskan lengkap pembentukan ていません."
               }
             ],
             "guidance_ref": null
@@ -33601,13 +33601,13 @@
               },
               {
                 "evidence_id": "kotobahub:skills:c2ebe9e4-d58c-5c86-84e3-7eadc40b97c5:en",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_still_yet_mada, bukan fungsi skill yang diperlukan pada operasi ini: Definisi skill Still Yet Mada: Use まだ for a state that still continues; with a negative predicate it can mean not yet.. Identitas fungsi berasal dari isi definisi skill ini."
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Teks menyatakan まだ dengan predikat negatif dapat berarti belum. Ini langsung mendukung pembedaan sudah/belum atau perbaikan akhiran positif setelah mada. Perbedaan nama skill still_yet_mada dari not_yet_mada_te_imasen tidak menghapus relevansi isi; gain1 karena tidak menjelaskan lengkap pembentukan ていません."
               },
               {
                 "evidence_id": "kotobahub:skills:c2ebe9e4-d58c-5c86-84e3-7eadc40b97c5:id",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_still_yet_mada, bukan fungsi skill yang diperlukan pada operasi ini: Definisi skill Still Yet Mada: Use まだ for a state that still continues; with a negative predicate it can mean not yet.. Identitas fungsi berasal dari isi definisi skill ini."
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Teks menyatakan まだ dengan predikat negatif dapat berarti belum. Ini langsung mendukung pembedaan sudah/belum atau perbaikan akhiran positif setelah mada. Perbedaan nama skill still_yet_mada dari not_yet_mada_te_imasen tidak menghapus relevansi isi; gain1 karena tidak menjelaskan lengkap pembentukan ていません."
               }
             ],
             "guidance_ref": null
@@ -44561,23 +44561,23 @@
             "qrels": [
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:16db3644-6fae-5b89-a9f0-822c3a9e1ea9:en",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas lexical, bukan fungsi skill yang diperlukan pada operasi ini: Contoh pemakaian kosakata: 今は忙しいです。後で電話します。 Cakupan grammar target tidak ditetapkan dari metadata lesson."
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Bagian 後で menjelaskan atau memperagakan makna nanti/sesudahnya, setara dengan dukungan leksikal yang dikoreksi ADR. Mendukung identifikasi makna urutan, tanpa menggantikan aturan lengkap verba lampau + 後で atau pembeda たところだ."
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:16db3644-6fae-5b89-a9f0-822c3a9e1ea9:id",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas lexical, bukan fungsi skill yang diperlukan pada operasi ini: Contoh pemakaian kosakata: 今は忙しいです。後で電話します。 Cakupan grammar target tidak ditetapkan dari metadata lesson."
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Bagian 後で menjelaskan atau memperagakan makna nanti/sesudahnya, setara dengan dukungan leksikal yang dikoreksi ADR. Mendukung identifikasi makna urutan, tanpa menggantikan aturan lengkap verba lampau + 後で atau pembeda たところだ."
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:3aa9fccc-1569-58e6-bc2d-fa3856439206:en",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas lexical, bukan fungsi skill yang diperlukan pada operasi ini: Later and the final step. Penjelasan makna/pemakaian kosakata: Used on its own, 後で, read あとで, means later. The context supplies the starting point; it gives no exact time. 最後, read さいご, means the end or last part. Use 最後に to introduce the final step: the noun is 最後 and に connects it to the instruction. Cakupan grammar target tidak ditetapkan dari metadata lesson."
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Bagian 後で menjelaskan atau memperagakan makna nanti/sesudahnya, setara dengan dukungan leksikal yang dikoreksi ADR. Mendukung identifikasi makna urutan, tanpa menggantikan aturan lengkap verba lampau + 後で atau pembeda たところだ."
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:3aa9fccc-1569-58e6-bc2d-fa3856439206:id",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas lexical, bukan fungsi skill yang diperlukan pada operasi ini: Later and the final step. Penjelasan makna/pemakaian kosakata: Used on its own, 後で, read あとで, means later. The context supplies the starting point; it gives no exact time. 最後, read さいご, means the end or last part. Use 最後に to introduce the final step: the noun is 最後 and に connects it to the instruction. Cakupan grammar target tidak ditetapkan dari metadata lesson."
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Bagian 後で menjelaskan atau memperagakan makna nanti/sesudahnya, setara dengan dukungan leksikal yang dikoreksi ADR. Mendukung identifikasi makna urutan, tanpa menggantikan aturan lengkap verba lampau + 後で atau pembeda たところだ."
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:3ff8ea53-c587-52a0-a038-9ba3c0182df6:en",
@@ -44701,13 +44701,13 @@
               },
               {
                 "evidence_id": "kotobahub:skills:2b217cbc-9d86-50e2-918e-4baafa9eaf04:en",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_ordering_vocab_atode, bukan fungsi skill yang diperlukan pada operasi ini: Definisi kosakata 後で: later (on); afterwards. Identitas fungsi berasal dari isi definisi skill ini."
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Kosakata 後で, bacaan あとで dan arti later/afterwards atau nanti/sesudahnya, membantu mengidentifikasi makna urutan yang menjadi target/pembanding aktual. Definisi kosakata mendukung makna, tetapi bukan aturan lengkap sambungan verba; gain1, bukan gain2."
               },
               {
                 "evidence_id": "kotobahub:skills:2b217cbc-9d86-50e2-918e-4baafa9eaf04:id",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_ordering_vocab_atode, bukan fungsi skill yang diperlukan pada operasi ini: Definisi kosakata 後で: later (on); afterwards. Identitas fungsi berasal dari isi definisi skill ini."
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Kosakata 後で, bacaan あとで dan arti later/afterwards atau nanti/sesudahnya, membantu mengidentifikasi makna urutan yang menjadi target/pembanding aktual. Definisi kosakata mendukung makna, tetapi bukan aturan lengkap sambungan verba; gain1, bukan gain2."
               },
               {
                 "evidence_id": "kotobahub:skills:2de74dbb-2342-576d-8727-7dd20e773b4a:en",
@@ -44774,23 +44774,23 @@
             "qrels": [
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:16db3644-6fae-5b89-a9f0-822c3a9e1ea9:en",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas lexical, bukan fungsi skill yang diperlukan pada operasi ini: Contoh pemakaian kosakata: 今は忙しいです。後で電話します。 Cakupan grammar target tidak ditetapkan dari metadata lesson."
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Bagian 後で menjelaskan atau memperagakan makna nanti/sesudahnya, setara dengan dukungan leksikal yang dikoreksi ADR. Mendukung identifikasi makna urutan, tanpa menggantikan aturan lengkap verba lampau + 後で atau pembeda たところだ."
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:16db3644-6fae-5b89-a9f0-822c3a9e1ea9:id",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas lexical, bukan fungsi skill yang diperlukan pada operasi ini: Contoh pemakaian kosakata: 今は忙しいです。後で電話します。 Cakupan grammar target tidak ditetapkan dari metadata lesson."
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Bagian 後で menjelaskan atau memperagakan makna nanti/sesudahnya, setara dengan dukungan leksikal yang dikoreksi ADR. Mendukung identifikasi makna urutan, tanpa menggantikan aturan lengkap verba lampau + 後で atau pembeda たところだ."
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:3aa9fccc-1569-58e6-bc2d-fa3856439206:en",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas lexical, bukan fungsi skill yang diperlukan pada operasi ini: Later and the final step. Penjelasan makna/pemakaian kosakata: Used on its own, 後で, read あとで, means later. The context supplies the starting point; it gives no exact time. 最後, read さいご, means the end or last part. Use 最後に to introduce the final step: the noun is 最後 and に connects it to the instruction. Cakupan grammar target tidak ditetapkan dari metadata lesson."
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Bagian 後で menjelaskan atau memperagakan makna nanti/sesudahnya, setara dengan dukungan leksikal yang dikoreksi ADR. Mendukung identifikasi makna urutan, tanpa menggantikan aturan lengkap verba lampau + 後で atau pembeda たところだ."
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:3aa9fccc-1569-58e6-bc2d-fa3856439206:id",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas lexical, bukan fungsi skill yang diperlukan pada operasi ini: Later and the final step. Penjelasan makna/pemakaian kosakata: Used on its own, 後で, read あとで, means later. The context supplies the starting point; it gives no exact time. 最後, read さいご, means the end or last part. Use 最後に to introduce the final step: the noun is 最後 and に connects it to the instruction. Cakupan grammar target tidak ditetapkan dari metadata lesson."
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Bagian 後で menjelaskan atau memperagakan makna nanti/sesudahnya, setara dengan dukungan leksikal yang dikoreksi ADR. Mendukung identifikasi makna urutan, tanpa menggantikan aturan lengkap verba lampau + 後で atau pembeda たところだ."
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:3ff8ea53-c587-52a0-a038-9ba3c0182df6:en",
@@ -44914,13 +44914,13 @@
               },
               {
                 "evidence_id": "kotobahub:skills:2b217cbc-9d86-50e2-918e-4baafa9eaf04:en",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_ordering_vocab_atode, bukan fungsi skill yang diperlukan pada operasi ini: Definisi kosakata 後で: later (on); afterwards. Identitas fungsi berasal dari isi definisi skill ini."
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Kosakata 後で, bacaan あとで dan arti later/afterwards atau nanti/sesudahnya, membantu mengidentifikasi makna urutan yang menjadi target/pembanding aktual. Definisi kosakata mendukung makna, tetapi bukan aturan lengkap sambungan verba; gain1, bukan gain2."
               },
               {
                 "evidence_id": "kotobahub:skills:2b217cbc-9d86-50e2-918e-4baafa9eaf04:id",
-                "gain": 0,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_ordering_vocab_atode, bukan fungsi skill yang diperlukan pada operasi ini: Definisi kosakata 後で: later (on); afterwards. Identitas fungsi berasal dari isi definisi skill ini."
+                "gain": 1,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Kosakata 後で, bacaan あとで dan arti later/afterwards atau nanti/sesudahnya, membantu mengidentifikasi makna urutan yang menjadi target/pembanding aktual. Definisi kosakata mendukung makna, tetapi bukan aturan lengkap sambungan verba; gain1, bukan gain2."
               },
               {
                 "evidence_id": "kotobahub:skills:2de74dbb-2342-576d-8727-7dd20e773b4a:en",
@@ -49709,13 +49709,13 @@
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:49cb61d9-88ed-54b7-8fca-6eafffe1aeb4:en",
-                "gain": 1,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks mendukung n4_teiku: Contoh Jepang memperagakan n4_teiku. Isi yang ditinjau: ここから駅まで歩いていきます。"
+                "gain": 0,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Contoh hanya menyatakan berjalan ke stasiun atau berlari mendekati pembicara, tanpa perubahan temporal. Note normalize secara eksplisit mengecualikan gerak fisik dan meminta perkembangan hingga sekarang versus mulai sekarang. Kesamaan akhiran saja tidak cukup untuk gain1 pada kebutuhan ini. Gain recommend tetap1 karena snapshot recommend independen hanya menyebut skill generik, tanpa batasan temporal dari note."
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:49cb61d9-88ed-54b7-8fca-6eafffe1aeb4:id",
-                "gain": 1,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks mendukung n4_teiku: Contoh Jepang memperagakan n4_teiku. Isi yang ditinjau: ここから駅まで歩いていきます。"
+                "gain": 0,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Contoh hanya menyatakan berjalan ke stasiun atau berlari mendekati pembicara, tanpa perubahan temporal. Note normalize secara eksplisit mengecualikan gerak fisik dan meminta perkembangan hingga sekarang versus mulai sekarang. Kesamaan akhiran saja tidak cukup untuk gain1 pada kebutuhan ini. Gain recommend tetap1 karena snapshot recommend independen hanya menyebut skill generik, tanpa batasan temporal dari note."
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:5f99dbeb-7273-53c7-a463-1d71dae13ca6:en",
@@ -49729,13 +49729,13 @@
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:60641636-d036-57c3-a155-09e576f7f51a:en",
-                "gain": 1,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks mendukung n4_tekuru: Contoh Jepang memperagakan n4_tekuru. Isi yang ditinjau: 妹がこちらへ走ってきます。"
+                "gain": 0,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Contoh hanya menyatakan berjalan ke stasiun atau berlari mendekati pembicara, tanpa perubahan temporal. Note normalize secara eksplisit mengecualikan gerak fisik dan meminta perkembangan hingga sekarang versus mulai sekarang. Kesamaan akhiran saja tidak cukup untuk gain1 pada kebutuhan ini. Gain recommend tetap1 karena snapshot recommend independen hanya menyebut skill generik, tanpa batasan temporal dari note."
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:60641636-d036-57c3-a155-09e576f7f51a:id",
-                "gain": 1,
-                "reason": "Usulan v2 menunggu adjudikasi peneliti. Teks mendukung n4_tekuru: Contoh Jepang memperagakan n4_tekuru. Isi yang ditinjau: 妹がこちらへ走ってきます。"
+                "gain": 0,
+                "reason": "Revisi qrels v2, menunggu review ulang peneliti. Contoh hanya menyatakan berjalan ke stasiun atau berlari mendekati pembicara, tanpa perubahan temporal. Note normalize secara eksplisit mengecualikan gerak fisik dan meminta perkembangan hingga sekarang versus mulai sekarang. Kesamaan akhiran saja tidak cukup untuk gain1 pada kebutuhan ini. Gain recommend tetap1 karena snapshot recommend independen hanya menyebut skill generik, tanpa batasan temporal dari note."
               },
               {
                 "evidence_id": "kotobahub:lesson_content_blocks:77ffbe27-0319-5e01-b892-03afbdb070d1:en",

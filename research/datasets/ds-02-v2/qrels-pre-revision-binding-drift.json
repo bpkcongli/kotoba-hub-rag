@@ -1,0 +1,32 @@
+{
+  "schema_version": "ds02-qrels-prior-binding-drift-v1",
+  "status": "PREEXISTING_STALE_MANIFEST_PRESERVED",
+  "evidence": "All five tooling files were clean at task start; their bytes matched Git HEAD. Hashes below were measured with git show HEAD:<path> | sha256sum. Current subrevision binds current bytes separately.",
+  "files": [
+    {
+      "path": "tools/ds-02-v2/revision.mjs",
+      "prior_manifest_sha256": "e73b3b05c1950d6ecdbca987ab441c566a923be0011b6c4bf10b07bb01191bbc",
+      "actual_before_task_sha256": "2e831574fdebce8109e4c81e9c7bf757111ddf3abefe31e3505077b00059f326"
+    },
+    {
+      "path": "tools/ds-02-v2/audit.mjs",
+      "prior_manifest_sha256": "4670022568c39dc6db6dfbd98d090951c0b0c3172f6b618e6c3aec4d940ba3dc",
+      "actual_before_task_sha256": "2aa30081e36d3b4d612dff379ccaeb5d461523539ce6f2850c5fc968e78b3645"
+    },
+    {
+      "path": "tools/ds-02-v2/build.mjs",
+      "prior_manifest_sha256": "291dd413e516eba7cb1b9dbd61261ecf0dc429b651cff93aaceec84d1cfc4868",
+      "actual_before_task_sha256": "00459c0f52be25029be872171bff93d75757134830317a670fedf7a9ad2928d3"
+    },
+    {
+      "path": "tools/ds-02-v2/verify.mjs",
+      "prior_manifest_sha256": "6df56ec8c8e60280b6d45c4e42722879428cd85a50917accdcc3b4f51cb46763",
+      "actual_before_task_sha256": "e04f5da734a20732a8adf07b686985f1bd8f98605b1866452a68186048607884"
+    },
+    {
+      "path": "tools/ds-02-v2/dataset.test.mjs",
+      "prior_manifest_sha256": "520ffdc903d6f7ad2028761861cd114ff07de2f823052f594794875d27e2a944",
+      "actual_before_task_sha256": "2a83c29f281107d91d757911332d30958efcb924d531c07a9936ab0c7e7864c0"
+    }
+  ]
+}

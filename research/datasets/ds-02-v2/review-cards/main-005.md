@@ -16,6 +16,26 @@ Catatan ground truth ADR v1:
 
 Pertanyaan てもいいですか meminta izin bagi penutur, bukan permintaan てください kepada lawan bicara; contoh soal perlu memperjelas peran.
 
+## Revisi qrels setelah review ADR v2
+
+Status: PENDING review ulang qrels. Approval ground truth dan split diteruskan karena isinya tetap. [Review sebelum revisi](../qrels-review-before-revision.json) menyimpan keputusan dan hash asli; [rincian revisi](../qrels-revision.json) memuat asal koreksi dan checksum sumber. Gain berikut masih menunggu keputusan peneliti.
+
+- generate: [kotobahub:lesson_content_blocks:557a0ce5-85c4-5e91-a472-13b011e95a9d:en](../SOURCES.md#source-1f03bd6ecbd755b03d2f), gain 0 -> 1. Menjelaskan bentuk/fungsi てください sebagai permintaan tindakan lawan bicara. Profil secara eksplisit tertukar antara meminta izin memotret dan meminta orang lain memotret; sumber menjadi pembanding pendukung, meskipun skill soal tetap permission. Asal: ADR_V2_REVIEW.
+
+- generate: [kotobahub:lesson_content_blocks:557a0ce5-85c4-5e91-a472-13b011e95a9d:id](../SOURCES.md#source-5923f41ee4926a8a3ff5), gain 0 -> 1. Menjelaskan bentuk/fungsi てください sebagai permintaan tindakan lawan bicara. Profil secara eksplisit tertukar antara meminta izin memotret dan meminta orang lain memotret; sumber menjadi pembanding pendukung, meskipun skill soal tetap permission. Asal: ADR_V2_REVIEW.
+
+- generate: [kotobahub:lesson_content_blocks:eee11114-b594-59d8-a907-1a40c07e5625:en](../SOURCES.md#source-d6a2ec2579ae62ea2c9e), gain 0 -> 1. Menjelaskan bentuk/fungsi てください sebagai permintaan tindakan lawan bicara. Profil secara eksplisit tertukar antara meminta izin memotret dan meminta orang lain memotret; sumber menjadi pembanding pendukung, meskipun skill soal tetap permission. Asal: ADR_V2_REVIEW.
+
+- generate: [kotobahub:lesson_content_blocks:eee11114-b594-59d8-a907-1a40c07e5625:id](../SOURCES.md#source-914f0e291fd5fa740b65), gain 0 -> 1. Menjelaskan bentuk/fungsi てください sebagai permintaan tindakan lawan bicara. Profil secara eksplisit tertukar antara meminta izin memotret dan meminta orang lain memotret; sumber menjadi pembanding pendukung, meskipun skill soal tetap permission. Asal: ADR_V2_REVIEW.
+
+- generate: [kotobahub:skills:9dbc4eb4-2738-5acd-8287-dd1a599b8df9:en](../SOURCES.md#source-dc85ff4e98581e6a7ebd), gain 0 -> 1. Definisi meminta lawan bicara melakukan tindakan membantu membedakan request dari permission yang tertukar pada profil. Gain1 sebagai pembanding, bukan gain2 atau penambahan target soal di luar katalog. Asal: ADR_V2_REVIEW.
+
+- generate: [kotobahub:skills:9dbc4eb4-2738-5acd-8287-dd1a599b8df9:id](../SOURCES.md#source-6bc12e1e8757178e4229), gain 0 -> 1. Definisi meminta lawan bicara melakukan tindakan membantu membedakan request dari permission yang tertukar pada profil. Gain1 sebagai pembanding, bukan gain2 atau penambahan target soal di luar katalog. Asal: ADR_V2_REVIEW.
+
+- generate: [kotobahub:lesson_content_blocks:d22db561-a2bc-5095-aa28-8b0efa6ccf10:en](../SOURCES.md#source-f45f7e7c0b7d771e6240), gain 0 -> 1. Contoh ここにすわってください memperlihatkan permintaan tindakan lawan bicara. Ini pembanding konkret terhadap izin melakukan tindakan sendiri yang tertukar pada profil, bukan target soal baru. Asal: AI_ASSISTED_EQUIVALENT_SOURCE_AUDIT.
+
+- generate: [kotobahub:lesson_content_blocks:d22db561-a2bc-5095-aa28-8b0efa6ccf10:id](../SOURCES.md#source-5f850724520db57b7d7a), gain 0 -> 1. Contoh ここにすわってください memperlihatkan permintaan tindakan lawan bicara. Ini pembanding konkret terhadap izin melakukan tindakan sendiri yang tertukar pada profil, bukan target soal baru. Asal: AI_ASSISTED_EQUIVALENT_SOURCE_AUDIT.
+
 ## generate: input runtime
 
 ```json
@@ -101,7 +121,7 @@ Reference dan requirements berikut untuk evaluator. Reference soal dalam input d
 
 ### Qrels
 
-40 sumber dari 8 chunk eligible; 14 gain positif dan 26 gain 0. V1: 3 judgment; v2: 40. Seluruh gain v2 adalah usulan berbantuan AI yang menunggu adjudikasi peneliti. Lengkap secara universe bukan berarti sudah tervalidasi manusia.
+40 sumber dari 8 chunk eligible; 22 gain positif dan 18 gain 0. V1: 3 judgment; v2: 40. Seluruh gain v2 adalah usulan berbantuan AI yang menunggu adjudikasi peneliti. Lengkap secara universe bukan berarti sudah tervalidasi manusia.
 
 Gain 2 = definisi skill utama; gain 1 = evidence pendukung; gain 0 = sumber yang dinilai tidak membantu kebutuhan kasus ini. Alasan disusun dari isi sumber, bukan metadata lesson saja. Periksa juga sumber yang diberi 0. Sumber yang tidak tercantum tetap UNJUDGED (gain null), bukan otomatis 0. Guidance resmi terpisah dari denominator silabus.
 
@@ -162,6 +182,32 @@ Sumber ID, lesson requests-permission-and-prohibition; checksum eef818232f9a36b0
   "ALL": null,
   "POLITE": "<p>Memberi izin: bentuk te kata kerja + もいいです</p><p>Meminta izin: bentuk te kata kerja + もいいですか</p>",
   "STANDARD": null
+}
+```
+
+##### Gain 1: kotobahub:lesson_content_blocks:557a0ce5-85c4-5e91-a472-13b011e95a9d:en
+
+Revisi qrels v2, menunggu review ulang peneliti. Menjelaskan bentuk/fungsi てください sebagai permintaan tindakan lawan bicara. Profil secara eksplisit tertukar antara meminta izin memotret dan meminta orang lain memotret; sumber menjadi pembanding pendukung, meskipun skill soal tetap permission.
+
+Sumber EN, lesson requests-permission-and-prohibition; checksum 6763c49b241f4251b90f54edf52a040a31c6025e3ae78fc0774d38a46a82cae0. [Katalog sumber](../SOURCES.md#source-1f03bd6ecbd755b03d2f).
+
+```json
+{
+  "body": "<p>Add <strong>ください</strong> to the te-form to make a polite, direct request: まつ → まってください, “please wait.” If the te-form ends in で, keep it: よむ → よんでください, “please read.”</p><p>This is useful for instructions and everyday requests. Polite wording can still sound direct; it is not a promise that every request suits every social situation.</p>",
+  "title": "Ask someone to do something"
+}
+```
+
+##### Gain 1: kotobahub:lesson_content_blocks:557a0ce5-85c4-5e91-a472-13b011e95a9d:id
+
+Revisi qrels v2, menunggu review ulang peneliti. Menjelaskan bentuk/fungsi てください sebagai permintaan tindakan lawan bicara. Profil secara eksplisit tertukar antara meminta izin memotret dan meminta orang lain memotret; sumber menjadi pembanding pendukung, meskipun skill soal tetap permission.
+
+Sumber ID, lesson requests-permission-and-prohibition; checksum 033ca0438a97c8e0e7256185359bb362ef08de56d9949a75fbab37edc256b091. [Katalog sumber](../SOURCES.md#source-5923f41ee4926a8a3ff5).
+
+```json
+{
+  "body": "<p>Tambahkan <strong>ください</strong> pada bentuk te untuk membuat permintaan sopan yang langsung: まつ → まってください, “tolong tunggu.” Jika bentuk te berakhir dengan で, pertahankan: よむ → よんでください, “tolong baca.”</p><p>Pola ini berguna untuk petunjuk dan permintaan sehari-hari. Kata-kata yang sopan tetap dapat terdengar langsung; tidak berarti setiap permintaan cocok untuk semua situasi sosial.</p>",
+  "title": "Meminta orang melakukan sesuatu"
 }
 ```
 
@@ -273,6 +319,62 @@ Sumber ID, lesson requests-permission-and-prohibition; checksum 812ab55bccd847a2
 }
 ```
 
+##### Gain 1: kotobahub:lesson_content_blocks:d22db561-a2bc-5095-aa28-8b0efa6ccf10:en
+
+Revisi qrels v2, menunggu review ulang peneliti. Contoh ここにすわってください memperlihatkan permintaan tindakan lawan bicara. Ini pembanding konkret terhadap izin melakukan tindakan sendiri yang tertukar pada profil, bukan target soal baru.
+
+Sumber EN, lesson requests-permission-and-prohibition; checksum 9e542c1ee0dbdc14a621b7a9294aab1191fdb67527cddf4f9f8fa217c525b8bc. [Katalog sumber](../SOURCES.md#source-f45f7e7c0b7d771e6240).
+
+```json
+{
+  "japaneseSentence": "<p>ここにすわってください。</p>",
+  "translation": "<p>Please sit here.</p>"
+}
+```
+
+##### Gain 1: kotobahub:lesson_content_blocks:d22db561-a2bc-5095-aa28-8b0efa6ccf10:id
+
+Revisi qrels v2, menunggu review ulang peneliti. Contoh ここにすわってください memperlihatkan permintaan tindakan lawan bicara. Ini pembanding konkret terhadap izin melakukan tindakan sendiri yang tertukar pada profil, bukan target soal baru.
+
+Sumber ID, lesson requests-permission-and-prohibition; checksum cf39cc11ec3f3c3dc39c755f4eb1e54a74bc75991187ed0016cac195a7f3aaa0. [Katalog sumber](../SOURCES.md#source-5f850724520db57b7d7a).
+
+```json
+{
+  "japaneseSentence": "<p>ここにすわってください。</p>",
+  "translation": "<p>Silakan duduk di sini.</p>"
+}
+```
+
+##### Gain 1: kotobahub:lesson_content_blocks:eee11114-b594-59d8-a907-1a40c07e5625:en
+
+Revisi qrels v2, menunggu review ulang peneliti. Menjelaskan bentuk/fungsi てください sebagai permintaan tindakan lawan bicara. Profil secara eksplisit tertukar antara meminta izin memotret dan meminta orang lain memotret; sumber menjadi pembanding pendukung, meskipun skill soal tetap permission.
+
+Sumber EN, lesson requests-permission-and-prohibition; checksum 271b8d5edb4098c9d20fc70a473c32475bfce416f027a11091f26a83038ff43a. [Katalog sumber](../SOURCES.md#source-d6a2ec2579ae62ea2c9e).
+
+```json
+{
+  "skillCode": "n5_request_te_kudasai",
+  "ALL": null,
+  "POLITE": "<p>Verb te-form + ください</p><p>かく → かいてください; よむ → よんでください</p>",
+  "STANDARD": null
+}
+```
+
+##### Gain 1: kotobahub:lesson_content_blocks:eee11114-b594-59d8-a907-1a40c07e5625:id
+
+Revisi qrels v2, menunggu review ulang peneliti. Menjelaskan bentuk/fungsi てください sebagai permintaan tindakan lawan bicara. Profil secara eksplisit tertukar antara meminta izin memotret dan meminta orang lain memotret; sumber menjadi pembanding pendukung, meskipun skill soal tetap permission.
+
+Sumber ID, lesson requests-permission-and-prohibition; checksum dc671a9109f312847f4478fe12035de78eecd4ddf7360b196ae2dfb04f789998. [Katalog sumber](../SOURCES.md#source-914f0e291fd5fa740b65).
+
+```json
+{
+  "skillCode": "n5_request_te_kudasai",
+  "ALL": null,
+  "POLITE": "<p>Bentuk te kata kerja + ください</p><p>かく → かいてください; よむ → よんでください</p>",
+  "STANDARD": null
+}
+```
+
 ##### Gain 2: kotobahub:skills:7e10c352-fdcf-5270-821c-f49e9a5f22f2:en
 
 Usulan v2 menunggu adjudikasi peneliti. Terapkan usulan gain 2 dari review ADR v1: Definisi: Use verb te-form + もいい to allow an action; add ですか to ask permission politely. Definisi menjelaskan fungsi skill yang diperlukan dalam kasus ini; gain2 mengikuti definisi lokal evidence-map, bukan skor kualitas retrieval.
@@ -333,6 +435,66 @@ Sumber ID, lesson requests-permission-and-prohibition; checksum 4cc91d76d2c503bc
 }
 ```
 
+##### Gain 1: kotobahub:skills:9dbc4eb4-2738-5acd-8287-dd1a599b8df9:en
+
+Revisi qrels v2, menunggu review ulang peneliti. Definisi meminta lawan bicara melakukan tindakan membantu membedakan request dari permission yang tertukar pada profil. Gain1 sebagai pembanding, bukan gain2 atau penambahan target soal di luar katalog.
+
+Sumber EN, lesson requests-permission-and-prohibition; checksum 3d165edf3a09bdacea02daaec68b7f570120db1a550537dc54a9f6c4c54cfb20. [Katalog sumber](../SOURCES.md#source-dc85ff4e98581e6a7ebd).
+
+```json
+{
+  "canonical": {
+    "grammar": {
+      "pattern": "Request TE Kudasai",
+      "register": "GENERAL",
+      "bunproLevel": "N5",
+      "structureLines": [
+        "Request TE Kudasai"
+      ]
+    }
+  },
+  "canonical_language": "JA with source EN metadata",
+  "localized": {
+    "title": "Request TE Kudasai",
+    "description": "Use verb te-form + ください to ask someone to do something.",
+    "grammar": {
+      "meaning": "Use verb te-form + ください to ask someone to do something."
+    }
+  },
+  "localized_language": "EN"
+}
+```
+
+##### Gain 1: kotobahub:skills:9dbc4eb4-2738-5acd-8287-dd1a599b8df9:id
+
+Revisi qrels v2, menunggu review ulang peneliti. Definisi meminta lawan bicara melakukan tindakan membantu membedakan request dari permission yang tertukar pada profil. Gain1 sebagai pembanding, bukan gain2 atau penambahan target soal di luar katalog.
+
+Sumber ID, lesson requests-permission-and-prohibition; checksum d38cc251721566e85a0bbdcf9c3c11e54573caeb076480ce82ec6d41182b3a55. [Katalog sumber](../SOURCES.md#source-6bc12e1e8757178e4229).
+
+```json
+{
+  "canonical": {
+    "grammar": {
+      "pattern": "Request TE Kudasai",
+      "register": "GENERAL",
+      "bunproLevel": "N5",
+      "structureLines": [
+        "Request TE Kudasai"
+      ]
+    }
+  },
+  "canonical_language": "JA with source EN metadata",
+  "localized": {
+    "title": "Permintaan dengan てください",
+    "description": "Gunakan bentuk te verba + ください untuk meminta seseorang melakukan sesuatu.",
+    "grammar": {
+      "meaning": "Gunakan bentuk te verba + ください untuk meminta seseorang melakukan sesuatu."
+    }
+  },
+  "localized_language": "ID"
+}
+```
+
 #### Evidence gain 0
 
 Teks asli tersedia melalui tautan tiap sumber. Semua baris berikut adalah keputusan usulan eksplisit yang perlu diperiksa, bukan pengisian otomatis untuk sumber yang belum dibaca.
@@ -347,24 +509,16 @@ Teks asli tersedia melalui tautan tiap sumber. Semua baris berikut adalah keputu
 | [kotobahub:lesson_content_blocks:2c232a94-b157-5fba-b190-ab035eb09e41:id](../SOURCES.md#source-9fdabbc68dd657e90b40) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_prohibition_te_wa_ikenai, bukan fungsi skill yang diperlukan pada operasi ini: Say an action is not allowed. Uraian membahas n5_prohibition_te_wa_ikenai. Isi yang ditinjau: Use te-form + はいけない for “must not.” The polite ending is はいけません : たってはいけません means “you must not stand up.” Keep は; it is part of this pattern. This gives a rule or restriction. It does not mean you lack the ability to act. With a で-ending form, use では: よんではいけません, “you must not read it.” With する, use してはいけません. |
 | [kotobahub:lesson_content_blocks:4ad7ad12-3a2d-577d-b665-33b07e805748:en](../SOURCES.md#source-08b93d0c467c0ab8c1d2) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_request_negative_naide_kudasai, bukan fungsi skill yang diperlukan pada operasi ini: Ask someone not to do something. Uraian membahas n5_request_negative_naide_kudasai. Isi yang ditinjau: Use the plain negative form ending in ない , then add でください : かかない → かかないでください, “please don’t write.” Do not use the positive te-form for this negative request. To build the negative form: ichidan たべる → たべない; godan changes the last u-row kana to its a-row partner + ない, as in まつ → またない, かく → かかない, よむ → よまない. Godan う changes to わない: かう → かわない. The irregular forms are する → しない and くる → こない. ある is an exception: its negative is ない, not あらない. Keep ない whole before でください: まつ → またないでください, する → しないでください. This is a polite request not to act. It can also appear on signs, but the pattern itself does not have the same force as stating a rule with てはいけません. |
 | [kotobahub:lesson_content_blocks:4ad7ad12-3a2d-577d-b665-33b07e805748:id](../SOURCES.md#source-bfc53ca88ff9b2e4946a) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_request_negative_naide_kudasai, bukan fungsi skill yang diperlukan pada operasi ini: Ask someone not to do something. Uraian membahas n5_request_negative_naide_kudasai. Isi yang ditinjau: Use the plain negative form ending in ない , then add でください : かかない → かかないでください, “please don’t write.” Do not use the positive te-form for this negative request. To build the negative form: ichidan たべる → たべない; godan changes the last u-row kana to its a-row partner + ない, as in まつ → またない, かく → かかない, よむ → よまない. Godan う changes to わない: かう → かわない. The irregular forms are する → しない and くる → こない. ある is an exception: its negative is ない, not あらない. Keep ない whole before でください: まつ → またないでください, する → しないでください. This is a polite request not to act. It can also appear on signs, but the pattern itself does not have the same force as stating a rule with てはいけません. |
-| [kotobahub:lesson_content_blocks:557a0ce5-85c4-5e91-a472-13b011e95a9d:en](../SOURCES.md#source-1f03bd6ecbd755b03d2f) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_request_te_kudasai, bukan fungsi skill yang diperlukan pada operasi ini: Ask someone to do something. Uraian membahas n5_request_te_kudasai. Isi yang ditinjau: Add ください to the te-form to make a polite, direct request: まつ → まってください, “please wait.” If the te-form ends in で, keep it: よむ → よんでください, “please read.” This is useful for instructions and everyday requests. Polite wording can still sound direct; it is not a promise that every request suits every social situation. |
-| [kotobahub:lesson_content_blocks:557a0ce5-85c4-5e91-a472-13b011e95a9d:id](../SOURCES.md#source-5923f41ee4926a8a3ff5) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_request_te_kudasai, bukan fungsi skill yang diperlukan pada operasi ini: Ask someone to do something. Uraian membahas n5_request_te_kudasai. Isi yang ditinjau: Add ください to the te-form to make a polite, direct request: まつ → まってください, “please wait.” If the te-form ends in で, keep it: よむ → よんでください, “please read.” This is useful for instructions and everyday requests. Polite wording can still sound direct; it is not a promise that every request suits every social situation. |
 | [kotobahub:lesson_content_blocks:92202cdf-936b-55ba-94a9-e6076f09dd2f:en](../SOURCES.md#source-a425e0f786759dc22142) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_prohibition_te_wa_ikenai, bukan fungsi skill yang diperlukan pada operasi ini: Aturan bentuk untuk n5_prohibition_te_wa_ikenai: Verb te-form + はいけません してはいけません; よんではいけません |
 | [kotobahub:lesson_content_blocks:92202cdf-936b-55ba-94a9-e6076f09dd2f:id](../SOURCES.md#source-41f06e96557bc0d1481e) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_prohibition_te_wa_ikenai, bukan fungsi skill yang diperlukan pada operasi ini: Aturan bentuk untuk n5_prohibition_te_wa_ikenai: Verb te-form + はいけません してはいけません; よんではいけません |
 | [kotobahub:lesson_content_blocks:9d642061-945d-5e55-a07b-0c04d21d39e8:en](../SOURCES.md#source-7310639a423ffae471aa) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_request_negative_naide_kudasai, bukan fungsi skill yang diperlukan pada operasi ini: Contoh Jepang memperagakan n5_request_negative_naide_kudasai. Isi yang ditinjau: ここになまえをかかないでください。 |
 | [kotobahub:lesson_content_blocks:9d642061-945d-5e55-a07b-0c04d21d39e8:id](../SOURCES.md#source-ee584d64d848854f77b7) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_request_negative_naide_kudasai, bukan fungsi skill yang diperlukan pada operasi ini: Contoh Jepang memperagakan n5_request_negative_naide_kudasai. Isi yang ditinjau: ここになまえをかかないでください。 |
 | [kotobahub:lesson_content_blocks:ae75f4b4-bc47-5956-8323-61d694e7be9a:en](../SOURCES.md#source-ff13dcfb7ac9af747d85) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_request_negative_naide_kudasai, bukan fungsi skill yang diperlukan pada operasi ini: Aturan bentuk untuk n5_request_negative_naide_kudasai: Verb plain negative ending in ない + でください かく → かかないでください; する → しないでください |
 | [kotobahub:lesson_content_blocks:ae75f4b4-bc47-5956-8323-61d694e7be9a:id](../SOURCES.md#source-84af105537df9a5710d9) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_request_negative_naide_kudasai, bukan fungsi skill yang diperlukan pada operasi ini: Aturan bentuk untuk n5_request_negative_naide_kudasai: Verb plain negative ending in ない + でください かく → かかないでください; する → しないでください |
-| [kotobahub:lesson_content_blocks:d22db561-a2bc-5095-aa28-8b0efa6ccf10:en](../SOURCES.md#source-f45f7e7c0b7d771e6240) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_request_te_kudasai, bukan fungsi skill yang diperlukan pada operasi ini: Contoh Jepang memperagakan n5_request_te_kudasai. Isi yang ditinjau: ここにすわってください。 |
-| [kotobahub:lesson_content_blocks:d22db561-a2bc-5095-aa28-8b0efa6ccf10:id](../SOURCES.md#source-5f850724520db57b7d7a) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_request_te_kudasai, bukan fungsi skill yang diperlukan pada operasi ini: Contoh Jepang memperagakan n5_request_te_kudasai. Isi yang ditinjau: ここにすわってください。 |
-| [kotobahub:lesson_content_blocks:eee11114-b594-59d8-a907-1a40c07e5625:en](../SOURCES.md#source-d6a2ec2579ae62ea2c9e) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_request_te_kudasai, bukan fungsi skill yang diperlukan pada operasi ini: Aturan bentuk untuk n5_request_te_kudasai: Verb te-form + ください かく → かいてください; よむ → よんでください |
-| [kotobahub:lesson_content_blocks:eee11114-b594-59d8-a907-1a40c07e5625:id](../SOURCES.md#source-914f0e291fd5fa740b65) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_request_te_kudasai, bukan fungsi skill yang diperlukan pada operasi ini: Aturan bentuk untuk n5_request_te_kudasai: Verb te-form + ください かく → かいてください; よむ → よんでください |
 | [kotobahub:skills:237ea790-9a82-558b-909f-e1403435e808:en](../SOURCES.md#source-1df4473d230ee8ad0499) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_request_negative_naide_kudasai, bukan fungsi skill yang diperlukan pada operasi ini: Definisi skill Request Negative Naide Kudasai: Use a verb's nai-form + でください to ask someone not to do something.. Identitas fungsi berasal dari isi definisi skill ini. |
 | [kotobahub:skills:237ea790-9a82-558b-909f-e1403435e808:id](../SOURCES.md#source-6154e9fb2f2bb0b5beb1) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_request_negative_naide_kudasai, bukan fungsi skill yang diperlukan pada operasi ini: Definisi skill Request Negative Naide Kudasai: Use a verb's nai-form + でください to ask someone not to do something.. Identitas fungsi berasal dari isi definisi skill ini. |
 | [kotobahub:skills:98126b18-29b2-5c1e-859b-70807a7ec054:en](../SOURCES.md#source-43a6be92972de2b6d6a8) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_prohibition_te_wa_ikenai, bukan fungsi skill yang diperlukan pada operasi ini: Definisi skill Prohibition TE WA Ikenai: Use verb te-form + はいけない to say that an action must not be done.. Identitas fungsi berasal dari isi definisi skill ini. |
 | [kotobahub:skills:98126b18-29b2-5c1e-859b-70807a7ec054:id](../SOURCES.md#source-4baf7e63962fd5a929f8) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_prohibition_te_wa_ikenai, bukan fungsi skill yang diperlukan pada operasi ini: Definisi skill Prohibition TE WA Ikenai: Use verb te-form + はいけない to say that an action must not be done.. Identitas fungsi berasal dari isi definisi skill ini. |
-| [kotobahub:skills:9dbc4eb4-2738-5acd-8287-dd1a599b8df9:en](../SOURCES.md#source-dc85ff4e98581e6a7ebd) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_request_te_kudasai, bukan fungsi skill yang diperlukan pada operasi ini: Definisi skill Request TE Kudasai: Use verb te-form + ください to ask someone to do something.. Identitas fungsi berasal dari isi definisi skill ini. |
-| [kotobahub:skills:9dbc4eb4-2738-5acd-8287-dd1a599b8df9:id](../SOURCES.md#source-6bc12e1e8757178e4229) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_request_te_kudasai, bukan fungsi skill yang diperlukan pada operasi ini: Definisi skill Request TE Kudasai: Use verb te-form + ください to ask someone to do something.. Identitas fungsi berasal dari isi definisi skill ini. |
 
 ## Split semantics
 

@@ -1,5 +1,7 @@
 # Product Requirements Document — KotobaHub RAG
 
+[Revisi lanjutan DS-02 v2, 14 Desember 2026](docs/research/DS-02-v2-qrels-revision.md) menindaklanjuti 17 kartu yang ditolak pada review qrels ADR. Sebanyak 47 koreksi eksplisit dan 28 koreksi sumber setara diterapkan; 103 kasus APPROVED dipertahankan identik dan 17 kasus kembali PENDING review ulang qrels. Distribusi 6.347 judgment menjadi 418 gain2/2.400 gain1/3.529 gain0; input, reference, route, universe/filter dan sampling tetap dengan hash dataset baru. Review pengguna diarsipkan utuh. Keputusan family dan kuota/desain ekstrem masih pending; DS-02 IN_PROGRESS, metrik retrieval final ditahan dan penelitian belum freeze. Catatan 120 keputusan PENDING pada laporan authoring awal di bawah adalah riwayat.
+
 [Penutupan EVAL-02, 13 Desember 2026](docs/research/EVAL-02-closure.md): **DONE**
 untuk instrumen, kalibrasi pilot yang diterima dan handoff analisis. EVAL-02A/B
 sudah selesai; instrumen v2 dan bukti ICC Q 0,865119 diikat pada

@@ -16,6 +16,18 @@ Catatan ground truth ADR v1:
 
 Mou tabemashita mendukung status sudah; mada berakhiran positif tetap kelemahan belum. Hanya mou menjadi klaim positif.
 
+## Revisi qrels setelah review ADR v2
+
+Status: PENDING review ulang qrels. Approval ground truth dan split diteruskan karena isinya tetap. [Review sebelum revisi](../qrels-review-before-revision.json) menyimpan keputusan dan hash asli; [rincian revisi](../qrels-revision.json) memuat asal koreksi dan checksum sumber. Gain berikut masih menunggu keputusan peneliti.
+
+- normalize: [kotobahub:skills:c2ebe9e4-d58c-5c86-84e3-7eadc40b97c5:en](../SOURCES.md#source-31de373b5a1e290d2314), gain 0 -> 1. Teks menyatakan まだ dengan predikat negatif dapat berarti belum. Ini langsung mendukung pembedaan sudah/belum atau perbaikan akhiran positif setelah mada. Perbedaan nama skill still_yet_mada dari not_yet_mada_te_imasen tidak menghapus relevansi isi; gain1 karena tidak menjelaskan lengkap pembentukan ていません. Asal: ADR_V2_REVIEW.
+
+- normalize: [kotobahub:skills:c2ebe9e4-d58c-5c86-84e3-7eadc40b97c5:id](../SOURCES.md#source-6e7a03ef37de40a4c004), gain 0 -> 1. Teks menyatakan まだ dengan predikat negatif dapat berarti belum. Ini langsung mendukung pembedaan sudah/belum atau perbaikan akhiran positif setelah mada. Perbedaan nama skill still_yet_mada dari not_yet_mada_te_imasen tidak menghapus relevansi isi; gain1 karena tidak menjelaskan lengkap pembentukan ていません. Asal: ADR_V2_REVIEW.
+
+- recommend: [kotobahub:skills:c2ebe9e4-d58c-5c86-84e3-7eadc40b97c5:en](../SOURCES.md#source-31de373b5a1e290d2314), gain 0 -> 1. Teks menyatakan まだ dengan predikat negatif dapat berarti belum. Ini langsung mendukung pembedaan sudah/belum atau perbaikan akhiran positif setelah mada. Perbedaan nama skill still_yet_mada dari not_yet_mada_te_imasen tidak menghapus relevansi isi; gain1 karena tidak menjelaskan lengkap pembentukan ていません. Asal: ADR_V2_REVIEW.
+
+- recommend: [kotobahub:skills:c2ebe9e4-d58c-5c86-84e3-7eadc40b97c5:id](../SOURCES.md#source-6e7a03ef37de40a4c004), gain 0 -> 1. Teks menyatakan まだ dengan predikat negatif dapat berarti belum. Ini langsung mendukung pembedaan sudah/belum atau perbaikan akhiran positif setelah mada. Perbedaan nama skill still_yet_mada dari not_yet_mada_te_imasen tidak menghapus relevansi isi; gain1 karena tidak menjelaskan lengkap pembentukan ていません. Asal: ADR_V2_REVIEW.
+
 ## normalize: input runtime
 
 ```json
@@ -105,7 +117,7 @@ Reference dan requirements berikut untuk evaluator. Reference soal dalam input d
 
 ### Qrels
 
-36 sumber dari 4 chunk eligible; 20 gain positif dan 16 gain 0. V1: 4 judgment; v2: 36. Seluruh gain v2 adalah usulan berbantuan AI yang menunggu adjudikasi peneliti. Lengkap secara universe bukan berarti sudah tervalidasi manusia.
+36 sumber dari 4 chunk eligible; 22 gain positif dan 14 gain 0. V1: 4 judgment; v2: 36. Seluruh gain v2 adalah usulan berbantuan AI yang menunggu adjudikasi peneliti. Lengkap secara universe bukan berarti sudah tervalidasi manusia.
 
 Gain 2 = definisi skill utama; gain 1 = evidence pendukung; gain 0 = sumber yang dinilai tidak membantu kebutuhan kasus ini. Alasan disusun dari isi sumber, bukan metadata lesson saja. Periksa juga sumber yang diberi 0. Sumber yang tidak tercantum tetap UNJUDGED (gain null), bukan otomatis 0. Guidance resmi terpisah dari denominator silabus.
 
@@ -449,6 +461,66 @@ Sumber ID, lesson before-after-and-status-checks; checksum 96c13579d74a719c0bbf8
 }
 ```
 
+##### Gain 1: kotobahub:skills:c2ebe9e4-d58c-5c86-84e3-7eadc40b97c5:en
+
+Revisi qrels v2, menunggu review ulang peneliti. Teks menyatakan まだ dengan predikat negatif dapat berarti belum. Ini langsung mendukung pembedaan sudah/belum atau perbaikan akhiran positif setelah mada. Perbedaan nama skill still_yet_mada dari not_yet_mada_te_imasen tidak menghapus relevansi isi; gain1 karena tidak menjelaskan lengkap pembentukan ていません.
+
+Sumber EN, lesson before-after-and-status-checks; checksum 12cb1110e3c9edb696507c8e45000f4f591fd7c09d09940e5a91267cfdf5cedc. [Katalog sumber](../SOURCES.md#source-31de373b5a1e290d2314).
+
+```json
+{
+  "canonical": {
+    "grammar": {
+      "pattern": "Still Yet Mada",
+      "register": "GENERAL",
+      "bunproLevel": "N5",
+      "structureLines": [
+        "Still Yet Mada"
+      ]
+    }
+  },
+  "canonical_language": "JA with source EN metadata",
+  "localized": {
+    "title": "Still Yet Mada",
+    "description": "Use まだ for a state that still continues; with a negative predicate it can mean not yet.",
+    "grammar": {
+      "meaning": "Use まだ for a state that still continues; with a negative predicate it can mean not yet."
+    }
+  },
+  "localized_language": "EN"
+}
+```
+
+##### Gain 1: kotobahub:skills:c2ebe9e4-d58c-5c86-84e3-7eadc40b97c5:id
+
+Revisi qrels v2, menunggu review ulang peneliti. Teks menyatakan まだ dengan predikat negatif dapat berarti belum. Ini langsung mendukung pembedaan sudah/belum atau perbaikan akhiran positif setelah mada. Perbedaan nama skill still_yet_mada dari not_yet_mada_te_imasen tidak menghapus relevansi isi; gain1 karena tidak menjelaskan lengkap pembentukan ていません.
+
+Sumber ID, lesson before-after-and-status-checks; checksum 288244fbfbad5ee989ceb86903950901885e344cadc2d1d727fe8cb9a7013065. [Katalog sumber](../SOURCES.md#source-6e7a03ef37de40a4c004).
+
+```json
+{
+  "canonical": {
+    "grammar": {
+      "pattern": "Still Yet Mada",
+      "register": "GENERAL",
+      "bunproLevel": "N5",
+      "structureLines": [
+        "Still Yet Mada"
+      ]
+    }
+  },
+  "canonical_language": "JA with source EN metadata",
+  "localized": {
+    "title": "Masih dan Belum dengan まだ",
+    "description": "Gunakan まだ untuk keadaan yang masih berlangsung; dengan predikat negatif, maknanya bisa menjadi belum.",
+    "grammar": {
+      "meaning": "Gunakan まだ untuk keadaan yang masih berlangsung; dengan predikat negatif, maknanya bisa menjadi belum."
+    }
+  },
+  "localized_language": "ID"
+}
+```
+
 #### Evidence gain 0
 
 Teks asli tersedia melalui tautan tiap sumber. Semua baris berikut adalah keputusan usulan eksplisit yang perlu diperiksa, bukan pengisian otomatis untuk sumber yang belum dibaca.
@@ -469,8 +541,6 @@ Teks asli tersedia melalui tautan tiap sumber. Semua baris berikut adalah keputu
 | [kotobahub:lesson_content_blocks:f2de7f6f-71a6-51d9-8298-37cd7e2123cc:id](../SOURCES.md#source-e252d61e301d9a8ad2fc) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_still_yet_mada, bukan fungsi skill yang diperlukan pada operasi ini: Aturan bentuk untuk n5_still_yet_mada: まだ + verb in て form + います まだ + noun + が + あります / います |
 | [kotobahub:skills:769ff1c8-6fc2-5ce8-9561-e10376daa82e:en](../SOURCES.md#source-c8f0735b86036e87593f) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_before_mae_ni, bukan fungsi skill yang diperlukan pada operasi ini: Definisi skill Before Mae NI: Use a dictionary-form verb or a noun followed by の before 前に to say before an activity.. Identitas fungsi berasal dari isi definisi skill ini. |
 | [kotobahub:skills:769ff1c8-6fc2-5ce8-9561-e10376daa82e:id](../SOURCES.md#source-9c24192fa7b42359d44b) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_before_mae_ni, bukan fungsi skill yang diperlukan pada operasi ini: Definisi skill Before Mae NI: Use a dictionary-form verb or a noun followed by の before 前に to say before an activity.. Identitas fungsi berasal dari isi definisi skill ini. |
-| [kotobahub:skills:c2ebe9e4-d58c-5c86-84e3-7eadc40b97c5:en](../SOURCES.md#source-31de373b5a1e290d2314) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_still_yet_mada, bukan fungsi skill yang diperlukan pada operasi ini: Definisi skill Still Yet Mada: Use まだ for a state that still continues; with a negative predicate it can mean not yet.. Identitas fungsi berasal dari isi definisi skill ini. |
-| [kotobahub:skills:c2ebe9e4-d58c-5c86-84e3-7eadc40b97c5:id](../SOURCES.md#source-6e7a03ef37de40a4c004) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_still_yet_mada, bukan fungsi skill yang diperlukan pada operasi ini: Definisi skill Still Yet Mada: Use まだ for a state that still continues; with a negative predicate it can mean not yet.. Identitas fungsi berasal dari isi definisi skill ini. |
 
 ## recommend: input runtime
 
@@ -568,7 +638,7 @@ Reference dan requirements berikut untuk evaluator. Reference soal dalam input d
 
 ### Qrels
 
-36 sumber dari 4 chunk eligible; 20 gain positif dan 16 gain 0. V1: 4 judgment; v2: 36. Seluruh gain v2 adalah usulan berbantuan AI yang menunggu adjudikasi peneliti. Lengkap secara universe bukan berarti sudah tervalidasi manusia.
+36 sumber dari 4 chunk eligible; 22 gain positif dan 14 gain 0. V1: 4 judgment; v2: 36. Seluruh gain v2 adalah usulan berbantuan AI yang menunggu adjudikasi peneliti. Lengkap secara universe bukan berarti sudah tervalidasi manusia.
 
 Gain 2 = definisi skill utama; gain 1 = evidence pendukung; gain 0 = sumber yang dinilai tidak membantu kebutuhan kasus ini. Alasan disusun dari isi sumber, bukan metadata lesson saja. Periksa juga sumber yang diberi 0. Sumber yang tidak tercantum tetap UNJUDGED (gain null), bukan otomatis 0. Guidance resmi terpisah dari denominator silabus.
 
@@ -912,6 +982,66 @@ Sumber ID, lesson before-after-and-status-checks; checksum 96c13579d74a719c0bbf8
 }
 ```
 
+##### Gain 1: kotobahub:skills:c2ebe9e4-d58c-5c86-84e3-7eadc40b97c5:en
+
+Revisi qrels v2, menunggu review ulang peneliti. Teks menyatakan まだ dengan predikat negatif dapat berarti belum. Ini langsung mendukung pembedaan sudah/belum atau perbaikan akhiran positif setelah mada. Perbedaan nama skill still_yet_mada dari not_yet_mada_te_imasen tidak menghapus relevansi isi; gain1 karena tidak menjelaskan lengkap pembentukan ていません.
+
+Sumber EN, lesson before-after-and-status-checks; checksum 12cb1110e3c9edb696507c8e45000f4f591fd7c09d09940e5a91267cfdf5cedc. [Katalog sumber](../SOURCES.md#source-31de373b5a1e290d2314).
+
+```json
+{
+  "canonical": {
+    "grammar": {
+      "pattern": "Still Yet Mada",
+      "register": "GENERAL",
+      "bunproLevel": "N5",
+      "structureLines": [
+        "Still Yet Mada"
+      ]
+    }
+  },
+  "canonical_language": "JA with source EN metadata",
+  "localized": {
+    "title": "Still Yet Mada",
+    "description": "Use まだ for a state that still continues; with a negative predicate it can mean not yet.",
+    "grammar": {
+      "meaning": "Use まだ for a state that still continues; with a negative predicate it can mean not yet."
+    }
+  },
+  "localized_language": "EN"
+}
+```
+
+##### Gain 1: kotobahub:skills:c2ebe9e4-d58c-5c86-84e3-7eadc40b97c5:id
+
+Revisi qrels v2, menunggu review ulang peneliti. Teks menyatakan まだ dengan predikat negatif dapat berarti belum. Ini langsung mendukung pembedaan sudah/belum atau perbaikan akhiran positif setelah mada. Perbedaan nama skill still_yet_mada dari not_yet_mada_te_imasen tidak menghapus relevansi isi; gain1 karena tidak menjelaskan lengkap pembentukan ていません.
+
+Sumber ID, lesson before-after-and-status-checks; checksum 288244fbfbad5ee989ceb86903950901885e344cadc2d1d727fe8cb9a7013065. [Katalog sumber](../SOURCES.md#source-6e7a03ef37de40a4c004).
+
+```json
+{
+  "canonical": {
+    "grammar": {
+      "pattern": "Still Yet Mada",
+      "register": "GENERAL",
+      "bunproLevel": "N5",
+      "structureLines": [
+        "Still Yet Mada"
+      ]
+    }
+  },
+  "canonical_language": "JA with source EN metadata",
+  "localized": {
+    "title": "Masih dan Belum dengan まだ",
+    "description": "Gunakan まだ untuk keadaan yang masih berlangsung; dengan predikat negatif, maknanya bisa menjadi belum.",
+    "grammar": {
+      "meaning": "Gunakan まだ untuk keadaan yang masih berlangsung; dengan predikat negatif, maknanya bisa menjadi belum."
+    }
+  },
+  "localized_language": "ID"
+}
+```
+
 #### Evidence gain 0
 
 Teks asli tersedia melalui tautan tiap sumber. Semua baris berikut adalah keputusan usulan eksplisit yang perlu diperiksa, bukan pengisian otomatis untuk sumber yang belum dibaca.
@@ -932,8 +1062,6 @@ Teks asli tersedia melalui tautan tiap sumber. Semua baris berikut adalah keputu
 | [kotobahub:lesson_content_blocks:f2de7f6f-71a6-51d9-8298-37cd7e2123cc:id](../SOURCES.md#source-e252d61e301d9a8ad2fc) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_still_yet_mada, bukan fungsi skill yang diperlukan pada operasi ini: Aturan bentuk untuk n5_still_yet_mada: まだ + verb in て form + います まだ + noun + が + あります / います |
 | [kotobahub:skills:769ff1c8-6fc2-5ce8-9561-e10376daa82e:en](../SOURCES.md#source-c8f0735b86036e87593f) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_before_mae_ni, bukan fungsi skill yang diperlukan pada operasi ini: Definisi skill Before Mae NI: Use a dictionary-form verb or a noun followed by の before 前に to say before an activity.. Identitas fungsi berasal dari isi definisi skill ini. |
 | [kotobahub:skills:769ff1c8-6fc2-5ce8-9561-e10376daa82e:id](../SOURCES.md#source-9c24192fa7b42359d44b) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_before_mae_ni, bukan fungsi skill yang diperlukan pada operasi ini: Definisi skill Before Mae NI: Use a dictionary-form verb or a noun followed by の before 前に to say before an activity.. Identitas fungsi berasal dari isi definisi skill ini. |
-| [kotobahub:skills:c2ebe9e4-d58c-5c86-84e3-7eadc40b97c5:en](../SOURCES.md#source-31de373b5a1e290d2314) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_still_yet_mada, bukan fungsi skill yang diperlukan pada operasi ini: Definisi skill Still Yet Mada: Use まだ for a state that still continues; with a negative predicate it can mean not yet.. Identitas fungsi berasal dari isi definisi skill ini. |
-| [kotobahub:skills:c2ebe9e4-d58c-5c86-84e3-7eadc40b97c5:id](../SOURCES.md#source-6e7a03ef37de40a4c004) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_still_yet_mada, bukan fungsi skill yang diperlukan pada operasi ini: Definisi skill Still Yet Mada: Use まだ for a state that still continues; with a negative predicate it can mean not yet.. Identitas fungsi berasal dari isi definisi skill ini. |
 
 ## Split semantics
 

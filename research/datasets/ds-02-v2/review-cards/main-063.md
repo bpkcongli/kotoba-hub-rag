@@ -16,6 +16,12 @@ Catatan ground truth ADR v1:
 
 Saudara laki-laki tidak menentukan usia; 兄 dan 弟 sah. 100 didukung; jangan menilai ketidakcocokan dengan contoh sebagai kesalahan.
 
+## Revisi qrels setelah review ADR v2
+
+Status: PENDING review ulang qrels. Approval ground truth dan split diteruskan karena isinya tetap. [Review sebelum revisi](../qrels-review-before-revision.json) menyimpan keputusan dan hash asli; [rincian revisi](../qrels-revision.json) memuat asal koreksi dan checksum sumber. Gain berikut masih menunggu keputusan peneliti.
+
+- evaluate: [kotobahub:skills:17fc8ef2-5ecc-5550-871c-d47d59413df6:id](../SOURCES.md#source-ac25200bd746b7cf416b), gain 0 -> 1. Definisi 貰う, bacaan もらう, berarti menerima/menerima pemberian dan membantu menilai predikat aktual もらいました. Keberadaannya melalui chunk eligible sah; level leksikal sumber tidak menggantikan filter level chunk. Asal: ADR_V2_REVIEW.
+
 ## evaluate: input runtime
 
 ```json
@@ -112,7 +118,7 @@ Reference dan requirements berikut untuk evaluator. Reference soal dalam input d
 
 ### Qrels
 
-22 sumber dari 2 chunk eligible; 6 gain positif dan 16 gain 0. V1: 2 judgment; v2: 22. Seluruh gain v2 adalah usulan berbantuan AI yang menunggu adjudikasi peneliti. Lengkap secara universe bukan berarti sudah tervalidasi manusia.
+22 sumber dari 2 chunk eligible; 7 gain positif dan 15 gain 0. V1: 2 judgment; v2: 22. Seluruh gain v2 adalah usulan berbantuan AI yang menunggu adjudikasi peneliti. Lengkap secara universe bukan berarti sudah tervalidasi manusia.
 
 Gain 2 = definisi skill utama; gain 1 = evidence pendukung; gain 0 = sumber yang dinilai tidak membantu kebutuhan kasus ini. Alasan disusun dari isi sumber, bukan metadata lesson saja. Periksa juga sumber yang diberi 0. Sumber yang tidak tercantum tetap UNJUDGED (gain null), bukan otomatis 0. Guidance resmi terpisah dari denominator silabus.
 
@@ -187,6 +193,59 @@ Sumber ID, lesson giving-and-receiving-basics; checksum 924c918c2172c83447eb1d35
 }
 ```
 
+##### Gain 1: kotobahub:skills:17fc8ef2-5ecc-5550-871c-d47d59413df6:id
+
+Revisi qrels v2, menunggu review ulang peneliti. Definisi 貰う, bacaan もらう, berarti menerima/menerima pemberian dan membantu menilai predikat aktual もらいました. Keberadaannya melalui chunk eligible sah; level leksikal sumber tidak menggantikan filter level chunk.
+
+Sumber ID, lesson giving-and-receiving-basics; checksum 96d27122d8998724cc4a07681f907a82eb8fe1270669d12010ccc253d4d006d7. [Katalog sumber](../SOURCES.md#source-ac25200bd746b7cf416b).
+
+```json
+{
+  "canonical": {
+    "vocabulary": {
+      "fields": [],
+      "readings": [
+        "もらう"
+      ],
+      "priorityTags": [
+        "ichi1",
+        "news2",
+        "nf42"
+      ],
+      "partsOfSpeech": [
+        "Godan verb with 'u' ending",
+        "transitive verb",
+        "auxiliary verb"
+      ],
+      "primarySpelling": "貰う",
+      "alternateSpellings": [],
+      "commonnessRankBucket": "VERY_COMMON",
+      "jlptSignalCandidates": [
+        {
+          "level": "N4",
+          "scope": "VOCABULARY",
+          "provider": "YOMITAN_JLPT_VOCAB",
+          "confidence": "HEURISTIC"
+        }
+      ]
+    }
+  },
+  "canonical_language": "JA with source EN metadata",
+  "localized": {
+    "title": "貰う",
+    "description": "Kenali kosakata 「貰う」 beserta makna utama dan cara membacanya.",
+    "vocabulary": {
+      "glosses": [
+        "menerima",
+        "mengambil",
+        "menerima pemberian"
+      ]
+    }
+  },
+  "localized_language": "ID"
+}
+```
+
 ##### Gain 2: kotobahub:skills:ef606f80-1124-5701-a859-507697e2b251:id
 
 Usulan v2 menunggu adjudikasi peneliti. Terapkan usulan gain 2 dari review ADR v1: Definisi: Gunakan もらう dari sudut pandang penerima; に atau から menandai pemberi. Definisi menjelaskan fungsi skill yang diperlukan dalam kasus ini; gain2 mengikuti definisi lokal evidence-map, bukan skor kualitas retrieval.
@@ -232,7 +291,6 @@ Teks asli tersedia melalui tautan tiap sumber. Semua baris berikut adalah keputu
 | [kotobahub:lesson_content_blocks:e6da994d-bb1a-5d36-86c8-85045171f81f:id](../SOURCES.md#source-32443885cf72b7be3622) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_receiving_kureru, bukan fungsi skill yang diperlukan pada operasi ini: Giving toward the speaker. Uraian membahas n5_receiving_kureru. Isi yang ditinjau: Use くれる when someone gives to you or someone you view as close to you, such as your family. The giver is still the subject. Do not use くれる for your own giving to someone else. 呉れる is a dictionary spelling; くれる is usual in these sentences. |
 | [kotobahub:lesson_content_blocks:f467d26b-ff85-5ac2-ac03-0c039810b5ef:id](../SOURCES.md#source-cf6b8560ea5c835f938e) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_giving_ageru, bukan fungsi skill yang diperlukan pada operasi ini: The giver is the subject. Uraian membahas n5_giving_ageru. Isi yang ditinjau: With あげる, the giver is marked by は or が, the recipient by に, and the gift by を. Use it for giving to someone else, or for a transfer between other people from the giver's viewpoint. These basic forms do not replace honorific giving verbs when speaking respectfully to someone of higher status. |
 | [kotobahub:lesson_content_blocks:fc1d5948-0413-5569-84bf-96d47af092f3:id](../SOURCES.md#source-8f0798d7508cefcdfd64) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_giving_ageru, bukan fungsi skill yang diperlukan pada operasi ini: Aturan bentuk untuk n5_giving_ageru: わたしは友だちに本をあげます。 わたしは友だちに本をあげる。 |
-| [kotobahub:skills:17fc8ef2-5ecc-5550-871c-d47d59413df6:id](../SOURCES.md#source-ac25200bd746b7cf416b) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_vocab_social_exchange_basic_morau, bukan fungsi skill yang diperlukan pada operasi ini: Definisi kosakata 貰う: to receive; to take; to accept. Identitas fungsi berasal dari isi definisi skill ini. |
 | [kotobahub:skills:28c219a4-5318-5b42-a1dd-7be9f59dd6e7:id](../SOURCES.md#source-edde2871b8746ca84f94) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_vocab_social_exchange_basic_purezento, bukan fungsi skill yang diperlukan pada operasi ini: Definisi kosakata プレゼント: present; gift. Identitas fungsi berasal dari isi definisi skill ini. |
 | [kotobahub:skills:92e550ee-38af-5b5d-98ce-d26edacd1123:id](../SOURCES.md#source-53f46946a3f6fe33a1ee) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_receiving_kureru, bukan fungsi skill yang diperlukan pada operasi ini: Definisi skill Receiving Kureru: Use くれる when someone gives to the speaker or someone close to the speaker; the subject is the giver.. Identitas fungsi berasal dari isi definisi skill ini. |
 | [kotobahub:skills:9cbc1489-6e96-5cdd-8c59-2dee266ac14d:id](../SOURCES.md#source-516b10d93e1683632be6) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_giving_ageru, bukan fungsi skill yang diperlukan pada operasi ini: Definisi skill Giving Ageru: Describe giving to someone else from the giver's viewpoint with あげる.. Identitas fungsi berasal dari isi definisi skill ini. |

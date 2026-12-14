@@ -1,9 +1,10 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { evaluateRetrieval } from '../eval-01/retrieval.ts';
-import { hash, materialize, reviewGate, validateSchema } from '../ds-02/dataset.mjs';
+import { hash, materialize, readJson, reviewGate, validateSchema } from '../ds-02/dataset.mjs';
 import { auditDataset } from './audit.mjs';
 import { createReview, renderCard } from './build.mjs';
+import { reopenQrelsReview, reviseQrels } from './qrels-revision.mjs';
 import {
   expandQrels,
   loadInputs,
@@ -445,4 +446,121 @@ test('review cards expose ground truth, source judgments, prior notes and supple
     card.includes(JSON.stringify(sourceMap.get(supplementary.evidence_id).content, null, 2)),
   );
   assert.ok(card.includes('PENDING review peneliti'));
+});
+
+const archivedQrelsReview = await readJson(
+  'research/datasets/ds-02-v2/qrels-review-before-revision.json',
+);
+const qrelsRevision = await readJson('research/datasets/ds-02-v2/qrels-revision.json');
+const revisionFixture = () => ({
+  dataset: structuredClone(dataset),
+  resolutions: structuredClone(resolutions),
+  universes: structuredClone(universes),
+});
+const applyQrels = (fixture, review = archivedQrelsReview, extra = qrelsRevision.supplementary) =>
+  reviseQrels(
+    fixture.dataset,
+    fixture.resolutions,
+    fixture.universes,
+    inputs.sources,
+    review,
+    extra,
+  );
+
+test('qrels rereview applies 47 requested and 28 equivalent-source corrections while retaining 103 approvals', () => {
+  const fixture = revisionFixture();
+
+  const report = applyQrels(fixture);
+  const review = reopenQrelsReview(archivedQrelsReview, fixture.dataset);
+
+  assert.equal(report.explicit_corrections, 47);
+  assert.equal(report.supplementary_corrections, 28);
+  assert.equal(report.cases.length, 17);
+  assert.deepEqual(reviewGate(fixture.dataset, review), {
+    approvedCases: 103,
+    pendingCases: 17,
+    readyForTaskClosure: false,
+  });
+  assert.deepEqual(report, qrelsRevision);
+
+  for (const [index, original] of dataset.cases.entries()) {
+    const revised = fixture.dataset.cases[index];
+
+    assert.deepEqual(revised.runtime_input, original.runtime_input);
+    assert.deepEqual(revised.evaluation.references, original.evaluation.references);
+
+    if (archivedQrelsReview.cases[index].status === 'APPROVED') {
+      assert.deepEqual(revised, original);
+      assert.deepEqual(review.cases[index], archivedQrelsReview.cases[index]);
+    }
+  }
+
+  const audited = audit(fixture.dataset, fixture.universes);
+
+  assert.deepEqual(audited.gains, { 0: 3529, 1: 2400, 2: 418 });
+  assert.equal(audited.qrelsJudgments, 6347);
+});
+
+test('temporal normalize corrections preserve independent recommend judgments', () => {
+  const fixture = revisionFixture();
+
+  applyQrels(fixture);
+
+  const item = fixture.dataset.cases.find((row) => row.case_id === 'main-117');
+  const original = findCase('main-117');
+
+  assert.deepEqual(item.evaluation.operations[1], original.evaluation.operations[1]);
+
+  for (const row of qrelsRevision.changes.filter((row) => row.case_id === 'main-117')) {
+    assert.equal(row.operation, 'normalize');
+    assert.equal(
+      item.evaluation.operations[0].qrels.find((qrel) => qrel.evidence_id === row.evidence_id).gain,
+      0,
+    );
+    assert.equal(
+      item.evaluation.operations[1].qrels.find((qrel) => qrel.evidence_id === row.evidence_id).gain,
+      1,
+    );
+  }
+});
+
+test('qrels revision rejects stale review bindings and corrections outside the runtime locale', () => {
+  const stale = structuredClone(archivedQrelsReview);
+  stale.cases[0].case_sha256 = 'stale';
+
+  assert.throws(() => applyQrels(revisionFixture(), stale), /Stale prior qrels review/);
+
+  const extra = structuredClone(qrelsRevision.supplementary);
+  const evaluation = extra.find((row) => row.case_id === 'main-080');
+  evaluation.evidence_id = evaluation.evidence_id.replace(/:id$/, ':en');
+
+  assert.throws(
+    () => applyQrels(revisionFixture(), archivedQrelsReview, extra),
+    /Outside qrels universe/,
+  );
+});
+
+test('qrels revision rejects conflicting or duplicate gain edits and edits to approved cases', () => {
+  const wrongGain = structuredClone(qrelsRevision.supplementary);
+  wrongGain[0].before = 2;
+
+  assert.throws(
+    () => applyQrels(revisionFixture(), archivedQrelsReview, wrongGain),
+    /Prior gain mismatch/,
+  );
+  assert.throws(
+    () =>
+      applyQrels(revisionFixture(), archivedQrelsReview, [
+        ...qrelsRevision.supplementary,
+        qrelsRevision.supplementary[0],
+      ]),
+    /Duplicate qrels correction/,
+  );
+  assert.throws(
+    () =>
+      applyQrels(revisionFixture(), archivedQrelsReview, [
+        { ...qrelsRevision.supplementary[0], case_id: 'main-002' },
+      ]),
+    /Supplementary correction targets an unchanged case/,
+  );
 });

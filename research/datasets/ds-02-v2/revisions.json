@@ -29,7 +29,33 @@
           "researcher_additions_applied": 1,
           "researcher_additions_outside_runtime": []
         }
-      ]
+      ],
+      "qrels_review_v2": {
+        "prior_case_sha256": "828c2d74e2899526ebd1a0ebf8fdeb573d8cbbe8ac28e3b06d725fa0b14b4a92",
+        "status": "PENDING_RESEARCHER_QRELS_REVIEW",
+        "changes": [
+          {
+            "case_id": "main-001",
+            "operation": "generate",
+            "evidence_id": "kotobahub:lesson_content_blocks:66a5b36b-acc2-536d-87c4-4d9d0d4d4600:en",
+            "before": 0,
+            "after": 1,
+            "reason": "Aturan ini secara eksplisit melarang sisipan な/の dan membandingkan このかばんは小さいです dengan 小さいかばん. Bagian predikat dan perbandingan posisi membantu membetulkan kesalahan な pada profil; label skill noun_modifier tidak cukup untuk menyatakan seluruh teks tidak relevan.",
+            "origin": "ADR_V2_REVIEW",
+            "source_content_checksum": "9ee4e58829104944d02e0bd40bb14347ff1c62f592a3751c8cd0f7dd236b24f9"
+          },
+          {
+            "case_id": "main-001",
+            "operation": "generate",
+            "evidence_id": "kotobahub:lesson_content_blocks:66a5b36b-acc2-536d-87c4-4d9d0d4d4600:id",
+            "before": 0,
+            "after": 1,
+            "reason": "Aturan ini secara eksplisit melarang sisipan な/の dan membandingkan このかばんは小さいです dengan 小さいかばん. Bagian predikat dan perbandingan posisi membantu membetulkan kesalahan な pada profil; label skill noun_modifier tidak cukup untuk menyatakan seluruh teks tidak relevan.",
+            "origin": "ADR_V2_REVIEW",
+            "source_content_checksum": "eafa0e6e4e538e12e5451a0318ae7700658b6d7e89616441651ab937fdc261b1"
+          }
+        ]
+      }
     },
     {
       "case_id": "main-002",
@@ -133,7 +159,93 @@
           "researcher_additions_applied": 1,
           "researcher_additions_outside_runtime": []
         }
-      ]
+      ],
+      "qrels_review_v2": {
+        "prior_case_sha256": "1f8f185d3bc88ad84621ec776c79e1fd066f0a27eb5f14a0d3f24455ea259aab",
+        "status": "PENDING_RESEARCHER_QRELS_REVIEW",
+        "changes": [
+          {
+            "case_id": "main-005",
+            "operation": "generate",
+            "evidence_id": "kotobahub:lesson_content_blocks:557a0ce5-85c4-5e91-a472-13b011e95a9d:en",
+            "before": 0,
+            "after": 1,
+            "reason": "Menjelaskan bentuk/fungsi てください sebagai permintaan tindakan lawan bicara. Profil secara eksplisit tertukar antara meminta izin memotret dan meminta orang lain memotret; sumber menjadi pembanding pendukung, meskipun skill soal tetap permission.",
+            "origin": "ADR_V2_REVIEW",
+            "source_content_checksum": "6763c49b241f4251b90f54edf52a040a31c6025e3ae78fc0774d38a46a82cae0"
+          },
+          {
+            "case_id": "main-005",
+            "operation": "generate",
+            "evidence_id": "kotobahub:lesson_content_blocks:557a0ce5-85c4-5e91-a472-13b011e95a9d:id",
+            "before": 0,
+            "after": 1,
+            "reason": "Menjelaskan bentuk/fungsi てください sebagai permintaan tindakan lawan bicara. Profil secara eksplisit tertukar antara meminta izin memotret dan meminta orang lain memotret; sumber menjadi pembanding pendukung, meskipun skill soal tetap permission.",
+            "origin": "ADR_V2_REVIEW",
+            "source_content_checksum": "033ca0438a97c8e0e7256185359bb362ef08de56d9949a75fbab37edc256b091"
+          },
+          {
+            "case_id": "main-005",
+            "operation": "generate",
+            "evidence_id": "kotobahub:lesson_content_blocks:eee11114-b594-59d8-a907-1a40c07e5625:en",
+            "before": 0,
+            "after": 1,
+            "reason": "Menjelaskan bentuk/fungsi てください sebagai permintaan tindakan lawan bicara. Profil secara eksplisit tertukar antara meminta izin memotret dan meminta orang lain memotret; sumber menjadi pembanding pendukung, meskipun skill soal tetap permission.",
+            "origin": "ADR_V2_REVIEW",
+            "source_content_checksum": "271b8d5edb4098c9d20fc70a473c32475bfce416f027a11091f26a83038ff43a"
+          },
+          {
+            "case_id": "main-005",
+            "operation": "generate",
+            "evidence_id": "kotobahub:lesson_content_blocks:eee11114-b594-59d8-a907-1a40c07e5625:id",
+            "before": 0,
+            "after": 1,
+            "reason": "Menjelaskan bentuk/fungsi てください sebagai permintaan tindakan lawan bicara. Profil secara eksplisit tertukar antara meminta izin memotret dan meminta orang lain memotret; sumber menjadi pembanding pendukung, meskipun skill soal tetap permission.",
+            "origin": "ADR_V2_REVIEW",
+            "source_content_checksum": "dc671a9109f312847f4478fe12035de78eecd4ddf7360b196ae2dfb04f789998"
+          },
+          {
+            "case_id": "main-005",
+            "operation": "generate",
+            "evidence_id": "kotobahub:skills:9dbc4eb4-2738-5acd-8287-dd1a599b8df9:en",
+            "before": 0,
+            "after": 1,
+            "reason": "Definisi meminta lawan bicara melakukan tindakan membantu membedakan request dari permission yang tertukar pada profil. Gain1 sebagai pembanding, bukan gain2 atau penambahan target soal di luar katalog.",
+            "origin": "ADR_V2_REVIEW",
+            "source_content_checksum": "3d165edf3a09bdacea02daaec68b7f570120db1a550537dc54a9f6c4c54cfb20"
+          },
+          {
+            "case_id": "main-005",
+            "operation": "generate",
+            "evidence_id": "kotobahub:skills:9dbc4eb4-2738-5acd-8287-dd1a599b8df9:id",
+            "before": 0,
+            "after": 1,
+            "reason": "Definisi meminta lawan bicara melakukan tindakan membantu membedakan request dari permission yang tertukar pada profil. Gain1 sebagai pembanding, bukan gain2 atau penambahan target soal di luar katalog.",
+            "origin": "ADR_V2_REVIEW",
+            "source_content_checksum": "d38cc251721566e85a0bbdcf9c3c11e54573caeb076480ce82ec6d41182b3a55"
+          },
+          {
+            "case_id": "main-005",
+            "operation": "generate",
+            "evidence_id": "kotobahub:lesson_content_blocks:d22db561-a2bc-5095-aa28-8b0efa6ccf10:en",
+            "before": 0,
+            "after": 1,
+            "reason": "Contoh ここにすわってください memperlihatkan permintaan tindakan lawan bicara. Ini pembanding konkret terhadap izin melakukan tindakan sendiri yang tertukar pada profil, bukan target soal baru.",
+            "origin": "AI_ASSISTED_EQUIVALENT_SOURCE_AUDIT",
+            "source_content_checksum": "9e542c1ee0dbdc14a621b7a9294aab1191fdb67527cddf4f9f8fa217c525b8bc"
+          },
+          {
+            "case_id": "main-005",
+            "operation": "generate",
+            "evidence_id": "kotobahub:lesson_content_blocks:d22db561-a2bc-5095-aa28-8b0efa6ccf10:id",
+            "before": 0,
+            "after": 1,
+            "reason": "Contoh ここにすわってください memperlihatkan permintaan tindakan lawan bicara. Ini pembanding konkret terhadap izin melakukan tindakan sendiri yang tertukar pada profil, bukan target soal baru.",
+            "origin": "AI_ASSISTED_EQUIVALENT_SOURCE_AUDIT",
+            "source_content_checksum": "cf39cc11ec3f3c3dc39c755f4eb1e54a74bc75991187ed0016cac195a7f3aaa0"
+          }
+        ]
+      }
     },
     {
       "case_id": "main-006",
@@ -549,7 +661,33 @@
           "researcher_additions_applied": 2,
           "researcher_additions_outside_runtime": []
         }
-      ]
+      ],
+      "qrels_review_v2": {
+        "prior_case_sha256": "dc2f5c85d73510ddd14623e068c367d719ab00510d4a889dd03be60295c2b876",
+        "status": "PENDING_RESEARCHER_QRELS_REVIEW",
+        "changes": [
+          {
+            "case_id": "main-021",
+            "operation": "generate",
+            "evidence_id": "kotobahub:skills:c2ebe9e4-d58c-5c86-84e3-7eadc40b97c5:en",
+            "before": 0,
+            "after": 1,
+            "reason": "Teks menyatakan まだ dengan predikat negatif dapat berarti belum. Ini langsung mendukung pembedaan sudah/belum atau perbaikan akhiran positif setelah mada. Perbedaan nama skill still_yet_mada dari not_yet_mada_te_imasen tidak menghapus relevansi isi; gain1 karena tidak menjelaskan lengkap pembentukan ていません.",
+            "origin": "ADR_V2_REVIEW",
+            "source_content_checksum": "12cb1110e3c9edb696507c8e45000f4f591fd7c09d09940e5a91267cfdf5cedc"
+          },
+          {
+            "case_id": "main-021",
+            "operation": "generate",
+            "evidence_id": "kotobahub:skills:c2ebe9e4-d58c-5c86-84e3-7eadc40b97c5:id",
+            "before": 0,
+            "after": 1,
+            "reason": "Teks menyatakan まだ dengan predikat negatif dapat berarti belum. Ini langsung mendukung pembedaan sudah/belum atau perbaikan akhiran positif setelah mada. Perbedaan nama skill still_yet_mada dari not_yet_mada_te_imasen tidak menghapus relevansi isi; gain1 karena tidak menjelaskan lengkap pembentukan ていません.",
+            "origin": "ADR_V2_REVIEW",
+            "source_content_checksum": "288244fbfbad5ee989ceb86903950901885e344cadc2d1d727fe8cb9a7013065"
+          }
+        ]
+      }
     },
     {
       "case_id": "main-022",
@@ -705,7 +843,93 @@
           "researcher_additions_applied": 2,
           "researcher_additions_outside_runtime": []
         }
-      ]
+      ],
+      "qrels_review_v2": {
+        "prior_case_sha256": "20f5c73825b745541719608f7420aaab88c9e45afa9c85c8223934e8cd9eb25a",
+        "status": "PENDING_RESEARCHER_QRELS_REVIEW",
+        "changes": [
+          {
+            "case_id": "main-027",
+            "operation": "generate",
+            "evidence_id": "kotobahub:lesson_content_blocks:440ba461-fdec-573b-be31-e28558f73467:en",
+            "before": 0,
+            "after": 1,
+            "reason": "Teks membedakan jumlah afirmatif 十冊も (sampai sebanyak sepuluh) dari 一人もいない (bahkan satu pun tidak ada), serta meminta pembaca memeriksa predikat. Pembanding ini membantu menangani profil yang menafsirkan jumlah terbatas sebagai kelimpahan positif; tidak menjadikan も target soal baru.",
+            "origin": "ADR_V2_REVIEW",
+            "source_content_checksum": "42809a02f8542653051ec92bc03fc1ec68ec79d3de4560d52852026258a2ee8f"
+          },
+          {
+            "case_id": "main-027",
+            "operation": "generate",
+            "evidence_id": "kotobahub:lesson_content_blocks:440ba461-fdec-573b-be31-e28558f73467:id",
+            "before": 0,
+            "after": 1,
+            "reason": "Teks membedakan jumlah afirmatif 十冊も (sampai sebanyak sepuluh) dari 一人もいない (bahkan satu pun tidak ada), serta meminta pembaca memeriksa predikat. Pembanding ini membantu menangani profil yang menafsirkan jumlah terbatas sebagai kelimpahan positif; tidak menjadikan も target soal baru.",
+            "origin": "ADR_V2_REVIEW",
+            "source_content_checksum": "b9d5fe2b6812179f3ec24b1206ff939dfddf2387e0e7747aadd8692c6928d7bf"
+          },
+          {
+            "case_id": "main-027",
+            "operation": "generate",
+            "evidence_id": "kotobahub:lesson_content_blocks:3f810149-00a6-56f2-99bb-39634268dda6:en",
+            "before": 0,
+            "after": 1,
+            "reason": "Definisi atau contoh jumlah + も memperlihatkan kelimpahan atau perubahan makna menurut predikat, setara dengan pembanding pada paragraf koreksi ADR. Membantu menangani tafsir kelimpahan yang keliru diterapkan pada しか〜ない; tetap evidence pendukung.",
+            "origin": "AI_ASSISTED_EQUIVALENT_SOURCE_AUDIT",
+            "source_content_checksum": "fe718a3528f09e96a4d221faeafd3a3a7ad21b89ccb0a628b579d48bd280a49d"
+          },
+          {
+            "case_id": "main-027",
+            "operation": "generate",
+            "evidence_id": "kotobahub:lesson_content_blocks:3f810149-00a6-56f2-99bb-39634268dda6:id",
+            "before": 0,
+            "after": 1,
+            "reason": "Definisi atau contoh jumlah + も memperlihatkan kelimpahan atau perubahan makna menurut predikat, setara dengan pembanding pada paragraf koreksi ADR. Membantu menangani tafsir kelimpahan yang keliru diterapkan pada しか〜ない; tetap evidence pendukung.",
+            "origin": "AI_ASSISTED_EQUIVALENT_SOURCE_AUDIT",
+            "source_content_checksum": "fe718a3528f09e96a4d221faeafd3a3a7ad21b89ccb0a628b579d48bd280a49d"
+          },
+          {
+            "case_id": "main-027",
+            "operation": "generate",
+            "evidence_id": "kotobahub:skills:2aba501e-12ce-5a0c-a47c-ae12607276d6:en",
+            "before": 0,
+            "after": 1,
+            "reason": "Definisi atau contoh jumlah + も memperlihatkan kelimpahan atau perubahan makna menurut predikat, setara dengan pembanding pada paragraf koreksi ADR. Membantu menangani tafsir kelimpahan yang keliru diterapkan pada しか〜ない; tetap evidence pendukung.",
+            "origin": "AI_ASSISTED_EQUIVALENT_SOURCE_AUDIT",
+            "source_content_checksum": "45a6c03f161d994b8ced5fb9349eb3d68f18c75820649a1bd4e4f2db74d149a2"
+          },
+          {
+            "case_id": "main-027",
+            "operation": "generate",
+            "evidence_id": "kotobahub:skills:2aba501e-12ce-5a0c-a47c-ae12607276d6:id",
+            "before": 0,
+            "after": 1,
+            "reason": "Definisi atau contoh jumlah + も memperlihatkan kelimpahan atau perubahan makna menurut predikat, setara dengan pembanding pada paragraf koreksi ADR. Membantu menangani tafsir kelimpahan yang keliru diterapkan pada しか〜ない; tetap evidence pendukung.",
+            "origin": "AI_ASSISTED_EQUIVALENT_SOURCE_AUDIT",
+            "source_content_checksum": "8c7b3c2aaafb6c169cd6dc6b9c32a653f82f28744821e7df9b5f3877dffaaeab"
+          },
+          {
+            "case_id": "main-027",
+            "operation": "generate",
+            "evidence_id": "kotobahub:lesson_content_blocks:d58b943a-6518-5305-aa98-3ba5963f920e:en",
+            "before": 0,
+            "after": 1,
+            "reason": "Definisi atau contoh jumlah + も memperlihatkan kelimpahan atau perubahan makna menurut predikat, setara dengan pembanding pada paragraf koreksi ADR. Membantu menangani tafsir kelimpahan yang keliru diterapkan pada しか〜ない; tetap evidence pendukung.",
+            "origin": "AI_ASSISTED_EQUIVALENT_SOURCE_AUDIT",
+            "source_content_checksum": "9fc110ecf2d49f5421512c1a7310b5b0bf7eedacc8cf163e46d37aaa17f8f251"
+          },
+          {
+            "case_id": "main-027",
+            "operation": "generate",
+            "evidence_id": "kotobahub:lesson_content_blocks:d58b943a-6518-5305-aa98-3ba5963f920e:id",
+            "before": 0,
+            "after": 1,
+            "reason": "Definisi atau contoh jumlah + も memperlihatkan kelimpahan atau perubahan makna menurut predikat, setara dengan pembanding pada paragraf koreksi ADR. Membantu menangani tafsir kelimpahan yang keliru diterapkan pada しか〜ない; tetap evidence pendukung.",
+            "origin": "AI_ASSISTED_EQUIVALENT_SOURCE_AUDIT",
+            "source_content_checksum": "d896daba415b1fd3095e122d462769f8aa5968940271448b803b5e143e45e4ed"
+          }
+        ]
+      }
     },
     {
       "case_id": "main-028",
@@ -757,7 +981,93 @@
           "researcher_additions_applied": 1,
           "researcher_additions_outside_runtime": []
         }
-      ]
+      ],
+      "qrels_review_v2": {
+        "prior_case_sha256": "eaa4ce73592ae7d3e49dcd54a319de7c459f32d95f1464a82d6d2be4cbf3e6e2",
+        "status": "PENDING_RESEARCHER_QRELS_REVIEW",
+        "changes": [
+          {
+            "case_id": "main-029",
+            "operation": "generate",
+            "evidence_id": "kotobahub:skills:9fa47a40-865d-58f6-b019-0250fb93ad6e:en",
+            "before": 0,
+            "after": 1,
+            "reason": "Definisi づらい secara eksplisit menjelaskan kesulitan melakukan tindakan dan overlap dengan にくい. Mendukung penjelasan bahwa hard-to-read berarti sulit, bukan dilarang; tidak mengizinkan penggantian target soal にくい dengan づらい.",
+            "origin": "ADR_V2_REVIEW",
+            "source_content_checksum": "93d8cdec5bdbace4824111c3972e0d4f2be556851cefaeca1cd13a9ecbe721dd"
+          },
+          {
+            "case_id": "main-029",
+            "operation": "generate",
+            "evidence_id": "kotobahub:skills:9fa47a40-865d-58f6-b019-0250fb93ad6e:id",
+            "before": 0,
+            "after": 1,
+            "reason": "Definisi づらい secara eksplisit menjelaskan kesulitan melakukan tindakan dan overlap dengan にくい. Mendukung penjelasan bahwa hard-to-read berarti sulit, bukan dilarang; tidak mengizinkan penggantian target soal にくい dengan づらい.",
+            "origin": "ADR_V2_REVIEW",
+            "source_content_checksum": "a1bdd015362915b6037973a944f86f0e40fba96b9d2ec1f9cebe5b1949e8c468"
+          },
+          {
+            "case_id": "main-029",
+            "operation": "generate",
+            "evidence_id": "kotobahub:lesson_content_blocks:a92f414c-606c-586b-8328-bdc6d604437a:en",
+            "before": 0,
+            "after": 1,
+            "reason": "Uraian kesulitan fisik/emosional secara eksplisit menghubungkannya dengan にくい. Relevan parsial untuk kekeliruan makna sulit versus larangan; berbeda dari kasus yang hanya memerlukan pembentukan pangkal にくい.",
+            "origin": "ADR_V2_REVIEW",
+            "source_content_checksum": "9e80d7e60240f4cd33f130a01079eac8c98f9a3f1092ff24aeb870f2d09f0590"
+          },
+          {
+            "case_id": "main-029",
+            "operation": "generate",
+            "evidence_id": "kotobahub:lesson_content_blocks:a92f414c-606c-586b-8328-bdc6d604437a:id",
+            "before": 0,
+            "after": 1,
+            "reason": "Uraian kesulitan fisik/emosional secara eksplisit menghubungkannya dengan にくい. Relevan parsial untuk kekeliruan makna sulit versus larangan; berbeda dari kasus yang hanya memerlukan pembentukan pangkal にくい.",
+            "origin": "ADR_V2_REVIEW",
+            "source_content_checksum": "9f6a92a3cf4a8a250c76f9692d619be49564137e0eb327887ecec3da581c23b3"
+          },
+          {
+            "case_id": "main-029",
+            "operation": "generate",
+            "evidence_id": "kotobahub:lesson_content_blocks:2dbe3c7b-44a1-5d95-bb48-c023cd1c210a:en",
+            "before": 0,
+            "after": 1,
+            "reason": "Contoh 言いづらい atau 歩きづらい beserta terjemahannya menunjukkan kesulitan melakukan tindakan, bukan larangan. Ini mendukung penjelasan makna sulit melalui konstruksi pembanding づらい yang overlap dengan にくい; target latihan tetap にくい.",
+            "origin": "AI_ASSISTED_EQUIVALENT_SOURCE_AUDIT",
+            "source_content_checksum": "c306beff5a4cb04609aa07ea0e7d6a747703834dacc84841203fb03f00005b93"
+          },
+          {
+            "case_id": "main-029",
+            "operation": "generate",
+            "evidence_id": "kotobahub:lesson_content_blocks:2dbe3c7b-44a1-5d95-bb48-c023cd1c210a:id",
+            "before": 0,
+            "after": 1,
+            "reason": "Contoh 言いづらい atau 歩きづらい beserta terjemahannya menunjukkan kesulitan melakukan tindakan, bukan larangan. Ini mendukung penjelasan makna sulit melalui konstruksi pembanding づらい yang overlap dengan にくい; target latihan tetap にくい.",
+            "origin": "AI_ASSISTED_EQUIVALENT_SOURCE_AUDIT",
+            "source_content_checksum": "ea4bcd5fa5b65023ff35c8c89eeb0bdd39b60681c1f9b01ab05bdf270dcbcccd"
+          },
+          {
+            "case_id": "main-029",
+            "operation": "generate",
+            "evidence_id": "kotobahub:lesson_content_blocks:b93d1311-02da-569c-94e5-a0683ac16116:en",
+            "before": 0,
+            "after": 1,
+            "reason": "Contoh 言いづらい atau 歩きづらい beserta terjemahannya menunjukkan kesulitan melakukan tindakan, bukan larangan. Ini mendukung penjelasan makna sulit melalui konstruksi pembanding づらい yang overlap dengan にくい; target latihan tetap にくい.",
+            "origin": "AI_ASSISTED_EQUIVALENT_SOURCE_AUDIT",
+            "source_content_checksum": "64815683020ef4473aeef224c9117eb35581cb1449c1526023afd2669fd657ab"
+          },
+          {
+            "case_id": "main-029",
+            "operation": "generate",
+            "evidence_id": "kotobahub:lesson_content_blocks:b93d1311-02da-569c-94e5-a0683ac16116:id",
+            "before": 0,
+            "after": 1,
+            "reason": "Contoh 言いづらい atau 歩きづらい beserta terjemahannya menunjukkan kesulitan melakukan tindakan, bukan larangan. Ini mendukung penjelasan makna sulit melalui konstruksi pembanding づらい yang overlap dengan にくい; target latihan tetap にくい.",
+            "origin": "AI_ASSISTED_EQUIVALENT_SOURCE_AUDIT",
+            "source_content_checksum": "e6f7ee3b91531733f4c79a4cf31fb315df87e30b5ab01ed15a4466aae3fcadca"
+          }
+        ]
+      }
     },
     {
       "case_id": "main-030",
@@ -991,7 +1301,73 @@
           "researcher_additions_applied": 3,
           "researcher_additions_outside_runtime": []
         }
-      ]
+      ],
+      "qrels_review_v2": {
+        "prior_case_sha256": "76385e6e4021e19821402b7792a6ff18852293f47c1501e7dd765e0582a801e2",
+        "status": "PENDING_RESEARCHER_QRELS_REVIEW",
+        "changes": [
+          {
+            "case_id": "main-038",
+            "operation": "generate",
+            "evidence_id": "kotobahub:skills:2b217cbc-9d86-50e2-918e-4baafa9eaf04:en",
+            "before": 0,
+            "after": 1,
+            "reason": "Kosakata 後で, bacaan あとで dan arti later/afterwards atau nanti/sesudahnya, membantu mengidentifikasi makna urutan yang menjadi target/pembanding aktual. Definisi kosakata mendukung makna, tetapi bukan aturan lengkap sambungan verba; gain1, bukan gain2.",
+            "origin": "ADR_V2_REVIEW",
+            "source_content_checksum": "318d3dcb53a3561006772229e43354d68a402227f354b126cc7672acf5fd7de0"
+          },
+          {
+            "case_id": "main-038",
+            "operation": "generate",
+            "evidence_id": "kotobahub:skills:2b217cbc-9d86-50e2-918e-4baafa9eaf04:id",
+            "before": 0,
+            "after": 1,
+            "reason": "Kosakata 後で, bacaan あとで dan arti later/afterwards atau nanti/sesudahnya, membantu mengidentifikasi makna urutan yang menjadi target/pembanding aktual. Definisi kosakata mendukung makna, tetapi bukan aturan lengkap sambungan verba; gain1, bukan gain2.",
+            "origin": "ADR_V2_REVIEW",
+            "source_content_checksum": "62e82572566375afa96bf59d6aeb1dff0687fba51dd0989073b5662f48b94ad5"
+          },
+          {
+            "case_id": "main-038",
+            "operation": "generate",
+            "evidence_id": "kotobahub:lesson_content_blocks:16db3644-6fae-5b89-a9f0-822c3a9e1ea9:en",
+            "before": 0,
+            "after": 1,
+            "reason": "Bagian 後で menjelaskan atau memperagakan makna nanti/sesudahnya, setara dengan dukungan leksikal yang dikoreksi ADR. Mendukung identifikasi makna urutan, tanpa menggantikan aturan lengkap verba lampau + 後で atau pembeda たところだ.",
+            "origin": "AI_ASSISTED_EQUIVALENT_SOURCE_AUDIT",
+            "source_content_checksum": "33ac9db97c2bfa8df648711569ef5206c152c9944bf062127d961dc8bca21a69"
+          },
+          {
+            "case_id": "main-038",
+            "operation": "generate",
+            "evidence_id": "kotobahub:lesson_content_blocks:16db3644-6fae-5b89-a9f0-822c3a9e1ea9:id",
+            "before": 0,
+            "after": 1,
+            "reason": "Bagian 後で menjelaskan atau memperagakan makna nanti/sesudahnya, setara dengan dukungan leksikal yang dikoreksi ADR. Mendukung identifikasi makna urutan, tanpa menggantikan aturan lengkap verba lampau + 後で atau pembeda たところだ.",
+            "origin": "AI_ASSISTED_EQUIVALENT_SOURCE_AUDIT",
+            "source_content_checksum": "bb2b6e072f6f388054f466e39028b41bee7b18f9eacfa5b55249e9b75b065550"
+          },
+          {
+            "case_id": "main-038",
+            "operation": "generate",
+            "evidence_id": "kotobahub:lesson_content_blocks:3aa9fccc-1569-58e6-bc2d-fa3856439206:en",
+            "before": 0,
+            "after": 1,
+            "reason": "Bagian 後で menjelaskan atau memperagakan makna nanti/sesudahnya, setara dengan dukungan leksikal yang dikoreksi ADR. Mendukung identifikasi makna urutan, tanpa menggantikan aturan lengkap verba lampau + 後で atau pembeda たところだ.",
+            "origin": "AI_ASSISTED_EQUIVALENT_SOURCE_AUDIT",
+            "source_content_checksum": "6bc94d12d874d5bf20092d600205fcc583bf9b6f683302de17431da08d41331f"
+          },
+          {
+            "case_id": "main-038",
+            "operation": "generate",
+            "evidence_id": "kotobahub:lesson_content_blocks:3aa9fccc-1569-58e6-bc2d-fa3856439206:id",
+            "before": 0,
+            "after": 1,
+            "reason": "Bagian 後で menjelaskan atau memperagakan makna nanti/sesudahnya, setara dengan dukungan leksikal yang dikoreksi ADR. Mendukung identifikasi makna urutan, tanpa menggantikan aturan lengkap verba lampau + 後で atau pembeda たところだ.",
+            "origin": "AI_ASSISTED_EQUIVALENT_SOURCE_AUDIT",
+            "source_content_checksum": "f85d41545f69083124a7f48888e62ef5d2aa234abd70e20c9c2e4ae85aebeab8"
+          }
+        ]
+      }
     },
     {
       "case_id": "main-039",
@@ -1121,7 +1497,23 @@
           "researcher_additions_applied": 1,
           "researcher_additions_outside_runtime": []
         }
-      ]
+      ],
+      "qrels_review_v2": {
+        "prior_case_sha256": "602df164bcf722a89df948a262c455ade681b9965698affcc5fbff96aafee81a",
+        "status": "PENDING_RESEARCHER_QRELS_REVIEW",
+        "changes": [
+          {
+            "case_id": "main-043",
+            "operation": "evaluate",
+            "evidence_id": "kotobahub:skills:b65263e3-f783-5e66-9684-7d0c06edcf06:id",
+            "before": 0,
+            "after": 1,
+            "reason": "Definisi 静か dengan bacaan しずか serta arti tenang/sunyi membantu memverifikasi kata yang benar-benar dipakai untuk jalan sepi. Ini dukungan leksikal langsung terhadap meaning, meskipun skillCode kamus berbeda dari skill predikat.",
+            "origin": "ADR_V2_REVIEW",
+            "source_content_checksum": "9c117fc0eb3d639eddc3928866d3e6c656af4701c8baf03427d7c783eed63cc0"
+          }
+        ]
+      }
     },
     {
       "case_id": "main-044",
@@ -1147,7 +1539,33 @@
           "researcher_additions_applied": 1,
           "researcher_additions_outside_runtime": []
         }
-      ]
+      ],
+      "qrels_review_v2": {
+        "prior_case_sha256": "c3e68a884ced50bc7214be96816045a98df587ac1fb355b6481e716036075d36",
+        "status": "PENDING_RESEARCHER_QRELS_REVIEW",
+        "changes": [
+          {
+            "case_id": "main-044",
+            "operation": "evaluate",
+            "evidence_id": "kotobahub:skills:0a797f11-700a-58a7-9561-f84a156e0e10:en",
+            "before": 0,
+            "after": 1,
+            "reason": "Definisi 便利 (べんり), convenient/handy/useful, termasuk kategori adjectival noun, membantu memverifikasi makna useful dan kelas kata pada jawaban 便利の辞書. Tetap memerlukan aturan modifier な untuk koreksi grammar; gain1.",
+            "origin": "ADR_V2_REVIEW",
+            "source_content_checksum": "01d8f92c1b22dc1049f1223b05aa3fc6cda9325d062fb6a0689ca2363b7aee8d"
+          },
+          {
+            "case_id": "main-044",
+            "operation": "evaluate",
+            "evidence_id": "kotobahub:lesson_content_blocks:f41562fe-d53f-5583-b00f-535639e213b8:en",
+            "before": 0,
+            "after": 1,
+            "reason": "Contoh この駅は便利です dan terjemahan convenient mendukung makna leksikal 便利 yang benar-benar dipakai pada jawaban 便利の辞書. Seperti definisi kosakata yang dikoreksi ADR, dukungannya parsial; koreksi penghubung tetap memerlukan aturan な.",
+            "origin": "AI_ASSISTED_EQUIVALENT_SOURCE_AUDIT",
+            "source_content_checksum": "8af6c9af12b52fd6a461c95573121afde8a24dbf03c5f748db44e83263180492"
+          }
+        ]
+      }
     },
     {
       "case_id": "main-045",
@@ -1199,7 +1617,53 @@
           "researcher_additions_applied": 1,
           "researcher_additions_outside_runtime": []
         }
-      ]
+      ],
+      "qrels_review_v2": {
+        "prior_case_sha256": "07030f11419b7f53ba522a6763865ec84434130a5ac6b474cffac9f79a14b5a7",
+        "status": "PENDING_RESEARCHER_QRELS_REVIEW",
+        "changes": [
+          {
+            "case_id": "main-046",
+            "operation": "evaluate",
+            "evidence_id": "kotobahub:lesson_content_blocks:2bd4fbc0-415e-5606-bc0a-fb244b267e35:en",
+            "before": 0,
+            "after": 1,
+            "reason": "Jawaban aktual memakai 読むことができます, sementara reference memakai 読めます. Sumber menjelaskan atau memperagakan verba kamus + ことができる untuk kemampuan, sehingga membantu menerima parafrasa yang sah; tidak boleh gain0 hanya karena skill primer potential_form.",
+            "origin": "ADR_V2_REVIEW",
+            "source_content_checksum": "69149dd2de7a9c0f7c05e8968b2bc70d68c417d5ff9b64bbc59bc4d89286e19d"
+          },
+          {
+            "case_id": "main-046",
+            "operation": "evaluate",
+            "evidence_id": "kotobahub:lesson_content_blocks:ca88af41-9a3d-59db-964d-77b72214fe25:en",
+            "before": 0,
+            "after": 1,
+            "reason": "Jawaban aktual memakai 読むことができます, sementara reference memakai 読めます. Sumber menjelaskan atau memperagakan verba kamus + ことができる untuk kemampuan, sehingga membantu menerima parafrasa yang sah; tidak boleh gain0 hanya karena skill primer potential_form.",
+            "origin": "ADR_V2_REVIEW",
+            "source_content_checksum": "2c57f88bfb9b1a384df5de94839ecc5ef24fdc5774d26818d2d69fc39f3f407b"
+          },
+          {
+            "case_id": "main-046",
+            "operation": "evaluate",
+            "evidence_id": "kotobahub:lesson_content_blocks:8127d8df-b86a-5538-a101-3efe14d3fe92:en",
+            "before": 0,
+            "after": 1,
+            "reason": "Jawaban aktual memakai 読むことができます, sementara reference memakai 読めます. Sumber menjelaskan atau memperagakan verba kamus + ことができる untuk kemampuan, sehingga membantu menerima parafrasa yang sah; tidak boleh gain0 hanya karena skill primer potential_form.",
+            "origin": "ADR_V2_REVIEW",
+            "source_content_checksum": "ea4690b313b27b917e97838cabdd36bbde5d42cdc12cf65088d1936a29396679"
+          },
+          {
+            "case_id": "main-046",
+            "operation": "evaluate",
+            "evidence_id": "kotobahub:skills:492bbb14-80a6-52ef-8b8c-fc791563c246:en",
+            "before": 0,
+            "after": 1,
+            "reason": "Definisi kemampuan ことができる relevan langsung untuk konstruksi dalam jawaban yang dinilai. Beri gain1 sebagai evidence bentuk ekuivalen; definisi skill primer potential_form tetap evidence utama.",
+            "origin": "ADR_V2_REVIEW",
+            "source_content_checksum": "598a31a3d1068d2a12d96b6a34fd4814aefa5533f9b13dd13ce0dd2539a8d77f"
+          }
+        ]
+      }
     },
     {
       "case_id": "main-047",
@@ -1225,7 +1689,63 @@
           "researcher_additions_applied": 1,
           "researcher_additions_outside_runtime": []
         }
-      ]
+      ],
+      "qrels_review_v2": {
+        "prior_case_sha256": "3dcc144cee322cdfeef2deda808f68f94e74dbf7c4b9856dd418a36332ed24fb",
+        "status": "PENDING_RESEARCHER_QRELS_REVIEW",
+        "changes": [
+          {
+            "case_id": "main-047",
+            "operation": "evaluate",
+            "evidence_id": "kotobahub:lesson_content_blocks:6665939a-bb64-5c34-a44e-cbfcfaa6991c:id",
+            "before": 0,
+            "after": 1,
+            "reason": "Jawaban aktual 五十メートル泳げます memakai bentuk potensial sebagai padanan 泳ぐことができます. Penjelasan konjugasi atau contoh potensial merupakan evidence pendukung bentuk yang dinilai, walaupun skill primer koto_ga_dekiru; gain0 berbasis nama skill tidak sesuai isi.",
+            "origin": "ADR_V2_REVIEW",
+            "source_content_checksum": "fe2326ad274fca4b756ebcb02c3c3c488bbd97821d27f5fa3bea575c77e4b571"
+          },
+          {
+            "case_id": "main-047",
+            "operation": "evaluate",
+            "evidence_id": "kotobahub:lesson_content_blocks:d8aafeab-d472-5a2d-b03b-1ee50e54fb0d:id",
+            "before": 0,
+            "after": 1,
+            "reason": "Jawaban aktual 五十メートル泳げます memakai bentuk potensial sebagai padanan 泳ぐことができます. Penjelasan konjugasi atau contoh potensial merupakan evidence pendukung bentuk yang dinilai, walaupun skill primer koto_ga_dekiru; gain0 berbasis nama skill tidak sesuai isi.",
+            "origin": "ADR_V2_REVIEW",
+            "source_content_checksum": "d71173df6a57f25d2efea7e9716968a9b598b78227df7c7df9520d26b9ce0dd2"
+          },
+          {
+            "case_id": "main-047",
+            "operation": "evaluate",
+            "evidence_id": "kotobahub:lesson_content_blocks:b83172de-ef19-5810-9420-8ec42044d51c:id",
+            "before": 0,
+            "after": 1,
+            "reason": "Jawaban aktual 五十メートル泳げます memakai bentuk potensial sebagai padanan 泳ぐことができます. Penjelasan konjugasi atau contoh potensial merupakan evidence pendukung bentuk yang dinilai, walaupun skill primer koto_ga_dekiru; gain0 berbasis nama skill tidak sesuai isi.",
+            "origin": "ADR_V2_REVIEW",
+            "source_content_checksum": "07ab101827f38f402a6f0b76bdb76124c8f3b1b14ef13f0c73454b11825c1371"
+          },
+          {
+            "case_id": "main-047",
+            "operation": "evaluate",
+            "evidence_id": "kotobahub:lesson_content_blocks:1d5ee6ee-b725-5ce5-b26a-69299d47d6b3:id",
+            "before": 0,
+            "after": 1,
+            "reason": "Jawaban aktual 五十メートル泳げます memakai bentuk potensial sebagai padanan 泳ぐことができます. Penjelasan konjugasi atau contoh potensial merupakan evidence pendukung bentuk yang dinilai, walaupun skill primer koto_ga_dekiru; gain0 berbasis nama skill tidak sesuai isi.",
+            "origin": "ADR_V2_REVIEW",
+            "source_content_checksum": "5655c8d457780c8cae7a069fd0fbe833a9fd5f599978e7f28d6f239aa63f6e38"
+          },
+          {
+            "case_id": "main-047",
+            "operation": "evaluate",
+            "evidence_id": "kotobahub:skills:e755a88e-6c78-5c96-9337-486e6da43760:id",
+            "before": 0,
+            "after": 1,
+            "reason": "Definisi bentuk potensial menjelaskan kemampuan dalam jawaban 泳げます; diperlukan sebagai pendukung kesetaraan dengan ことができる, bukan target skill baru.",
+            "origin": "ADR_V2_REVIEW",
+            "source_content_checksum": "998a1d70389cdf96903c9b21604c5c4091583bd66e43daaed32b1126d8861f9d"
+          }
+        ]
+      }
     },
     {
       "case_id": "main-048",
@@ -1683,7 +2203,23 @@
           "researcher_additions_applied": 1,
           "researcher_additions_outside_runtime": []
         }
-      ]
+      ],
+      "qrels_review_v2": {
+        "prior_case_sha256": "bfaa193e9ff74c0503633af24730603c4cc1461ec89b1bb361da9a549237ee97",
+        "status": "PENDING_RESEARCHER_QRELS_REVIEW",
+        "changes": [
+          {
+            "case_id": "main-063",
+            "operation": "evaluate",
+            "evidence_id": "kotobahub:skills:17fc8ef2-5ecc-5550-871c-d47d59413df6:id",
+            "before": 0,
+            "after": 1,
+            "reason": "Definisi 貰う, bacaan もらう, berarti menerima/menerima pemberian dan membantu menilai predikat aktual もらいました. Keberadaannya melalui chunk eligible sah; level leksikal sumber tidak menggantikan filter level chunk.",
+            "origin": "ADR_V2_REVIEW",
+            "source_content_checksum": "96d27122d8998724cc4a07681f907a82eb8fe1270669d12010ccc253d4d006d7"
+          }
+        ]
+      }
     },
     {
       "case_id": "main-064",
@@ -1895,7 +2431,23 @@
           "researcher_additions_applied": 2,
           "researcher_additions_outside_runtime": []
         }
-      ]
+      ],
+      "qrels_review_v2": {
+        "prior_case_sha256": "e8d0c811776def81826428b1f96106f31c834b3dfde782342991e5ec7a26cfc9",
+        "status": "PENDING_RESEARCHER_QRELS_REVIEW",
+        "changes": [
+          {
+            "case_id": "main-071",
+            "operation": "evaluate",
+            "evidence_id": "kotobahub:skills:c2ebe9e4-d58c-5c86-84e3-7eadc40b97c5:en",
+            "before": 0,
+            "after": 1,
+            "reason": "Teks menyatakan まだ dengan predikat negatif dapat berarti belum. Ini langsung mendukung pembedaan sudah/belum atau perbaikan akhiran positif setelah mada. Perbedaan nama skill still_yet_mada dari not_yet_mada_te_imasen tidak menghapus relevansi isi; gain1 karena tidak menjelaskan lengkap pembentukan ていません.",
+            "origin": "ADR_V2_REVIEW",
+            "source_content_checksum": "12cb1110e3c9edb696507c8e45000f4f591fd7c09d09940e5a91267cfdf5cedc"
+          }
+        ]
+      }
     },
     {
       "case_id": "main-072",
@@ -1921,7 +2473,53 @@
           "researcher_additions_applied": 2,
           "researcher_additions_outside_runtime": []
         }
-      ]
+      ],
+      "qrels_review_v2": {
+        "prior_case_sha256": "ba96cee3e880499f814143feb52daf21dade11c9a907ee2c047bf4f6f99ef28c",
+        "status": "PENDING_RESEARCHER_QRELS_REVIEW",
+        "changes": [
+          {
+            "case_id": "main-072",
+            "operation": "evaluate",
+            "evidence_id": "kotobahub:skills:c2ebe9e4-d58c-5c86-84e3-7eadc40b97c5:id",
+            "before": 0,
+            "after": 1,
+            "reason": "Teks menyatakan まだ dengan predikat negatif dapat berarti belum. Ini langsung mendukung pembedaan sudah/belum atau perbaikan akhiran positif setelah mada. Perbedaan nama skill still_yet_mada dari not_yet_mada_te_imasen tidak menghapus relevansi isi; gain1 karena tidak menjelaskan lengkap pembentukan ていません.",
+            "origin": "ADR_V2_REVIEW",
+            "source_content_checksum": "288244fbfbad5ee989ceb86903950901885e344cadc2d1d727fe8cb9a7013065"
+          },
+          {
+            "case_id": "main-072",
+            "operation": "evaluate",
+            "evidence_id": "kotobahub:lesson_content_blocks:15c9af1a-cc60-570c-a427-4d924cb88c0f:id",
+            "before": 0,
+            "after": 1,
+            "reason": "Aturan もう + lampau = sudah membantu membuktikan jawaban もうメールを送りました telah membalik belum menjadi sudah. Relevansi juga mencakup diagnosis jawaban salah, bukan hanya konstruksi reference.",
+            "origin": "ADR_V2_REVIEW",
+            "source_content_checksum": "a8f73c63af54403a10d919a0fb4cc85f022d7168ebc02466b7f7134a0b5a2889"
+          },
+          {
+            "case_id": "main-072",
+            "operation": "evaluate",
+            "evidence_id": "kotobahub:skills:3c32aa54-bf76-5fb0-91fb-9d13667ccf6b:id",
+            "before": 0,
+            "after": 1,
+            "reason": "Definisi もう untuk tindakan sudah terjadi menjelaskan predikat aktual yang berlawanan dengan sumber belum mengirim. Gain1 sebagai pembanding diagnostik terhadap skill primer not_yet.",
+            "origin": "ADR_V2_REVIEW",
+            "source_content_checksum": "96c13579d74a719c0bbf80b637dd2e0ae54fb47ebf3d5b3d4feb2b861e8a3977"
+          },
+          {
+            "case_id": "main-072",
+            "operation": "evaluate",
+            "evidence_id": "kotobahub:lesson_content_blocks:4f75e997-97e4-5f33-bbcf-830b896c158e:id",
+            "before": 0,
+            "after": 1,
+            "reason": "Contoh もうしゅくだいをしました beserta terjemahan sudah menunjukkan もう + lampau afirmatif, setara dengan definisi dan aturan yang dikoreksi ADR. Membantu mendiagnosis bahwa jawaban もうメールを送りました membalik belum menjadi sudah.",
+            "origin": "AI_ASSISTED_EQUIVALENT_SOURCE_AUDIT",
+            "source_content_checksum": "38bfeb8694bf952b9d1012ef392e9d572710c7ada30e9d43e4dd95a27a85f78b"
+          }
+        ]
+      }
     },
     {
       "case_id": "main-073",
@@ -2153,7 +2751,43 @@
           "researcher_additions_applied": 2,
           "researcher_additions_outside_runtime": []
         }
-      ]
+      ],
+      "qrels_review_v2": {
+        "prior_case_sha256": "ef72a5bdcd1bb4623bb4ce7d1dfbec2a03eb17df6a56d5bbe1ac5ef1260e8d24",
+        "status": "PENDING_RESEARCHER_QRELS_REVIEW",
+        "changes": [
+          {
+            "case_id": "main-080",
+            "operation": "evaluate",
+            "evidence_id": "kotobahub:skills:2b217cbc-9d86-50e2-918e-4baafa9eaf04:id",
+            "before": 0,
+            "after": 1,
+            "reason": "Kosakata 後で, bacaan あとで dan arti later/afterwards atau nanti/sesudahnya, membantu mengidentifikasi makna urutan yang menjadi target/pembanding aktual. Definisi kosakata mendukung makna, tetapi bukan aturan lengkap sambungan verba; gain1, bukan gain2.",
+            "origin": "ADR_V2_REVIEW",
+            "source_content_checksum": "62e82572566375afa96bf59d6aeb1dff0687fba51dd0989073b5662f48b94ad5"
+          },
+          {
+            "case_id": "main-080",
+            "operation": "evaluate",
+            "evidence_id": "kotobahub:lesson_content_blocks:16db3644-6fae-5b89-a9f0-822c3a9e1ea9:id",
+            "before": 0,
+            "after": 1,
+            "reason": "Bagian 後で menjelaskan atau memperagakan makna nanti/sesudahnya, setara dengan dukungan leksikal yang dikoreksi ADR. Mendukung identifikasi makna urutan, tanpa menggantikan aturan lengkap verba lampau + 後で atau pembeda たところだ.",
+            "origin": "AI_ASSISTED_EQUIVALENT_SOURCE_AUDIT",
+            "source_content_checksum": "bb2b6e072f6f388054f466e39028b41bee7b18f9eacfa5b55249e9b75b065550"
+          },
+          {
+            "case_id": "main-080",
+            "operation": "evaluate",
+            "evidence_id": "kotobahub:lesson_content_blocks:3aa9fccc-1569-58e6-bc2d-fa3856439206:id",
+            "before": 0,
+            "after": 1,
+            "reason": "Bagian 後で menjelaskan atau memperagakan makna nanti/sesudahnya, setara dengan dukungan leksikal yang dikoreksi ADR. Mendukung identifikasi makna urutan, tanpa menggantikan aturan lengkap verba lampau + 後で atau pembeda たところだ.",
+            "origin": "AI_ASSISTED_EQUIVALENT_SOURCE_AUDIT",
+            "source_content_checksum": "f85d41545f69083124a7f48888e62ef5d2aa234abd70e20c9c2e4ae85aebeab8"
+          }
+        ]
+      }
     },
     {
       "case_id": "main-081",
@@ -2641,7 +3275,53 @@
           "researcher_additions_applied": 2,
           "researcher_additions_outside_runtime": []
         }
-      ]
+      ],
+      "qrels_review_v2": {
+        "prior_case_sha256": "74c3d86bfca3e8e42a263397744e172bdf44d28a21bf0bbf0484e622c109a04e",
+        "status": "PENDING_RESEARCHER_QRELS_REVIEW",
+        "changes": [
+          {
+            "case_id": "main-093",
+            "operation": "normalize",
+            "evidence_id": "kotobahub:skills:c2ebe9e4-d58c-5c86-84e3-7eadc40b97c5:en",
+            "before": 0,
+            "after": 1,
+            "reason": "Teks menyatakan まだ dengan predikat negatif dapat berarti belum. Ini langsung mendukung pembedaan sudah/belum atau perbaikan akhiran positif setelah mada. Perbedaan nama skill still_yet_mada dari not_yet_mada_te_imasen tidak menghapus relevansi isi; gain1 karena tidak menjelaskan lengkap pembentukan ていません.",
+            "origin": "ADR_V2_REVIEW",
+            "source_content_checksum": "12cb1110e3c9edb696507c8e45000f4f591fd7c09d09940e5a91267cfdf5cedc"
+          },
+          {
+            "case_id": "main-093",
+            "operation": "normalize",
+            "evidence_id": "kotobahub:skills:c2ebe9e4-d58c-5c86-84e3-7eadc40b97c5:id",
+            "before": 0,
+            "after": 1,
+            "reason": "Teks menyatakan まだ dengan predikat negatif dapat berarti belum. Ini langsung mendukung pembedaan sudah/belum atau perbaikan akhiran positif setelah mada. Perbedaan nama skill still_yet_mada dari not_yet_mada_te_imasen tidak menghapus relevansi isi; gain1 karena tidak menjelaskan lengkap pembentukan ていません.",
+            "origin": "ADR_V2_REVIEW",
+            "source_content_checksum": "288244fbfbad5ee989ceb86903950901885e344cadc2d1d727fe8cb9a7013065"
+          },
+          {
+            "case_id": "main-093",
+            "operation": "recommend",
+            "evidence_id": "kotobahub:skills:c2ebe9e4-d58c-5c86-84e3-7eadc40b97c5:en",
+            "before": 0,
+            "after": 1,
+            "reason": "Teks menyatakan まだ dengan predikat negatif dapat berarti belum. Ini langsung mendukung pembedaan sudah/belum atau perbaikan akhiran positif setelah mada. Perbedaan nama skill still_yet_mada dari not_yet_mada_te_imasen tidak menghapus relevansi isi; gain1 karena tidak menjelaskan lengkap pembentukan ていません.",
+            "origin": "ADR_V2_REVIEW",
+            "source_content_checksum": "12cb1110e3c9edb696507c8e45000f4f591fd7c09d09940e5a91267cfdf5cedc"
+          },
+          {
+            "case_id": "main-093",
+            "operation": "recommend",
+            "evidence_id": "kotobahub:skills:c2ebe9e4-d58c-5c86-84e3-7eadc40b97c5:id",
+            "before": 0,
+            "after": 1,
+            "reason": "Teks menyatakan まだ dengan predikat negatif dapat berarti belum. Ini langsung mendukung pembedaan sudah/belum atau perbaikan akhiran positif setelah mada. Perbedaan nama skill still_yet_mada dari not_yet_mada_te_imasen tidak menghapus relevansi isi; gain1 karena tidak menjelaskan lengkap pembentukan ていません.",
+            "origin": "ADR_V2_REVIEW",
+            "source_content_checksum": "288244fbfbad5ee989ceb86903950901885e344cadc2d1d727fe8cb9a7013065"
+          }
+        ]
+      }
     },
     {
       "case_id": "main-094",
@@ -3295,7 +3975,133 @@
           "researcher_additions_applied": 2,
           "researcher_additions_outside_runtime": []
         }
-      ]
+      ],
+      "qrels_review_v2": {
+        "prior_case_sha256": "4b34c4b8d37c62360433296642f3ff553038be72a38f468ae9319cb4051df28e",
+        "status": "PENDING_RESEARCHER_QRELS_REVIEW",
+        "changes": [
+          {
+            "case_id": "main-110",
+            "operation": "normalize",
+            "evidence_id": "kotobahub:skills:2b217cbc-9d86-50e2-918e-4baafa9eaf04:en",
+            "before": 0,
+            "after": 1,
+            "reason": "Kosakata 後で, bacaan あとで dan arti later/afterwards atau nanti/sesudahnya, membantu mengidentifikasi makna urutan yang menjadi target/pembanding aktual. Definisi kosakata mendukung makna, tetapi bukan aturan lengkap sambungan verba; gain1, bukan gain2.",
+            "origin": "ADR_V2_REVIEW",
+            "source_content_checksum": "318d3dcb53a3561006772229e43354d68a402227f354b126cc7672acf5fd7de0"
+          },
+          {
+            "case_id": "main-110",
+            "operation": "normalize",
+            "evidence_id": "kotobahub:skills:2b217cbc-9d86-50e2-918e-4baafa9eaf04:id",
+            "before": 0,
+            "after": 1,
+            "reason": "Kosakata 後で, bacaan あとで dan arti later/afterwards atau nanti/sesudahnya, membantu mengidentifikasi makna urutan yang menjadi target/pembanding aktual. Definisi kosakata mendukung makna, tetapi bukan aturan lengkap sambungan verba; gain1, bukan gain2.",
+            "origin": "ADR_V2_REVIEW",
+            "source_content_checksum": "62e82572566375afa96bf59d6aeb1dff0687fba51dd0989073b5662f48b94ad5"
+          },
+          {
+            "case_id": "main-110",
+            "operation": "recommend",
+            "evidence_id": "kotobahub:skills:2b217cbc-9d86-50e2-918e-4baafa9eaf04:en",
+            "before": 0,
+            "after": 1,
+            "reason": "Kosakata 後で, bacaan あとで dan arti later/afterwards atau nanti/sesudahnya, membantu mengidentifikasi makna urutan yang menjadi target/pembanding aktual. Definisi kosakata mendukung makna, tetapi bukan aturan lengkap sambungan verba; gain1, bukan gain2.",
+            "origin": "ADR_V2_REVIEW",
+            "source_content_checksum": "318d3dcb53a3561006772229e43354d68a402227f354b126cc7672acf5fd7de0"
+          },
+          {
+            "case_id": "main-110",
+            "operation": "recommend",
+            "evidence_id": "kotobahub:skills:2b217cbc-9d86-50e2-918e-4baafa9eaf04:id",
+            "before": 0,
+            "after": 1,
+            "reason": "Kosakata 後で, bacaan あとで dan arti later/afterwards atau nanti/sesudahnya, membantu mengidentifikasi makna urutan yang menjadi target/pembanding aktual. Definisi kosakata mendukung makna, tetapi bukan aturan lengkap sambungan verba; gain1, bukan gain2.",
+            "origin": "ADR_V2_REVIEW",
+            "source_content_checksum": "62e82572566375afa96bf59d6aeb1dff0687fba51dd0989073b5662f48b94ad5"
+          },
+          {
+            "case_id": "main-110",
+            "operation": "normalize",
+            "evidence_id": "kotobahub:lesson_content_blocks:16db3644-6fae-5b89-a9f0-822c3a9e1ea9:en",
+            "before": 0,
+            "after": 1,
+            "reason": "Bagian 後で menjelaskan atau memperagakan makna nanti/sesudahnya, setara dengan dukungan leksikal yang dikoreksi ADR. Mendukung identifikasi makna urutan, tanpa menggantikan aturan lengkap verba lampau + 後で atau pembeda たところだ.",
+            "origin": "AI_ASSISTED_EQUIVALENT_SOURCE_AUDIT",
+            "source_content_checksum": "33ac9db97c2bfa8df648711569ef5206c152c9944bf062127d961dc8bca21a69"
+          },
+          {
+            "case_id": "main-110",
+            "operation": "normalize",
+            "evidence_id": "kotobahub:lesson_content_blocks:16db3644-6fae-5b89-a9f0-822c3a9e1ea9:id",
+            "before": 0,
+            "after": 1,
+            "reason": "Bagian 後で menjelaskan atau memperagakan makna nanti/sesudahnya, setara dengan dukungan leksikal yang dikoreksi ADR. Mendukung identifikasi makna urutan, tanpa menggantikan aturan lengkap verba lampau + 後で atau pembeda たところだ.",
+            "origin": "AI_ASSISTED_EQUIVALENT_SOURCE_AUDIT",
+            "source_content_checksum": "bb2b6e072f6f388054f466e39028b41bee7b18f9eacfa5b55249e9b75b065550"
+          },
+          {
+            "case_id": "main-110",
+            "operation": "recommend",
+            "evidence_id": "kotobahub:lesson_content_blocks:16db3644-6fae-5b89-a9f0-822c3a9e1ea9:en",
+            "before": 0,
+            "after": 1,
+            "reason": "Bagian 後で menjelaskan atau memperagakan makna nanti/sesudahnya, setara dengan dukungan leksikal yang dikoreksi ADR. Mendukung identifikasi makna urutan, tanpa menggantikan aturan lengkap verba lampau + 後で atau pembeda たところだ.",
+            "origin": "AI_ASSISTED_EQUIVALENT_SOURCE_AUDIT",
+            "source_content_checksum": "33ac9db97c2bfa8df648711569ef5206c152c9944bf062127d961dc8bca21a69"
+          },
+          {
+            "case_id": "main-110",
+            "operation": "recommend",
+            "evidence_id": "kotobahub:lesson_content_blocks:16db3644-6fae-5b89-a9f0-822c3a9e1ea9:id",
+            "before": 0,
+            "after": 1,
+            "reason": "Bagian 後で menjelaskan atau memperagakan makna nanti/sesudahnya, setara dengan dukungan leksikal yang dikoreksi ADR. Mendukung identifikasi makna urutan, tanpa menggantikan aturan lengkap verba lampau + 後で atau pembeda たところだ.",
+            "origin": "AI_ASSISTED_EQUIVALENT_SOURCE_AUDIT",
+            "source_content_checksum": "bb2b6e072f6f388054f466e39028b41bee7b18f9eacfa5b55249e9b75b065550"
+          },
+          {
+            "case_id": "main-110",
+            "operation": "normalize",
+            "evidence_id": "kotobahub:lesson_content_blocks:3aa9fccc-1569-58e6-bc2d-fa3856439206:en",
+            "before": 0,
+            "after": 1,
+            "reason": "Bagian 後で menjelaskan atau memperagakan makna nanti/sesudahnya, setara dengan dukungan leksikal yang dikoreksi ADR. Mendukung identifikasi makna urutan, tanpa menggantikan aturan lengkap verba lampau + 後で atau pembeda たところだ.",
+            "origin": "AI_ASSISTED_EQUIVALENT_SOURCE_AUDIT",
+            "source_content_checksum": "6bc94d12d874d5bf20092d600205fcc583bf9b6f683302de17431da08d41331f"
+          },
+          {
+            "case_id": "main-110",
+            "operation": "normalize",
+            "evidence_id": "kotobahub:lesson_content_blocks:3aa9fccc-1569-58e6-bc2d-fa3856439206:id",
+            "before": 0,
+            "after": 1,
+            "reason": "Bagian 後で menjelaskan atau memperagakan makna nanti/sesudahnya, setara dengan dukungan leksikal yang dikoreksi ADR. Mendukung identifikasi makna urutan, tanpa menggantikan aturan lengkap verba lampau + 後で atau pembeda たところだ.",
+            "origin": "AI_ASSISTED_EQUIVALENT_SOURCE_AUDIT",
+            "source_content_checksum": "f85d41545f69083124a7f48888e62ef5d2aa234abd70e20c9c2e4ae85aebeab8"
+          },
+          {
+            "case_id": "main-110",
+            "operation": "recommend",
+            "evidence_id": "kotobahub:lesson_content_blocks:3aa9fccc-1569-58e6-bc2d-fa3856439206:en",
+            "before": 0,
+            "after": 1,
+            "reason": "Bagian 後で menjelaskan atau memperagakan makna nanti/sesudahnya, setara dengan dukungan leksikal yang dikoreksi ADR. Mendukung identifikasi makna urutan, tanpa menggantikan aturan lengkap verba lampau + 後で atau pembeda たところだ.",
+            "origin": "AI_ASSISTED_EQUIVALENT_SOURCE_AUDIT",
+            "source_content_checksum": "6bc94d12d874d5bf20092d600205fcc583bf9b6f683302de17431da08d41331f"
+          },
+          {
+            "case_id": "main-110",
+            "operation": "recommend",
+            "evidence_id": "kotobahub:lesson_content_blocks:3aa9fccc-1569-58e6-bc2d-fa3856439206:id",
+            "before": 0,
+            "after": 1,
+            "reason": "Bagian 後で menjelaskan atau memperagakan makna nanti/sesudahnya, setara dengan dukungan leksikal yang dikoreksi ADR. Mendukung identifikasi makna urutan, tanpa menggantikan aturan lengkap verba lampau + 後で atau pembeda たところだ.",
+            "origin": "AI_ASSISTED_EQUIVALENT_SOURCE_AUDIT",
+            "source_content_checksum": "f85d41545f69083124a7f48888e62ef5d2aa234abd70e20c9c2e4ae85aebeab8"
+          }
+        ]
+      }
     },
     {
       "case_id": "main-111",
@@ -3589,7 +4395,53 @@
           "researcher_additions_applied": 2,
           "researcher_additions_outside_runtime": []
         }
-      ]
+      ],
+      "qrels_review_v2": {
+        "prior_case_sha256": "5ec34be045a40b066879ef28ad972008fe30567315d132fa6f6de32f54e98e3b",
+        "status": "PENDING_RESEARCHER_QRELS_REVIEW",
+        "changes": [
+          {
+            "case_id": "main-117",
+            "operation": "normalize",
+            "evidence_id": "kotobahub:lesson_content_blocks:49cb61d9-88ed-54b7-8fca-6eafffe1aeb4:en",
+            "before": 1,
+            "after": 0,
+            "reason": "Contoh hanya menyatakan berjalan ke stasiun atau berlari mendekati pembicara, tanpa perubahan temporal. Note normalize secara eksplisit mengecualikan gerak fisik dan meminta perkembangan hingga sekarang versus mulai sekarang. Kesamaan akhiran saja tidak cukup untuk gain1 pada kebutuhan ini. Gain recommend tetap1 karena snapshot recommend independen hanya menyebut skill generik, tanpa batasan temporal dari note.",
+            "origin": "ADR_V2_REVIEW",
+            "source_content_checksum": "bd31338a1620dff08c7f5f3ac587bd31e62f202b83d8f7bd439d4ac22d7bba7e"
+          },
+          {
+            "case_id": "main-117",
+            "operation": "normalize",
+            "evidence_id": "kotobahub:lesson_content_blocks:49cb61d9-88ed-54b7-8fca-6eafffe1aeb4:id",
+            "before": 1,
+            "after": 0,
+            "reason": "Contoh hanya menyatakan berjalan ke stasiun atau berlari mendekati pembicara, tanpa perubahan temporal. Note normalize secara eksplisit mengecualikan gerak fisik dan meminta perkembangan hingga sekarang versus mulai sekarang. Kesamaan akhiran saja tidak cukup untuk gain1 pada kebutuhan ini. Gain recommend tetap1 karena snapshot recommend independen hanya menyebut skill generik, tanpa batasan temporal dari note.",
+            "origin": "ADR_V2_REVIEW",
+            "source_content_checksum": "f45cb05cd8a0acd8a26076a4fb66b3321d098895deaf18f54c29cd01d537efff"
+          },
+          {
+            "case_id": "main-117",
+            "operation": "normalize",
+            "evidence_id": "kotobahub:lesson_content_blocks:60641636-d036-57c3-a155-09e576f7f51a:en",
+            "before": 1,
+            "after": 0,
+            "reason": "Contoh hanya menyatakan berjalan ke stasiun atau berlari mendekati pembicara, tanpa perubahan temporal. Note normalize secara eksplisit mengecualikan gerak fisik dan meminta perkembangan hingga sekarang versus mulai sekarang. Kesamaan akhiran saja tidak cukup untuk gain1 pada kebutuhan ini. Gain recommend tetap1 karena snapshot recommend independen hanya menyebut skill generik, tanpa batasan temporal dari note.",
+            "origin": "ADR_V2_REVIEW",
+            "source_content_checksum": "d4fbc93ce0e8c4a4a6907e09089fcc45ec43a8141619a0ce7516c92c023945c0"
+          },
+          {
+            "case_id": "main-117",
+            "operation": "normalize",
+            "evidence_id": "kotobahub:lesson_content_blocks:60641636-d036-57c3-a155-09e576f7f51a:id",
+            "before": 1,
+            "after": 0,
+            "reason": "Contoh hanya menyatakan berjalan ke stasiun atau berlari mendekati pembicara, tanpa perubahan temporal. Note normalize secara eksplisit mengecualikan gerak fisik dan meminta perkembangan hingga sekarang versus mulai sekarang. Kesamaan akhiran saja tidak cukup untuk gain1 pada kebutuhan ini. Gain recommend tetap1 karena snapshot recommend independen hanya menyebut skill generik, tanpa batasan temporal dari note.",
+            "origin": "ADR_V2_REVIEW",
+            "source_content_checksum": "04c600b4231abc3b89625166753891ea9afc8a4d60c91bcd090fdf1203b3e5a9"
+          }
+        ]
+      }
     },
     {
       "case_id": "main-118",

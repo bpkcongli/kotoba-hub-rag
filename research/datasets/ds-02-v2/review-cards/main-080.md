@@ -16,6 +16,16 @@ Catatan ground truth ADR v1:
 
 REVISI: baru selesai mencuci menjadi baru mulai mencuci. Fase waktu kejadian utama berubah; usulkan meaning20/final49, bukan40/79. Urutan membereskan lalu menelepon balik tetap benar.
 
+## Revisi qrels setelah review ADR v2
+
+Status: PENDING review ulang qrels. Approval ground truth dan split diteruskan karena isinya tetap. [Review sebelum revisi](../qrels-review-before-revision.json) menyimpan keputusan dan hash asli; [rincian revisi](../qrels-revision.json) memuat asal koreksi dan checksum sumber. Gain berikut masih menunggu keputusan peneliti.
+
+- evaluate: [kotobahub:skills:2b217cbc-9d86-50e2-918e-4baafa9eaf04:id](../SOURCES.md#source-df1d37630a58795b0587), gain 0 -> 1. Kosakata 後で, bacaan あとで dan arti later/afterwards atau nanti/sesudahnya, membantu mengidentifikasi makna urutan yang menjadi target/pembanding aktual. Definisi kosakata mendukung makna, tetapi bukan aturan lengkap sambungan verba; gain1, bukan gain2. Asal: ADR_V2_REVIEW.
+
+- evaluate: [kotobahub:lesson_content_blocks:16db3644-6fae-5b89-a9f0-822c3a9e1ea9:id](../SOURCES.md#source-353750584c37ca89943f), gain 0 -> 1. Bagian 後で menjelaskan atau memperagakan makna nanti/sesudahnya, setara dengan dukungan leksikal yang dikoreksi ADR. Mendukung identifikasi makna urutan, tanpa menggantikan aturan lengkap verba lampau + 後で atau pembeda たところだ. Asal: AI_ASSISTED_EQUIVALENT_SOURCE_AUDIT.
+
+- evaluate: [kotobahub:lesson_content_blocks:3aa9fccc-1569-58e6-bc2d-fa3856439206:id](../SOURCES.md#source-3718a96ee7bf526683bd), gain 0 -> 1. Bagian 後で menjelaskan atau memperagakan makna nanti/sesudahnya, setara dengan dukungan leksikal yang dikoreksi ADR. Mendukung identifikasi makna urutan, tanpa menggantikan aturan lengkap verba lampau + 後で atau pembeda たところだ. Asal: AI_ASSISTED_EQUIVALENT_SOURCE_AUDIT.
+
 ## evaluate: input runtime
 
 ```json
@@ -117,13 +127,39 @@ Reference dan requirements berikut untuk evaluator. Reference soal dalam input d
 
 ### Qrels
 
-20 sumber dari 2 chunk eligible; 11 gain positif dan 9 gain 0. V1: 2 judgment; v2: 20. Seluruh gain v2 adalah usulan berbantuan AI yang menunggu adjudikasi peneliti. Lengkap secara universe bukan berarti sudah tervalidasi manusia.
+20 sumber dari 2 chunk eligible; 14 gain positif dan 6 gain 0. V1: 2 judgment; v2: 20. Seluruh gain v2 adalah usulan berbantuan AI yang menunggu adjudikasi peneliti. Lengkap secara universe bukan berarti sudah tervalidasi manusia.
 
 Gain 2 = definisi skill utama; gain 1 = evidence pendukung; gain 0 = sumber yang dinilai tidak membantu kebutuhan kasus ini. Alasan disusun dari isi sumber, bukan metadata lesson saja. Periksa juga sumber yang diberi 0. Sumber yang tidak tercantum tetap UNJUDGED (gain null), bukan otomatis 0. Guidance resmi terpisah dari denominator silabus.
 
 Filter aktual dan daftar source/chunk lengkap: [qrels-universes.json](../qrels-universes.json). Evaluate memakai locale ID dan skill utama soal. Sumber pendamping yang berada di chunk eligible tetap dinilai menurut kebutuhan isi kasus.
 
 #### Evidence gain positif
+
+##### Gain 1: kotobahub:lesson_content_blocks:16db3644-6fae-5b89-a9f0-822c3a9e1ea9:id
+
+Revisi qrels v2, menunggu review ulang peneliti. Bagian 後で menjelaskan atau memperagakan makna nanti/sesudahnya, setara dengan dukungan leksikal yang dikoreksi ADR. Mendukung identifikasi makna urutan, tanpa menggantikan aturan lengkap verba lampau + 後で atau pembeda たところだ.
+
+Sumber ID, lesson after-before-and-order-of-actions; checksum bb2b6e072f6f388054f466e39028b41bee7b18f9eacfa5b55249e9b75b065550. [Katalog sumber](../SOURCES.md#source-353750584c37ca89943f).
+
+```json
+{
+  "japaneseSentence": "<p>今は忙しいです。後で電話します。</p>",
+  "translation": "<p>Sekarang saya sibuk. Saya akan menelepon nanti.</p>"
+}
+```
+
+##### Gain 1: kotobahub:lesson_content_blocks:3aa9fccc-1569-58e6-bc2d-fa3856439206:id
+
+Revisi qrels v2, menunggu review ulang peneliti. Bagian 後で menjelaskan atau memperagakan makna nanti/sesudahnya, setara dengan dukungan leksikal yang dikoreksi ADR. Mendukung identifikasi makna urutan, tanpa menggantikan aturan lengkap verba lampau + 後で atau pembeda たところだ.
+
+Sumber ID, lesson after-before-and-order-of-actions; checksum f85d41545f69083124a7f48888e62ef5d2aa234abd70e20c9c2e4ae85aebeab8. [Katalog sumber](../SOURCES.md#source-3718a96ee7bf526683bd).
+
+```json
+{
+  "body": "<p>Jika digunakan sendiri, 後で, dibaca あとで, berarti nanti. Titik waktunya dipahami dari konteks; waktunya tidak disebutkan secara pasti. 最後, dibaca さいご, berarti akhir atau bagian terakhir. Gunakan 最後に untuk memperkenalkan langkah terakhir: kata bendanya adalah 最後 dan に menghubungkannya dengan petunjuk.</p>",
+  "title": "Nanti dan langkah terakhir"
+}
+```
 
 ##### Gain 1: kotobahub:lesson_content_blocks:3ff8ea53-c587-52a0-a038-9ba3c0182df6:id
 
@@ -246,6 +282,45 @@ Sumber ID, lesson after-before-and-order-of-actions; checksum 2be2467958d90f2a5a
 }
 ```
 
+##### Gain 1: kotobahub:skills:2b217cbc-9d86-50e2-918e-4baafa9eaf04:id
+
+Revisi qrels v2, menunggu review ulang peneliti. Kosakata 後で, bacaan あとで dan arti later/afterwards atau nanti/sesudahnya, membantu mengidentifikasi makna urutan yang menjadi target/pembanding aktual. Definisi kosakata mendukung makna, tetapi bukan aturan lengkap sambungan verba; gain1, bukan gain2.
+
+Sumber ID, lesson after-before-and-order-of-actions; checksum 62e82572566375afa96bf59d6aeb1dff0687fba51dd0989073b5662f48b94ad5. [Katalog sumber](../SOURCES.md#source-df1d37630a58795b0587).
+
+```json
+{
+  "canonical": {
+    "vocabulary": {
+      "fields": [],
+      "readings": [
+        "あとで"
+      ],
+      "priorityTags": [],
+      "partsOfSpeech": [
+        "expressions (phrases, clauses, etc.)",
+        "adverb (fukushi)"
+      ],
+      "primarySpelling": "後で",
+      "alternateSpellings": [],
+      "jlptSignalCandidates": []
+    }
+  },
+  "canonical_language": "JA with source EN metadata",
+  "localized": {
+    "title": "後で",
+    "description": "Kenali kosakata 後で beserta arti inti dan cara membacanya.",
+    "vocabulary": {
+      "glosses": [
+        "nanti",
+        "sesudahnya"
+      ]
+    }
+  },
+  "localized_language": "ID"
+}
+```
+
 ##### Gain 1: kotobahub:skills:77cf43e6-53df-5080-a69a-d12b15a66acf:id
 
 Usulan v2 menunggu adjudikasi peneliti. Definisi skill pendamping n4_atode menjadi pembanding atau prasyarat, bukan target utama operasi ini: Definisi skill Atode: After an action or event, using verbた + あとで or nounのあとで.. Identitas fungsi berasal dari isi definisi skill ini.
@@ -312,12 +387,9 @@ Teks asli tersedia melalui tautan tiap sumber. Semua baris berikut adalah keputu
 
 | Sumber | Alasan usulan gain 0 |
 | --- | --- |
-| [kotobahub:lesson_content_blocks:16db3644-6fae-5b89-a9f0-822c3a9e1ea9:id](../SOURCES.md#source-353750584c37ca89943f) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas lexical, bukan fungsi skill yang diperlukan pada operasi ini: Contoh pemakaian kosakata: 今は忙しいです。後で電話します。 Cakupan grammar target tidak ditetapkan dari metadata lesson. |
-| [kotobahub:lesson_content_blocks:3aa9fccc-1569-58e6-bc2d-fa3856439206:id](../SOURCES.md#source-3718a96ee7bf526683bd) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas lexical, bukan fungsi skill yang diperlukan pada operasi ini: Later and the final step. Penjelasan makna/pemakaian kosakata: Used on its own, 後で, read あとで, means later. The context supplies the starting point; it gives no exact time. 最後, read さいご, means the end or last part. Use 最後に to introduce the final step: the noun is 最後 and に connects it to the instruction. Cakupan grammar target tidak ditetapkan dari metadata lesson. |
 | [kotobahub:lesson_content_blocks:4df90d54-fcc7-57d9-8770-b04c46bf8a3c:id](../SOURCES.md#source-8533ba95963f679e3c59) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_request_te_kudasai, bukan fungsi skill yang diperlukan pada operasi ini: Contoh Jepang memperagakan n5_request_te_kudasai. Isi yang ditinjau: 最後に、名前を書いてください。 |
 | [kotobahub:lesson_content_blocks:7fdd5ed2-b2dd-5f50-9845-29cf0e1d6aa0:id](../SOURCES.md#source-5759aac0939d1ca24ffd) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas lexical, bukan fungsi skill yang diperlukan pada operasi ini: First, then next. Penjelasan makna/pemakaian kosakata: まず, also written 先ず and read まず, means first or to begin with. It introduces the first step, rather than a ranking. 次に, read つぎに, introduces the next step and connects it to the one already described. Cakupan grammar target tidak ditetapkan dari metadata lesson. |
 | [kotobahub:lesson_content_blocks:bc01dd1c-0fb9-5dd9-b513-6b1b42c0d6ae:id](../SOURCES.md#source-e5f1e4b673153f0b8444) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas lexical, bukan fungsi skill yang diperlukan pada operasi ini: Contoh pemakaian kosakata: まず、旅行の日を決めます。次に、ホテルを予約します。 Cakupan grammar target tidak ditetapkan dari metadata lesson. |
-| [kotobahub:skills:2b217cbc-9d86-50e2-918e-4baafa9eaf04:id](../SOURCES.md#source-df1d37630a58795b0587) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_ordering_vocab_atode, bukan fungsi skill yang diperlukan pada operasi ini: Definisi kosakata 後で: later (on); afterwards. Identitas fungsi berasal dari isi definisi skill ini. |
 | [kotobahub:skills:2de74dbb-2342-576d-8727-7dd20e773b4a:id](../SOURCES.md#source-8741b3a8e8e73f279ca1) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_ordering_vocab_mazu, bukan fungsi skill yang diperlukan pada operasi ini: Definisi kosakata 先ず: first (of all); firstly; to begin with. Identitas fungsi berasal dari isi definisi skill ini. |
 | [kotobahub:skills:d860fc02-1fb1-5da5-99bb-0168e72c0e2f:id](../SOURCES.md#source-03f2a0cd417c6a3079da) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_ordering_vocab_saigo, bukan fungsi skill yang diperlukan pada operasi ini: Definisi kosakata 最後: end; conclusion; last. Identitas fungsi berasal dari isi definisi skill ini. |
 | [kotobahub:skills:f208bee4-2f16-5880-a7ce-3c6b4cd7527e:id](../SOURCES.md#source-1cec18e350d601f5c210) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_ordering_vocab_tsugini, bukan fungsi skill yang diperlukan pada operasi ini: Definisi kosakata 次に: next; then; after that. Identitas fungsi berasal dari isi definisi skill ini. |

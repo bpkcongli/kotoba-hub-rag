@@ -46,6 +46,15 @@ export function renderCard(item, resolution, universes, sourceMap) {
   const e = item.evaluation;
   let text = `# ${item.case_id} (DS-02 v2)\n\nStatus: PENDING review peneliti. Use case: ${e.use_case}; complexity: ${e.complexity}; level/locale: ${e.level}/${e.locale}.\n\nFamily: ${item.family_id}. Primary: ${e.primary_eligibility_status}.\n\nAlasan complexity: ${e.complexity_rationale}\n\n[Indeks review](../REVIEW.md) | [Keputusan v2](../review.json) | [Review ADR v1](../prior-review.json) | [Jejak revisi](../revisions.json)\n\n## Tanggapan review sebelumnya\n\n${resolution.ground_truth_response}\n\nCatatan ground truth ADR v1:\n\n${resolution.researcher_ground_truth_note}\n`;
 
+  if (resolution.qrels_review_v2) {
+    text +=
+      '\n## Revisi qrels setelah review ADR v2\n\nStatus: PENDING review ulang qrels. Approval ground truth dan split diteruskan karena isinya tetap. [Review sebelum revisi](../qrels-review-before-revision.json) menyimpan keputusan dan hash asli; [rincian revisi](../qrels-revision.json) memuat asal koreksi dan checksum sumber. Gain berikut masih menunggu keputusan peneliti.\n';
+
+    for (const row of resolution.qrels_review_v2.changes) {
+      text += `\n- ${row.operation}: [${row.evidence_id}](../SOURCES.md#${sourceAnchor(row.evidence_id)}), gain ${row.before} -> ${row.after}. ${row.reason} Asal: ${row.origin}.\n`;
+    }
+  }
+
   for (const [index, child] of item.runtime_input.operations.entries()) {
     const label = e.operations[index];
     const scope = universes.entries.find(

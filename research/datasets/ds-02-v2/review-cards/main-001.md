@@ -16,6 +16,14 @@ Catatan ground truth ADR v1:
 
 Latihan predikat adjektiva-i harus mempertahankan い, tanpa な/だ tambahan; bentuk sopan です sah.
 
+## Revisi qrels setelah review ADR v2
+
+Status: PENDING review ulang qrels. Approval ground truth dan split diteruskan karena isinya tetap. [Review sebelum revisi](../qrels-review-before-revision.json) menyimpan keputusan dan hash asli; [rincian revisi](../qrels-revision.json) memuat asal koreksi dan checksum sumber. Gain berikut masih menunggu keputusan peneliti.
+
+- generate: [kotobahub:lesson_content_blocks:66a5b36b-acc2-536d-87c4-4d9d0d4d4600:en](../SOURCES.md#source-bda97b1d07cf74f271ea), gain 0 -> 1. Aturan ini secara eksplisit melarang sisipan な/の dan membandingkan このかばんは小さいです dengan 小さいかばん. Bagian predikat dan perbandingan posisi membantu membetulkan kesalahan な pada profil; label skill noun_modifier tidak cukup untuk menyatakan seluruh teks tidak relevan. Asal: ADR_V2_REVIEW.
+
+- generate: [kotobahub:lesson_content_blocks:66a5b36b-acc2-536d-87c4-4d9d0d4d4600:id](../SOURCES.md#source-6298a4b688e52ea25f2a), gain 0 -> 1. Aturan ini secara eksplisit melarang sisipan な/の dan membandingkan このかばんは小さいです dengan 小さいかばん. Bagian predikat dan perbandingan posisi membantu membetulkan kesalahan な pada profil; label skill noun_modifier tidak cukup untuk menyatakan seluruh teks tidak relevan. Asal: ADR_V2_REVIEW.
+
 ## generate: input runtime
 
 ```json
@@ -100,7 +108,7 @@ Reference dan requirements berikut untuk evaluator. Reference soal dalam input d
 
 ### Qrels
 
-38 sumber dari 4 chunk eligible; 12 gain positif dan 26 gain 0. V1: 2 judgment; v2: 38. Seluruh gain v2 adalah usulan berbantuan AI yang menunggu adjudikasi peneliti. Lengkap secara universe bukan berarti sudah tervalidasi manusia.
+38 sumber dari 4 chunk eligible; 14 gain positif dan 24 gain 0. V1: 2 judgment; v2: 38. Seluruh gain v2 adalah usulan berbantuan AI yang menunggu adjudikasi peneliti. Lengkap secara universe bukan berarti sudah tervalidasi manusia.
 
 Gain 2 = definisi skill utama; gain 1 = evidence pendukung; gain 0 = sumber yang dinilai tidak membantu kebutuhan kasus ini. Alasan disusun dari isi sumber, bukan metadata lesson saja. Periksa juga sumber yang diberi 0. Sumber yang tidak tercantum tetap UNJUDGED (gain null), bukan otomatis 0. Guidance resmi terpisah dari denominator silabus.
 
@@ -159,6 +167,36 @@ Sumber ID, lesson i-adjective-core-usage; checksum a9a174e45f7552255ebb7d9c94df1
 {
   "skillCode": "n5_i_adjective_predicate",
   "ALL": "<p>Kata sifat い dapat mengakhiri kalimat: このかばんは大きい berarti ‘Tas ini besar.’ Tambahkan です agar sopan: このかばんは大きいです. Pertahankan い di akhir kata. Jangan menambahkan だ setelah kata sifat い.</p><p>話題は ＋ い形容詞（＋です）。</p>",
+  "POLITE": null,
+  "STANDARD": null
+}
+```
+
+##### Gain 1: kotobahub:lesson_content_blocks:66a5b36b-acc2-536d-87c4-4d9d0d4d4600:en
+
+Revisi qrels v2, menunggu review ulang peneliti. Aturan ini secara eksplisit melarang sisipan な/の dan membandingkan このかばんは小さいです dengan 小さいかばん. Bagian predikat dan perbandingan posisi membantu membetulkan kesalahan な pada profil; label skill noun_modifier tidak cukup untuk menyatakan seluruh teks tidak relevan.
+
+Sumber EN, lesson i-adjective-core-usage; checksum 9ee4e58829104944d02e0bd40bb14347ff1c62f592a3751c8cd0f7dd236b24f9. [Katalog sumber](../SOURCES.md#source-bda97b1d07cf74f271ea).
+
+```json
+{
+  "skillCode": "n5_i_adjective_noun_modifier",
+  "ALL": "<p>Keep the adjective unchanged directly before a noun: 小さいかばん means ‘a small bag.’ Do not insert な or の. Compare このかばんは小さいです, ‘This bag is small,’ with これは小さいかばんです, ‘This is a small bag.’</p><p>い形容詞 ＋ 名詞</p>",
+  "POLITE": null,
+  "STANDARD": null
+}
+```
+
+##### Gain 1: kotobahub:lesson_content_blocks:66a5b36b-acc2-536d-87c4-4d9d0d4d4600:id
+
+Revisi qrels v2, menunggu review ulang peneliti. Aturan ini secara eksplisit melarang sisipan な/の dan membandingkan このかばんは小さいです dengan 小さいかばん. Bagian predikat dan perbandingan posisi membantu membetulkan kesalahan な pada profil; label skill noun_modifier tidak cukup untuk menyatakan seluruh teks tidak relevan.
+
+Sumber ID, lesson i-adjective-core-usage; checksum eafa0e6e4e538e12e5451a0318ae7700658b6d7e89616441651ab937fdc261b1. [Katalog sumber](../SOURCES.md#source-6298a4b688e52ea25f2a).
+
+```json
+{
+  "skillCode": "n5_i_adjective_noun_modifier",
+  "ALL": "<p>Bentuk kata sifat tetap sama tepat sebelum kata benda: 小さいかばん berarti ‘tas kecil.’ Jangan menyisipkan な atau の. Bandingkan このかばんは小さいです, ‘Tas ini kecil,’ dengan これは小さいかばんです, ‘Ini tas kecil.’</p><p>い形容詞 ＋ 名詞</p>",
   "POLITE": null,
   "STANDARD": null
 }
@@ -310,8 +348,6 @@ Teks asli tersedia melalui tautan tiap sumber. Semua baris berikut adalah keputu
 | --- | --- |
 | [kotobahub:lesson_content_blocks:04a563f2-f4b4-5566-b2de-558b97fbe819:en](../SOURCES.md#source-3baeb3fc6c566de436dd) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_i_adjective_noun_modifier, bukan fungsi skill yang diperlukan pada operasi ini: いい: good. Uraian membahas n5_i_adjective_noun_modifier. Isi yang ditinjau: いい means ‘good,’ ‘excellent,’ or ‘fine,’ depending on the situation. いい店 is ‘a good shop.’ よい is also a valid base form with the same meaning. Both can describe a noun directly. |
 | [kotobahub:lesson_content_blocks:04a563f2-f4b4-5566-b2de-558b97fbe819:id](../SOURCES.md#source-45be301b72f58bacf04e) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_i_adjective_noun_modifier, bukan fungsi skill yang diperlukan pada operasi ini: いい: good. Uraian membahas n5_i_adjective_noun_modifier. Isi yang ditinjau: いい means ‘good,’ ‘excellent,’ or ‘fine,’ depending on the situation. いい店 is ‘a good shop.’ よい is also a valid base form with the same meaning. Both can describe a noun directly. |
-| [kotobahub:lesson_content_blocks:66a5b36b-acc2-536d-87c4-4d9d0d4d4600:en](../SOURCES.md#source-bda97b1d07cf74f271ea) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_i_adjective_noun_modifier, bukan fungsi skill yang diperlukan pada operasi ini: Aturan bentuk untuk n5_i_adjective_noun_modifier: Keep the adjective unchanged directly before a noun: 小さいかばん means ‘a small bag.’ Do not insert な or の. Compare このかばんは小さいです, ‘This bag is small,’ with これは小さいかばんです, ‘This is a small bag.’ い形容詞 ＋ 名詞 |
-| [kotobahub:lesson_content_blocks:66a5b36b-acc2-536d-87c4-4d9d0d4d4600:id](../SOURCES.md#source-6298a4b688e52ea25f2a) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_i_adjective_noun_modifier, bukan fungsi skill yang diperlukan pada operasi ini: Aturan bentuk untuk n5_i_adjective_noun_modifier: Keep the adjective unchanged directly before a noun: 小さいかばん means ‘a small bag.’ Do not insert な or の. Compare このかばんは小さいです, ‘This bag is small,’ with これは小さいかばんです, ‘This is a small bag.’ い形容詞 ＋ 名詞 |
 | [kotobahub:lesson_content_blocks:835f97df-9bf9-58bb-b074-5254ad78586d:en](../SOURCES.md#source-435f08f7caa90c5b5bb6) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_i_adjective_noun_modifier, bukan fungsi skill yang diperlukan pada operasi ini: 高い: expensive, high, or tall. Uraian membahas n5_i_adjective_noun_modifier. Isi yang ditinjau: 高い（たかい） describes a high price, position, or height. 高い時計 usually means ‘an expensive watch,’ while 高い山 means ‘a high mountain.’ Use the noun and situation to choose the meaning. |
 | [kotobahub:lesson_content_blocks:835f97df-9bf9-58bb-b074-5254ad78586d:id](../SOURCES.md#source-4d768e5aa2f17b17fa1f) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_i_adjective_noun_modifier, bukan fungsi skill yang diperlukan pada operasi ini: 高い: expensive, high, or tall. Uraian membahas n5_i_adjective_noun_modifier. Isi yang ditinjau: 高い（たかい） describes a high price, position, or height. 高い時計 usually means ‘an expensive watch,’ while 高い山 means ‘a high mountain.’ Use the noun and situation to choose the meaning. |
 | [kotobahub:lesson_content_blocks:9f2b39f6-2545-53d0-95c3-60f97a949bfb:en](../SOURCES.md#source-69250944605a671b3ea2) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_i_adjective_noun_modifier, bukan fungsi skill yang diperlukan pada operasi ini: Contoh Jepang memperagakan n5_i_adjective_noun_modifier. Isi yang ditinjau: これは安い時計です。 |

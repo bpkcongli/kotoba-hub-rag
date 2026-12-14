@@ -16,6 +16,26 @@ Catatan ground truth ADR v1:
 
 にくい menyatakan sulit melakukan tindakan, bukan larangan melakukannya; kunci tidak boleh menambah larangan tanpa dasar.
 
+## Revisi qrels setelah review ADR v2
+
+Status: PENDING review ulang qrels. Approval ground truth dan split diteruskan karena isinya tetap. [Review sebelum revisi](../qrels-review-before-revision.json) menyimpan keputusan dan hash asli; [rincian revisi](../qrels-revision.json) memuat asal koreksi dan checksum sumber. Gain berikut masih menunggu keputusan peneliti.
+
+- generate: [kotobahub:skills:9fa47a40-865d-58f6-b019-0250fb93ad6e:en](../SOURCES.md#source-24e5c5b4338a4fe16e83), gain 0 -> 1. Definisi づらい secara eksplisit menjelaskan kesulitan melakukan tindakan dan overlap dengan にくい. Mendukung penjelasan bahwa hard-to-read berarti sulit, bukan dilarang; tidak mengizinkan penggantian target soal にくい dengan づらい. Asal: ADR_V2_REVIEW.
+
+- generate: [kotobahub:skills:9fa47a40-865d-58f6-b019-0250fb93ad6e:id](../SOURCES.md#source-d820fd82d38bb664359d), gain 0 -> 1. Definisi づらい secara eksplisit menjelaskan kesulitan melakukan tindakan dan overlap dengan にくい. Mendukung penjelasan bahwa hard-to-read berarti sulit, bukan dilarang; tidak mengizinkan penggantian target soal にくい dengan づらい. Asal: ADR_V2_REVIEW.
+
+- generate: [kotobahub:lesson_content_blocks:a92f414c-606c-586b-8328-bdc6d604437a:en](../SOURCES.md#source-72805ce39e7206c12cfe), gain 0 -> 1. Uraian kesulitan fisik/emosional secara eksplisit menghubungkannya dengan にくい. Relevan parsial untuk kekeliruan makna sulit versus larangan; berbeda dari kasus yang hanya memerlukan pembentukan pangkal にくい. Asal: ADR_V2_REVIEW.
+
+- generate: [kotobahub:lesson_content_blocks:a92f414c-606c-586b-8328-bdc6d604437a:id](../SOURCES.md#source-ce21a68aabeaba9a613f), gain 0 -> 1. Uraian kesulitan fisik/emosional secara eksplisit menghubungkannya dengan にくい. Relevan parsial untuk kekeliruan makna sulit versus larangan; berbeda dari kasus yang hanya memerlukan pembentukan pangkal にくい. Asal: ADR_V2_REVIEW.
+
+- generate: [kotobahub:lesson_content_blocks:2dbe3c7b-44a1-5d95-bb48-c023cd1c210a:en](../SOURCES.md#source-4187916edb97a92fae05), gain 0 -> 1. Contoh 言いづらい atau 歩きづらい beserta terjemahannya menunjukkan kesulitan melakukan tindakan, bukan larangan. Ini mendukung penjelasan makna sulit melalui konstruksi pembanding づらい yang overlap dengan にくい; target latihan tetap にくい. Asal: AI_ASSISTED_EQUIVALENT_SOURCE_AUDIT.
+
+- generate: [kotobahub:lesson_content_blocks:2dbe3c7b-44a1-5d95-bb48-c023cd1c210a:id](../SOURCES.md#source-dee03c105daaddd68aa0), gain 0 -> 1. Contoh 言いづらい atau 歩きづらい beserta terjemahannya menunjukkan kesulitan melakukan tindakan, bukan larangan. Ini mendukung penjelasan makna sulit melalui konstruksi pembanding づらい yang overlap dengan にくい; target latihan tetap にくい. Asal: AI_ASSISTED_EQUIVALENT_SOURCE_AUDIT.
+
+- generate: [kotobahub:lesson_content_blocks:b93d1311-02da-569c-94e5-a0683ac16116:en](../SOURCES.md#source-994263ca9a3b7955511d), gain 0 -> 1. Contoh 言いづらい atau 歩きづらい beserta terjemahannya menunjukkan kesulitan melakukan tindakan, bukan larangan. Ini mendukung penjelasan makna sulit melalui konstruksi pembanding づらい yang overlap dengan にくい; target latihan tetap にくい. Asal: AI_ASSISTED_EQUIVALENT_SOURCE_AUDIT.
+
+- generate: [kotobahub:lesson_content_blocks:b93d1311-02da-569c-94e5-a0683ac16116:id](../SOURCES.md#source-f57181cffed46705a466), gain 0 -> 1. Contoh 言いづらい atau 歩きづらい beserta terjemahannya menunjukkan kesulitan melakukan tindakan, bukan larangan. Ini mendukung penjelasan makna sulit melalui konstruksi pembanding づらい yang overlap dengan にくい; target latihan tetap にくい. Asal: AI_ASSISTED_EQUIVALENT_SOURCE_AUDIT.
+
 ## generate: input runtime
 
 ```json
@@ -100,7 +120,7 @@ Reference dan requirements berikut untuk evaluator. Reference soal dalam input d
 
 ### Qrels
 
-48 sumber dari 6 chunk eligible; 12 gain positif dan 36 gain 0. V1: 2 judgment; v2: 48. Seluruh gain v2 adalah usulan berbantuan AI yang menunggu adjudikasi peneliti. Lengkap secara universe bukan berarti sudah tervalidasi manusia.
+48 sumber dari 6 chunk eligible; 20 gain positif dan 28 gain 0. V1: 2 judgment; v2: 48. Seluruh gain v2 adalah usulan berbantuan AI yang menunggu adjudikasi peneliti. Lengkap secara universe bukan berarti sudah tervalidasi manusia.
 
 Gain 2 = definisi skill utama; gain 1 = evidence pendukung; gain 0 = sumber yang dinilai tidak membantu kebutuhan kasus ini. Alasan disusun dari isi sumber, bukan metadata lesson saja. Periksa juga sumber yang diberi 0. Sumber yang tidak tercantum tetap UNJUDGED (gain null), bukan otomatis 0. Guidance resmi terpisah dari denominator silabus.
 
@@ -131,6 +151,32 @@ Sumber ID, lesson ease-difficulty-and-emotional-signals; checksum 09c474f8a70960
 {
   "body": "<p>飲みにくい menyatakan bahwa meminum sesuatu itu sulit. 飲みづらい dapat menyoroti ketidaknyamanan saat melakukannya. 飲みたがらない menyatakan bahwa seseorang tidak ingin meminumnya. Kesulitan mungkin menjelaskan keengganan, tetapi ungkapan ini tidak menyatakan hal yang sama.</p>",
   "title": "Kesulitan tindakan atau keinginan seseorang?"
+}
+```
+
+##### Gain 1: kotobahub:lesson_content_blocks:2dbe3c7b-44a1-5d95-bb48-c023cd1c210a:en
+
+Revisi qrels v2, menunggu review ulang peneliti. Contoh 言いづらい atau 歩きづらい beserta terjemahannya menunjukkan kesulitan melakukan tindakan, bukan larangan. Ini mendukung penjelasan makna sulit melalui konstruksi pembanding づらい yang overlap dengan にくい; target latihan tetap にくい.
+
+Sumber EN, lesson ease-difficulty-and-emotional-signals; checksum c306beff5a4cb04609aa07ea0e7d6a747703834dacc84841203fb03f00005b93. [Katalog sumber](../SOURCES.md#source-4187916edb97a92fae05).
+
+```json
+{
+  "japaneseSentence": "<p>その知らせは友だちに言いづらいです。</p>",
+  "translation": "<p>It is hard to tell my friend that news.</p>"
+}
+```
+
+##### Gain 1: kotobahub:lesson_content_blocks:2dbe3c7b-44a1-5d95-bb48-c023cd1c210a:id
+
+Revisi qrels v2, menunggu review ulang peneliti. Contoh 言いづらい atau 歩きづらい beserta terjemahannya menunjukkan kesulitan melakukan tindakan, bukan larangan. Ini mendukung penjelasan makna sulit melalui konstruksi pembanding づらい yang overlap dengan にくい; target latihan tetap にくい.
+
+Sumber ID, lesson ease-difficulty-and-emotional-signals; checksum ea4bcd5fa5b65023ff35c8c89eeb0bdd39b60681c1f9b01ab05bdf270dcbcccd. [Katalog sumber](../SOURCES.md#source-dee03c105daaddd68aa0).
+
+```json
+{
+  "japaneseSentence": "<p>その知らせは友だちに言いづらいです。</p>",
+  "translation": "<p>Rasanya berat untuk menyampaikan kabar itu kepada teman saya.</p>"
 }
 ```
 
@@ -213,6 +259,62 @@ Sumber ID, lesson ease-difficulty-and-emotional-signals; checksum ac30bef67a68fb
 {
   "body": "<p>にくい dan づらい dapat sama-sama cocok dalam beberapa situasi. づらい sering menyoroti beban orangnya, tetapi tidak ada pembagian mutlak antara fisik dan emosional. Ketiga ungkapan kemudahan/kesulitan berkonjugasi sebagai adjektiva-i: 読みやすい → 読みやすかった; 読みにくい → 読みにくくない.</p>",
   "title": "Maknanya bertumpang tindih; akhirannya tetap berubah"
+}
+```
+
+##### Gain 1: kotobahub:lesson_content_blocks:a92f414c-606c-586b-8328-bdc6d604437a:en
+
+Revisi qrels v2, menunggu review ulang peneliti. Uraian kesulitan fisik/emosional secara eksplisit menghubungkannya dengan にくい. Relevan parsial untuk kekeliruan makna sulit versus larangan; berbeda dari kasus yang hanya memerlukan pembentukan pangkal にくい.
+
+Sumber EN, lesson ease-difficulty-and-emotional-signals; checksum 9e80d7e60240f4cd33f130a01079eac8c98f9a3f1092ff24aeb870f2d09f0590. [Katalog sumber](../SOURCES.md#source-72805ce39e7206c12cfe).
+
+```json
+{
+  "skillCode": "n4_zurai",
+  "ALL": "<p>Attach づらい to the ます stem: 歩きます → 歩きづらい; 言います → 言いづらい. It often highlights strain, discomfort, or reluctance experienced when doing something. The burden can be physical or emotional, and usage overlaps with にくい. Write the suffix with づ, not ず.</p>",
+  "POLITE": null,
+  "STANDARD": null
+}
+```
+
+##### Gain 1: kotobahub:lesson_content_blocks:a92f414c-606c-586b-8328-bdc6d604437a:id
+
+Revisi qrels v2, menunggu review ulang peneliti. Uraian kesulitan fisik/emosional secara eksplisit menghubungkannya dengan にくい. Relevan parsial untuk kekeliruan makna sulit versus larangan; berbeda dari kasus yang hanya memerlukan pembentukan pangkal にくい.
+
+Sumber ID, lesson ease-difficulty-and-emotional-signals; checksum 9f6a92a3cf4a8a250c76f9692d619be49564137e0eb327887ecec3da581c23b3. [Katalog sumber](../SOURCES.md#source-ce21a68aabeaba9a613f).
+
+```json
+{
+  "skillCode": "n4_zurai",
+  "ALL": "<p>Tambahkan づらい pada pangkal bentuk ます: 歩きます → 歩きづらい; 言います → 言いづらい. Bentuk ini sering menyoroti beban, ketidaknyamanan, atau keengganan saat bertindak. Bebannya dapat bersifat fisik atau emosional, dan penggunaannya bertumpang tindih dengan にくい. Tulis akhirannya dengan づ, bukan ず.</p>",
+  "POLITE": null,
+  "STANDARD": null
+}
+```
+
+##### Gain 1: kotobahub:lesson_content_blocks:b93d1311-02da-569c-94e5-a0683ac16116:en
+
+Revisi qrels v2, menunggu review ulang peneliti. Contoh 言いづらい atau 歩きづらい beserta terjemahannya menunjukkan kesulitan melakukan tindakan, bukan larangan. Ini mendukung penjelasan makna sulit melalui konstruksi pembanding づらい yang overlap dengan にくい; target latihan tetap にくい.
+
+Sumber EN, lesson ease-difficulty-and-emotional-signals; checksum 64815683020ef4473aeef224c9117eb35581cb1449c1526023afd2669fd657ab. [Katalog sumber](../SOURCES.md#source-994263ca9a3b7955511d).
+
+```json
+{
+  "japaneseSentence": "<p>足をけがしているので、歩きづらいです。</p>",
+  "translation": "<p>It is difficult to walk because my foot is injured.</p>"
+}
+```
+
+##### Gain 1: kotobahub:lesson_content_blocks:b93d1311-02da-569c-94e5-a0683ac16116:id
+
+Revisi qrels v2, menunggu review ulang peneliti. Contoh 言いづらい atau 歩きづらい beserta terjemahannya menunjukkan kesulitan melakukan tindakan, bukan larangan. Ini mendukung penjelasan makna sulit melalui konstruksi pembanding づらい yang overlap dengan にくい; target latihan tetap にくい.
+
+Sumber ID, lesson ease-difficulty-and-emotional-signals; checksum e6f7ee3b91531733f4c79a4cf31fb315df87e30b5ab01ed15a4466aae3fcadca. [Katalog sumber](../SOURCES.md#source-f57181cffed46705a466).
+
+```json
+{
+  "japaneseSentence": "<p>足をけがしているので、歩きづらいです。</p>",
+  "translation": "<p>Saya kesulitan berjalan karena kaki saya cedera.</p>"
 }
 ```
 
@@ -302,6 +404,66 @@ Sumber ID, lesson ease-difficulty-and-emotional-signals; checksum a8453545dc5b1a
 }
 ```
 
+##### Gain 1: kotobahub:skills:9fa47a40-865d-58f6-b019-0250fb93ad6e:en
+
+Revisi qrels v2, menunggu review ulang peneliti. Definisi づらい secara eksplisit menjelaskan kesulitan melakukan tindakan dan overlap dengan にくい. Mendukung penjelasan bahwa hard-to-read berarti sulit, bukan dilarang; tidak mengizinkan penggantian target soal にくい dengan づらい.
+
+Sumber EN, lesson ease-difficulty-and-emotional-signals; checksum 93d8cdec5bdbace4824111c3972e0d4f2be556851cefaeca1cd13a9ecbe721dd. [Katalog sumber](../SOURCES.md#source-24e5c5b4338a4fe16e83).
+
+```json
+{
+  "canonical": {
+    "grammar": {
+      "pattern": "Zurai",
+      "register": "GENERAL",
+      "bunproLevel": "N4",
+      "structureLines": [
+        "Zurai"
+      ]
+    }
+  },
+  "canonical_language": "JA with source EN metadata",
+  "localized": {
+    "title": "Zurai",
+    "description": "Practice the zurai pattern in the context of the lesson objective.",
+    "grammar": {
+      "meaning": "Verb stem + づらい emphasizes difficulty or discomfort for the person doing an action; usage overlaps with にくい."
+    }
+  },
+  "localized_language": "EN"
+}
+```
+
+##### Gain 1: kotobahub:skills:9fa47a40-865d-58f6-b019-0250fb93ad6e:id
+
+Revisi qrels v2, menunggu review ulang peneliti. Definisi づらい secara eksplisit menjelaskan kesulitan melakukan tindakan dan overlap dengan にくい. Mendukung penjelasan bahwa hard-to-read berarti sulit, bukan dilarang; tidak mengizinkan penggantian target soal にくい dengan づらい.
+
+Sumber ID, lesson ease-difficulty-and-emotional-signals; checksum a1bdd015362915b6037973a944f86f0e40fba96b9d2ec1f9cebe5b1949e8c468. [Katalog sumber](../SOURCES.md#source-d820fd82d38bb664359d).
+
+```json
+{
+  "canonical": {
+    "grammar": {
+      "pattern": "Zurai",
+      "register": "GENERAL",
+      "bunproLevel": "N4",
+      "structureLines": [
+        "Zurai"
+      ]
+    }
+  },
+  "canonical_language": "JA with source EN metadata",
+  "localized": {
+    "title": "Berat Dilakukan dengan づらい",
+    "description": "Pangkal verba + づらい menekankan kesulitan atau ketidaknyamanan pelakunya; pemakaiannya bertumpang tindih dengan にくい.",
+    "grammar": {
+      "meaning": "Pangkal verba + づらい menekankan kesulitan atau ketidaknyamanan pelakunya; pemakaiannya bertumpang tindih dengan にくい."
+    }
+  },
+  "localized_language": "ID"
+}
+```
+
 #### Evidence gain 0
 
 Teks asli tersedia melalui tautan tiap sumber. Semua baris berikut adalah keputusan usulan eksplisit yang perlu diperiksa, bukan pengisian otomatis untuk sumber yang belum dibaca.
@@ -310,8 +472,6 @@ Teks asli tersedia melalui tautan tiap sumber. Semua baris berikut adalah keputu
 | --- | --- |
 | [kotobahub:lesson_content_blocks:24d7bba1-41ec-5911-a2d5-cc820fd70268:en](../SOURCES.md#source-02da743081a35dacafb9) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_yasui, bukan fungsi skill yang diperlukan pada operasi ini: Aturan bentuk untuk n4_yasui: Attach やすい to a verb's ます stem: 書きます → 書きやすい; 食べます → 食べやすい. It means an action is easy to do or something readily happens. The result behaves as an i-adjective: 書きやすかった means was easy to write with. This suffix is not 安い, cheap. |
 | [kotobahub:lesson_content_blocks:24d7bba1-41ec-5911-a2d5-cc820fd70268:id](../SOURCES.md#source-161c560c3af6f7a333e3) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_yasui, bukan fungsi skill yang diperlukan pada operasi ini: Aturan bentuk untuk n4_yasui: Attach やすい to a verb's ます stem: 書きます → 書きやすい; 食べます → 食べやすい. It means an action is easy to do or something readily happens. The result behaves as an i-adjective: 書きやすかった means was easy to write with. This suffix is not 安い, cheap. |
-| [kotobahub:lesson_content_blocks:2dbe3c7b-44a1-5d95-bb48-c023cd1c210a:en](../SOURCES.md#source-4187916edb97a92fae05) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_zurai, bukan fungsi skill yang diperlukan pada operasi ini: Contoh Jepang memperagakan n4_zurai. Isi yang ditinjau: その知らせは友だちに言いづらいです。 |
-| [kotobahub:lesson_content_blocks:2dbe3c7b-44a1-5d95-bb48-c023cd1c210a:id](../SOURCES.md#source-dee03c105daaddd68aa0) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_zurai, bukan fungsi skill yang diperlukan pada operasi ini: Contoh Jepang memperagakan n4_zurai. Isi yang ditinjau: その知らせは友だちに言いづらいです。 |
 | [kotobahub:lesson_content_blocks:3229e865-1f60-5f1b-aeaf-654df96fcdec:en](../SOURCES.md#source-6f0a0898aaa229a65a2e) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_garu, bukan fungsi skill yang diperlukan pada operasi ini: Aturan bentuk untuk n4_garu: がる turns certain feeling adjectives into verbs describing signs of the feeling. Remove final い: 怖い → 怖がる; 欲しい → 欲しがる. Some na-adjectives attach directly without な, as in 嫌がる. For a feeling currently displayed, がっている is common. This applies to suitable feeling words, not every adjective. |
 | [kotobahub:lesson_content_blocks:3229e865-1f60-5f1b-aeaf-654df96fcdec:id](../SOURCES.md#source-d2b68f07bb0b61c90ab9) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_garu, bukan fungsi skill yang diperlukan pada operasi ini: Aturan bentuk untuk n4_garu: がる turns certain feeling adjectives into verbs describing signs of the feeling. Remove final い: 怖い → 怖がる; 欲しい → 欲しがる. Some na-adjectives attach directly without な, as in 嫌がる. For a feeling currently displayed, がっている is common. This applies to suitable feeling words, not every adjective. |
 | [kotobahub:lesson_content_blocks:38647de1-ef7e-5254-81d0-da1bbb05dcfa:en](../SOURCES.md#source-038daffce09ac6a94a4e) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_garu, n4_tagaru, bukan fungsi skill yang diperlukan pada operasi ini: Conjugate がる and たがる as verbs. Uraian membahas n4_garu, n4_tagaru. Isi yang ditinjau: These are godan verbs: 怖がる → 怖がらない; 飲みたがる → 飲みたがりませんでした. Use がっている or たがっている for an ongoing display; simple forms can describe a tendency or unwillingness. Keep object を with 欲しがる and transitive actions described through たがる. 欲しがる concerns a wanted thing; たがる concerns the wish to act. てほしい instead expresses wanting someone else to act. |
@@ -324,10 +484,6 @@ Teks asli tersedia melalui tautan tiap sumber. Semua baris berikut adalah keputu
 | [kotobahub:lesson_content_blocks:65c37f79-79b9-54f4-bd38-4f7980ebd9bf:id](../SOURCES.md#source-a5461887a73a3fbb3461) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_yasui, bukan fungsi skill yang diperlukan pada operasi ini: Contoh Jepang memperagakan n4_yasui. Isi yang ditinjau: このペンは書きやすいです。 |
 | [kotobahub:lesson_content_blocks:a25b890a-f226-516c-aa13-ee2a0a346e7e:en](../SOURCES.md#source-8ec29de00a4217e8dd4c) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_garu, bukan fungsi skill yang diperlukan pada operasi ini: Describe the evidence for the feeling. Uraian membahas n4_garu. Isi yang ditinjau: がる describes behaviour showing a feeling, rather than speaking from inside that feeling. It is common with other people, but this is not an absolute ban on first-person use or on third-person adjectives. You can look back at your own childhood behaviour or report another person's own words about a feeling. |
 | [kotobahub:lesson_content_blocks:a25b890a-f226-516c-aa13-ee2a0a346e7e:id](../SOURCES.md#source-9d916537167d8d25543f) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_garu, bukan fungsi skill yang diperlukan pada operasi ini: Describe the evidence for the feeling. Uraian membahas n4_garu. Isi yang ditinjau: がる describes behaviour showing a feeling, rather than speaking from inside that feeling. It is common with other people, but this is not an absolute ban on first-person use or on third-person adjectives. You can look back at your own childhood behaviour or report another person's own words about a feeling. |
-| [kotobahub:lesson_content_blocks:a92f414c-606c-586b-8328-bdc6d604437a:en](../SOURCES.md#source-72805ce39e7206c12cfe) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_zurai, bukan fungsi skill yang diperlukan pada operasi ini: Aturan bentuk untuk n4_zurai: Attach づらい to the ます stem: 歩きます → 歩きづらい; 言います → 言いづらい. It often highlights strain, discomfort, or reluctance experienced when doing something. The burden can be physical or emotional, and usage overlaps with にくい. Write the suffix with づ, not ず. |
-| [kotobahub:lesson_content_blocks:a92f414c-606c-586b-8328-bdc6d604437a:id](../SOURCES.md#source-ce21a68aabeaba9a613f) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_zurai, bukan fungsi skill yang diperlukan pada operasi ini: Aturan bentuk untuk n4_zurai: Attach づらい to the ます stem: 歩きます → 歩きづらい; 言います → 言いづらい. It often highlights strain, discomfort, or reluctance experienced when doing something. The burden can be physical or emotional, and usage overlaps with にくい. Write the suffix with づ, not ず. |
-| [kotobahub:lesson_content_blocks:b93d1311-02da-569c-94e5-a0683ac16116:en](../SOURCES.md#source-994263ca9a3b7955511d) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_zurai, n5_reason_node, bukan fungsi skill yang diperlukan pada operasi ini: Contoh Jepang memperagakan n4_zurai, n5_reason_node. Isi yang ditinjau: 足をけがしているので、歩きづらいです。 |
-| [kotobahub:lesson_content_blocks:b93d1311-02da-569c-94e5-a0683ac16116:id](../SOURCES.md#source-f57181cffed46705a466) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_zurai, n5_reason_node, bukan fungsi skill yang diperlukan pada operasi ini: Contoh Jepang memperagakan n4_zurai, n5_reason_node. Isi yang ditinjau: 足をけがしているので、歩きづらいです。 |
 | [kotobahub:lesson_content_blocks:c531db1b-5308-5e10-92a6-b7a3a9ad8137:en](../SOURCES.md#source-78949a95505d8bbc19d9) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_tagaru, bukan fungsi skill yang diperlukan pada operasi ini: Aturan bentuk untuk n4_tagaru: Attach たがる to the ます stem for signs of wanting to act: 買います → 買いたがる. 買いたがっている commonly describes a wish currently displayed. With transitive verbs, mark the action's object with を: 自転車を買いたがっている. Do not automatically keep the object-marking が that can appear with たい. |
 | [kotobahub:lesson_content_blocks:c531db1b-5308-5e10-92a6-b7a3a9ad8137:id](../SOURCES.md#source-1c0c05d495e66057caa4) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_tagaru, bukan fungsi skill yang diperlukan pada operasi ini: Aturan bentuk untuk n4_tagaru: Attach たがる to the ます stem for signs of wanting to act: 買います → 買いたがる. 買いたがっている commonly describes a wish currently displayed. With transitive verbs, mark the action's object with を: 自転車を買いたがっている. Do not automatically keep the object-marking が that can appear with たい. |
 | [kotobahub:lesson_content_blocks:d43d8985-6d62-5e28-95fd-0b7f4cacb645:en](../SOURCES.md#source-151449543ddf93009935) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_tagaru, bukan fungsi skill yang diperlukan pada operasi ini: Contoh Jepang memperagakan n4_tagaru. Isi yang ditinjau: 子どもは薬を飲みたがりません。 |
@@ -338,8 +494,6 @@ Teks asli tersedia melalui tautan tiap sumber. Semua baris berikut adalah keputu
 | [kotobahub:lesson_content_blocks:deb08aa3-525c-5137-bb83-de042e544766:id](../SOURCES.md#source-729228890e5365987837) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_garu, bukan fungsi skill yang diperlukan pada operasi ini: Contoh Jepang memperagakan n4_garu. Isi yang ditinjau: 子どもは犬を怖がっています。 |
 | [kotobahub:skills:235e3a59-e031-5511-8c9a-513b0ed8cb5b:en](../SOURCES.md#source-b336778afd0374c8f548) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_garu, bukan fungsi skill yang diperlukan pada operasi ini: Definisi skill Garu: Describe observable signs of a feeling; がっている often describes current behavior.. Identitas fungsi berasal dari isi definisi skill ini. |
 | [kotobahub:skills:235e3a59-e031-5511-8c9a-513b0ed8cb5b:id](../SOURCES.md#source-927ac7707b3c156dc586) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_garu, bukan fungsi skill yang diperlukan pada operasi ini: Definisi skill Garu: Describe observable signs of a feeling; がっている often describes current behavior.. Identitas fungsi berasal dari isi definisi skill ini. |
-| [kotobahub:skills:9fa47a40-865d-58f6-b019-0250fb93ad6e:en](../SOURCES.md#source-24e5c5b4338a4fe16e83) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_zurai, bukan fungsi skill yang diperlukan pada operasi ini: Definisi skill Zurai: Verb stem + づらい emphasizes difficulty or discomfort for the person doing an action; usage overlaps with にくい.. Identitas fungsi berasal dari isi definisi skill ini. |
-| [kotobahub:skills:9fa47a40-865d-58f6-b019-0250fb93ad6e:id](../SOURCES.md#source-d820fd82d38bb664359d) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_zurai, bukan fungsi skill yang diperlukan pada operasi ini: Definisi skill Zurai: Verb stem + づらい emphasizes difficulty or discomfort for the person doing an action; usage overlaps with にくい.. Identitas fungsi berasal dari isi definisi skill ini. |
 | [kotobahub:skills:a6529bbb-d66f-59b9-b12c-3327c2d59ec3:en](../SOURCES.md#source-35d306c727c8c4558c03) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_yasui, bukan fungsi skill yang diperlukan pada operasi ini: Definisi skill Yasui: Verb stem + やすい describes ease or a tendency for an event to happen.. Identitas fungsi berasal dari isi definisi skill ini. |
 | [kotobahub:skills:a6529bbb-d66f-59b9-b12c-3327c2d59ec3:id](../SOURCES.md#source-6bd181e71ecb03f5fbc5) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_yasui, bukan fungsi skill yang diperlukan pada operasi ini: Definisi skill Yasui: Verb stem + やすい describes ease or a tendency for an event to happen.. Identitas fungsi berasal dari isi definisi skill ini. |
 | [kotobahub:skills:f6bb3341-4a2f-5655-acfd-02eff04793eb:en](../SOURCES.md#source-1d386e5edea29235c901) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_tagaru, bukan fungsi skill yang diperlukan pada operasi ini: Definisi skill Tagaru: Verb stem + たがる describes observable desire to act, often as たがっている for current behavior.. Identitas fungsi berasal dari isi definisi skill ini. |

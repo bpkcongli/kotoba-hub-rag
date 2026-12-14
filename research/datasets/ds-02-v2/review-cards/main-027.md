@@ -16,6 +16,26 @@ Catatan ground truth ADR v1:
 
 しか + negatif berarti hanya jumlah yang disebut; n4_shika_nai dan number_shika_nai bertumpang tindih, sehingga jangan memaksakan dua makna yang saling terpisah.
 
+## Revisi qrels setelah review ADR v2
+
+Status: PENDING review ulang qrels. Approval ground truth dan split diteruskan karena isinya tetap. [Review sebelum revisi](../qrels-review-before-revision.json) menyimpan keputusan dan hash asli; [rincian revisi](../qrels-revision.json) memuat asal koreksi dan checksum sumber. Gain berikut masih menunggu keputusan peneliti.
+
+- generate: [kotobahub:lesson_content_blocks:440ba461-fdec-573b-be31-e28558f73467:en](../SOURCES.md#source-b10c833cea043712b5fd), gain 0 -> 1. Teks membedakan jumlah afirmatif 十冊も (sampai sebanyak sepuluh) dari 一人もいない (bahkan satu pun tidak ada), serta meminta pembaca memeriksa predikat. Pembanding ini membantu menangani profil yang menafsirkan jumlah terbatas sebagai kelimpahan positif; tidak menjadikan も target soal baru. Asal: ADR_V2_REVIEW.
+
+- generate: [kotobahub:lesson_content_blocks:440ba461-fdec-573b-be31-e28558f73467:id](../SOURCES.md#source-bc8a19497a6aed5886c2), gain 0 -> 1. Teks membedakan jumlah afirmatif 十冊も (sampai sebanyak sepuluh) dari 一人もいない (bahkan satu pun tidak ada), serta meminta pembaca memeriksa predikat. Pembanding ini membantu menangani profil yang menafsirkan jumlah terbatas sebagai kelimpahan positif; tidak menjadikan も target soal baru. Asal: ADR_V2_REVIEW.
+
+- generate: [kotobahub:lesson_content_blocks:3f810149-00a6-56f2-99bb-39634268dda6:en](../SOURCES.md#source-f73052bcc812ad838b1a), gain 0 -> 1. Definisi atau contoh jumlah + も memperlihatkan kelimpahan atau perubahan makna menurut predikat, setara dengan pembanding pada paragraf koreksi ADR. Membantu menangani tafsir kelimpahan yang keliru diterapkan pada しか〜ない; tetap evidence pendukung. Asal: AI_ASSISTED_EQUIVALENT_SOURCE_AUDIT.
+
+- generate: [kotobahub:lesson_content_blocks:3f810149-00a6-56f2-99bb-39634268dda6:id](../SOURCES.md#source-a9bc42eaec13d7367c18), gain 0 -> 1. Definisi atau contoh jumlah + も memperlihatkan kelimpahan atau perubahan makna menurut predikat, setara dengan pembanding pada paragraf koreksi ADR. Membantu menangani tafsir kelimpahan yang keliru diterapkan pada しか〜ない; tetap evidence pendukung. Asal: AI_ASSISTED_EQUIVALENT_SOURCE_AUDIT.
+
+- generate: [kotobahub:skills:2aba501e-12ce-5a0c-a47c-ae12607276d6:en](../SOURCES.md#source-f08a4a2ffb50b6b0f01b), gain 0 -> 1. Definisi atau contoh jumlah + も memperlihatkan kelimpahan atau perubahan makna menurut predikat, setara dengan pembanding pada paragraf koreksi ADR. Membantu menangani tafsir kelimpahan yang keliru diterapkan pada しか〜ない; tetap evidence pendukung. Asal: AI_ASSISTED_EQUIVALENT_SOURCE_AUDIT.
+
+- generate: [kotobahub:skills:2aba501e-12ce-5a0c-a47c-ae12607276d6:id](../SOURCES.md#source-99506ad224f90a4e7703), gain 0 -> 1. Definisi atau contoh jumlah + も memperlihatkan kelimpahan atau perubahan makna menurut predikat, setara dengan pembanding pada paragraf koreksi ADR. Membantu menangani tafsir kelimpahan yang keliru diterapkan pada しか〜ない; tetap evidence pendukung. Asal: AI_ASSISTED_EQUIVALENT_SOURCE_AUDIT.
+
+- generate: [kotobahub:lesson_content_blocks:d58b943a-6518-5305-aa98-3ba5963f920e:en](../SOURCES.md#source-ebb89373e7a59ca32676), gain 0 -> 1. Definisi atau contoh jumlah + も memperlihatkan kelimpahan atau perubahan makna menurut predikat, setara dengan pembanding pada paragraf koreksi ADR. Membantu menangani tafsir kelimpahan yang keliru diterapkan pada しか〜ない; tetap evidence pendukung. Asal: AI_ASSISTED_EQUIVALENT_SOURCE_AUDIT.
+
+- generate: [kotobahub:lesson_content_blocks:d58b943a-6518-5305-aa98-3ba5963f920e:id](../SOURCES.md#source-a568a19b2d3c7bccab53), gain 0 -> 1. Definisi atau contoh jumlah + も memperlihatkan kelimpahan atau perubahan makna menurut predikat, setara dengan pembanding pada paragraf koreksi ADR. Membantu menangani tafsir kelimpahan yang keliru diterapkan pada しか〜ない; tetap evidence pendukung. Asal: AI_ASSISTED_EQUIVALENT_SOURCE_AUDIT.
+
 ## generate: input runtime
 
 ```json
@@ -113,7 +133,7 @@ Reference dan requirements berikut untuk evaluator. Reference soal dalam input d
 
 ### Qrels
 
-88 sumber dari 12 chunk eligible; 24 gain positif dan 64 gain 0. V1: 4 judgment; v2: 88. Seluruh gain v2 adalah usulan berbantuan AI yang menunggu adjudikasi peneliti. Lengkap secara universe bukan berarti sudah tervalidasi manusia.
+88 sumber dari 12 chunk eligible; 32 gain positif dan 56 gain 0. V1: 4 judgment; v2: 88. Seluruh gain v2 adalah usulan berbantuan AI yang menunggu adjudikasi peneliti. Lengkap secara universe bukan berarti sudah tervalidasi manusia.
 
 Gain 2 = definisi skill utama; gain 1 = evidence pendukung; gain 0 = sumber yang dinilai tidak membantu kebutuhan kasus ini. Alasan disusun dari isi sumber, bukan metadata lesson saja. Periksa juga sumber yang diberi 0. Sumber yang tidak tercantum tetap UNJUDGED (gain null), bukan otomatis 0. Guidance resmi terpisah dari denominator silabus.
 
@@ -226,6 +246,62 @@ Sumber ID, lesson only-except-and-not-much; checksum 7871d192525841c597cc49c2cb6
 {
   "body": "<p>しか mengecualikan pilihan di luar unsur yang diikutinya. Bentuk ini sering menampilkan jumlah atau pilihan tersebut sebagai terbatas, tetapi kontekslah yang menentukan apakah keterbatasan itu menjadi masalah. だけ juga dapat berarti hanya, tetapi tidak mewajibkan akhiran negatif; jangan menukar keduanya tanpa menyesuaikan bagian kalimat yang lain.</p>",
   "title": "Apa yang termasuk dalam batasnya?"
+}
+```
+
+##### Gain 1: kotobahub:lesson_content_blocks:3f810149-00a6-56f2-99bb-39634268dda6:en
+
+Revisi qrels v2, menunggu review ulang peneliti. Definisi atau contoh jumlah + も memperlihatkan kelimpahan atau perubahan makna menurut predikat, setara dengan pembanding pada paragraf koreksi ADR. Membantu menangani tafsir kelimpahan yang keliru diterapkan pada しか〜ない; tetap evidence pendukung.
+
+Sumber EN, lesson despite-limits-and-extremes; checksum fe718a3528f09e96a4d221faeafd3a3a7ad21b89ccb0a628b579d48bd280a49d. [Katalog sumber](../SOURCES.md#source-f73052bcc812ad838b1a).
+
+```json
+{
+  "skillCode": "n4_number_mo",
+  "ALL": "<p>十冊も借りました。 ／ 一人もいません。</p>",
+  "POLITE": null,
+  "STANDARD": null
+}
+```
+
+##### Gain 1: kotobahub:lesson_content_blocks:3f810149-00a6-56f2-99bb-39634268dda6:id
+
+Revisi qrels v2, menunggu review ulang peneliti. Definisi atau contoh jumlah + も memperlihatkan kelimpahan atau perubahan makna menurut predikat, setara dengan pembanding pada paragraf koreksi ADR. Membantu menangani tafsir kelimpahan yang keliru diterapkan pada しか〜ない; tetap evidence pendukung.
+
+Sumber ID, lesson despite-limits-and-extremes; checksum fe718a3528f09e96a4d221faeafd3a3a7ad21b89ccb0a628b579d48bd280a49d. [Katalog sumber](../SOURCES.md#source-a9bc42eaec13d7367c18).
+
+```json
+{
+  "skillCode": "n4_number_mo",
+  "ALL": "<p>十冊も借りました。 ／ 一人もいません。</p>",
+  "POLITE": null,
+  "STANDARD": null
+}
+```
+
+##### Gain 1: kotobahub:lesson_content_blocks:440ba461-fdec-573b-be31-e28558f73467:en
+
+Revisi qrels v2, menunggu review ulang peneliti. Teks membedakan jumlah afirmatif 十冊も (sampai sebanyak sepuluh) dari 一人もいない (bahkan satu pun tidak ada), serta meminta pembaca memeriksa predikat. Pembanding ini membantu menangani profil yang menafsirkan jumlah terbatas sebagai kelimpahan positif; tidak menjadikan も target soal baru.
+
+Sumber EN, lesson despite-limits-and-extremes; checksum 42809a02f8542653051ec92bc03fc1ec68ec79d3de4560d52852026258a2ee8f. [Katalog sumber](../SOURCES.md#source-b10c833cea043712b5fd).
+
+```json
+{
+  "body": "<p>After a number and counter, も can show that the amount is surprisingly large: 十冊も means 'as many as ten books.' The surprise can be pleased, worried, or neutral. With a negative predicate, the meaning changes: 一人もいない means 'not even one person is there.' Check the predicate before interpreting the quantity.</p>",
+  "title": null
+}
+```
+
+##### Gain 1: kotobahub:lesson_content_blocks:440ba461-fdec-573b-be31-e28558f73467:id
+
+Revisi qrels v2, menunggu review ulang peneliti. Teks membedakan jumlah afirmatif 十冊も (sampai sebanyak sepuluh) dari 一人もいない (bahkan satu pun tidak ada), serta meminta pembaca memeriksa predikat. Pembanding ini membantu menangani profil yang menafsirkan jumlah terbatas sebagai kelimpahan positif; tidak menjadikan も target soal baru.
+
+Sumber ID, lesson despite-limits-and-extremes; checksum b9d5fe2b6812179f3ec24b1206ff939dfddf2387e0e7747aadd8692c6928d7bf. [Katalog sumber](../SOURCES.md#source-bc8a19497a6aed5886c2).
+
+```json
+{
+  "body": "<p>Setelah bilangan dan kata bantu bilangan, も dapat menunjukkan bahwa jumlahnya ternyata banyak: 十冊も berarti 'sampai sepuluh buku'. Rasa heran ini bisa disertai kegembiraan, kekhawatiran, atau sikap netral. Jika predikatnya negatif, maknanya berubah: 一人もいない berarti 'bahkan satu orang pun tidak ada'. Periksa predikatnya sebelum menafsirkan jumlah.</p>",
+  "title": null
 }
 ```
 
@@ -359,6 +435,32 @@ Sumber ID, lesson despite-limits-and-extremes; checksum 8b22935dc977c68971ade26e
 }
 ```
 
+##### Gain 1: kotobahub:lesson_content_blocks:d58b943a-6518-5305-aa98-3ba5963f920e:en
+
+Revisi qrels v2, menunggu review ulang peneliti. Definisi atau contoh jumlah + も memperlihatkan kelimpahan atau perubahan makna menurut predikat, setara dengan pembanding pada paragraf koreksi ADR. Membantu menangani tafsir kelimpahan yang keliru diterapkan pada しか〜ない; tetap evidence pendukung.
+
+Sumber EN, lesson despite-limits-and-extremes; checksum 9fc110ecf2d49f5421512c1a7310b5b0bf7eedacc8cf163e46d37aaa17f8f251. [Katalog sumber](../SOURCES.md#source-ebb89373e7a59ca32676).
+
+```json
+{
+  "japaneseSentence": "<p>妹は図書館で本を十冊も借りた。</p>",
+  "translation": "<p>My younger sister borrowed as many as ten books from the library.</p>"
+}
+```
+
+##### Gain 1: kotobahub:lesson_content_blocks:d58b943a-6518-5305-aa98-3ba5963f920e:id
+
+Revisi qrels v2, menunggu review ulang peneliti. Definisi atau contoh jumlah + も memperlihatkan kelimpahan atau perubahan makna menurut predikat, setara dengan pembanding pada paragraf koreksi ADR. Membantu menangani tafsir kelimpahan yang keliru diterapkan pada しか〜ない; tetap evidence pendukung.
+
+Sumber ID, lesson despite-limits-and-extremes; checksum d896daba415b1fd3095e122d462769f8aa5968940271448b803b5e143e45e4ed. [Katalog sumber](../SOURCES.md#source-a568a19b2d3c7bccab53).
+
+```json
+{
+  "japaneseSentence": "<p>妹は図書館で本を十冊も借りた。</p>",
+  "translation": "<p>Adik perempuan saya meminjam sampai sepuluh buku dari perpustakaan.</p>"
+}
+```
+
 ##### Gain 1: kotobahub:lesson_content_blocks:f3450116-d888-58d2-8907-764a0b8b0d6d:en
 
 Usulan v2 menunggu adjudikasi peneliti. Terapkan usulan gain 1 dari review ADR v1: Struktur/contoh: Put しか after the item or amount you are limiting, then use a negative predicate: 百円しかありません means there is only one hundred yen. The negative ending is required, even though the English meaning uses only. Both plain negative forms and polite negative forms such as ません are possible. Bentuk/contoh membantu penalaran pola yang diminta; gain1 sebagai pendukung dapat dipertahankan.
@@ -386,6 +488,66 @@ Sumber ID, lesson only-except-and-not-much; checksum 109f2fcb248c150224877610fba
   "ALL": "<p>Letakkan しか setelah benda atau jumlah yang dibatasi, lalu gunakan predikat negatif: 百円しかありません berarti hanya ada seratus yen. Akhiran negatif wajib digunakan, walaupun maknanya diterjemahkan dengan hanya. Bentuk negatif biasa maupun bentuk negatif sopan seperti ません dapat digunakan.</p>",
   "POLITE": null,
   "STANDARD": null
+}
+```
+
+##### Gain 1: kotobahub:skills:2aba501e-12ce-5a0c-a47c-ae12607276d6:en
+
+Revisi qrels v2, menunggu review ulang peneliti. Definisi atau contoh jumlah + も memperlihatkan kelimpahan atau perubahan makna menurut predikat, setara dengan pembanding pada paragraf koreksi ADR. Membantu menangani tafsir kelimpahan yang keliru diterapkan pada しか〜ない; tetap evidence pendukung.
+
+Sumber EN, lesson despite-limits-and-extremes; checksum 45a6c03f161d994b8ced5fb9349eb3d68f18c75820649a1bd4e4f2db74d149a2. [Katalog sumber](../SOURCES.md#source-f08a4a2ffb50b6b0f01b).
+
+```json
+{
+  "canonical": {
+    "grammar": {
+      "pattern": "Number MO",
+      "register": "GENERAL",
+      "bunproLevel": "N4",
+      "structureLines": [
+        "Number MO"
+      ]
+    }
+  },
+  "canonical_language": "JA with source EN metadata",
+  "localized": {
+    "title": "Number MO",
+    "description": "Practice the number mo pattern in the context of the lesson objective.",
+    "grammar": {
+      "meaning": "Emphasize a surprising quantity with number + counter + も; the predicate and context determine whether the quantity is large or below expectation."
+    }
+  },
+  "localized_language": "EN"
+}
+```
+
+##### Gain 1: kotobahub:skills:2aba501e-12ce-5a0c-a47c-ae12607276d6:id
+
+Revisi qrels v2, menunggu review ulang peneliti. Definisi atau contoh jumlah + も memperlihatkan kelimpahan atau perubahan makna menurut predikat, setara dengan pembanding pada paragraf koreksi ADR. Membantu menangani tafsir kelimpahan yang keliru diterapkan pada しか〜ない; tetap evidence pendukung.
+
+Sumber ID, lesson despite-limits-and-extremes; checksum 8c7b3c2aaafb6c169cd6dc6b9c32a653f82f28744821e7df9b5f3877dffaaeab. [Katalog sumber](../SOURCES.md#source-99506ad224f90a4e7703).
+
+```json
+{
+  "canonical": {
+    "grammar": {
+      "pattern": "Number MO",
+      "register": "GENERAL",
+      "bunproLevel": "N4",
+      "structureLines": [
+        "Number MO"
+      ]
+    }
+  },
+  "canonical_language": "JA with source EN metadata",
+  "localized": {
+    "title": "Jumlah yang Mengejutkan dengan も",
+    "description": "Tekankan jumlah yang mengejutkan dengan angka + kata bantu bilangan + も; predikat dan konteks menentukan apakah jumlahnya besar atau di bawah harapan.",
+    "grammar": {
+      "meaning": "Tekankan jumlah yang mengejutkan dengan angka + kata bantu bilangan + も; predikat dan konteks menentukan apakah jumlahnya besar atau di bawah harapan."
+    }
+  },
+  "localized_language": "ID"
 }
 ```
 
@@ -525,10 +687,6 @@ Teks asli tersedia melalui tautan tiap sumber. Semua baris berikut adalah keputu
 | [kotobahub:lesson_content_blocks:2e533f1f-dc66-5eb9-b846-c2ae91f691ab:id](../SOURCES.md#source-a7c77d63190fcaeb0a18) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_hotondo, n5_existence_iru, bukan fungsi skill yang diperlukan pada operasi ini: Contoh Jepang memperagakan n4_hotondo, n5_existence_iru. Isi yang ditinjau: 今日はほとんど人がいません。 |
 | [kotobahub:lesson_content_blocks:331df9ea-e383-54cb-8dd6-239c56f261e6:en](../SOURCES.md#source-d9d540ed6b8c40477507) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_no_ni_despite, bukan fungsi skill yang diperlukan pada operasi ini: . Uraian membahas n4_no_ni_despite. Isi yang ditinjau: Use のに when the result goes against what you would normally expect from the first clause. Here, rain would normally make staying home more likely, but the friend goes out. Attach のに to a plain verb or an い-adjective. After a noun or a な-adjective in the plain non-past affirmative, use なのに. The speaker may sound surprised or disappointed, depending on the situation. |
 | [kotobahub:lesson_content_blocks:331df9ea-e383-54cb-8dd6-239c56f261e6:id](../SOURCES.md#source-41b0218f5b7c738cc162) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_no_ni_despite, bukan fungsi skill yang diperlukan pada operasi ini: . Uraian membahas n4_no_ni_despite. Isi yang ditinjau: Use のに when the result goes against what you would normally expect from the first clause. Here, rain would normally make staying home more likely, but the friend goes out. Attach のに to a plain verb or an い-adjective. After a noun or a な-adjective in the plain non-past affirmative, use なのに. The speaker may sound surprised or disappointed, depending on the situation. |
-| [kotobahub:lesson_content_blocks:3f810149-00a6-56f2-99bb-39634268dda6:en](../SOURCES.md#source-f73052bcc812ad838b1a) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_number_mo, bukan fungsi skill yang diperlukan pada operasi ini: Aturan bentuk untuk n4_number_mo: 十冊も借りました。 ／ 一人もいません。 |
-| [kotobahub:lesson_content_blocks:3f810149-00a6-56f2-99bb-39634268dda6:id](../SOURCES.md#source-a9bc42eaec13d7367c18) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_number_mo, bukan fungsi skill yang diperlukan pada operasi ini: Aturan bentuk untuk n4_number_mo: 十冊も借りました。 ／ 一人もいません。 |
-| [kotobahub:lesson_content_blocks:440ba461-fdec-573b-be31-e28558f73467:en](../SOURCES.md#source-b10c833cea043712b5fd) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_number_mo, bukan fungsi skill yang diperlukan pada operasi ini: . Uraian membahas n4_number_mo. Isi yang ditinjau: After a number and counter, も can show that the amount is surprisingly large: 十冊も means 'as many as ten books.' The surprise can be pleased, worried, or neutral. With a negative predicate, the meaning changes: 一人もいない means 'not even one person is there.' Check the predicate before interpreting the quantity. |
-| [kotobahub:lesson_content_blocks:440ba461-fdec-573b-be31-e28558f73467:id](../SOURCES.md#source-bc8a19497a6aed5886c2) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_number_mo, bukan fungsi skill yang diperlukan pada operasi ini: . Uraian membahas n4_number_mo. Isi yang ditinjau: After a number and counter, も can show that the amount is surprisingly large: 十冊も means 'as many as ten books.' The surprise can be pleased, worried, or neutral. With a negative predicate, the meaning changes: 一人もいない means 'not even one person is there.' Check the predicate before interpreting the quantity. |
 | [kotobahub:lesson_content_blocks:4d1d2925-a082-5100-a602-5b545dec9210:en](../SOURCES.md#source-8468b27143cde5fffa09) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_zenzen, bukan fungsi skill yang diperlukan pada operasi ini: Contoh Jepang memperagakan n4_zenzen. Isi yang ditinjau: この問題は全然わかりません。 |
 | [kotobahub:lesson_content_blocks:4d1d2925-a082-5100-a602-5b545dec9210:id](../SOURCES.md#source-9ffefb40fbf381dbcd6c) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_zenzen, bukan fungsi skill yang diperlukan pada operasi ini: Contoh Jepang memperagakan n4_zenzen. Isi yang ditinjau: この問題は全然わかりません。 |
 | [kotobahub:lesson_content_blocks:629b2370-3f35-5a96-8d5c-254a442a194d:en](../SOURCES.md#source-70fed5a3c0a2fc92b232) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_sukunaku_nai, bukan fungsi skill yang diperlukan pada operasi ini: Contoh Jepang memperagakan n4_sukunaku_nai. Isi yang ditinjau: この町で日本語を勉強している人は少なくない。 |
@@ -557,14 +715,10 @@ Teks asli tersedia melalui tautan tiap sumber. Semua baris berikut adalah keputu
 | [kotobahub:lesson_content_blocks:c48f3336-7f96-571d-bbb3-69508db539a5:id](../SOURCES.md#source-21d942d14c0cf6b2f7e9) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_amari_nai, n4_hotondo, n4_sukoshi_mo_nai, n4_zenzen, bukan fungsi skill yang diperlukan pada operasi ini: Low, almost none, or none?. Uraian membahas n4_amari_nai, n4_hotondo, n4_sukoshi_mo_nai, n4_zenzen. Isi yang ditinjau: あまり飲まない says the amount or frequency of drinking is low. ほとんど飲まない brings it close to zero. 少しも飲まない and 全然飲まない deny it completely in the situation being discussed. These are useful distinctions, but they do not assign a fixed numerical percentage. |
 | [kotobahub:lesson_content_blocks:d13a6ae5-818b-57d1-99dd-609c12912e41:en](../SOURCES.md#source-fb8c4b41413991a9c44b) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_hotondo, bukan fungsi skill yang diperlukan pada operasi ini: Contoh Jepang memperagakan n4_hotondo. Isi yang ditinjau: 宿題はほとんど終わりました。 |
 | [kotobahub:lesson_content_blocks:d13a6ae5-818b-57d1-99dd-609c12912e41:id](../SOURCES.md#source-7f59ca9af323692a946b) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_hotondo, bukan fungsi skill yang diperlukan pada operasi ini: Contoh Jepang memperagakan n4_hotondo. Isi yang ditinjau: 宿題はほとんど終わりました。 |
-| [kotobahub:lesson_content_blocks:d58b943a-6518-5305-aa98-3ba5963f920e:en](../SOURCES.md#source-ebb89373e7a59ca32676) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_number_mo, bukan fungsi skill yang diperlukan pada operasi ini: Contoh Jepang memperagakan n4_number_mo. Isi yang ditinjau: 妹は図書館で本を十冊も借りた。 |
-| [kotobahub:lesson_content_blocks:d58b943a-6518-5305-aa98-3ba5963f920e:id](../SOURCES.md#source-a568a19b2d3c7bccab53) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_number_mo, bukan fungsi skill yang diperlukan pada operasi ini: Contoh Jepang memperagakan n4_number_mo. Isi yang ditinjau: 妹は図書館で本を十冊も借りた。 |
 | [kotobahub:lesson_content_blocks:e095398a-1474-5c02-b5e5-b47fcd3c23ce:en](../SOURCES.md#source-2ed6a3dfb9d913fe765a) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_hotondo, bukan fungsi skill yang diperlukan pada operasi ini: Aturan bentuk untuk n4_hotondo: ほとんど with a positive predicate can mean almost all or mostly: ほとんど終わった means almost finished. With a negative predicate, it means hardly any or hardly ever: ほとんどない means there is hardly any. Before a noun, use の when needed, as in ほとんどの人. Read the predicate before deciding which meaning is intended. |
 | [kotobahub:lesson_content_blocks:e095398a-1474-5c02-b5e5-b47fcd3c23ce:id](../SOURCES.md#source-39d238f16ebb8d1c45e0) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_hotondo, bukan fungsi skill yang diperlukan pada operasi ini: Aturan bentuk untuk n4_hotondo: ほとんど with a positive predicate can mean almost all or mostly: ほとんど終わった means almost finished. With a negative predicate, it means hardly any or hardly ever: ほとんどない means there is hardly any. Before a noun, use の when needed, as in ほとんどの人. Read the predicate before deciding which meaning is intended. |
 | [kotobahub:lesson_content_blocks:e285f65a-a6d8-5125-a7b4-09b264f97f19:en](../SOURCES.md#source-d2eaacd0c1f51b2f823b) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_no_ni_despite, bukan fungsi skill yang diperlukan pada operasi ini: Aturan bentuk untuk n4_no_ni_despite: 雨が降っているのに ／ 高いのに ／ 日曜日なのに ／ 静かなのに |
 | [kotobahub:lesson_content_blocks:e285f65a-a6d8-5125-a7b4-09b264f97f19:id](../SOURCES.md#source-e7b27a6d8fc3f57f1dcf) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_no_ni_despite, bukan fungsi skill yang diperlukan pada operasi ini: Aturan bentuk untuk n4_no_ni_despite: 雨が降っているのに ／ 高いのに ／ 日曜日なのに ／ 静かなのに |
-| [kotobahub:skills:2aba501e-12ce-5a0c-a47c-ae12607276d6:en](../SOURCES.md#source-f08a4a2ffb50b6b0f01b) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_number_mo, bukan fungsi skill yang diperlukan pada operasi ini: Definisi skill Number MO: Emphasize a surprising quantity with number + counter + も; the predicate and context determine whether the quantity is large or below expectation.. Identitas fungsi berasal dari isi definisi skill ini. |
-| [kotobahub:skills:2aba501e-12ce-5a0c-a47c-ae12607276d6:id](../SOURCES.md#source-99506ad224f90a4e7703) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_number_mo, bukan fungsi skill yang diperlukan pada operasi ini: Definisi skill Number MO: Emphasize a surprising quantity with number + counter + も; the predicate and context determine whether the quantity is large or below expectation.. Identitas fungsi berasal dari isi definisi skill ini. |
 | [kotobahub:skills:33a7d182-0508-5b14-8b3b-93806950a9c4:en](../SOURCES.md#source-e51fb7027850e13b4477) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_hotondo, bukan fungsi skill yang diperlukan pada operasi ini: Definisi skill Hotondo: Almost all with an affirmative predicate, or hardly any with a negative predicate.. Identitas fungsi berasal dari isi definisi skill ini. |
 | [kotobahub:skills:33a7d182-0508-5b14-8b3b-93806950a9c4:id](../SOURCES.md#source-043251d753457747e6a7) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_hotondo, bukan fungsi skill yang diperlukan pada operasi ini: Definisi skill Hotondo: Almost all with an affirmative predicate, or hardly any with a negative predicate.. Identitas fungsi berasal dari isi definisi skill ini. |
 | [kotobahub:skills:6fcdf201-a092-55e8-93ef-c1f38eaffd85:en](../SOURCES.md#source-6d3fd2f4d6d5d86f782f) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_amari_nai, bukan fungsi skill yang diperlukan pada operasi ini: Definisi skill Amari Nai: Not very much or not often, using あまり with a negative predicate.. Identitas fungsi berasal dari isi definisi skill ini. |

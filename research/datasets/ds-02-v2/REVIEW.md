@@ -1,6 +1,14 @@
 # DS-02 v2: review 120 kartu yang direvisi
 
-Status: PENDING review peneliti, belum freeze. [Laporan revisi](../../../docs/research/DS-02-v2-revision.md). Review ADR v1 disalin utuh ke [prior-review.json](prior-review.json); respons per kasus ada pada [revisions.json](revisions.json).
+Status terbaru, 14 Desember 2026: **103 APPROVED, 17 PENDING review ulang qrels**, belum freeze. [Laporan revisi qrels](../../../docs/research/DS-02-v2-qrels-revision.md). Review ADR v2 sebelum revisi disalin utuh ke [qrels-review-before-revision.json](qrels-review-before-revision.json); seluruh 47 koreksi ADR dan 28 koreksi sumber setara tercatat pada [qrels-revision.json](qrels-revision.json). Approval ground truth dan split diteruskan karena kontennya tetap; qrels yang berubah belum disetujui otomatis. Keputusan kuota/desain ekstrem dan family masih pending.
+
+Kartu yang perlu dibuka kembali:
+
+- [main-001](review-cards/main-001.md), [main-005](review-cards/main-005.md), [main-021](review-cards/main-021.md), [main-027](review-cards/main-027.md), [main-029](review-cards/main-029.md), [main-038](review-cards/main-038.md).
+- [main-043](review-cards/main-043.md), [main-044](review-cards/main-044.md), [main-046](review-cards/main-046.md), [main-047](review-cards/main-047.md), [main-063](review-cards/main-063.md), [main-071](review-cards/main-071.md), [main-072](review-cards/main-072.md), [main-080](review-cards/main-080.md).
+- [main-093](review-cards/main-093.md), [main-110](review-cards/main-110.md), [main-117](review-cards/main-117.md).
+
+[Laporan authoring awal v2](../../../docs/research/DS-02-v2-revision.md) dan review ADR v1 pada [prior-review.json](prior-review.json) dipertahankan sebagai riwayat; respons per kasus ada pada [revisions.json](revisions.json).
 
 Qrels mencakup seluruh sumber dari chunk eligible sesuai filter runtime. Semua gain termasuk 0 memiliki alasan usulan; kelengkapan teknis tidak mengesahkan relevansinya. Delapan tambahan ADR di luar filter evaluate disimpan pada kartu, sesuai keputusan pengguna untuk mempertahankan filter. Tidak ada inference atau mutasi database.
 

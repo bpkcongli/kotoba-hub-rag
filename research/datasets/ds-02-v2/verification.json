@@ -1,14 +1,14 @@
 {
   "schema_version": "ds-02-verification-v2",
-  "recorded_at": "2026-12-13T22:28:01.726Z",
+  "recorded_at": "2026-12-13T23:59:54.956Z",
   "command": "npm run ds02:v2:check",
   "node_version": "v24.22.1",
   "status": "OFFLINE_REVISED_CANDIDATE_CHECKS_PASS",
-  "dataset_sha256": "23e1ca8e60e217e392a15fd1e6aa869e42ab72b20a0b9a3758af0f8ef1278f4d",
-  "manifest_sha256": "3391b0f0f5cd427ebf66590f2868d14183d68394a7c7e65db7f76a1938ff1845",
+  "dataset_sha256": "2c424e92063ffa27f8c4d9df9b38e0540b4f33a789711417a81b00532e3a67cd",
+  "manifest_sha256": "8eee99471b743b74ba2afac6c80d05f957e1482a6784c17de5f6c775353e5725",
   "prior_review_sha256": "68fd819cae28e4e445ffedc41015f6566c4aa1928b5da95100daf08f70c7d96b",
-  "review_sha256": "a5f01de21a5c8f0e669a628ba97313df4a79119ba56bbe1743329c82cdf081cb",
-  "immutableBindingsChecked": 308,
+  "review_sha256": "bf1a0d8fcf25aa30cbbc1595bed40e24184955b5748c9a47d486978eb5045a60",
+  "immutableBindingsChecked": 315,
   "inheritedHistoricalBindingDrift": {
     "schema_version": "ds02-inherited-binding-audit-v1",
     "status": "HISTORICAL_V1_BINDINGS_STALE_NEW_V2_BINDINGS_EXPLICIT",
@@ -141,8 +141,8 @@
     },
     "qrelsJudgments": 6347,
     "gains": {
-      "0": 3596,
-      "1": 2333,
+      "0": 3529,
+      "1": 2400,
       "2": 418
     },
     "offlineInputValidations": 2400,
@@ -168,6 +168,12 @@
       "source": "EXPLICIT_USER_REPLY_2026-12-14",
       "statement": "Pertahankan filter; review 8 evidence sebagai catatan di luar cakupan (disarankan)",
       "content_approval": false
+    },
+    "qrelsRereview": {
+      "revisedCards": 17,
+      "explicitCorrections": 47,
+      "supplementaryCorrections": 28,
+      "approvalsPreserved": 103
     }
   },
   "split": {
@@ -1459,8 +1465,8 @@
     "status": "CANDIDATE_NO_OUTPUTS_OR_HUMAN_RATINGS"
   },
   "researcherReview": {
-    "approvedCases": 0,
-    "pendingCases": 120,
+    "approvedCases": 103,
+    "pendingCases": 17,
     "readyForTaskClosure": false
   },
   "paidCalls": 0,

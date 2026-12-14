@@ -16,6 +16,7 @@ import {
 import { auditSampling } from '../ds-02/verify.mjs';
 import { auditDataset } from './audit.mjs';
 import { jsonBytes, renderCard } from './build.mjs';
+import { reviseQrels } from './qrels-revision.mjs';
 import {
   directory,
   expandQrels,
@@ -48,6 +49,41 @@ export async function verify(target = directory) {
 
   const expected = reviseCases(inputs);
   const expectedUniverses = expandQrels(inputs, expected.dataset, expected.resolutions);
+  let qrelsRevision = null;
+
+  if (manifest.qrels_revision) {
+    const archivedReview = await readJson(`${target}/qrels-review-before-revision.json`);
+    const recordedRevision = await readJson(`${target}/${manifest.qrels_revision}`);
+
+    assert.equal(
+      manifest.qrels_prior_review_sha256,
+      hash(await readFile(`${target}/qrels-review-before-revision.json`)),
+      'Archived qrels review binding drift',
+    );
+
+    qrelsRevision = reviseQrels(
+      expected.dataset,
+      expected.resolutions,
+      expectedUniverses,
+      inputs.sources,
+      archivedReview,
+      recordedRevision.supplementary,
+    );
+
+    assert.deepEqual(recordedRevision, qrelsRevision, 'Qrels revision provenance drift');
+    assert.equal(qrelsRevision.cases.length, 17);
+    assert.equal(qrelsRevision.explicit_corrections, 47);
+
+    const originalDecisions = new Map(archivedReview.cases.map((row) => [row.case_id, row]));
+
+    for (const decision of review.cases) {
+      const original = originalDecisions.get(decision.case_id);
+
+      if (original.status === 'APPROVED') {
+        assert.deepEqual(decision, original, 'Changed existing researcher approval');
+      }
+    }
+  }
 
   assert.deepEqual(dataset, expected.dataset, 'Authored revision drift');
   assert.deepEqual(universes, expectedUniverses, 'Qrels scope drift');
@@ -151,6 +187,14 @@ export async function verify(target = directory) {
       uniqueUniverseSources: new Set(universes.entries.flatMap((row) => row.universe_source_ids))
         .size,
       outsideRuntimeDecision: universes.outside_runtime_decision,
+      ...(qrelsRevision && {
+        qrelsRereview: {
+          revisedCards: qrelsRevision.cases.length,
+          explicitCorrections: qrelsRevision.explicit_corrections,
+          supplementaryCorrections: qrelsRevision.supplementary_corrections,
+          approvalsPreserved: qrelsRevision.approvals_preserved,
+        },
+      }),
     },
     split: auditSplit(dataset.cases, pilots),
     lexicalOverlap: auditTextOverlap(dataset.cases, pilots),

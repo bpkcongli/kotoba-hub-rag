@@ -16,6 +16,20 @@ Catatan ground truth ADR v1:
 
 泳げます setara dengan 泳ぐことができます; jarak lima puluh meter terjaga. 100 didukung.
 
+## Revisi qrels setelah review ADR v2
+
+Status: PENDING review ulang qrels. Approval ground truth dan split diteruskan karena isinya tetap. [Review sebelum revisi](../qrels-review-before-revision.json) menyimpan keputusan dan hash asli; [rincian revisi](../qrels-revision.json) memuat asal koreksi dan checksum sumber. Gain berikut masih menunggu keputusan peneliti.
+
+- evaluate: [kotobahub:lesson_content_blocks:6665939a-bb64-5c34-a44e-cbfcfaa6991c:id](../SOURCES.md#source-99711a012cbcb307ab57), gain 0 -> 1. Jawaban aktual 五十メートル泳げます memakai bentuk potensial sebagai padanan 泳ぐことができます. Penjelasan konjugasi atau contoh potensial merupakan evidence pendukung bentuk yang dinilai, walaupun skill primer koto_ga_dekiru; gain0 berbasis nama skill tidak sesuai isi. Asal: ADR_V2_REVIEW.
+
+- evaluate: [kotobahub:lesson_content_blocks:d8aafeab-d472-5a2d-b03b-1ee50e54fb0d:id](../SOURCES.md#source-0e0e37964e12d663a93d), gain 0 -> 1. Jawaban aktual 五十メートル泳げます memakai bentuk potensial sebagai padanan 泳ぐことができます. Penjelasan konjugasi atau contoh potensial merupakan evidence pendukung bentuk yang dinilai, walaupun skill primer koto_ga_dekiru; gain0 berbasis nama skill tidak sesuai isi. Asal: ADR_V2_REVIEW.
+
+- evaluate: [kotobahub:lesson_content_blocks:b83172de-ef19-5810-9420-8ec42044d51c:id](../SOURCES.md#source-17780ba05baa2ce47402), gain 0 -> 1. Jawaban aktual 五十メートル泳げます memakai bentuk potensial sebagai padanan 泳ぐことができます. Penjelasan konjugasi atau contoh potensial merupakan evidence pendukung bentuk yang dinilai, walaupun skill primer koto_ga_dekiru; gain0 berbasis nama skill tidak sesuai isi. Asal: ADR_V2_REVIEW.
+
+- evaluate: [kotobahub:lesson_content_blocks:1d5ee6ee-b725-5ce5-b26a-69299d47d6b3:id](../SOURCES.md#source-a2e83e0a4cf464c09839), gain 0 -> 1. Jawaban aktual 五十メートル泳げます memakai bentuk potensial sebagai padanan 泳ぐことができます. Penjelasan konjugasi atau contoh potensial merupakan evidence pendukung bentuk yang dinilai, walaupun skill primer koto_ga_dekiru; gain0 berbasis nama skill tidak sesuai isi. Asal: ADR_V2_REVIEW.
+
+- evaluate: [kotobahub:skills:e755a88e-6c78-5c96-9337-486e6da43760:id](../SOURCES.md#source-2d6ea9b445c9425d7e27), gain 0 -> 1. Definisi bentuk potensial menjelaskan kemampuan dalam jawaban 泳げます; diperlukan sebagai pendukung kesetaraan dengan ことができる, bukan target skill baru. Asal: ADR_V2_REVIEW.
+
 ## evaluate: input runtime
 
 ```json
@@ -112,13 +126,26 @@ Reference dan requirements berikut untuk evaluator. Reference soal dalam input d
 
 ### Qrels
 
-19 sumber dari 2 chunk eligible; 5 gain positif dan 14 gain 0. V1: 2 judgment; v2: 19. Seluruh gain v2 adalah usulan berbantuan AI yang menunggu adjudikasi peneliti. Lengkap secara universe bukan berarti sudah tervalidasi manusia.
+19 sumber dari 2 chunk eligible; 10 gain positif dan 9 gain 0. V1: 2 judgment; v2: 19. Seluruh gain v2 adalah usulan berbantuan AI yang menunggu adjudikasi peneliti. Lengkap secara universe bukan berarti sudah tervalidasi manusia.
 
 Gain 2 = definisi skill utama; gain 1 = evidence pendukung; gain 0 = sumber yang dinilai tidak membantu kebutuhan kasus ini. Alasan disusun dari isi sumber, bukan metadata lesson saja. Periksa juga sumber yang diberi 0. Sumber yang tidak tercantum tetap UNJUDGED (gain null), bukan otomatis 0. Guidance resmi terpisah dari denominator silabus.
 
 Filter aktual dan daftar source/chunk lengkap: [qrels-universes.json](../qrels-universes.json). Evaluate memakai locale ID dan skill utama soal. Sumber pendamping yang berada di chunk eligible tetap dinilai menurut kebutuhan isi kasus.
 
 #### Evidence gain positif
+
+##### Gain 1: kotobahub:lesson_content_blocks:1d5ee6ee-b725-5ce5-b26a-69299d47d6b3:id
+
+Revisi qrels v2, menunggu review ulang peneliti. Jawaban aktual 五十メートル泳げます memakai bentuk potensial sebagai padanan 泳ぐことができます. Penjelasan konjugasi atau contoh potensial merupakan evidence pendukung bentuk yang dinilai, walaupun skill primer koto_ga_dekiru; gain0 berbasis nama skill tidak sesuai isi.
+
+Sumber ID, lesson ability-and-potential; checksum 5655c8d457780c8cae7a069fd0fbe833a9fd5f599978e7f28d6f239aa63f6e38. [Katalog sumber](../SOURCES.md#source-a2e83e0a4cf464c09839).
+
+```json
+{
+  "japaneseSentence": "<p>今日は来られません。</p>",
+  "translation": "<p>Saya tidak bisa datang hari ini.</p>"
+}
+```
 
 ##### Gain 1: kotobahub:lesson_content_blocks:2b75bb85-a239-5b29-8a8b-db62e02cada6:id
 
@@ -146,6 +173,19 @@ Sumber ID, lesson ability-and-potential; checksum cc2568a802a1c6b01f61e8ce1d8e16
 }
 ```
 
+##### Gain 1: kotobahub:lesson_content_blocks:6665939a-bb64-5c34-a44e-cbfcfaa6991c:id
+
+Revisi qrels v2, menunggu review ulang peneliti. Jawaban aktual 五十メートル泳げます memakai bentuk potensial sebagai padanan 泳ぐことができます. Penjelasan konjugasi atau contoh potensial merupakan evidence pendukung bentuk yang dinilai, walaupun skill primer koto_ga_dekiru; gain0 berbasis nama skill tidak sesuai isi.
+
+Sumber ID, lesson ability-and-potential; checksum fe2326ad274fca4b756ebcb02c3c3c488bbd97821d27f5fa3bea575c77e4b571. [Katalog sumber](../SOURCES.md#source-99711a012cbcb307ab57).
+
+```json
+{
+  "body": "<p>Kata kerja potensial menyatakan kemampuan melakukan suatu tindakan. Untuk kata kerja ichidan, ganti る terakhir dengan られる: 食べる → 食べられる. Untuk kata kerja godan, ubah bunyi terakhir ke baris e lalu tambahkan る: 読む → 読める, 話す → 話せる. Bentuk tidak beraturannya adalah する → できる dan 来る → 来られる（こられる）. Selanjutnya, kata kerja potensial berkonjugasi seperti kata kerja ichidan: 読める → 読めない → 読めます. Baik が maupun を dapat menandai hal yang bisa dilakukan dengan kata kerja potensial; contoh di sini memakai が. Gunakan が dengan できる yang berdiri sendiri, seperti 料理ができる.</p>",
+  "title": "Membentuk kata kerja potensial"
+}
+```
+
 ##### Gain 1: kotobahub:lesson_content_blocks:8127d8df-b86a-5538-a101-3efe14d3fe92:id
 
 Usulan v2 menunggu adjudikasi peneliti. Teks mendukung n4_koto_ga_dekiru: Contoh Jepang memperagakan n4_koto_ga_dekiru. Isi yang ditinjau: 私は日本語でメールを書くことができます。
@@ -159,6 +199,19 @@ Sumber ID, lesson ability-and-potential; checksum 4d620c9c6ef608f160eda55e1bd709
 }
 ```
 
+##### Gain 1: kotobahub:lesson_content_blocks:b83172de-ef19-5810-9420-8ec42044d51c:id
+
+Revisi qrels v2, menunggu review ulang peneliti. Jawaban aktual 五十メートル泳げます memakai bentuk potensial sebagai padanan 泳ぐことができます. Penjelasan konjugasi atau contoh potensial merupakan evidence pendukung bentuk yang dinilai, walaupun skill primer koto_ga_dekiru; gain0 berbasis nama skill tidak sesuai isi.
+
+Sumber ID, lesson ability-and-potential; checksum 07ab101827f38f402a6f0b76bdb76124c8f3b1b14ef13f0c73454b11825c1371. [Katalog sumber](../SOURCES.md#source-17780ba05baa2ce47402).
+
+```json
+{
+  "japaneseSentence": "<p>私はこの漢字が読めます。</p>",
+  "translation": "<p>Saya bisa membaca kanji ini.</p>"
+}
+```
+
 ##### Gain 1: kotobahub:lesson_content_blocks:ca88af41-9a3d-59db-964d-77b72214fe25:id
 
 Usulan v2 menunggu adjudikasi peneliti. Terapkan usulan gain 1 dari review ADR v1: Struktur/contoh: Kata kerja bentuk kamus + ことができる. Bentuk sopan: 書くことができます. Negatif sopan: 書くことができません. Nomina kegiatan + ができる: 料理ができる. Bentuk/contoh membantu penalaran pola yang diminta; gain1 sebagai pendukung dapat dipertahankan.
@@ -169,6 +222,21 @@ Sumber ID, lesson ability-and-potential; checksum 0c0d1ea1edcaff94672afec1e19f17
 {
   "skillCode": "n4_koto_ga_dekiru",
   "ALL": "<p>Kata kerja bentuk kamus + ことができる. Bentuk sopan: 書くことができます. Negatif sopan: 書くことができません. Nomina kegiatan + ができる: 料理ができる.</p>",
+  "POLITE": null,
+  "STANDARD": null
+}
+```
+
+##### Gain 1: kotobahub:lesson_content_blocks:d8aafeab-d472-5a2d-b03b-1ee50e54fb0d:id
+
+Revisi qrels v2, menunggu review ulang peneliti. Jawaban aktual 五十メートル泳げます memakai bentuk potensial sebagai padanan 泳ぐことができます. Penjelasan konjugasi atau contoh potensial merupakan evidence pendukung bentuk yang dinilai, walaupun skill primer koto_ga_dekiru; gain0 berbasis nama skill tidak sesuai isi.
+
+Sumber ID, lesson ability-and-potential; checksum d71173df6a57f25d2efea7e9716968a9b598b78227df7c7df9520d26b9ce0dd2. [Katalog sumber](../SOURCES.md#source-0e0e37964e12d663a93d).
+
+```json
+{
+  "skillCode": "n4_potential_form",
+  "ALL": "<p>Ichidan: 食べる → 食べられる; godan: 読む → 読める, 話す → 話せる; tidak beraturan: する → できる, 来る → こられる. Bentuk biasa: 読める / 読めない. Bentuk sopan: 読めます / 読めません / 読めませんでした. Gunakan bentuk lengkap られる dalam latihan ini; bentuk singkat seperti 食べれる muncul dalam percakapan kasual.</p>",
   "POLITE": null,
   "STANDARD": null
 }
@@ -204,26 +272,51 @@ Sumber ID, lesson ability-and-potential; checksum 256ef636e0d6a20bca9b294150de93
 }
 ```
 
+##### Gain 1: kotobahub:skills:e755a88e-6c78-5c96-9337-486e6da43760:id
+
+Revisi qrels v2, menunggu review ulang peneliti. Definisi bentuk potensial menjelaskan kemampuan dalam jawaban 泳げます; diperlukan sebagai pendukung kesetaraan dengan ことができる, bukan target skill baru.
+
+Sumber ID, lesson ability-and-potential; checksum 998a1d70389cdf96903c9b21604c5c4091583bd66e43daaed32b1126d8861f9d. [Katalog sumber](../SOURCES.md#source-2d6ea9b445c9425d7e27).
+
+```json
+{
+  "canonical": {
+    "grammar": {
+      "pattern": "Potential Form",
+      "register": "GENERAL",
+      "bunproLevel": "N4",
+      "structureLines": [
+        "Potential Form"
+      ]
+    }
+  },
+  "canonical_language": "JA with source EN metadata",
+  "localized": {
+    "title": "Bentuk Potensial",
+    "description": "Nyatakan bahwa seseorang dapat melakukan tindakan dengan mengubah kata kerjanya ke bentuk potensial.",
+    "grammar": {
+      "meaning": "Nyatakan bahwa seseorang dapat melakukan tindakan dengan mengubah kata kerjanya ke bentuk potensial."
+    }
+  },
+  "localized_language": "ID"
+}
+```
+
 #### Evidence gain 0
 
 Teks asli tersedia melalui tautan tiap sumber. Semua baris berikut adalah keputusan usulan eksplisit yang perlu diperiksa, bukan pengisian otomatis untuk sumber yang belum dibaca.
 
 | Sumber | Alasan usulan gain 0 |
 | --- | --- |
-| [kotobahub:lesson_content_blocks:1d5ee6ee-b725-5ce5-b26a-69299d47d6b3:id](../SOURCES.md#source-a2e83e0a4cf464c09839) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_potential_form, bukan fungsi skill yang diperlukan pada operasi ini: Contoh Jepang memperagakan n4_potential_form. Isi yang ditinjau: 今日は来られません。 |
 | [kotobahub:lesson_content_blocks:23eebf25-7fae-5f21-9395-46bc10ae13b8:id](../SOURCES.md#source-98218e3061a32e845403) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas lexical, bukan fungsi skill yang diperlukan pada operasi ini: Contoh pemakaian kosakata: 私の趣味は読書です。 Cakupan grammar target tidak ditetapkan dari metadata lesson. |
 | [kotobahub:lesson_content_blocks:33fc1912-97c9-5ab4-83df-dab9f17103f7:id](../SOURCES.md#source-b0d79db6e6458adf2fdd) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_na_adjective_noun_modifier, bukan fungsi skill yang diperlukan pada operasi ini: Contoh Jepang memperagakan n5_na_adjective_noun_modifier. Isi yang ditinjau: 弟は得意な顔で賞状を見せました。 |
-| [kotobahub:lesson_content_blocks:6665939a-bb64-5c34-a44e-cbfcfaa6991c:id](../SOURCES.md#source-99711a012cbcb307ab57) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_potential_form, bukan fungsi skill yang diperlukan pada operasi ini: Make a potential verb. Uraian membahas n4_potential_form. Isi yang ditinjau: A potential verb expresses being able to do an action. For ichidan verbs, replace the final る with られる: 食べる → 食べられる. For godan verbs, change the final sound to the e-row and add る: 読む → 読める, 話す → 話せる. The irregular forms are する → できる and 来る → 来られる（こられる）. Potential verbs then conjugate like ichidan verbs: 読める → 読めない → 読めます. Both が and を can mark what you can do with a potential verb; the examples here use が. Use が with standalone できる, as in 料理ができる. |
 | [kotobahub:lesson_content_blocks:a48decdb-1038-5dbd-8a86-a01d0eba546b:id](../SOURCES.md#source-2daea98d92ae6a1e8e87) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_na_adjective_noun_modifier, bukan fungsi skill yang diperlukan pada operasi ini: Feeling proud: 得意. Uraian membahas n5_na_adjective_noun_modifier. Isi yang ditinjau: 得意（とくい）can express pride or satisfaction after an achievement. 得意な顔 describes a proud, pleased look. Here, な connects 得意 to the noun 顔. 賞状 means a certificate of achievement. |
 | [kotobahub:lesson_content_blocks:a54c6e50-6ecd-5f10-86c5-e32ebfd57b9b:id](../SOURCES.md#source-158556dae55105fb1920) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas lexical, bukan fungsi skill yang diperlukan pada operasi ini: Contoh pemakaian kosakata: 私は歌が苦手です。 Cakupan grammar target tidak ditetapkan dari metadata lesson. |
-| [kotobahub:lesson_content_blocks:b83172de-ef19-5810-9420-8ec42044d51c:id](../SOURCES.md#source-17780ba05baa2ce47402) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_potential_form, bukan fungsi skill yang diperlukan pada operasi ini: Contoh Jepang memperagakan n4_potential_form. Isi yang ditinjau: 私はこの漢字が読めます。 |
 | [kotobahub:lesson_content_blocks:c63db895-5a60-563b-bd68-2586c1e5f38e:id](../SOURCES.md#source-d98bbe9b1d6c729161d6) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas lexical, bukan fungsi skill yang diperlukan pada operasi ini: Finding something difficult: 苦手. Penjelasan makna/pemakaian kosakata: 苦手（にがて）can describe something you are not good at. An activity + が苦手です identifies the activity you find difficult. It does not necessarily mean that you cannot do it at all. Cakupan grammar target tidak ditetapkan dari metadata lesson. |
-| [kotobahub:lesson_content_blocks:d8aafeab-d472-5a2d-b03b-1ee50e54fb0d:id](../SOURCES.md#source-0e0e37964e12d663a93d) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_potential_form, bukan fungsi skill yang diperlukan pada operasi ini: Aturan bentuk untuk n4_potential_form: Ichidan: 食べる → 食べられる; godan: 読む → 読める, 話す → 話せる; irregular: する → できる, 来る → こられる. Plain: 読める / 読めない. Polite: 読めます / 読めません / 読めませんでした. Use the full られる form in these exercises; shorter forms such as 食べれる occur in casual speech. |
 | [kotobahub:lesson_content_blocks:dd1a9b8e-6087-5370-a0f3-92f7fe7e2315:id](../SOURCES.md#source-ddd3cbb3930b17263937) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas lexical, bukan fungsi skill yang diperlukan pada operasi ini: Talking about hobbies: 趣味. Penjelasan makna/pemakaian kosakata: 趣味（しゅみ）means a hobby or pastime. Use 趣味は〜です to name something you enjoy doing in your free time. A hobby tells us about an interest; it does not by itself say how skilled the person is. Cakupan grammar target tidak ditetapkan dari metadata lesson. |
 | [kotobahub:lesson_content_blocks:df9a5ed9-a19e-5ee9-bd73-f5841886d0b8:id](../SOURCES.md#source-db4d872d0e833b4404b6) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas lexical, bukan fungsi skill yang diperlukan pada operasi ini: Contoh pemakaian kosakata: 兄は料理が上手です。 Cakupan grammar target tidak ditetapkan dari metadata lesson. |
 | [kotobahub:lesson_content_blocks:ff8cb0e0-eb8a-58e7-be6f-c8ba23f4c8ec:id](../SOURCES.md#source-7357be75d08b019bbb70) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_potential_form, bukan fungsi skill yang diperlukan pada operasi ini: Being skilled: 上手. Uraian membahas n4_potential_form. Isi yang ditinjau: 上手（じょうず）means skilled or proficient. Use an activity + が上手です to say that someone does it well. 上手 describes skill, whereas a potential verb simply says that the action is possible. |
 | [kotobahub:skills:35fec8ee-1e76-503a-b2c7-55e580adc34a:id](../SOURCES.md#source-5435c164027d22bd3117) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_capability_context_vocab_nigate, bukan fungsi skill yang diperlukan pada operasi ini: Definisi kosakata 苦手: poor (at); weak (in); not very good (at). Identitas fungsi berasal dari isi definisi skill ini. |
-| [kotobahub:skills:e755a88e-6c78-5c96-9337-486e6da43760:id](../SOURCES.md#source-2d6ea9b445c9425d7e27) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n4_potential_form, bukan fungsi skill yang diperlukan pada operasi ini: Definisi skill Potential Form: Say that someone can do an action by changing the verb to its potential form.. Identitas fungsi berasal dari isi definisi skill ini. |
 
 ## Split semantics
 

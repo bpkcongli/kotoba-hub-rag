@@ -16,6 +16,12 @@ Catatan ground truth ADR v1:
 
 Pemindahan 夜 ke awal tidak mengubah makna jalan sepi pada malam hari; 100 didukung.
 
+## Revisi qrels setelah review ADR v2
+
+Status: PENDING review ulang qrels. Approval ground truth dan split diteruskan karena isinya tetap. [Review sebelum revisi](../qrels-review-before-revision.json) menyimpan keputusan dan hash asli; [rincian revisi](../qrels-revision.json) memuat asal koreksi dan checksum sumber. Gain berikut masih menunggu keputusan peneliti.
+
+- evaluate: [kotobahub:skills:b65263e3-f783-5e66-9684-7d0c06edcf06:id](../SOURCES.md#source-0f80aee2738809387bde), gain 0 -> 1. Definisi 静か dengan bacaan しずか serta arti tenang/sunyi membantu memverifikasi kata yang benar-benar dipakai untuk jalan sepi. Ini dukungan leksikal langsung terhadap meaning, meskipun skillCode kamus berbeda dari skill predikat. Asal: ADR_V2_REVIEW.
+
 ## evaluate: input runtime
 
 ```json
@@ -112,7 +118,7 @@ Reference dan requirements berikut untuk evaluator. Reference soal dalam input d
 
 ### Qrels
 
-17 sumber dari 2 chunk eligible; 9 gain positif dan 8 gain 0. V1: 2 judgment; v2: 17. Seluruh gain v2 adalah usulan berbantuan AI yang menunggu adjudikasi peneliti. Lengkap secara universe bukan berarti sudah tervalidasi manusia.
+17 sumber dari 2 chunk eligible; 10 gain positif dan 7 gain 0. V1: 2 judgment; v2: 17. Seluruh gain v2 adalah usulan berbantuan AI yang menunggu adjudikasi peneliti. Lengkap secara universe bukan berarti sudah tervalidasi manusia.
 
 Gain 2 = definisi skill utama; gain 1 = evidence pendukung; gain 0 = sumber yang dinilai tidak membantu kebutuhan kasus ini. Alasan disusun dari isi sumber, bukan metadata lesson saja. Periksa juga sumber yang diberi 0. Sumber yang tidak tercantum tetap UNJUDGED (gain null), bukan otomatis 0. Guidance resmi terpisah dari denominator silabus.
 
@@ -256,6 +262,59 @@ Sumber ID, lesson na-adjective-core-usage; checksum 816df922945d78f3d0ece33cd740
 }
 ```
 
+##### Gain 1: kotobahub:skills:b65263e3-f783-5e66-9684-7d0c06edcf06:id
+
+Revisi qrels v2, menunggu review ulang peneliti. Definisi 静か dengan bacaan しずか serta arti tenang/sunyi membantu memverifikasi kata yang benar-benar dipakai untuk jalan sepi. Ini dukungan leksikal langsung terhadap meaning, meskipun skillCode kamus berbeda dari skill predikat.
+
+Sumber ID, lesson na-adjective-core-usage; checksum 9c117fc0eb3d639eddc3928866d3e6c656af4701c8baf03427d7c783eed63cc0. [Katalog sumber](../SOURCES.md#source-0f80aee2738809387bde).
+
+```json
+{
+  "canonical": {
+    "vocabulary": {
+      "fields": [],
+      "readings": [
+        "しずか"
+      ],
+      "priorityTags": [
+        "ichi1",
+        "news1",
+        "nf05"
+      ],
+      "partsOfSpeech": [
+        "adjectival nouns or quasi-adjectives (keiyodoshi)"
+      ],
+      "primarySpelling": "静か",
+      "alternateSpellings": [
+        "閑か"
+      ],
+      "commonnessRankBucket": "VERY_COMMON",
+      "jlptSignalCandidates": [
+        {
+          "level": "N5",
+          "scope": "VOCABULARY",
+          "provider": "YOMITAN_JLPT_VOCAB",
+          "confidence": "HEURISTIC"
+        }
+      ]
+    }
+  },
+  "canonical_language": "JA with source EN metadata",
+  "localized": {
+    "title": "静か",
+    "description": "Kenali dan ingat kosakata 「静か」 beserta arti dasar dan cara bacanya.",
+    "vocabulary": {
+      "glosses": [
+        "tenang",
+        "sunyi",
+        "lambat"
+      ]
+    }
+  },
+  "localized_language": "ID"
+}
+```
+
 #### Evidence gain 0
 
 Teks asli tersedia melalui tautan tiap sumber. Semua baris berikut adalah keputusan usulan eksplisit yang perlu diperiksa, bukan pengisian otomatis untuk sumber yang belum dibaca.
@@ -269,7 +328,6 @@ Teks asli tersedia melalui tautan tiap sumber. Semua baris berikut adalah keputu
 | [kotobahub:skills:523e223e-8829-5775-a93a-ad0a4df37f8a:id](../SOURCES.md#source-153964d4170b736997a6) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_na_adjective_noun_modifier, bukan fungsi skill yang diperlukan pada operasi ini: Definisi skill NA Adjective Noun Modifier: Describe a noun with a na-adjective followed by な.. Identitas fungsi berasal dari isi definisi skill ini. |
 | [kotobahub:skills:5ed44a97-0195-5c29-990d-224f03f157b8:id](../SOURCES.md#source-66ffc548c2c079c583cd) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_na_adjective_inventory_basic_genki, bukan fungsi skill yang diperlukan pada operasi ini: Definisi kosakata 元気: lively; full of spirit; energetic. Identitas fungsi berasal dari isi definisi skill ini. |
 | [kotobahub:skills:9070586f-5750-50ca-9875-1bbea1b58a40:id](../SOURCES.md#source-567ee344001fde566168) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_na_adjective_inventory_basic_kirei, bukan fungsi skill yang diperlukan pada operasi ini: Definisi kosakata 綺麗: pretty; lovely; beautiful. Identitas fungsi berasal dari isi definisi skill ini. |
-| [kotobahub:skills:b65263e3-f783-5e66-9684-7d0c06edcf06:id](../SOURCES.md#source-0f80aee2738809387bde) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_na_adjective_inventory_basic_shizuka, bukan fungsi skill yang diperlukan pada operasi ini: Definisi kosakata 静か: quiet; silent; slow. Identitas fungsi berasal dari isi definisi skill ini. |
 
 ## Split semantics
 

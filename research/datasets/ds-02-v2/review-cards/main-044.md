@@ -16,6 +16,14 @@ Catatan ground truth ADR v1:
 
 便利の辞書 salah secara lokal, seharusnya 便利な辞書. Meaning 60, grammar 20, naturalness 5 memberi 85 dan is_correct=true sesuai threshold80; benar berarti lolos ambang, bukan tanpa kesalahan.
 
+## Revisi qrels setelah review ADR v2
+
+Status: PENDING review ulang qrels. Approval ground truth dan split diteruskan karena isinya tetap. [Review sebelum revisi](../qrels-review-before-revision.json) menyimpan keputusan dan hash asli; [rincian revisi](../qrels-revision.json) memuat asal koreksi dan checksum sumber. Gain berikut masih menunggu keputusan peneliti.
+
+- evaluate: [kotobahub:skills:0a797f11-700a-58a7-9561-f84a156e0e10:en](../SOURCES.md#source-905a463ec13729c9ba68), gain 0 -> 1. Definisi 便利 (べんり), convenient/handy/useful, termasuk kategori adjectival noun, membantu memverifikasi makna useful dan kelas kata pada jawaban 便利の辞書. Tetap memerlukan aturan modifier な untuk koreksi grammar; gain1. Asal: ADR_V2_REVIEW.
+
+- evaluate: [kotobahub:lesson_content_blocks:f41562fe-d53f-5583-b00f-535639e213b8:en](../SOURCES.md#source-9356eae8c096e639dd4c), gain 0 -> 1. Contoh この駅は便利です dan terjemahan convenient mendukung makna leksikal 便利 yang benar-benar dipakai pada jawaban 便利の辞書. Seperti definisi kosakata yang dikoreksi ADR, dukungannya parsial; koreksi penghubung tetap memerlukan aturan な. Asal: AI_ASSISTED_EQUIVALENT_SOURCE_AUDIT.
+
 ## evaluate: input runtime
 
 ```json
@@ -112,7 +120,7 @@ Reference dan requirements berikut untuk evaluator. Reference soal dalam input d
 
 ### Qrels
 
-17 sumber dari 2 chunk eligible; 9 gain positif dan 8 gain 0. V1: 2 judgment; v2: 17. Seluruh gain v2 adalah usulan berbantuan AI yang menunggu adjudikasi peneliti. Lengkap secara universe bukan berarti sudah tervalidasi manusia.
+17 sumber dari 2 chunk eligible; 11 gain positif dan 6 gain 0. V1: 2 judgment; v2: 17. Seluruh gain v2 adalah usulan berbantuan AI yang menunggu adjudikasi peneliti. Lengkap secara universe bukan berarti sudah tervalidasi manusia.
 
 Gain 2 = definisi skill utama; gain 1 = evidence pendukung; gain 0 = sumber yang dinilai tidak membantu kebutuhan kasus ini. Alasan disusun dari isi sumber, bukan metadata lesson saja. Periksa juga sumber yang diberi 0. Sumber yang tidak tercantum tetap UNJUDGED (gain null), bukan otomatis 0. Guidance resmi terpisah dari denominator silabus.
 
@@ -226,6 +234,70 @@ Sumber EN, lesson na-adjective-core-usage; checksum a68eb2a7fb4d296e4d6ae54c601b
 }
 ```
 
+##### Gain 1: kotobahub:lesson_content_blocks:f41562fe-d53f-5583-b00f-535639e213b8:en
+
+Revisi qrels v2, menunggu review ulang peneliti. Contoh この駅は便利です dan terjemahan convenient mendukung makna leksikal 便利 yang benar-benar dipakai pada jawaban 便利の辞書. Seperti definisi kosakata yang dikoreksi ADR, dukungannya parsial; koreksi penghubung tetap memerlukan aturan な.
+
+Sumber EN, lesson na-adjective-core-usage; checksum 8af6c9af12b52fd6a461c95573121afde8a24dbf03c5f748db44e83263180492. [Katalog sumber](../SOURCES.md#source-9356eae8c096e639dd4c).
+
+```json
+{
+  "japaneseSentence": "<p>この駅は便利です。</p>",
+  "translation": "<p>This station is convenient.</p>"
+}
+```
+
+##### Gain 1: kotobahub:skills:0a797f11-700a-58a7-9561-f84a156e0e10:en
+
+Revisi qrels v2, menunggu review ulang peneliti. Definisi 便利 (べんり), convenient/handy/useful, termasuk kategori adjectival noun, membantu memverifikasi makna useful dan kelas kata pada jawaban 便利の辞書. Tetap memerlukan aturan modifier な untuk koreksi grammar; gain1.
+
+Sumber EN, lesson na-adjective-core-usage; checksum 01d8f92c1b22dc1049f1223b05aa3fc6cda9325d062fb6a0689ca2363b7aee8d. [Katalog sumber](../SOURCES.md#source-905a463ec13729c9ba68).
+
+```json
+{
+  "canonical": {
+    "vocabulary": {
+      "fields": [],
+      "readings": [
+        "べんり"
+      ],
+      "priorityTags": [
+        "ichi1",
+        "news1",
+        "nf06"
+      ],
+      "partsOfSpeech": [
+        "adjectival nouns or quasi-adjectives (keiyodoshi)"
+      ],
+      "primarySpelling": "便利",
+      "alternateSpellings": [],
+      "commonnessRankBucket": "VERY_COMMON",
+      "jlptSignalCandidates": [
+        {
+          "level": "N5",
+          "scope": "VOCABULARY",
+          "provider": "YOMITAN_JLPT_VOCAB",
+          "confidence": "HEURISTIC"
+        }
+      ]
+    }
+  },
+  "canonical_language": "JA with source EN metadata",
+  "localized": {
+    "title": "便利",
+    "description": "Recognize and recall the vocabulary item 「便利」 with its core meaning and reading.",
+    "vocabulary": {
+      "glosses": [
+        "convenient",
+        "handy",
+        "useful"
+      ]
+    }
+  },
+  "localized_language": "EN"
+}
+```
+
 ##### Gain 2: kotobahub:skills:523e223e-8829-5775-a93a-ad0a4df37f8a:en
 
 Usulan v2 menunggu adjudikasi peneliti. Terapkan usulan gain 2 dari review ADR v1: Definisi: Describe a noun with a na-adjective followed by な. Definisi menjelaskan fungsi skill yang diperlukan dalam kasus ini; gain2 mengikuti definisi lokal evidence-map, bukan skor kualitas retrieval.
@@ -263,8 +335,6 @@ Teks asli tersedia melalui tautan tiap sumber. Semua baris berikut adalah keputu
 | Sumber | Alasan usulan gain 0 |
 | --- | --- |
 | [kotobahub:lesson_content_blocks:ed5c7db3-3f0f-53dc-a53c-0244392bd256:en](../SOURCES.md#source-1083af55e0f5941b201b) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_na_adjective_predicate, bukan fungsi skill yang diperlukan pada operasi ini: Aturan bentuk untuk n5_na_adjective_predicate: Use the adjective stem with です for a polite statement: この町は静かです means ‘This town is quiet.’ Its plain statement with だ is この町は静かだ. Do not add な before だ or です. In casual conversation the stem may stand alone; include だ when an exercise requests だ style. 話題は ＋ な形容詞の語幹 ＋ だ／です。 |
-| [kotobahub:lesson_content_blocks:f41562fe-d53f-5583-b00f-535639e213b8:en](../SOURCES.md#source-9356eae8c096e639dd4c) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_na_adjective_predicate, bukan fungsi skill yang diperlukan pada operasi ini: Contoh Jepang memperagakan n5_na_adjective_predicate. Isi yang ditinjau: この駅は便利です。 |
-| [kotobahub:skills:0a797f11-700a-58a7-9561-f84a156e0e10:en](../SOURCES.md#source-905a463ec13729c9ba68) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_na_adjective_inventory_basic_benri, bukan fungsi skill yang diperlukan pada operasi ini: Definisi kosakata 便利: convenient; handy; useful. Identitas fungsi berasal dari isi definisi skill ini. |
 | [kotobahub:skills:2107833a-6c7f-56b9-9708-87741fd7b3ad:en](../SOURCES.md#source-b5d35a47d6a9611724b3) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_na_adjective_inventory_basic_yuumei, bukan fungsi skill yang diperlukan pada operasi ini: Definisi kosakata 有名: famous; well-known. Identitas fungsi berasal dari isi definisi skill ini. |
 | [kotobahub:skills:5ed44a97-0195-5c29-990d-224f03f157b8:en](../SOURCES.md#source-8d96d9cd2660a97b82ca) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_na_adjective_inventory_basic_genki, bukan fungsi skill yang diperlukan pada operasi ini: Definisi kosakata 元気: lively; full of spirit; energetic. Identitas fungsi berasal dari isi definisi skill ini. |
 | [kotobahub:skills:706265a9-bf98-5242-a658-30c73c312967:en](../SOURCES.md#source-7b4fa92477ddadf75cc1) | Usulan v2 menunggu adjudikasi peneliti. Teks membahas n5_na_adjective_predicate, bukan fungsi skill yang diperlukan pada operasi ini: Definisi skill NA Adjective Predicate: Describe a topic with a na-adjective followed by だ or です.. Identitas fungsi berasal dari isi definisi skill ini. |

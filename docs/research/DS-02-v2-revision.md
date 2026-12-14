@@ -1,5 +1,7 @@
 # DS-02: revisi 120 kartu setelah review ADR
 
+Pembaruan 14 Desember 2026: [revisi lanjutan qrels pada 17 kartu](DS-02-v2-qrels-revision.md) telah diterapkan setelah review ADR v2. Status terbaru adalah 103 APPROVED dan 17 PENDING review ulang; 47 koreksi eksplisit dan 28 koreksi sumber setara memiliki binding baru. Angka gain dan status 120 PENDING pada uraian berikut merupakan keadaan authoring awal sebelum review tersebut.
+
 Tanggal: 14 Desember 2026. Status: **IN_PROGRESS, kandidat v2 menunggu review peneliti**.
 
 Seluruh 120 kartu diperbarui dari catatan ADR pada `ds-02-v1/review.json`, yang menandai seluruh kasus NEEDS_REVISION. Kandidat baru berada pada [ds-02-v2](../../research/datasets/ds-02-v2/REVIEW.md). Isi v1 dan anotasi pengguna dipertahankan; salinan byte hasil review tersimpan pada [prior-review.json](../../research/datasets/ds-02-v2/prior-review.json), dengan SHA-256 `68fd819cae28e4e445ffedc41015f6566c4aa1928b5da95100daf08f70c7d96b`.
