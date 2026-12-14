@@ -1,5 +1,7 @@
 # DS-02: revisi qrels pada 17 kartu v2
 
+Pembaruan acceptance 14 Desember 2026: **DS-02 DONE**, seluruh 120 kasus APPROVED dan persetujuan family serta kuota/desain ekstrem telah dicatat. [Laporan penutupan](DS-02-closure.md) menjadi acuan status terbaru. Status PENDING dan uraian di bawah merupakan riwayat sebelum acceptance; dataset belum freeze dan main belum dijalankan.
+
 Tanggal: 14 Desember 2026. Status: **IN_PROGRESS; 103 kasus APPROVED dan 17 PENDING review ulang qrels**.
 
 Revisi ini menindaklanjuti 17 keputusan NEEDS_REVISION pada review ADR v2. Scope mencakup gain, alasan relevansi, kartu review dan binding dataset. Dependensinya adalah DS-01, snapshot DATA-01 v3 dan universe chunk `uc-02-rubric-v3` yang sudah tersedia. [Indeks review](../../research/datasets/ds-02-v2/REVIEW.md) menyediakan tautan ke 17 kartu yang berubah.

@@ -1,14 +1,14 @@
 {
   "schema_version": "ds-02-verification-v2",
-  "recorded_at": "2026-12-13T23:59:54.956Z",
+  "recorded_at": "2026-12-14T02:16:23.458Z",
   "command": "npm run ds02:v2:check",
   "node_version": "v24.22.1",
   "status": "OFFLINE_REVISED_CANDIDATE_CHECKS_PASS",
   "dataset_sha256": "2c424e92063ffa27f8c4d9df9b38e0540b4f33a789711417a81b00532e3a67cd",
-  "manifest_sha256": "8eee99471b743b74ba2afac6c80d05f957e1482a6784c17de5f6c775353e5725",
+  "manifest_sha256": "bddff4d51f1d9fe5089d0183d4923f237063b6e2baa1a68fd128f4f3e0a88b15",
   "prior_review_sha256": "68fd819cae28e4e445ffedc41015f6566c4aa1928b5da95100daf08f70c7d96b",
-  "review_sha256": "bf1a0d8fcf25aa30cbbc1595bed40e24184955b5748c9a47d486978eb5045a60",
-  "immutableBindingsChecked": 315,
+  "review_sha256": "d4f22f2174d9979ce4fcfd6c6b147867372e2f34ecda51562e8da2d53039c45e",
+  "immutableBindingsChecked": 322,
   "inheritedHistoricalBindingDrift": {
     "schema_version": "ds02-inherited-binding-audit-v1",
     "status": "HISTORICAL_V1_BINDINGS_STALE_NEW_V2_BINDINGS_EXPLICIT",
@@ -1465,9 +1465,9 @@
     "status": "CANDIDATE_NO_OUTPUTS_OR_HUMAN_RATINGS"
   },
   "researcherReview": {
-    "approvedCases": 103,
-    "pendingCases": 17,
-    "readyForTaskClosure": false
+    "approvedCases": 120,
+    "pendingCases": 0,
+    "readyForTaskClosure": true
   },
   "paidCalls": 0,
   "databaseReads": 0,

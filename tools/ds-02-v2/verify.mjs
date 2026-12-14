@@ -26,6 +26,27 @@ import {
   revisedSchema,
 } from './revision.mjs';
 
+export function verifyDatasetAcceptance(dataset, review, quota, acceptance) {
+  const gate = reviewGate(dataset, review);
+
+  assert.equal(gate.readyForTaskClosure, true, 'Dataset approval incomplete');
+  assert.equal(quota.locale_decision.status, 'APPROVED', 'Locale quota not approved');
+  assert.equal(quota.extreme_design.status, 'APPROVED', 'Extreme design not approved');
+  assert.equal(quota.frozen, false, 'DS-02 acceptance is not experiment freeze');
+  assert.equal(acceptance.status, 'DONE');
+  assert.equal(acceptance.reviewer, review.reviewer);
+  assert.equal(acceptance.approved_cases, gate.approvedCases);
+  assert.equal(acceptance.dataset_sha256, hash(jsonBytes(dataset)), 'Accepted dataset drift');
+  assert.equal(acceptance.review_sha256, hash(jsonBytes(review)), 'Accepted review drift');
+  assert.equal(acceptance.quota_sha256, hash(jsonBytes(quota)), 'Accepted quota drift');
+  assert.deepEqual(acceptance.family_dependence_decision, review.family_dependence_decision);
+  assert.equal(acceptance.experiment_frozen, false);
+  assert.equal(acceptance.main_execution_authorized, false);
+  assert.equal(acceptance.final_retrieval_metrics_allowed, false);
+
+  return gate;
+}
+
 export async function verify(target = directory) {
   const inputs = await loadInputs({ reviewPath: `${target}/prior-review.json` });
   const names = [
@@ -118,7 +139,25 @@ export async function verify(target = directory) {
   assert.equal(manifest.final_retrieval_metrics_allowed, false);
   assert.equal(manifest.main_execution_authorized, false);
   assert.equal(manifest.runtime_or_runner_defaults_changed, false);
-  assert.equal(manifest.qrels_status, 'COMPLETE_PROPOSALS_NOT_HUMAN_VALIDATED');
+
+  let researcherReview = reviewGate(dataset, review);
+
+  if (manifest.researcher_signoff === 'APPROVED') {
+    const acceptance = await readJson(`${target}/${manifest.acceptance_record}`);
+
+    assert.equal(manifest.status, 'RESEARCHER_APPROVED_DATASET_NOT_FROZEN');
+    assert.equal(manifest.qrels_status, 'HUMAN_VALIDATED_NOT_FROZEN');
+    assert.equal(
+      acceptance.human_review_plan_sha256,
+      hash(await readFile(`${target}/human-review-plan.json`)),
+      'Accepted human review plan drift',
+    );
+
+    researcherReview = verifyDatasetAcceptance(dataset, review, quota, acceptance);
+  } else {
+    assert.equal(manifest.qrels_status, 'COMPLETE_PROPOSALS_NOT_HUMAN_VALIDATED');
+  }
+
   assert.equal(plan.dataset_sha256, hash(await readFile(`${target}/main.json`)));
 
   const priorPlan = await readJson(`${previousDirectory}/human-review-plan.json`);
@@ -200,7 +239,7 @@ export async function verify(target = directory) {
     lexicalOverlap: auditTextOverlap(dataset.cases, pilots),
     familyAudit: auditFamilies(dataset.cases),
     humanOutputSampling: auditSampling(dataset, plan),
-    researcherReview: reviewGate(dataset, review),
+    researcherReview,
     paidCalls: 0,
     databaseReads: 0,
     databaseWrites: 0,

@@ -3,7 +3,7 @@ import test from 'node:test';
 import { evaluateRetrieval } from '../eval-01/retrieval.ts';
 import { hash, materialize, readJson, reviewGate, validateSchema } from '../ds-02/dataset.mjs';
 import { auditDataset } from './audit.mjs';
-import { createReview, renderCard } from './build.mjs';
+import { createReview, jsonBytes, renderCard } from './build.mjs';
 import { reopenQrelsReview, reviseQrels } from './qrels-revision.mjs';
 import {
   expandQrels,
@@ -14,6 +14,7 @@ import {
   runtimeScope,
   schedule,
 } from './revision.mjs';
+import { verifyDatasetAcceptance } from './verify.mjs';
 
 const inputs = await loadInputs();
 const { dataset, resolutions } = reviseCases(inputs);
@@ -25,6 +26,105 @@ const findCase = (id) => dataset.cases.find((row) => row.case_id === id);
 const findScope = (id, operation) =>
   universes.entries.find((row) => row.case_id === id && row.operation === operation);
 const audit = (data, scopes = universes) => auditDataset(data, inputs, scopes, quota);
+
+function acceptedFixture() {
+  const review = createReview(dataset);
+  const approval = {
+    status: 'APPROVED',
+    reviewer: 'synthetic-test-only',
+    reviewed_at: '2026-12-14T00:00:00Z',
+  };
+
+  Object.assign(review, approval, {
+    quota_and_extreme_design_approved: true,
+    family_dependence_decision: {
+      status: 'APPROVED',
+      decision: 'Accept the audited dependent families for this dataset.',
+      rationale: 'Synthetic fixture; no claim of independent pedagogical units.',
+    },
+  });
+
+  for (const row of review.cases) {
+    Object.assign(row, approval, {
+      ground_truth_approved: true,
+      qrels_approved: true,
+      split_semantics_approved: true,
+    });
+  }
+
+  const approvedQuota = {
+    ...quota,
+    locale_decision: { status: 'APPROVED' },
+    extreme_design: { status: 'APPROVED' },
+    frozen: false,
+  };
+  const acceptance = {
+    status: 'DONE',
+    reviewer: review.reviewer,
+    approved_cases: 120,
+    dataset_sha256: hash(jsonBytes(dataset)),
+    review_sha256: hash(jsonBytes(review)),
+    quota_sha256: hash(jsonBytes(approvedQuota)),
+    family_dependence_decision: structuredClone(review.family_dependence_decision),
+    experiment_frozen: false,
+    main_execution_authorized: false,
+    final_retrieval_metrics_allowed: false,
+  };
+
+  return { review, approvedQuota, acceptance };
+}
+
+test('DS-02 acceptance requires full human approval and does not authorize freeze or main', () => {
+  const { review, approvedQuota, acceptance } = acceptedFixture();
+
+  const gate = verifyDatasetAcceptance(dataset, review, approvedQuota, acceptance);
+
+  assert.deepEqual(gate, { approvedCases: 120, pendingCases: 0, readyForTaskClosure: true });
+
+  for (const field of [
+    'experiment_frozen',
+    'main_execution_authorized',
+    'final_retrieval_metrics_allowed',
+  ]) {
+    assert.throws(() =>
+      verifyDatasetAcceptance(dataset, review, approvedQuota, { ...acceptance, [field]: true }),
+    );
+  }
+});
+
+test('DS-02 acceptance rejects missing family, quota, case approvals and stale bindings', () => {
+  for (const mutate of [
+    ({ review }) => {
+      review.family_dependence_decision.status = 'PENDING';
+    },
+    ({ review }) => {
+      review.cases[0].qrels_approved = false;
+    },
+    ({ approvedQuota }) => {
+      approvedQuota.locale_decision.status = 'PENDING';
+    },
+    ({ approvedQuota }) => {
+      approvedQuota.extreme_design.status = 'PENDING';
+    },
+    ({ acceptance }) => {
+      acceptance.dataset_sha256 = 'stale';
+    },
+    ({ acceptance }) => {
+      acceptance.review_sha256 = 'stale';
+    },
+    ({ acceptance }) => {
+      acceptance.quota_sha256 = 'stale';
+    },
+  ]) {
+    const fixture = acceptedFixture();
+
+    mutate(fixture);
+
+    assert.throws(() =>
+      verifyDatasetAcceptance(dataset, fixture.review, fixture.approvedQuota, fixture.acceptance),
+    );
+  }
+});
 
 test('all 120 revised cases preserve quotas, 6347 judgments and 2400 internal/HTTP validations', async () => {
   await validateSchema(dataset, schema);

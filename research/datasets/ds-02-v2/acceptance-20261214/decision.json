@@ -1,0 +1,45 @@
+{
+  "schema_version": "ds02-acceptance-v1",
+  "task": "DS-02",
+  "status": "DONE",
+  "recorded_at": "2026-12-14T01:14:25.652Z",
+  "reviewer": "ADR",
+  "authority": "EXPLICIT_USER_APPROVAL_2026-12-14",
+  "user_statement": "Untuk `family_dependence_decision` saya menyetujui dengan alasan belum ada urgensi untuk eksperimen dengan unit pedagogis independen. Untuk `quota_and_extreme_design_approved` juga saya menyetujuinya. Tandai DS-02 sebagai DONE jika semua requirement terpenuhi.",
+  "dataset_version": "ds-02-main-v2",
+  "content_revision": "v2-qrels-r1",
+  "dataset_sha256": "2c424e92063ffa27f8c4d9df9b38e0540b4f33a789711417a81b00532e3a67cd",
+  "review_sha256": "d4f22f2174d9979ce4fcfd6c6b147867372e2f34ecda51562e8da2d53039c45e",
+  "quota_sha256": "2fd7cb85e0a289b6137e4d9d56cbae63681a0b640b4827c3dff6052b3d418571",
+  "human_review_plan_sha256": "03505abdedaaaeabc2150fd26604b055f6e57627f4a258f4ccf79649c6d4a4e9",
+  "review_before_acceptance_sha256": "f7d470294e4c418c5cf058fd82ed778137c1843cc4559faddb96fb216832248f",
+  "approved_cases": 120,
+  "approved_child_operations": 160,
+  "approved_qrels_judgments": 6347,
+  "family_dependence_decision": {
+    "status": "APPROVED",
+    "decision": "Pertahankan 120 kasus DS-02 v2 dengan dependensi family yang sudah diaudit; unit pedagogis independen tidak menjadi syarat penerimaan dataset pada eksperimen ini.",
+    "rationale": "Belum ada urgensi untuk eksperimen dengan unit pedagogis independen."
+  },
+  "quota_and_extreme_design_approved": true,
+  "expected_rejection_cases": 0,
+  "experiment_frozen": false,
+  "main_execution_authorized": false,
+  "final_retrieval_metrics_allowed": false,
+  "runtime_or_runner_defaults_changed": false,
+  "paid_calls": 0,
+  "database_reads": 0,
+  "database_writes": 0,
+  "tooling_binding_resolution": {
+    "path": "tools/ds-02-v2/qrels-revision.mjs",
+    "expected_sha256": "8a48251b7269739b151023d68830f4753e70d4ab5a5d70941cae8951685e4f5c",
+    "observed_before_sha256": "af144fe06d66d717401f0c3d22fbde5a62854b59a341fbbaf3df38eee8110116",
+    "action": "Restore the single blank line between platform and project imports; original bound SHA-256 matches exactly. No behavior change or replacement of historical hash."
+  },
+  "authoring_status_policy": "Status PROPOSAL/PENDING pada artefak authoring dan kartu adalah histori kandidat yang diterima melalui review.json dan decision.json ini. Gain/input/reference serta hash kasus dipertahankan; acceptance tidak mengaktifkan loader main atau evaluasi final.",
+  "limitations": [
+    "Dependensi 45 tuple family/11 kelompok lesson tetap dicatat; penerimaan tidak membuktikan 120 unit pedagogis independen.",
+    "Rincian estimand, asumsi uji dan penanganan dependensi dipraregistrasi pada EXP-02 sebelum hasil main.",
+    "REVIEW-01 dan EXP-02 tetap prasyarat sebelum main; identitas revision model dan gate reproducibility tetap diperiksa terpisah."
+  ]
+}

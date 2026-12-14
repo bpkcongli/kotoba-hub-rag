@@ -1,5 +1,5 @@
 {
-  "recorded_at": "2026-12-13T10:07:36.761Z",
+  "recorded_at": "2026-12-14T01:14:25.652Z",
   "levels": {
     "JLPT_N5": 60,
     "JLPT_N4": 60
@@ -15,14 +15,16 @@
     "scope": "LEVEL_QUOTA_ONLY_NOT_CONTENT_OR_FREEZE_APPROVAL"
   },
   "locale_decision": {
-    "status": "PROPOSED_PENDING_RESEARCHER",
-    "rationale": "EN/ID seimbang per sel, diteruskan dari cakupan bilingual pilot; bukan persetujuan implisit."
+    "status": "APPROVED",
+    "source": "EXPLICIT_USER_APPROVAL_2026-12-14",
+    "rationale": "Peneliti menyetujui quota_and_extreme_design_approved untuk rancangan EN/ID 60/60, seimbang lima EN/lima ID pada setiap sel."
   },
   "extreme_design": {
-    "status": "PROPOSED_PENDING_RESEARCHER",
+    "status": "APPROVED",
     "expected_rejections": 0,
     "rationale": "Kasus ekstrem valid: beban generation sampai 20, catatan panjang dan penilaian multiklausa/viewpoint. Tidak menghapus failure aktual; seluruh outcome tetap dicatat.",
-    "all_request_error_denominator_unchanged": true
+    "all_request_error_denominator_unchanged": true,
+    "source": "EXPLICIT_USER_APPROVAL_2026-12-14"
   },
   "repetitions": 5,
   "modes": [

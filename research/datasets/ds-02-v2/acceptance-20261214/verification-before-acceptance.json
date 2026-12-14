@@ -1,0 +1,1476 @@
+{
+  "schema_version": "ds-02-verification-v2",
+  "recorded_at": "2026-12-13T23:59:54.956Z",
+  "command": "npm run ds02:v2:check",
+  "node_version": "v24.22.1",
+  "status": "OFFLINE_REVISED_CANDIDATE_CHECKS_PASS",
+  "dataset_sha256": "2c424e92063ffa27f8c4d9df9b38e0540b4f33a789711417a81b00532e3a67cd",
+  "manifest_sha256": "8eee99471b743b74ba2afac6c80d05f957e1482a6784c17de5f6c775353e5725",
+  "prior_review_sha256": "68fd819cae28e4e445ffedc41015f6566c4aa1928b5da95100daf08f70c7d96b",
+  "review_sha256": "bf1a0d8fcf25aa30cbbc1595bed40e24184955b5748c9a47d486978eb5045a60",
+  "immutableBindingsChecked": 315,
+  "inheritedHistoricalBindingDrift": {
+    "schema_version": "ds02-inherited-binding-audit-v1",
+    "status": "HISTORICAL_V1_BINDINGS_STALE_NEW_V2_BINDINGS_EXPLICIT",
+    "historical_manifest": "research/datasets/ds-02-v1/manifest.json",
+    "historical_manifest_sha256": "09c8cfbc410f2e3aa6f9fafe12914d31e5b6f63b4d9f7fc94f57ed4d9afa6a1b",
+    "action": "Preserve historical v1 unchanged; bind current inputs explicitly in v2. This is not a repair of historical v1 verification.",
+    "files": [
+      {
+        "path": "research/datasets/ds-02-v1/quota-decision.json",
+        "historical_manifest_sha256": "f83f9cccaee262f13a172acd9a8a2ffbc88a1c11cf7b35c80c4a4c31e1e6b439",
+        "current_sha256": "fa681691b2cbb70ed1fbb8f21e5b4ea0112ed9aaaa976681627be9f75ad46345"
+      },
+      {
+        "path": "tools/ds-02/build.mjs",
+        "historical_manifest_sha256": "87bdf3dd764865a6e942ee48093111ee611ff6c722f64cf99b05db832d694dca",
+        "current_sha256": "0fbb44ed31e7b338dc16b26338f97bcda8eb310486ccc7aa1783e323e5931b17"
+      },
+      {
+        "path": "tools/ds-02/dataset.mjs",
+        "historical_manifest_sha256": "69beba46e9f795d45913e4147f03ce114828a9673f5a1f3e8ee0d2cf06269dbf",
+        "current_sha256": "c516e24c1bc224b9bbc874d4fe3611f2ef74d457fc49b68648b5a7936acf16e7"
+      },
+      {
+        "path": "tools/ds-02/dataset.test.mjs",
+        "historical_manifest_sha256": "3989b2a4ef72104177c37f3d81b50f0c0e56a44958a5716aa0dd415e1192be32",
+        "current_sha256": "4b972f9ae865428f0ed9c65245ce33e9768fd09079ad9968a4559db218128817"
+      }
+    ]
+  },
+  "contractsAndQuota": {
+    "cases": 120,
+    "childOperations": 160,
+    "cells": {
+      "PRACTICE_GENERATION/SIMPLE": {
+        "total": 10,
+        "JLPT_N5": 5,
+        "JLPT_N4": 5,
+        "en": 5,
+        "id": 5
+      },
+      "PRACTICE_GENERATION/COMPLEX": {
+        "total": 10,
+        "JLPT_N5": 5,
+        "JLPT_N4": 5,
+        "en": 5,
+        "id": 5
+      },
+      "PRACTICE_GENERATION/AMBIGUOUS": {
+        "total": 10,
+        "JLPT_N5": 5,
+        "JLPT_N4": 5,
+        "en": 5,
+        "id": 5
+      },
+      "PRACTICE_GENERATION/EXTREME": {
+        "total": 10,
+        "JLPT_N5": 5,
+        "JLPT_N4": 5,
+        "en": 5,
+        "id": 5
+      },
+      "ANSWER_EVALUATION/SIMPLE": {
+        "total": 10,
+        "JLPT_N5": 5,
+        "JLPT_N4": 5,
+        "en": 5,
+        "id": 5
+      },
+      "ANSWER_EVALUATION/COMPLEX": {
+        "total": 10,
+        "JLPT_N5": 5,
+        "JLPT_N4": 5,
+        "en": 5,
+        "id": 5
+      },
+      "ANSWER_EVALUATION/AMBIGUOUS": {
+        "total": 10,
+        "JLPT_N5": 5,
+        "JLPT_N4": 5,
+        "en": 5,
+        "id": 5
+      },
+      "ANSWER_EVALUATION/EXTREME": {
+        "total": 10,
+        "JLPT_N5": 5,
+        "JLPT_N4": 5,
+        "en": 5,
+        "id": 5
+      },
+      "ONBOARDING/SIMPLE": {
+        "total": 10,
+        "JLPT_N5": 5,
+        "JLPT_N4": 5,
+        "en": 5,
+        "id": 5
+      },
+      "ONBOARDING/COMPLEX": {
+        "total": 10,
+        "JLPT_N5": 5,
+        "JLPT_N4": 5,
+        "en": 5,
+        "id": 5
+      },
+      "ONBOARDING/AMBIGUOUS": {
+        "total": 10,
+        "JLPT_N5": 5,
+        "JLPT_N4": 5,
+        "en": 5,
+        "id": 5
+      },
+      "ONBOARDING/EXTREME": {
+        "total": 10,
+        "JLPT_N5": 5,
+        "JLPT_N4": 5,
+        "en": 5,
+        "id": 5
+      }
+    },
+    "levels": {
+      "JLPT_N5": 60,
+      "JLPT_N4": 60
+    },
+    "locales": {
+      "en": 60,
+      "id": 60
+    },
+    "routes": {
+      "FAST": 73,
+      "DEEP": 87
+    },
+    "qrelsJudgments": 6347,
+    "gains": {
+      "0": 3529,
+      "1": 2400,
+      "2": 418
+    },
+    "offlineInputValidations": 2400,
+    "scheduledParents": 1800,
+    "scheduledChildOperations": 2400,
+    "primaryQualityCandidates": 80,
+    "onboardingQualityNotApplicable": 40,
+    "primaryPopulationFrozen": false
+  },
+  "revisionSummary": {
+    "revisedCards": 120,
+    "sourceClarifications": 5,
+    "assessmentCorrections": 9,
+    "researcherAdditionsInUniverse": 233,
+    "researcherAdditionsOutsideUniverse": 8,
+    "gainChangesFromV1": 20,
+    "addedPositive": 2239,
+    "addedZero": 3596,
+    "semanticTopicOwners": 585,
+    "uniqueUniverseSources": 1167,
+    "outsideRuntimeDecision": {
+      "status": "APPROVED_SCOPE_ONLY",
+      "source": "EXPLICIT_USER_REPLY_2026-12-14",
+      "statement": "Pertahankan filter; review 8 evidence sebagai catatan di luar cakupan (disarankan)",
+      "content_approval": false
+    },
+    "qrelsRereview": {
+      "revisedCards": 17,
+      "explicitCorrections": 47,
+      "supplementaryCorrections": 28,
+      "approvalsPreserved": 103
+    }
+  },
+  "split": {
+    "status": "AUTOMATED_DISJOINTNESS_PASS_HUMAN_SEMANTIC_REVIEW_PENDING",
+    "pilotVersions": [
+      "ds-01-pilot-v1",
+      "ds-01-pilot-v2",
+      "ds-01-pilot-v3",
+      "ds-01-pilot-v4"
+    ],
+    "reservedPilotLessons": [
+      "copula-affirmative-and-questions",
+      "copula-negative-and-past-reference",
+      "desire-intention-and-invitation",
+      "embedded-questions-and-nominalization",
+      "greetings-and-polite-openers",
+      "irregular-verbs-and-purpose",
+      "ko-so-a-do-modifiers",
+      "ko-so-a-do-pronouns",
+      "objects-companions-and-loose-listing",
+      "place-reference-and-location-questions",
+      "place-time-and-means-particles",
+      "plain-negative-and-casual-copula",
+      "plain-present-and-past",
+      "polite-verb-basics",
+      "quotation-thought-and-speech",
+      "sentence-ending-and-basic-quoting",
+      "topic-subject-and-possession"
+    ],
+    "crossSplitLessonOverlap": 0,
+    "crossSplitFamilyOverlap": 0,
+    "crossSplitExactInputOverlap": 0,
+    "limitation": "Disjoint lesson/catalog and normalized checks do not prove semantic independence; researcher reviews references, translation equivalents and family clusters."
+  },
+  "lexicalOverlap": {
+    "method": "NFKC punctuation/space-insensitive character trigrams, Jaccard >=0.6; same operation/field only",
+    "semanticIndependenceProven": false,
+    "limitation": "Lexical heuristic only; paraphrases, cross-language equivalents and incidental grammar need researcher review.",
+    "candidates": []
+  },
+  "familyAudit": {
+    "status": "DESCRIPTIVE_PENDING_RESEARCHER_FAMILY_DECISION",
+    "distinctDeclaredFamilies": 45,
+    "distinctLessons": 29,
+    "distinctSkills": 66,
+    "families": [
+      {
+        "value": "lesson-family:i-adjective-core-usage",
+        "case_ids": [
+          "main-001",
+          "main-041",
+          "main-042",
+          "main-081"
+        ]
+      },
+      {
+        "value": "lesson-family:na-adjective-core-usage",
+        "case_ids": [
+          "main-002",
+          "main-043",
+          "main-044",
+          "main-101"
+        ]
+      },
+      {
+        "value": "lesson-family:existence-of-things-and-people",
+        "case_ids": [
+          "main-003",
+          "main-012",
+          "main-053",
+          "main-083",
+          "main-111"
+        ]
+      },
+      {
+        "value": "lesson-family:before-after-and-status-checks",
+        "case_ids": [
+          "main-004",
+          "main-021",
+          "main-071",
+          "main-072",
+          "main-084",
+          "main-093"
+        ]
+      },
+      {
+        "value": "lesson-family:requests-permission-and-prohibition",
+        "case_ids": [
+          "main-005",
+          "main-014",
+          "main-035",
+          "main-061",
+          "main-073",
+          "main-082",
+          "main-094"
+        ]
+      },
+      {
+        "value": "lesson-family:ability-and-potential",
+        "case_ids": [
+          "main-006",
+          "main-016",
+          "main-046",
+          "main-047",
+          "main-096"
+        ]
+      },
+      {
+        "value": "lesson-family:plans-intentions-and-trying",
+        "case_ids": [
+          "main-007",
+          "main-048",
+          "main-049",
+          "main-050",
+          "main-086",
+          "main-097"
+        ]
+      },
+      {
+        "value": "lesson-family:preparation-result-state-and-movement",
+        "case_ids": [
+          "main-008",
+          "main-017",
+          "main-030",
+          "main-057",
+          "main-058",
+          "main-087",
+          "main-116",
+          "main-117"
+        ]
+      },
+      {
+        "value": "lesson-family:ease-difficulty-and-emotional-signals",
+        "case_ids": [
+          "main-009",
+          "main-029",
+          "main-090",
+          "main-118"
+        ]
+      },
+      {
+        "value": "lesson-family:necessity-prohibition-and-allowance",
+        "case_ids": [
+          "main-010",
+          "main-089"
+        ]
+      },
+      {
+        "value": "lesson-family:adjective-past-negative-and-joining+na-adjective-core-usage",
+        "case_ids": [
+          "main-011"
+        ]
+      },
+      {
+        "value": "lesson-family:before-after-and-status-checks+ongoing-state-and-sequencing",
+        "case_ids": [
+          "main-013",
+          "main-112"
+        ]
+      },
+      {
+        "value": "lesson-family:giving-and-receiving-basics",
+        "case_ids": [
+          "main-015",
+          "main-062",
+          "main-063",
+          "main-105",
+          "main-115"
+        ]
+      },
+      {
+        "value": "lesson-family:giving-receiving-core",
+        "case_ids": [
+          "main-018",
+          "main-100"
+        ]
+      },
+      {
+        "value": "lesson-family:if-when-and-possible-cases+plans-intentions-and-trying",
+        "case_ids": [
+          "main-019"
+        ]
+      },
+      {
+        "value": "lesson-family:while-during-and-in-the-middle",
+        "case_ids": [
+          "main-020",
+          "main-098"
+        ]
+      },
+      {
+        "value": "lesson-family:becoming-and-evaluating",
+        "case_ids": [
+          "main-022",
+          "main-065",
+          "main-085"
+        ]
+      },
+      {
+        "value": "lesson-family:reasons-and-soft-explanations",
+        "case_ids": [
+          "main-023",
+          "main-064",
+          "main-104",
+          "main-114"
+        ]
+      },
+      {
+        "value": "lesson-family:adjective-past-negative-and-joining",
+        "case_ids": [
+          "main-024",
+          "main-045",
+          "main-092",
+          "main-102"
+        ]
+      },
+      {
+        "value": "lesson-family:ongoing-state-and-sequencing",
+        "case_ids": [
+          "main-025",
+          "main-054",
+          "main-055",
+          "main-103"
+        ]
+      },
+      {
+        "value": "lesson-family:becoming-seeming-and-looking",
+        "case_ids": [
+          "main-026",
+          "main-070",
+          "main-106"
+        ]
+      },
+      {
+        "value": "lesson-family:despite-limits-and-extremes+only-except-and-not-much",
+        "case_ids": [
+          "main-027"
+        ]
+      },
+      {
+        "value": "lesson-family:guessing-probability-and-uncertainty",
+        "case_ids": [
+          "main-028",
+          "main-069",
+          "main-088"
+        ]
+      },
+      {
+        "value": "lesson-family:i-adjective-core-usage+na-adjective-core-usage",
+        "case_ids": [
+          "main-031",
+          "main-091"
+        ]
+      },
+      {
+        "value": "lesson-family:obligation-and-better-not",
+        "case_ids": [
+          "main-032"
+        ]
+      },
+      {
+        "value": "lesson-family:likes-dislikes-skill-and-comparison",
+        "case_ids": [
+          "main-033",
+          "main-075",
+          "main-095"
+        ]
+      },
+      {
+        "value": "lesson-family:adjective-past-negative-and-joining+existence-of-things-and-people+na-adjective-core-usage",
+        "case_ids": [
+          "main-034"
+        ]
+      },
+      {
+        "value": "lesson-family:causative-and-passive",
+        "case_ids": [
+          "main-036",
+          "main-079",
+          "main-109",
+          "main-120"
+        ]
+      },
+      {
+        "value": "lesson-family:advice-wishes-and-regret+gratitude-and-unintended-outcome",
+        "case_ids": [
+          "main-037"
+        ]
+      },
+      {
+        "value": "lesson-family:after-before-and-order-of-actions+while-during-and-in-the-middle",
+        "case_ids": [
+          "main-038"
+        ]
+      },
+      {
+        "value": "lesson-family:if-when-and-possible-cases",
+        "case_ids": [
+          "main-039",
+          "main-066",
+          "main-067",
+          "main-068",
+          "main-099"
+        ]
+      },
+      {
+        "value": "lesson-family:necessity-prohibition-and-allowance+requests-and-help-in-context",
+        "case_ids": [
+          "main-040"
+        ]
+      },
+      {
+        "value": "lesson-family:adjective-past-negative-and-joining+i-adjective-core-usage",
+        "case_ids": [
+          "main-051"
+        ]
+      },
+      {
+        "value": "lesson-family:before-after-and-status-checks+requests-permission-and-prohibition",
+        "case_ids": [
+          "main-052"
+        ]
+      },
+      {
+        "value": "lesson-family:plans-intentions-and-trying+preparation-result-state-and-movement",
+        "case_ids": [
+          "main-056"
+        ]
+      },
+      {
+        "value": "lesson-family:ease-difficulty-and-emotional-signals+while-during-and-in-the-middle",
+        "case_ids": [
+          "main-059"
+        ]
+      },
+      {
+        "value": "lesson-family:gratitude-and-unintended-outcome+while-during-and-in-the-middle",
+        "case_ids": [
+          "main-060"
+        ]
+      },
+      {
+        "value": "lesson-family:obligation-and-better-not+reasons-and-soft-explanations",
+        "case_ids": [
+          "main-074"
+        ]
+      },
+      {
+        "value": "lesson-family:gratitude-and-unintended-outcome+guessing-probability-and-uncertainty",
+        "case_ids": [
+          "main-076"
+        ]
+      },
+      {
+        "value": "lesson-family:becoming-seeming-and-looking+giving-receiving-core",
+        "case_ids": [
+          "main-077"
+        ]
+      },
+      {
+        "value": "lesson-family:only-except-and-not-much",
+        "case_ids": [
+          "main-078",
+          "main-108"
+        ]
+      },
+      {
+        "value": "lesson-family:after-before-and-order-of-actions",
+        "case_ids": [
+          "main-080",
+          "main-110"
+        ]
+      },
+      {
+        "value": "lesson-family:becoming-seeming-and-looking+guessing-probability-and-uncertainty",
+        "case_ids": [
+          "main-107"
+        ]
+      },
+      {
+        "value": "lesson-family:obligation-and-better-not+requests-permission-and-prohibition",
+        "case_ids": [
+          "main-113"
+        ]
+      },
+      {
+        "value": "lesson-family:after-before-and-order-of-actions+gratitude-and-unintended-outcome",
+        "case_ids": [
+          "main-119"
+        ]
+      }
+    ],
+    "sharedLessonGroups": [
+      {
+        "value": "i-adjective-core-usage",
+        "case_ids": [
+          "main-001",
+          "main-031",
+          "main-041",
+          "main-042",
+          "main-051",
+          "main-081",
+          "main-091"
+        ]
+      },
+      {
+        "value": "na-adjective-core-usage",
+        "case_ids": [
+          "main-002",
+          "main-011",
+          "main-031",
+          "main-034",
+          "main-043",
+          "main-044",
+          "main-091",
+          "main-101"
+        ]
+      },
+      {
+        "value": "existence-of-things-and-people",
+        "case_ids": [
+          "main-003",
+          "main-012",
+          "main-034",
+          "main-053",
+          "main-083",
+          "main-111"
+        ]
+      },
+      {
+        "value": "before-after-and-status-checks",
+        "case_ids": [
+          "main-004",
+          "main-013",
+          "main-021",
+          "main-052",
+          "main-071",
+          "main-072",
+          "main-084",
+          "main-093",
+          "main-112"
+        ]
+      },
+      {
+        "value": "requests-permission-and-prohibition",
+        "case_ids": [
+          "main-005",
+          "main-014",
+          "main-035",
+          "main-052",
+          "main-061",
+          "main-073",
+          "main-082",
+          "main-094",
+          "main-113"
+        ]
+      },
+      {
+        "value": "ability-and-potential",
+        "case_ids": [
+          "main-006",
+          "main-016",
+          "main-046",
+          "main-047",
+          "main-096"
+        ]
+      },
+      {
+        "value": "plans-intentions-and-trying",
+        "case_ids": [
+          "main-007",
+          "main-019",
+          "main-048",
+          "main-049",
+          "main-050",
+          "main-056",
+          "main-086",
+          "main-097"
+        ]
+      },
+      {
+        "value": "preparation-result-state-and-movement",
+        "case_ids": [
+          "main-008",
+          "main-017",
+          "main-030",
+          "main-056",
+          "main-057",
+          "main-058",
+          "main-087",
+          "main-116",
+          "main-117"
+        ]
+      },
+      {
+        "value": "ease-difficulty-and-emotional-signals",
+        "case_ids": [
+          "main-009",
+          "main-029",
+          "main-059",
+          "main-090",
+          "main-118"
+        ]
+      },
+      {
+        "value": "necessity-prohibition-and-allowance",
+        "case_ids": [
+          "main-010",
+          "main-040",
+          "main-089"
+        ]
+      },
+      {
+        "value": "adjective-past-negative-and-joining",
+        "case_ids": [
+          "main-011",
+          "main-024",
+          "main-034",
+          "main-045",
+          "main-051",
+          "main-092",
+          "main-102"
+        ]
+      },
+      {
+        "value": "ongoing-state-and-sequencing",
+        "case_ids": [
+          "main-013",
+          "main-025",
+          "main-054",
+          "main-055",
+          "main-103",
+          "main-112"
+        ]
+      },
+      {
+        "value": "giving-and-receiving-basics",
+        "case_ids": [
+          "main-015",
+          "main-062",
+          "main-063",
+          "main-105",
+          "main-115"
+        ]
+      },
+      {
+        "value": "giving-receiving-core",
+        "case_ids": [
+          "main-018",
+          "main-077",
+          "main-100"
+        ]
+      },
+      {
+        "value": "if-when-and-possible-cases",
+        "case_ids": [
+          "main-019",
+          "main-039",
+          "main-066",
+          "main-067",
+          "main-068",
+          "main-099"
+        ]
+      },
+      {
+        "value": "while-during-and-in-the-middle",
+        "case_ids": [
+          "main-020",
+          "main-038",
+          "main-059",
+          "main-060",
+          "main-098"
+        ]
+      },
+      {
+        "value": "becoming-and-evaluating",
+        "case_ids": [
+          "main-022",
+          "main-065",
+          "main-085"
+        ]
+      },
+      {
+        "value": "reasons-and-soft-explanations",
+        "case_ids": [
+          "main-023",
+          "main-064",
+          "main-074",
+          "main-104",
+          "main-114"
+        ]
+      },
+      {
+        "value": "becoming-seeming-and-looking",
+        "case_ids": [
+          "main-026",
+          "main-070",
+          "main-077",
+          "main-106",
+          "main-107"
+        ]
+      },
+      {
+        "value": "only-except-and-not-much",
+        "case_ids": [
+          "main-027",
+          "main-078",
+          "main-108"
+        ]
+      },
+      {
+        "value": "guessing-probability-and-uncertainty",
+        "case_ids": [
+          "main-028",
+          "main-069",
+          "main-076",
+          "main-088",
+          "main-107"
+        ]
+      },
+      {
+        "value": "obligation-and-better-not",
+        "case_ids": [
+          "main-032",
+          "main-074",
+          "main-113"
+        ]
+      },
+      {
+        "value": "likes-dislikes-skill-and-comparison",
+        "case_ids": [
+          "main-033",
+          "main-075",
+          "main-095"
+        ]
+      },
+      {
+        "value": "causative-and-passive",
+        "case_ids": [
+          "main-036",
+          "main-079",
+          "main-109",
+          "main-120"
+        ]
+      },
+      {
+        "value": "gratitude-and-unintended-outcome",
+        "case_ids": [
+          "main-037",
+          "main-060",
+          "main-076",
+          "main-119"
+        ]
+      },
+      {
+        "value": "after-before-and-order-of-actions",
+        "case_ids": [
+          "main-038",
+          "main-080",
+          "main-110",
+          "main-119"
+        ]
+      }
+    ],
+    "sharedSkillGroups": [
+      {
+        "value": "n5_i_adjective_predicate",
+        "case_ids": [
+          "main-001",
+          "main-041",
+          "main-051",
+          "main-081"
+        ]
+      },
+      {
+        "value": "n5_na_adjective_noun_modifier",
+        "case_ids": [
+          "main-002",
+          "main-034",
+          "main-044",
+          "main-091"
+        ]
+      },
+      {
+        "value": "n5_existence_iru",
+        "case_ids": [
+          "main-003",
+          "main-012",
+          "main-053",
+          "main-111"
+        ]
+      },
+      {
+        "value": "n5_before_mae_ni",
+        "case_ids": [
+          "main-004",
+          "main-013",
+          "main-052",
+          "main-072",
+          "main-084",
+          "main-112"
+        ]
+      },
+      {
+        "value": "n5_permission_te_mo_ii",
+        "case_ids": [
+          "main-005",
+          "main-035",
+          "main-061",
+          "main-073",
+          "main-094"
+        ]
+      },
+      {
+        "value": "n4_koto_ga_dekiru",
+        "case_ids": [
+          "main-006",
+          "main-016",
+          "main-047",
+          "main-096"
+        ]
+      },
+      {
+        "value": "n4_te_miru",
+        "case_ids": [
+          "main-007",
+          "main-048",
+          "main-086"
+        ]
+      },
+      {
+        "value": "n4_teoku",
+        "case_ids": [
+          "main-008",
+          "main-017",
+          "main-056",
+          "main-087",
+          "main-116"
+        ]
+      },
+      {
+        "value": "n4_yasui",
+        "case_ids": [
+          "main-009",
+          "main-090",
+          "main-118"
+        ]
+      },
+      {
+        "value": "n4_nakutemo_ii",
+        "case_ids": [
+          "main-010",
+          "main-040",
+          "main-089"
+        ]
+      },
+      {
+        "value": "n5_i_adjective_past",
+        "case_ids": [
+          "main-011",
+          "main-045",
+          "main-092"
+        ]
+      },
+      {
+        "value": "n5_na_adjective_predicate",
+        "case_ids": [
+          "main-011",
+          "main-031",
+          "main-043",
+          "main-101"
+        ]
+      },
+      {
+        "value": "n5_existence_aru",
+        "case_ids": [
+          "main-012",
+          "main-034",
+          "main-053",
+          "main-083",
+          "main-111"
+        ]
+      },
+      {
+        "value": "n5_te_kara_sequence",
+        "case_ids": [
+          "main-013",
+          "main-055",
+          "main-112"
+        ]
+      },
+      {
+        "value": "n5_request_te_kudasai",
+        "case_ids": [
+          "main-014",
+          "main-052",
+          "main-082"
+        ]
+      },
+      {
+        "value": "n5_prohibition_te_wa_ikenai",
+        "case_ids": [
+          "main-014",
+          "main-073",
+          "main-094",
+          "main-113"
+        ]
+      },
+      {
+        "value": "n5_giving_ageru",
+        "case_ids": [
+          "main-015",
+          "main-062",
+          "main-105",
+          "main-115"
+        ]
+      },
+      {
+        "value": "n5_receiving_morau",
+        "case_ids": [
+          "main-015",
+          "main-063",
+          "main-105",
+          "main-115"
+        ]
+      },
+      {
+        "value": "n4_potential_form",
+        "case_ids": [
+          "main-016",
+          "main-046",
+          "main-096"
+        ]
+      },
+      {
+        "value": "n4_tearu",
+        "case_ids": [
+          "main-017",
+          "main-057",
+          "main-116"
+        ]
+      },
+      {
+        "value": "n4_te_kureru",
+        "case_ids": [
+          "main-018",
+          "main-077",
+          "main-100"
+        ]
+      },
+      {
+        "value": "n4_te_morau",
+        "case_ids": [
+          "main-018",
+          "main-100"
+        ]
+      },
+      {
+        "value": "n4_tara_conditional",
+        "case_ids": [
+          "main-019",
+          "main-066",
+          "main-099"
+        ]
+      },
+      {
+        "value": "n4_yotei_da",
+        "case_ids": [
+          "main-019",
+          "main-049",
+          "main-056",
+          "main-097"
+        ]
+      },
+      {
+        "value": "n4_nagara",
+        "case_ids": [
+          "main-020",
+          "main-059",
+          "main-098"
+        ]
+      },
+      {
+        "value": "n4_teiru_aida_ni",
+        "case_ids": [
+          "main-020",
+          "main-060",
+          "main-098"
+        ]
+      },
+      {
+        "value": "n5_not_yet_mada_te_imasen",
+        "case_ids": [
+          "main-021",
+          "main-071",
+          "main-072",
+          "main-093"
+        ]
+      },
+      {
+        "value": "n5_already_mou",
+        "case_ids": [
+          "main-021",
+          "main-071",
+          "main-093"
+        ]
+      },
+      {
+        "value": "n5_choice_ni_suru",
+        "case_ids": [
+          "main-022",
+          "main-065",
+          "main-085"
+        ]
+      },
+      {
+        "value": "n5_reason_kara",
+        "case_ids": [
+          "main-023",
+          "main-064",
+          "main-104",
+          "main-114"
+        ]
+      },
+      {
+        "value": "n5_reason_node",
+        "case_ids": [
+          "main-023",
+          "main-074",
+          "main-104",
+          "main-114"
+        ]
+      },
+      {
+        "value": "n5_adjective_te_joining",
+        "case_ids": [
+          "main-024",
+          "main-051",
+          "main-102"
+        ]
+      },
+      {
+        "value": "n5_te_iru_progressive",
+        "case_ids": [
+          "main-025",
+          "main-054",
+          "main-103"
+        ]
+      },
+      {
+        "value": "n5_te_iru_result_state",
+        "case_ids": [
+          "main-025",
+          "main-103"
+        ]
+      },
+      {
+        "value": "n4_sou",
+        "case_ids": [
+          "main-026",
+          "main-070",
+          "main-106"
+        ]
+      },
+      {
+        "value": "n4_rashii",
+        "case_ids": [
+          "main-026",
+          "main-077",
+          "main-107"
+        ]
+      },
+      {
+        "value": "n4_shika_nai",
+        "case_ids": [
+          "main-027",
+          "main-078",
+          "main-108"
+        ]
+      },
+      {
+        "value": "n4_kamoshirenai",
+        "case_ids": [
+          "main-028",
+          "main-069",
+          "main-088"
+        ]
+      },
+      {
+        "value": "n4_hazu_da",
+        "case_ids": [
+          "main-028",
+          "main-076",
+          "main-107"
+        ]
+      },
+      {
+        "value": "n4_nikui",
+        "case_ids": [
+          "main-029",
+          "main-059",
+          "main-118"
+        ]
+      },
+      {
+        "value": "n4_tekuru",
+        "case_ids": [
+          "main-030",
+          "main-058",
+          "main-117"
+        ]
+      },
+      {
+        "value": "n4_teiku",
+        "case_ids": [
+          "main-030",
+          "main-058",
+          "main-117"
+        ]
+      },
+      {
+        "value": "n5_i_adjective_noun_modifier",
+        "case_ids": [
+          "main-031",
+          "main-042",
+          "main-091"
+        ]
+      },
+      {
+        "value": "n5_advice_nai_hou_ga_ii",
+        "case_ids": [
+          "main-032",
+          "main-074",
+          "main-113"
+        ]
+      },
+      {
+        "value": "n5_yori_no_hou_ga",
+        "case_ids": [
+          "main-033",
+          "main-075",
+          "main-095"
+        ]
+      },
+      {
+        "value": "n5_naka_de_ichiban",
+        "case_ids": [
+          "main-033",
+          "main-075",
+          "main-095"
+        ]
+      },
+      {
+        "value": "n5_i_adjective_negative",
+        "case_ids": [
+          "main-034",
+          "main-092"
+        ]
+      },
+      {
+        "value": "n4_passive_form",
+        "case_ids": [
+          "main-036",
+          "main-079",
+          "main-109",
+          "main-120"
+        ]
+      },
+      {
+        "value": "n4_causative_form",
+        "case_ids": [
+          "main-036",
+          "main-079",
+          "main-109",
+          "main-120"
+        ]
+      },
+      {
+        "value": "n4_te_shimau",
+        "case_ids": [
+          "main-037",
+          "main-060",
+          "main-076",
+          "main-119"
+        ]
+      },
+      {
+        "value": "n4_atode",
+        "case_ids": [
+          "main-038",
+          "main-080",
+          "main-110"
+        ]
+      },
+      {
+        "value": "n4_ta_tokoro_da",
+        "case_ids": [
+          "main-038",
+          "main-080",
+          "main-110",
+          "main-119"
+        ]
+      },
+      {
+        "value": "n4_ba_conditional",
+        "case_ids": [
+          "main-039",
+          "main-067",
+          "main-099"
+        ]
+      },
+      {
+        "value": "n4_to_conditional",
+        "case_ids": [
+          "main-039",
+          "main-068",
+          "main-099"
+        ]
+      },
+      {
+        "value": "n4_you_to_omou",
+        "case_ids": [
+          "main-050",
+          "main-097"
+        ]
+      },
+      {
+        "value": "n4_amari_nai",
+        "case_ids": [
+          "main-078",
+          "main-108"
+        ]
+      }
+    ],
+    "connectedLessonComponents": [
+      [
+        "main-001",
+        "main-002",
+        "main-003",
+        "main-011",
+        "main-012",
+        "main-024",
+        "main-031",
+        "main-034",
+        "main-041",
+        "main-042",
+        "main-043",
+        "main-044",
+        "main-045",
+        "main-051",
+        "main-053",
+        "main-081",
+        "main-083",
+        "main-091",
+        "main-092",
+        "main-101",
+        "main-102",
+        "main-111"
+      ],
+      [
+        "main-004",
+        "main-005",
+        "main-013",
+        "main-014",
+        "main-021",
+        "main-023",
+        "main-025",
+        "main-032",
+        "main-035",
+        "main-052",
+        "main-054",
+        "main-055",
+        "main-061",
+        "main-064",
+        "main-071",
+        "main-072",
+        "main-073",
+        "main-074",
+        "main-082",
+        "main-084",
+        "main-093",
+        "main-094",
+        "main-103",
+        "main-104",
+        "main-112",
+        "main-113",
+        "main-114"
+      ],
+      [
+        "main-006",
+        "main-016",
+        "main-046",
+        "main-047",
+        "main-096"
+      ],
+      [
+        "main-007",
+        "main-008",
+        "main-017",
+        "main-019",
+        "main-030",
+        "main-039",
+        "main-048",
+        "main-049",
+        "main-050",
+        "main-056",
+        "main-057",
+        "main-058",
+        "main-066",
+        "main-067",
+        "main-068",
+        "main-086",
+        "main-087",
+        "main-097",
+        "main-099",
+        "main-116",
+        "main-117"
+      ],
+      [
+        "main-009",
+        "main-018",
+        "main-020",
+        "main-026",
+        "main-028",
+        "main-029",
+        "main-037",
+        "main-038",
+        "main-059",
+        "main-060",
+        "main-069",
+        "main-070",
+        "main-076",
+        "main-077",
+        "main-080",
+        "main-088",
+        "main-090",
+        "main-098",
+        "main-100",
+        "main-106",
+        "main-107",
+        "main-110",
+        "main-118",
+        "main-119"
+      ],
+      [
+        "main-010",
+        "main-040",
+        "main-089"
+      ],
+      [
+        "main-015",
+        "main-062",
+        "main-063",
+        "main-105",
+        "main-115"
+      ],
+      [
+        "main-022",
+        "main-065",
+        "main-085"
+      ],
+      [
+        "main-027",
+        "main-078",
+        "main-108"
+      ],
+      [
+        "main-033",
+        "main-075",
+        "main-095"
+      ],
+      [
+        "main-036",
+        "main-079",
+        "main-109",
+        "main-120"
+      ]
+    ],
+    "duplicateChildSemanticGroups": [],
+    "interpretation": "Shared topics and fixed child inputs are dependence candidates, not proof of duplicate cases. Review all clusters and preregister case/family treatment at EXP-02; 120 case IDs are not 120 independent pedagogical families."
+  },
+  "humanOutputSampling": {
+    "selectedParents": 360,
+    "selectedChildSlots": 480,
+    "strata": 36,
+    "parentsPerStratum": 10,
+    "proportion": 0.2,
+    "sameRepetitionPairedAcrossModes": true,
+    "status": "CANDIDATE_NO_OUTPUTS_OR_HUMAN_RATINGS"
+  },
+  "researcherReview": {
+    "approvedCases": 103,
+    "pendingCases": 17,
+    "readyForTaskClosure": false
+  },
+  "paidCalls": 0,
+  "databaseReads": 0,
+  "databaseWrites": 0,
+  "mainExperimentExecuted": false
+}

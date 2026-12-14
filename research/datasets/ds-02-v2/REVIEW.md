@@ -1,5 +1,7 @@
 # DS-02 v2: review 120 kartu yang direvisi
 
+**Status final, 14 Desember 2026: DS-02 DONE; 120 APPROVED, nol PENDING.** Peneliti menyetujui family dan kuota/desain ekstrem melalui [acceptance](acceptance-20261214/decision.json). [Review final](review.json) adalah acuan keputusan; [laporan penutupan](../../../docs/research/DS-02-closure.md) memuat batas dan handoff. Kartu serta uraian authoring berikut mempertahankan status historis sebelum acceptance. Dataset belum freeze dan main belum diotorisasi.
+
 Status terbaru, 14 Desember 2026: **103 APPROVED, 17 PENDING review ulang qrels**, belum freeze. [Laporan revisi qrels](../../../docs/research/DS-02-v2-qrels-revision.md). Review ADR v2 sebelum revisi disalin utuh ke [qrels-review-before-revision.json](qrels-review-before-revision.json); seluruh 47 koreksi ADR dan 28 koreksi sumber setara tercatat pada [qrels-revision.json](qrels-revision.json). Approval ground truth dan split diteruskan karena kontennya tetap; qrels yang berubah belum disetujui otomatis. Keputusan kuota/desain ekstrem dan family masih pending.
 
 Kartu yang perlu dibuka kembali:

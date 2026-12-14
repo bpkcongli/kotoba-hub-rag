@@ -1,0 +1,86 @@
+{
+  "schema_version": "ds02-closure-verification-v1",
+  "task": "DS-02",
+  "status": "DONE",
+  "recorded_at": "2026-12-14T01:20:10.099Z",
+  "node_version": "v24.22.1",
+  "environment_note": "Node v24.22.1 digunakan; pin repository v24.22.3 belum tersedia pada environment ini.",
+  "researcher_review": {
+    "approvedCases": 120,
+    "pendingCases": 0,
+    "readyForTaskClosure": true
+  },
+  "family_dependence_decision": {
+    "status": "APPROVED",
+    "decision": "Pertahankan 120 kasus DS-02 v2 dengan dependensi family yang sudah diaudit; unit pedagogis independen tidak menjadi syarat penerimaan dataset pada eksperimen ini.",
+    "rationale": "Belum ada urgensi untuk eksperimen dengan unit pedagogis independen."
+  },
+  "quota_and_extreme_design_approved": true,
+  "counts": {
+    "cases": 120,
+    "child_operations": 160,
+    "qrels_judgments": 6347,
+    "gains": {
+      "0": 3529,
+      "1": 2400,
+      "2": 418
+    },
+    "immutable_bindings_checked": 322,
+    "offline_input_validations": 2400
+  },
+  "assertions": {
+    "all_120_human_case_reviews_preserved": true,
+    "dataset_sha256_unchanged": true,
+    "acceptance_hashes_match_final_artifacts": true,
+    "task_checklist_done": true
+  },
+  "checks": [
+    {
+      "command": "npm run ds02:v2:test",
+      "status": "PASS",
+      "tests": 22
+    },
+    {
+      "command": "npm run ds02:v2:check",
+      "status": "PASS",
+      "report": "research/datasets/ds-02-v2/verification.json"
+    },
+    {
+      "command": "npm run typecheck",
+      "status": "PASS"
+    },
+    {
+      "command": "npx eslint tools/ds-02-v2/verify.mjs tools/ds-02-v2/dataset.test.mjs tools/ds-02-v2/qrels-revision.mjs",
+      "status": "PASS"
+    },
+    {
+      "command": "npx prettier --check tools/ds-02-v2/verify.mjs tools/ds-02-v2/dataset.test.mjs tools/ds-02-v2/qrels-revision.mjs",
+      "status": "PASS"
+    },
+    {
+      "command": "git diff --check",
+      "status": "PASS"
+    }
+  ],
+  "files": {
+    "research/datasets/ds-02-v2/main.json": "2c424e92063ffa27f8c4d9df9b38e0540b4f33a789711417a81b00532e3a67cd",
+    "research/datasets/ds-02-v2/review.json": "d4f22f2174d9979ce4fcfd6c6b147867372e2f34ecda51562e8da2d53039c45e",
+    "research/datasets/ds-02-v2/quota-decision.json": "2fd7cb85e0a289b6137e4d9d56cbae63681a0b640b4827c3dff6052b3d418571",
+    "research/datasets/ds-02-v2/manifest.json": "bddff4d51f1d9fe5089d0183d4923f237063b6e2baa1a68fd128f4f3e0a88b15",
+    "research/datasets/ds-02-v2/acceptance-20261214/decision.json": "298f784f63cc9d556a0af5a5938a82da807cac0a90444bcae6b3b5521e31bf7d",
+    "research/datasets/ds-02-v2/verification.json": "7e647b156793c507b1e6623433dc1d0dfba70d3e7769872a6621867f2e4e7102",
+    "docs/research/DS-02-closure.md": "69b034129f9c3eb3a346fd577d170daf32fdca74c9b7956510f8d4b2d4ec562c"
+  },
+  "paid_calls": 0,
+  "database_reads": 0,
+  "database_writes": 0,
+  "experiment_frozen": false,
+  "main_experiment_executed": false,
+  "main_execution_authorized": false,
+  "limitations": [
+    "Dependensi family diterima sebagai keterbatasan desain; independensi pedagogis/statistik tidak dibuktikan oleh acceptance.",
+    "REVIEW-01 dan EXP-02 belum diselesaikan oleh penutupan ini; rincian estimand/asumsi/penanganan dependensi tetap dipraregistrasi sebelum main.",
+    "Artefak authoring mempertahankan status kandidat historis; otoritas final adalah review dan acceptance yang diikat manifest.",
+    "Check global tidak dijalankan; binding historis DS-02 v1 yang stale tetap didokumentasikan dan tidak ditulis ulang."
+  ]
+}

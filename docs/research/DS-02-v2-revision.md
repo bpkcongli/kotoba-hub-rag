@@ -1,5 +1,7 @@
 # DS-02: revisi 120 kartu setelah review ADR
 
+Penutupan 14 Desember 2026: [DS-02 DONE](DS-02-closure.md) setelah 120 keputusan APPROVED dan persetujuan family serta kuota/desain ekstrem. Uraian revisi/pending berikut dipertahankan sebagai riwayat authoring; dataset belum freeze.
+
 Pembaruan 14 Desember 2026: [revisi lanjutan qrels pada 17 kartu](DS-02-v2-qrels-revision.md) telah diterapkan setelah review ADR v2. Status terbaru adalah 103 APPROVED dan 17 PENDING review ulang; 47 koreksi eksplisit dan 28 koreksi sumber setara memiliki binding baru. Angka gain dan status 120 PENDING pada uraian berikut merupakan keadaan authoring awal sebelum review tersebut.
 
 Tanggal: 14 Desember 2026. Status: **IN_PROGRESS, kandidat v2 menunggu review peneliti**.
