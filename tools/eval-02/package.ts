@@ -3,6 +3,7 @@ import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { type Operation } from '@eval/metric';
 import { pendingRatings } from '@eval02/assessment';
+import { verifyConsumerBindings } from '@eval02/consumer-bindings';
 import { blindReview, selectReview, type ReviewCase } from '@eval02/sampling';
 import { Ajv } from 'ajv';
 import addFormats from 'ajv-formats';
@@ -32,13 +33,7 @@ function object(raw: unknown): Record<string, unknown> {
 }
 
 export async function verifyBindings(): Promise<void> {
-  const manifest = object(await readJson(`${root}/manifest.json`));
-
-  for (const [path, expected] of Object.entries(object(manifest.files))) {
-    if (typeof expected !== 'string' || expected !== hash(await readFile(path))) {
-      throw new Error(`Binding EVAL-02 berubah: ${path}`);
-    }
-  }
+  await verifyConsumerBindings(`${root}/manifest.json`);
 }
 
 export async function loadCalibrationSettings() {

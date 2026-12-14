@@ -1,0 +1,147 @@
+{
+  "schemaVersion": "review-01-consumer-bindings-v1",
+  "task": "REVIEW-01",
+  "date": "2026-12-14",
+  "scope": "OFFLINE_VERSIONED_CONSUMER_REPLAY_NOT_RESEARCH_FREEZE",
+  "mainFreezeReady": false,
+  "manifests": {
+    "research/evaluation/eval-01-v1/manifest.json": {
+      "sha256": "316fc8a9899ccc76da2863412318e71f8092e876ec13cf9c14d78b60c8d13130",
+      "amendments": {
+        "research/datasets/ds-01-v4/manifest.json": {
+          "historicalSha256": "ef45f0b2fe100c7d945bb37b9e962ab44f72c78567edf87405139a38421fc15c",
+          "consumerSha256": "3b854a4c973a77bd6ce9a81b2605aaa35aad6ce61f5d9916c25089b2713f68d7"
+        },
+        "tools/eval-01/verify.mjs": {
+          "historicalSha256": "8f5407a38d701f8d5bc3e14c5e821252be0ab8936326578612e67b492b8aec71",
+          "consumerSha256": "38e72e0b7c3b0cc365d3644a8070af3d61976ad83c0056692cb1e4458019bacb"
+        }
+      }
+    },
+    "research/evaluation/eval-02-v1/manifest.json": {
+      "sha256": "befab9fa6f50d0be94b0a60c8c43020a496bbd1bb302c3d03d690b6446a48f69",
+      "amendments": {
+        "eslint.config.mjs": {
+          "historicalSha256": "ddb0e713394c37a624d610b9a8a98f9c89eb8a01612305a211d124d6a00cdc86",
+          "consumerSha256": "ee4f63504e6637a5ca9db6257a596dc4e3535b87b0d0e20b61bbdbc7f319c972"
+        },
+        "package.json": {
+          "historicalSha256": "a806e4314e28c7d664c04f2a1039cc62f3d1707a103088f4e824833717c68fe8",
+          "consumerSha256": "e6f568b5aa4dddc83d935b0a1aab6386e80b346e22eacf71b1395d2a9f2498db"
+        },
+        "tools/eval-02/package.ts": {
+          "historicalSha256": "ffd86b21170bcc2981b5fbb598c812aefa0c864a858a0bda4a8a82b3aed46778",
+          "consumerSha256": "32127394e8c60fbf924b3dfeb92e9df28e89e0ca10e15376227e5f9346550cb3"
+        }
+      }
+    },
+    "research/evaluation/eval-02-v2/manifest.json": {
+      "sha256": "c8ff50ee4d78b0041bd8ed58150311d4727fab4058eec3fe69943a1d30c436e1",
+      "amendments": {
+        "tools/eval-02/realignment.ts": {
+          "historicalSha256": "a06887fcfaca06fa6382c115fd56a627e11cc672ae048ba2216ea7743c2e0d45",
+          "consumerSha256": "a184fa5c8f02cff246ace86dc71889717603a3213ff4905a38f74f1cd205f3fb"
+        },
+        "tests/unit/evaluation/realignment.test.ts": {
+          "historicalSha256": "26d3cbc64141a96bad1dfebff4608ad6fdf13d12559a6c1d5bbd37e6b22b9d8b",
+          "consumerSha256": "9230df2dec5e173841a89e8b032ac385b5057cd9cd2906349588438e0206428d"
+        },
+        "tools/eval-02/rating-impact.ts": {
+          "historicalSha256": "c4f8ee14874d46d440ae0d04fb5475acba9b8562fea8185400ae27685d0024b0",
+          "consumerSha256": "2fa7ae7f57fb59ffd1b87d498d7c0b358d95274f1028eb34f42b43e2f0c5e657"
+        },
+        "tools/eval-02/rating-audit-workspace.ts": {
+          "historicalSha256": "6b3d766d5e76d298b94dc9bc044c65b2458ae97df63358093a23fb47ba500a03",
+          "consumerSha256": "63adfa076638d071a4e3273f58f490b71c1b12726064348f408a8ae920bacafd"
+        },
+        "tools/eval-02/rating-audit-review.ts": {
+          "historicalSha256": "26fc8e737b12df3ea0a6da3d2b6e258f41b7ff50752bf73301865e6b552df4c2",
+          "consumerSha256": "dc686c3cf75b5f7ad9d16b2521ec9728488da28e2043adb83149524aa680d04c"
+        },
+        "tests/unit/evaluation/rating-impact.test.ts": {
+          "historicalSha256": "1d0579046993f55af0f337b631517e6e418f6ee2667fb3e39256c2a51d8d9dbc",
+          "consumerSha256": "65da6e112cbe9c78eb3a3ce89a3afb2ff4e430e7bb9089cab078df8b0f31d5a4"
+        }
+      }
+    },
+    "artifacts/eval-02/eval02b-v2-human-frozen-final-20261213/freeze.json": {
+      "sha256": "dc9a8d94f835a40aba2eab4d09228a6aaef26b460f7fa26a5fc843a20b86baa3",
+      "amendments": {
+        "tools/eval-02/v2-workflow.ts": {
+          "historicalSha256": "bdfc72f3dea0611e2338be0b000c211899a63b1a40f5f75eec66dc558f205570",
+          "consumerSha256": "36c95103db11d749a3d0d3a7def75ce09418a060d1ae322e0ca1c26404677b77"
+        },
+        "tools/eval-02/realignment.ts": {
+          "historicalSha256": "4e275dd1c9398a2194bce26cf8f65af6ebc5386e937fc5767611602aa1dfe534",
+          "consumerSha256": "a184fa5c8f02cff246ace86dc71889717603a3213ff4905a38f74f1cd205f3fb"
+        }
+      }
+    }
+  },
+  "consumerFiles": {
+    "research/evaluation/review-01-consumer-v1/baseline/eslint.config.mjs": "ee4f63504e6637a5ca9db6257a596dc4e3535b87b0d0e20b61bbdbc7f319c972",
+    "research/evaluation/review-01-consumer-v1/baseline/package.json": "e6f568b5aa4dddc83d935b0a1aab6386e80b346e22eacf71b1395d2a9f2498db",
+    "research/evaluation/review-01-consumer-v1/baseline/research/datasets/ds-01-v4/manifest.json": "3b854a4c973a77bd6ce9a81b2605aaa35aad6ce61f5d9916c25089b2713f68d7",
+    "research/evaluation/review-01-consumer-v1/baseline/tests/unit/evaluation/rating-impact.test.ts": "65da6e112cbe9c78eb3a3ce89a3afb2ff4e430e7bb9089cab078df8b0f31d5a4",
+    "research/evaluation/review-01-consumer-v1/baseline/tests/unit/evaluation/realignment.test.ts": "9230df2dec5e173841a89e8b032ac385b5057cd9cd2906349588438e0206428d",
+    "research/evaluation/review-01-consumer-v1/baseline/tools/eval-01/verify.mjs": "8f5407a38d701f8d5bc3e14c5e821252be0ab8936326578612e67b492b8aec71",
+    "research/evaluation/review-01-consumer-v1/baseline/tools/eval-02/package.ts": "ffd86b21170bcc2981b5fbb598c812aefa0c864a858a0bda4a8a82b3aed46778",
+    "research/evaluation/review-01-consumer-v1/baseline/tools/eval-02/rating-audit-review.ts": "dc686c3cf75b5f7ad9d16b2521ec9728488da28e2043adb83149524aa680d04c",
+    "research/evaluation/review-01-consumer-v1/baseline/tools/eval-02/rating-audit-workspace.ts": "63adfa076638d071a4e3273f58f490b71c1b12726064348f408a8ae920bacafd",
+    "research/evaluation/review-01-consumer-v1/baseline/tools/eval-02/rating-impact.ts": "2fa7ae7f57fb59ffd1b87d498d7c0b358d95274f1028eb34f42b43e2f0c5e657",
+    "research/evaluation/review-01-consumer-v1/baseline/tools/eval-02/realignment.ts": "4e275dd1c9398a2194bce26cf8f65af6ebc5386e937fc5767611602aa1dfe534",
+    "research/evaluation/review-01-consumer-v1/baseline/tools/eval-02/v2-workflow.ts": "ff6ddc23d2e10ae81617d9ccdcdca37aba20fc380b0e7a1c472916059dcd10cb",
+    "research/evaluation/review-01-consumer-v1/baseline/tools/exp-00/plan.ts": "6d017d6302e9f3523aa70dc1601e3bff8091abab35016ec411d2eafdb60456f9",
+    "research/evaluation/review-01-consumer-v1/diffs/eslint.config.mjs.diff": "6f1365eff60896832a670e7fa59c227b4a57b62316dad9f60bb73ef347f752d4",
+    "research/evaluation/review-01-consumer-v1/diffs/package.json.diff": "7606c587bd2570d0ab297d914614987bf7e7077b901f36bdf82020a552b2eea3",
+    "research/evaluation/review-01-consumer-v1/diffs/research__datasets__ds-01-v4__manifest.json.diff": "08d9b2e0fb22087a575e25c0ddbe34b6de588bfe6cf530f4cc95b53a69cd541b",
+    "research/evaluation/review-01-consumer-v1/historical/eslint.config.mjs": "ddb0e713394c37a624d610b9a8a98f9c89eb8a01612305a211d124d6a00cdc86",
+    "research/evaluation/review-01-consumer-v1/historical/package.json": "a806e4314e28c7d664c04f2a1039cc62f3d1707a103088f4e824833717c68fe8",
+    "research/evaluation/review-01-consumer-v1/historical/research/datasets/ds-01-v4/manifest.json": "ef45f0b2fe100c7d945bb37b9e962ab44f72c78567edf87405139a38421fc15c",
+    "research/evaluation/review-01-consumer-v1/repair-diffs/tools__eval-01__verify.mjs.diff": "13b765d2b5c568224eb678f2c1cbc83bc0671be8c0b24bd023b586fdba313e92",
+    "research/evaluation/review-01-consumer-v1/repair-diffs/tools__eval-02__package.ts.diff": "4499cb18b263ef1d8e97da21014dff75ba029831f905e12b46061e96441fd977",
+    "research/evaluation/review-01-consumer-v1/repair-diffs/tools__eval-02__realignment.ts.diff": "f7b85a673496f4a466e68f3348f3557f21d097987bbc34dd40c319a7f34f3ee9",
+    "research/evaluation/review-01-consumer-v1/repair-diffs/tools__eval-02__v2-workflow.ts.diff": "8f135eb217708a710314c59a1b4c3bca8dacc40f0a585f3c526c7fd2ac21d56c",
+    "research/evaluation/review-01-consumer-v1/repair-diffs/tools__exp-00__plan.ts.diff": "5cc5d8e30010eac15906a96f09188eec31c756c496125227a2ec28b07a5bc37e",
+    "research/evaluation/review-01-consumer-v1/source-audit.json": "8ab62e8d25dd29ca8ceb447d41771721a3b708afb2a797cf679f868fd59c9920",
+    "tests/unit/evaluation/consumer-bindings.test.ts": "6e3fcbd925090cc18e1d898350fa9ca967e9fa374b80d481d1ea510bbe8c02da",
+    "tests/unit/evaluation/v2-replay.test.ts": "a47c03d63181fb4705126b9204340ec0e4efb6c5d5555c59b87d9bda375330b6",
+    "tools/eval-01/batch.ts": "ffeeea4d69812c31f096602f146b71d5af382787ba4ba5f6e58d98b641397485",
+    "tools/eval-01/cli.ts": "7a9b7b6804741ab0a6930e10600d6790ec16ade0793f69cd3869cb331bb9007b",
+    "tools/eval-01/input.schema.json": "903a8fc2482f6f9af81729abfe3641570eeb3f1d61eb821f7a1eab2d829305f6",
+    "tools/eval-01/metric.ts": "792325e756ff46b7fc860dd57eadcbb94eaf07a97b55a7b566882dd9ddf5ae7f",
+    "tools/eval-01/operational.ts": "07ba5bb8b3af1f187a0a2d34385a8ea7ad1a53bf837485c60a0344107102f302",
+    "tools/eval-01/quality.ts": "98cac9d7446de95246b507db9131a3c0b83d36f3af39c74e04bb2a7b0dabe2c1",
+    "tools/eval-01/retrieval.ts": "e4e91624e0dbad5090bc55db3906c57c23dfd57baf18611a9c8583da771d80a4",
+    "tools/eval-01/routing.ts": "64f4559e0c84eb4c2ed08da0777c6e023e0fa5482d958fd72d48d72d61204ef9",
+    "tools/eval-01/trace.ts": "a36cf604b587d4f97cbaacac67a192dff54fe3518725c4a17ede055af84fb7da",
+    "tools/eval-01/verify.mjs": "38e72e0b7c3b0cc365d3644a8070af3d61976ad83c0056692cb1e4458019bacb",
+    "tools/eval-02/assessment.ts": "3fbe3c857c556432bf20c0fad609a745a44662359ba51f1b04b3149ba63a2eda",
+    "tools/eval-02/calibration-analysis.ts": "309cc5d5fd78b67af3196061e7cefe7ad3620a1f32cad8588f32d4f6e600508d",
+    "tools/eval-02/calibration-cli.ts": "90f417b4101e17ecee751df1824b0cd4e41e93046478dcfce6a92a0653565ee6",
+    "tools/eval-02/cli.ts": "88151130f1630dec0a3ff39925141bce5829a6a41e0f068464c47060b48a5a5f",
+    "tools/eval-02/consumer-bindings.ts": "3c9351cc7fc932188871cb2b6a85329b07eea5d822223925d2e713ade6457537",
+    "tools/eval-02/human-rating.ts": "d24cc79b98ca8173d665f5cf58dbc7e3fa464e34858bf0507a85aa7eb2cf4fcd",
+    "tools/eval-02/icc-input.schema.json": "8007bcd795351249477f0c41a0105e493de448e5f055b74a3d7f87c7d9808057",
+    "tools/eval-02/icc.ts": "f69f1e2f6edb8ed8e6e4c18c51e31fd54d359b67fc5d289812ee6c3c9a4708bf",
+    "tools/eval-02/judge-response.schema.json": "11f08bf4a64498ddbf75c5840b1a8beb649d0215341b7fcef652e27023809843",
+    "tools/eval-02/judge-run.ts": "c74846ab0b0d875985094929d918c230475fc0b07f2ddd4f4232a1f8ee158714",
+    "tools/eval-02/judge.ts": "c84649392db73ba10f40ebbd14ee634ad24ced6b3b7002d369c6de9bdef8059f",
+    "tools/eval-02/package.ts": "32127394e8c60fbf924b3dfeb92e9df28e89e0ca10e15376227e5f9346550cb3",
+    "tools/eval-02/packets.ts": "5a61c3a6aeebdc22b7ff2e2c0f509ab47b73ac2bd89188e70d92a307f1170597",
+    "tools/eval-02/rating-audit-cli.ts": "c0587b63cd8df437ae283efcdf50f6efb46b7d2955ffc9508307133436b5ab39",
+    "tools/eval-02/rating-audit-review.ts": "dc686c3cf75b5f7ad9d16b2521ec9728488da28e2043adb83149524aa680d04c",
+    "tools/eval-02/rating-audit-workspace.ts": "63adfa076638d071a4e3273f58f490b71c1b12726064348f408a8ae920bacafd",
+    "tools/eval-02/rating-impact.ts": "2fa7ae7f57fb59ffd1b87d498d7c0b358d95274f1028eb34f42b43e2f0c5e657",
+    "tools/eval-02/realignment-cli.ts": "6ff024d67985bd61f9b8dc4c688f8560d5daddf55b0de882664a69078b77af1f",
+    "tools/eval-02/realignment-verify.ts": "5ea7e70b6a21a7aebece727912bdc0d4308e6afb00017e759486a5977f1c1ed0",
+    "tools/eval-02/realignment.ts": "a184fa5c8f02cff246ace86dc71889717603a3213ff4905a38f74f1cd205f3fb",
+    "tools/eval-02/replay-v2.ts": "0ce06db38661a0f37d331ad2c80d4cd03d325fa352b3f198db428df0f2dba57d",
+    "tools/eval-02/sampling.ts": "5c9ab42fcaf9385bb00a106d793da67b221d6eb2f21c1201c6bfa9584080fb70",
+    "tools/eval-02/v2-sessions.ts": "3743b228360ea3fded6f33f7d3f4ffc627af4aeb0e31e4b3c8bbaa8189601ee6",
+    "tools/eval-02/v2-workflow.ts": "36c95103db11d749a3d0d3a7def75ce09418a060d1ae322e0ca1c26404677b77",
+    "tools/eval-02/verify.ts": "f9708c3cdc27fa6fe9898721dc034173c737d9039d70a7322f9fa815fe626d6b",
+    "tools/eval-02/workflow-cli.ts": "f43c3c4b9d0443976e1d16f21e6cf93c0889617b64d5c41c30b676a7ea5d4a4a",
+    "tools/exp-00/plan.ts": "d7bb27ab91c1873de850c8edbb5599cec242b68ce7ac653050892eec0a4a8a66"
+  }
+}

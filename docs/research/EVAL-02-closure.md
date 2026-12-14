@@ -97,7 +97,13 @@ dan tidak ada inference atau eksperimen tambahan pada penutupan ini.
 
 ## Verifikasi
 
-[Catatan verifikasi penutupan](../../research/evaluation/eval-02-closure-20261213/verification.json)
-mencatat pemeriksaan status, binding, angka hasil, tautan dan sampling serta test
-instrumen yang dijalankan. Hasil tes teknis tidak menggantikan validasi semantik
-manusia atau menyelesaikan gate penelitian yang masih terbuka.
+REVIEW-01 pada 14 Desember menemukan bahwa berkas `verification.json` yang
+sebelumnya dirujuk di direktori closure 13 Desember tidak tersedia. Bukti
+historis tersebut tidak direkonstruksi sebagai hasil command lama.
+[Audit baru 14 Desember](../../research/evaluation/eval-02-closure-audit-20261214/verification.json)
+memeriksa ulang status acceptance, binding, angka hasil, tautan dan sampling
+terhadap dataset DS-02 aktual. Bukti test dan replay consumer diperinci pada
+[penutupan REVIEW-01](../verification/REVIEW-01-fixes.md). Jadwal DS-02 kini
+tersedia setelah acceptance 14 Desember; pernyataan belum tersedia di atas
+merupakan riwayat handoff 13 Desember. Hasil teknis tidak menggantikan validasi
+semantik manusia atau menyelesaikan gate EXP-02 yang masih terbuka.

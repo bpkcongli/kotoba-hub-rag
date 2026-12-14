@@ -1,0 +1,110 @@
+--- pre-repair/tools/eval-02/v2-workflow.ts
++++ consumer-v1/tools/eval-02/v2-workflow.ts
+@@ -4,6 +4,7 @@
+ import { absent } from '@eval/metric';
+ import { qualityComponents, type Ratings } from '@eval/quality';
+ import { analyzeCalibration, type CalibrationUnit } from '@eval02/calibration-analysis';
++import { requiredFreezeBindings, verifyConsumerBindings } from '@eval02/consumer-bindings';
+ import { parseHumanSheet, validateHumanRatings } from '@eval02/human-rating';
+ import { codexPrompt, makeCodexRequest, validateCodexResponse } from '@eval02/judge';
+ import { codexSubmissionSchema, loadJudgeBundle } from '@eval02/judge-run';
+@@ -43,23 +44,12 @@
+   const files = object(manifest.files);
+   const staleTooling = [];
+ 
+-  // Preserve the historical preparation manifest. Only its six known tooling
+-  // mismatches are recorded; every instrument/data binding remains mandatory.
+-  const knownStale = new Set([
+-    'tools/eval-02/realignment.ts',
+-    'tests/unit/evaluation/realignment.test.ts',
+-    'tools/eval-02/rating-impact.ts',
+-    'tools/eval-02/rating-audit-workspace.ts',
+-    'tools/eval-02/rating-audit-review.ts',
+-    'tests/unit/evaluation/rating-impact.test.ts',
+-  ]);
++  await verifyConsumerBindings(`${realignmentRoot}/manifest.json`);
+ 
+   for (const [path, expected] of Object.entries(files)) {
+     const actual = hash(await readFile(path));
+ 
+     if (actual !== expected) {
+-      assert.ok(knownStale.has(path), `Instrumen/data berubah: ${path}`);
+-
+       staleTooling.push({ path, historicalExpected: expected, actual });
+     }
+   }
+@@ -252,22 +242,7 @@
+   await write(`${target}/rating-sheet.json`, frozen);
+   await write(`${target}/review-provenance.json`, result.provenance);
+ 
+-  const filePaths = [
+-    workingPath,
+-    decisionsPath,
+-    `${basePath}/bindings.json`,
+-    `${realignmentRoot}/manifest.json`,
+-    `${realignmentRoot}/protocol.json`,
+-    `${realignmentRoot}/rubric.json`,
+-    `${realignmentRoot}/judge-config.json`,
+-    `${realignmentRoot}/judge-prompt.txt`,
+-    'tools/eval-02/v2-workflow.ts',
+-    'tools/eval-02/human-rating.ts',
+-    'tools/eval-02/judge.ts',
+-    'tools/eval-02/calibration-analysis.ts',
+-    'tools/eval-02/icc.ts',
+-    ...loaded.staleTooling.map((row) => row.path),
+-  ];
++  const filePaths = [...requiredFreezeBindings, ...loaded.staleTooling.map((row) => row.path)];
+   const files: Record<string, string> = {};
+ 
+   for (const path of filePaths) {
+@@ -309,7 +284,7 @@
+   assert.equal(freeze.schemaVersion, 'eval-02b-human-freeze-v2');
+   assert.equal(freeze.humanFrozenBeforeV2JudgeDisclosure, true);
+ 
+-  await checkFiles('.', object(freeze.files));
++  await verifyConsumerBindings(`${directory}/freeze.json`, { allowNewFreeze: true });
+ 
+   assert.equal(hash(await readFile(String(freeze.frozenSheet))), freeze.frozenSheetSha256);
+   assert.equal(
+@@ -328,6 +303,41 @@
+     ...object(await readJson(`${directory}/source-rating-sheet.json`)),
+     frozenAt: freeze.recordedAt,
+   });
++
++  const working = object(await readJson(`${directory}/original-working-rating-sheet.json`));
++
++  assert.deepEqual(working, await readJson(`${auditPath}/human/working/rating-sheet.json`));
++  assert.ok(Array.isArray(working.reviews));
++
++  let normalizedNotes = 0;
++
++  for (const rawReview of working.reviews) {
++    const review = object(rawReview);
++
++    assert.ok(Array.isArray(review.children));
++
++    for (const rawChild of review.children) {
++      const child = object(rawChild);
++
++      if (child.notes === null) {
++        child.notes = '';
++        normalizedNotes += 1;
++      }
++    }
++  }
++
++  const materialized = materializeHumanReview(
++    working,
++    loaded.template,
++    loaded.audit.rows,
++    loaded.audit.sourceAssessments,
++    await readJson(`${auditPath}/human/working/review-decisions.json`),
++    'ADR',
++  );
++
++  assert.equal(normalizedNotes, freeze.blankNotesNormalized);
++  assert.deepEqual(materialized.sheet, await readJson(`${directory}/source-rating-sheet.json`));
++  assert.deepEqual(materialized.provenance, await readJson(`${directory}/review-provenance.json`));
+ 
+   return { loaded, freeze, human };
+ }

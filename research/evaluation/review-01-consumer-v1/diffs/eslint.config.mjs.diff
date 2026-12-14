@@ -1,0 +1,19 @@
+--- ddb0e713394c37a624d610b9a8a98f9c89eb8a01612305a211d124d6a00cdc86
++++ ee4f63504e6637a5ca9db6257a596dc4e3535b87b0d0e20b61bbdbc7f319c972
+@@ -46,13 +46,15 @@
+     },
+   },
+   {
+-    files: ['tools/ds-01/**/*.mjs'],
++    files: ['tools/ds-01/**/*.mjs', 'tools/ds-02/**/*.mjs', 'tools/ds-02-v2/**/*.mjs'],
+     languageOptions: { globals: { structuredClone: 'readonly' } },
+   },
+   {
+     files: [
+       'tools/data-01/**/*.mjs',
+       'tools/ds-01/**/*.mjs',
++      'tools/ds-02/**/*.mjs',
++      'tools/ds-02-v2/**/*.mjs',
+       'tools/eval-01/**/*.mjs',
+       'tools/test-01/**/*.mjs',
+       'tools/test-02/**/*.mjs',

@@ -1,0 +1,10 @@
+--- pre-repair/tools/exp-00/plan.ts
++++ consumer-v1/tools/exp-00/plan.ts
+@@ -143,6 +143,7 @@
+     'tools/eval-02',
+     'research/evaluation/eval-01-v1',
+     'research/evaluation/eval-02-v1',
++    'research/evaluation/review-01-consumer-v1',
+   ]) {
+     const names = await readdir(directory, { recursive: true, withFileTypes: true });
+ 

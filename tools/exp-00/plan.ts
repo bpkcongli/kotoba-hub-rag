@@ -143,6 +143,7 @@ async function bindings(): Promise<Record<string, string>> {
     'tools/eval-02',
     'research/evaluation/eval-01-v1',
     'research/evaluation/eval-02-v1',
+    'research/evaluation/review-01-consumer-v1',
   ]) {
     const names = await readdir(directory, { recursive: true, withFileTypes: true });
 

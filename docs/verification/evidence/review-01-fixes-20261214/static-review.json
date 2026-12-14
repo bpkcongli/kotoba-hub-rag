@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "review-01-fixes-static-review-v1",
+  "reviewer": "code-reviewer subagent",
+  "scope": "STATIC_REVIEW_OF_PATCH_AND_CODE_SENT_IN_CHAT",
+  "filesystemAccess": false,
+  "commandsRunByReviewer": false,
+  "confirmedOpenFindings": [],
+  "questionResolved": "New freezes must include all15 required bindings; shared list used by writer and verifier, regression removes icc.ts and expects failure.",
+  "limitations": [
+    "No independent filesystem/diff inspection or test execution by reviewer.",
+    "Full replay proves frozen cohort reproducibility with new consumer, not semantic equivalence to unrecovered historical source."
+  ],
+  "parentVerification": "1054 unit tests passed after the change."
+}

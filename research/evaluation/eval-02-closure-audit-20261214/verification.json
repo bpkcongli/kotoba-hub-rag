@@ -1,0 +1,220 @@
+{
+  "schemaVersion": "eval-02-closure-audit-v1",
+  "auditedAt": "2026-12-14T04:45:15.952Z",
+  "auditDate": "2026-12-14",
+  "timezone": "Asia/Jakarta",
+  "node": "v24.22.1",
+  "status": "PASS_NEW_AUDIT_NOT_RECOVERED_HISTORICAL_EVIDENCE",
+  "scope": "R01-03_CLOSURE_STATUS_BINDINGS_RESULTS_LINKS_SAMPLING_AND_CURRENT_TECHNICAL_TESTS",
+  "missingHistoricalEvidenceRecovered": false,
+  "closureBindings": [
+    {
+      "path": "research/evaluation/eval-02-v2/acceptance-20261213/decision.json",
+      "expected": "42a4b034a12b2e8df17913bd8b19d3674986895b6d7bd1111efe97d2fa870280",
+      "actual": "42a4b034a12b2e8df17913bd8b19d3674986895b6d7bd1111efe97d2fa870280",
+      "resolution": "IDENTICAL_TO_CLOSURE"
+    },
+    {
+      "path": "research/evaluation/eval-02-v2/execution-20261213/results.json",
+      "expected": "0b65c22c239265cec9b37be8c8cb54f183aa98a9a55ee03dc2c80ff0f69bebf3",
+      "actual": "0b65c22c239265cec9b37be8c8cb54f183aa98a9a55ee03dc2c80ff0f69bebf3",
+      "resolution": "IDENTICAL_TO_CLOSURE"
+    },
+    {
+      "path": "research/evaluation/eval-02-v2/current.json",
+      "expected": "e056a1728bb9efc6fd4ecbc04244d690ce175e86f9ecc4ddafff5dc8fd375fc4",
+      "actual": "e056a1728bb9efc6fd4ecbc04244d690ce175e86f9ecc4ddafff5dc8fd375fc4",
+      "resolution": "IDENTICAL_TO_CLOSURE"
+    },
+    {
+      "path": "docs/research/EVAL-02A-pilot-readiness.md",
+      "expected": "16b92a0770e1397c3fa41912a197a9545d39b5d6025ef54108848ff8f4ba0f7a",
+      "actual": "16b92a0770e1397c3fa41912a197a9545d39b5d6025ef54108848ff8f4ba0f7a",
+      "resolution": "IDENTICAL_TO_CLOSURE"
+    },
+    {
+      "path": "research/evaluation/eval-02-v1/protocol.json",
+      "expected": "f4fae930174b40912588b2ec5d53adf38d394902680ec82dc57e21f2f59d0a3b",
+      "actual": "f4fae930174b40912588b2ec5d53adf38d394902680ec82dc57e21f2f59d0a3b",
+      "resolution": "IDENTICAL_TO_CLOSURE"
+    },
+    {
+      "path": "docs/research/RES-01-protocol.md",
+      "expected": "5a46c8ab75d7006fec980c977244f46f4ea023cf93fbedffb9a503a2b0827cf9",
+      "actual": "5a46c8ab75d7006fec980c977244f46f4ea023cf93fbedffb9a503a2b0827cf9",
+      "resolution": "IDENTICAL_TO_CLOSURE"
+    },
+    {
+      "path": "research/evaluation/eval-02-v2/execution-20261213/verification.json",
+      "expected": "88c4b733051be3fac77244afa06b1018662ee4c7e37dc6ec5270a2cac88fa6c2",
+      "actual": "88c4b733051be3fac77244afa06b1018662ee4c7e37dc6ec5270a2cac88fa6c2",
+      "resolution": "IDENTICAL_TO_CLOSURE"
+    },
+    {
+      "path": "research/evaluation/eval-02-v2/rubric.json",
+      "expected": "2ae109d1a6aca12abc61e1a41fa2d5efbb4c1acdafd33131200d969b8f8350ad",
+      "actual": "2ae109d1a6aca12abc61e1a41fa2d5efbb4c1acdafd33131200d969b8f8350ad",
+      "resolution": "IDENTICAL_TO_CLOSURE"
+    },
+    {
+      "path": "research/evaluation/eval-02-v2/scoring-guide.md",
+      "expected": "b5c51f21d49122c47fe34f2914a77546eed0594b3e26e0c132441c50d0195d7f",
+      "actual": "b5c51f21d49122c47fe34f2914a77546eed0594b3e26e0c132441c50d0195d7f",
+      "resolution": "IDENTICAL_TO_CLOSURE"
+    },
+    {
+      "path": "research/evaluation/eval-02-v2/judge-prompt.txt",
+      "expected": "cc0659b494ecdba42a3e64105fd3209a1a5b26620db0a425fbdd5f927fb96e79",
+      "actual": "cc0659b494ecdba42a3e64105fd3209a1a5b26620db0a425fbdd5f927fb96e79",
+      "resolution": "IDENTICAL_TO_CLOSURE"
+    },
+    {
+      "path": "research/evaluation/eval-02-v2/judge-config.json",
+      "expected": "86af4532630fb777b851b6ce9db87b354dccba6ac0d051f90ba4fea282220279",
+      "actual": "86af4532630fb777b851b6ce9db87b354dccba6ac0d051f90ba4fea282220279",
+      "resolution": "IDENTICAL_TO_CLOSURE"
+    },
+    {
+      "path": "research/evaluation/eval-02-v2/protocol.json",
+      "expected": "d2bf91b95d8cd3b60bb4ed018b77292d293c6734af1646daa4bb561d30cc34f4",
+      "actual": "d2bf91b95d8cd3b60bb4ed018b77292d293c6734af1646daa4bb561d30cc34f4",
+      "resolution": "IDENTICAL_TO_CLOSURE"
+    },
+    {
+      "path": "research/evaluation/eval-02-v2/reference-overrides.json",
+      "expected": "dd04b740c199a8cb2faee258b3ca376f8f4cb599b2d827beb0c2805fc2f992fc",
+      "actual": "dd04b740c199a8cb2faee258b3ca376f8f4cb599b2d827beb0c2805fc2f992fc",
+      "resolution": "IDENTICAL_TO_CLOSURE"
+    },
+    {
+      "path": "tools/eval-02/judge-response.schema.json",
+      "expected": "11f08bf4a64498ddbf75c5840b1a8beb649d0215341b7fcef652e27023809843",
+      "actual": "11f08bf4a64498ddbf75c5840b1a8beb649d0215341b7fcef652e27023809843",
+      "resolution": "IDENTICAL_TO_CLOSURE"
+    },
+    {
+      "path": "tools/eval-02/sampling.ts",
+      "expected": "5c9ab42fcaf9385bb00a106d793da67b221d6eb2f21c1201c6bfa9584080fb70",
+      "actual": "5c9ab42fcaf9385bb00a106d793da67b221d6eb2f21c1201c6bfa9584080fb70",
+      "resolution": "IDENTICAL_TO_CLOSURE"
+    },
+    {
+      "path": "tools/eval-02/icc.ts",
+      "expected": "f69f1e2f6edb8ed8e6e4c18c51e31fd54d359b67fc5d289812ee6c3c9a4708bf",
+      "actual": "f69f1e2f6edb8ed8e6e4c18c51e31fd54d359b67fc5d289812ee6c3c9a4708bf",
+      "resolution": "IDENTICAL_TO_CLOSURE"
+    },
+    {
+      "path": "tools/eval-02/v2-workflow.ts",
+      "expected": "ff6ddc23d2e10ae81617d9ccdcdca37aba20fc380b0e7a1c472916059dcd10cb",
+      "actual": "36c95103db11d749a3d0d3a7def75ce09418a060d1ae322e0ca1c26404677b77",
+      "resolution": "VERSIONED_CONSUMER_WITH_BASELINE_AND_FULL_COHORT_REPLAY"
+    },
+    {
+      "path": "tools/eval-02/v2-sessions.ts",
+      "expected": "3743b228360ea3fded6f33f7d3f4ffc627af4aeb0e31e4b3c8bbaa8189601ee6",
+      "actual": "3743b228360ea3fded6f33f7d3f4ffc627af4aeb0e31e4b3c8bbaa8189601ee6",
+      "resolution": "IDENTICAL_TO_CLOSURE"
+    },
+    {
+      "path": "research/evaluation/eval-01-v1/applicability.json",
+      "expected": "5cb30876a8f16f00d753d0c712993f6779b76d165f49bc540407d38bf1a509a9",
+      "actual": "5cb30876a8f16f00d753d0c712993f6779b76d165f49bc540407d38bf1a509a9",
+      "resolution": "IDENTICAL_TO_CLOSURE"
+    },
+    {
+      "path": "research/evaluation/eval-01-v1/metric-policy.json",
+      "expected": "d6f31263f6a683a7d0fe148fbcde19256c073ab4d1e28aafd06042812156db3f",
+      "actual": "d6f31263f6a683a7d0fe148fbcde19256c073ab4d1e28aafd06042812156db3f",
+      "resolution": "IDENTICAL_TO_CLOSURE"
+    }
+  ],
+  "acceptanceBindingsVerified": 7,
+  "results": {
+    "parentQ": {
+      "icc": 0.8651188281409237,
+      "ci95": [
+        0.7607678130144411,
+        0.9401618730123459
+      ],
+      "completePairs": 45,
+      "criterion": "POINT_ICC_AT_LEAST_0_75"
+    },
+    "componentThresholdCounts": {
+      "defined": 15,
+      "pointMeets075": 9,
+      "pointBelow075": 6,
+      "notEvaluableOrNotApplicable": 13
+    },
+    "invalidAssessments": 1
+  },
+  "sampling": {
+    "actualDataset": "research/datasets/ds-02-v2/main.json",
+    "schedule": "research/datasets/ds-02-v2/human-review-plan.json",
+    "parents": 360,
+    "childSlots": 480,
+    "cases": 120,
+    "strata": 36,
+    "selectedFailuresReplaced": false
+  },
+  "links": [
+    {
+      "target": "../../research/evaluation/eval-02-closure-20261213/closure.json",
+      "status": "EXISTS"
+    },
+    {
+      "target": "EVAL-02A-pilot-readiness.md",
+      "status": "EXISTS"
+    },
+    {
+      "target": "EVAL-02B-instrument-v2.md",
+      "status": "EXISTS"
+    },
+    {
+      "target": "EVAL-02B-v2-calibration.md",
+      "status": "EXISTS"
+    },
+    {
+      "target": "../../research/evaluation/eval-02-v2/execution-20261213/results.json",
+      "status": "EXISTS"
+    },
+    {
+      "target": "../../research/evaluation/eval-02-v2/acceptance-20261213/decision.json",
+      "status": "EXISTS"
+    },
+    {
+      "target": "EVAL-02A-pilot-readiness.md",
+      "status": "EXISTS"
+    },
+    {
+      "target": "../../research/evaluation/eval-02-closure-audit-20261214/verification.json",
+      "status": "THIS_NEW_AUDIT_WRITTEN_EXCLUSIVELY_AFTER_ALL_ASSERTIONS"
+    },
+    {
+      "target": "../verification/REVIEW-01-fixes.md",
+      "status": "EXISTS"
+    }
+  ],
+  "technicalEvidence": {
+    "fullReplay": "docs/verification/evidence/review-01-fixes-20261214/v2-full-replay-closure.json",
+    "unitSuite": "docs/verification/evidence/review-01-fixes-20261214/unit-closure.log",
+    "tests": 1054,
+    "passed": 1054,
+    "failed": 0
+  },
+  "bindings": {
+    "research/evaluation/eval-02-closure-20261213/closure.json": "ea6135ad28a59bbef0bf57e5ba6a40614df5985c8174aa2332b1cd34211d854d",
+    "research/evaluation/eval-02-v2/acceptance-20261213/decision.json": "42a4b034a12b2e8df17913bd8b19d3674986895b6d7bd1111efe97d2fa870280",
+    "docs/research/EVAL-02-closure.md": "8e08f7da0f7a7cf4b38ba7d81f79635832271d1e9ad1b527e1b4080e6ea03058",
+    "research/datasets/ds-02-v2/main.json": "2c424e92063ffa27f8c4d9df9b38e0540b4f33a789711417a81b00532e3a67cd",
+    "research/datasets/ds-02-v2/human-review-plan.json": "03505abdedaaaeabc2150fd26604b055f6e57627f4a258f4ccf79649c6d4a4e9",
+    "docs/verification/evidence/review-01-fixes-20261214/unit-closure.log": "50ce0fbca0e7dced22e37ffd52ddd1199c0a9e5c69bec35e53ff554436e30940",
+    "tools/review-01/closure-audit.mjs": "c42a074f842dcf28c779308c7e42ba851972ad5b0da13fd3a658ef7fc42c4f96",
+    "research/evaluation/review-01-consumer-v1/manifest.json": "c438a64260006af046f48eb9cf1ad025e28a0297712201387eb96e58e2d6c29e",
+    "docs/verification/evidence/review-01-fixes-20261214/v2-full-replay-closure.json": "9bc789e7e1e9ed6dd3b6d335f8e628bf254ba11f3ba77a09c892c2b7527b72fd"
+  },
+  "paidProviderCalls": 0,
+  "databaseWrites": 0,
+  "independentHumanValidation": false,
+  "mainFreezeReady": false
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": "review-01-verification-v2",
+  "task": "REVIEW-01",
+  "recorded_at": "2026-12-14T04:47:44.238057+00:00",
+  "status": "DONE",
+  "acceptance_complete": true,
+  "original_review": {
+    "report": "docs/verification/evidence/review-01-fixes-20261214/REVIEW-01-final-readiness.md",
+    "verification": "docs/verification/evidence/review-01-fixes-20261214/REVIEW-01-verification.json",
+    "status": "REQUIRES_CHANGES",
+    "unchanged_archived_copy": false
+  },
+  "current_verification": "docs/verification/REVIEW-01-fixes-verification.json",
+  "current_verification_sha256": "963ef39936249db2f2985fd6c2b4b78cf3e832d32be9d78b993fdf7907b6d9da",
+  "findings": [
+    {
+      "id": "R01-01",
+      "status": "CLOSED",
+      "resolution": "Pinned versioned consumer, audited historical/current hashes, EVAL01/EVAL02/EXP verify and new plan roundtrip; old plan rejected unchanged."
+    },
+    {
+      "id": "R01-02",
+      "status": "CLOSED",
+      "resolution": "Pinned consumer and full frozen-cohort chain replay, identical import/paired units/analysis except recordedAt; historical source semantic equivalence not claimed."
+    },
+    {
+      "id": "R01-03",
+      "status": "CLOSED",
+      "resolution": "New dated closure audit and corrected documentation link; missing historical evidence not fabricated."
+    }
+  ],
+  "unit_suite": {
+    "tests": 1054,
+    "pass": 1054,
+    "fail": 0,
+    "skipped": 0,
+    "cancelled": 0
+  },
+  "paid_provider_calls": 0,
+  "database_writes": 0,
+  "experiment_frozen": false,
+  "main_execution_authorized": false
+}

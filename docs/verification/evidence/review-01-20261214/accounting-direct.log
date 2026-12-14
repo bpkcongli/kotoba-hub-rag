@@ -1,0 +1,44 @@
+✔ token cache read/write tidak dihitung ulang; reasoning sudah termasuk output (9.084684ms)
+✔ missing cache/usage/rate tetap null dan subtotal bagian yang teramati dipertahankan (1.238902ms)
+✔ normalizer Responses mempertahankan missing; cache/output/total malformed ditolak (0.420832ms)
+✔ price scope mengikat provider/model/purpose/profile/waktu dan ceiling; overlap snapshot ditolak (1.791531ms)
+✔ billable compute aktual dihitung presisi; client duration/itemCount bukan pengganti quantity provider (0.781741ms)
+✔ provider-reported charge menggantikan estimasi, termasuk billed failure yang usage-nya missing (0.474803ms)
+✔ seluruh retry dan rewrite masuk online sekali; replay identik diabaikan dan attempt konflik ditolak (12.427254ms)
+✔ parent onboarding menjumlahkan child raw calls sekali dan missing child menjaga total null (4.217606ms)
+✔ hosting yang mencakup call dihitung sekali; alokasi child/parent/run dan residual utuh (3.301802ms)
+✔ document indexing, judge, warmup dan startup terpisah dari online call cost (2.990667ms)
+✔ nol hanya pada inventory lengkap; unknown execution/resource menjaga null dan known subtotal (2.395628ms)
+✔ ledger/snapshot yang tidak cocok ditolak; default snapshot mempertahankan HF unknown (3.977204ms)
+✔ request/pair units dan batas waktu tarif eksplisit tanpa asumsi gratis untuk missing (1.287532ms)
+✔ parent tanpa execution memerlukan bukti no-call untuk biaya nol (2.576238ms)
+✔ metadata retry/warmup HF disalin sebelum await dan phase invalid tidak mengirim transport (15.205372ms)
+✖ store menyalin snapshot, menyimpan ledger baru, membaca legacy tanpa backfill dan ekspor CLI tanpa provider (386.915774ms)
+ℹ tests 16
+ℹ suites 0
+ℹ pass 15
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 454.111994
+
+✖ failing tests:
+
+test at tests/unit/observability/accounting.test.ts:1:16189
+✖ store menyalin snapshot, menyimpan ledger baru, membaca legacy tanpa backfill dan ekspor CLI tanpa provider (386.915774ms)
+  AssertionError [ERR_ASSERTION]: The input did not match the regular expression /"totalUsd":"0.003"/. Input:
+  
+  ''
+  
+      at TestContext.<anonymous> (/home/user/Testing/kotoba-hub-rag/tests/unit/observability/accounting.test.ts:656:10)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3)
+      at async <anonymous> (/home/user/Testing/kotoba-hub-rag/tests/unit/observability/accounting.test.ts:561:1) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: '',
+    expected: /"totalUsd":"0.003"/,
+    operator: 'match',
+    diff: 'simple'
+  }

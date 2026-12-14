@@ -1,5 +1,6 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
+import { verifyConsumerBindings } from '@eval02/consumer-bindings';
 import { codexPrompt, codexResponseSchema, makeCodexRequest } from '@eval02/judge';
 import { hash, readJson } from '@eval02/package';
 import {
@@ -105,11 +106,7 @@ export async function verifyRealignmentInstrument(): Promise<void> {
     throw new Error('Manifest v2 atau batas persiapannya tidak valid');
   }
 
-  for (const [path, expected] of Object.entries(object(manifest.files))) {
-    if (typeof expected !== 'string' || hash(await readFile(path)) !== expected) {
-      throw new Error(`Binding instrumen v2 berubah: ${path}`);
-    }
-  }
+  await verifyConsumerBindings(`${realignmentRoot}/manifest.json`);
 }
 
 export async function buildAlignedReviewPackets(raw: unknown) {

@@ -1,0 +1,249 @@
+{
+  "schema_version": "review-01-fixes-verification-v1",
+  "task": "REVIEW-01",
+  "recorded_at": "2026-12-14T04:47:44.238057+00:00",
+  "timezone": "Asia/Jakarta",
+  "status": "DONE",
+  "acceptance_complete": true,
+  "initial_reviewed_commit": "01ad22b544f03ba8a66e09232ce00ed9c32abbef",
+  "scope": [
+    "R01-01",
+    "R01-02",
+    "R01-03"
+  ],
+  "toolchain": {
+    "node": "24.22.1",
+    "npm": "11.19.1",
+    "pinned_node": "24.22.3",
+    "pinned_node_tested": false,
+    "note": "Earlier shell checks used Node20; acceptance results listed here were rerun with explicit Node24 PATH. Initial Node20 test-glob discovery failure retained in unit.log."
+  },
+  "findings": [
+    {
+      "id": "R01-01",
+      "status": "CLOSED",
+      "resolution": "Pinned versioned consumer, audited historical/current hashes, EVAL01/EVAL02/EXP verify and new plan roundtrip; old plan rejected unchanged."
+    },
+    {
+      "id": "R01-02",
+      "status": "CLOSED",
+      "resolution": "Pinned consumer and full frozen-cohort chain replay, identical import/paired units/analysis except recordedAt; historical source semantic equivalence not claimed."
+    },
+    {
+      "id": "R01-03",
+      "status": "CLOSED",
+      "resolution": "New dated closure audit and corrected documentation link; missing historical evidence not fabricated."
+    }
+  ],
+  "unit_suite": {
+    "tests": 1054,
+    "pass": 1054,
+    "fail": 0,
+    "skipped": 0,
+    "cancelled": 0
+  },
+  "checks": [
+    {
+      "command": "node --import tsx tools/eval-01/verify.mjs",
+      "environmentPrefix": "PATH=/home/user/.nvm/versions/node/v24.22.1/bin:$PATH",
+      "exit_code": 0,
+      "log": "docs/verification/evidence/review-01-fixes-20261214/eval01-closure.log",
+      "log_sha256": "dc1b16636148bab3175a641f957f3f16e1afb2e2232e4b003505cec915a244df",
+      "interpretation": "PASS"
+    },
+    {
+      "command": "npm run eval02:verify",
+      "environmentPrefix": "PATH=/home/user/.nvm/versions/node/v24.22.1/bin:$PATH",
+      "exit_code": 0,
+      "log": "docs/verification/evidence/review-01-fixes-20261214/eval02-closure.log",
+      "log_sha256": "91475543aa09104d82ee9799e6ff3ab1dc34e6120c6183991303c82cdb7d478c",
+      "interpretation": "PASS"
+    },
+    {
+      "command": "npm run exp:verify",
+      "environmentPrefix": "PATH=/home/user/.nvm/versions/node/v24.22.1/bin:$PATH",
+      "exit_code": 0,
+      "log": "docs/verification/evidence/review-01-fixes-20261214/exp-closure.log",
+      "log_sha256": "51f51bc871ea2de501bbcbf7944fd591a7c19c4a44011a4744c25456a2b6ecb2",
+      "interpretation": "PASS"
+    },
+    {
+      "command": "node --import tsx tools/review-01/plan-check.mjs docs/verification/evidence/review-01-fixes-20261214/new-plan-final.json",
+      "environmentPrefix": "PATH=/home/user/.nvm/versions/node/v24.22.1/bin:$PATH",
+      "exit_code": 0,
+      "log": "docs/verification/evidence/review-01-fixes-20261214/new-plan-final.log",
+      "log_sha256": "075fbd2e3bc9e07ea7277684b430af84b89f5529d5bdcbff0f9bd34273e464c4",
+      "interpretation": "PASS"
+    },
+    {
+      "command": "node --import tsx tools/review-01/freeze-check.mjs docs/verification/evidence/review-01-fixes-20261214/new-freeze.json",
+      "environmentPrefix": "PATH=/home/user/.nvm/versions/node/v24.22.1/bin:$PATH",
+      "exit_code": 0,
+      "log": "docs/verification/evidence/review-01-fixes-20261214/new-freeze.log",
+      "log_sha256": "64fcec0b984adfb52b2fcbe8556fa661a6c0215f1696d343d5c0ebb61bcd9c1c",
+      "interpretation": "PASS"
+    },
+    {
+      "command": "node --import tsx tools/eval-02/replay-v2.ts docs/verification/evidence/review-01-fixes-20261214/v2-full-replay-closure.json",
+      "environmentPrefix": "PATH=/home/user/.nvm/versions/node/v24.22.1/bin:$PATH",
+      "exit_code": 0,
+      "log": "docs/verification/evidence/review-01-fixes-20261214/v2-full-replay-closure.log",
+      "log_sha256": "b46ce3373ab8092710f6180d8e4c92d831b31412ce6f21500a9b1c26e8a31dfb",
+      "interpretation": "PASS"
+    },
+    {
+      "command": "node --import tsx tools/review-01/closure-audit.mjs research/evaluation/eval-02-closure-audit-20261214/verification.json",
+      "environmentPrefix": "PATH=/home/user/.nvm/versions/node/v24.22.1/bin:$PATH",
+      "exit_code": 0,
+      "log": "docs/verification/evidence/review-01-fixes-20261214/closure-audit.log",
+      "log_sha256": "a310cbb1f1ddac407fcd36d744f8a2465b33d43f3c2de23811584c7a99a6733f",
+      "interpretation": "PASS"
+    },
+    {
+      "command": "node --import tsx --test --test-concurrency=4 'tests/unit/**/*.test.ts'",
+      "environmentPrefix": "PATH=/home/user/.nvm/versions/node/v24.22.1/bin:$PATH",
+      "exit_code": 0,
+      "log": "docs/verification/evidence/review-01-fixes-20261214/unit-closure.log",
+      "log_sha256": "50ce0fbca0e7dced22e37ffd52ddd1199c0a9e5c69bec35e53ff554436e30940",
+      "interpretation": "PASS"
+    },
+    {
+      "command": "npm run ds02:v2:check",
+      "environmentPrefix": "PATH=/home/user/.nvm/versions/node/v24.22.1/bin:$PATH",
+      "exit_code": 0,
+      "log": "docs/verification/evidence/review-01-fixes-20261214/ds02-v2-closure.log",
+      "log_sha256": "1fe3b895904971019a072a97b9d0d22cf36f92a21a8e0d3f5242672415880197",
+      "interpretation": "PASS"
+    },
+    {
+      "command": "npm run contracts:check",
+      "environmentPrefix": "PATH=/home/user/.nvm/versions/node/v24.22.1/bin:$PATH",
+      "exit_code": 0,
+      "log": "docs/verification/evidence/review-01-fixes-20261214/contracts.log",
+      "log_sha256": "038f7a4022efe3cd7370df1729c089935f272f2f5177dc41508f990adacfe0b8",
+      "interpretation": "PASS"
+    },
+    {
+      "command": "npm run architecture:check",
+      "environmentPrefix": "PATH=/home/user/.nvm/versions/node/v24.22.1/bin:$PATH",
+      "exit_code": 0,
+      "log": "docs/verification/evidence/review-01-fixes-20261214/architecture.log",
+      "log_sha256": "f45b5dbca978d3b1a45907c4848f5e750c2ea7650d2a51acdaa4f39542c4edab",
+      "interpretation": "PASS"
+    },
+    {
+      "command": "npm run typecheck",
+      "environmentPrefix": "PATH=/home/user/.nvm/versions/node/v24.22.1/bin:$PATH",
+      "exit_code": 0,
+      "log": "docs/verification/evidence/review-01-fixes-20261214/typecheck-closure.log",
+      "log_sha256": "15aad52618d9e2ed18984ff05780bdd0c217d5eb9254d51656da475b06c2c66c",
+      "interpretation": "PASS"
+    },
+    {
+      "command": "npm run lint",
+      "environmentPrefix": "PATH=/home/user/.nvm/versions/node/v24.22.1/bin:$PATH",
+      "exit_code": 0,
+      "log": "docs/verification/evidence/review-01-fixes-20261214/lint-closure.log",
+      "log_sha256": "7a98bf6b182b66c2d94298ad79c4ae4046afbdae4d257ec332a000107d47f53f",
+      "interpretation": "PASS"
+    },
+    {
+      "command": "npm run build",
+      "environmentPrefix": "PATH=/home/user/.nvm/versions/node/v24.22.1/bin:$PATH",
+      "exit_code": 0,
+      "log": "docs/verification/evidence/review-01-fixes-20261214/build.log",
+      "log_sha256": "98fc9f74af460e987965f00c13a0c385f47fde2189b2e8b9c275a7901a110bd2",
+      "interpretation": "PASS"
+    },
+    {
+      "command": "npx prettier --check tools/eval-01/verify.mjs tools/eval-02/consumer-bindings.ts tools/eval-02/package.ts tools/eval-02/realignment.ts tools/eval-02/replay-v2.ts tools/eval-02/v2-workflow.ts tools/exp-00/plan.ts tools/review-01/*.mjs tests/unit/evaluation/consumer-bindings.test.ts tests/unit/evaluation/v2-replay.test.ts",
+      "environmentPrefix": "PATH=/home/user/.nvm/versions/node/v24.22.1/bin:$PATH",
+      "exit_code": 0,
+      "log": "docs/verification/evidence/review-01-fixes-20261214/format-source-final.log",
+      "log_sha256": "17aa973d3f004560237d9a95171210b0671deff23d61628eecf7322ff5938f20",
+      "interpretation": "PASS"
+    },
+    {
+      "command": "npx prettier --check --ignore-path /dev/null docs/verification/REVIEW-01-fixes.md docs/verification/REVIEW-01-final-readiness.md",
+      "environmentPrefix": "PATH=/home/user/.nvm/versions/node/v24.22.1/bin:$PATH",
+      "exit_code": 0,
+      "log": "docs/verification/evidence/review-01-fixes-20261214/format-reports-final.log",
+      "log_sha256": "17aa973d3f004560237d9a95171210b0671deff23d61628eecf7322ff5938f20",
+      "interpretation": "PASS"
+    },
+    {
+      "command": "npm run check",
+      "environmentPrefix": "PATH=/home/user/.nvm/versions/node/v24.22.1/bin:$PATH",
+      "exit_code": 1,
+      "log": "docs/verification/evidence/review-01-fixes-20261214/project-check.log",
+      "log_sha256": "6afdb6e452c0dc159fd2d63c4e7cec063dcaf37446d60f4c452683ba14b1d30c",
+      "interpretation": "PREEXISTING_GLOBAL_FAILURE_RECORDED_NOT_CLAIMED_PASS"
+    },
+    {
+      "command": "npm run format:check",
+      "environmentPrefix": "PATH=/home/user/.nvm/versions/node/v24.22.1/bin:$PATH",
+      "exit_code": 1,
+      "log": "docs/verification/evidence/review-01-fixes-20261214/format-global.log",
+      "log_sha256": "7a3b38010ac10b2ceab0d0d4cc905942f014891c3a258ff0b8152020779c63ec",
+      "interpretation": "PREEXISTING_GLOBAL_FAILURE_RECORDED_NOT_CLAIMED_PASS"
+    }
+  ],
+  "bindings": {
+    "research/evaluation/review-01-consumer-v1/manifest.json": "c438a64260006af046f48eb9cf1ad025e28a0297712201387eb96e58e2d6c29e",
+    "research/evaluation/eval-02-closure-audit-20261214/verification.json": "dc558cf262790c8c00a6b302597bccdc2c48d86e955218cb888d38f4b74046fd",
+    "tools/review-01/closure-audit.mjs": "c42a074f842dcf28c779308c7e42ba851972ad5b0da13fd3a658ef7fc42c4f96",
+    "tools/review-01/plan-check.mjs": "c146f9f1a3f8da37796db9dc0a9508f77dd20cc865559c82b6f46d53e28c18e2",
+    "tools/review-01/freeze-check.mjs": "365534821ba2ed93a75133bc9f3bb19484037188237b8e45f0ded3c25ba582d2",
+    "docs/verification/REVIEW-01-final-readiness.md": "aa5166d3c0d281cd3a16bb54a92debf0792378205bd7ebe635516bf20af68086",
+    "docs/verification/REVIEW-01-fixes.md": "2136e4b9585f07942454805a7cb08fb5d9124f6e18c4e2c90bb41581e3455045",
+    "docs/research/EVAL-02-closure.md": "8e08f7da0f7a7cf4b38ba7d81f79635832271d1e9ad1b527e1b4080e6ea03058",
+    "PRD.md": "c1f5b9a1dfb3a229e816afba5930778faaaed146774ff6f58a691c7791b519bf",
+    "ARCHITECTURE.md": "23e2efbffbbd5dc89e42dbc0900eb5b036e32ad8d39b41c1ac2b14095652898c",
+    "TASK_BREAKDOWN.md": "ddb5d8c265b5c31a6de3f28c369fa7e654f2eab5c6e1ce97e2c91421eea167f9",
+    "docs/verification/evidence/review-01-fixes-20261214/v2-full-replay-closure.json": "9bc789e7e1e9ed6dd3b6d335f8e628bf254ba11f3ba77a09c892c2b7527b72fd",
+    "docs/verification/evidence/review-01-fixes-20261214/new-plan-final.json": "075fbd2e3bc9e07ea7277684b430af84b89f5529d5bdcbff0f9bd34273e464c4",
+    "docs/verification/evidence/review-01-fixes-20261214/new-freeze.json": "64fcec0b984adfb52b2fcbe8556fa661a6c0215f1696d343d5c0ebb61bcd9c1c",
+    "docs/verification/evidence/review-01-fixes-20261214/historical-inventory.json": "233853a9b67f47f43e78990cf7fbbcdee93c087468da2920386af6c811258967",
+    "docs/verification/evidence/review-01-fixes-20261214/historical-preservation.json": "7f6bba7895b3869ddf58e06f0f3addcda7606bd65696593a9a5f746d9cdb49e7",
+    "docs/verification/evidence/review-01-fixes-20261214/static-review.json": "febc3d63d86608c420ec775667a184a2dbc6be2d34df34b997de1f3a09a10635",
+    "docs/verification/evidence/review-01-fixes-20261214/REVIEW-01-final-readiness.md": "c7b07f1829a1a455a324781564b595da1fe639e9ce56c933c8cf2cc1d2c37301",
+    "docs/verification/evidence/review-01-fixes-20261214/REVIEW-01-verification.json": "28a64601b6368ab56d6cd3dab3004684f38c7bc532cbd1b9fd9308bba7751513"
+  },
+  "consumer": {
+    "version": "review-01-consumer-v1",
+    "manifest_sha256": "c438a64260006af046f48eb9cf1ad025e28a0297712201387eb96e58e2d6c29e",
+    "historical_manifests_unchanged": 4,
+    "explicit_amendments": 13,
+    "bound_source_and_audit_files": 64,
+    "sourceSnapshotsAndDiffs": "research/evaluation/review-01-consumer-v1/source-audit.json",
+    "unknownHistoricalSource": "Six preparation tooling/test files and frozen workflow source hashes could not be recovered from Git; no general semantic equivalence claim."
+  },
+  "historical_preservation": {
+    "schemaVersion": "review-01-historical-preservation-v1",
+    "verifiedAt": "2026-12-14T04:47:44.238057+00:00",
+    "filesVerified": 5295,
+    "mismatches": [],
+    "scope": [
+      "all pre-existing research files",
+      "all pre-existing artifacts/eval-02 files",
+      "all pre-existing artifacts/exp-01-f4 files"
+    ],
+    "runtimeMutation": false
+  },
+  "evaluation_tooling_changed": true,
+  "runtime_changed": false,
+  "historical_research_artifacts_changed": false,
+  "untracked_user_documents_preserved": true,
+  "paid_provider_calls": 0,
+  "database_writes": 0,
+  "main_run_executed": false,
+  "experiment_frozen": false,
+  "main_execution_authorized": false,
+  "limitations": [
+    "npm run check still stops at historical DS02-v1 quota-decision binding; DS02-v2 and downstream checks run separately.",
+    "Global formatter still fails pre-existing guardModernizeDelegation.mjs; changed source and reports pass formatting.",
+    "Replay is cohort-specific; unavailable historical tooling source semantic equivalence is not established.",
+    "Subagent review used code sent in chat, without filesystem access or independent test execution.",
+    "EXP02 decisions/config/model revision and separate main authorization remain pending."
+  ]
+}

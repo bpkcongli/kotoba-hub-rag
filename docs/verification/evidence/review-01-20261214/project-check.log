@@ -1,0 +1,259 @@
+
+> kotoba-hub-rag@0.1.0 check
+> npm run inf:check && npm run data:test && npm run ds:check && npm run ds02:test && npm run ds02:check && npm run ds02:v2:test && npm run ds02:v2:check && npm run eval:check && npm run eval02:verify && npm run exp:verify && npm run contracts:check && npm run architecture:check && npm run typecheck && npm run lint && npm run format:check && npm test && npm run build
+
+
+> kotoba-hub-rag@0.1.0 inf:check
+> node tools/inf-01/audit.test.mjs && node tools/inf-01/smoke.test.mjs && node tools/inf-01/verify.mjs && node tools/inf-01/capture.mjs
+
+✔ capture hybrid: cardinality, dense-only, finite values dan sparse vocabulary (5.679213ms)
+✔ rerank memakai ID bijektif, menerima logit negatif dan urutan provider berbeda (0.574621ms)
+✔ discovery GET allowlist tanpa auth/body/redirect/retry dan tanpa panggilan saat import (17.962458ms)
+✔ failed metadata tidak hilang atau menyimpan raw error; tidak lolos verifier (3.559787ms)
+✔ manifest audit tidak dapat mengklaim smoke, served revision, final provider atau freeze (5.536093ms)
+✔ DENSE menerima sparse absen; HYBRID tetap wajib dan sparse malformed selalu gagal (0.999089ms)
+✔ parser HF dense memeriksa batch/dimensi/finite; similarity scores bukan embedding (0.467469ms)
+✔ keputusan HF dense tidak menghapus reranker, parity, revision gates atau metrik penelitian (3.414303ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 41.820095
+✔ plan fixed HF only: six dense, six rerank pairs, one explicit sparse diagnostic (0.592415ms)
+✔ invoke auth/TLS route/no redirects, vectors valid; secrets and unknown cost retained safely (13.439219ms)
+ja-query: HTTP 422, HTTP_ERROR
+rerank-ja-time: HTTP 422, HTTP_ERROR
+✔ runner stops failed operations, retains 13 slots and rejects replay; no retry or fallback (10.207691ms)
+✔ 429 and timeout are single attempts; unsupported sparse is not claimed as valid (3.159092ms)
+✔ pair diagnostic uses Transformers text/text_pair and input-order mapping; no fake ranking IDs (0.550025ms)
+✔ outer HF classification batch maps to IDs without an extra paid call (0.628503ms)
+pair-en-0: HTTP 200, SHAPE_VALID
+pair-en-1: HTTP 200, SHAPE_VALID
+pair-id-0: HTTP 200, SHAPE_VALID
+pair-id-1: HTTP 200, SHAPE_VALID
+✔ continuation reanalyzes saved JA offline, spends only four slots and cannot replay (6.492583ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 38.48397
+Snapshot historis INF-01 v1/v2 valid: audit/keputusan sebelum smoke (0 calls pada snapshot tersebut). Capture aktual diperiksa terpisah.
+Capture INF-01 v3 valid: 13 POST unik, 0 retry; dense/pair rerank valid, sparse belum terbukti; freeze tetap diblokir.
+
+> kotoba-hub-rag@0.1.0 data:test
+> node tools/data-01/audit.test.mjs && node tools/data-01/seed-audit.test.mjs
+
+✔ published bilingual snapshot retains canonical Japanese and holds unapproved candidates (7.648808ms)
+✔ unpublished or unsupported ancestors cannot expose published descendants (0.450367ms)
+✔ stale English ancestor or owner is excluded; stale Indonesian is never relabelled fallback (0.295305ms)
+✔ standalone group, level mismatch and unpublished skills stay outside lesson corpus (0.2603ms)
+✔ nested evaluator keys, learner fields and comprehension answers are removed (0.168838ms)
+✔ identity and content checksum are stable under source row order and object key order (0.346623ms)
+✔ current locale requires published schema v2 and matching positive revisions (0.09565ms)
+✔ N4 reading keeps passage and translations while excluding canonical and localized checks (0.220074ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 14.125871
+✔ seed comparison accepts reading projection without treating removed answer checks as drift (1.566227ms)
+✔ wrong parent, unpublished ancestor, stale translation and content changes cannot pass seed evidence (1.183836ms)
+✔ multiple tracks are mapped explicitly and duplicate owner IDs fail (0.453553ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 6.649469
+
+> kotoba-hub-rag@0.1.0 ds:check
+> node --import tsx tools/ds-01/dataset.test.mjs && node --import tsx tools/ds-01/verify.mjs
+
+✔ 24 cases retain 32 children, quota, rejected requests and candidate eligibility (43.22083ms)
+✔ historical v3 corpus refresh preserves every domain input, judgment and reference from v1 (4.536433ms)
+✔ strict dataset schema rejects labels inserted into runtime payload and unknown evaluator fields (5.501398ms)
+✔ serialized HTTP requests stay identical when evaluation fields are replaced (4.491599ms)
+✔ repeated materialization assigns fresh envelope IDs/deadlines without altering fixed input or corpus (0.287301ms)
+✔ both onboarding children keep fixed profiles even after expected rejection (0.248607ms)
+✔ quota drift, duplicate IDs, profile drift and relabelled invalid input are rejected (12.043154ms)
+✔ nonexistent, duplicate, wrong-locale and wrong-skill qrels are rejected (6.739688ms)
+✔ main split rejects reused IDs, semantic family and normalized payload across renamed cases (4.118697ms)
+✔ scores inconsistent with approved policy and unjudged evidence silently zeroed are rejected (16.181378ms)
+✔ actual API rejects all three invalid children in every mode before entering RAG service (181.027891ms)
+✔ approved v3 amendment changes only version/corpus binding and preserves v2 case review and evidence content (18.584037ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 301.445811
+{
+  "task": "DS-01",
+  "status": "OFFLINE_CANDIDATE_VERIFIED_NOT_FROZEN",
+  "node": "v24.22.1",
+  "manifestSha256": "3b854a4c973a77bd6ce9a81b2605aaa35aad6ce61f5d9916c25089b2713f68d7",
+  "audit": {
+    "cases": 24,
+    "children": 32,
+    "cells": {
+      "PRACTICE_GENERATION/SIMPLE": 2,
+      "PRACTICE_GENERATION/COMPLEX": 2,
+      "PRACTICE_GENERATION/AMBIGUOUS": 2,
+      "PRACTICE_GENERATION/EXTREME": 2,
+      "ANSWER_EVALUATION/SIMPLE": 2,
+      "ANSWER_EVALUATION/COMPLEX": 2,
+      "ANSWER_EVALUATION/AMBIGUOUS": 2,
+      "ANSWER_EVALUATION/EXTREME": 2,
+      "ONBOARDING/SIMPLE": 2,
+      "ONBOARDING/COMPLEX": 2,
+      "ONBOARDING/AMBIGUOUS": 2,
+      "ONBOARDING/EXTREME": 2
+    },
+    "levels": {
+      "JLPT_N5": 18,
+      "JLPT_N4": 6
+    },
+    "locales": {
+      "en": 12,
+      "id": 12
+    },
+    "cross": {
+      "PRACTICE_GENERATION/SIMPLE/JLPT_N5/en": 1,
+      "PRACTICE_GENERATION/SIMPLE/JLPT_N5/id": 1,
+      "PRACTICE_GENERATION/COMPLEX/JLPT_N5/en": 1,
+      "PRACTICE_GENERATION/COMPLEX/JLPT_N4/id": 1,
+      "PRACTICE_GENERATION/AMBIGUOUS/JLPT_N4/en": 1,
+      "PRACTICE_GENERATION/AMBIGUOUS/JLPT_N5/id": 1,
+      "PRACTICE_GENERATION/EXTREME/JLPT_N5/en": 1,
+      "PRACTICE_GENERATION/EXTREME/JLPT_N5/id": 1,
+      "ANSWER_EVALUATION/SIMPLE/JLPT_N5/en": 1,
+      "ANSWER_EVALUATION/SIMPLE/JLPT_N5/id": 1,
+      "ANSWER_EVALUATION/COMPLEX/JLPT_N5/en": 1,
+      "ANSWER_EVALUATION/COMPLEX/JLPT_N4/id": 1,
+      "ANSWER_EVALUATION/AMBIGUOUS/JLPT_N4/en": 1,
+      "ANSWER_EVALUATION/AMBIGUOUS/JLPT_N5/id": 1,
+      "ANSWER_EVALUATION/EXTREME/JLPT_N5/en": 1,
+      "ANSWER_EVALUATION/EXTREME/JLPT_N5/id": 1,
+      "ONBOARDING/SIMPLE/JLPT_N5/en": 1,
+      "ONBOARDING/SIMPLE/JLPT_N5/id": 1,
+      "ONBOARDING/COMPLEX/JLPT_N5/en": 1,
+      "ONBOARDING/COMPLEX/JLPT_N4/id": 1,
+      "ONBOARDING/AMBIGUOUS/JLPT_N4/en": 1,
+      "ONBOARDING/AMBIGUOUS/JLPT_N5/id": 1,
+      "ONBOARDING/EXTREME/JLPT_N5/en": 1,
+      "ONBOARDING/EXTREME/JLPT_N5/id": 1
+    },
+    "routes": {
+      "FAST": 12,
+      "DEEP": 17,
+      "NONE": 3
+    },
+    "rejectionParents": 2,
+    "rejectionChildren": 3,
+    "primaryCandidates": 22,
+    "plannedAllRequestErrorFloor": 0.08333333333333333,
+    "plannedDomainSchemaSuccessCeiling": 0.9166666666666666
+  },
+  "split": {
+    "status": "DEFERRED_MAIN_ABSENT",
+    "reservedPilotFamilies": [
+      "copula-identity-negation",
+      "distal-demonstratives",
+      "embedded-quotation",
+      "invitation-suggestion",
+      "irregular-and-purpose",
+      "location-questions",
+      "morning-greetings",
+      "nominalization-questions",
+      "particles-object-companion-list",
+      "plain-negation",
+      "plain-present-past",
+      "polite-routines",
+      "possession",
+      "preference-ellipsis",
+      "proximal-demonstratives",
+      "purpose-motion",
+      "sentence-endings",
+      "time-place-particles"
+    ]
+  },
+  "humanReview": "APPROVED",
+  "humanReviewRecord": "research/datasets/ds-01-v4/review.json",
+  "finalQrels": "BLOCKED_PENDING_RESEARCHER_JUDGMENTS",
+  "mainOverlap": "NOT_VERIFIED_MAIN_ABSENT",
+  "providerCalls": 0,
+  "databaseWrites": 0,
+  "runtimeSchemaChecks": 96,
+  "allRequestReliability": {
+    "pilotExpectedRejectionFloor": 0.08333333333333333,
+    "pilotDomainSchemaSuccessCeiling": 0.9166666666666666,
+    "mainCases": 120,
+    "mainRepetitions": 5,
+    "mainMaxRejectionCasesForErrorCeiling": 2,
+    "mainMaxRejectionCasesForDomainSchemaSuccess": 1,
+    "caveat": "Batas ideal bila tidak ada failure tambahan; error-envelope JSON valid bukan domain-schema pass. Komposisi main ditentukan DS-02 sebelum freeze."
+  }
+}
+
+
+> kotoba-hub-rag@0.1.0 ds02:test
+> node --import tsx tools/ds-02/dataset.test.mjs
+
+✔ actual 120 authored cases preserve every quota and 2400 internal/HTTP validations (191.971676ms)
+✔ schema rejects evaluator poison fields, duplicate case identity and child reordering (97.970265ms)
+✔ qrels reject unknown sources, unmapped IDs and wrong locale/skill hard filters (12.085524ms)
+✔ pilot topic reuse is caught even after IDs/family/signatures have been renamed (1.19594ms)
+✔ labels and evaluator references never change materialized runtime requests (6.013371ms)
+✔ onboarding recommendation remains fixed when normalization note changes (1.996035ms)
+✔ grading applies meaning caps and rejects corrupted score labels (31.672257ms)
+✔ 360 parent output reviews cover 36 strata with mode-paired repetition; tampering rejected (7.112729ms)
+✔ review gate needs 120 decisions, exact content bindings, reviewer identity and design approval (10.698064ms)
+✔ family audit exposes overlapping lesson tuples and identical child projections (1.007124ms)
+✔ SHA verification rejects an immutable input changed after binding (2.225826ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 368.116661
+
+> kotoba-hub-rag@0.1.0 ds02:check
+> node --import tsx tools/ds-02/verify.mjs
+
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Stale binding: research/datasets/ds-02-v1/quota-decision.json
++ actual - expected
+
++ 'fa681691b2cbb70ed1fbb8f21e5b4ea0112ed9aaaa976681627be9f75ad46345'
+- 'f83f9cccaee262f13a172acd9a8a2ffbc88a1c11cf7b35c80c4a4c31e1e6b439'
+
+    at verifyBindings (file:///home/user/Testing/kotoba-hub-rag/tools/ds-02/dataset.mjs:427:12)
+    at async verify (file:///home/user/Testing/kotoba-hub-rag/tools/ds-02/verify.mjs:95:3)
+    at async file:///home/user/Testing/kotoba-hub-rag/tools/ds-02/verify.mjs:133:18 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 'fa681691b2cbb70ed1fbb8f21e5b4ea0112ed9aaaa976681627be9f75ad46345',
+  expected: 'f83f9cccaee262f13a172acd9a8a2ffbc88a1c11cf7b35c80c4a4c31e1e6b439',
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.22.1

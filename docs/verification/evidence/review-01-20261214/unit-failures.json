@@ -1,0 +1,171 @@
+{
+  "tests": 1051,
+  "pass": 1019,
+  "fail": 32,
+  "groups": {
+    "eslint.config.mjs": 24,
+    "tools/eval-02/realignment.ts": 8
+  },
+  "failures": [
+    {
+      "testLocation": "tests/unit/evaluation/calibration-cli.test.ts:1:662",
+      "name": "Calibration CLI reconstructs judge ratings, binds frozen human source and retains 72/96 schedule (67.486276ms)",
+      "binding": "eslint.config.mjs"
+    },
+    {
+      "testLocation": "tests/unit/evaluation/calibration.test.ts:1:9352",
+      "name": "EVAL02 actual DS01 v4 preparation retains all24 cases/72 parents/96 children with private mapping (8.097324ms)",
+      "binding": "eslint.config.mjs"
+    },
+    {
+      "testLocation": "tests/unit/evaluation/calibration.test.ts:1:11472",
+      "name": "EVAL02 CLI computes synthetic ICC but rejects main data, stale bindings and overwrites (162.052489ms)",
+      "binding": "eslint.config.mjs"
+    },
+    {
+      "testLocation": "tests/unit/evaluation/human-rating.test.ts:1:1204",
+      "name": "Human import validates synthetic assessments and preserves all unavailable slots (73.777161ms)",
+      "binding": "eslint.config.mjs"
+    },
+    {
+      "testLocation": "tests/unit/evaluation/human-rating.test.ts:1:1797",
+      "name": "Human import rejects missing freeze identity, altered packet/order and extra metadata (65.49537ms)",
+      "binding": "eslint.config.mjs"
+    },
+    {
+      "testLocation": "tests/unit/evaluation/human-rating.test.ts:1:2374",
+      "name": "Human import rejects invalid anchors, claim counts, pointers and evidence references (39.624187ms)",
+      "binding": "eslint.config.mjs"
+    },
+    {
+      "testLocation": "tests/unit/evaluation/human-rating.test.ts:1:3145",
+      "name": "Unavailable outputs cannot acquire invented human semantic scores (46.501466ms)",
+      "binding": "eslint.config.mjs"
+    },
+    {
+      "testLocation": "tests/unit/evaluation/judge.test.ts:1:4029",
+      "name": "Export creates isolated task folders, operator template and strict schema without API dispatch (70.8421ms)",
+      "binding": "eslint.config.mjs"
+    },
+    {
+      "testLocation": "tests/unit/evaluation/judge.test.ts:1:5090",
+      "name": "Valid manual submission produces ratings for all96 slots with unknown cost/calls preserved (67.660744ms)",
+      "binding": "eslint.config.mjs"
+    },
+    {
+      "testLocation": "tests/unit/evaluation/judge.test.ts:1:6153",
+      "name": "Invalid assessment remains recorded with raw response and no semantic zero (39.902059ms)",
+      "binding": "eslint.config.mjs"
+    },
+    {
+      "testLocation": "tests/unit/evaluation/judge.test.ts:1:6850",
+      "name": "Wrong/duplicate tasks, reused sessions, wrong model and inconsistent attestations are rejected (42.424495ms)",
+      "binding": "eslint.config.mjs"
+    },
+    {
+      "testLocation": "tests/unit/evaluation/judge.test.ts:1:7979",
+      "name": "Failure/unknown/not-executed sessions remain in report and cannot become success ratings (39.142351ms)",
+      "binding": "eslint.config.mjs"
+    },
+    {
+      "testLocation": "tests/unit/evaluation/judge.test.ts:1:8759",
+      "name": "Task export tampering is rejected while human sheet edits remain separate from judge import (38.443346ms)",
+      "binding": "eslint.config.mjs"
+    },
+    {
+      "testLocation": "tests/unit/evaluation/packets.test.ts:1:400",
+      "name": "Packets preserve all72 parents/96 slots while exposing only three synthetic successes to judge (78.60835ms)",
+      "binding": "eslint.config.mjs"
+    },
+    {
+      "testLocation": "tests/unit/evaluation/packets.test.ts:1:2320",
+      "name": "Selected context must be actual transcript evidence and is forbidden for LLM_ONLY (46.342757ms)",
+      "binding": "eslint.config.mjs"
+    },
+    {
+      "testLocation": "tests/unit/evaluation/packets.test.ts:1:3319",
+      "name": "Failure/expected rejection produce no judge packets and share unavailable human presentation (81.482728ms)",
+      "binding": "eslint.config.mjs"
+    },
+    {
+      "testLocation": "tests/unit/evaluation/packets.test.ts:1:4812",
+      "name": "Packet export writes private files and portable reviewer files exclusively with checksums (42.445324ms)",
+      "binding": "eslint.config.mjs"
+    },
+    {
+      "testLocation": "tests/unit/evaluation/rating-impact.test.ts:1:5270",
+      "name": "impact join keeps96 slots, preloads only compatible ratings and never imports pending claims (66.687212ms)",
+      "binding": "tools/eval-02/realignment.ts"
+    },
+    {
+      "testLocation": "tests/unit/evaluation/rating-impact.test.ts:1:6406",
+      "name": "pending actions and missing global signoff cannot become a reviewed human sheet (78.924045ms)",
+      "binding": "tools/eval-02/realignment.ts"
+    },
+    {
+      "testLocation": "tests/unit/evaluation/rating-impact.test.ts:1:7208",
+      "name": "explicit human confirmation carries scores and claims with provenance, without faking freeze (45.710227ms)",
+      "binding": "tools/eval-02/realignment.ts"
+    },
+    {
+      "testLocation": "tests/unit/evaluation/rating-impact.test.ts:1:8327",
+      "name": "REVISE cannot be approved unchanged or fixed by renaming claim IDs (40.739235ms)",
+      "binding": "tools/eval-02/realignment.ts"
+    },
+    {
+      "testLocation": "tests/unit/evaluation/realignment.test.ts:1:2173",
+      "name": "v2 creates fresh unscored human/judge pairs with all72 parents/96 slots retained (72.487705ms)",
+      "binding": "tools/eval-02/realignment.ts"
+    },
+    {
+      "testLocation": "tests/unit/evaluation/realignment.test.ts:1:3660",
+      "name": "v2 refuses an observed cohort not bound to the preparation plan (44.54265ms)",
+      "binding": "tools/eval-02/realignment.ts"
+    },
+    {
+      "testLocation": "tests/unit/evaluation/realignment.test.ts:1:3881",
+      "name": "v2 request hashes prevent reuse of v1 assessments (40.338071ms)",
+      "binding": "tools/eval-02/realignment.ts"
+    },
+    {
+      "testLocation": "tests/unit/evaluation/realignment.test.ts:1:4675",
+      "name": "v2 writer gives both raters identical rubric/guide and protects an existing bundle (39.812942ms)",
+      "binding": "tools/eval-02/realignment.ts"
+    },
+    {
+      "testLocation": "tests/unit/experiments/harness.test.ts:1:2426",
+      "name": "EXP-00 planner covers 72 parents/96 slots, six balanced orders, stable IDs and isolated runtime payloads (6.173485ms)",
+      "binding": "eslint.config.mjs"
+    },
+    {
+      "testLocation": "tests/unit/experiments/harness.test.ts:1:3722",
+      "name": "Immutable plan rejects overwrite, options, schedule and binding tampering (9.696482ms)",
+      "binding": "eslint.config.mjs"
+    },
+    {
+      "testLocation": "tests/unit/experiments/harness.test.ts:1:4471",
+      "name": "Full offline HTTP schedule retains outcomes, transcripts and all EVAL-02 slots; resume dispatches zero (101.42185ms)",
+      "binding": "eslint.config.mjs"
+    },
+    {
+      "testLocation": "tests/unit/experiments/harness.test.ts:1:10066",
+      "name": "Crash/transport uncertainty never resends started slots and remains UNKNOWN instead of NOT_EXECUTED (1.959346ms)",
+      "binding": "eslint.config.mjs"
+    },
+    {
+      "testLocation": "tests/unit/experiments/harness.test.ts:1:11744",
+      "name": "Missing runner completion with admitted in-flight execution remains UNKNOWN and retains its identity (1.935401ms)",
+      "binding": "eslint.config.mjs"
+    },
+    {
+      "testLocation": "tests/unit/experiments/harness.test.ts:1:13211",
+      "name": "Explicit targets bind each corpus independently, and an unconfigured observed run is rejected before dispatch (2.255884ms)",
+      "binding": "eslint.config.mjs"
+    },
+    {
+      "testLocation": "tests/unit/experiments/harness.test.ts:1:14855",
+      "name": "Multi-ledger export deduplicates no calls and rejects duplicate ledger handles (1.984033ms)",
+      "binding": "eslint.config.mjs"
+    }
+  ]
+}

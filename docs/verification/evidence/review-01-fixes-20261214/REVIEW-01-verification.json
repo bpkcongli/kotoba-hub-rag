@@ -1,0 +1,342 @@
+{
+  "schema_version": "review-01-verification-v1",
+  "task": "REVIEW-01",
+  "recorded_at": "2026-12-14T03:37:14Z",
+  "timezone": "Asia/Jakarta",
+  "reviewed_commit": "01ad22b544f03ba8a66e09232ce00ed9c32abbef",
+  "initial_tracked_working_tree_clean": true,
+  "untracked_user_documents_preserved": true,
+  "status": "REQUIRES_CHANGES",
+  "review_performed": true,
+  "acceptance_complete": false,
+  "reviewer": "Codex with three read-only subagents; technical review, not independent human validation",
+  "authorized_writes": [
+    "docs/verification/REVIEW-01-final-readiness.md",
+    "docs/verification/REVIEW-01-verification.json",
+    "docs/verification/evidence/review-01-20261214/",
+    "TASK_BREAKDOWN.md: REVIEW-01 row only"
+  ],
+  "implementation_changed": false,
+  "research_artifacts_changed": false,
+  "paid_provider_calls": 0,
+  "database_writes": 0,
+  "main_run_executed": false,
+  "experiment_frozen": false,
+  "main_execution_authorized": false,
+  "toolchain": {
+    "node": "24.22.1",
+    "npm": "11.19.1",
+    "pinned_node": "24.22.3",
+    "pinned_node_tested": false,
+    "environment": "Initial sandbox blocks fixture loopback/spawn; full suite repeated with allowed local fixtures and mocked providers."
+  },
+  "findings": [
+    {
+      "id": "R01-01",
+      "severity": "P1",
+      "status": "OPEN",
+      "title": "Active consumer bindings block EVAL-01/EVAL-02 and EXP-00",
+      "locations": [
+        "research/evaluation/eval-01-v1/manifest.json:27",
+        "research/evaluation/eval-02-v1/manifest.json:28",
+        "tools/eval-02/package.ts:34",
+        "tools/exp-00/plan.ts:167"
+      ],
+      "active_mismatches": 3,
+      "unit_failures": 24,
+      "evidence": [
+        "docs/verification/evidence/review-01-20261214/binding-audit.json",
+        "docs/verification/evidence/review-01-20261214/eval01-verify.log",
+        "docs/verification/evidence/review-01-20261214/eval02-verify.log",
+        "docs/verification/evidence/review-01-20261214/exp-verify.log"
+      ]
+    },
+    {
+      "id": "R01-02",
+      "severity": "P1",
+      "status": "OPEN_PREVIOUSLY_DISCLOSED_DRIFT_NOT_YET_RESOLVED_FOR_CURRENT_CONSUMER",
+      "title": "Full v2 frozen instrument verification remains blocked despite identical numeric replay",
+      "locations": [
+        "research/evaluation/eval-02-v2/manifest.json:14",
+        "tools/eval-02/realignment.ts:110",
+        "tools/eval-02/v2-workflow.ts:305",
+        "artifacts/eval-02/eval02b-v2-human-frozen-final-20261213/freeze.json:60"
+      ],
+      "preparation_mismatches": 6,
+      "frozen_file_mismatches": 1,
+      "unit_failures": 8,
+      "numeric_replay": "IDENTICAL_NOT_FULL_CHAIN_VERIFICATION",
+      "evidence": [
+        "docs/verification/evidence/review-01-20261214/binding-audit.json",
+        "docs/verification/evidence/review-01-20261214/eval-replay.json",
+        "docs/verification/evidence/review-01-20261214/unit-failures.json"
+      ]
+    },
+    {
+      "id": "R01-03",
+      "severity": "P2",
+      "status": "OPEN",
+      "title": "Referenced EVAL-02 closure verification evidence is missing",
+      "location": "docs/research/EVAL-02-closure.md:100",
+      "missing_path": "research/evaluation/eval-02-closure-20261213/verification.json",
+      "observed_error": "ENOENT",
+      "evidence": ["docs/verification/evidence/review-01-20261214/binding-audit.json"]
+    }
+  ],
+  "checks": [
+    {
+      "command": "node --import tsx --test --test-concurrency=4 'tests/unit/**/*.test.ts'",
+      "node": "24.22.1",
+      "environment": "LOCAL_FIXTURES_ALLOWED_PROVIDERS_MOCKED",
+      "exit_code": 1,
+      "tests": 1051,
+      "passed": 1019,
+      "failed": 32,
+      "cancelled": 0,
+      "skipped": 0,
+      "failure_causes": { "eslint.config.mjs": 24, "tools/eval-02/realignment.ts": 8 },
+      "log": "docs/verification/evidence/review-01-20261214/unit-local-fixtures.log"
+    },
+    {
+      "command": "node --import tsx --test --test-concurrency=4 'tests/unit/**/*.test.ts'",
+      "environment": "INITIAL_SANDBOX",
+      "exit_code": 1,
+      "result": "LIMITED_BY_EPERM_LOOPBACK_AND_CHILD_PROCESS",
+      "reported_file_units": 66,
+      "passed_file_units": 48,
+      "failed_file_units": 18,
+      "log": "docs/verification/evidence/review-01-20261214/unit.log",
+      "superseded_for_runtime_conclusions": true
+    },
+    {
+      "command": "npm run ds02:v2:check",
+      "exit_code": 0,
+      "cases": 120,
+      "child_operations": 160,
+      "qrels_judgments": 6347,
+      "bindings_checked": 322,
+      "offline_internal_and_http_validations": 2400,
+      "approved_cases": 120,
+      "log": "docs/verification/evidence/review-01-20261214/ds02-v2-check.log"
+    },
+    {
+      "command": "node --import tsx tools/eval-01/verify.mjs",
+      "exit_code": 1,
+      "cause": "R01-01",
+      "log": "docs/verification/evidence/review-01-20261214/eval01-verify.log"
+    },
+    {
+      "command": "npm run eval02:verify",
+      "exit_code": 1,
+      "cause": "R01-01",
+      "log": "docs/verification/evidence/review-01-20261214/eval02-verify.log"
+    },
+    {
+      "command": "npm run exp:verify",
+      "exit_code": 1,
+      "cause": "R01-01",
+      "log": "docs/verification/evidence/review-01-20261214/exp-verify.log"
+    },
+    {
+      "command": "npm run architecture:check",
+      "exit_code": 0,
+      "log": "docs/verification/evidence/review-01-20261214/architecture.log"
+    },
+    {
+      "command": "npm run contracts:check",
+      "exit_code": 0,
+      "log": "docs/verification/evidence/review-01-20261214/contracts.log"
+    },
+    {
+      "command": "npm run typecheck",
+      "exit_code": 0,
+      "log": "docs/verification/evidence/review-01-20261214/typecheck.log"
+    },
+    {
+      "command": "npm run lint",
+      "exit_code": 0,
+      "log": "docs/verification/evidence/review-01-20261214/lint.log"
+    },
+    {
+      "command": "npm run build",
+      "exit_code": 0,
+      "log": "docs/verification/evidence/review-01-20261214/build.log"
+    },
+    {
+      "command": "npm run check",
+      "exit_code": 1,
+      "cause": "Previously documented historical DS-02 v1 binding mismatch at quota-decision.json; later command stages not reached",
+      "log": "docs/verification/evidence/review-01-20261214/project-check.log"
+    },
+    {
+      "command": "npm run format:check",
+      "exit_code": 1,
+      "cause": "Existing .github/modernize/.runtime/agent-hooks/guardModernizeDelegation.mjs formatting; not modified",
+      "log": "docs/verification/evidence/review-01-20261214/format-global.log"
+    },
+    {
+      "command": "node docs/verification/evidence/review-01-20261214/binding-audit.mjs",
+      "exit_code": 0,
+      "meaning": "Audit recorded; mismatches are explicit failures, not bypassed",
+      "summary": [
+        { "role": "ACTIVE_DS01", "checked": 49, "mismatches": 0 },
+        { "role": "ACCEPTED_DS02", "checked": 322, "mismatches": 0 },
+        { "role": "ACTIVE_EVAL01", "checked": 44, "mismatches": 1 },
+        { "role": "ACTIVE_EVAL02_CONSUMER", "checked": 78, "mismatches": 2 },
+        { "role": "HISTORICAL_V2_PREPARATION", "checked": 19, "mismatches": 6 },
+        { "role": "HISTORICAL_V2_FROZEN", "checked": 19, "mismatches": 1 },
+        { "role": "CURRENT_EVAL_CLOSURE", "checked": 20, "mismatches": 0 },
+        { "role": "CURRENT_EVAL_ACCEPTANCE", "checked": 7, "mismatches": 0 }
+      ],
+      "missing_closure_evidence": true,
+      "output": "docs/verification/evidence/review-01-20261214/binding-audit.json"
+    },
+    {
+      "command": "node --import tsx docs/verification/evidence/review-01-20261214/pilot-replay.mjs",
+      "exit_code": 0,
+      "scope": "Historical assertions imported without the trailing writeFile block; raw accounting replay",
+      "unique_requests": 192,
+      "unique_attempts": 418,
+      "initial_pairs_equal_per_cohort": 29,
+      "deep_and_rerank_bijections_per_cohort": 17,
+      "subtotal_usd_by_cohort": { "discovery": "0.51596929", "validation": "0.31747918" },
+      "total_online_cost_usd": null,
+      "retained_discovery_failure": "pilot-007:SINGLE_STAGE:1/generate SOURCE_LANGUAGE_INVALID",
+      "output": "docs/verification/evidence/review-01-20261214/pilot-replay.log"
+    },
+    {
+      "command": "node --import tsx docs/verification/evidence/review-01-20261214/eval-replay.mts",
+      "exit_code": 0,
+      "meaning": "Finished recording both numeric success and frozen verification failure",
+      "comparisons": {
+        "parentQ": "IDENTICAL",
+        "groups": "IDENTICAL",
+        "differences": "IDENTICAL",
+        "subgroups": "IDENTICAL",
+        "disagreementSummary": "IDENTICAL"
+      },
+      "frozen_verification": {
+        "status": "FAIL",
+        "error": "Binding EVAL-02 berubah: eslint.config.mjs"
+      },
+      "complete_pairs": 45,
+      "complete_cases": 15,
+      "icc_q": 0.8651188281409237,
+      "ci95": [0.7607678130144411, 0.9401618730123459],
+      "bootstrap_replicates": 10000,
+      "output": "docs/verification/evidence/review-01-20261214/eval-replay.json"
+    },
+    {
+      "command": "node --import tsx docs/verification/evidence/review-01-20261214/mode-probe.mts",
+      "exit_code": 0,
+      "fixture_cases": 16,
+      "modes_per_case": 3,
+      "evidence": "EMPTY_SAME_ACROSS_MODES",
+      "scope": "Pure serializer/planner/strict validator; not production rubric retrieval",
+      "provider_calls": 0,
+      "output": "docs/verification/evidence/review-01-20261214/mode-probe.json"
+    },
+    {
+      "command": "prettier --ignore-path /dev/null --check explicit REVIEW-01 report/evidence files",
+      "exit_code": 0,
+      "log": "docs/verification/evidence/review-01-20261214/report-format.log"
+    },
+    { "command": "git diff --check", "exit_code": 0 },
+    {
+      "command": "Read-only report links and implementation/research source hashes audit",
+      "exit_code": 0,
+      "output": "docs/verification/evidence/review-01-20261214/artifact-checks.json"
+    }
+  ],
+  "handoff": {
+    "dataset": "ACCEPTED_DS02_V2_QRELS_R1_NOT_FROZEN",
+    "review_schedule": {
+      "parents": 360,
+      "child_slots": 480,
+      "strata": 36,
+      "status": "BOUND_TO_ACTUAL_DATASET_NO_MAIN_RATINGS"
+    },
+    "judge": "EVAL02_V2_ACCEPTED_PILOT_CALIBRATION_WITH_LIMITS_CURRENT_CONSUMER_BLOCKED",
+    "manual_fallback": {
+      "activated_for_pilot_q": false,
+      "capacity_confirmed": false,
+      "seconds_per_child": null,
+      "total_hours": null
+    },
+    "component_icc": {
+      "defined": 15,
+      "meets_075": 9,
+      "below_075": 6,
+      "ne_or_na": 13,
+      "ci_withheld": 6
+    },
+    "pending_exp02": [
+      "Primary eligibility/estimand and family analysis",
+      "Nonparametric effect equivalence, paired diagnostics, missing and Holm families",
+      "Treatment of low/NE component ICC and manual capacity if selected",
+      "Explicit main runner/evaluator v2 consumers and actual sample binding",
+      "Adopt selected router config; pin provider/model/revision/schema/corpus/index/retry/cache/pricing",
+      "Immutable freeze manifest, actual environment and separate paid scope/budget"
+    ]
+  },
+  "limitations": [
+    "Read-only technical review and offline replay, no new independent human ratings.",
+    "No fresh production Qdrant/index or served model/revision probe; real retrieval evidence comes from archived pilot.",
+    "No new inference, public deployment or main execution.",
+    "Source tests use fixtures; passing them does not prove main semantic quality or production reliability.",
+    "Historical drift is kept separate from current acceptance and current consumer readiness."
+  ],
+  "source_bindings": {
+    "research/datasets/ds-02-v2/acceptance-20261214/decision.json": "298f784f63cc9d556a0af5a5938a82da807cac0a90444bcae6b3b5521e31bf7d",
+    "research/datasets/ds-02-v2/main.json": "2c424e92063ffa27f8c4d9df9b38e0540b4f33a789711417a81b00532e3a67cd",
+    "research/datasets/ds-02-v2/review.json": "d4f22f2174d9979ce4fcfd6c6b147867372e2f34ecda51562e8da2d53039c45e",
+    "research/datasets/ds-02-v2/human-review-plan.json": "03505abdedaaaeabc2150fd26604b055f6e57627f4a258f4ccf79649c6d4a4e9",
+    "research/evaluation/eval-02-closure-20261213/closure.json": "ea6135ad28a59bbef0bf57e5ba6a40614df5985c8174aa2332b1cd34211d854d",
+    "research/evaluation/eval-02-v2/acceptance-20261213/decision.json": "42a4b034a12b2e8df17913bd8b19d3674986895b6d7bd1111efe97d2fa870280",
+    "research/experiments/exp-01-f4-v2/calibration-final-acceptance-20261212.json": "bd6f083d288ecfbc97947df0d1c4ca7aa7116a6cf74fdf7751aa351f8ffa0437",
+    "research/experiments/exp-01-f4-v2/calibration-results-20261212.json": "21929037ffb9eb550e0fe8b511c05fb6323244694a17211f44ebf1d6ffadb79f",
+    "research/protocol-v1/manifest.template.json": "079bd1193d4fe240b493e628799f0aefc4704865cb04ce4d04860ea4708fabde",
+    "src/modules/rag/infrastructure/di/index.ts": "e4e9d9213555601a7ca47a7c69304f69281b1db2d2635944f985b1a76a15d49d",
+    "src/modules/rag/application/generation/input.ts": "6a9f309b9994a1a09efaf47736d1a9a5747a36cf3b5165f13b2dca30a9bc6d9d",
+    "src/modules/rag/application/pipelines/adaptive.ts": "f43546cc66a4ace7d02c62693757b984e171e216446f1d9e2fe7949de9810e92",
+    "src/modules/rag/application/generation/generator.ts": "7b083029097af338ccbb608a2232543a022f369f3a306e0dc634d1f3e9389578",
+    "src/modules/rag/application/generation/schema.ts": "8159ecb21f98adbe0d3dcbc94722fb85b9cb3acced70b4eb5c48425f580cff1e",
+    "tools/eval-01/verify.mjs": "8f5407a38d701f8d5bc3e14c5e821252be0ab8936326578612e67b492b8aec71",
+    "tools/eval-02/package.ts": "ffd86b21170bcc2981b5fbb598c812aefa0c864a858a0bda4a8a82b3aed46778",
+    "tools/eval-02/v2-workflow.ts": "ff6ddc23d2e10ae81617d9ccdcdca37aba20fc380b0e7a1c472916059dcd10cb",
+    "tools/exp-00/plan.ts": "6d017d6302e9f3523aa70dc1601e3bff8091abab35016ec411d2eafdb60456f9",
+    "tools/exp-00/export.ts": "76b166400545a2bfb115b79bc31b18fcc8d432decf7401c875e50c71eef8f941",
+    "src/modules/observability/application/aggregation.ts": "fda64111d98a803e879f03edcd38123e02b7bad9e7763248b0366ffd6ea2eab0",
+    "docs/verification/REVIEW-01-final-readiness.md": "c7b07f1829a1a455a324781564b595da1fe639e9ce56c933c8cf2cc1d2c37301",
+    "TASK_BREAKDOWN.md": "af4d1e3d12ea6cfbd23d6463050cd150a6fe6cd54f435e11ed74929eb4734cca"
+  },
+  "evidence_files": {
+    "docs/verification/evidence/review-01-20261214/accounting-direct.log": "de6ee8d8d51352570402f3350b3367e68862a7ba2d8917f90a71eb516658dc1d",
+    "docs/verification/evidence/review-01-20261214/accounting-targeted.log": "4ff515941682371c6b7a077474d0339ad42c380d11ca87007c694e9519248ee0",
+    "docs/verification/evidence/review-01-20261214/architecture.log": "f45b5dbca978d3b1a45907c4848f5e750c2ea7650d2a51acdaa4f39542c4edab",
+    "docs/verification/evidence/review-01-20261214/artifact-checks.json": "5f60117eae3af0eecd21bbdc5cd30feeaa2fa2ff53bc86c54346f1a215f15224",
+    "docs/verification/evidence/review-01-20261214/binding-audit.json": "112c9e1818c631291f3eec4aaf099a86d9a6ad947363a83adcaf6b9af8e0fc76",
+    "docs/verification/evidence/review-01-20261214/binding-audit.mjs": "75620977980861359bed6b144ca721ee4f3390e757c24f072556bdc256cc246e",
+    "docs/verification/evidence/review-01-20261214/build.log": "98fc9f74af460e987965f00c13a0c385f47fde2189b2e8b9c275a7901a110bd2",
+    "docs/verification/evidence/review-01-20261214/contracts.log": "038f7a4022efe3cd7370df1729c089935f272f2f5177dc41508f990adacfe0b8",
+    "docs/verification/evidence/review-01-20261214/ds02-v2-check.log": "1fe3b895904971019a072a97b9d0d22cf36f92a21a8e0d3f5242672415880197",
+    "docs/verification/evidence/review-01-20261214/eval-replay.json": "169929cebf4b2eeb8e02de6371f151ce6ccbc063eb5e3174984625c9524ffa91",
+    "docs/verification/evidence/review-01-20261214/eval-replay.mts": "91fc298889f2ee026b7652daee17c26650c68a635aa22051b76daf18acad95e9",
+    "docs/verification/evidence/review-01-20261214/eval-replay.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/verification/evidence/review-01-20261214/eval01-verify.log": "6c166853952f980ce946e66be263e6a22eaf0fa4ddb93b9541a7dcf5a1b77371",
+    "docs/verification/evidence/review-01-20261214/eval02-verify.log": "1d1a22a120af1b07d79fa1b10d6e7cf6a58ab601668ee2012077c554d4b427d0",
+    "docs/verification/evidence/review-01-20261214/exp-verify.log": "35807c5c29459d688344d31a4a4d83f02c8034ff01617b67e6dfe568d0628004",
+    "docs/verification/evidence/review-01-20261214/format-global.log": "7a3b38010ac10b2ceab0d0d4cc905942f014891c3a258ff0b8152020779c63ec",
+    "docs/verification/evidence/review-01-20261214/lint.log": "7a98bf6b182b66c2d94298ad79c4ae4046afbdae4d257ec332a000107d47f53f",
+    "docs/verification/evidence/review-01-20261214/mode-probe.json": "e712ce2a0ef6c849e3b87600252fb5b60086fdcb19f7ef14da5fca6874188585",
+    "docs/verification/evidence/review-01-20261214/mode-probe.mts": "6f62f5f71b41215d689910c2ec2583e6ece0e3cac433cd21b9570c9ba3ac548b",
+    "docs/verification/evidence/review-01-20261214/pilot-replay.log": "11b5fb6d61848a76787ccef1e15512f3a6f9c58c1f9ccfccd2e1a3d3f2b26d53",
+    "docs/verification/evidence/review-01-20261214/pilot-replay.mjs": "f8393f14a051ad9243a912a6fe9def110548693e08c36735d6e2aa6bde0572df",
+    "docs/verification/evidence/review-01-20261214/project-check.log": "f207cfddac5c899162c60981b42e74ffc526cee5785b6a06000aaf0985f40363",
+    "docs/verification/evidence/review-01-20261214/report-format.log": "17aa973d3f004560237d9a95171210b0671deff23d61628eecf7322ff5938f20",
+    "docs/verification/evidence/review-01-20261214/typecheck.log": "15aad52618d9e2ed18984ff05780bdd0c217d5eb9254d51656da475b06c2c66c",
+    "docs/verification/evidence/review-01-20261214/unit-failures.json": "923b8f8ef0794060e3f8aac11409d5e93771227a00c792cd44ca82b4e1c357db",
+    "docs/verification/evidence/review-01-20261214/unit-local-fixtures.log": "73d0594e2ea155b979b8b3d6dfbabc1e5e1a04bda2400da859bee60229343b1a",
+    "docs/verification/evidence/review-01-20261214/unit.log": "dc158bd040bd3181012948897a3e97610b39880bb367697711857f1a953ea380"
+  }
+}

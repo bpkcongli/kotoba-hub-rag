@@ -3,16 +3,13 @@ import { createHash } from 'node:crypto';
 import { readFile, writeFile } from 'node:fs/promises';
 import { evaluateBatch } from '@eval/batch';
 import { evaluateRetrieval } from '@eval/retrieval';
+import { verifyConsumerBindings } from '@eval02/consumer-bindings';
 import { datasetValidator, directory, loadArtifacts } from '../ds-01/dataset.mjs';
 
 const root = 'research/evaluation/eval-01-v1';
 const json = async (path) => JSON.parse(await readFile(path, 'utf8'));
 const sha256 = (bytes) => createHash('sha256').update(bytes).digest('hex');
-const manifest = await json(`${root}/manifest.json`);
-
-for (const [path, expected] of Object.entries(manifest.files)) {
-  assert.equal(sha256(await readFile(path)), expected, `EVAL-01 binding changed: ${path}`);
-}
+await verifyConsumerBindings(`${root}/manifest.json`);
 
 const policy = await json(`${root}/metric-policy.json`);
 const applicability = await json(`${root}/applicability.json`);

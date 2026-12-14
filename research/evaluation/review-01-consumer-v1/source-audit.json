@@ -1,0 +1,95 @@
+{
+  "schemaVersion": "review-01-source-audit-v1",
+  "date": "2026-12-14",
+  "drift": [
+    {
+      "manifest": "research/evaluation/eval-01-v1/manifest.json",
+      "path": "research/datasets/ds-01-v4/manifest.json",
+      "historicalSha256": "ef45f0b2fe100c7d945bb37b9e962ab44f72c78567edf87405139a38421fc15c",
+      "preRepairSha256": "3b854a4c973a77bd6ce9a81b2605aaa35aad6ce61f5d9916c25089b2713f68d7",
+      "preRepairSnapshot": "research/evaluation/review-01-consumer-v1/baseline/research/datasets/ds-01-v4/manifest.json",
+      "historicalSourceRecovered": true,
+      "historicalCommit": "76aa26ccb5e99a41ded6b984ee5bc84db5741de2",
+      "historicalSnapshot": "research/evaluation/review-01-consumer-v1/historical/research/datasets/ds-01-v4/manifest.json",
+      "diff": "research/evaluation/review-01-consumer-v1/diffs/research__datasets__ds-01-v4__manifest.json.diff"
+    },
+    {
+      "manifest": "research/evaluation/eval-02-v1/manifest.json",
+      "path": "eslint.config.mjs",
+      "historicalSha256": "ddb0e713394c37a624d610b9a8a98f9c89eb8a01612305a211d124d6a00cdc86",
+      "preRepairSha256": "ee4f63504e6637a5ca9db6257a596dc4e3535b87b0d0e20b61bbdbc7f319c972",
+      "preRepairSnapshot": "research/evaluation/review-01-consumer-v1/baseline/eslint.config.mjs",
+      "historicalSourceRecovered": true,
+      "historicalCommit": "94e1b30fb0942cd1ab4f013b168460fa01b23334",
+      "historicalSnapshot": "research/evaluation/review-01-consumer-v1/historical/eslint.config.mjs",
+      "diff": "research/evaluation/review-01-consumer-v1/diffs/eslint.config.mjs.diff"
+    },
+    {
+      "manifest": "research/evaluation/eval-02-v1/manifest.json",
+      "path": "package.json",
+      "historicalSha256": "a806e4314e28c7d664c04f2a1039cc62f3d1707a103088f4e824833717c68fe8",
+      "preRepairSha256": "e6f568b5aa4dddc83d935b0a1aab6386e80b346e22eacf71b1395d2a9f2498db",
+      "preRepairSnapshot": "research/evaluation/review-01-consumer-v1/baseline/package.json",
+      "historicalSourceRecovered": true,
+      "historicalCommit": "94e1b30fb0942cd1ab4f013b168460fa01b23334",
+      "historicalSnapshot": "research/evaluation/review-01-consumer-v1/historical/package.json",
+      "diff": "research/evaluation/review-01-consumer-v1/diffs/package.json.diff"
+    },
+    {
+      "manifest": "research/evaluation/eval-02-v2/manifest.json",
+      "path": "tools/eval-02/realignment.ts",
+      "historicalSha256": "a06887fcfaca06fa6382c115fd56a627e11cc672ae048ba2216ea7743c2e0d45",
+      "preRepairSha256": "4e275dd1c9398a2194bce26cf8f65af6ebc5386e937fc5767611602aa1dfe534",
+      "preRepairSnapshot": "research/evaluation/review-01-consumer-v1/baseline/tools/eval-02/realignment.ts",
+      "historicalSourceRecovered": false
+    },
+    {
+      "manifest": "research/evaluation/eval-02-v2/manifest.json",
+      "path": "tests/unit/evaluation/realignment.test.ts",
+      "historicalSha256": "26d3cbc64141a96bad1dfebff4608ad6fdf13d12559a6c1d5bbd37e6b22b9d8b",
+      "preRepairSha256": "9230df2dec5e173841a89e8b032ac385b5057cd9cd2906349588438e0206428d",
+      "preRepairSnapshot": "research/evaluation/review-01-consumer-v1/baseline/tests/unit/evaluation/realignment.test.ts",
+      "historicalSourceRecovered": false
+    },
+    {
+      "manifest": "research/evaluation/eval-02-v2/manifest.json",
+      "path": "tools/eval-02/rating-impact.ts",
+      "historicalSha256": "c4f8ee14874d46d440ae0d04fb5475acba9b8562fea8185400ae27685d0024b0",
+      "preRepairSha256": "2fa7ae7f57fb59ffd1b87d498d7c0b358d95274f1028eb34f42b43e2f0c5e657",
+      "preRepairSnapshot": "research/evaluation/review-01-consumer-v1/baseline/tools/eval-02/rating-impact.ts",
+      "historicalSourceRecovered": false
+    },
+    {
+      "manifest": "research/evaluation/eval-02-v2/manifest.json",
+      "path": "tools/eval-02/rating-audit-workspace.ts",
+      "historicalSha256": "6b3d766d5e76d298b94dc9bc044c65b2458ae97df63358093a23fb47ba500a03",
+      "preRepairSha256": "63adfa076638d071a4e3273f58f490b71c1b12726064348f408a8ae920bacafd",
+      "preRepairSnapshot": "research/evaluation/review-01-consumer-v1/baseline/tools/eval-02/rating-audit-workspace.ts",
+      "historicalSourceRecovered": false
+    },
+    {
+      "manifest": "research/evaluation/eval-02-v2/manifest.json",
+      "path": "tools/eval-02/rating-audit-review.ts",
+      "historicalSha256": "26fc8e737b12df3ea0a6da3d2b6e258f41b7ff50752bf73301865e6b552df4c2",
+      "preRepairSha256": "dc686c3cf75b5f7ad9d16b2521ec9728488da28e2043adb83149524aa680d04c",
+      "preRepairSnapshot": "research/evaluation/review-01-consumer-v1/baseline/tools/eval-02/rating-audit-review.ts",
+      "historicalSourceRecovered": false
+    },
+    {
+      "manifest": "research/evaluation/eval-02-v2/manifest.json",
+      "path": "tests/unit/evaluation/rating-impact.test.ts",
+      "historicalSha256": "1d0579046993f55af0f337b631517e6e418f6ee2667fb3e39256c2a51d8d9dbc",
+      "preRepairSha256": "65da6e112cbe9c78eb3a3ce89a3afb2ff4e430e7bb9089cab078df8b0f31d5a4",
+      "preRepairSnapshot": "research/evaluation/review-01-consumer-v1/baseline/tests/unit/evaluation/rating-impact.test.ts",
+      "historicalSourceRecovered": false
+    },
+    {
+      "manifest": "artifacts/eval-02/eval02b-v2-human-frozen-final-20261213/freeze.json",
+      "path": "tools/eval-02/v2-workflow.ts",
+      "historicalSha256": "bdfc72f3dea0611e2338be0b000c211899a63b1a40f5f75eec66dc558f205570",
+      "preRepairSha256": "ff6ddc23d2e10ae81617d9ccdcdca37aba20fc380b0e7a1c472916059dcd10cb",
+      "preRepairSnapshot": "research/evaluation/review-01-consumer-v1/baseline/tools/eval-02/v2-workflow.ts",
+      "historicalSourceRecovered": false
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+✖ tests/unit/adapters/hf-config.test.ts (1656.105717ms)
+✖ tests/unit/adapters/hf-http.test.ts (670.168714ms)
+✔ tests/unit/adapters/hf-inference.test.ts (734.001118ms)
+✖ tests/unit/adapters/openai-responses.test.ts (3271.011193ms)
+✖ tests/unit/app/api.test.ts (16203.42825ms)
+✔ tests/unit/app/app.test.ts (2341.647211ms)
+✔ tests/unit/app/onboarding.test.ts (23211.174022ms)
+✔ tests/unit/context/context.test.ts (2209.166108ms)
+✔ tests/unit/contracts/contracts.test.ts (292.349575ms)
+✔ tests/unit/evaluation/batch.test.ts (304.384374ms)
+✔ tests/unit/evaluation/calibration-analysis.test.ts (118.516099ms)
+✖ tests/unit/evaluation/calibration-cli.test.ts (347.106708ms)
+✖ tests/unit/evaluation/calibration.test.ts (475.2693ms)
+✖ tests/unit/evaluation/human-rating.test.ts (530.266604ms)
+✖ tests/unit/evaluation/judge.test.ts (981.313463ms)
+✔ tests/unit/evaluation/operational-trace.test.ts (1531.742829ms)
+✖ tests/unit/evaluation/packets.test.ts (576.606201ms)
+✔ tests/unit/evaluation/quality-routing.test.ts (92.755957ms)
+✖ tests/unit/evaluation/rating-impact.test.ts (565.643179ms)
+✖ tests/unit/evaluation/realignment.test.ts (618.196263ms)
+✔ tests/unit/evaluation/retrieval.test.ts (100.888521ms)
+✔ tests/unit/evaluation/runtime-accounting.test.ts (5001.477488ms)
+✔ tests/unit/evaluation/v2-workflow.test.ts (374.098551ms)
+✔ tests/unit/experiments/f4-calibration.test.ts (394.474166ms)
+✔ tests/unit/experiments/f4-v3-calibration.test.ts (548.580202ms)
+✔ tests/unit/experiments/f4-v3-live-metrics.test.ts (102.58279ms)
+✔ tests/unit/experiments/f4-v3-smoke-guard.test.ts (112.851314ms)
+✖ tests/unit/experiments/harness.test.ts (1035.120713ms)
+✔ tests/unit/experiments/schedule.test.ts (252.862944ms)
+✔ tests/unit/experiments/transcript.test.ts (1417.55631ms)
+✔ tests/unit/generation/evaluation.test.ts (9702.223822ms)
+✔ tests/unit/generation/generation-smoke.test.ts (742.874479ms)
+✔ tests/unit/generation/generation-validation.test.ts (4312.74061ms)
+✔ tests/unit/generation/generation.test.ts (6508.887631ms)
+✔ tests/unit/generation/onboarding.test.ts (2825.237467ms)
+✔ tests/unit/generation/practice.test.ts (15441.119919ms)
+✔ tests/unit/generation/rubric.test.ts (7775.327934ms)
+✔ tests/unit/ingestion/indexing.test.ts (809.044783ms)
+✔ tests/unit/ingestion/ingestion-loader.test.ts (197.536288ms)
+✔ tests/unit/ingestion/ingestion.test.ts (221.921079ms)
+✔ tests/unit/ingestion/rubric-ingestion.test.ts (422.918059ms)
+✔ tests/unit/ingestion/rubric.test.ts (659.635803ms)
+✖ tests/unit/observability/accounting.test.ts (1364.065112ms)
+✖ tests/unit/observability/observability.test.ts (2424.798085ms)
+✔ tests/unit/observability/onboarding-parent.test.ts (640.279552ms)
+✔ tests/unit/operations/deployment-check.test.ts (1998.252803ms)
+✔ tests/unit/operations/readiness.test.ts (311.883888ms)
+✔ tests/unit/pipelines/adaptive.test.ts (21395.73485ms)
+✔ tests/unit/pipelines/execution.test.ts (18788.052455ms)
+✔ tests/unit/pipelines/locale-guidance.test.ts (5796.348564ms)
+✔ tests/unit/pipelines/rag-service.test.ts (97.671667ms)
+✔ tests/unit/pipelines/request-fingerprint.test.ts (101.036389ms)
+✔ tests/unit/pipelines/router-f4-v3.test.ts (3429.307007ms)
+✔ tests/unit/pipelines/router-f4.test.ts (2265.256821ms)
+✔ tests/unit/pipelines/router.test.ts (8646.562677ms)
+✔ tests/unit/pipelines/single-stage.test.ts (11552.766188ms)
+✔ tests/unit/retrieval/locale-guidance.test.ts (1007.846241ms)
+✔ tests/unit/retrieval/retrieval.test.ts (820.226269ms)
+✔ tests/unit/security/failures.test.ts (4746.947651ms)
+✔ tests/unit/security/http-boundaries.test.ts (2792.614782ms)
+✔ tests/unit/security/injection-isolation.test.ts (8196.034775ms)
+✖ tests/unit/shared/config.test.ts (934.132561ms)
+✔ tests/unit/storage/promotion-acceptance.test.ts (347.60446ms)
+✖ tests/unit/storage/store.test.ts (1850.857273ms)
+✖ tests/unit/tooling/backend-boundaries.test.ts (1169.724767ms)
+✖ tests/unit/tooling/import-aliases.test.ts (3094.236632ms)
+ℹ tests 66
+ℹ suites 0
+ℹ pass 48
+ℹ fail 18
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 57864.556524
+
+✖ failing tests:
+
+test at tests/unit/adapters/hf-config.test.ts:1:1
+✖ tests/unit/adapters/hf-config.test.ts (1656.105717ms)
+  'test failed'
+
+test at tests/unit/adapters/hf-http.test.ts:1:1
+✖ tests/unit/adapters/hf-http.test.ts (670.168714ms)
+  'test failed'
+
+test at tests/unit/adapters/openai-responses.test.ts:1:1
+✖ tests/unit/adapters/openai-responses.test.ts (3271.011193ms)
+  'test failed'
+
+test at tests/unit/app/api.test.ts:1:1
+✖ tests/unit/app/api.test.ts (16203.42825ms)
+  'test failed'
+
+test at tests/unit/evaluation/calibration-cli.test.ts:1:1
+✖ tests/unit/evaluation/calibration-cli.test.ts (347.106708ms)
+  'test failed'
+
+test at tests/unit/evaluation/calibration.test.ts:1:1
+✖ tests/unit/evaluation/calibration.test.ts (475.2693ms)
+  'test failed'
+
+test at tests/unit/evaluation/human-rating.test.ts:1:1
+✖ tests/unit/evaluation/human-rating.test.ts (530.266604ms)
+  'test failed'
+
+test at tests/unit/evaluation/judge.test.ts:1:1
+✖ tests/unit/evaluation/judge.test.ts (981.313463ms)
+  'test failed'
+
+test at tests/unit/evaluation/packets.test.ts:1:1
+✖ tests/unit/evaluation/packets.test.ts (576.606201ms)
+  'test failed'
+
+test at tests/unit/evaluation/rating-impact.test.ts:1:1
+✖ tests/unit/evaluation/rating-impact.test.ts (565.643179ms)
+  'test failed'
+
+test at tests/unit/evaluation/realignment.test.ts:1:1
+✖ tests/unit/evaluation/realignment.test.ts (618.196263ms)
+  'test failed'
+
+test at tests/unit/experiments/harness.test.ts:1:1
+✖ tests/unit/experiments/harness.test.ts (1035.120713ms)
+  'test failed'
+
+test at tests/unit/observability/accounting.test.ts:1:1
+✖ tests/unit/observability/accounting.test.ts (1364.065112ms)
+  'test failed'
+
+test at tests/unit/observability/observability.test.ts:1:1
+✖ tests/unit/observability/observability.test.ts (2424.798085ms)
+  'test failed'
+
+test at tests/unit/shared/config.test.ts:1:1
+✖ tests/unit/shared/config.test.ts (934.132561ms)
+  'test failed'
+
+test at tests/unit/storage/store.test.ts:1:1
+✖ tests/unit/storage/store.test.ts (1850.857273ms)
+  'test failed'
+
+test at tests/unit/tooling/backend-boundaries.test.ts:1:1
+✖ tests/unit/tooling/backend-boundaries.test.ts (1169.724767ms)
+  'test failed'
+
+test at tests/unit/tooling/import-aliases.test.ts:1:1
+✖ tests/unit/tooling/import-aliases.test.ts (3094.236632ms)
+  'test failed'

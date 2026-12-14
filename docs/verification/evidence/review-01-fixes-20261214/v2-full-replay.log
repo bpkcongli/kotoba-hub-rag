@@ -1,0 +1,45 @@
+{
+  "status": "PASS_COHORT_SPECIFIC_FULL_CHAIN_REPLAY",
+  "sessions": 87,
+  "parentQ": {
+    "form": "TWO_WAY_MIXED_ABSOLUTE_AGREEMENT_SINGLE_ICC_A1",
+    "point": {
+      "value": 0.8651188281409237,
+      "reason": null,
+      "meanSquares": {
+        "rows": 0.06246921241022596,
+        "columns": 0.029829513801405277,
+        "error": 0.0039848399154368075
+      }
+    },
+    "scheduledUnits": 72,
+    "completePairs": 45,
+    "excludedUnits": 27,
+    "cases": 24,
+    "completeCases": 15,
+    "missing": {
+      "human": 27,
+      "judge": 27,
+      "notApplicable": 26,
+      "notEvaluable": 2
+    },
+    "meanJudgeMinusHuman": -0.036410934744268084,
+    "meanAbsoluteDifference": 0.06125220458553792,
+    "bootstrap": {
+      "method": "STRATIFIED_CASE_CLUSTER_PERCENTILE_TYPE7",
+      "seed": "eval-02-v1-icc-bootstrap-proposed-20261130",
+      "requested": 10000,
+      "attempted": 10000,
+      "valid": 10000,
+      "undefined": 0,
+      "confidence": 0.95,
+      "interval": [
+        0.7607678130144411,
+        0.9401618730123459
+      ],
+      "reason": null
+    },
+    "pointMeetsThreshold": true,
+    "finalCalibrationApproved": false
+  }
+}

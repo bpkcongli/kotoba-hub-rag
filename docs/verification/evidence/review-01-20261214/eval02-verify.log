@@ -1,0 +1,13 @@
+
+> kotoba-hub-rag@0.1.0 eval02:verify
+> node --import tsx tools/eval-02/verify.ts
+
+/home/user/Testing/kotoba-hub-rag/tools/eval-02/package.ts:39
+      throw new Error(`Binding EVAL-02 berubah: ${path}`);
+            ^
+
+Error: Binding EVAL-02 berubah: eslint.config.mjs
+    at verifyBindings (/home/user/Testing/kotoba-hub-rag/tools/eval-02/package.ts:39:13)
+    at async <anonymous> (/home/user/Testing/kotoba-hub-rag/tools/eval-02/verify.ts:15:1)
+
+Node.js v24.22.1

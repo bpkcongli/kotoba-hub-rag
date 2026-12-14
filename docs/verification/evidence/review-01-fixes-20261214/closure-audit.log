@@ -1,0 +1,15 @@
+{
+  "status": "PASS_NEW_AUDIT_NOT_RECOVERED_HISTORICAL_EVIDENCE",
+  "closureBindings": 20,
+  "acceptanceBindings": 7,
+  "sampling": {
+    "actualDataset": "research/datasets/ds-02-v2/main.json",
+    "schedule": "research/datasets/ds-02-v2/human-review-plan.json",
+    "parents": 360,
+    "childSlots": 480,
+    "cases": 120,
+    "strata": 36,
+    "selectedFailuresReplaced": false
+  },
+  "tests": 1054
+}

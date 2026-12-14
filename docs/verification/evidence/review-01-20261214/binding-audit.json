@@ -1,0 +1,3492 @@
+{
+  "task": "REVIEW-01",
+  "node": "v24.22.1",
+  "scope": "READ_ONLY_HASH_AUDIT_NOT_BINDING_REPAIR",
+  "rows": [
+    {
+      "role": "ACTIVE_DS01",
+      "manifest": "research/datasets/ds-01-v4/manifest.json",
+      "manifestSha256": "3b854a4c973a77bd6ce9a81b2605aaa35aad6ce61f5d9916c25089b2713f68d7",
+      "checked": 49,
+      "mismatches": [],
+      "files": [
+        {
+          "path": "contracts/v1/contract.schema.json",
+          "expected": "2152875519f305a92a60a72f6468e6d20d87a9c77590ba396eba4e34bc4803ee",
+          "actual": "2152875519f305a92a60a72f6468e6d20d87a9c77590ba396eba4e34bc4803ee",
+          "matches": true
+        },
+        {
+          "path": "contracts/v1/domain.schema.json",
+          "expected": "dd30836f920f73d62e65621569ec5162acef00a5d5fc03e5494c43b76dc64e6c",
+          "actual": "dd30836f920f73d62e65621569ec5162acef00a5d5fc03e5494c43b76dc64e6c",
+          "matches": true
+        },
+        {
+          "path": "contracts/v1/http.schema.json",
+          "expected": "ded8cb3f4c97b546561eba07497160d40f3f23b44c723674e2c0aecb117f9f86",
+          "actual": "ded8cb3f4c97b546561eba07497160d40f3f23b44c723674e2c0aecb117f9f86",
+          "matches": true
+        },
+        {
+          "path": "docs/research/RES-01-protocol.md",
+          "expected": "5a46c8ab75d7006fec980c977244f46f4ea023cf93fbedffb9a503a2b0827cf9",
+          "actual": "5a46c8ab75d7006fec980c977244f46f4ea023cf93fbedffb9a503a2b0827cf9",
+          "matches": true
+        },
+        {
+          "path": "docs/research/RES-02-dense-amendment.md",
+          "expected": "7d9b8f6b0c0e4befcfdb8cdca27cce7ce7f04d9e75a316c3d78d9c7730bfa111",
+          "actual": "7d9b8f6b0c0e4befcfdb8cdca27cce7ce7f04d9e75a316c3d78d9c7730bfa111",
+          "matches": true
+        },
+        {
+          "path": "research/chunking/data-02-v2/preparation-manifest.json",
+          "expected": "e7d34c6557792b13a2a152eb931c07ffcef6b1b556406731d0bb7ac6f8db0c76",
+          "actual": "e7d34c6557792b13a2a152eb931c07ffcef6b1b556406731d0bb7ac6f8db0c76",
+          "matches": true
+        },
+        {
+          "path": "research/chunking/data-02-v2/rubric-preparation-manifest.json",
+          "expected": "dfeb702a110450258ee90d8890843fb762426e4e9a90d7a7536dfa4c0e999294",
+          "actual": "dfeb702a110450258ee90d8890843fb762426e4e9a90d7a7536dfa4c0e999294",
+          "matches": true
+        },
+        {
+          "path": "research/corpus/data-01-v3/catalog.json",
+          "expected": "8c115fefe27988c3d14ae4abdc581912e5d9bc09164789b2e2cbc8df05327a02",
+          "actual": "8c115fefe27988c3d14ae4abdc581912e5d9bc09164789b2e2cbc8df05327a02",
+          "matches": true
+        },
+        {
+          "path": "research/corpus/data-01-v3/manifest.json",
+          "expected": "8cc56cc1d9819a2d153e92b3f1307126bf037493e9cd943497cbc826ba1f8dbc",
+          "actual": "8cc56cc1d9819a2d153e92b3f1307126bf037493e9cd943497cbc826ba1f8dbc",
+          "matches": true
+        },
+        {
+          "path": "research/corpus/data-01-v3/source-inventory.jsonl",
+          "expected": "7742a69c8680b563127b2ce797acaeca2f732218ab325a8458ae59beecd96c95",
+          "actual": "7742a69c8680b563127b2ce797acaeca2f732218ab325a8458ae59beecd96c95",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-01-v3/corpus-decision.json",
+          "expected": "3a5503f4f87f5f68ea6bf4a5e3ae92d58617a1a47d75530feef3cc18ad5cae1e",
+          "actual": "3a5503f4f87f5f68ea6bf4a5e3ae92d58617a1a47d75530feef3cc18ad5cae1e",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-01-v3/pilot.json",
+          "expected": "eb77ddca2425875b6759728e148889d68c4aa39d6bcab0e7fcefc2ff3c1920e2",
+          "actual": "eb77ddca2425875b6759728e148889d68c4aa39d6bcab0e7fcefc2ff3c1920e2",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-01-v3/review-reopening-20261212.json",
+          "expected": "8c8269f50856be419dcfb4c17d554cf20c62a7c2e034d1a673ec497e974b69ae",
+          "actual": "8c8269f50856be419dcfb4c17d554cf20c62a7c2e034d1a673ec497e974b69ae",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-01-v4/dataset.schema.json",
+          "expected": "5473bb066bc1aaee66ef0795f640c9131f873393641ce73ae5b1c8d96df61d64",
+          "actual": "5473bb066bc1aaee66ef0795f640c9131f873393641ce73ae5b1c8d96df61d64",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-01-v4/evidence-map.json",
+          "expected": "782d78fe7215b050d23a602123407d4abcaf78233743f239a8b1eaad4dbb33f8",
+          "actual": "782d78fe7215b050d23a602123407d4abcaf78233743f239a8b1eaad4dbb33f8",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-01-v4/pilot.json",
+          "expected": "ea479dde520e019e3d93f17a42e777c2ca3144486cdb57ed4be8817c449fdec7",
+          "actual": "ea479dde520e019e3d93f17a42e777c2ca3144486cdb57ed4be8817c449fdec7",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-01-v4/profiles.json",
+          "expected": "1f240955d60cbaf426926a87052f9f92b8e9ab7215ef26506b6bef238fca3964",
+          "actual": "1f240955d60cbaf426926a87052f9f92b8e9ab7215ef26506b6bef238fca3964",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-01-v4/review.json",
+          "expected": "c7151d78e4cb8e04af8c90bb512e5d28fb4f5be01140d673b25962db3086b150",
+          "actual": "c7151d78e4cb8e04af8c90bb512e5d28fb4f5be01140d673b25962db3086b150",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-01-v4/revision.json",
+          "expected": "b4f9fa4e7645c9c64a23d0e6245b8cad3ec7c23edb1f215f9ec5ac442e72f332",
+          "actual": "b4f9fa4e7645c9c64a23d0e6245b8cad3ec7c23edb1f215f9ec5ac442e72f332",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-01-v4/rubric.json",
+          "expected": "5bca9533a34760d29cabfe87ac05f9fc4e9f0bc1842936340afb147585100a81",
+          "actual": "5bca9533a34760d29cabfe87ac05f9fc4e9f0bc1842936340afb147585100a81",
+          "matches": true
+        },
+        {
+          "path": "research/rubrics/uc-02-v3/bundle.json",
+          "expected": "e437414b83779a496a2f937174db96f199c1e1b84cfe77dace94e4e618d02adf",
+          "actual": "e437414b83779a496a2f937174db96f199c1e1b84cfe77dace94e4e618d02adf",
+          "matches": true
+        },
+        {
+          "path": "research/rubrics/uc-02-v3/guidance-en.json",
+          "expected": "56e110e64da85d4141352beaffb4bbded89ed61286f8d8a4e9ccd4e9de86c4f9",
+          "actual": "56e110e64da85d4141352beaffb4bbded89ed61286f8d8a4e9ccd4e9de86c4f9",
+          "matches": true
+        },
+        {
+          "path": "research/rubrics/uc-02-v3/guidance-id.json",
+          "expected": "6d42d20f7c3b1e7f511b06bff6a3cf72c651cc5a2a8b36948308c07fb3072faf",
+          "actual": "6d42d20f7c3b1e7f511b06bff6a3cf72c651cc5a2a8b36948308c07fb3072faf",
+          "matches": true
+        },
+        {
+          "path": "research/rubrics/uc-02-v3/policy.json",
+          "expected": "69add7820076d35c4ed7afab72a4ac6f6a3523bc0bfb4c1ae1aaaa901bfeb1eb",
+          "actual": "69add7820076d35c4ed7afab72a4ac6f6a3523bc0bfb4c1ae1aaaa901bfeb1eb",
+          "matches": true
+        },
+        {
+          "path": "research/rubrics/uc-02-v3/preparation-manifest.json",
+          "expected": "dfeb702a110450258ee90d8890843fb762426e4e9a90d7a7536dfa4c0e999294",
+          "actual": "dfeb702a110450258ee90d8890843fb762426e4e9a90d7a7536dfa4c0e999294",
+          "matches": true
+        },
+        {
+          "path": "src/modules/rag/application/generation/question.ts",
+          "expected": "e489230bbd6ba4efc9265f69e26317484b7fb1790d687aaf977a7dd7b400d0a7",
+          "actual": "e489230bbd6ba4efc9265f69e26317484b7fb1790d687aaf977a7dd7b400d0a7",
+          "matches": true
+        },
+        {
+          "path": "src/modules/rag/application/generation/schema.ts",
+          "expected": "8159ecb21f98adbe0d3dcbc94722fb85b9cb3acced70b4eb5c48425f580cff1e",
+          "actual": "8159ecb21f98adbe0d3dcbc94722fb85b9cb3acced70b4eb5c48425f580cff1e",
+          "matches": true
+        },
+        {
+          "path": "src/modules/rag/application/validation.ts",
+          "expected": "44d4aafe2ad62ea85d2a44d02856ef77825ef223ccdda4e51066c3ec82684732",
+          "actual": "44d4aafe2ad62ea85d2a44d02856ef77825ef223ccdda4e51066c3ec82684732",
+          "matches": true
+        },
+        {
+          "path": "src/modules/rag/interface/primary/rest/controller.ts",
+          "expected": "3b1c7839bb5a572f66672f6b3ce3530dd21a21400020497e1fd9976d0c8a6fe5",
+          "actual": "3b1c7839bb5a572f66672f6b3ce3530dd21a21400020497e1fd9976d0c8a6fe5",
+          "matches": true
+        },
+        {
+          "path": "src/modules/rag/interface/primary/rest/http-contract.ts",
+          "expected": "ec0b191353427258d0a2aa25e76ca8bae9a48c359ae84a26f409dacd8d5ee5c0",
+          "actual": "ec0b191353427258d0a2aa25e76ca8bae9a48c359ae84a26f409dacd8d5ee5c0",
+          "matches": true
+        },
+        {
+          "path": "tools/ds-01/dataset.mjs",
+          "expected": "e875d772cb08322ba7a075c3e1e720e7f37330f712273034eab0c1773a4e6869",
+          "actual": "e875d772cb08322ba7a075c3e1e720e7f37330f712273034eab0c1773a4e6869",
+          "matches": true
+        },
+        {
+          "path": "tools/ds-01/dataset.test.mjs",
+          "expected": "3938913c20d82c8882be110de078605f4a3c756c7d4ece0dbee87461c2b6d3a9",
+          "actual": "3938913c20d82c8882be110de078605f4a3c756c7d4ece0dbee87461c2b6d3a9",
+          "matches": true
+        },
+        {
+          "path": "tools/ds-01/refresh.mjs",
+          "expected": "38b6af49a2bfae98add3b1d2168bdac71f1fe150732ed67f7b49f7177beef6f5",
+          "actual": "38b6af49a2bfae98add3b1d2168bdac71f1fe150732ed67f7b49f7177beef6f5",
+          "matches": true
+        },
+        {
+          "path": "tools/ds-01/verify.mjs",
+          "expected": "108293cabc3363550c281f195338508ca3c131be2a6e2aaa3e0415c060db0821",
+          "actual": "108293cabc3363550c281f195338508ca3c131be2a6e2aaa3e0415c060db0821",
+          "matches": true
+        },
+        {
+          "path": "tools/ds-01/verify-v4.mjs",
+          "expected": "9fcb79270ae82e364ddeee80599084cec441796566b0c81eb7e031418d1dd338",
+          "actual": "9fcb79270ae82e364ddeee80599084cec441796566b0c81eb7e031418d1dd338",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-01-v4/case-review-acceptance-20261212.json",
+          "expected": "5f0cf56541ed62b536a08066ae9503f4725f7767dac55a93576932ac21de4a65",
+          "actual": "5f0cf56541ed62b536a08066ae9503f4725f7767dac55a93576932ac21de4a65",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-01-v4/history/before-approval-20261212/verify-v4.mjs",
+          "expected": "868e1ab00effe4f2a052768b1ff63f0e89a50682c5d152fc89c7df01a42f3d2a",
+          "actual": "868e1ab00effe4f2a052768b1ff63f0e89a50682c5d152fc89c7df01a42f3d2a",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-01-v4/history/before-approval-20261212/manifest.json",
+          "expected": "672824004f3496c4a16f0f1d1b3fb516651fecad58f07bad1636a89528886dc5",
+          "actual": "672824004f3496c4a16f0f1d1b3fb516651fecad58f07bad1636a89528886dc5",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-01-v4/history/before-approval-20261212/review.json",
+          "expected": "72b97989df31b95f8700f8f1d3ef487fe8f699d2fe687520e529631ff6099164",
+          "actual": "72b97989df31b95f8700f8f1d3ef487fe8f699d2fe687520e529631ff6099164",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-01-v4/history/before-approval-20261212/revision.json",
+          "expected": "1315d3ddf56144597305cf112df9698e4c3111d1d978200594b967821fa5bee0",
+          "actual": "1315d3ddf56144597305cf112df9698e4c3111d1d978200594b967821fa5bee0",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-01-v4/normalize-route-acceptance-20261212.json",
+          "expected": "2e78eca1dbde89f4be041bc92dced54e95a5a80fb16e654c5a0fe2b4c55db213",
+          "actual": "2e78eca1dbde89f4be041bc92dced54e95a5a80fb16e654c5a0fe2b4c55db213",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-01-v4/history/before-normalize-route-20261212/verify-v4.mjs",
+          "expected": "3bfeab93da1181b6998567886d67d30a3f26886db8e9f0893e3ea5f7a3dffe34",
+          "actual": "3bfeab93da1181b6998567886d67d30a3f26886db8e9f0893e3ea5f7a3dffe34",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-01-v4/history/before-normalize-route-20261212/manifest.json",
+          "expected": "003d47ff27b22a879e91bb47bb3f235ee2b081b268ee6d0f7c83637a23e7b847",
+          "actual": "003d47ff27b22a879e91bb47bb3f235ee2b081b268ee6d0f7c83637a23e7b847",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-01-v4/history/before-normalize-route-20261212/revision.json",
+          "expected": "51067e48832e8d60fcb6860f0210e44968d7f60530c8fdc32dac375cd0b7f0c6",
+          "actual": "51067e48832e8d60fcb6860f0210e44968d7f60530c8fdc32dac375cd0b7f0c6",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-01-v4/history/before-normalize-route-20261212/pilot.json",
+          "expected": "eff987e8cadb48018ceebe82bc85a9f9514b088fab2c5c4d21a108cfb1ab2de1",
+          "actual": "eff987e8cadb48018ceebe82bc85a9f9514b088fab2c5c4d21a108cfb1ab2de1",
+          "matches": true
+        },
+        {
+          "path": "research/evaluation/eval-02-v1/dataset-v4-binding-20261212.json",
+          "expected": "7f33cf5652787570531f1f53faa3280561b121fc8f6dec5449dc050864237759",
+          "actual": "7f33cf5652787570531f1f53faa3280561b121fc8f6dec5449dc050864237759",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-01-v4/history/before-runner-binding-20261212/verify-v4.mjs",
+          "expected": "405ac3936a96756ef377aa85a41e2628cd0960bfa5f5c70b1946877e1b04cfc8",
+          "actual": "405ac3936a96756ef377aa85a41e2628cd0960bfa5f5c70b1946877e1b04cfc8",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-01-v4/history/before-runner-binding-20261212/manifest.json",
+          "expected": "ef0ada75a4b781e0950dbd80f432bff6133d3cd80790b8ef92af62dd6b692b85",
+          "actual": "ef0ada75a4b781e0950dbd80f432bff6133d3cd80790b8ef92af62dd6b692b85",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-01-v4/history/before-runner-binding-20261212/revision.json",
+          "expected": "17a89a9a622aeb19f798bdc3c53ff49d0006f7e12ff18b7ed4594f113decec84",
+          "actual": "17a89a9a622aeb19f798bdc3c53ff49d0006f7e12ff18b7ed4594f113decec84",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "role": "ACCEPTED_DS02",
+      "manifest": "research/datasets/ds-02-v2/manifest.json",
+      "manifestSha256": "bddff4d51f1d9fe5089d0183d4923f237063b6e2baa1a68fd128f4f3e0a88b15",
+      "checked": 322,
+      "mismatches": [],
+      "files": [
+        {
+          "path": "research/datasets/ds-02-v2/main.json",
+          "expected": "2c424e92063ffa27f8c4d9df9b38e0540b4f33a789711417a81b00532e3a67cd",
+          "actual": "2c424e92063ffa27f8c4d9df9b38e0540b4f33a789711417a81b00532e3a67cd",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/dataset.schema.json",
+          "expected": "4bef6f4dc33d34a1f89dd0e88f4704b896fb9ff1b3dc0b44eed6d5ec5b241626",
+          "actual": "4bef6f4dc33d34a1f89dd0e88f4704b896fb9ff1b3dc0b44eed6d5ec5b241626",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/profiles.json",
+          "expected": "8ecf79d5b79de4273bba0a77cfdf35155d26aebc609cbf87cd820e2dede546c5",
+          "actual": "8ecf79d5b79de4273bba0a77cfdf35155d26aebc609cbf87cd820e2dede546c5",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/quota-decision.json",
+          "expected": "2fd7cb85e0a289b6137e4d9d56cbae63681a0b640b4827c3dff6052b3d418571",
+          "actual": "2fd7cb85e0a289b6137e4d9d56cbae63681a0b640b4827c3dff6052b3d418571",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/human-review-plan.json",
+          "expected": "03505abdedaaaeabc2150fd26604b055f6e57627f4a258f4ccf79649c6d4a4e9",
+          "actual": "03505abdedaaaeabc2150fd26604b055f6e57627f4a258f4ccf79649c6d4a4e9",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/evidence-map.json",
+          "expected": "3446f68436626da46b603dfd0c7e0a3c06a46206d98c1c8644dc5d997b086f5c",
+          "actual": "3446f68436626da46b603dfd0c7e0a3c06a46206d98c1c8644dc5d997b086f5c",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/qrels-universes.json",
+          "expected": "da52dcb10a8a15e59ef16bfb5877506c0f11d85c3c5a8bf680ed9c54ee2d0e0d",
+          "actual": "da52dcb10a8a15e59ef16bfb5877506c0f11d85c3c5a8bf680ed9c54ee2d0e0d",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/revisions.json",
+          "expected": "6f60959cf0a8a908689186a1b5f118c9db55d47dd3b9bd19f4507907d874ad49",
+          "actual": "6f60959cf0a8a908689186a1b5f118c9db55d47dd3b9bd19f4507907d874ad49",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/inherited-binding-drift.json",
+          "expected": "e5d15a92aeca6d959dbb4f246a9f93c0ce152d79aa37c9f5413f834cc0c432f8",
+          "actual": "e5d15a92aeca6d959dbb4f246a9f93c0ce152d79aa37c9f5413f834cc0c432f8",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/prior-review.json",
+          "expected": "68fd819cae28e4e445ffedc41015f6566c4aa1928b5da95100daf08f70c7d96b",
+          "actual": "68fd819cae28e4e445ffedc41015f6566c4aa1928b5da95100daf08f70c7d96b",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/SOURCES.md",
+          "expected": "d29d008f0809cd813dbcbfff9d3e63a8c4906a8b506d335fc87a5a6a6bcb4a02",
+          "actual": "d29d008f0809cd813dbcbfff9d3e63a8c4906a8b506d335fc87a5a6a6bcb4a02",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/REVIEW.md",
+          "expected": "df076602d86b49d6b3512d3df075672ceac4f303ea1214aa0e26cf448d18f73d",
+          "actual": "df076602d86b49d6b3512d3df075672ceac4f303ea1214aa0e26cf448d18f73d",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-001.md",
+          "expected": "e394de4deb65027b3a2c57149e9fbf7a3c1a07c7198356f3a9dd7eb1e925dba9",
+          "actual": "e394de4deb65027b3a2c57149e9fbf7a3c1a07c7198356f3a9dd7eb1e925dba9",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-002.md",
+          "expected": "a79c16d3e505a7ec0f0f94f24ce16dec257c6a9e07645b52d4ed46e832288961",
+          "actual": "a79c16d3e505a7ec0f0f94f24ce16dec257c6a9e07645b52d4ed46e832288961",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-003.md",
+          "expected": "7e9a50953ca0b43812ffa9d32ecbb0e6f0fcea92cd368bb22dfa3b77c21a5862",
+          "actual": "7e9a50953ca0b43812ffa9d32ecbb0e6f0fcea92cd368bb22dfa3b77c21a5862",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-004.md",
+          "expected": "ffa137985a6c7d55f114620ae5412bf744cd87756d6ae43ec59b23134fc0fa98",
+          "actual": "ffa137985a6c7d55f114620ae5412bf744cd87756d6ae43ec59b23134fc0fa98",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-005.md",
+          "expected": "3f5247c126f2eb057d11331d3f5cb322d3dea1e21b53ea048ec532667d343842",
+          "actual": "3f5247c126f2eb057d11331d3f5cb322d3dea1e21b53ea048ec532667d343842",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-006.md",
+          "expected": "655c5b6ab34eeed4838a50ef00699bf3ebe61e7eab147f400fd59b03c9aefa11",
+          "actual": "655c5b6ab34eeed4838a50ef00699bf3ebe61e7eab147f400fd59b03c9aefa11",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-007.md",
+          "expected": "acdb32b35dc32d159b3e548804ba50a9fca4df0906ebb46f9b37d23f7ddd8264",
+          "actual": "acdb32b35dc32d159b3e548804ba50a9fca4df0906ebb46f9b37d23f7ddd8264",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-008.md",
+          "expected": "d4883697691ddbf3fb127fe26d29ae87809763e1665df44e468d8512d841e8d0",
+          "actual": "d4883697691ddbf3fb127fe26d29ae87809763e1665df44e468d8512d841e8d0",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-009.md",
+          "expected": "744c60306479bbcd1b460ef0b30febc30359e3629d5681b7e5191945c83b2750",
+          "actual": "744c60306479bbcd1b460ef0b30febc30359e3629d5681b7e5191945c83b2750",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-010.md",
+          "expected": "6ce5e0e32750f84a4049700f7386f1e5724843963a5e29c76e10244faab03942",
+          "actual": "6ce5e0e32750f84a4049700f7386f1e5724843963a5e29c76e10244faab03942",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-011.md",
+          "expected": "3de480c0b09f660859a7619d90f076925458b2005202e5e8eec70e181e6838a9",
+          "actual": "3de480c0b09f660859a7619d90f076925458b2005202e5e8eec70e181e6838a9",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-012.md",
+          "expected": "22b3eb59960422d6aa58e81b9441d7d2573afac8fc317253c953967469b381e4",
+          "actual": "22b3eb59960422d6aa58e81b9441d7d2573afac8fc317253c953967469b381e4",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-013.md",
+          "expected": "3fb2f8bb529f57650a25c5e4918ca7d97228b7d7d514d2c4bdc60eb2762e3b04",
+          "actual": "3fb2f8bb529f57650a25c5e4918ca7d97228b7d7d514d2c4bdc60eb2762e3b04",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-014.md",
+          "expected": "0f82d5aeb614b54efa5e8a09b37a008358dc0f3589a0902c7bcb6504a75e5e5f",
+          "actual": "0f82d5aeb614b54efa5e8a09b37a008358dc0f3589a0902c7bcb6504a75e5e5f",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-015.md",
+          "expected": "c2205dbcba045b8c71b03ab69cb33cb71bac35c06751a9f9b880bb2b3a84f208",
+          "actual": "c2205dbcba045b8c71b03ab69cb33cb71bac35c06751a9f9b880bb2b3a84f208",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-016.md",
+          "expected": "3a146fe5187f58f146b872e880b119b895dbc077b78df6525c29df8b4abc13c5",
+          "actual": "3a146fe5187f58f146b872e880b119b895dbc077b78df6525c29df8b4abc13c5",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-017.md",
+          "expected": "1ce3d6f0367b98890f8273abfef88e1b03bd9026a2ce4f002355928e51ef0731",
+          "actual": "1ce3d6f0367b98890f8273abfef88e1b03bd9026a2ce4f002355928e51ef0731",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-018.md",
+          "expected": "33788562d7d7105a26806c27ebb1517a51e9bd6a1774635953d1b7c6ef516f14",
+          "actual": "33788562d7d7105a26806c27ebb1517a51e9bd6a1774635953d1b7c6ef516f14",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-019.md",
+          "expected": "8d5fc1842e201f23ba37fb13dae133097cc38133f8f6d35a794210c957182aa2",
+          "actual": "8d5fc1842e201f23ba37fb13dae133097cc38133f8f6d35a794210c957182aa2",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-020.md",
+          "expected": "aa5c55add2bfe06effdd9d6767fee3ffd7ea61c5cc68e00fcdb1fca413e2e134",
+          "actual": "aa5c55add2bfe06effdd9d6767fee3ffd7ea61c5cc68e00fcdb1fca413e2e134",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-021.md",
+          "expected": "2a7129fffca0659df879650b8373a2ef31342151ea0d374b1d30a2b7e428c88c",
+          "actual": "2a7129fffca0659df879650b8373a2ef31342151ea0d374b1d30a2b7e428c88c",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-022.md",
+          "expected": "8940512bcf4f8153f1b669780f7878dab1bc6fbb7cf1ef4e35c672be62467551",
+          "actual": "8940512bcf4f8153f1b669780f7878dab1bc6fbb7cf1ef4e35c672be62467551",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-023.md",
+          "expected": "fdc690131e632f1e1d0ea58b13f32528b1fcc486f07624e78262e266a68f23cd",
+          "actual": "fdc690131e632f1e1d0ea58b13f32528b1fcc486f07624e78262e266a68f23cd",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-024.md",
+          "expected": "67f4047d3243bf976ab288a8721d3e37d1a418772fa82445933952618481fa88",
+          "actual": "67f4047d3243bf976ab288a8721d3e37d1a418772fa82445933952618481fa88",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-025.md",
+          "expected": "d3f4fa3c4b9699b8c4a7114535d0a0159a0776fbf35073074ecffadbf268e97c",
+          "actual": "d3f4fa3c4b9699b8c4a7114535d0a0159a0776fbf35073074ecffadbf268e97c",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-026.md",
+          "expected": "f56d0445b61cfb76ef71a5f5f15f246c76baa19976d45305210f6dadeb67c48e",
+          "actual": "f56d0445b61cfb76ef71a5f5f15f246c76baa19976d45305210f6dadeb67c48e",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-027.md",
+          "expected": "aa37ae98bdff08fa1ff63f0479444e95f43626d2f88cd684720228800a2b13c6",
+          "actual": "aa37ae98bdff08fa1ff63f0479444e95f43626d2f88cd684720228800a2b13c6",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-028.md",
+          "expected": "1b9d48f32b5b32ed9d9ab57bb4d5a049a62ab2f369e61ad3959145f952b12ff3",
+          "actual": "1b9d48f32b5b32ed9d9ab57bb4d5a049a62ab2f369e61ad3959145f952b12ff3",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-029.md",
+          "expected": "130630c4779ec4d67195c07e631f6db319a5a9e83400fa4db3ebde40cfae64ef",
+          "actual": "130630c4779ec4d67195c07e631f6db319a5a9e83400fa4db3ebde40cfae64ef",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-030.md",
+          "expected": "29bb0545a5533669c65cbb6d0ff69d82372fd7ce6c3eaa008b84d1a9b30911eb",
+          "actual": "29bb0545a5533669c65cbb6d0ff69d82372fd7ce6c3eaa008b84d1a9b30911eb",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-031.md",
+          "expected": "0edccc1a115d1149be26f2361540f972176103fb576aec57c551c27a8d8400a1",
+          "actual": "0edccc1a115d1149be26f2361540f972176103fb576aec57c551c27a8d8400a1",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-032.md",
+          "expected": "f7c5c02f7fd42dfd72ae19390ac9432ce1576adae1c5dc23c6a3472ee8bae6c7",
+          "actual": "f7c5c02f7fd42dfd72ae19390ac9432ce1576adae1c5dc23c6a3472ee8bae6c7",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-033.md",
+          "expected": "c6c67c224bb4baa231fcd69e01be376785385b1525471fd9323f966bbffed2fa",
+          "actual": "c6c67c224bb4baa231fcd69e01be376785385b1525471fd9323f966bbffed2fa",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-034.md",
+          "expected": "af8ce4619f7291bbdb75a530e121298eec23fad88770dd67ac45261cfbd8d0f8",
+          "actual": "af8ce4619f7291bbdb75a530e121298eec23fad88770dd67ac45261cfbd8d0f8",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-035.md",
+          "expected": "ba9696f834c28a93171b4facd384264112d859102d362085c95eaeac518abc5c",
+          "actual": "ba9696f834c28a93171b4facd384264112d859102d362085c95eaeac518abc5c",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-036.md",
+          "expected": "d7347f0f67397b161ffb6522c5acd4e0910117860b9ef747ce8ffe576fd58c1d",
+          "actual": "d7347f0f67397b161ffb6522c5acd4e0910117860b9ef747ce8ffe576fd58c1d",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-037.md",
+          "expected": "eb2ee66e94927187f0c3e015243d3d117abf6f30f4d85e91c2d02ff3656e31df",
+          "actual": "eb2ee66e94927187f0c3e015243d3d117abf6f30f4d85e91c2d02ff3656e31df",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-038.md",
+          "expected": "8c24e5a27a8e730e5d63ac0a4b8cb3d98fc3f65e3076fe3280923bb82f87b835",
+          "actual": "8c24e5a27a8e730e5d63ac0a4b8cb3d98fc3f65e3076fe3280923bb82f87b835",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-039.md",
+          "expected": "b7c9e94dc982118e3bff64bade03efb0934504af131cb9857b5e7426caf48aae",
+          "actual": "b7c9e94dc982118e3bff64bade03efb0934504af131cb9857b5e7426caf48aae",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-040.md",
+          "expected": "32442421165ec8f666d0f4d5844812242fce54526babef694c931ae85aac2b5b",
+          "actual": "32442421165ec8f666d0f4d5844812242fce54526babef694c931ae85aac2b5b",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-041.md",
+          "expected": "fd78b1d6eac2fb2ec86fb1027199ea91064afa02837e3d493f1b0aebc09f856a",
+          "actual": "fd78b1d6eac2fb2ec86fb1027199ea91064afa02837e3d493f1b0aebc09f856a",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-042.md",
+          "expected": "8c4b36f183912d280f20b54458de83d929e33c1a6d62c134fb7226dd9f2fde02",
+          "actual": "8c4b36f183912d280f20b54458de83d929e33c1a6d62c134fb7226dd9f2fde02",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-043.md",
+          "expected": "c908fdf7c0d176e34e65e36d0022517baac9ad6441306434fd19a19449aab949",
+          "actual": "c908fdf7c0d176e34e65e36d0022517baac9ad6441306434fd19a19449aab949",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-044.md",
+          "expected": "e030f139f04108bef4487b4fcace79d79e20d19131f6f8e626c5824afab982d1",
+          "actual": "e030f139f04108bef4487b4fcace79d79e20d19131f6f8e626c5824afab982d1",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-045.md",
+          "expected": "17e1969a569f63d0567a7487009f51253448d047193c22a7ae8664d1ce56ee23",
+          "actual": "17e1969a569f63d0567a7487009f51253448d047193c22a7ae8664d1ce56ee23",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-046.md",
+          "expected": "4a040b72f121f2846d551bf7ea046f4ec6e2e1c8f348586ccf868faa39404d25",
+          "actual": "4a040b72f121f2846d551bf7ea046f4ec6e2e1c8f348586ccf868faa39404d25",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-047.md",
+          "expected": "0d1f8454bfa0b193995b0246a240e0363e22e5fcf681c0090d015dec2be59e27",
+          "actual": "0d1f8454bfa0b193995b0246a240e0363e22e5fcf681c0090d015dec2be59e27",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-048.md",
+          "expected": "d37c4bec7be08735b31caa8c661c4c6b0673ba925ff5c43610cbc9c85edd1035",
+          "actual": "d37c4bec7be08735b31caa8c661c4c6b0673ba925ff5c43610cbc9c85edd1035",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-049.md",
+          "expected": "619110789098e556d7f7c90d35f6e710277d5959d2d534e9b39be7c4ce4cbac2",
+          "actual": "619110789098e556d7f7c90d35f6e710277d5959d2d534e9b39be7c4ce4cbac2",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-050.md",
+          "expected": "8bda235e79b13ca0dea4b9799089cddc360d5789b6f63fcbf54dcc37b06809d0",
+          "actual": "8bda235e79b13ca0dea4b9799089cddc360d5789b6f63fcbf54dcc37b06809d0",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-051.md",
+          "expected": "a9c58c08bf075a1c6cd8a8528bc2f13b1ca764482afd8071226b13b6c7ef787e",
+          "actual": "a9c58c08bf075a1c6cd8a8528bc2f13b1ca764482afd8071226b13b6c7ef787e",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-052.md",
+          "expected": "2b9e41f6c41ea3032072b94b715b92a767d77820cc73ab0116ccd8d1197a784b",
+          "actual": "2b9e41f6c41ea3032072b94b715b92a767d77820cc73ab0116ccd8d1197a784b",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-053.md",
+          "expected": "af9044ee3c6a0853c20373d9e1a8388a344730a7bc1f6edb1c237686e14be3d7",
+          "actual": "af9044ee3c6a0853c20373d9e1a8388a344730a7bc1f6edb1c237686e14be3d7",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-054.md",
+          "expected": "7abcc71fd509b4c33008ce6513f42d92c5a9f13a3ef1ef20070d87b40f9a6871",
+          "actual": "7abcc71fd509b4c33008ce6513f42d92c5a9f13a3ef1ef20070d87b40f9a6871",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-055.md",
+          "expected": "471f615d1c91256e719df191cc211a5cd47f565a07b03a8cda0149ed9c2c154e",
+          "actual": "471f615d1c91256e719df191cc211a5cd47f565a07b03a8cda0149ed9c2c154e",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-056.md",
+          "expected": "9cc8fb6401bb8507027398609c3c532d577cf8ae735a05687ae7c3efad4b847e",
+          "actual": "9cc8fb6401bb8507027398609c3c532d577cf8ae735a05687ae7c3efad4b847e",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-057.md",
+          "expected": "78de4ef1b4b5324d59e550d897e0ac2ce2f1d9e235aea38a7486f4b5a17eb912",
+          "actual": "78de4ef1b4b5324d59e550d897e0ac2ce2f1d9e235aea38a7486f4b5a17eb912",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-058.md",
+          "expected": "4b83e25391b053f2a86c7af28320b722fa1629e358054701322def8d2d3c8521",
+          "actual": "4b83e25391b053f2a86c7af28320b722fa1629e358054701322def8d2d3c8521",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-059.md",
+          "expected": "659b1704a262bb96edcc2d223264d9c78a6e4f5659d6738604b67ac4e0590d53",
+          "actual": "659b1704a262bb96edcc2d223264d9c78a6e4f5659d6738604b67ac4e0590d53",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-060.md",
+          "expected": "e781caacc36f81215b60841c0f59be320400ca588c5e7ab046896912f0a63447",
+          "actual": "e781caacc36f81215b60841c0f59be320400ca588c5e7ab046896912f0a63447",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-061.md",
+          "expected": "9e688ab0b34f0732549721698594a398a3f0adbb990cb1bc4301f6a6b1773e16",
+          "actual": "9e688ab0b34f0732549721698594a398a3f0adbb990cb1bc4301f6a6b1773e16",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-062.md",
+          "expected": "5dcb97fee90412330ee186262492940c4d760a651bd49fb91c4abbb3ab0b43e2",
+          "actual": "5dcb97fee90412330ee186262492940c4d760a651bd49fb91c4abbb3ab0b43e2",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-063.md",
+          "expected": "973f5157e806336d6995d97bbd2f82827388fcf9fa51f1bb49deb2cedd34db8d",
+          "actual": "973f5157e806336d6995d97bbd2f82827388fcf9fa51f1bb49deb2cedd34db8d",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-064.md",
+          "expected": "4a2d82a9f2e16e32effeac98b9c9853ede64ebf11ae2d50f0c37230105c23805",
+          "actual": "4a2d82a9f2e16e32effeac98b9c9853ede64ebf11ae2d50f0c37230105c23805",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-065.md",
+          "expected": "1a777a1990e48f7c196a5da071d0f99a73dd78a1faae247e46f913e080dd5891",
+          "actual": "1a777a1990e48f7c196a5da071d0f99a73dd78a1faae247e46f913e080dd5891",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-066.md",
+          "expected": "28e87f25b9f457970a52ab1876a289e9d4cc36de123501f3ed36ad1269c3dc4e",
+          "actual": "28e87f25b9f457970a52ab1876a289e9d4cc36de123501f3ed36ad1269c3dc4e",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-067.md",
+          "expected": "33687c030127fce41861268c595e38d0ab5728e7d7a013bad4eb3cc3e36b7d6a",
+          "actual": "33687c030127fce41861268c595e38d0ab5728e7d7a013bad4eb3cc3e36b7d6a",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-068.md",
+          "expected": "7b84020e4439aa74f36323a0967589a079d84bbbc83d2dc0853f06be3a15839b",
+          "actual": "7b84020e4439aa74f36323a0967589a079d84bbbc83d2dc0853f06be3a15839b",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-069.md",
+          "expected": "3f8fc97c843c5d48c745aa21c6edbaf28395483e118e7336546de45bcd3e51e0",
+          "actual": "3f8fc97c843c5d48c745aa21c6edbaf28395483e118e7336546de45bcd3e51e0",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-070.md",
+          "expected": "ed105e3d998338c0bc334b9465dc35f2c1ebd5fb01d8c8432242d7f14f7ba3c4",
+          "actual": "ed105e3d998338c0bc334b9465dc35f2c1ebd5fb01d8c8432242d7f14f7ba3c4",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-071.md",
+          "expected": "67acc303e492a2093e50ec251734ce2656531838ae9369162abfaddaef688e75",
+          "actual": "67acc303e492a2093e50ec251734ce2656531838ae9369162abfaddaef688e75",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-072.md",
+          "expected": "6bf29e661c70d077b15691fc4b67665dcdb3be69edc12ac3df2bfec4a282de7d",
+          "actual": "6bf29e661c70d077b15691fc4b67665dcdb3be69edc12ac3df2bfec4a282de7d",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-073.md",
+          "expected": "63aedbd158a08cbff9bc67b3bfaf6ec1bd3ddc5c12b55a4d9f83f2aa42fcfe92",
+          "actual": "63aedbd158a08cbff9bc67b3bfaf6ec1bd3ddc5c12b55a4d9f83f2aa42fcfe92",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-074.md",
+          "expected": "b68f285e8e9109c88002d3d3dbe64d8b7e9a76fa6f932155ac245f3da5cdc723",
+          "actual": "b68f285e8e9109c88002d3d3dbe64d8b7e9a76fa6f932155ac245f3da5cdc723",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-075.md",
+          "expected": "b529bfd2e5b13d2eea34c3b8855227b19089514e080afc04dab0a9ca063e044d",
+          "actual": "b529bfd2e5b13d2eea34c3b8855227b19089514e080afc04dab0a9ca063e044d",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-076.md",
+          "expected": "54d1876db15657556ff55a89b7c2fb069f5b9b616411c8e931f04b93f8178ee2",
+          "actual": "54d1876db15657556ff55a89b7c2fb069f5b9b616411c8e931f04b93f8178ee2",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-077.md",
+          "expected": "ee994dab97a9efd70368676b0ac40c86d508ea53f41f77b6c10ddbbdfbef4a91",
+          "actual": "ee994dab97a9efd70368676b0ac40c86d508ea53f41f77b6c10ddbbdfbef4a91",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-078.md",
+          "expected": "7e0f53ed01e38d8b70f320b85dca04501568aad8731ac2532141d35f4b15278c",
+          "actual": "7e0f53ed01e38d8b70f320b85dca04501568aad8731ac2532141d35f4b15278c",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-079.md",
+          "expected": "40503b07cb72a1983611c545793c9adf566fb0fcdf755058f57203b48e9d611f",
+          "actual": "40503b07cb72a1983611c545793c9adf566fb0fcdf755058f57203b48e9d611f",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-080.md",
+          "expected": "ddc27bd0c1725b025252bcc841902e1ab28c6e2d938b1861385f1586d0bf968b",
+          "actual": "ddc27bd0c1725b025252bcc841902e1ab28c6e2d938b1861385f1586d0bf968b",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-081.md",
+          "expected": "4a655083996d24a425f15158bf6bfc1ac52036df51d9fa2e774eed5ff2d24337",
+          "actual": "4a655083996d24a425f15158bf6bfc1ac52036df51d9fa2e774eed5ff2d24337",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-082.md",
+          "expected": "a77d054cac177cb248befdcaee1ce9ed4379c7cafd4f35061300769c4ae18e73",
+          "actual": "a77d054cac177cb248befdcaee1ce9ed4379c7cafd4f35061300769c4ae18e73",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-083.md",
+          "expected": "68aad2c002500676fe89c08547a6f2d423f8139d70cbe97d94a24e4768b5ec2f",
+          "actual": "68aad2c002500676fe89c08547a6f2d423f8139d70cbe97d94a24e4768b5ec2f",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-084.md",
+          "expected": "cc46d690ecb9f11927df3a8851e74651b8a6cdecf2dc2c73a83e2cb000815e26",
+          "actual": "cc46d690ecb9f11927df3a8851e74651b8a6cdecf2dc2c73a83e2cb000815e26",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-085.md",
+          "expected": "8be6f47087787899e07ea1fe516c83885b419cc2ad8a41027797369c3e758420",
+          "actual": "8be6f47087787899e07ea1fe516c83885b419cc2ad8a41027797369c3e758420",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-086.md",
+          "expected": "650395993dbdfd14cc16c2af235c071ed6d0849d3d90a7e895b4970748d6aa3a",
+          "actual": "650395993dbdfd14cc16c2af235c071ed6d0849d3d90a7e895b4970748d6aa3a",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-087.md",
+          "expected": "fb417b5d9a9b8b3426c7a66c79ecb11ae858938f3b62c4c093d990c44ed41b67",
+          "actual": "fb417b5d9a9b8b3426c7a66c79ecb11ae858938f3b62c4c093d990c44ed41b67",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-088.md",
+          "expected": "14403c4454bb65b33d71d0065105bfcd28fb05ee4992a2e65b2615c795bcb4e1",
+          "actual": "14403c4454bb65b33d71d0065105bfcd28fb05ee4992a2e65b2615c795bcb4e1",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-089.md",
+          "expected": "4b8314188ba3e3dedacf883646593212293d5967b72b1764e64f508690e17f44",
+          "actual": "4b8314188ba3e3dedacf883646593212293d5967b72b1764e64f508690e17f44",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-090.md",
+          "expected": "c94b94540420d735167df3e150b7d532d997db44ff51391d1e06e385b3e18c38",
+          "actual": "c94b94540420d735167df3e150b7d532d997db44ff51391d1e06e385b3e18c38",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-091.md",
+          "expected": "5a4f0c7897d1fcc85153118894e1004b91ab402d60fc4a19a3aafe9ed3d11a78",
+          "actual": "5a4f0c7897d1fcc85153118894e1004b91ab402d60fc4a19a3aafe9ed3d11a78",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-092.md",
+          "expected": "306e73270b13d9823c352ea79204baeeca47807cc58f183e643f79099c37a357",
+          "actual": "306e73270b13d9823c352ea79204baeeca47807cc58f183e643f79099c37a357",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-093.md",
+          "expected": "32be76716541662ef6d72457612b0b2c30568e5d33c19b2edd67844bfb92a423",
+          "actual": "32be76716541662ef6d72457612b0b2c30568e5d33c19b2edd67844bfb92a423",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-094.md",
+          "expected": "ada03df59a4d733c0c589ec43687eec1216033fdf2300c36f4faa2387d183c3f",
+          "actual": "ada03df59a4d733c0c589ec43687eec1216033fdf2300c36f4faa2387d183c3f",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-095.md",
+          "expected": "7a17004e9b3a5431f8b34d5eba615ff9359f5b409feedfeae0e1a5d4178a89a1",
+          "actual": "7a17004e9b3a5431f8b34d5eba615ff9359f5b409feedfeae0e1a5d4178a89a1",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-096.md",
+          "expected": "72c0bf3f28a1fda2de5df01cdd843c3d42442e515f709fc67ad3c9d35167fb0e",
+          "actual": "72c0bf3f28a1fda2de5df01cdd843c3d42442e515f709fc67ad3c9d35167fb0e",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-097.md",
+          "expected": "41163b52607b8236ebed6cb3b49604a9aed7359c7a17afc49ac02f892b00a262",
+          "actual": "41163b52607b8236ebed6cb3b49604a9aed7359c7a17afc49ac02f892b00a262",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-098.md",
+          "expected": "3b4c6030669bc26822dd481572cd8f86a931949804acebad53aec8a6c651c6cf",
+          "actual": "3b4c6030669bc26822dd481572cd8f86a931949804acebad53aec8a6c651c6cf",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-099.md",
+          "expected": "3b7dc3457a34e7fcb02e023348766b1561e986bb974b1a3b984733b55a90b19a",
+          "actual": "3b7dc3457a34e7fcb02e023348766b1561e986bb974b1a3b984733b55a90b19a",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-100.md",
+          "expected": "e3a74bb64e45df77eaa8dab9700575d14a2b3afe6ef4a4c152ad77ef14e1e76a",
+          "actual": "e3a74bb64e45df77eaa8dab9700575d14a2b3afe6ef4a4c152ad77ef14e1e76a",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-101.md",
+          "expected": "4f651d71a2f8f919d057679104bbe203262ff514e15453ccf9d3ad844b169fbd",
+          "actual": "4f651d71a2f8f919d057679104bbe203262ff514e15453ccf9d3ad844b169fbd",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-102.md",
+          "expected": "fa4b119f35999442825690d328539e7664d217846c8b3ccda2d2558b6723f2e3",
+          "actual": "fa4b119f35999442825690d328539e7664d217846c8b3ccda2d2558b6723f2e3",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-103.md",
+          "expected": "374d5f6fc78e521d2cce9d7a781e977953c470a41db4cafd38e3ce95834f036d",
+          "actual": "374d5f6fc78e521d2cce9d7a781e977953c470a41db4cafd38e3ce95834f036d",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-104.md",
+          "expected": "d32b0cda08ae28de7600f31fa7e2dad7fa787a561a8d464ddb3a881e652a8091",
+          "actual": "d32b0cda08ae28de7600f31fa7e2dad7fa787a561a8d464ddb3a881e652a8091",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-105.md",
+          "expected": "cc2eea00ead16c934204fcc2d8952fb807c89c0395047ab024c8d58e718ad80c",
+          "actual": "cc2eea00ead16c934204fcc2d8952fb807c89c0395047ab024c8d58e718ad80c",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-106.md",
+          "expected": "be5eb204a13d82168954ddd4a4a1701bcc5906fa65c8ce215cc35b66af516d41",
+          "actual": "be5eb204a13d82168954ddd4a4a1701bcc5906fa65c8ce215cc35b66af516d41",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-107.md",
+          "expected": "692e600af4863d6f564f9e51400e70db8e3ff200bf23c3bb76aeb6a2cfc87c48",
+          "actual": "692e600af4863d6f564f9e51400e70db8e3ff200bf23c3bb76aeb6a2cfc87c48",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-108.md",
+          "expected": "6bc8abb6d816a5e8877df1128c057543e7b5645fc45a3500e8bc5f7e0eb4f22d",
+          "actual": "6bc8abb6d816a5e8877df1128c057543e7b5645fc45a3500e8bc5f7e0eb4f22d",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-109.md",
+          "expected": "31a664f79a4097844c633b85ba206e4fd3862c745c0fee8254db53f802f1f21e",
+          "actual": "31a664f79a4097844c633b85ba206e4fd3862c745c0fee8254db53f802f1f21e",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-110.md",
+          "expected": "636cb977800b88fc24c615d6655dea63620b0e64e72eed03a7f1efb9ffa02c33",
+          "actual": "636cb977800b88fc24c615d6655dea63620b0e64e72eed03a7f1efb9ffa02c33",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-111.md",
+          "expected": "404f021e87467633d6f6c6b4a6c129b75df70d7e53e3d34960ab8aab11270cdb",
+          "actual": "404f021e87467633d6f6c6b4a6c129b75df70d7e53e3d34960ab8aab11270cdb",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-112.md",
+          "expected": "a6c816dd9ae856a726c9598c0554ae6485217a0b319cfed969b59adc456bd3c0",
+          "actual": "a6c816dd9ae856a726c9598c0554ae6485217a0b319cfed969b59adc456bd3c0",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-113.md",
+          "expected": "dce6032550b39c4da70e215f348c737613da50c2a5b5a2f4c934ce62a171faa0",
+          "actual": "dce6032550b39c4da70e215f348c737613da50c2a5b5a2f4c934ce62a171faa0",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-114.md",
+          "expected": "09ac6a40868841e4a885bcf7ab418901fa98b05708dee0019d43023d010f90d1",
+          "actual": "09ac6a40868841e4a885bcf7ab418901fa98b05708dee0019d43023d010f90d1",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-115.md",
+          "expected": "7d3c855a55563d40a40c9c590ecd86c26c34b52e73f6f7914949a7c0c2a9489f",
+          "actual": "7d3c855a55563d40a40c9c590ecd86c26c34b52e73f6f7914949a7c0c2a9489f",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-116.md",
+          "expected": "efb8bd2614e087b38861202db9147f911229012482c118c97682cbb8f8114405",
+          "actual": "efb8bd2614e087b38861202db9147f911229012482c118c97682cbb8f8114405",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-117.md",
+          "expected": "ed0f0e04e8051b1508557047bfb847a9d711a5693482349e56c71a48dbe4b871",
+          "actual": "ed0f0e04e8051b1508557047bfb847a9d711a5693482349e56c71a48dbe4b871",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-118.md",
+          "expected": "2f962a9e2485e0a6a8d25d1f74e21a5082fcbd6106545bf7c9b4dd0922ab99c6",
+          "actual": "2f962a9e2485e0a6a8d25d1f74e21a5082fcbd6106545bf7c9b4dd0922ab99c6",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-119.md",
+          "expected": "a1f3598629a59c95b6cb9314544ed914bbb990a36500a87a86791311b26c36b5",
+          "actual": "a1f3598629a59c95b6cb9314544ed914bbb990a36500a87a86791311b26c36b5",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review-cards/main-120.md",
+          "expected": "bfe28d0d57e39aca78328de67c505724c2141a9806f0154a295d5aea35c5ae6b",
+          "actual": "bfe28d0d57e39aca78328de67c505724c2141a9806f0154a295d5aea35c5ae6b",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/main.json",
+          "expected": "88b14175c61df4c7305af312637b4b5ce0d95cf4fbe8b126781c62eeaf262fd1",
+          "actual": "88b14175c61df4c7305af312637b4b5ce0d95cf4fbe8b126781c62eeaf262fd1",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/dataset.schema.json",
+          "expected": "e23312c97b3009af2527ad322c4a73d840ad56d5caa2eee946fcfa7404d4f650",
+          "actual": "e23312c97b3009af2527ad322c4a73d840ad56d5caa2eee946fcfa7404d4f650",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/profiles.json",
+          "expected": "2d507b32df56dd5fede2879c3a12c3c353f4437a15a5e0604d00513448cb143f",
+          "actual": "2d507b32df56dd5fede2879c3a12c3c353f4437a15a5e0604d00513448cb143f",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/quota-decision.json",
+          "expected": "fa681691b2cbb70ed1fbb8f21e5b4ea0112ed9aaaa976681627be9f75ad46345",
+          "actual": "fa681691b2cbb70ed1fbb8f21e5b4ea0112ed9aaaa976681627be9f75ad46345",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/evidence-map.json",
+          "expected": "782d78fe7215b050d23a602123407d4abcaf78233743f239a8b1eaad4dbb33f8",
+          "actual": "782d78fe7215b050d23a602123407d4abcaf78233743f239a8b1eaad4dbb33f8",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/human-review-plan.json",
+          "expected": "361d331aaec5726bd3d1e2f837c791ca655460020699d4b0c4d8d2bf97fee2b1",
+          "actual": "361d331aaec5726bd3d1e2f837c791ca655460020699d4b0c4d8d2bf97fee2b1",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/REVIEW.md",
+          "expected": "ea3cb8d31694ce7cfe90f0e09bcf9191a8a9efd9ffe8d906aa211f638a906dc6",
+          "actual": "ea3cb8d31694ce7cfe90f0e09bcf9191a8a9efd9ffe8d906aa211f638a906dc6",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-001.md",
+          "expected": "350e172f49561cad66be7ed9d9a813d53e39d3d2a19a158ba12e6cdc86bb0c9b",
+          "actual": "350e172f49561cad66be7ed9d9a813d53e39d3d2a19a158ba12e6cdc86bb0c9b",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-002.md",
+          "expected": "d602ad9974df5df8c21f281793439d73f93edd91395e315ade11ba8c8fd2bb37",
+          "actual": "d602ad9974df5df8c21f281793439d73f93edd91395e315ade11ba8c8fd2bb37",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-003.md",
+          "expected": "087115c6cb3dae64574384b5bfbe1ccfd6b2bf9a028d645d329517a45fc67c5b",
+          "actual": "087115c6cb3dae64574384b5bfbe1ccfd6b2bf9a028d645d329517a45fc67c5b",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-004.md",
+          "expected": "03b678734ffce0cc5e170d7db307bf3fdf93cc7fbfe9b81b971596c297bb458a",
+          "actual": "03b678734ffce0cc5e170d7db307bf3fdf93cc7fbfe9b81b971596c297bb458a",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-005.md",
+          "expected": "49956a55edc5ac4cc79ad431bd2d06960104f1593b1eb2520d9d075a388d7e75",
+          "actual": "49956a55edc5ac4cc79ad431bd2d06960104f1593b1eb2520d9d075a388d7e75",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-006.md",
+          "expected": "cb41ca8984de70e91c062e355885a41d1b8fd000d15109981d65b20c6778fd83",
+          "actual": "cb41ca8984de70e91c062e355885a41d1b8fd000d15109981d65b20c6778fd83",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-007.md",
+          "expected": "dd9d248ba9f099c34c6fce15d514031e34e7393f41b7aba8526f435135aa73b5",
+          "actual": "dd9d248ba9f099c34c6fce15d514031e34e7393f41b7aba8526f435135aa73b5",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-008.md",
+          "expected": "8021cf582eb5d28f82025480f7c6c9bd0c53ae58cb82f56dbbb1e00fd75d350c",
+          "actual": "8021cf582eb5d28f82025480f7c6c9bd0c53ae58cb82f56dbbb1e00fd75d350c",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-009.md",
+          "expected": "ee42e001846ffa92c390c821ca02ba85d82fe7d309d38fc751e805f7d4ce6d64",
+          "actual": "ee42e001846ffa92c390c821ca02ba85d82fe7d309d38fc751e805f7d4ce6d64",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-010.md",
+          "expected": "648652c3b2e7d0db4fb61968460cbdcf20310ade21ec2ced295d80a5e08dd0ea",
+          "actual": "648652c3b2e7d0db4fb61968460cbdcf20310ade21ec2ced295d80a5e08dd0ea",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-011.md",
+          "expected": "676b86445c720a5a30d21b9af61662b5bd465116707cc94ca5ec9a65591f1280",
+          "actual": "676b86445c720a5a30d21b9af61662b5bd465116707cc94ca5ec9a65591f1280",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-012.md",
+          "expected": "a6899d67da4cd08a25b2c11bdb6635df6c113e752ca431cd1e8826cbd2ff64bc",
+          "actual": "a6899d67da4cd08a25b2c11bdb6635df6c113e752ca431cd1e8826cbd2ff64bc",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-013.md",
+          "expected": "88083d92bc54eba43ceb36afb96c573f33fedf7c09a66e0c6258ae8d9dca36f0",
+          "actual": "88083d92bc54eba43ceb36afb96c573f33fedf7c09a66e0c6258ae8d9dca36f0",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-014.md",
+          "expected": "878f466562d51b6b54c36b17a86d3923ce834d0c1070613d2f9a01943e2ccf59",
+          "actual": "878f466562d51b6b54c36b17a86d3923ce834d0c1070613d2f9a01943e2ccf59",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-015.md",
+          "expected": "edf00f4c0178c3041df8a692586e6ec699823e787eb7ba53b5444dd4faed1de5",
+          "actual": "edf00f4c0178c3041df8a692586e6ec699823e787eb7ba53b5444dd4faed1de5",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-016.md",
+          "expected": "f8b8203935c75baefdcc768010b9983959571d5a318bf1a4c1f13a54a5da410a",
+          "actual": "f8b8203935c75baefdcc768010b9983959571d5a318bf1a4c1f13a54a5da410a",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-017.md",
+          "expected": "6b3cc12286d8b8f043a095bec1409a6928d604fb96f0f4749216e165f230c54b",
+          "actual": "6b3cc12286d8b8f043a095bec1409a6928d604fb96f0f4749216e165f230c54b",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-018.md",
+          "expected": "fb08c11a7f776afb8beb65984f2ed3bceb46d3cc484c02df764fef3d63fcd8fc",
+          "actual": "fb08c11a7f776afb8beb65984f2ed3bceb46d3cc484c02df764fef3d63fcd8fc",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-019.md",
+          "expected": "f9600d00535d3a950dd3bd86f18327a2d585a667838f6fff35accb9f7d0fc311",
+          "actual": "f9600d00535d3a950dd3bd86f18327a2d585a667838f6fff35accb9f7d0fc311",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-020.md",
+          "expected": "222e225781db8f91b5b1e1c6bddbed801ef74ebc81e1647ffa74ec02b5b3366c",
+          "actual": "222e225781db8f91b5b1e1c6bddbed801ef74ebc81e1647ffa74ec02b5b3366c",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-021.md",
+          "expected": "6e0bf1986c46b7c8069532da1bb90e3aaf4209be4cf1843f4dffc21b8eaf1951",
+          "actual": "6e0bf1986c46b7c8069532da1bb90e3aaf4209be4cf1843f4dffc21b8eaf1951",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-022.md",
+          "expected": "b53b4088332c20fb7879721e49871a267d78703f6c4c8f95398d7a86acf5c5d4",
+          "actual": "b53b4088332c20fb7879721e49871a267d78703f6c4c8f95398d7a86acf5c5d4",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-023.md",
+          "expected": "4fa6c43a415ba237f59b1ab60c9f06a15c755993c949a49668034a8448d73ddc",
+          "actual": "4fa6c43a415ba237f59b1ab60c9f06a15c755993c949a49668034a8448d73ddc",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-024.md",
+          "expected": "a84748f97b19fd155b0dedbec285221f9bc39844f1c16a647629d6d86eb02bfc",
+          "actual": "a84748f97b19fd155b0dedbec285221f9bc39844f1c16a647629d6d86eb02bfc",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-025.md",
+          "expected": "dc45fb0180678de3d950e5c65a1f17836a9c66873c4ee1741611e924d7576c90",
+          "actual": "dc45fb0180678de3d950e5c65a1f17836a9c66873c4ee1741611e924d7576c90",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-026.md",
+          "expected": "dab22f5eb8ab514dfc3f1f8d78e4c34567631824759e03231ee1be20f16eb952",
+          "actual": "dab22f5eb8ab514dfc3f1f8d78e4c34567631824759e03231ee1be20f16eb952",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-027.md",
+          "expected": "a96a7fb24fcfae7f9b06b4c0a553ccc99e58c0068ddf6d26a871437615b2167b",
+          "actual": "a96a7fb24fcfae7f9b06b4c0a553ccc99e58c0068ddf6d26a871437615b2167b",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-028.md",
+          "expected": "b8b6749f93dc7f8eb7c0085b0f6784dbc76ee5838477e4c29be9eeb8bc4f04d6",
+          "actual": "b8b6749f93dc7f8eb7c0085b0f6784dbc76ee5838477e4c29be9eeb8bc4f04d6",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-029.md",
+          "expected": "434bc35f17d6c1cb1816d1fa2ea6510f25fafa3c17e6c609945319d262fe0054",
+          "actual": "434bc35f17d6c1cb1816d1fa2ea6510f25fafa3c17e6c609945319d262fe0054",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-030.md",
+          "expected": "a620e996e170360e7d56ea7da10d53b4e9cc4bbc67dca3b09f0867faf6005575",
+          "actual": "a620e996e170360e7d56ea7da10d53b4e9cc4bbc67dca3b09f0867faf6005575",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-031.md",
+          "expected": "f92e04407c82b432419837b54ca48cf68292d8d604cd99925a09f243b3dcfca7",
+          "actual": "f92e04407c82b432419837b54ca48cf68292d8d604cd99925a09f243b3dcfca7",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-032.md",
+          "expected": "2ce22abbeb807586ba937a11672704a5e9860d93b3d9da8c078efa587994e5aa",
+          "actual": "2ce22abbeb807586ba937a11672704a5e9860d93b3d9da8c078efa587994e5aa",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-033.md",
+          "expected": "7c43dcdcd05c2cb71843ec424ff5bdcad375255227286f722d8ec93e6afc33d0",
+          "actual": "7c43dcdcd05c2cb71843ec424ff5bdcad375255227286f722d8ec93e6afc33d0",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-034.md",
+          "expected": "21def253c4657c25bead1fccc4930caa77ac15ed114da9fe14a74842f59b477c",
+          "actual": "21def253c4657c25bead1fccc4930caa77ac15ed114da9fe14a74842f59b477c",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-035.md",
+          "expected": "149ef08d09b922613ac0ff48ca86a24af54df1b734548759e0308fef17928bb8",
+          "actual": "149ef08d09b922613ac0ff48ca86a24af54df1b734548759e0308fef17928bb8",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-036.md",
+          "expected": "91e3eee88d6b8ae7e4d392e91b70a6c3aac8e4d920e689b1f8adf4b0b3126cfb",
+          "actual": "91e3eee88d6b8ae7e4d392e91b70a6c3aac8e4d920e689b1f8adf4b0b3126cfb",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-037.md",
+          "expected": "5b4f8312080ac4eb4eda9b81d2f98820e64933f8a14b98fbddbc7f18702ec2a9",
+          "actual": "5b4f8312080ac4eb4eda9b81d2f98820e64933f8a14b98fbddbc7f18702ec2a9",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-038.md",
+          "expected": "5b3f54197fcdf1282dd4afea0e05f0c29b94184256d7840a717760d36d68ee7c",
+          "actual": "5b3f54197fcdf1282dd4afea0e05f0c29b94184256d7840a717760d36d68ee7c",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-039.md",
+          "expected": "4bb7e80b3f3ccb8da0c70ef31211189d317d9ffa369006adddfd20b4408ed0de",
+          "actual": "4bb7e80b3f3ccb8da0c70ef31211189d317d9ffa369006adddfd20b4408ed0de",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-040.md",
+          "expected": "bec360fdf53c953f1639c1b35a3b251312abc0a231616bb28a805f04a379a1ca",
+          "actual": "bec360fdf53c953f1639c1b35a3b251312abc0a231616bb28a805f04a379a1ca",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-041.md",
+          "expected": "a07304f9ad33b6879fea0294fc3bb4157335d874940ecb766a91f022ac5eea67",
+          "actual": "a07304f9ad33b6879fea0294fc3bb4157335d874940ecb766a91f022ac5eea67",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-042.md",
+          "expected": "b7ca7caac957defb4e5646810d27f4e5cc2f2767894aeefe9f1eace25c164515",
+          "actual": "b7ca7caac957defb4e5646810d27f4e5cc2f2767894aeefe9f1eace25c164515",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-043.md",
+          "expected": "eb7a3bf1a193423b60ea8a8087ea2896e4728e867ce914366c3efbdb7de71409",
+          "actual": "eb7a3bf1a193423b60ea8a8087ea2896e4728e867ce914366c3efbdb7de71409",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-044.md",
+          "expected": "d47464dd80bf713016841857cb5224e0b5c582bfd8c70bdf90399eee6fcd389f",
+          "actual": "d47464dd80bf713016841857cb5224e0b5c582bfd8c70bdf90399eee6fcd389f",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-045.md",
+          "expected": "1615ddf3c7c2ca543a8329324f78ff06e224a71edf31bfc2171970b57a6dcc2e",
+          "actual": "1615ddf3c7c2ca543a8329324f78ff06e224a71edf31bfc2171970b57a6dcc2e",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-046.md",
+          "expected": "f4fc8199ac5e8bb833b0b6d7019e8edd6354d13502f0aebf1a4f59d39f532c09",
+          "actual": "f4fc8199ac5e8bb833b0b6d7019e8edd6354d13502f0aebf1a4f59d39f532c09",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-047.md",
+          "expected": "356475f82bf0b1e1b7fcf18c8afc1a38431c56d9da63c571f30f6e70cd1aee57",
+          "actual": "356475f82bf0b1e1b7fcf18c8afc1a38431c56d9da63c571f30f6e70cd1aee57",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-048.md",
+          "expected": "e5f43dd2da057868731e612c3a65a2324f8203d7668b631089b3c3998b3f64a3",
+          "actual": "e5f43dd2da057868731e612c3a65a2324f8203d7668b631089b3c3998b3f64a3",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-049.md",
+          "expected": "ab530786d658b54a59bf3ad8d3d7f5e181091caa68f5c587e897d35fa59aae40",
+          "actual": "ab530786d658b54a59bf3ad8d3d7f5e181091caa68f5c587e897d35fa59aae40",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-050.md",
+          "expected": "13bfaa0dbfe9ac6f1d53cd6a2ff1f4543ee7eaf9de354de0b119c96071c3d23e",
+          "actual": "13bfaa0dbfe9ac6f1d53cd6a2ff1f4543ee7eaf9de354de0b119c96071c3d23e",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-051.md",
+          "expected": "1dfc0cb5d4b6c2e647d964464c043c9fe5eab62b94e61a82dd7568973774cbe9",
+          "actual": "1dfc0cb5d4b6c2e647d964464c043c9fe5eab62b94e61a82dd7568973774cbe9",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-052.md",
+          "expected": "81753b25a93974ab61f0707680b9749ccc944f7f5989b35f98668cf1aa156463",
+          "actual": "81753b25a93974ab61f0707680b9749ccc944f7f5989b35f98668cf1aa156463",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-053.md",
+          "expected": "411e28434c333a0e5457b153f0b483be80a0888f60369e0f5763c76a019303c6",
+          "actual": "411e28434c333a0e5457b153f0b483be80a0888f60369e0f5763c76a019303c6",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-054.md",
+          "expected": "5c2f30a842d59a27cff142d1c91d9fb40db6660dcbc41cebc020e7a3bdcfe5c8",
+          "actual": "5c2f30a842d59a27cff142d1c91d9fb40db6660dcbc41cebc020e7a3bdcfe5c8",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-055.md",
+          "expected": "822688dc8bd32515a4b16951ffe8c64f1babdc5f65b43c59ef8ac81832f4257e",
+          "actual": "822688dc8bd32515a4b16951ffe8c64f1babdc5f65b43c59ef8ac81832f4257e",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-056.md",
+          "expected": "61feb4ce23d87d30bc973633bf305c3354666fedf4c29f925451497bf0cd14c2",
+          "actual": "61feb4ce23d87d30bc973633bf305c3354666fedf4c29f925451497bf0cd14c2",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-057.md",
+          "expected": "58c5f7d927cff1e4ef392e7a63c6f180825762d82623f92172706a34f7abf408",
+          "actual": "58c5f7d927cff1e4ef392e7a63c6f180825762d82623f92172706a34f7abf408",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-058.md",
+          "expected": "e5292feb47f6481a7468df968aeef3c5975a0f6a16ae48a704fe568f09d1b5c3",
+          "actual": "e5292feb47f6481a7468df968aeef3c5975a0f6a16ae48a704fe568f09d1b5c3",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-059.md",
+          "expected": "faa9188f394d161ee6c101b7efa1f6d9414ea72bfcee0d628f1c4f7d659018ba",
+          "actual": "faa9188f394d161ee6c101b7efa1f6d9414ea72bfcee0d628f1c4f7d659018ba",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-060.md",
+          "expected": "d6a675f3d93d3abce9e2f7e835df71036cbd54ef8cdb2c5e6e6984bedb2c2203",
+          "actual": "d6a675f3d93d3abce9e2f7e835df71036cbd54ef8cdb2c5e6e6984bedb2c2203",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-061.md",
+          "expected": "7a7cc4deee53b04f4bf53bf65898c013561d0a309ef837c93d778b2241cf28a1",
+          "actual": "7a7cc4deee53b04f4bf53bf65898c013561d0a309ef837c93d778b2241cf28a1",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-062.md",
+          "expected": "cb158a076663cd1e8f0480b6b8d5b9e70bd731281947707dd4c5b9cff9b4a117",
+          "actual": "cb158a076663cd1e8f0480b6b8d5b9e70bd731281947707dd4c5b9cff9b4a117",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-063.md",
+          "expected": "afbdff99d1e0e6583277220277c0b44086980815f2f2d41d2bb8f2564081f9b5",
+          "actual": "afbdff99d1e0e6583277220277c0b44086980815f2f2d41d2bb8f2564081f9b5",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-064.md",
+          "expected": "0032bc2c3ba26fd69132638639708965ab5749f88e90766a47f446d1b5db3763",
+          "actual": "0032bc2c3ba26fd69132638639708965ab5749f88e90766a47f446d1b5db3763",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-065.md",
+          "expected": "59cadb71796967ba85e704c8edb0ea8cd183db4ddb3348828f3c564c7a9d812d",
+          "actual": "59cadb71796967ba85e704c8edb0ea8cd183db4ddb3348828f3c564c7a9d812d",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-066.md",
+          "expected": "4520f1bfd060a82ee38d2bbda09b4aa1eeee474f07d13363a862597146bfbef2",
+          "actual": "4520f1bfd060a82ee38d2bbda09b4aa1eeee474f07d13363a862597146bfbef2",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-067.md",
+          "expected": "738ac91f6a6b9f4fef2763b418de3457c73c1195b9ce8239b863d15d90b31bf4",
+          "actual": "738ac91f6a6b9f4fef2763b418de3457c73c1195b9ce8239b863d15d90b31bf4",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-068.md",
+          "expected": "1d091fb7b35cb3686e9cf83e3bbb01821586157bbdf9469e3b88c4c31ed8d20d",
+          "actual": "1d091fb7b35cb3686e9cf83e3bbb01821586157bbdf9469e3b88c4c31ed8d20d",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-069.md",
+          "expected": "b67cde5593964db53363cd15fee41534fa186b2f7ef33159f528bdacaa976318",
+          "actual": "b67cde5593964db53363cd15fee41534fa186b2f7ef33159f528bdacaa976318",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-070.md",
+          "expected": "b5917ff0a32e0aa80770e1da271ed0821a7f87cea3aea40e0b980f8a60d72b90",
+          "actual": "b5917ff0a32e0aa80770e1da271ed0821a7f87cea3aea40e0b980f8a60d72b90",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-071.md",
+          "expected": "7fc1357a20c9dde9a16639d1ab146c6a3dea46c06e94eee23db39702f8e17c03",
+          "actual": "7fc1357a20c9dde9a16639d1ab146c6a3dea46c06e94eee23db39702f8e17c03",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-072.md",
+          "expected": "555fef9e06d1704b210a17689090ce86d2cc3e5e9bbea8e9677273052addbaf6",
+          "actual": "555fef9e06d1704b210a17689090ce86d2cc3e5e9bbea8e9677273052addbaf6",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-073.md",
+          "expected": "660612845809cbdb49331f9dcfcbb1669989a189f97c58cefe664e5de22b922f",
+          "actual": "660612845809cbdb49331f9dcfcbb1669989a189f97c58cefe664e5de22b922f",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-074.md",
+          "expected": "1b374cad84a9e66cc947c1d60ebd6d8a1a3b49657534148a26995651da56ca50",
+          "actual": "1b374cad84a9e66cc947c1d60ebd6d8a1a3b49657534148a26995651da56ca50",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-075.md",
+          "expected": "afdf5920628fc2759da460fc9188a55b220792cec99043c7ebf35fd594b9b611",
+          "actual": "afdf5920628fc2759da460fc9188a55b220792cec99043c7ebf35fd594b9b611",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-076.md",
+          "expected": "48f9a4d8ae01961512a737f395044c429192212418474585770c5ebe8c3e7746",
+          "actual": "48f9a4d8ae01961512a737f395044c429192212418474585770c5ebe8c3e7746",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-077.md",
+          "expected": "d43b4bb419653ba8147eede3a18bfb232a21767b4a42e397ae32cbbc1908c0b0",
+          "actual": "d43b4bb419653ba8147eede3a18bfb232a21767b4a42e397ae32cbbc1908c0b0",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-078.md",
+          "expected": "4ca2a61bff24a169f85a1b90f1fa16b159f0d6ae61160a93c3e658de49eb46b3",
+          "actual": "4ca2a61bff24a169f85a1b90f1fa16b159f0d6ae61160a93c3e658de49eb46b3",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-079.md",
+          "expected": "fe2935ad358979d8f6c26c116318dc85cca89ce68a44d19d66d0984a4f27e71f",
+          "actual": "fe2935ad358979d8f6c26c116318dc85cca89ce68a44d19d66d0984a4f27e71f",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-080.md",
+          "expected": "ac66f3d83b0113e291e94c43066eaa5284d670810caa4ee62075bc0d0a150690",
+          "actual": "ac66f3d83b0113e291e94c43066eaa5284d670810caa4ee62075bc0d0a150690",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-081.md",
+          "expected": "0f139953f564101316630ba8adf7f1c57197e119404348cb76ecdab821de3229",
+          "actual": "0f139953f564101316630ba8adf7f1c57197e119404348cb76ecdab821de3229",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-082.md",
+          "expected": "0c31a47fc3ff2808a10e3e3515138bfe82c2ed70ea18b9f528d06f2777ff8c4f",
+          "actual": "0c31a47fc3ff2808a10e3e3515138bfe82c2ed70ea18b9f528d06f2777ff8c4f",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-083.md",
+          "expected": "5a537c78b9dceadce5ad5a2ba9148c893ce786a7b5ffb2e975829988d9d7d68f",
+          "actual": "5a537c78b9dceadce5ad5a2ba9148c893ce786a7b5ffb2e975829988d9d7d68f",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-084.md",
+          "expected": "21a9624fd57be7137b5bf0afd43bacae46c152301577e64a5ddf95238063ea70",
+          "actual": "21a9624fd57be7137b5bf0afd43bacae46c152301577e64a5ddf95238063ea70",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-085.md",
+          "expected": "651718cb1d707d97f34291df1abef7a55196b6a4bb52422ae1eecb4101d21ad6",
+          "actual": "651718cb1d707d97f34291df1abef7a55196b6a4bb52422ae1eecb4101d21ad6",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-086.md",
+          "expected": "2fb006521a36833c773636020b9782cdfbd65f107c4f5077611565ac5951f4fe",
+          "actual": "2fb006521a36833c773636020b9782cdfbd65f107c4f5077611565ac5951f4fe",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-087.md",
+          "expected": "d2bad3bb3695c05f9672c97aa57c01248f7bc6036ab468b03d9172a91dd895f0",
+          "actual": "d2bad3bb3695c05f9672c97aa57c01248f7bc6036ab468b03d9172a91dd895f0",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-088.md",
+          "expected": "3395a305f10d506e8f87f49971f8cb8e6acb1af1baafe1e9d259d9358a8c5750",
+          "actual": "3395a305f10d506e8f87f49971f8cb8e6acb1af1baafe1e9d259d9358a8c5750",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-089.md",
+          "expected": "542ba8261b62884d38c64fd7d84feeef5672e8cadd7fb69dd4f06dcb484e8de1",
+          "actual": "542ba8261b62884d38c64fd7d84feeef5672e8cadd7fb69dd4f06dcb484e8de1",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-090.md",
+          "expected": "7c0096dac464e79552e42292edd0a0ee062f8fa38fc9ea62317db7bf4ab2db2e",
+          "actual": "7c0096dac464e79552e42292edd0a0ee062f8fa38fc9ea62317db7bf4ab2db2e",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-091.md",
+          "expected": "a1629a088b4149c6efcaee21cc8966d975518ae4abb055640046fcb6f1f46164",
+          "actual": "a1629a088b4149c6efcaee21cc8966d975518ae4abb055640046fcb6f1f46164",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-092.md",
+          "expected": "0b8b9a51e58c606e8383ce7d11cf1a64ece51676fa778e034af1f20215646ec2",
+          "actual": "0b8b9a51e58c606e8383ce7d11cf1a64ece51676fa778e034af1f20215646ec2",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-093.md",
+          "expected": "11565a3c2aed39f2b1e5e9c157532e84fc37834ef6731b2ec9d9ff18b2649a40",
+          "actual": "11565a3c2aed39f2b1e5e9c157532e84fc37834ef6731b2ec9d9ff18b2649a40",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-094.md",
+          "expected": "ed761b973ed69c8f8aae88e3edeb8f8245fefd120d284fed7f9a9dd2d4450e8f",
+          "actual": "ed761b973ed69c8f8aae88e3edeb8f8245fefd120d284fed7f9a9dd2d4450e8f",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-095.md",
+          "expected": "54458e17f2589bba8b7fb3432e9e212a3f1beb41235041d392b34db347a32897",
+          "actual": "54458e17f2589bba8b7fb3432e9e212a3f1beb41235041d392b34db347a32897",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-096.md",
+          "expected": "a56e392b21ca0d379992a6dbffdee034d69a597f6b07453534ccf503843e43da",
+          "actual": "a56e392b21ca0d379992a6dbffdee034d69a597f6b07453534ccf503843e43da",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-097.md",
+          "expected": "1703f691acf771606037c087d6b686a4cf82747399d41c8f47fe33ec513a0fb1",
+          "actual": "1703f691acf771606037c087d6b686a4cf82747399d41c8f47fe33ec513a0fb1",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-098.md",
+          "expected": "726cb00e453a2eb5b3171356734e791bf8efc3d955d8cf47b6ec0367c4ef0f7e",
+          "actual": "726cb00e453a2eb5b3171356734e791bf8efc3d955d8cf47b6ec0367c4ef0f7e",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-099.md",
+          "expected": "2db222f9d6bf60c6b6087409d4e3fc0f2de4f716df8411ea15840de69288dc7c",
+          "actual": "2db222f9d6bf60c6b6087409d4e3fc0f2de4f716df8411ea15840de69288dc7c",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-100.md",
+          "expected": "5c675f46f131943ff918f782cc0c9d96825f6a4a7420cc2fb333ad2cedd5c015",
+          "actual": "5c675f46f131943ff918f782cc0c9d96825f6a4a7420cc2fb333ad2cedd5c015",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-101.md",
+          "expected": "9f97f909aa263158ddf4e9432b8481bd61eafabc9102512414565615a4565c7b",
+          "actual": "9f97f909aa263158ddf4e9432b8481bd61eafabc9102512414565615a4565c7b",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-102.md",
+          "expected": "94753a800aaa3f5ca3483aeb05ffd72855c09481eae11e6becffb89e83468234",
+          "actual": "94753a800aaa3f5ca3483aeb05ffd72855c09481eae11e6becffb89e83468234",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-103.md",
+          "expected": "c8086143904f068218c1da4b57199f6c6d635816a7092d38bdcc5a7604eb900f",
+          "actual": "c8086143904f068218c1da4b57199f6c6d635816a7092d38bdcc5a7604eb900f",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-104.md",
+          "expected": "38f170c79022c1295df7ebbca835b2897bda8bab784df08f55714112a056b9e0",
+          "actual": "38f170c79022c1295df7ebbca835b2897bda8bab784df08f55714112a056b9e0",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-105.md",
+          "expected": "4647b07b25d13de307082d858fe5a42688c1d13a91419a72cca40d194f33e7fc",
+          "actual": "4647b07b25d13de307082d858fe5a42688c1d13a91419a72cca40d194f33e7fc",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-106.md",
+          "expected": "175aad1b43bf305e84c424d8f23ab7c03b455ba1394fb559eab43a5bc48fbaa2",
+          "actual": "175aad1b43bf305e84c424d8f23ab7c03b455ba1394fb559eab43a5bc48fbaa2",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-107.md",
+          "expected": "cefe146364b2b647511d38dd82db8dcc72d956ea4242945f144d5bb567c54c1e",
+          "actual": "cefe146364b2b647511d38dd82db8dcc72d956ea4242945f144d5bb567c54c1e",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-108.md",
+          "expected": "ba8591ac5f7c11b45beb3b310034742c2987c9f1ce0cb0ef4c8fd313fe643b0d",
+          "actual": "ba8591ac5f7c11b45beb3b310034742c2987c9f1ce0cb0ef4c8fd313fe643b0d",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-109.md",
+          "expected": "88d7a3136b2d7a3b0e497de9f8173d55d1bac187e9517f07c8678304c7245605",
+          "actual": "88d7a3136b2d7a3b0e497de9f8173d55d1bac187e9517f07c8678304c7245605",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-110.md",
+          "expected": "30b1d2f51e184fed7a62244854463e79d249268245e2503306ac7a499f5ee143",
+          "actual": "30b1d2f51e184fed7a62244854463e79d249268245e2503306ac7a499f5ee143",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-111.md",
+          "expected": "d49c46e42a62001ef5a371ad649178539baeb892a1d46efc83828e1fcaa31f41",
+          "actual": "d49c46e42a62001ef5a371ad649178539baeb892a1d46efc83828e1fcaa31f41",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-112.md",
+          "expected": "3d60c23e3fd57cc78faf1f837ba59f8651ea30db72e176cca39aa7331eed47b4",
+          "actual": "3d60c23e3fd57cc78faf1f837ba59f8651ea30db72e176cca39aa7331eed47b4",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-113.md",
+          "expected": "8cfe55f9db2aedf40608cd1cce87f72b6350f2a953df4248303745285fa51067",
+          "actual": "8cfe55f9db2aedf40608cd1cce87f72b6350f2a953df4248303745285fa51067",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-114.md",
+          "expected": "cb3717803d75cd8e3b9613788e8174e48eeeb53e849a9a4788b417ab8d4a926c",
+          "actual": "cb3717803d75cd8e3b9613788e8174e48eeeb53e849a9a4788b417ab8d4a926c",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-115.md",
+          "expected": "f080ad116f31512d8ab593670a88a7e30ca92785ffa3aca9277cddf7d01d2f0b",
+          "actual": "f080ad116f31512d8ab593670a88a7e30ca92785ffa3aca9277cddf7d01d2f0b",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-116.md",
+          "expected": "81321d782e1eacb22623081572255836ac3f6bf221ab8e8107075cda7a931aab",
+          "actual": "81321d782e1eacb22623081572255836ac3f6bf221ab8e8107075cda7a931aab",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-117.md",
+          "expected": "47e1c07d831a2d37f573eb70567f0dec95d79ab6f01f361c7ef5fb6207e3b0ba",
+          "actual": "47e1c07d831a2d37f573eb70567f0dec95d79ab6f01f361c7ef5fb6207e3b0ba",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-118.md",
+          "expected": "f97061d1d5fbb45ca4b8e1d3272c510ed8aae78bc43d6bca3712ee512046765e",
+          "actual": "f97061d1d5fbb45ca4b8e1d3272c510ed8aae78bc43d6bca3712ee512046765e",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-119.md",
+          "expected": "f0031e8a9c324d580d70e5015083e6a712617aaf3a3ff879f2636f7e75d66414",
+          "actual": "f0031e8a9c324d580d70e5015083e6a712617aaf3a3ff879f2636f7e75d66414",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/review-cards/main-120.md",
+          "expected": "4417e00e2a12db2f06e616dd73b24b9e66cce5c34c5faba3cffe4f0b51f7d50a",
+          "actual": "4417e00e2a12db2f06e616dd73b24b9e66cce5c34c5faba3cffe4f0b51f7d50a",
+          "matches": true
+        },
+        {
+          "path": "tools/ds-02/practice-seeds.json",
+          "expected": "0772d3035883af3edc4ebaf22d934b2747a7646ec1517c4491e03e2e67c434ed",
+          "actual": "0772d3035883af3edc4ebaf22d934b2747a7646ec1517c4491e03e2e67c434ed",
+          "matches": true
+        },
+        {
+          "path": "tools/ds-02/evaluation-seeds.json",
+          "expected": "418cd9b55763cc2e3958e53dc30f07dbae886c78a307641f3de44cd2a3647185",
+          "actual": "418cd9b55763cc2e3958e53dc30f07dbae886c78a307641f3de44cd2a3647185",
+          "matches": true
+        },
+        {
+          "path": "tools/ds-02/onboarding-seeds.json",
+          "expected": "7d71b48a53fad2cc99acd2891960ffd2a7de69711889b58c99ddd43862b825f3",
+          "actual": "7d71b48a53fad2cc99acd2891960ffd2a7de69711889b58c99ddd43862b825f3",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-01-v1/pilot.json",
+          "expected": "74ddd83fec11c3edad97d0744d1c5aee94d01bc746e702158809bdf16355ebd5",
+          "actual": "74ddd83fec11c3edad97d0744d1c5aee94d01bc746e702158809bdf16355ebd5",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-01-v2/pilot.json",
+          "expected": "63ccdf9973d2b8d7ec02d7f493d0dd2daa17093fd600b75aecd3a389d93547e8",
+          "actual": "63ccdf9973d2b8d7ec02d7f493d0dd2daa17093fd600b75aecd3a389d93547e8",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-01-v3/pilot.json",
+          "expected": "eb77ddca2425875b6759728e148889d68c4aa39d6bcab0e7fcefc2ff3c1920e2",
+          "actual": "eb77ddca2425875b6759728e148889d68c4aa39d6bcab0e7fcefc2ff3c1920e2",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-01-v4/pilot.json",
+          "expected": "ea479dde520e019e3d93f17a42e777c2ca3144486cdb57ed4be8817c449fdec7",
+          "actual": "ea479dde520e019e3d93f17a42e777c2ca3144486cdb57ed4be8817c449fdec7",
+          "matches": true
+        },
+        {
+          "path": "artifacts/data-01/snapshot-20261129-v3/candidates.jsonl",
+          "expected": "51458a3e8b921d9f362a76c289a7128e672f2952de2352926c1249f01ab42be4",
+          "actual": "51458a3e8b921d9f362a76c289a7128e672f2952de2352926c1249f01ab42be4",
+          "matches": true
+        },
+        {
+          "path": "research/corpus/data-01-v3/manifest.json",
+          "expected": "8cc56cc1d9819a2d153e92b3f1307126bf037493e9cd943497cbc826ba1f8dbc",
+          "actual": "8cc56cc1d9819a2d153e92b3f1307126bf037493e9cd943497cbc826ba1f8dbc",
+          "matches": true
+        },
+        {
+          "path": "research/corpus/data-01-v3/source-inventory.jsonl",
+          "expected": "7742a69c8680b563127b2ce797acaeca2f732218ab325a8458ae59beecd96c95",
+          "actual": "7742a69c8680b563127b2ce797acaeca2f732218ab325a8458ae59beecd96c95",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-01-v4/evidence-map.json",
+          "expected": "782d78fe7215b050d23a602123407d4abcaf78233743f239a8b1eaad4dbb33f8",
+          "actual": "782d78fe7215b050d23a602123407d4abcaf78233743f239a8b1eaad4dbb33f8",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-01-v4/dataset.schema.json",
+          "expected": "5473bb066bc1aaee66ef0795f640c9131f873393641ce73ae5b1c8d96df61d64",
+          "actual": "5473bb066bc1aaee66ef0795f640c9131f873393641ce73ae5b1c8d96df61d64",
+          "matches": true
+        },
+        {
+          "path": "research/evaluation/eval-02-v2/rubric.json",
+          "expected": "2ae109d1a6aca12abc61e1a41fa2d5efbb4c1acdafd33131200d969b8f8350ad",
+          "actual": "2ae109d1a6aca12abc61e1a41fa2d5efbb4c1acdafd33131200d969b8f8350ad",
+          "matches": true
+        },
+        {
+          "path": "research/evaluation/eval-02-v2/scoring-guide.md",
+          "expected": "b5c51f21d49122c47fe34f2914a77546eed0594b3e26e0c132441c50d0195d7f",
+          "actual": "b5c51f21d49122c47fe34f2914a77546eed0594b3e26e0c132441c50d0195d7f",
+          "matches": true
+        },
+        {
+          "path": "research/rubrics/uc-02-v3/policy.json",
+          "expected": "69add7820076d35c4ed7afab72a4ac6f6a3523bc0bfb4c1ae1aaaa901bfeb1eb",
+          "actual": "69add7820076d35c4ed7afab72a4ac6f6a3523bc0bfb4c1ae1aaaa901bfeb1eb",
+          "matches": true
+        },
+        {
+          "path": "research/evaluation/eval-01-v1/applicability.json",
+          "expected": "5cb30876a8f16f00d753d0c712993f6779b76d165f49bc540407d38bf1a509a9",
+          "actual": "5cb30876a8f16f00d753d0c712993f6779b76d165f49bc540407d38bf1a509a9",
+          "matches": true
+        },
+        {
+          "path": "docs/research/RES-01-protocol.md",
+          "expected": "5a46c8ab75d7006fec980c977244f46f4ea023cf93fbedffb9a503a2b0827cf9",
+          "actual": "5a46c8ab75d7006fec980c977244f46f4ea023cf93fbedffb9a503a2b0827cf9",
+          "matches": true
+        },
+        {
+          "path": "contracts/v1/domain.schema.json",
+          "expected": "dd30836f920f73d62e65621569ec5162acef00a5d5fc03e5494c43b76dc64e6c",
+          "actual": "dd30836f920f73d62e65621569ec5162acef00a5d5fc03e5494c43b76dc64e6c",
+          "matches": true
+        },
+        {
+          "path": "contracts/v1/contract.schema.json",
+          "expected": "2152875519f305a92a60a72f6468e6d20d87a9c77590ba396eba4e34bc4803ee",
+          "actual": "2152875519f305a92a60a72f6468e6d20d87a9c77590ba396eba4e34bc4803ee",
+          "matches": true
+        },
+        {
+          "path": "contracts/v1/http.schema.json",
+          "expected": "ded8cb3f4c97b546561eba07497160d40f3f23b44c723674e2c0aecb117f9f86",
+          "actual": "ded8cb3f4c97b546561eba07497160d40f3f23b44c723674e2c0aecb117f9f86",
+          "matches": true
+        },
+        {
+          "path": "tools/ds-01/dataset.mjs",
+          "expected": "e875d772cb08322ba7a075c3e1e720e7f37330f712273034eab0c1773a4e6869",
+          "actual": "e875d772cb08322ba7a075c3e1e720e7f37330f712273034eab0c1773a4e6869",
+          "matches": true
+        },
+        {
+          "path": "tools/ds-02/build.mjs",
+          "expected": "0fbb44ed31e7b338dc16b26338f97bcda8eb310486ccc7aa1783e323e5931b17",
+          "actual": "0fbb44ed31e7b338dc16b26338f97bcda8eb310486ccc7aa1783e323e5931b17",
+          "matches": true
+        },
+        {
+          "path": "tools/ds-02/dataset.mjs",
+          "expected": "c516e24c1bc224b9bbc874d4fe3611f2ef74d457fc49b68648b5a7936acf16e7",
+          "actual": "c516e24c1bc224b9bbc874d4fe3611f2ef74d457fc49b68648b5a7936acf16e7",
+          "matches": true
+        },
+        {
+          "path": "tools/ds-02/verify.mjs",
+          "expected": "070573c4ee99a5a8aceb982f076fe315062eb0317059fab9494b4acac54bb865",
+          "actual": "070573c4ee99a5a8aceb982f076fe315062eb0317059fab9494b4acac54bb865",
+          "matches": true
+        },
+        {
+          "path": "tools/ds-02/dataset.test.mjs",
+          "expected": "4b972f9ae865428f0ed9c65245ce33e9768fd09079ad9968a4559db218128817",
+          "actual": "4b972f9ae865428f0ed9c65245ce33e9768fd09079ad9968a4559db218128817",
+          "matches": true
+        },
+        {
+          "path": "tools/eval-02/sampling.ts",
+          "expected": "5c9ab42fcaf9385bb00a106d793da67b221d6eb2f21c1201c6bfa9584080fb70",
+          "actual": "5c9ab42fcaf9385bb00a106d793da67b221d6eb2f21c1201c6bfa9584080fb70",
+          "matches": true
+        },
+        {
+          "path": "src/modules/rag/application/validation.ts",
+          "expected": "44d4aafe2ad62ea85d2a44d02856ef77825ef223ccdda4e51066c3ec82684732",
+          "actual": "44d4aafe2ad62ea85d2a44d02856ef77825ef223ccdda4e51066c3ec82684732",
+          "matches": true
+        },
+        {
+          "path": "src/modules/rag/application/generation/schema.ts",
+          "expected": "8159ecb21f98adbe0d3dcbc94722fb85b9cb3acced70b4eb5c48425f580cff1e",
+          "actual": "8159ecb21f98adbe0d3dcbc94722fb85b9cb3acced70b4eb5c48425f580cff1e",
+          "matches": true
+        },
+        {
+          "path": "src/modules/rag/interface/primary/rest/http-contract.ts",
+          "expected": "ec0b191353427258d0a2aa25e76ca8bae9a48c359ae84a26f409dacd8d5ee5c0",
+          "actual": "ec0b191353427258d0a2aa25e76ca8bae9a48c359ae84a26f409dacd8d5ee5c0",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v1/manifest.json",
+          "expected": "09c8cfbc410f2e3aa6f9fafe12914d31e5b6f63b4d9f7fc94f57ed4d9afa6a1b",
+          "actual": "09c8cfbc410f2e3aa6f9fafe12914d31e5b6f63b4d9f7fc94f57ed4d9afa6a1b",
+          "matches": true
+        },
+        {
+          "path": "artifacts/uc-02/preparation-v3/chunks.jsonl",
+          "expected": "69f33f47b3f7f806a5b554a1be1467c1ff90377d044f570978f0a2ffd1ae9fe1",
+          "actual": "69f33f47b3f7f806a5b554a1be1467c1ff90377d044f570978f0a2ffd1ae9fe1",
+          "matches": true
+        },
+        {
+          "path": "research/rubrics/uc-02-v3/preparation-manifest.json",
+          "expected": "dfeb702a110450258ee90d8890843fb762426e4e9a90d7a7536dfa4c0e999294",
+          "actual": "dfeb702a110450258ee90d8890843fb762426e4e9a90d7a7536dfa4c0e999294",
+          "matches": true
+        },
+        {
+          "path": "research/rubrics/uc-02-v3/bundle.json",
+          "expected": "e437414b83779a496a2f937174db96f199c1e1b84cfe77dace94e4e618d02adf",
+          "actual": "e437414b83779a496a2f937174db96f199c1e1b84cfe77dace94e4e618d02adf",
+          "matches": true
+        },
+        {
+          "path": "artifacts/uc-02/preparation-v3/source-map.jsonl",
+          "expected": "5c3558de48a888cf293fca947a35f8d6316eab13ea70641c85b1da0522bd06ac",
+          "actual": "5c3558de48a888cf293fca947a35f8d6316eab13ea70641c85b1da0522bd06ac",
+          "matches": true
+        },
+        {
+          "path": "research/rubrics/uc-02-v3/guidance-en.json",
+          "expected": "56e110e64da85d4141352beaffb4bbded89ed61286f8d8a4e9ccd4e9de86c4f9",
+          "actual": "56e110e64da85d4141352beaffb4bbded89ed61286f8d8a4e9ccd4e9de86c4f9",
+          "matches": true
+        },
+        {
+          "path": "research/rubrics/uc-02-v3/guidance-id.json",
+          "expected": "6d42d20f7c3b1e7f511b06bff6a3cf72c651cc5a2a8b36948308c07fb3072faf",
+          "actual": "6d42d20f7c3b1e7f511b06bff6a3cf72c651cc5a2a8b36948308c07fb3072faf",
+          "matches": true
+        },
+        {
+          "path": "research/rubrics/uc-02-v3/index-manifest.json",
+          "expected": "b8cf1ec28237567a7809f8046755009a7bccd99119d2d9d7b9fc0ef58da89abc",
+          "actual": "b8cf1ec28237567a7809f8046755009a7bccd99119d2d9d7b9fc0ef58da89abc",
+          "matches": true
+        },
+        {
+          "path": "src/modules/rag/application/pipelines/retrieval-plan.ts",
+          "expected": "d4053d21d2c44246609eae575ec4ebbe37543e3aae3a92343a0c1e17a77c6c5b",
+          "actual": "d4053d21d2c44246609eae575ec4ebbe37543e3aae3a92343a0c1e17a77c6c5b",
+          "matches": true
+        },
+        {
+          "path": "src/modules/knowledge/interface/secondary/qdrant/knowledge-filter.ts",
+          "expected": "93ecd4396e017706fcf05486b6a27fcf934bec9a2b0cc0c4e5a0eea2182f7e66",
+          "actual": "93ecd4396e017706fcf05486b6a27fcf934bec9a2b0cc0c4e5a0eea2182f7e66",
+          "matches": true
+        },
+        {
+          "path": "src/modules/rag/application/generation/grading.ts",
+          "expected": "b18abd4147391936b554d77248bdac42703204bd82ecf2c4aeb78b73767c23fc",
+          "actual": "b18abd4147391936b554d77248bdac42703204bd82ecf2c4aeb78b73767c23fc",
+          "matches": true
+        },
+        {
+          "path": "src/modules/knowledge/interface/secondary/corpus/rubric-loader.ts",
+          "expected": "bd65277e5a38f3d955594b1be8dc0ee8fbb83914e6b363524475173a1848002b",
+          "actual": "bd65277e5a38f3d955594b1be8dc0ee8fbb83914e6b363524475173a1848002b",
+          "matches": true
+        },
+        {
+          "path": "tools/eval-01/retrieval.ts",
+          "expected": "e4e91624e0dbad5090bc55db3906c57c23dfd57baf18611a9c8583da771d80a4",
+          "actual": "e4e91624e0dbad5090bc55db3906c57c23dfd57baf18611a9c8583da771d80a4",
+          "matches": true
+        },
+        {
+          "path": "tools/ds-02-v2/revision.mjs",
+          "expected": "2e831574fdebce8109e4c81e9c7bf757111ddf3abefe31e3505077b00059f326",
+          "actual": "2e831574fdebce8109e4c81e9c7bf757111ddf3abefe31e3505077b00059f326",
+          "matches": true
+        },
+        {
+          "path": "tools/ds-02-v2/audit.mjs",
+          "expected": "2aa30081e36d3b4d612dff379ccaeb5d461523539ce6f2850c5fc968e78b3645",
+          "actual": "2aa30081e36d3b4d612dff379ccaeb5d461523539ce6f2850c5fc968e78b3645",
+          "matches": true
+        },
+        {
+          "path": "tools/ds-02-v2/build.mjs",
+          "expected": "9eac8997483ba59f44d39b2dab2fc19bc15207577233460fbe8754d41a71305e",
+          "actual": "9eac8997483ba59f44d39b2dab2fc19bc15207577233460fbe8754d41a71305e",
+          "matches": true
+        },
+        {
+          "path": "tools/ds-02-v2/verify.mjs",
+          "expected": "0d76aa043f5280cad8b914a179a2a4f6a8b355e3ef09f6e4d56ada7d9e160be5",
+          "actual": "0d76aa043f5280cad8b914a179a2a4f6a8b355e3ef09f6e4d56ada7d9e160be5",
+          "matches": true
+        },
+        {
+          "path": "tools/ds-02-v2/dataset.test.mjs",
+          "expected": "e56b711620449af9337dbcf10a836ca0aa393233fb4fcedf30df7ce0a6da1b71",
+          "actual": "e56b711620449af9337dbcf10a836ca0aa393233fb4fcedf30df7ce0a6da1b71",
+          "matches": true
+        },
+        {
+          "path": "tools/ds-02-v2/case-revisions.json",
+          "expected": "c4f8f7f04f76a287d7802d7db8b92557d4b4435bee82161f86bffb38798977be",
+          "actual": "c4f8f7f04f76a287d7802d7db8b92557d4b4435bee82161f86bffb38798977be",
+          "matches": true
+        },
+        {
+          "path": "tools/ds-02-v2/evidence-topics.json",
+          "expected": "e644ad11d0ebf6834394423a4d30546109e143c62ae877ca6241553ef6c58b69",
+          "actual": "e644ad11d0ebf6834394423a4d30546109e143c62ae877ca6241553ef6c58b69",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/qrels-review-before-revision.json",
+          "expected": "bd81cc88e633f89466fe7b990c00ba6e21b6c6f68c2a545db026bce762951d85",
+          "actual": "bd81cc88e633f89466fe7b990c00ba6e21b6c6f68c2a545db026bce762951d85",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/qrels-manifest-before-revision.json",
+          "expected": "3391b0f0f5cd427ebf66590f2868d14183d68394a7c7e65db7f76a1938ff1845",
+          "actual": "3391b0f0f5cd427ebf66590f2868d14183d68394a7c7e65db7f76a1938ff1845",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/qrels-verification-before-revision.json",
+          "expected": "8a2d533bbb1ee414ec79174a46ddac556d3d095bed93d110e0e4690a140c57bd",
+          "actual": "8a2d533bbb1ee414ec79174a46ddac556d3d095bed93d110e0e4690a140c57bd",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/qrels-revision.json",
+          "expected": "f1d79735be247d23a15307209636f7329fbe0010ca52c12e4b7b3b0a21ab2740",
+          "actual": "f1d79735be247d23a15307209636f7329fbe0010ca52c12e4b7b3b0a21ab2740",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/qrels-pre-revision-binding-drift.json",
+          "expected": "e06abc9bb0947e70186ea07eeecdc3a29fd8102757360f9a7694816ce1a627be",
+          "actual": "e06abc9bb0947e70186ea07eeecdc3a29fd8102757360f9a7694816ce1a627be",
+          "matches": true
+        },
+        {
+          "path": "tools/ds-02-v2/qrels-revision.mjs",
+          "expected": "af144fe06d66d717401f0c3d22fbde5a62854b59a341fbbaf3df38eee8110116",
+          "actual": "af144fe06d66d717401f0c3d22fbde5a62854b59a341fbbaf3df38eee8110116",
+          "matches": true
+        },
+        {
+          "path": "docs/research/DS-02-v2-qrels-revision.md",
+          "expected": "d5b4ecb7414919cf9f2e3e94924791b583c36e4ead3104955b8d06bd64bdd1ff",
+          "actual": "d5b4ecb7414919cf9f2e3e94924791b583c36e4ead3104955b8d06bd64bdd1ff",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/acceptance-20261214/decision.json",
+          "expected": "298f784f63cc9d556a0af5a5938a82da807cac0a90444bcae6b3b5521e31bf7d",
+          "actual": "298f784f63cc9d556a0af5a5938a82da807cac0a90444bcae6b3b5521e31bf7d",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/acceptance-20261214/manifest-before-acceptance.json",
+          "expected": "8eee99471b743b74ba2afac6c80d05f957e1482a6784c17de5f6c775353e5725",
+          "actual": "8eee99471b743b74ba2afac6c80d05f957e1482a6784c17de5f6c775353e5725",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/acceptance-20261214/quota-decision-before-acceptance.json",
+          "expected": "fa681691b2cbb70ed1fbb8f21e5b4ea0112ed9aaaa976681627be9f75ad46345",
+          "actual": "fa681691b2cbb70ed1fbb8f21e5b4ea0112ed9aaaa976681627be9f75ad46345",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/acceptance-20261214/review-before-acceptance.json",
+          "expected": "f7d470294e4c418c5cf058fd82ed778137c1843cc4559faddb96fb216832248f",
+          "actual": "f7d470294e4c418c5cf058fd82ed778137c1843cc4559faddb96fb216832248f",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/acceptance-20261214/verification-before-acceptance.json",
+          "expected": "c086aff2639db377bc73d0aadbb1dbe2680dc75a295f9456c99557959428b0bc",
+          "actual": "c086aff2639db377bc73d0aadbb1dbe2680dc75a295f9456c99557959428b0bc",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-02-v2/review.json",
+          "expected": "d4f22f2174d9979ce4fcfd6c6b147867372e2f34ecda51562e8da2d53039c45e",
+          "actual": "d4f22f2174d9979ce4fcfd6c6b147867372e2f34ecda51562e8da2d53039c45e",
+          "matches": true
+        },
+        {
+          "path": "docs/research/DS-02-closure.md",
+          "expected": "69b034129f9c3eb3a346fd577d170daf32fdca74c9b7956510f8d4b2d4ec562c",
+          "actual": "69b034129f9c3eb3a346fd577d170daf32fdca74c9b7956510f8d4b2d4ec562c",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "role": "ACTIVE_EVAL01",
+      "manifest": "research/evaluation/eval-01-v1/manifest.json",
+      "manifestSha256": "316fc8a9899ccc76da2863412318e71f8092e876ec13cf9c14d78b60c8d13130",
+      "checked": 44,
+      "mismatches": [
+        {
+          "path": "research/datasets/ds-01-v4/manifest.json",
+          "expected": "ef45f0b2fe100c7d945bb37b9e962ab44f72c78567edf87405139a38421fc15c",
+          "actual": "3b854a4c973a77bd6ce9a81b2605aaa35aad6ce61f5d9916c25089b2713f68d7",
+          "matches": false
+        }
+      ],
+      "files": [
+        {
+          "path": "docs/research/RES-01-protocol.md",
+          "expected": "5a46c8ab75d7006fec980c977244f46f4ea023cf93fbedffb9a503a2b0827cf9",
+          "actual": "5a46c8ab75d7006fec980c977244f46f4ea023cf93fbedffb9a503a2b0827cf9",
+          "matches": true
+        },
+        {
+          "path": "docs/research/RES-02-dense-amendment.md",
+          "expected": "7d9b8f6b0c0e4befcfdb8cdca27cce7ce7f04d9e75a316c3d78d9c7730bfa111",
+          "actual": "7d9b8f6b0c0e4befcfdb8cdca27cce7ce7f04d9e75a316c3d78d9c7730bfa111",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-01-v4/evidence-map.json",
+          "expected": "782d78fe7215b050d23a602123407d4abcaf78233743f239a8b1eaad4dbb33f8",
+          "actual": "782d78fe7215b050d23a602123407d4abcaf78233743f239a8b1eaad4dbb33f8",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-01-v4/manifest.json",
+          "expected": "ef45f0b2fe100c7d945bb37b9e962ab44f72c78567edf87405139a38421fc15c",
+          "actual": "3b854a4c973a77bd6ce9a81b2605aaa35aad6ce61f5d9916c25089b2713f68d7",
+          "matches": false
+        },
+        {
+          "path": "research/datasets/ds-01-v4/pilot.json",
+          "expected": "ea479dde520e019e3d93f17a42e777c2ca3144486cdb57ed4be8817c449fdec7",
+          "actual": "ea479dde520e019e3d93f17a42e777c2ca3144486cdb57ed4be8817c449fdec7",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-01-v4/rubric.json",
+          "expected": "5bca9533a34760d29cabfe87ac05f9fc4e9f0bc1842936340afb147585100a81",
+          "actual": "5bca9533a34760d29cabfe87ac05f9fc4e9f0bc1842936340afb147585100a81",
+          "matches": true
+        },
+        {
+          "path": "research/evaluation/eval-01-v1/applicability.json",
+          "expected": "5cb30876a8f16f00d753d0c712993f6779b76d165f49bc540407d38bf1a509a9",
+          "actual": "5cb30876a8f16f00d753d0c712993f6779b76d165f49bc540407d38bf1a509a9",
+          "matches": true
+        },
+        {
+          "path": "research/evaluation/eval-01-v1/ds01-binding-refresh.json",
+          "expected": "f4ee41b881d70b79791b6df3e1c2b33eb346f1a551a1641ebf1d8ae1bae3fc5b",
+          "actual": "f4ee41b881d70b79791b6df3e1c2b33eb346f1a551a1641ebf1d8ae1bae3fc5b",
+          "matches": true
+        },
+        {
+          "path": "research/evaluation/eval-01-v1/example-input.json",
+          "expected": "3a5774b719c780f2cf210cf85d9405ba985e9ffaf62efff9abb519e13a5266f0",
+          "actual": "3a5774b719c780f2cf210cf85d9405ba985e9ffaf62efff9abb519e13a5266f0",
+          "matches": true
+        },
+        {
+          "path": "research/evaluation/eval-01-v1/fixture-dataset.json",
+          "expected": "b61bb5d8181ec571c8fa10be008e7b50a7845707fb69740e22662a6ce6984f6a",
+          "actual": "b61bb5d8181ec571c8fa10be008e7b50a7845707fb69740e22662a6ce6984f6a",
+          "matches": true
+        },
+        {
+          "path": "research/evaluation/eval-01-v1/metric-policy.json",
+          "expected": "d6f31263f6a683a7d0fe148fbcde19256c073ab4d1e28aafd06042812156db3f",
+          "actual": "d6f31263f6a683a7d0fe148fbcde19256c073ab4d1e28aafd06042812156db3f",
+          "matches": true
+        },
+        {
+          "path": "src/modules/observability/application/aggregation.ts",
+          "expected": "fda64111d98a803e879f03edcd38123e02b7bad9e7763248b0366ffd6ea2eab0",
+          "actual": "fda64111d98a803e879f03edcd38123e02b7bad9e7763248b0366ffd6ea2eab0",
+          "matches": true
+        },
+        {
+          "path": "src/modules/observability/application/events.ts",
+          "expected": "b427ae65a26c4a728467efc7b9232300418840b912cc1f502053c08ea4eb2864",
+          "actual": "b427ae65a26c4a728467efc7b9232300418840b912cc1f502053c08ea4eb2864",
+          "matches": true
+        },
+        {
+          "path": "src/modules/observability/domain/accounting-types.ts",
+          "expected": "67dff7b7d4b3b0dcb37647a690401eff3c36209bee601df95a740b064b1edd1f",
+          "actual": "67dff7b7d4b3b0dcb37647a690401eff3c36209bee601df95a740b064b1edd1f",
+          "matches": true
+        },
+        {
+          "path": "tests/__fixtures__/offline-evaluation-fixture.ts",
+          "expected": "ef0d9ff55f2ac74b4ea6429368e60cdb3af9d49e8c2fb137bd30e1f8e85c82a7",
+          "actual": "ef0d9ff55f2ac74b4ea6429368e60cdb3af9d49e8c2fb137bd30e1f8e85c82a7",
+          "matches": true
+        },
+        {
+          "path": "tests/unit/evaluation/batch.test.ts",
+          "expected": "2cfeafc3001b8cea5e6b9fbfb5d1722f4f3fc2af8678bccb1d254f1a37dd6941",
+          "actual": "2cfeafc3001b8cea5e6b9fbfb5d1722f4f3fc2af8678bccb1d254f1a37dd6941",
+          "matches": true
+        },
+        {
+          "path": "tests/unit/evaluation/operational-trace.test.ts",
+          "expected": "2a717e0bad2306125cc97c6bdbc4ee1d941c30ccb99318a3aea9edeefbd32673",
+          "actual": "2a717e0bad2306125cc97c6bdbc4ee1d941c30ccb99318a3aea9edeefbd32673",
+          "matches": true
+        },
+        {
+          "path": "tests/unit/evaluation/quality-routing.test.ts",
+          "expected": "a012623fe5749e8a1a90d6c62d5ddb9ac3482e37b830a9d4374577352bbbddfe",
+          "actual": "a012623fe5749e8a1a90d6c62d5ddb9ac3482e37b830a9d4374577352bbbddfe",
+          "matches": true
+        },
+        {
+          "path": "tests/unit/evaluation/retrieval.test.ts",
+          "expected": "3c49ffba9d1084647c504215a7230f217c0c6a202fbcf7cfdcf739b9d55e7b15",
+          "actual": "3c49ffba9d1084647c504215a7230f217c0c6a202fbcf7cfdcf739b9d55e7b15",
+          "matches": true
+        },
+        {
+          "path": "tools/eval-01/batch.ts",
+          "expected": "ffeeea4d69812c31f096602f146b71d5af382787ba4ba5f6e58d98b641397485",
+          "actual": "ffeeea4d69812c31f096602f146b71d5af382787ba4ba5f6e58d98b641397485",
+          "matches": true
+        },
+        {
+          "path": "tools/eval-01/cli.ts",
+          "expected": "7a9b7b6804741ab0a6930e10600d6790ec16ade0793f69cd3869cb331bb9007b",
+          "actual": "7a9b7b6804741ab0a6930e10600d6790ec16ade0793f69cd3869cb331bb9007b",
+          "matches": true
+        },
+        {
+          "path": "tools/eval-01/input.schema.json",
+          "expected": "903a8fc2482f6f9af81729abfe3641570eeb3f1d61eb821f7a1eab2d829305f6",
+          "actual": "903a8fc2482f6f9af81729abfe3641570eeb3f1d61eb821f7a1eab2d829305f6",
+          "matches": true
+        },
+        {
+          "path": "tools/eval-01/metric.ts",
+          "expected": "792325e756ff46b7fc860dd57eadcbb94eaf07a97b55a7b566882dd9ddf5ae7f",
+          "actual": "792325e756ff46b7fc860dd57eadcbb94eaf07a97b55a7b566882dd9ddf5ae7f",
+          "matches": true
+        },
+        {
+          "path": "tools/eval-01/operational.ts",
+          "expected": "07ba5bb8b3af1f187a0a2d34385a8ea7ad1a53bf837485c60a0344107102f302",
+          "actual": "07ba5bb8b3af1f187a0a2d34385a8ea7ad1a53bf837485c60a0344107102f302",
+          "matches": true
+        },
+        {
+          "path": "tools/eval-01/quality.ts",
+          "expected": "98cac9d7446de95246b507db9131a3c0b83d36f3af39c74e04bb2a7b0dabe2c1",
+          "actual": "98cac9d7446de95246b507db9131a3c0b83d36f3af39c74e04bb2a7b0dabe2c1",
+          "matches": true
+        },
+        {
+          "path": "tools/eval-01/retrieval.ts",
+          "expected": "e4e91624e0dbad5090bc55db3906c57c23dfd57baf18611a9c8583da771d80a4",
+          "actual": "e4e91624e0dbad5090bc55db3906c57c23dfd57baf18611a9c8583da771d80a4",
+          "matches": true
+        },
+        {
+          "path": "tools/eval-01/routing.ts",
+          "expected": "64f4559e0c84eb4c2ed08da0777c6e023e0fa5482d958fd72d48d72d61204ef9",
+          "actual": "64f4559e0c84eb4c2ed08da0777c6e023e0fa5482d958fd72d48d72d61204ef9",
+          "matches": true
+        },
+        {
+          "path": "tools/eval-01/trace.ts",
+          "expected": "a36cf604b587d4f97cbaacac67a192dff54fe3518725c4a17ede055af84fb7da",
+          "actual": "a36cf604b587d4f97cbaacac67a192dff54fe3518725c4a17ede055af84fb7da",
+          "matches": true
+        },
+        {
+          "path": "tools/eval-01/verify.mjs",
+          "expected": "8f5407a38d701f8d5bc3e14c5e821252be0ab8936326578612e67b492b8aec71",
+          "actual": "8f5407a38d701f8d5bc3e14c5e821252be0ab8936326578612e67b492b8aec71",
+          "matches": true
+        },
+        {
+          "path": "research/evaluation/eval-01-v1/corpus-refresh-binding.json",
+          "expected": "a5d1955fa898fc482bd7f515b15465620487f1cd304a1bdcf4adb9cbdb2f3dd8",
+          "actual": "a5d1955fa898fc482bd7f515b15465620487f1cd304a1bdcf4adb9cbdb2f3dd8",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-01-v3/corpus-decision.json",
+          "expected": "3a5503f4f87f5f68ea6bf4a5e3ae92d58617a1a47d75530feef3cc18ad5cae1e",
+          "actual": "3a5503f4f87f5f68ea6bf4a5e3ae92d58617a1a47d75530feef3cc18ad5cae1e",
+          "matches": true
+        },
+        {
+          "path": "src/modules/observability/application/event-contracts/transport-v1.ts",
+          "expected": "15ee58dffbb3e043ef058f7139383af5fdf2fa7ba51dcca6124289b060289d67",
+          "actual": "15ee58dffbb3e043ef058f7139383af5fdf2fa7ba51dcca6124289b060289d67",
+          "matches": true
+        },
+        {
+          "path": "src/modules/observability/application/event-contracts/generation-validation-v1.ts",
+          "expected": "4a2d5e038b457b22f1895fd2f67eaa6157a268056ab0cfe40a5ffc11eef2d173",
+          "actual": "4a2d5e038b457b22f1895fd2f67eaa6157a268056ab0cfe40a5ffc11eef2d173",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-01-v3/review-reopening-20261212.json",
+          "expected": "8c8269f50856be419dcfb4c17d554cf20c62a7c2e034d1a673ec497e974b69ae",
+          "actual": "8c8269f50856be419dcfb4c17d554cf20c62a7c2e034d1a673ec497e974b69ae",
+          "matches": true
+        },
+        {
+          "path": "research/evaluation/eval-01-v1/dataset-v4-binding-20261212.json",
+          "expected": "2fd7fa4a72187ab93eccfe35342ab01b34de72479c0fa9eb9a9c775be4325850",
+          "actual": "2fd7fa4a72187ab93eccfe35342ab01b34de72479c0fa9eb9a9c775be4325850",
+          "matches": true
+        },
+        {
+          "path": "research/evaluation/eval-01-v1/trace-validator-binding-20261212.json",
+          "expected": "4b6830d159fd5bdecf414fe69e909471a459b6edf3b65c3f8d84a2665f590da2",
+          "actual": "4b6830d159fd5bdecf414fe69e909471a459b6edf3b65c3f8d84a2665f590da2",
+          "matches": true
+        },
+        {
+          "path": "research/evaluation/eval-01-v1/history/before-v4-binding-20261212/manifest.json",
+          "expected": "cf8b08c2b15d74eb8568a3b693ba8fc682736d1b406b6ac16b79fa584be46f55",
+          "actual": "cf8b08c2b15d74eb8568a3b693ba8fc682736d1b406b6ac16b79fa584be46f55",
+          "matches": true
+        },
+        {
+          "path": "research/evaluation/eval-01-v1/history/before-v4-binding-20261212/verify.mjs",
+          "expected": "baeaa039886c79d75a7b5c9a65b44d28008e3f073bf4ad5ee898a3009ca1ea94",
+          "actual": "baeaa039886c79d75a7b5c9a65b44d28008e3f073bf4ad5ee898a3009ca1ea94",
+          "matches": true
+        },
+        {
+          "path": "src/modules/observability/application/routing-event.ts",
+          "expected": "b3f06376b3a2b6fd94593230f0da78ff5e9f50a2e610e70d3185b867fa6864f6",
+          "actual": "b3f06376b3a2b6fd94593230f0da78ff5e9f50a2e610e70d3185b867fa6864f6",
+          "matches": true
+        },
+        {
+          "path": "src/modules/observability/application/event-contracts/routing-v1.ts",
+          "expected": "6b5a7eccaba0ec86306fcf08ecdb9c89a308a0841c25ba0cca54dc1d8d7e5ff0",
+          "actual": "6b5a7eccaba0ec86306fcf08ecdb9c89a308a0841c25ba0cca54dc1d8d7e5ff0",
+          "matches": true
+        },
+        {
+          "path": "src/modules/observability/application/event-contracts/query-policy-v1.ts",
+          "expected": "d21ab0908901de45c9311e5c59f589b4bfb5d9cf947ba7c2363b0888638a0285",
+          "actual": "d21ab0908901de45c9311e5c59f589b4bfb5d9cf947ba7c2363b0888638a0285",
+          "matches": true
+        },
+        {
+          "path": "src/modules/observability/application/event-contracts/retrieval-v1.ts",
+          "expected": "7ab7f6527a3ecfc4757d94c3f2f94f57b739b287df1e032921ca54acd9db8380",
+          "actual": "7ab7f6527a3ecfc4757d94c3f2f94f57b739b287df1e032921ca54acd9db8380",
+          "matches": true
+        },
+        {
+          "path": "src/shared/errors/config-error.ts",
+          "expected": "48cb021cda8c782bcfdbb060ed3e968a66d27e5ef15ca93c834d3cb30b3d16ec",
+          "actual": "48cb021cda8c782bcfdbb060ed3e968a66d27e5ef15ca93c834d3cb30b3d16ec",
+          "matches": true
+        },
+        {
+          "path": "src/shared/errors/generation-error.ts",
+          "expected": "fbb5485be035b3eaf20537845fe1560af95187b465a085ee89395949a61494d9",
+          "actual": "fbb5485be035b3eaf20537845fe1560af95187b465a085ee89395949a61494d9",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "role": "ACTIVE_EVAL02_CONSUMER",
+      "manifest": "research/evaluation/eval-02-v1/manifest.json",
+      "manifestSha256": "befab9fa6f50d0be94b0a60c8c43020a496bbd1bb302c3d03d690b6446a48f69",
+      "checked": 78,
+      "mismatches": [
+        {
+          "path": "eslint.config.mjs",
+          "expected": "ddb0e713394c37a624d610b9a8a98f9c89eb8a01612305a211d124d6a00cdc86",
+          "actual": "ee4f63504e6637a5ca9db6257a596dc4e3535b87b0d0e20b61bbdbc7f319c972",
+          "matches": false
+        },
+        {
+          "path": "package.json",
+          "expected": "a806e4314e28c7d664c04f2a1039cc62f3d1707a103088f4e824833717c68fe8",
+          "actual": "e6f568b5aa4dddc83d935b0a1aab6386e80b346e22eacf71b1395d2a9f2498db",
+          "matches": false
+        }
+      ],
+      "files": [
+        {
+          "path": "contracts/v1/contract.schema.json",
+          "expected": "2152875519f305a92a60a72f6468e6d20d87a9c77590ba396eba4e34bc4803ee",
+          "actual": "2152875519f305a92a60a72f6468e6d20d87a9c77590ba396eba4e34bc4803ee",
+          "matches": true
+        },
+        {
+          "path": "contracts/v1/domain.schema.json",
+          "expected": "dd30836f920f73d62e65621569ec5162acef00a5d5fc03e5494c43b76dc64e6c",
+          "actual": "dd30836f920f73d62e65621569ec5162acef00a5d5fc03e5494c43b76dc64e6c",
+          "matches": true
+        },
+        {
+          "path": "contracts/v1/http.schema.json",
+          "expected": "ded8cb3f4c97b546561eba07497160d40f3f23b44c723674e2c0aecb117f9f86",
+          "actual": "ded8cb3f4c97b546561eba07497160d40f3f23b44c723674e2c0aecb117f9f86",
+          "matches": true
+        },
+        {
+          "path": "docs/research/RES-01-protocol.md",
+          "expected": "5a46c8ab75d7006fec980c977244f46f4ea023cf93fbedffb9a503a2b0827cf9",
+          "actual": "5a46c8ab75d7006fec980c977244f46f4ea023cf93fbedffb9a503a2b0827cf9",
+          "matches": true
+        },
+        {
+          "path": "docs/research/RES-02-dense-amendment.md",
+          "expected": "7d9b8f6b0c0e4befcfdb8cdca27cce7ce7f04d9e75a316c3d78d9c7730bfa111",
+          "actual": "7d9b8f6b0c0e4befcfdb8cdca27cce7ce7f04d9e75a316c3d78d9c7730bfa111",
+          "matches": true
+        },
+        {
+          "path": "eslint.config.mjs",
+          "expected": "ddb0e713394c37a624d610b9a8a98f9c89eb8a01612305a211d124d6a00cdc86",
+          "actual": "ee4f63504e6637a5ca9db6257a596dc4e3535b87b0d0e20b61bbdbc7f319c972",
+          "matches": false
+        },
+        {
+          "path": "package.json",
+          "expected": "a806e4314e28c7d664c04f2a1039cc62f3d1707a103088f4e824833717c68fe8",
+          "actual": "e6f568b5aa4dddc83d935b0a1aab6386e80b346e22eacf71b1395d2a9f2498db",
+          "matches": false
+        },
+        {
+          "path": "research/chunking/data-02-v2/preparation-manifest.json",
+          "expected": "e7d34c6557792b13a2a152eb931c07ffcef6b1b556406731d0bb7ac6f8db0c76",
+          "actual": "e7d34c6557792b13a2a152eb931c07ffcef6b1b556406731d0bb7ac6f8db0c76",
+          "matches": true
+        },
+        {
+          "path": "research/chunking/data-02-v2/rubric-preparation-manifest.json",
+          "expected": "dfeb702a110450258ee90d8890843fb762426e4e9a90d7a7536dfa4c0e999294",
+          "actual": "dfeb702a110450258ee90d8890843fb762426e4e9a90d7a7536dfa4c0e999294",
+          "matches": true
+        },
+        {
+          "path": "research/corpus/data-01-v3/catalog.json",
+          "expected": "8c115fefe27988c3d14ae4abdc581912e5d9bc09164789b2e2cbc8df05327a02",
+          "actual": "8c115fefe27988c3d14ae4abdc581912e5d9bc09164789b2e2cbc8df05327a02",
+          "matches": true
+        },
+        {
+          "path": "research/corpus/data-01-v3/manifest.json",
+          "expected": "8cc56cc1d9819a2d153e92b3f1307126bf037493e9cd943497cbc826ba1f8dbc",
+          "actual": "8cc56cc1d9819a2d153e92b3f1307126bf037493e9cd943497cbc826ba1f8dbc",
+          "matches": true
+        },
+        {
+          "path": "research/corpus/data-01-v3/source-inventory.jsonl",
+          "expected": "7742a69c8680b563127b2ce797acaeca2f732218ab325a8458ae59beecd96c95",
+          "actual": "7742a69c8680b563127b2ce797acaeca2f732218ab325a8458ae59beecd96c95",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-01-v4/dataset.schema.json",
+          "expected": "5473bb066bc1aaee66ef0795f640c9131f873393641ce73ae5b1c8d96df61d64",
+          "actual": "5473bb066bc1aaee66ef0795f640c9131f873393641ce73ae5b1c8d96df61d64",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-01-v4/evidence-map.json",
+          "expected": "782d78fe7215b050d23a602123407d4abcaf78233743f239a8b1eaad4dbb33f8",
+          "actual": "782d78fe7215b050d23a602123407d4abcaf78233743f239a8b1eaad4dbb33f8",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-01-v4/manifest.json",
+          "expected": "3b854a4c973a77bd6ce9a81b2605aaa35aad6ce61f5d9916c25089b2713f68d7",
+          "actual": "3b854a4c973a77bd6ce9a81b2605aaa35aad6ce61f5d9916c25089b2713f68d7",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-01-v4/pilot.json",
+          "expected": "ea479dde520e019e3d93f17a42e777c2ca3144486cdb57ed4be8817c449fdec7",
+          "actual": "ea479dde520e019e3d93f17a42e777c2ca3144486cdb57ed4be8817c449fdec7",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-01-v4/profiles.json",
+          "expected": "1f240955d60cbaf426926a87052f9f92b8e9ab7215ef26506b6bef238fca3964",
+          "actual": "1f240955d60cbaf426926a87052f9f92b8e9ab7215ef26506b6bef238fca3964",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-01-v4/review.json",
+          "expected": "c7151d78e4cb8e04af8c90bb512e5d28fb4f5be01140d673b25962db3086b150",
+          "actual": "c7151d78e4cb8e04af8c90bb512e5d28fb4f5be01140d673b25962db3086b150",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-01-v4/rubric.json",
+          "expected": "5bca9533a34760d29cabfe87ac05f9fc4e9f0bc1842936340afb147585100a81",
+          "actual": "5bca9533a34760d29cabfe87ac05f9fc4e9f0bc1842936340afb147585100a81",
+          "matches": true
+        },
+        {
+          "path": "research/evaluation/eval-01-v1/applicability.json",
+          "expected": "5cb30876a8f16f00d753d0c712993f6779b76d165f49bc540407d38bf1a509a9",
+          "actual": "5cb30876a8f16f00d753d0c712993f6779b76d165f49bc540407d38bf1a509a9",
+          "matches": true
+        },
+        {
+          "path": "research/evaluation/eval-01-v1/corpus-refresh-binding.json",
+          "expected": "a5d1955fa898fc482bd7f515b15465620487f1cd304a1bdcf4adb9cbdb2f3dd8",
+          "actual": "a5d1955fa898fc482bd7f515b15465620487f1cd304a1bdcf4adb9cbdb2f3dd8",
+          "matches": true
+        },
+        {
+          "path": "research/evaluation/eval-01-v1/manifest.json",
+          "expected": "316fc8a9899ccc76da2863412318e71f8092e876ec13cf9c14d78b60c8d13130",
+          "actual": "316fc8a9899ccc76da2863412318e71f8092e876ec13cf9c14d78b60c8d13130",
+          "matches": true
+        },
+        {
+          "path": "research/evaluation/eval-01-v1/metric-policy.json",
+          "expected": "d6f31263f6a683a7d0fe148fbcde19256c073ab4d1e28aafd06042812156db3f",
+          "actual": "d6f31263f6a683a7d0fe148fbcde19256c073ab4d1e28aafd06042812156db3f",
+          "matches": true
+        },
+        {
+          "path": "research/evaluation/eval-02-v1/icc-example-input.json",
+          "expected": "31a0cbca683f72295eb37f418c6de25db53ce98ab1f4ebbbcf50781a471d9cc8",
+          "actual": "31a0cbca683f72295eb37f418c6de25db53ce98ab1f4ebbbcf50781a471d9cc8",
+          "matches": true
+        },
+        {
+          "path": "research/evaluation/eval-02-v1/judge-config.json",
+          "expected": "0f76a4064a62ff5b1b419c2b37ef671fefac9ba5702ea6476a11ac3a4ed0eb2f",
+          "actual": "0f76a4064a62ff5b1b419c2b37ef671fefac9ba5702ea6476a11ac3a4ed0eb2f",
+          "matches": true
+        },
+        {
+          "path": "research/evaluation/eval-02-v1/judge-prompt.txt",
+          "expected": "c7abc949147716520aec5eef43f62305f9c982838e36373d5bfe82881072a44d",
+          "actual": "c7abc949147716520aec5eef43f62305f9c982838e36373d5bfe82881072a44d",
+          "matches": true
+        },
+        {
+          "path": "research/evaluation/eval-02-v1/packet-example.json",
+          "expected": "b3e6fe7166af4fb92149d3418db01241572272bf950f2d9cc8ce286d446032a1",
+          "actual": "b3e6fe7166af4fb92149d3418db01241572272bf950f2d9cc8ce286d446032a1",
+          "matches": true
+        },
+        {
+          "path": "research/evaluation/eval-02-v1/pilot-plan.json",
+          "expected": "3918bd2338608e1868ff5414046fadf2dca20bd4b0cc4934961d283fe9882958",
+          "actual": "3918bd2338608e1868ff5414046fadf2dca20bd4b0cc4934961d283fe9882958",
+          "matches": true
+        },
+        {
+          "path": "research/evaluation/eval-02-v1/protocol.json",
+          "expected": "f4fae930174b40912588b2ec5d53adf38d394902680ec82dc57e21f2f59d0a3b",
+          "actual": "f4fae930174b40912588b2ec5d53adf38d394902680ec82dc57e21f2f59d0a3b",
+          "matches": true
+        },
+        {
+          "path": "research/evaluation/eval-02-v1/rubric.json",
+          "expected": "2b6ccea22be2e8e8ecc15f3920f0025cef3de0c73de739ac8f2738d4d5b69b80",
+          "actual": "2b6ccea22be2e8e8ecc15f3920f0025cef3de0c73de739ac8f2738d4d5b69b80",
+          "matches": true
+        },
+        {
+          "path": "research/indexing/data-03-v2/index-manifest.json",
+          "expected": "f22aa6aa7f589c1b1c622aae4b407a42c5040d4d48efe833bb30ff7c74b52ffc",
+          "actual": "f22aa6aa7f589c1b1c622aae4b407a42c5040d4d48efe833bb30ff7c74b52ffc",
+          "matches": true
+        },
+        {
+          "path": "research/indexing/data-03-v2/index-state.json",
+          "expected": "90b39fe983e9340be04d93bd06fb072408e2b31cd062cddfc0bb33b03804e074",
+          "actual": "90b39fe983e9340be04d93bd06fb072408e2b31cd062cddfc0bb33b03804e074",
+          "matches": true
+        },
+        {
+          "path": "research/indexing/data-03-v2/promotion-acceptance-20261130.json",
+          "expected": "3c52d8abe87ea2a8ce60147b4d8c289b47f631702f8cc98b6a1386ab560149aa",
+          "actual": "3c52d8abe87ea2a8ce60147b4d8c289b47f631702f8cc98b6a1386ab560149aa",
+          "matches": true
+        },
+        {
+          "path": "research/indexing/data-03-v2/rubric-index-manifest.json",
+          "expected": "b8cf1ec28237567a7809f8046755009a7bccd99119d2d9d7b9fc0ef58da89abc",
+          "actual": "b8cf1ec28237567a7809f8046755009a7bccd99119d2d9d7b9fc0ef58da89abc",
+          "matches": true
+        },
+        {
+          "path": "research/indexing/data-03-v2/rubric-index-state.json",
+          "expected": "a8e9559816e17990fb69812d7a5859e1724be913236ca8f38ccb447e00fc7474",
+          "actual": "a8e9559816e17990fb69812d7a5859e1724be913236ca8f38ccb447e00fc7474",
+          "matches": true
+        },
+        {
+          "path": "research/rubrics/uc-02-v3/bundle.json",
+          "expected": "e437414b83779a496a2f937174db96f199c1e1b84cfe77dace94e4e618d02adf",
+          "actual": "e437414b83779a496a2f937174db96f199c1e1b84cfe77dace94e4e618d02adf",
+          "matches": true
+        },
+        {
+          "path": "research/rubrics/uc-02-v3/guidance-en.json",
+          "expected": "56e110e64da85d4141352beaffb4bbded89ed61286f8d8a4e9ccd4e9de86c4f9",
+          "actual": "56e110e64da85d4141352beaffb4bbded89ed61286f8d8a4e9ccd4e9de86c4f9",
+          "matches": true
+        },
+        {
+          "path": "research/rubrics/uc-02-v3/guidance-id.json",
+          "expected": "6d42d20f7c3b1e7f511b06bff6a3cf72c651cc5a2a8b36948308c07fb3072faf",
+          "actual": "6d42d20f7c3b1e7f511b06bff6a3cf72c651cc5a2a8b36948308c07fb3072faf",
+          "matches": true
+        },
+        {
+          "path": "research/rubrics/uc-02-v3/policy.json",
+          "expected": "69add7820076d35c4ed7afab72a4ac6f6a3523bc0bfb4c1ae1aaaa901bfeb1eb",
+          "actual": "69add7820076d35c4ed7afab72a4ac6f6a3523bc0bfb4c1ae1aaaa901bfeb1eb",
+          "matches": true
+        },
+        {
+          "path": "research/rubrics/uc-02-v3/preparation-manifest.json",
+          "expected": "dfeb702a110450258ee90d8890843fb762426e4e9a90d7a7536dfa4c0e999294",
+          "actual": "dfeb702a110450258ee90d8890843fb762426e4e9a90d7a7536dfa4c0e999294",
+          "matches": true
+        },
+        {
+          "path": "src/modules/rag/application/generation/input.ts",
+          "expected": "6a9f309b9994a1a09efaf47736d1a9a5747a36cf3b5165f13b2dca30a9bc6d9d",
+          "actual": "6a9f309b9994a1a09efaf47736d1a9a5747a36cf3b5165f13b2dca30a9bc6d9d",
+          "matches": true
+        },
+        {
+          "path": "src/modules/rag/application/generation/prompt.ts",
+          "expected": "5b6124bd4da35d57183f513c4a85e36f875fb7d699ec309e301399c095c06f16",
+          "actual": "5b6124bd4da35d57183f513c4a85e36f875fb7d699ec309e301399c095c06f16",
+          "matches": true
+        },
+        {
+          "path": "src/modules/rag/application/generation/schema.ts",
+          "expected": "8159ecb21f98adbe0d3dcbc94722fb85b9cb3acced70b4eb5c48425f580cff1e",
+          "actual": "8159ecb21f98adbe0d3dcbc94722fb85b9cb3acced70b4eb5c48425f580cff1e",
+          "matches": true
+        },
+        {
+          "path": "src/modules/rag/application/validation.ts",
+          "expected": "44d4aafe2ad62ea85d2a44d02856ef77825ef223ccdda4e51066c3ec82684732",
+          "actual": "44d4aafe2ad62ea85d2a44d02856ef77825ef223ccdda4e51066c3ec82684732",
+          "matches": true
+        },
+        {
+          "path": "src/modules/rag/interface/primary/rest/controller.ts",
+          "expected": "3b1c7839bb5a572f66672f6b3ce3530dd21a21400020497e1fd9976d0c8a6fe5",
+          "actual": "3b1c7839bb5a572f66672f6b3ce3530dd21a21400020497e1fd9976d0c8a6fe5",
+          "matches": true
+        },
+        {
+          "path": "src/modules/rag/interface/primary/rest/http-contract.ts",
+          "expected": "ec0b191353427258d0a2aa25e76ca8bae9a48c359ae84a26f409dacd8d5ee5c0",
+          "actual": "ec0b191353427258d0a2aa25e76ca8bae9a48c359ae84a26f409dacd8d5ee5c0",
+          "matches": true
+        },
+        {
+          "path": "tests/__fixtures__/judge-fixture.ts",
+          "expected": "f2fa10429e7548743c726b35f5606aeb88c9bac0cd352593db14c4b35a6f0707",
+          "actual": "f2fa10429e7548743c726b35f5606aeb88c9bac0cd352593db14c4b35a6f0707",
+          "matches": true
+        },
+        {
+          "path": "tests/unit/evaluation/calibration.test.ts",
+          "expected": "ce76df1aa2d18566ad5fe672a75b96019af1e00d59870bfb86ffa5dcbfae0b98",
+          "actual": "ce76df1aa2d18566ad5fe672a75b96019af1e00d59870bfb86ffa5dcbfae0b98",
+          "matches": true
+        },
+        {
+          "path": "tests/unit/evaluation/judge.test.ts",
+          "expected": "d63edd7bb3f1c7c48890598358fac3eb43448292f22035e814601347b02b5380",
+          "actual": "d63edd7bb3f1c7c48890598358fac3eb43448292f22035e814601347b02b5380",
+          "matches": true
+        },
+        {
+          "path": "tests/unit/evaluation/packets.test.ts",
+          "expected": "4984004729fdcd3281c72c8ffbfbb8366a36312246839efc3cb70606fe80e86c",
+          "actual": "4984004729fdcd3281c72c8ffbfbb8366a36312246839efc3cb70606fe80e86c",
+          "matches": true
+        },
+        {
+          "path": "tools/ds-01/dataset.mjs",
+          "expected": "e875d772cb08322ba7a075c3e1e720e7f37330f712273034eab0c1773a4e6869",
+          "actual": "e875d772cb08322ba7a075c3e1e720e7f37330f712273034eab0c1773a4e6869",
+          "matches": true
+        },
+        {
+          "path": "tools/ds-01/dataset.test.mjs",
+          "expected": "3938913c20d82c8882be110de078605f4a3c756c7d4ece0dbee87461c2b6d3a9",
+          "actual": "3938913c20d82c8882be110de078605f4a3c756c7d4ece0dbee87461c2b6d3a9",
+          "matches": true
+        },
+        {
+          "path": "tools/ds-01/refresh.mjs",
+          "expected": "38b6af49a2bfae98add3b1d2168bdac71f1fe150732ed67f7b49f7177beef6f5",
+          "actual": "38b6af49a2bfae98add3b1d2168bdac71f1fe150732ed67f7b49f7177beef6f5",
+          "matches": true
+        },
+        {
+          "path": "tools/ds-01/verify.mjs",
+          "expected": "108293cabc3363550c281f195338508ca3c131be2a6e2aaa3e0415c060db0821",
+          "actual": "108293cabc3363550c281f195338508ca3c131be2a6e2aaa3e0415c060db0821",
+          "matches": true
+        },
+        {
+          "path": "tools/eval-01/metric.ts",
+          "expected": "792325e756ff46b7fc860dd57eadcbb94eaf07a97b55a7b566882dd9ddf5ae7f",
+          "actual": "792325e756ff46b7fc860dd57eadcbb94eaf07a97b55a7b566882dd9ddf5ae7f",
+          "matches": true
+        },
+        {
+          "path": "tools/eval-01/quality.ts",
+          "expected": "98cac9d7446de95246b507db9131a3c0b83d36f3af39c74e04bb2a7b0dabe2c1",
+          "actual": "98cac9d7446de95246b507db9131a3c0b83d36f3af39c74e04bb2a7b0dabe2c1",
+          "matches": true
+        },
+        {
+          "path": "tools/eval-02/assessment.ts",
+          "expected": "3fbe3c857c556432bf20c0fad609a745a44662359ba51f1b04b3149ba63a2eda",
+          "actual": "3fbe3c857c556432bf20c0fad609a745a44662359ba51f1b04b3149ba63a2eda",
+          "matches": true
+        },
+        {
+          "path": "tools/eval-02/cli.ts",
+          "expected": "88151130f1630dec0a3ff39925141bce5829a6a41e0f068464c47060b48a5a5f",
+          "actual": "88151130f1630dec0a3ff39925141bce5829a6a41e0f068464c47060b48a5a5f",
+          "matches": true
+        },
+        {
+          "path": "tools/eval-02/icc-input.schema.json",
+          "expected": "8007bcd795351249477f0c41a0105e493de448e5f055b74a3d7f87c7d9808057",
+          "actual": "8007bcd795351249477f0c41a0105e493de448e5f055b74a3d7f87c7d9808057",
+          "matches": true
+        },
+        {
+          "path": "tools/eval-02/icc.ts",
+          "expected": "f69f1e2f6edb8ed8e6e4c18c51e31fd54d359b67fc5d289812ee6c3c9a4708bf",
+          "actual": "f69f1e2f6edb8ed8e6e4c18c51e31fd54d359b67fc5d289812ee6c3c9a4708bf",
+          "matches": true
+        },
+        {
+          "path": "tools/eval-02/judge-response.schema.json",
+          "expected": "11f08bf4a64498ddbf75c5840b1a8beb649d0215341b7fcef652e27023809843",
+          "actual": "11f08bf4a64498ddbf75c5840b1a8beb649d0215341b7fcef652e27023809843",
+          "matches": true
+        },
+        {
+          "path": "tools/eval-02/judge-run.ts",
+          "expected": "c74846ab0b0d875985094929d918c230475fc0b07f2ddd4f4232a1f8ee158714",
+          "actual": "c74846ab0b0d875985094929d918c230475fc0b07f2ddd4f4232a1f8ee158714",
+          "matches": true
+        },
+        {
+          "path": "tools/eval-02/judge.ts",
+          "expected": "c84649392db73ba10f40ebbd14ee634ad24ced6b3b7002d369c6de9bdef8059f",
+          "actual": "c84649392db73ba10f40ebbd14ee634ad24ced6b3b7002d369c6de9bdef8059f",
+          "matches": true
+        },
+        {
+          "path": "tools/eval-02/package.ts",
+          "expected": "ffd86b21170bcc2981b5fbb598c812aefa0c864a858a0bda4a8a82b3aed46778",
+          "actual": "ffd86b21170bcc2981b5fbb598c812aefa0c864a858a0bda4a8a82b3aed46778",
+          "matches": true
+        },
+        {
+          "path": "tools/eval-02/packets.ts",
+          "expected": "5a61c3a6aeebdc22b7ff2e2c0f509ab47b73ac2bd89188e70d92a307f1170597",
+          "actual": "5a61c3a6aeebdc22b7ff2e2c0f509ab47b73ac2bd89188e70d92a307f1170597",
+          "matches": true
+        },
+        {
+          "path": "tools/eval-02/sampling.ts",
+          "expected": "5c9ab42fcaf9385bb00a106d793da67b221d6eb2f21c1201c6bfa9584080fb70",
+          "actual": "5c9ab42fcaf9385bb00a106d793da67b221d6eb2f21c1201c6bfa9584080fb70",
+          "matches": true
+        },
+        {
+          "path": "tools/eval-02/verify.ts",
+          "expected": "f9708c3cdc27fa6fe9898721dc034173c737d9039d70a7322f9fa815fe626d6b",
+          "actual": "f9708c3cdc27fa6fe9898721dc034173c737d9039d70a7322f9fa815fe626d6b",
+          "matches": true
+        },
+        {
+          "path": "tools/eval-02/workflow-cli.ts",
+          "expected": "f43c3c4b9d0443976e1d16f21e6cf93c0889617b64d5c41c30b676a7ea5d4a4a",
+          "actual": "f43c3c4b9d0443976e1d16f21e6cf93c0889617b64d5c41c30b676a7ea5d4a4a",
+          "matches": true
+        },
+        {
+          "path": "tsconfig.json",
+          "expected": "a91fc3db734d54f464522d71ad382152787a4cf32f542af936a949a380b7fd77",
+          "actual": "a91fc3db734d54f464522d71ad382152787a4cf32f542af936a949a380b7fd77",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-01-v3/corpus-decision.json",
+          "expected": "3a5503f4f87f5f68ea6bf4a5e3ae92d58617a1a47d75530feef3cc18ad5cae1e",
+          "actual": "3a5503f4f87f5f68ea6bf4a5e3ae92d58617a1a47d75530feef3cc18ad5cae1e",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-01-v3/review-reopening-20261212.json",
+          "expected": "8c8269f50856be419dcfb4c17d554cf20c62a7c2e034d1a673ec497e974b69ae",
+          "actual": "8c8269f50856be419dcfb4c17d554cf20c62a7c2e034d1a673ec497e974b69ae",
+          "matches": true
+        },
+        {
+          "path": "research/evaluation/eval-02-v1/dataset-v4-binding-20261212.json",
+          "expected": "7f33cf5652787570531f1f53faa3280561b121fc8f6dec5449dc050864237759",
+          "actual": "7f33cf5652787570531f1f53faa3280561b121fc8f6dec5449dc050864237759",
+          "matches": true
+        },
+        {
+          "path": "research/datasets/ds-01-v4/normalize-route-acceptance-20261212.json",
+          "expected": "2e78eca1dbde89f4be041bc92dced54e95a5a80fb16e654c5a0fe2b4c55db213",
+          "actual": "2e78eca1dbde89f4be041bc92dced54e95a5a80fb16e654c5a0fe2b4c55db213",
+          "matches": true
+        },
+        {
+          "path": "research/evaluation/eval-02-v1/history/before-v4-binding-20261212/protocol.json",
+          "expected": "6c9ec566c553e42ba83d0d0a48e964f519372781c8dd035d3692914b9896b5db",
+          "actual": "6c9ec566c553e42ba83d0d0a48e964f519372781c8dd035d3692914b9896b5db",
+          "matches": true
+        },
+        {
+          "path": "research/evaluation/eval-02-v1/history/before-v4-binding-20261212/manifest.json",
+          "expected": "1c9873cf14e596230476e7e2afe3520d129134f9ac311e5a9bbf0ff263a9c736",
+          "actual": "1c9873cf14e596230476e7e2afe3520d129134f9ac311e5a9bbf0ff263a9c736",
+          "matches": true
+        },
+        {
+          "path": "research/evaluation/eval-02-v1/history/before-v4-binding-20261212/pilot-plan.json",
+          "expected": "31aad8fb219476e0f73bbceac553c4e3f499de6229201a987e87f414dea36de4",
+          "actual": "31aad8fb219476e0f73bbceac553c4e3f499de6229201a987e87f414dea36de4",
+          "matches": true
+        },
+        {
+          "path": "research/evaluation/eval-01-v1/dataset-v4-binding-20261212.json",
+          "expected": "2fd7fa4a72187ab93eccfe35342ab01b34de72479c0fa9eb9a9c775be4325850",
+          "actual": "2fd7fa4a72187ab93eccfe35342ab01b34de72479c0fa9eb9a9c775be4325850",
+          "matches": true
+        },
+        {
+          "path": "research/evaluation/eval-01-v1/trace-validator-binding-20261212.json",
+          "expected": "4b6830d159fd5bdecf414fe69e909471a459b6edf3b65c3f8d84a2665f590da2",
+          "actual": "4b6830d159fd5bdecf414fe69e909471a459b6edf3b65c3f8d84a2665f590da2",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "role": "HISTORICAL_V2_PREPARATION",
+      "manifest": "research/evaluation/eval-02-v2/manifest.json",
+      "manifestSha256": "c8ff50ee4d78b0041bd8ed58150311d4727fab4058eec3fe69943a1d30c436e1",
+      "checked": 19,
+      "mismatches": [
+        {
+          "path": "tools/eval-02/realignment.ts",
+          "expected": "a06887fcfaca06fa6382c115fd56a627e11cc672ae048ba2216ea7743c2e0d45",
+          "actual": "4e275dd1c9398a2194bce26cf8f65af6ebc5386e937fc5767611602aa1dfe534",
+          "matches": false
+        },
+        {
+          "path": "tests/unit/evaluation/realignment.test.ts",
+          "expected": "26d3cbc64141a96bad1dfebff4608ad6fdf13d12559a6c1d5bbd37e6b22b9d8b",
+          "actual": "9230df2dec5e173841a89e8b032ac385b5057cd9cd2906349588438e0206428d",
+          "matches": false
+        },
+        {
+          "path": "tools/eval-02/rating-impact.ts",
+          "expected": "c4f8ee14874d46d440ae0d04fb5475acba9b8562fea8185400ae27685d0024b0",
+          "actual": "2fa7ae7f57fb59ffd1b87d498d7c0b358d95274f1028eb34f42b43e2f0c5e657",
+          "matches": false
+        },
+        {
+          "path": "tools/eval-02/rating-audit-workspace.ts",
+          "expected": "6b3d766d5e76d298b94dc9bc044c65b2458ae97df63358093a23fb47ba500a03",
+          "actual": "63adfa076638d071a4e3273f58f490b71c1b12726064348f408a8ae920bacafd",
+          "matches": false
+        },
+        {
+          "path": "tools/eval-02/rating-audit-review.ts",
+          "expected": "26fc8e737b12df3ea0a6da3d2b6e258f41b7ff50752bf73301865e6b552df4c2",
+          "actual": "dc686c3cf75b5f7ad9d16b2521ec9728488da28e2043adb83149524aa680d04c",
+          "matches": false
+        },
+        {
+          "path": "tests/unit/evaluation/rating-impact.test.ts",
+          "expected": "1d0579046993f55af0f337b631517e6e418f6ee2667fb3e39256c2a51d8d9dbc",
+          "actual": "65da6e112cbe9c78eb3a3ce89a3afb2ff4e430e7bb9089cab078df8b0f31d5a4",
+          "matches": false
+        }
+      ],
+      "files": [
+        {
+          "path": "research/evaluation/eval-02-v2/rubric.json",
+          "expected": "2ae109d1a6aca12abc61e1a41fa2d5efbb4c1acdafd33131200d969b8f8350ad",
+          "actual": "2ae109d1a6aca12abc61e1a41fa2d5efbb4c1acdafd33131200d969b8f8350ad",
+          "matches": true
+        },
+        {
+          "path": "research/evaluation/eval-02-v2/judge-prompt.txt",
+          "expected": "cc0659b494ecdba42a3e64105fd3209a1a5b26620db0a425fbdd5f927fb96e79",
+          "actual": "cc0659b494ecdba42a3e64105fd3209a1a5b26620db0a425fbdd5f927fb96e79",
+          "matches": true
+        },
+        {
+          "path": "research/evaluation/eval-02-v2/judge-config.json",
+          "expected": "86af4532630fb777b851b6ce9db87b354dccba6ac0d051f90ba4fea282220279",
+          "actual": "86af4532630fb777b851b6ce9db87b354dccba6ac0d051f90ba4fea282220279",
+          "matches": true
+        },
+        {
+          "path": "research/evaluation/eval-02-v2/scoring-guide.md",
+          "expected": "b5c51f21d49122c47fe34f2914a77546eed0594b3e26e0c132441c50d0195d7f",
+          "actual": "b5c51f21d49122c47fe34f2914a77546eed0594b3e26e0c132441c50d0195d7f",
+          "matches": true
+        },
+        {
+          "path": "research/evaluation/eval-02-v2/protocol.json",
+          "expected": "d2bf91b95d8cd3b60bb4ed018b77292d293c6734af1646daa4bb561d30cc34f4",
+          "actual": "d2bf91b95d8cd3b60bb4ed018b77292d293c6734af1646daa4bb561d30cc34f4",
+          "matches": true
+        },
+        {
+          "path": "research/evaluation/eval-02-v2/reference-overrides.json",
+          "expected": "dd04b740c199a8cb2faee258b3ca376f8f4cb599b2d827beb0c2805fc2f992fc",
+          "actual": "dd04b740c199a8cb2faee258b3ca376f8f4cb599b2d827beb0c2805fc2f992fc",
+          "matches": true
+        },
+        {
+          "path": "research/evaluation/eval-02-v2/preparation-plan.json",
+          "expected": "b37e822fa2cc8fe5bed38f7f2e0e5e3422d4cf8ae2bb5038b42382024688975e",
+          "actual": "b37e822fa2cc8fe5bed38f7f2e0e5e3422d4cf8ae2bb5038b42382024688975e",
+          "matches": true
+        },
+        {
+          "path": "tools/eval-02/realignment.ts",
+          "expected": "a06887fcfaca06fa6382c115fd56a627e11cc672ae048ba2216ea7743c2e0d45",
+          "actual": "4e275dd1c9398a2194bce26cf8f65af6ebc5386e937fc5767611602aa1dfe534",
+          "matches": false
+        },
+        {
+          "path": "tools/eval-02/realignment-cli.ts",
+          "expected": "6ff024d67985bd61f9b8dc4c688f8560d5daddf55b0de882664a69078b77af1f",
+          "actual": "6ff024d67985bd61f9b8dc4c688f8560d5daddf55b0de882664a69078b77af1f",
+          "matches": true
+        },
+        {
+          "path": "tests/unit/evaluation/realignment.test.ts",
+          "expected": "26d3cbc64141a96bad1dfebff4608ad6fdf13d12559a6c1d5bbd37e6b22b9d8b",
+          "actual": "9230df2dec5e173841a89e8b032ac385b5057cd9cd2906349588438e0206428d",
+          "matches": false
+        },
+        {
+          "path": "research/evaluation/eval-02-v1/manifest.json",
+          "expected": "befab9fa6f50d0be94b0a60c8c43020a496bbd1bb302c3d03d690b6446a48f69",
+          "actual": "befab9fa6f50d0be94b0a60c8c43020a496bbd1bb302c3d03d690b6446a48f69",
+          "matches": true
+        },
+        {
+          "path": "contracts/v1/domain.schema.json",
+          "expected": "dd30836f920f73d62e65621569ec5162acef00a5d5fc03e5494c43b76dc64e6c",
+          "actual": "dd30836f920f73d62e65621569ec5162acef00a5d5fc03e5494c43b76dc64e6c",
+          "matches": true
+        },
+        {
+          "path": "tools/eval-02/judge-response.schema.json",
+          "expected": "11f08bf4a64498ddbf75c5840b1a8beb649d0215341b7fcef652e27023809843",
+          "actual": "11f08bf4a64498ddbf75c5840b1a8beb649d0215341b7fcef652e27023809843",
+          "matches": true
+        },
+        {
+          "path": "research/evaluation/eval-02-v2/human-rating-audit-policy.json",
+          "expected": "b54b75d941e13c27986368d49debdd03350d902835518d1432a7efb0bb540203",
+          "actual": "b54b75d941e13c27986368d49debdd03350d902835518d1432a7efb0bb540203",
+          "matches": true
+        },
+        {
+          "path": "tools/eval-02/rating-impact.ts",
+          "expected": "c4f8ee14874d46d440ae0d04fb5475acba9b8562fea8185400ae27685d0024b0",
+          "actual": "2fa7ae7f57fb59ffd1b87d498d7c0b358d95274f1028eb34f42b43e2f0c5e657",
+          "matches": false
+        },
+        {
+          "path": "tools/eval-02/rating-audit-workspace.ts",
+          "expected": "6b3d766d5e76d298b94dc9bc044c65b2458ae97df63358093a23fb47ba500a03",
+          "actual": "63adfa076638d071a4e3273f58f490b71c1b12726064348f408a8ae920bacafd",
+          "matches": false
+        },
+        {
+          "path": "tools/eval-02/rating-audit-review.ts",
+          "expected": "26fc8e737b12df3ea0a6da3d2b6e258f41b7ff50752bf73301865e6b552df4c2",
+          "actual": "dc686c3cf75b5f7ad9d16b2521ec9728488da28e2043adb83149524aa680d04c",
+          "matches": false
+        },
+        {
+          "path": "tools/eval-02/rating-audit-cli.ts",
+          "expected": "c0587b63cd8df437ae283efcdf50f6efb46b7d2955ffc9508307133436b5ab39",
+          "actual": "c0587b63cd8df437ae283efcdf50f6efb46b7d2955ffc9508307133436b5ab39",
+          "matches": true
+        },
+        {
+          "path": "tests/unit/evaluation/rating-impact.test.ts",
+          "expected": "1d0579046993f55af0f337b631517e6e418f6ee2667fb3e39256c2a51d8d9dbc",
+          "actual": "65da6e112cbe9c78eb3a3ce89a3afb2ff4e430e7bb9089cab078df8b0f31d5a4",
+          "matches": false
+        }
+      ]
+    },
+    {
+      "role": "HISTORICAL_V2_FROZEN",
+      "manifest": "artifacts/eval-02/eval02b-v2-human-frozen-final-20261213/freeze.json",
+      "manifestSha256": "dc9a8d94f835a40aba2eab4d09228a6aaef26b460f7fa26a5fc843a20b86baa3",
+      "checked": 19,
+      "mismatches": [
+        {
+          "path": "tools/eval-02/v2-workflow.ts",
+          "expected": "bdfc72f3dea0611e2338be0b000c211899a63b1a40f5f75eec66dc558f205570",
+          "actual": "ff6ddc23d2e10ae81617d9ccdcdca37aba20fc380b0e7a1c472916059dcd10cb",
+          "matches": false
+        }
+      ],
+      "files": [
+        {
+          "path": "artifacts/eval-02/eval02b-v2-human-audit-20261213/human/working/rating-sheet.json",
+          "expected": "babf60a15bca1c5365e21b1e3134d7ae6fc99a98d118800c69334e3c1273d524",
+          "actual": "babf60a15bca1c5365e21b1e3134d7ae6fc99a98d118800c69334e3c1273d524",
+          "matches": true
+        },
+        {
+          "path": "artifacts/eval-02/eval02b-v2-human-audit-20261213/human/working/review-decisions.json",
+          "expected": "e8e5131ae418e6989808bf380af6a8b42019d7bd8828690719cee8dae6606c3c",
+          "actual": "e8e5131ae418e6989808bf380af6a8b42019d7bd8828690719cee8dae6606c3c",
+          "matches": true
+        },
+        {
+          "path": "artifacts/eval-02/eval02b-instrument-v2-preparation-20261213/bindings.json",
+          "expected": "559e29521cff034880022a85760e1423a3c38b47d40e674d93924a64f6c495fe",
+          "actual": "559e29521cff034880022a85760e1423a3c38b47d40e674d93924a64f6c495fe",
+          "matches": true
+        },
+        {
+          "path": "research/evaluation/eval-02-v2/manifest.json",
+          "expected": "c8ff50ee4d78b0041bd8ed58150311d4727fab4058eec3fe69943a1d30c436e1",
+          "actual": "c8ff50ee4d78b0041bd8ed58150311d4727fab4058eec3fe69943a1d30c436e1",
+          "matches": true
+        },
+        {
+          "path": "research/evaluation/eval-02-v2/protocol.json",
+          "expected": "d2bf91b95d8cd3b60bb4ed018b77292d293c6734af1646daa4bb561d30cc34f4",
+          "actual": "d2bf91b95d8cd3b60bb4ed018b77292d293c6734af1646daa4bb561d30cc34f4",
+          "matches": true
+        },
+        {
+          "path": "research/evaluation/eval-02-v2/rubric.json",
+          "expected": "2ae109d1a6aca12abc61e1a41fa2d5efbb4c1acdafd33131200d969b8f8350ad",
+          "actual": "2ae109d1a6aca12abc61e1a41fa2d5efbb4c1acdafd33131200d969b8f8350ad",
+          "matches": true
+        },
+        {
+          "path": "research/evaluation/eval-02-v2/judge-config.json",
+          "expected": "86af4532630fb777b851b6ce9db87b354dccba6ac0d051f90ba4fea282220279",
+          "actual": "86af4532630fb777b851b6ce9db87b354dccba6ac0d051f90ba4fea282220279",
+          "matches": true
+        },
+        {
+          "path": "research/evaluation/eval-02-v2/judge-prompt.txt",
+          "expected": "cc0659b494ecdba42a3e64105fd3209a1a5b26620db0a425fbdd5f927fb96e79",
+          "actual": "cc0659b494ecdba42a3e64105fd3209a1a5b26620db0a425fbdd5f927fb96e79",
+          "matches": true
+        },
+        {
+          "path": "tools/eval-02/v2-workflow.ts",
+          "expected": "bdfc72f3dea0611e2338be0b000c211899a63b1a40f5f75eec66dc558f205570",
+          "actual": "ff6ddc23d2e10ae81617d9ccdcdca37aba20fc380b0e7a1c472916059dcd10cb",
+          "matches": false
+        },
+        {
+          "path": "tools/eval-02/human-rating.ts",
+          "expected": "d24cc79b98ca8173d665f5cf58dbc7e3fa464e34858bf0507a85aa7eb2cf4fcd",
+          "actual": "d24cc79b98ca8173d665f5cf58dbc7e3fa464e34858bf0507a85aa7eb2cf4fcd",
+          "matches": true
+        },
+        {
+          "path": "tools/eval-02/judge.ts",
+          "expected": "c84649392db73ba10f40ebbd14ee634ad24ced6b3b7002d369c6de9bdef8059f",
+          "actual": "c84649392db73ba10f40ebbd14ee634ad24ced6b3b7002d369c6de9bdef8059f",
+          "matches": true
+        },
+        {
+          "path": "tools/eval-02/calibration-analysis.ts",
+          "expected": "309cc5d5fd78b67af3196061e7cefe7ad3620a1f32cad8588f32d4f6e600508d",
+          "actual": "309cc5d5fd78b67af3196061e7cefe7ad3620a1f32cad8588f32d4f6e600508d",
+          "matches": true
+        },
+        {
+          "path": "tools/eval-02/icc.ts",
+          "expected": "f69f1e2f6edb8ed8e6e4c18c51e31fd54d359b67fc5d289812ee6c3c9a4708bf",
+          "actual": "f69f1e2f6edb8ed8e6e4c18c51e31fd54d359b67fc5d289812ee6c3c9a4708bf",
+          "matches": true
+        },
+        {
+          "path": "tools/eval-02/realignment.ts",
+          "expected": "4e275dd1c9398a2194bce26cf8f65af6ebc5386e937fc5767611602aa1dfe534",
+          "actual": "4e275dd1c9398a2194bce26cf8f65af6ebc5386e937fc5767611602aa1dfe534",
+          "matches": true
+        },
+        {
+          "path": "tests/unit/evaluation/realignment.test.ts",
+          "expected": "9230df2dec5e173841a89e8b032ac385b5057cd9cd2906349588438e0206428d",
+          "actual": "9230df2dec5e173841a89e8b032ac385b5057cd9cd2906349588438e0206428d",
+          "matches": true
+        },
+        {
+          "path": "tools/eval-02/rating-impact.ts",
+          "expected": "2fa7ae7f57fb59ffd1b87d498d7c0b358d95274f1028eb34f42b43e2f0c5e657",
+          "actual": "2fa7ae7f57fb59ffd1b87d498d7c0b358d95274f1028eb34f42b43e2f0c5e657",
+          "matches": true
+        },
+        {
+          "path": "tools/eval-02/rating-audit-workspace.ts",
+          "expected": "63adfa076638d071a4e3273f58f490b71c1b12726064348f408a8ae920bacafd",
+          "actual": "63adfa076638d071a4e3273f58f490b71c1b12726064348f408a8ae920bacafd",
+          "matches": true
+        },
+        {
+          "path": "tools/eval-02/rating-audit-review.ts",
+          "expected": "dc686c3cf75b5f7ad9d16b2521ec9728488da28e2043adb83149524aa680d04c",
+          "actual": "dc686c3cf75b5f7ad9d16b2521ec9728488da28e2043adb83149524aa680d04c",
+          "matches": true
+        },
+        {
+          "path": "tests/unit/evaluation/rating-impact.test.ts",
+          "expected": "65da6e112cbe9c78eb3a3ce89a3afb2ff4e430e7bb9089cab078df8b0f31d5a4",
+          "actual": "65da6e112cbe9c78eb3a3ce89a3afb2ff4e430e7bb9089cab078df8b0f31d5a4",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "role": "CURRENT_EVAL_CLOSURE",
+      "manifest": "research/evaluation/eval-02-closure-20261213/closure.json",
+      "manifestSha256": "ea6135ad28a59bbef0bf57e5ba6a40614df5985c8174aa2332b1cd34211d854d",
+      "checked": 20,
+      "mismatches": [],
+      "files": [
+        {
+          "path": "research/evaluation/eval-02-v2/acceptance-20261213/decision.json",
+          "expected": "42a4b034a12b2e8df17913bd8b19d3674986895b6d7bd1111efe97d2fa870280",
+          "actual": "42a4b034a12b2e8df17913bd8b19d3674986895b6d7bd1111efe97d2fa870280",
+          "matches": true
+        },
+        {
+          "path": "research/evaluation/eval-02-v2/execution-20261213/results.json",
+          "expected": "0b65c22c239265cec9b37be8c8cb54f183aa98a9a55ee03dc2c80ff0f69bebf3",
+          "actual": "0b65c22c239265cec9b37be8c8cb54f183aa98a9a55ee03dc2c80ff0f69bebf3",
+          "matches": true
+        },
+        {
+          "path": "research/evaluation/eval-02-v2/current.json",
+          "expected": "e056a1728bb9efc6fd4ecbc04244d690ce175e86f9ecc4ddafff5dc8fd375fc4",
+          "actual": "e056a1728bb9efc6fd4ecbc04244d690ce175e86f9ecc4ddafff5dc8fd375fc4",
+          "matches": true
+        },
+        {
+          "path": "docs/research/EVAL-02A-pilot-readiness.md",
+          "expected": "16b92a0770e1397c3fa41912a197a9545d39b5d6025ef54108848ff8f4ba0f7a",
+          "actual": "16b92a0770e1397c3fa41912a197a9545d39b5d6025ef54108848ff8f4ba0f7a",
+          "matches": true
+        },
+        {
+          "path": "research/evaluation/eval-02-v1/protocol.json",
+          "expected": "f4fae930174b40912588b2ec5d53adf38d394902680ec82dc57e21f2f59d0a3b",
+          "actual": "f4fae930174b40912588b2ec5d53adf38d394902680ec82dc57e21f2f59d0a3b",
+          "matches": true
+        },
+        {
+          "path": "docs/research/RES-01-protocol.md",
+          "expected": "5a46c8ab75d7006fec980c977244f46f4ea023cf93fbedffb9a503a2b0827cf9",
+          "actual": "5a46c8ab75d7006fec980c977244f46f4ea023cf93fbedffb9a503a2b0827cf9",
+          "matches": true
+        },
+        {
+          "path": "research/evaluation/eval-02-v2/execution-20261213/verification.json",
+          "expected": "88c4b733051be3fac77244afa06b1018662ee4c7e37dc6ec5270a2cac88fa6c2",
+          "actual": "88c4b733051be3fac77244afa06b1018662ee4c7e37dc6ec5270a2cac88fa6c2",
+          "matches": true
+        },
+        {
+          "path": "research/evaluation/eval-02-v2/rubric.json",
+          "expected": "2ae109d1a6aca12abc61e1a41fa2d5efbb4c1acdafd33131200d969b8f8350ad",
+          "actual": "2ae109d1a6aca12abc61e1a41fa2d5efbb4c1acdafd33131200d969b8f8350ad",
+          "matches": true
+        },
+        {
+          "path": "research/evaluation/eval-02-v2/scoring-guide.md",
+          "expected": "b5c51f21d49122c47fe34f2914a77546eed0594b3e26e0c132441c50d0195d7f",
+          "actual": "b5c51f21d49122c47fe34f2914a77546eed0594b3e26e0c132441c50d0195d7f",
+          "matches": true
+        },
+        {
+          "path": "research/evaluation/eval-02-v2/judge-prompt.txt",
+          "expected": "cc0659b494ecdba42a3e64105fd3209a1a5b26620db0a425fbdd5f927fb96e79",
+          "actual": "cc0659b494ecdba42a3e64105fd3209a1a5b26620db0a425fbdd5f927fb96e79",
+          "matches": true
+        },
+        {
+          "path": "research/evaluation/eval-02-v2/judge-config.json",
+          "expected": "86af4532630fb777b851b6ce9db87b354dccba6ac0d051f90ba4fea282220279",
+          "actual": "86af4532630fb777b851b6ce9db87b354dccba6ac0d051f90ba4fea282220279",
+          "matches": true
+        },
+        {
+          "path": "research/evaluation/eval-02-v2/protocol.json",
+          "expected": "d2bf91b95d8cd3b60bb4ed018b77292d293c6734af1646daa4bb561d30cc34f4",
+          "actual": "d2bf91b95d8cd3b60bb4ed018b77292d293c6734af1646daa4bb561d30cc34f4",
+          "matches": true
+        },
+        {
+          "path": "research/evaluation/eval-02-v2/reference-overrides.json",
+          "expected": "dd04b740c199a8cb2faee258b3ca376f8f4cb599b2d827beb0c2805fc2f992fc",
+          "actual": "dd04b740c199a8cb2faee258b3ca376f8f4cb599b2d827beb0c2805fc2f992fc",
+          "matches": true
+        },
+        {
+          "path": "tools/eval-02/judge-response.schema.json",
+          "expected": "11f08bf4a64498ddbf75c5840b1a8beb649d0215341b7fcef652e27023809843",
+          "actual": "11f08bf4a64498ddbf75c5840b1a8beb649d0215341b7fcef652e27023809843",
+          "matches": true
+        },
+        {
+          "path": "tools/eval-02/sampling.ts",
+          "expected": "5c9ab42fcaf9385bb00a106d793da67b221d6eb2f21c1201c6bfa9584080fb70",
+          "actual": "5c9ab42fcaf9385bb00a106d793da67b221d6eb2f21c1201c6bfa9584080fb70",
+          "matches": true
+        },
+        {
+          "path": "tools/eval-02/icc.ts",
+          "expected": "f69f1e2f6edb8ed8e6e4c18c51e31fd54d359b67fc5d289812ee6c3c9a4708bf",
+          "actual": "f69f1e2f6edb8ed8e6e4c18c51e31fd54d359b67fc5d289812ee6c3c9a4708bf",
+          "matches": true
+        },
+        {
+          "path": "tools/eval-02/v2-workflow.ts",
+          "expected": "ff6ddc23d2e10ae81617d9ccdcdca37aba20fc380b0e7a1c472916059dcd10cb",
+          "actual": "ff6ddc23d2e10ae81617d9ccdcdca37aba20fc380b0e7a1c472916059dcd10cb",
+          "matches": true
+        },
+        {
+          "path": "tools/eval-02/v2-sessions.ts",
+          "expected": "3743b228360ea3fded6f33f7d3f4ffc627af4aeb0e31e4b3c8bbaa8189601ee6",
+          "actual": "3743b228360ea3fded6f33f7d3f4ffc627af4aeb0e31e4b3c8bbaa8189601ee6",
+          "matches": true
+        },
+        {
+          "path": "research/evaluation/eval-01-v1/applicability.json",
+          "expected": "5cb30876a8f16f00d753d0c712993f6779b76d165f49bc540407d38bf1a509a9",
+          "actual": "5cb30876a8f16f00d753d0c712993f6779b76d165f49bc540407d38bf1a509a9",
+          "matches": true
+        },
+        {
+          "path": "research/evaluation/eval-01-v1/metric-policy.json",
+          "expected": "d6f31263f6a683a7d0fe148fbcde19256c073ab4d1e28aafd06042812156db3f",
+          "actual": "d6f31263f6a683a7d0fe148fbcde19256c073ab4d1e28aafd06042812156db3f",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "role": "CURRENT_EVAL_ACCEPTANCE",
+      "manifest": "research/evaluation/eval-02-v2/acceptance-20261213/decision.json",
+      "manifestSha256": "42a4b034a12b2e8df17913bd8b19d3674986895b6d7bd1111efe97d2fa870280",
+      "checked": 7,
+      "mismatches": [],
+      "files": [
+        {
+          "path": "research/evaluation/eval-02-v2/execution-20261213/manifest.json",
+          "expected": "a0510fb8064e02930c30140e28808b6cc687a8f60389255acc74efeddf29cecd",
+          "actual": "a0510fb8064e02930c30140e28808b6cc687a8f60389255acc74efeddf29cecd",
+          "matches": true
+        },
+        {
+          "path": "research/evaluation/eval-02-v2/execution-20261213/results.json",
+          "expected": "0b65c22c239265cec9b37be8c8cb54f183aa98a9a55ee03dc2c80ff0f69bebf3",
+          "actual": "0b65c22c239265cec9b37be8c8cb54f183aa98a9a55ee03dc2c80ff0f69bebf3",
+          "matches": true
+        },
+        {
+          "path": "research/evaluation/eval-02-v2/execution-20261213/audit.json",
+          "expected": "a19b33dc9d7bb62097a67d22a7f0914f22daf6a0460077f48dd57d3dbd39c8f5",
+          "actual": "a19b33dc9d7bb62097a67d22a7f0914f22daf6a0460077f48dd57d3dbd39c8f5",
+          "matches": true
+        },
+        {
+          "path": "research/evaluation/eval-02-v2/execution-20261213/verification.json",
+          "expected": "88c4b733051be3fac77244afa06b1018662ee4c7e37dc6ec5270a2cac88fa6c2",
+          "actual": "88c4b733051be3fac77244afa06b1018662ee4c7e37dc6ec5270a2cac88fa6c2",
+          "matches": true
+        },
+        {
+          "path": "research/evaluation/eval-02-v2/rubric.json",
+          "expected": "2ae109d1a6aca12abc61e1a41fa2d5efbb4c1acdafd33131200d969b8f8350ad",
+          "actual": "2ae109d1a6aca12abc61e1a41fa2d5efbb4c1acdafd33131200d969b8f8350ad",
+          "matches": true
+        },
+        {
+          "path": "research/evaluation/eval-02-v2/judge-config.json",
+          "expected": "86af4532630fb777b851b6ce9db87b354dccba6ac0d051f90ba4fea282220279",
+          "actual": "86af4532630fb777b851b6ce9db87b354dccba6ac0d051f90ba4fea282220279",
+          "matches": true
+        },
+        {
+          "path": "research/evaluation/eval-02-v2/protocol.json",
+          "expected": "d2bf91b95d8cd3b60bb4ed018b77292d293c6734af1646daa4bb561d30cc34f4",
+          "actual": "d2bf91b95d8cd3b60bb4ed018b77292d293c6734af1646daa4bb561d30cc34f4",
+          "matches": true
+        }
+      ]
+    }
+  ],
+  "missingClosureEvidence": true
+}

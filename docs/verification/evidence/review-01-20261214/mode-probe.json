@@ -1,0 +1,16 @@
+{
+  "fixtureCases": 16,
+  "modesPerCase": 3,
+  "generatorSerializationParity": true,
+  "initialPlanParity": true,
+  "researchLabelRejected": true,
+  "metadataOmitted": true,
+  "evaluateScopeLimitedToQuestionSkill": true,
+  "evidence": "EMPTY_SAME_ACROSS_MODES",
+  "rubric": "UNDEFINED_PURE_LEGACY_PLAN_ONLY",
+  "providerCalls": 0,
+  "limitations": [
+    "Pure fixture serializer/planner/validator probe; not a production rubric retrieval test.",
+    "No Qdrant, transport, generator, provider or semantic quality evidence."
+  ]
+}

@@ -1,0 +1,24 @@
+--- a806e4314e28c7d664c04f2a1039cc62f3d1707a103088f4e824833717c68fe8
++++ e6f568b5aa4dddc83d935b0a1aab6386e80b346e22eacf71b1395d2a9f2498db
+@@ -16,7 +16,7 @@
+     "build": "node tools/boot-01/build.mjs",
+     "test": "node --import tsx --test \"tests/unit/**/*.test.ts\"",
+     "inf:check": "node tools/inf-01/audit.test.mjs && node tools/inf-01/smoke.test.mjs && node tools/inf-01/verify.mjs && node tools/inf-01/capture.mjs",
+-    "check": "npm run inf:check && npm run data:test && npm run ds:check && npm run eval:check && npm run eval02:verify && npm run exp:verify && npm run contracts:check && npm run architecture:check && npm run typecheck && npm run lint && npm run format:check && npm test && npm run build",
++    "check": "npm run inf:check && npm run data:test && npm run ds:check && npm run ds02:test && npm run ds02:check && npm run ds02:v2:test && npm run ds02:v2:check && npm run eval:check && npm run eval02:verify && npm run exp:verify && npm run contracts:check && npm run architecture:check && npm run typecheck && npm run lint && npm run format:check && npm test && npm run build",
+     "architecture:check": "node tools/ref-01/check-boundaries.mjs",
+     "start": "node --env-file-if-exists=.env dist/main.js",
+     "dev": "node --import tsx --env-file-if-exists=.env --watch src/main.ts",
+@@ -54,6 +54,12 @@
+     "test:test02:integration": "node tools/test-02/verify.mjs --integration",
+     "base:smoke": "node --import tsx --env-file-if-exists=.env src/modules/rag/interface/primary/smoke.ts",
+     "ds:check": "node --import tsx tools/ds-01/dataset.test.mjs && node --import tsx tools/ds-01/verify.mjs",
++    "ds02:prepare": "node --import tsx tools/ds-02/build.mjs",
++    "ds02:check": "node --import tsx tools/ds-02/verify.mjs",
++    "ds02:test": "node --import tsx tools/ds-02/dataset.test.mjs",
++    "ds02:v2:prepare": "node --import tsx tools/ds-02-v2/build.mjs",
++    "ds02:v2:check": "node --import tsx tools/ds-02-v2/verify.mjs",
++    "ds02:v2:test": "node --import tsx tools/ds-02-v2/dataset.test.mjs",
+     "eval:test": "node --import tsx tests/unit/evaluation/retrieval.test.ts && node --import tsx tests/unit/evaluation/quality-routing.test.ts && node --import tsx tests/unit/evaluation/operational-trace.test.ts && node --import tsx tests/unit/evaluation/batch.test.ts",
+     "eval:check": "npm run eval:test && node --import tsx tools/eval-01/verify.mjs",
+     "eval:run": "node --import tsx tools/eval-01/cli.ts",
