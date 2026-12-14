@@ -1,0 +1,16 @@
+✔ actual accepted DS-02 produces 600 balanced blocks, distinct repetitions and fixed inputs (893.213959ms)
+✔ invalid main quota and duplicate cases cannot form a schedule (181.536575ms)
+✔ lesson components include transitive overlap and retain every case exactly once (172.244378ms)
+✔ candidate verifies bindings, eligible population and review sample without closing gates (342.823102ms)
+✔ writer refuses to overwrite an existing candidate (538.025318ms)
+✔ removing a mandatory source binding is rejected (593.943433ms)
+✔ tampered schedule and forged freeze flags are rejected (1173.333884ms)
+✔ valid candidate integrity never grants main execution authorization (0.230217ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4288.060763

@@ -1,0 +1,41 @@
+{
+  "status": "OFFLINE_REVISED_CANDIDATE_CHECKS_PASS",
+  "cases": 120,
+  "qrelsJudgments": 6347,
+  "gains": {
+    "0": 3529,
+    "1": 2400,
+    "2": 418
+  },
+  "offlineInputValidations": 2400,
+  "revisionSummary": {
+    "revisedCards": 120,
+    "sourceClarifications": 5,
+    "assessmentCorrections": 9,
+    "researcherAdditionsInUniverse": 233,
+    "researcherAdditionsOutsideUniverse": 8,
+    "gainChangesFromV1": 20,
+    "addedPositive": 2239,
+    "addedZero": 3596,
+    "semanticTopicOwners": 585,
+    "uniqueUniverseSources": 1167,
+    "outsideRuntimeDecision": {
+      "status": "APPROVED_SCOPE_ONLY",
+      "source": "EXPLICIT_USER_REPLY_2026-12-14",
+      "statement": "Pertahankan filter; review 8 evidence sebagai catatan di luar cakupan (disarankan)",
+      "content_approval": false
+    },
+    "qrelsRereview": {
+      "revisedCards": 17,
+      "explicitCorrections": 47,
+      "supplementaryCorrections": 28,
+      "approvalsPreserved": 103
+    }
+  },
+  "immutableBindingsChecked": 322,
+  "researcherReview": {
+    "approvedCases": 120,
+    "pendingCases": 0,
+    "readyForTaskClosure": true
+  }
+}

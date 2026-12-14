@@ -1,0 +1,66 @@
+[
+  {
+    "id": "G-DATA",
+    "status": "PASS",
+    "evidence": "research/datasets/ds-02-v2/acceptance-20261214/decision.json",
+    "blockers": []
+  },
+  {
+    "id": "G-PROVIDER",
+    "status": "PENDING",
+    "evidence": "research/indexing/data-03-v2/rubric-index-manifest.json",
+    "blockers": [
+      "Served model/tokenizer/processing revision HF null; index/query compatibility belum terbukti untuk freeze.",
+      "Region/retention/billing unknown dicatat; acceptance INF-01 tidak menutup gate freeze."
+    ]
+  },
+  {
+    "id": "G-RUBRIC",
+    "status": "PENDING",
+    "evidence": "research/experiments/exp-02-v1/analysis-plan.json",
+    "blockers": [
+      "Persetujuan estimand 80 kasus Q, 40 onboarding dikecualikan tanpa reweight; applicability lintas mode tetap diaudit."
+    ]
+  },
+  {
+    "id": "G-JUDGE",
+    "status": "PENDING",
+    "evidence": "research/evaluation/eval-02-closure-20261213/closure.json",
+    "blockers": [
+      "Keputusan pemakaian komponen ICC rendah/NE serta kapasitas manual belum disahkan untuk main."
+    ]
+  },
+  {
+    "id": "G-PILOT",
+    "status": "PENDING",
+    "evidence": "research/experiments/exp-01-f4-v2/calibration-final-acceptance-20261212.json",
+    "blockers": [
+      "Policy pilot diterima; effective main config dan bukti penggunaan policy terpilih belum diikat/dry-run."
+    ]
+  },
+  {
+    "id": "G-ANALYSIS",
+    "status": "PENDING",
+    "evidence": "research/experiments/exp-02-v1/analysis-plan.json",
+    "blockers": [
+      "Preregistrasi kandidat memerlukan persetujuan estimand, dependensi family, diagnostik/uji dan effect; implementasi statistik main belum diverifikasi."
+    ]
+  },
+  {
+    "id": "G-RUNTIME",
+    "status": "PENDING",
+    "evidence": "docs/verification/REVIEW-01-fixes-verification.json",
+    "blockers": [
+      "Review/pilot selesai; consumer ini membentuk jadwal offline, runner/evaluator main v2 dan replay/reconciliation end-to-end main belum diverifikasi.",
+      "Environment teramati Node 24.22.1 berbeda dari pin 24.22.3; environment main belum dibekukan/diverifikasi."
+    ]
+  },
+  {
+    "id": "G-FREEZE",
+    "status": "PENDING",
+    "evidence": null,
+    "blockers": [
+      "Sign-off manifest, cohort, scope dan budget main berbayar belum tersedia."
+    ]
+  }
+]
