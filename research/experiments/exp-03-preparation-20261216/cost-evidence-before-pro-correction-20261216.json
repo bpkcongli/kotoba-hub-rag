@@ -1,0 +1,69 @@
+{
+  "schemaVersion": "exp-03-cost-evidence-review-v1",
+  "recordedOn": "2026-12-16",
+  "status": "INCOMPLETE_NOT_A_CONSERVATIVE_FINANCIAL_ATTESTATION",
+  "financialCeilingUsd": 20,
+  "userEvidence": {
+    "source": "Pernyataan pengguna pada percakapan persiapan EXP-03, 16 Desember 2026; dashboard tidak diperiksa langsung oleh agent.",
+    "hf": [
+      {
+        "model": "BAAI/bge-m3",
+        "requestsDisplay": "1.23k",
+        "costDisplay": "< USD0.01",
+        "actualCostUsd": null
+      },
+      {
+        "model": "BAAI/bge-reranker-v2-m3",
+        "requestsDisplay": "113",
+        "costDisplay": "< USD0.01",
+        "actualCostUsd": null
+      }
+    ],
+    "codexPlan": "Plus",
+    "codexStatement": "Saat ini saya menggunakan Codex dengan plan Plus",
+    "billingPeriod": null,
+    "purchasedCreditsBalance": null,
+    "subscriptionAllocationUsd": null
+  },
+  "officialReferences": [
+    {
+      "url": "https://learn.chatgpt.com/docs/pricing",
+      "retrievedOn": "2026-12-16",
+      "retrievalUrl": "https://learn.chatgpt.com/docs/pricing.md",
+      "snapshot": "sources/codex-pricing-20261216.txt",
+      "sha256": "1ed4caa2f76d9563b1d4b8f42f01bb621cbddbacfa4b44b69653100224d823f3",
+      "model": "gpt-6.1-sol",
+      "speed": "Standard",
+      "unit": "CREDITS_PER_MILLION_TOKENS",
+      "input": 50,
+      "cachedInput": 2.5,
+      "output": 250,
+      "usdPerCredit": null,
+      "relevantStatements": [
+        "Credits purchase prices and applicable discounts depend on your plan or agreement.",
+        "Plus provides included usage; task consumption varies with task size and context.",
+        "Eligible Plus requests can automatically use already-purchased credits after included usage is exhausted.",
+        "API-key usage follows separate API pricing."
+      ]
+    },
+    {
+      "url": "https://learn.chatgpt.com/docs/models",
+      "retrievedOn": "2026-12-16",
+      "purpose": "Identitas model GPT-6.1 Sol; tidak mengganti model judge frozen."
+    }
+  ],
+  "interpretation": [
+    "Grafik agregat HF tidak menetapkan tarif per-request, biaya future workload, atau hard cap akun.",
+    "Tarif credits bukan tarif USD per sesi Plus; tidak mengonversi tanpa harga credits/usage dan bukti akun.",
+    "Biaya aktual judge, HF dan alokasi langganan tetap null ketika tidak teramati.",
+    "Penggunaan/pembelian credits tambahan belum diotorisasi. Prosedur judge harus berhenti pada kuota included; mekanisme auto-use credits akun perlu diperiksa operator.",
+    "File ini adalah catatan bukti dan keterbatasan, tidak boleh dipakai sebagai bukti batas USD0."
+  ],
+  "remainingForAdmission": [
+    "Batas konservatif OpenAI online per mode/operasi dengan dasar input/output/call bound serta harga frozen.",
+    "Batas konservatif HF dengan dasar yang dapat dipertanggungjawabkan atau bukti hard cap provider.",
+    "Dasar batas judge dan charge lain, termasuk keputusan alokasi Plus dan verifikasi tidak memakai purchased credits.",
+    "Attestasi operator atas seluruh kelompok pada financial-input-template; nilai null tidak boleh diganti nol sekadar meluluskan guard."
+  ],
+  "providerCalls": 0
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "exp-03-conservative-budget-projection-v1",
+  "provenance": "OFFLINE_RESERVATION_PROJECTION_NOT_OBSERVED_COST",
+  "financialCeilingMicroUsd": null,
+  "hfSharedReserveMicroUsd": null,
+  "judgeAdditionalCreditsReserveMicroUsd": 0,
+  "otherIncrementalChargesAssumedZeroForProjectionOnly": false,
+  "otherChargeEvidenceAvailable": false,
+  "fullCohortOpenAiReserveMicroUsd": 206320800,
+  "fullCohortAllInclusiveReserveUnderAssumptionsMicroUsd": null,
+  "fullCohortFitsCeiling": null,
+  "maxPrefixOperationsUnderAssumptions": null,
+  "reservedMicroUsdAtPrefix": null,
+  "neverReleaseReservations": true,
+  "actualCostUsd": null,
+  "paidDispatchReady": true,
+  "providerCalls": 0,
+  "supersededScenario": {
+    "hfSharedReserveMicroUsd": 5000000,
+    "fullCohortAllInclusiveReserveUnderAssumptionsMicroUsd": 211320800,
+    "maxPrefixOperationsUnderAssumptions": 181,
+    "reservedMicroUsdAtPrefix": 19900847,
+    "status": "WITHDRAWN_HF_CREDIT_BALANCE_WAS_MISTAKEN_FOR_SPENDING_LIMIT"
+  },
+  "hfUpperBoundEvidenceAvailable": false,
+  "reason": "USD20 cohort hard cap withdrawn by pre-main amendment. Only OpenAI batch 1 has a USD5 cap, checked as reconciled charges plus the next request bound. Full-cohort worst-case reservation is historical arithmetic, not an admission requirement or predicted invoice under v2.",
+  "budgetAmendment": "budget-amendment-20261216.json",
+  "batchOpenaiLimitsMicroUsd": {
+    "1": 5000000
+  },
+  "paidDispatchReadyScope": "BATCH_1_OPENAI_USD5_ONLY",
+  "readinessEvidence": "preflight.json"
+}

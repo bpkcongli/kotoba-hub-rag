@@ -1,0 +1,430 @@
+{
+  "schemaVersion": "exp-03-preparation-verification-v1",
+  "task": "EXP-03",
+  "recordedAt": "2026-12-16T11:11:46.608910+00:00",
+  "scope": "PREPARATION_ONLY_NO_PROVIDER_OR_JUDGE_INFERENCE",
+  "status": "READY_BATCH_1_OPENAI_USD5_ONLY",
+  "paidDispatchReady": true,
+  "mainExecuted": false,
+  "providerCalls": 0,
+  "nodeVersion": "24.22.3",
+  "checks": [
+    {
+      "name": "frozen-provenance-and-binding",
+      "command": "node --import tsx tools/exp-03/cli.ts verify",
+      "status": "PASS",
+      "bindings": 583
+    },
+    {
+      "name": "preparation",
+      "command": "node --import tsx tools/exp-03/cli.ts prepare",
+      "status": "PASS",
+      "exitCode": 0,
+      "immutableFiles": true
+    },
+    {
+      "name": "preflight-loopback-no-inference",
+      "command": "node --import tsx tools/exp-03/cli.ts preflight",
+      "status": "PASS",
+      "exitCode": 0,
+      "evidence": "research/experiments/exp-03-preparation-20261216/preflight.json",
+      "checkedAt": "2026-12-16T11:10:10.154Z",
+      "paidDispatchReady": true,
+      "scope": "BATCH_1_OPENAI_USD5_ONLY"
+    },
+    {
+      "name": "typecheck",
+      "command": "node node_modules/typescript/bin/tsc --noEmit -p tools/exp-03/tsconfig.json",
+      "status": "PASS",
+      "exitCode": 0
+    },
+    {
+      "name": "eslint",
+      "command": "node node_modules/eslint/bin/eslint.js --config tools/exp-03/eslint.config.mjs tools/exp-03",
+      "status": "PASS",
+      "exitCode": 0
+    },
+    {
+      "name": "prettier-tooling",
+      "command": "node node_modules/prettier/bin/prettier.cjs --check tools/exp-03",
+      "status": "PASS",
+      "exitCode": 0
+    },
+    {
+      "name": "architecture",
+      "command": "node tools/ref-01/check-boundaries.mjs",
+      "status": "PASS",
+      "exitCode": 0,
+      "checkedSourceFiles": 161
+    },
+    {
+      "name": "empty-main-status",
+      "command": "node --import tsx tools/exp-03/cli.ts status",
+      "status": "PASS",
+      "started": 0,
+      "completed": 0,
+      "nextBatch": 1
+    },
+    {
+      "name": "pre-main-export-under-network-guard",
+      "status": "PASS",
+      "evidence": "research/experiments/exp-03-preparation-20261216/empty-export-check.json"
+    },
+    {
+      "name": "frozen-cost-scenario-offline-arithmetic",
+      "status": "PASS",
+      "evidence": "research/experiments/exp-03-preparation-20261216/cost-scenario.json",
+      "actualCostUsd": null,
+      "outputOnlyMaxTokenScenarioUsd": "91.4227200",
+      "interpretation": "Historical full-output scenario; not a v2 upfront reservation requirement or observed charge."
+    },
+    {
+      "name": "new-file-whitespace-and-local-documentation-links",
+      "status": "PASS",
+      "trackedFilesChanged": 0,
+      "checkedNewFiles": 62,
+      "exception": "Raw official pricing snapshot preserves source whitespace and its registered SHA256; excluded from authored-file whitespace checks."
+    },
+    {
+      "name": "prepared-source-plan-config-bindings-after-hf-correction",
+      "status": "PASS",
+      "operations": 2400,
+      "providerCalls": 0,
+      "networkGuard": "NON_LOOPBACK_FETCH_BLOCKED"
+    },
+    {
+      "name": "cost-report-empty-main-under-network-guard",
+      "command": "node --import tsx tools/exp-03/cli.ts cost-report",
+      "status": "PASS",
+      "exitCode": 0,
+      "providerCalls": 0,
+      "evidence": "research/experiments/exp-03-preparation-20261216/empty-cost-report.json",
+      "activeBudgetPolicy": "OPENAI_PER_BATCH_RECONCILED_V1",
+      "approvedBatchOpenaiLimitsMicroUsd": {
+        "1": 5000000
+      }
+    },
+    {
+      "name": "observed-v2-financial-and-batch-admission-no-inference",
+      "status": "PASS",
+      "exitCode": 0,
+      "evidence": "research/experiments/exp-03-preparation-20261216/batch-admission-check.json",
+      "providerCalls": 0,
+      "batch2": "NOT_APPROVED_REJECTED"
+    }
+  ],
+  "tests": {
+    "execution": "Each test file executed directly with node --import tsx, not only parsed/typechecked.",
+    "passed": 30,
+    "failed": 0,
+    "fixturesOnly": true,
+    "files": [
+      {
+        "command": "node --import tsx tools/exp-03/runtime.test.ts",
+        "passed": 11,
+        "exitCode": 0
+      },
+      {
+        "command": "node --import tsx tools/exp-03/provenance.test.ts",
+        "passed": 3,
+        "exitCode": 0
+      },
+      {
+        "command": "node --import tsx tools/exp-03/finance.test.ts",
+        "passed": 1,
+        "exitCode": 0
+      },
+      {
+        "command": "node --import tsx tools/exp-03/observed.test.ts",
+        "passed": 1,
+        "exitCode": 0
+      },
+      {
+        "command": "node --import tsx tools/exp-03/transport.test.ts",
+        "passed": 1,
+        "exitCode": 0
+      },
+      {
+        "command": "node --import tsx tools/exp-03/export.test.ts",
+        "passed": 1,
+        "exitCode": 0
+      },
+      {
+        "command": "node --import tsx tools/exp-03/network.test.ts",
+        "passed": 1,
+        "exitCode": 0
+      },
+      {
+        "command": "node --import tsx tools/exp-03/cost-report.test.ts",
+        "passed": 4,
+        "exitCode": 0
+      },
+      {
+        "command": "node --import tsx tools/exp-03/batch-budget.test.ts",
+        "passed": 7,
+        "exitCode": 0
+      }
+    ],
+    "behavior": [
+      "24 absolute batches cover 2400 unique operations and preserve frozen order",
+      "full fixture run and completed-batch replay; replay sends zero",
+      "batch skipping rejected; one cumulative USD20 ceiling",
+      "durable BEGIN/receipt, crash hold and journal corruption rejection",
+      "unknown outcome/charge hold without conservative proof",
+      "verified conservative proof preserves null actual charges and retains reservations",
+      "changed financial proof blocks resume; draft bounds and wrong financial units rejected",
+      "real HTTP admission/validation/registry fixture with response and execution correlation",
+      "partial export retains failure/uncertain/not-executed slots and parent denominator",
+      "provider fetch denied, caught attempts still fail preflight, local redirects blocked",
+      "shared cohort reserve counted once across batch transitions and resume",
+      "cumulative known HF charges exceeding shared cap hold dispatch and replay",
+      "positive shared and per-operation reservations for the same class rejected",
+      "exact decimal OpenAI cost per absolute batch/cumulative prefix includes failed and retry attempts; replay charged once",
+      "batch cost reports retain null for unknown usage, missing execution, incomplete inventory and pending dispatch",
+      "foreign cohort and conflicting accounting replay rejected; HF unknown does not become OpenAI spend",
+      "USD5 first-batch approval cannot be enlarged, reused for batch 2 or overwritten",
+      "OpenAI known charges replace each request reserve; 100 operations complete when actual cost permits even when the sum of request caps exceeds USD5",
+      "spent OpenAI plus next request bound cannot exceed batch limit; unknown/over-bound charges and crashes hold on resume without redelivery",
+      "later synthetic approval can establish cumulative OpenAI cap including earlier batch spend; actual batch 2 remains unapproved",
+      "observed v2 admission binds scientific freeze, budget amendment, request bounds and immutable per-batch approval hashes"
+    ]
+  },
+  "schedule": {
+    "runId": "exp-03-main-v1",
+    "cases": 120,
+    "repetitions": 5,
+    "modes": 3,
+    "parents": 1800,
+    "operations": 2400,
+    "batchCount": 24,
+    "operationsPerBatch": 100,
+    "allFrozenSlotsRetained": true,
+    "planSha256": "dccfa19343a096873991447b1d43af3e2be495aebd42dd206a46dd801e18515a"
+  },
+  "limitations": [
+    "No actual main/provider/judge inference or observed main quality/latency/cost.",
+    "HF USD5 is current credit balance with no configured spending limit; PAYG/auto-recharge/hard-stop behavior and future charges are unknown.",
+    "Judge remains Pro included-only with existing/new purchased credits and API billing prohibited; internal usage/cost and subscription allocation remain null.",
+    "V2 readiness covers OpenAI batch 1 USD5 only; no all-inclusive or total cohort cap is established. HF/hosting costs are separate and remain unknown.",
+    "Conservative per-request bounds retain the documented byte-counter/framing assumptions, not a verified provider tokenizer or settlement hard cap. Guard rounds per-operation OpenAI cost upward to micro-USD; reports preserve ledger decimals.",
+    "No independent subagent review completed; reported checks are main-agent verification.",
+    "Main judge packet packaging/import and human review remain EXP-03 work after outputs exist.",
+    "Provider served revision and unknown hardware remain unknown under frozen acceptance.",
+    "Full-cohort OpenAI bound sum USD206.3208 is historical worst-case arithmetic; v2 checks reconciled spend plus the next request, not the sum of retained reservations."
+  ],
+  "remainingRequiredBeforeDispatch": [
+    "A subsequent explicit instruction to execute main is required because this session remains preparation without inference.",
+    "Repeat the local preflight at execution time. Batch 1 financial admission has passed; no other batch budget is approved."
+  ],
+  "evidenceBindings": {
+    "research/experiments/exp-03-preparation-20261216/admitted-batch-1-budget.json": "4c51cebc4cbddeca5bf28bdbb52be3ae3d3a4b8c2642779983d9a80ad86c6ce9",
+    "research/experiments/exp-03-preparation-20261216/batch-1-budget-approval.json": "42eb99081c4fddbd8faf49a45351ba78302da585ff04d5493d29dcb238bc3f3a",
+    "research/experiments/exp-03-preparation-20261216/batch-admission-check.json": "e8a4bbc0cddce1f25806821e8a69cb7b54d9334aaec6333bd96bd93a8679c01c",
+    "research/experiments/exp-03-preparation-20261216/batch-financial-input-v2.json": "a2c478bd92a923e5e9173f21241de44f8a4fa98f0438fc613975808ca4308bb0",
+    "research/experiments/exp-03-preparation-20261216/batch-monitoring-clarification.json": "b9aa246d526a12bac29f327e11cd71af3b017bb67d082dd429b5f00d44b5c71e",
+    "research/experiments/exp-03-preparation-20261216/batches.json": "814ce663ac67b2b205bb2ad387e44c8619b7a0b6c282f3e5917491983dc62e78",
+    "research/experiments/exp-03-preparation-20261216/budget-amendment-20261216.json": "75569f13e34b58672624a40934b9edc76c20fc63bc0d8873a9dc62f58f3dca29",
+    "research/experiments/exp-03-preparation-20261216/budget-projection-before-batch-budget-v2.json": "bdfa83a9b635af111832eb1653375c7be5b49d2e1160004675f9fef5e711f44e",
+    "research/experiments/exp-03-preparation-20261216/budget-projection.json": "8ad787d89a11fbb5493b3e7f262d1d3dca4ed03634c6a0d291d4bacac66e59ce",
+    "research/experiments/exp-03-preparation-20261216/cost-evidence-before-batch-budget-v2.json": "184897b4db72f12cf0431fc5337d7c222f1186d8174783de554d351c062769db",
+    "research/experiments/exp-03-preparation-20261216/cost-evidence-before-pro-correction-20261216.json": "c12e874d86d8353b193a73e54758741eb8805b5a3885e2b2b9931dc8a662918c",
+    "research/experiments/exp-03-preparation-20261216/cost-evidence.json": "17d2d28da32c1b497dd65e1d9ff8810615023eacc48a8e285cee2e82e8b6ef36",
+    "research/experiments/exp-03-preparation-20261216/cost-scenario.json": "096c55c3e366394324d348afdb0393de6fc46e51a4286cb9fbfb44e8b20c5cbf",
+    "research/experiments/exp-03-preparation-20261216/empty-cost-report-before-batch-budget-v2-20261216.json": "4ee493edf97c0f77dbde4d42c6a94096c91ee1865015e35c5d80cc366da2c573",
+    "research/experiments/exp-03-preparation-20261216/empty-cost-report.json": "9a17a2d6952a0a7f123d4cb64ffef456a51c60d374b7dba77902a9b45dab7e67",
+    "research/experiments/exp-03-preparation-20261216/empty-export-check.json": "5ced494b6c48339f62d694196a45376549fc34ec108d4978a35081122e194912",
+    "research/experiments/exp-03-preparation-20261216/financial-account-input-draft.json": "ed03341173db50c33fabc9bc48b8070a3e31fecb28a748349b595fa738cb6f30",
+    "research/experiments/exp-03-preparation-20261216/financial-account-policy-20261216-before-batch-budget-v2.json": "6b9a7828591682c5016d90d8b4b1fc653d167adb28fd6c2fa4ec56fdb38907fe",
+    "research/experiments/exp-03-preparation-20261216/financial-account-policy-20261216.json": "ea8013539f4b6fdfe9fea1ac132d4990e85d9501c6ea6345c4f5f2cf4bbdb664",
+    "research/experiments/exp-03-preparation-20261216/financial-caps-v2.json": "ce30fd0e2e21cf85eb32b0bb77b133f149f858de1731b8bcf259434e80fd054c",
+    "research/experiments/exp-03-preparation-20261216/financial-input-template.json": "968ac41b5de94be97f6a74b505b14e908f67dea318611a21957088db094f3b0a",
+    "research/experiments/exp-03-preparation-20261216/openai-reservation-basis.json": "dd20c580dfb66858d19c8137b3fc84e6e2f9fd83787286d7f22ac4def0a542e7",
+    "research/experiments/exp-03-preparation-20261216/operational-manifest-v2.json": "44f40c017fe31437b42d5673f2756c2710b5441a47194e66590effb6c57de3cc",
+    "research/experiments/exp-03-preparation-20261216/plan.json": "d87a7a3d7088d599553737e4267a1d870641365f947f962ed3186dac0e560f13",
+    "research/experiments/exp-03-preparation-20261216/preflight-before-batch-budget-v2-20261216.json": "74fa1bb57013a81fabcf9f8cba2d459a2131c6c81547b9ae4d2fcb56b8e009bb",
+    "research/experiments/exp-03-preparation-20261216/preflight-before-batch-cost-monitoring-20261216.json": "cc81c2530ef4bcc251bb29a31abcf7b6de3eb21486260b84a3013873b3c55b61",
+    "research/experiments/exp-03-preparation-20261216/preflight-before-pro-policy-20261216.json": "84418ab6dc86acbd09865aa0efda3dae9cabeb8ba69ecae3f79ebdf34b588003",
+    "research/experiments/exp-03-preparation-20261216/preflight.json": "c5649cd492254251690217be07b382b71b4b639ed58b5f60d24a9bd934d5eda0",
+    "research/experiments/exp-03-preparation-20261216/preparation-guide-before-batch-budget-v2.md": "70049f96f87e0bf3b55ed8ad6c09806b2ad7a133d16120aad1a47b6e525ca22c",
+    "research/experiments/exp-03-preparation-20261216/provenance.json": "86efa8bb9224d4a69dc58fa7228d594e9867c02ed508e2820848e9396867f8ea",
+    "research/experiments/exp-03-preparation-20261216/server-config.json": "bf8713ab745aab362a4a9937f7f07eaeb562ba58d0514b5ee2874af8c07bf29d",
+    "research/experiments/exp-03-preparation-20261216/sources/codex-pricing-20261216.txt": "1ed4caa2f76d9563b1d4b8f42f01bb621cbddbacfa4b44b69653100224d823f3",
+    "research/experiments/exp-03-preparation-20261216/tooling-bindings-before-batch-budget-v2-20261216.json": "fd8333221ae57c58866178402ab2351cdefcacd0246405c39b1c3b56e7ee89d3",
+    "research/experiments/exp-03-preparation-20261216/tooling-bindings-before-batch-cost-monitoring-20261216.json": "d26dcde18639b5d7f9afbe033fb88f268ab7bf0e7529d24d7acefd80054fa57d",
+    "research/experiments/exp-03-preparation-20261216/tooling-bindings-before-pro-policy-20261216.json": "2f28bd553b32a401b33fed9d805860d76aca3733c7a7dbb28f8fd01492787c93",
+    "research/experiments/exp-03-preparation-20261216/tooling-bindings.json": "b3a18aed1b5e9b411ac9329a3e6e20d31b76bd3d171d21fa0cd50358f0ac49a3",
+    "research/experiments/exp-03-preparation-20261216/verification-before-batch-budget-v2.json": "0cba9e9e112616283d629ede1439e5252faac478c35a4e6fa9ee245741dfb3b9"
+  },
+  "revisionHistory": [
+    {
+      "recordedAt": "2026-12-16T10:14:06.912218+00:00",
+      "reason": "Historical operator statement claimed an HF USD5 spending limit and corrected judge to Pro included-only; the HF limit claim was subsequently withdrawn.",
+      "accountPolicy": "research/experiments/exp-03-preparation-20261216/financial-account-policy-20261216.json",
+      "sourceBindingsReverified": true,
+      "frozenBindingsReverified": 583,
+      "mainStarted": 0,
+      "mainCompleted": 0,
+      "runtimeCodeChanged": false,
+      "providerCalls": 0,
+      "supersededHfClaim": true
+    },
+    {
+      "recordedAt": "2026-12-16T10:18:10.470Z",
+      "reason": "Implement generic shared cohort reservations with double-count rejection, cumulative known-charge checks and resume coverage; derive offline OpenAI bounds.",
+      "runtimeCodeChanged": true,
+      "testsPassed": 19,
+      "activePreparationRebuiltWithCurrentBindings": true,
+      "providerCalls": 0
+    },
+    {
+      "recordedAt": "2026-12-16T10:26:25.080734+00:00",
+      "reason": "Latest user correction: HF USD5 is credit balance, no spending limit configured. Withdraw HF USD5 reserve and dependent prefix projection; preserve Pro included-only policy.",
+      "runtimeCodeChanged": false,
+      "financialStatus": "HOLD",
+      "providerCalls": 0
+    },
+    {
+      "recordedAt": "2026-12-16T10:40:09.333591+00:00",
+      "reason": "User clarifies batches as spending review points because USD20 is uncertain; implement read-only OpenAI cost report and automatic report after one batch, document proposed budget amendment without activating it.",
+      "runtimeCodeChanged": true,
+      "activePreparationRebuiltWithCurrentBindings": true,
+      "testsPassed": 23,
+      "mainStarted": 0,
+      "mainCompleted": 0,
+      "providerCalls": 0
+    },
+    {
+      "recordedAt": "2026-12-16T11:11:46.608910+00:00",
+      "reason": "User approves OpenAI batch 1 USD5 and withdraws USD20 cohort ceiling temporarily. Implement, test and admit policy v2 with per-request reconciliation and separately bound batch grants.",
+      "runtimeCodeChanged": true,
+      "activePreparationRebuiltWithCurrentBindings": true,
+      "testsPassed": 30,
+      "financialAdmission": "PASS_BATCH_1_OPENAI_ONLY",
+      "paidDispatchReady": true,
+      "mainStarted": 0,
+      "mainCompleted": 0,
+      "providerCalls": 0
+    },
+    {
+      "recordedAt": "2026-12-16T12:06:11.246921+00:00",
+      "reason": "Refresh EXP-03 tooling checksums after user changes to 20 files; synchronize zero-execution active preparation, operational manifest and verification evidence bindings. Historical snapshots and preflight results are preserved.",
+      "toolingBindingsUpdated": {
+        "tools/exp-03/batch-budget.test.ts": {
+          "previousSha256": "77ec37f8be8ac850b8e105c8136162ae4de76a0c1cdc95248b4ee4db7cf7cdde",
+          "sha256": "ae4cbaa7b879963ed4adaa2613584cac6bbd5f3a22a49a426fc5b4019a3adf27"
+        },
+        "tools/exp-03/batch-budget.ts": {
+          "previousSha256": "4e79b73bf15df846984d4869e401cb2393aeebf27375404e3dbae6c20ed8cc7d",
+          "sha256": "65c0b0de33ba5c1d1d32fac73374e9cd44a2bf30bbb062eafc8a99dbf0776fd4"
+        },
+        "tools/exp-03/batch-finance.ts": {
+          "previousSha256": "751e2d4fe3b0b173e2b8e4135bfa0467813961f53d8b29979d5c7f826e595507",
+          "sha256": "d6d9d20a12e6d25758ae515fa67d27bb40e97138780ff145b018d10b80c25890"
+        },
+        "tools/exp-03/cli.ts": {
+          "previousSha256": "76feb78e40e7fe2d2fe85e54a623311a9fa4c67a1ec223a094c9a2f03a32612c",
+          "sha256": "3cf8dcc016b08b6c2044b89de0ddbd4d248b808c39e71c0cfe58262e88f70fdd"
+        },
+        "tools/exp-03/cost-report.test.ts": {
+          "previousSha256": "dc42e62c1b7faa15f02c0e7d644730b09353dd52f640e3706c2cc658414cba95",
+          "sha256": "b1169539e7ed108447da54bb0310ad06d11824ae53da3022afd607a3125cd0a1"
+        },
+        "tools/exp-03/cost-report.ts": {
+          "previousSha256": "0b5a9eeeb610fd4353c4c6b61b2d755d38f545dd57d61326b7c107fe182d9b5d",
+          "sha256": "598c10ad59727471609a51f2524f60bda0e3581ff9ed66613609035984fae1eb"
+        },
+        "tools/exp-03/export.test.ts": {
+          "previousSha256": "7bcc24beae3bfac1a4859310aef5ffbe90faa2a8eaff255a7607483c13af8be4",
+          "sha256": "d3524bdfb3587eda2f985f7c3ff9fe59bcea073f262f631f5b15873f0853ad0d"
+        },
+        "tools/exp-03/export.ts": {
+          "previousSha256": "9bc4bd7aa5f84a87a53d3a6d354056279121b0590d79f9357a5dd42cfd5755e8",
+          "sha256": "da3a2df514e385efe8334672df32bc50f26dd8da7753318c0974234e56566584"
+        },
+        "tools/exp-03/finance.test.ts": {
+          "previousSha256": "b3f950cd089626f13f58ed22f72bd7468671b21def4f1a069401198826e2936e",
+          "sha256": "56cf2e7d02cd5e9a1299f83001047170e89d9a7409a7733729e1ce5b9df4924b"
+        },
+        "tools/exp-03/finance.ts": {
+          "previousSha256": "bad334c1ed7e6fc04ff884fb582a2f1f59591e5c3d82f07d3a79b1b23f9114da",
+          "sha256": "70ba8dbf7aace475f59862e9a499bddecd33ad3a9aff6cba4fbfecab0519b834"
+        },
+        "tools/exp-03/live.ts": {
+          "previousSha256": "57388e2167671f0be0cd4668e484abcf4fbfc4c7296fd9586b82269e8ac576ee",
+          "sha256": "7bf3fa83982918ffb24c94604a7532e0834949e82dc9c877699f5584682524e9"
+        },
+        "tools/exp-03/network.test.ts": {
+          "previousSha256": "f3a7de0d2f890b06f38ee71fddc45ed98fa849d410ae474c0095f489912ba361",
+          "sha256": "6c5a66bb77405b63759434db888591cab6a31b96751e09afb85e40083f27e5a6"
+        },
+        "tools/exp-03/observed.test.ts": {
+          "previousSha256": "04736cc32e407a65c54868ae4d464c40f7630394e33990de42e80d4022f5b3a5",
+          "sha256": "1b317730d2a1f8c2ccf9b3cbdff9bda2eb09d99dbea130cedcfd81bb05e506df"
+        },
+        "tools/exp-03/preparation.ts": {
+          "previousSha256": "cedb37d14d9ed09453fe1c411f9a1c57b4c2076c53279b363a30501a820d45d9",
+          "sha256": "01575691d0cbe661be225231df984baaf45c716c0875fafb0bc5914463c89eb3"
+        },
+        "tools/exp-03/provenance.test.ts": {
+          "previousSha256": "eb2fa22e9b62d7da5829bfdc06990b854527a941988bb9de46df1012f6ce4517",
+          "sha256": "3101748b0bec7d8372380b46c0027e7ccdf5e751cf9342911febae40cf5670c0"
+        },
+        "tools/exp-03/provenance.ts": {
+          "previousSha256": "238112dd5b4d819834e84ca18eea99247b47ab60ced3f483f8f8e0ed62a2c22b",
+          "sha256": "5bea56882ffb891f80b1b0653cbf6fbe9b1b9cfb34c47a386659675e9746051f"
+        },
+        "tools/exp-03/runtime.test.ts": {
+          "previousSha256": "79c6873488d30bee1c7048a50c207b7898ded05d942496fb3b40e742665e9af9",
+          "sha256": "c4753834658935e9b5d4a4baab76d3d7c5f8fb171730b1d001683bca30311d5b"
+        },
+        "tools/exp-03/runtime.ts": {
+          "previousSha256": "36ca8fafdc44a5d32703b53bce91af39603264c95d84c91f83980d3b3bea4225",
+          "sha256": "cdccd948bdf82eca94e8c7c1e07b996a5b3c79d8460772c1db4a0613c85ca071"
+        },
+        "tools/exp-03/transport.test.ts": {
+          "previousSha256": "0c409c005f54056522a2fb3e0fea2ca856d684c7f8dc7096fef64f73b89cd315",
+          "sha256": "eaab7866cf5b52bf4ceb4ea253c57d64f3a6565d5efa8704e3e66bc1bd48896b"
+        },
+        "tools/exp-03/transport.ts": {
+          "previousSha256": "01c641a4d04053ddbfd062f3f5c01ce9a5b33e77988f6c95058f9f60062ab5c7",
+          "sha256": "e0b9fffbbc15054aa82c9bc988566d3bd2770688ca74a69fbddbd6e0dac16571"
+        }
+      },
+      "toolingBindingCount": 23,
+      "mainStarted": 0,
+      "mainCompleted": 0,
+      "providerCalls": 0,
+      "livePreflightRerun": false,
+      "validation": {
+        "toolingBindings": "PASS_23",
+        "operationalManifestBindings": "PASS_7",
+        "verificationEvidenceBindings": "PASS_37",
+        "preparedPlanConfigAndFrozenSchedule": "PASS_2400_OPERATIONS_NO_PROVIDER_NETWORK",
+        "frozenBindings": "PASS_583",
+        "fixtureTests": {
+          "command": "node --import tsx --test tools/exp-03/*.test.ts",
+          "passedFiles": 9,
+          "failedFiles": 0,
+          "exitCode": 0
+        },
+        "typecheck": "PASS",
+        "eslint": "PASS",
+        "prettier": "PASS",
+        "gitDiffCheck": "PASS"
+      }
+    }
+  ],
+  "paidDispatchReadyScope": "BATCH_1_MAX_100_OPERATIONS_OPENAI_USD5_NO_COHORT_CAP",
+  "inferenceAuthorizedInPreparationSession": false,
+  "financialPolicy": {
+    "version": "exp-03-main-policy-v2",
+    "spendingControl": "OPENAI_PER_BATCH_RECONCILED_V1",
+    "approvedBatchOpenaiLimitsMicroUsd": {
+      "1": 5000000
+    },
+    "financialCeilingUsd": null,
+    "scope": "OPENAI_ONLY",
+    "additionalCostLimitVerified": false,
+    "amendment": "research/experiments/exp-03-preparation-20261216/budget-amendment-20261216.json"
+  }
+}

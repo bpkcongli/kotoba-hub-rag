@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "exp-03-batch-monitoring-clarification-v1",
+  "recordedOn": "2026-12-16",
+  "statementVerbatim": "Sebenarnya saya tidak begitu yakin dengan pagu USD20. Makanya sebelumnya saya request untuk perlu dibuat batch misal experiment setiap 100 kasus, agar saya bisa memantau berapa biaya inference OpenAI yang sudah terpakai di setiap batchnya, sekaligus sebagai kontrol pengeluaran biaya.",
+  "intent": "REVIEW_RECORDED_OPENAI_COST_AFTER_EACH_BATCH_BEFORE_MANUAL_CONTINUATION",
+  "batchUnit": "100_HTTP_OPERATIONS_IN_FROZEN_ORDER",
+  "batchCount": 24,
+  "monitoringImplemented": true,
+  "automaticNextBatchAllowed": false,
+  "currentFrozenBudgetPolicyStillActive": false,
+  "replacementBatchBudgetUsd": 5,
+  "withdrawUsd20HardCapDecision": true,
+  "proposal": "docs/research/EXP-03-batch-spending-proposal.md",
+  "providerCalls": 0,
+  "mainStarted": 0,
+  "mainCompleted": 0,
+  "budgetDecision": "budget-amendment-20261216.json",
+  "proposalStatus": "APPROVED_AND_IMPLEMENTED_V2"
+}

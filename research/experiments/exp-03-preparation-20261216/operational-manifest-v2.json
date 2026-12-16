@@ -1,0 +1,34 @@
+{
+  "schemaVersion": "exp-03-operational-manifest-v2",
+  "status": "READY_BATCH_1_ONLY_NO_INFERENCE",
+  "recordedAt": "2026-12-16T11:11:46.608910+00:00",
+  "runId": "exp-03-main-v1",
+  "scientificFrozenManifest": "research/experiments/exp-02-v1/frozen-20261216/manifest.json",
+  "scientificFrozenManifestSha256": "7bc030a1b0542469200457f79ebba1a67518bf0157d6badea39ebaa977772066",
+  "planSha256": "dccfa19343a096873991447b1d43af3e2be495aebd42dd206a46dd801e18515a",
+  "effectiveConfigSha256": "f41679a12b2b6cc77d1a084b533c12e8c97a10bb98b85f29e892c520137c2ceb",
+  "runtimePolicyVersion": "exp-03-main-policy-v2",
+  "spendingControl": "OPENAI_PER_BATCH_RECONCILED_V1",
+  "approvedBatchOpenaiLimitsMicroUsd": {
+    "1": 5000000
+  },
+  "cohortCeilingUsd": null,
+  "allInclusiveCostBound": null,
+  "batchSize": 100,
+  "batchCount": 24,
+  "operationCount": 2400,
+  "parentCount": 1800,
+  "providerCalls": 0,
+  "inferenceExecuted": false,
+  "supersedesBudgetPolicyOnly": true,
+  "scientificTreatmentChanged": false,
+  "bindings": {
+    "research/experiments/exp-03-preparation-20261216/budget-amendment-20261216.json": "75569f13e34b58672624a40934b9edc76c20fc63bc0d8873a9dc62f58f3dca29",
+    "research/experiments/exp-03-preparation-20261216/batch-financial-input-v2.json": "a2c478bd92a923e5e9173f21241de44f8a4fa98f0438fc613975808ca4308bb0",
+    "research/experiments/exp-03-preparation-20261216/financial-caps-v2.json": "ce30fd0e2e21cf85eb32b0bb77b133f149f858de1731b8bcf259434e80fd054c",
+    "research/experiments/exp-03-preparation-20261216/batch-1-budget-approval.json": "42eb99081c4fddbd8faf49a45351ba78302da585ff04d5493d29dcb238bc3f3a",
+    "research/experiments/exp-03-preparation-20261216/admitted-batch-1-budget.json": "4c51cebc4cbddeca5bf28bdbb52be3ae3d3a4b8c2642779983d9a80ad86c6ce9",
+    "research/experiments/exp-03-preparation-20261216/tooling-bindings.json": "b3a18aed1b5e9b411ac9329a3e6e20d31b76bd3d171d21fa0cd50358f0ac49a3",
+    "research/experiments/exp-03-preparation-20261216/preflight.json": "c5649cd492254251690217be07b382b71b4b639ed58b5f60d24a9bd934d5eda0"
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "schemaVersion": "exp-03-openai-conservative-reservation-basis-v1",
+  "status": "OFFLINE_DERIVATION_NOT_OBSERVED_USAGE_OR_PROVIDER_SETTLEMENT",
+  "method": "FROZEN_UTF8_BYTE_COUNTER_WITH_BASE01_FRAMING_MARGIN_AND_HIGHEST_INPUT_TARIFF",
+  "assumptions": [
+    "A generator call uses the frozen one-call-per-operation path; rewrite OFF and every retry count zero.",
+    "UTF-8 byte planning plus framing margin is the existing conservative reservation method from BASE-01, not a verified provider tokenizer.",
+    "RAG generator input follows the frozen context budget; LLM_ONLY input is serialized from every fixed main slot without retrieval.",
+    "Use the maximum of uncached/cached/cache-write tariffs and all configured 4096 output tokens; reserve is never released."
+  ],
+  "framingMarginPlanningUnits": 4096,
+  "generatorCallsPerOperation": 1,
+  "maxOutputTokens": 4096,
+  "groups": {
+    "LLM_ONLY:evaluate": {
+      "model": "gpt-5.6-terra",
+      "operation": "evaluate",
+      "mode": "LLM_ONLY",
+      "scheduledOperations": 200,
+      "maxPackedBaseBytes": 7702,
+      "inputTokenReservationBound": 11798,
+      "perOperationOpenAiCapMicroUsd": 78647
+    },
+    "SINGLE_STAGE:evaluate": {
+      "model": "gpt-5.6-terra",
+      "operation": "evaluate",
+      "mode": "SINGLE_STAGE",
+      "scheduledOperations": 200,
+      "maxPackedBaseBytes": 7702,
+      "inputTokenReservationBound": 31744,
+      "perOperationOpenAiCapMicroUsd": 128512
+    },
+    "ADAPTIVE:evaluate": {
+      "model": "gpt-5.6-terra",
+      "operation": "evaluate",
+      "mode": "ADAPTIVE",
+      "scheduledOperations": 200,
+      "maxPackedBaseBytes": 7702,
+      "inputTokenReservationBound": 31744,
+      "perOperationOpenAiCapMicroUsd": 128512
+    },
+    "LLM_ONLY:normalize": {
+      "model": "gpt-5.6-luna",
+      "operation": "normalize",
+      "mode": "LLM_ONLY",
+      "scheduledOperations": 200,
+      "maxPackedBaseBytes": 3337,
+      "inputTokenReservationBound": 7433,
+      "perOperationOpenAiCapMicroUsd": 6774
+    },
+    "LLM_ONLY:recommend": {
+      "model": "gpt-5.6-terra",
+      "operation": "recommend",
+      "mode": "LLM_ONLY",
+      "scheduledOperations": 200,
+      "maxPackedBaseBytes": 3359,
+      "inputTokenReservationBound": 7455,
+      "perOperationOpenAiCapMicroUsd": 67790
+    },
+    "ADAPTIVE:normalize": {
+      "model": "gpt-5.6-luna",
+      "operation": "normalize",
+      "mode": "ADAPTIVE",
+      "scheduledOperations": 200,
+      "maxPackedBaseBytes": 3337,
+      "inputTokenReservationBound": 31744,
+      "perOperationOpenAiCapMicroUsd": 12852
+    },
+    "ADAPTIVE:recommend": {
+      "model": "gpt-5.6-terra",
+      "operation": "recommend",
+      "mode": "ADAPTIVE",
+      "scheduledOperations": 200,
+      "maxPackedBaseBytes": 3359,
+      "inputTokenReservationBound": 31744,
+      "perOperationOpenAiCapMicroUsd": 128512
+    },
+    "SINGLE_STAGE:normalize": {
+      "model": "gpt-5.6-luna",
+      "operation": "normalize",
+      "mode": "SINGLE_STAGE",
+      "scheduledOperations": 200,
+      "maxPackedBaseBytes": 3337,
+      "inputTokenReservationBound": 31744,
+      "perOperationOpenAiCapMicroUsd": 12852
+    },
+    "SINGLE_STAGE:recommend": {
+      "model": "gpt-5.6-terra",
+      "operation": "recommend",
+      "mode": "SINGLE_STAGE",
+      "scheduledOperations": 200,
+      "maxPackedBaseBytes": 3359,
+      "inputTokenReservationBound": 31744,
+      "perOperationOpenAiCapMicroUsd": 128512
+    },
+    "ADAPTIVE:generate": {
+      "model": "gpt-5.6-terra",
+      "operation": "generate",
+      "mode": "ADAPTIVE",
+      "scheduledOperations": 200,
+      "maxPackedBaseBytes": 8890,
+      "inputTokenReservationBound": 31744,
+      "perOperationOpenAiCapMicroUsd": 128512
+    },
+    "LLM_ONLY:generate": {
+      "model": "gpt-5.6-terra",
+      "operation": "generate",
+      "mode": "LLM_ONLY",
+      "scheduledOperations": 200,
+      "maxPackedBaseBytes": 8890,
+      "inputTokenReservationBound": 12986,
+      "perOperationOpenAiCapMicroUsd": 81617
+    },
+    "SINGLE_STAGE:generate": {
+      "model": "gpt-5.6-terra",
+      "operation": "generate",
+      "mode": "SINGLE_STAGE",
+      "scheduledOperations": 200,
+      "maxPackedBaseBytes": 8890,
+      "inputTokenReservationBound": 31744,
+      "perOperationOpenAiCapMicroUsd": 128512
+    }
+  },
+  "sourceBindings": {
+    "configs/pricing/obs-02-v1.json": "1a395abb0add4c2172af2f03e538bda7e2ddaafbafee1f15a6adbc19cc5fd625",
+    "src/modules/rag/interface/primary/smoke.ts": "88974b95edcd6640dceea4f6a8d80f465a563b6587f2316ee650f9d186f8d209",
+    "src/modules/rag/application/context/builder.ts": "6c73d023286be7ed74d6bf96e918cd386f9dfa7d56481473bf9a0f4eaa5793b4",
+    "src/modules/rag/application/generation/generator.ts": "7b083029097af338ccbb608a2232543a022f369f3a306e0dc634d1f3e9389578",
+    "src/modules/rag/interface/secondary/inference/openai-responses.ts": "9f03e108a193644ae86edb8a2ae4db46942cb2e28279763d1ff2c791331234d4"
+  },
+  "actualCostUsd": null,
+  "providerCalls": 0
+}

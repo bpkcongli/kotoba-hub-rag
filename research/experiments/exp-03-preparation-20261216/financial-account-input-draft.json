@@ -1,0 +1,402 @@
+{
+  "schemaVersion": "exp-03-financial-input-v1",
+  "status": "SUPERSEDED_DRAFT_NOT_A_FINANCIAL_ATTESTATION",
+  "runId": "exp-03-main-v1",
+  "planSha256": "dccfa19343a096873991447b1d43af3e2be495aebd42dd206a46dd801e18515a",
+  "approvedBy": null,
+  "approvedAt": null,
+  "currency": "USD",
+  "units": "INTEGER_MICRO_USD_CONSERVATIVE_UPPER_BOUND_PER_OPERATION_INCLUDING_FUTURE_JUDGE",
+  "groups": {
+    "LLM_ONLY:evaluate": {
+      "charges": {
+        "openai": 78647,
+        "hf": null,
+        "judge": 0,
+        "other": null
+      },
+      "evidence": {
+        "openai": {
+          "path": "research/experiments/exp-03-preparation-20261216/openai-reservation-basis.json",
+          "sha256": "dd20c580dfb66858d19c8137b3fc84e6e2f9fd83787286d7f22ac4def0a542e7",
+          "basis": "Offline conservative bound using the frozen byte counter, BASE-01 framing margin, highest frozen input tariff and full configured output cap; not measured usage."
+        },
+        "hf": {
+          "path": "research/experiments/exp-03-preparation-20261216/financial-account-policy-20261216.json",
+          "sha256": "ea8013539f4b6fdfe9fea1ac132d4990e85d9501c6ea6345c4f5f2cf4bbdb664",
+          "basis": "Latest operator correction reports USD5 credit balance and no configured HF spending limit. This is not a charge upper bound; draft HF reservation remains null."
+        },
+        "judge": {
+          "path": "research/experiments/exp-03-preparation-20261216/financial-account-policy-20261216.json",
+          "sha256": "ea8013539f4b6fdfe9fea1ac132d4990e85d9501c6ea6345c4f5f2cf4bbdb664",
+          "basis": "Pro included quota only; no existing/new purchased credits or API billing. Zero additional-credits reservation does not mean internal usage or subscription allocation is measured as zero."
+        },
+        "other": {
+          "path": null,
+          "sha256": null,
+          "basis": null
+        }
+      }
+    },
+    "SINGLE_STAGE:evaluate": {
+      "charges": {
+        "openai": 128512,
+        "hf": null,
+        "judge": 0,
+        "other": null
+      },
+      "evidence": {
+        "openai": {
+          "path": "research/experiments/exp-03-preparation-20261216/openai-reservation-basis.json",
+          "sha256": "dd20c580dfb66858d19c8137b3fc84e6e2f9fd83787286d7f22ac4def0a542e7",
+          "basis": "Offline conservative bound using the frozen byte counter, BASE-01 framing margin, highest frozen input tariff and full configured output cap; not measured usage."
+        },
+        "hf": {
+          "path": "research/experiments/exp-03-preparation-20261216/financial-account-policy-20261216.json",
+          "sha256": "ea8013539f4b6fdfe9fea1ac132d4990e85d9501c6ea6345c4f5f2cf4bbdb664",
+          "basis": "Latest operator correction reports USD5 credit balance and no configured HF spending limit. This is not a charge upper bound; draft HF reservation remains null."
+        },
+        "judge": {
+          "path": "research/experiments/exp-03-preparation-20261216/financial-account-policy-20261216.json",
+          "sha256": "ea8013539f4b6fdfe9fea1ac132d4990e85d9501c6ea6345c4f5f2cf4bbdb664",
+          "basis": "Pro included quota only; no existing/new purchased credits or API billing. Zero additional-credits reservation does not mean internal usage or subscription allocation is measured as zero."
+        },
+        "other": {
+          "path": null,
+          "sha256": null,
+          "basis": null
+        }
+      }
+    },
+    "ADAPTIVE:evaluate": {
+      "charges": {
+        "openai": 128512,
+        "hf": null,
+        "judge": 0,
+        "other": null
+      },
+      "evidence": {
+        "openai": {
+          "path": "research/experiments/exp-03-preparation-20261216/openai-reservation-basis.json",
+          "sha256": "dd20c580dfb66858d19c8137b3fc84e6e2f9fd83787286d7f22ac4def0a542e7",
+          "basis": "Offline conservative bound using the frozen byte counter, BASE-01 framing margin, highest frozen input tariff and full configured output cap; not measured usage."
+        },
+        "hf": {
+          "path": "research/experiments/exp-03-preparation-20261216/financial-account-policy-20261216.json",
+          "sha256": "ea8013539f4b6fdfe9fea1ac132d4990e85d9501c6ea6345c4f5f2cf4bbdb664",
+          "basis": "Latest operator correction reports USD5 credit balance and no configured HF spending limit. This is not a charge upper bound; draft HF reservation remains null."
+        },
+        "judge": {
+          "path": "research/experiments/exp-03-preparation-20261216/financial-account-policy-20261216.json",
+          "sha256": "ea8013539f4b6fdfe9fea1ac132d4990e85d9501c6ea6345c4f5f2cf4bbdb664",
+          "basis": "Pro included quota only; no existing/new purchased credits or API billing. Zero additional-credits reservation does not mean internal usage or subscription allocation is measured as zero."
+        },
+        "other": {
+          "path": null,
+          "sha256": null,
+          "basis": null
+        }
+      }
+    },
+    "LLM_ONLY:normalize": {
+      "charges": {
+        "openai": 6774,
+        "hf": null,
+        "judge": 0,
+        "other": null
+      },
+      "evidence": {
+        "openai": {
+          "path": "research/experiments/exp-03-preparation-20261216/openai-reservation-basis.json",
+          "sha256": "dd20c580dfb66858d19c8137b3fc84e6e2f9fd83787286d7f22ac4def0a542e7",
+          "basis": "Offline conservative bound using the frozen byte counter, BASE-01 framing margin, highest frozen input tariff and full configured output cap; not measured usage."
+        },
+        "hf": {
+          "path": "research/experiments/exp-03-preparation-20261216/financial-account-policy-20261216.json",
+          "sha256": "ea8013539f4b6fdfe9fea1ac132d4990e85d9501c6ea6345c4f5f2cf4bbdb664",
+          "basis": "Latest operator correction reports USD5 credit balance and no configured HF spending limit. This is not a charge upper bound; draft HF reservation remains null."
+        },
+        "judge": {
+          "path": "research/experiments/exp-03-preparation-20261216/financial-account-policy-20261216.json",
+          "sha256": "ea8013539f4b6fdfe9fea1ac132d4990e85d9501c6ea6345c4f5f2cf4bbdb664",
+          "basis": "Pro included quota only; no existing/new purchased credits or API billing. Zero additional-credits reservation does not mean internal usage or subscription allocation is measured as zero."
+        },
+        "other": {
+          "path": null,
+          "sha256": null,
+          "basis": null
+        }
+      }
+    },
+    "LLM_ONLY:recommend": {
+      "charges": {
+        "openai": 67790,
+        "hf": null,
+        "judge": 0,
+        "other": null
+      },
+      "evidence": {
+        "openai": {
+          "path": "research/experiments/exp-03-preparation-20261216/openai-reservation-basis.json",
+          "sha256": "dd20c580dfb66858d19c8137b3fc84e6e2f9fd83787286d7f22ac4def0a542e7",
+          "basis": "Offline conservative bound using the frozen byte counter, BASE-01 framing margin, highest frozen input tariff and full configured output cap; not measured usage."
+        },
+        "hf": {
+          "path": "research/experiments/exp-03-preparation-20261216/financial-account-policy-20261216.json",
+          "sha256": "ea8013539f4b6fdfe9fea1ac132d4990e85d9501c6ea6345c4f5f2cf4bbdb664",
+          "basis": "Latest operator correction reports USD5 credit balance and no configured HF spending limit. This is not a charge upper bound; draft HF reservation remains null."
+        },
+        "judge": {
+          "path": "research/experiments/exp-03-preparation-20261216/financial-account-policy-20261216.json",
+          "sha256": "ea8013539f4b6fdfe9fea1ac132d4990e85d9501c6ea6345c4f5f2cf4bbdb664",
+          "basis": "Pro included quota only; no existing/new purchased credits or API billing. Zero additional-credits reservation does not mean internal usage or subscription allocation is measured as zero."
+        },
+        "other": {
+          "path": null,
+          "sha256": null,
+          "basis": null
+        }
+      }
+    },
+    "ADAPTIVE:normalize": {
+      "charges": {
+        "openai": 12852,
+        "hf": null,
+        "judge": 0,
+        "other": null
+      },
+      "evidence": {
+        "openai": {
+          "path": "research/experiments/exp-03-preparation-20261216/openai-reservation-basis.json",
+          "sha256": "dd20c580dfb66858d19c8137b3fc84e6e2f9fd83787286d7f22ac4def0a542e7",
+          "basis": "Offline conservative bound using the frozen byte counter, BASE-01 framing margin, highest frozen input tariff and full configured output cap; not measured usage."
+        },
+        "hf": {
+          "path": "research/experiments/exp-03-preparation-20261216/financial-account-policy-20261216.json",
+          "sha256": "ea8013539f4b6fdfe9fea1ac132d4990e85d9501c6ea6345c4f5f2cf4bbdb664",
+          "basis": "Latest operator correction reports USD5 credit balance and no configured HF spending limit. This is not a charge upper bound; draft HF reservation remains null."
+        },
+        "judge": {
+          "path": "research/experiments/exp-03-preparation-20261216/financial-account-policy-20261216.json",
+          "sha256": "ea8013539f4b6fdfe9fea1ac132d4990e85d9501c6ea6345c4f5f2cf4bbdb664",
+          "basis": "Pro included quota only; no existing/new purchased credits or API billing. Zero additional-credits reservation does not mean internal usage or subscription allocation is measured as zero."
+        },
+        "other": {
+          "path": null,
+          "sha256": null,
+          "basis": null
+        }
+      }
+    },
+    "ADAPTIVE:recommend": {
+      "charges": {
+        "openai": 128512,
+        "hf": null,
+        "judge": 0,
+        "other": null
+      },
+      "evidence": {
+        "openai": {
+          "path": "research/experiments/exp-03-preparation-20261216/openai-reservation-basis.json",
+          "sha256": "dd20c580dfb66858d19c8137b3fc84e6e2f9fd83787286d7f22ac4def0a542e7",
+          "basis": "Offline conservative bound using the frozen byte counter, BASE-01 framing margin, highest frozen input tariff and full configured output cap; not measured usage."
+        },
+        "hf": {
+          "path": "research/experiments/exp-03-preparation-20261216/financial-account-policy-20261216.json",
+          "sha256": "ea8013539f4b6fdfe9fea1ac132d4990e85d9501c6ea6345c4f5f2cf4bbdb664",
+          "basis": "Latest operator correction reports USD5 credit balance and no configured HF spending limit. This is not a charge upper bound; draft HF reservation remains null."
+        },
+        "judge": {
+          "path": "research/experiments/exp-03-preparation-20261216/financial-account-policy-20261216.json",
+          "sha256": "ea8013539f4b6fdfe9fea1ac132d4990e85d9501c6ea6345c4f5f2cf4bbdb664",
+          "basis": "Pro included quota only; no existing/new purchased credits or API billing. Zero additional-credits reservation does not mean internal usage or subscription allocation is measured as zero."
+        },
+        "other": {
+          "path": null,
+          "sha256": null,
+          "basis": null
+        }
+      }
+    },
+    "SINGLE_STAGE:normalize": {
+      "charges": {
+        "openai": 12852,
+        "hf": null,
+        "judge": 0,
+        "other": null
+      },
+      "evidence": {
+        "openai": {
+          "path": "research/experiments/exp-03-preparation-20261216/openai-reservation-basis.json",
+          "sha256": "dd20c580dfb66858d19c8137b3fc84e6e2f9fd83787286d7f22ac4def0a542e7",
+          "basis": "Offline conservative bound using the frozen byte counter, BASE-01 framing margin, highest frozen input tariff and full configured output cap; not measured usage."
+        },
+        "hf": {
+          "path": "research/experiments/exp-03-preparation-20261216/financial-account-policy-20261216.json",
+          "sha256": "ea8013539f4b6fdfe9fea1ac132d4990e85d9501c6ea6345c4f5f2cf4bbdb664",
+          "basis": "Latest operator correction reports USD5 credit balance and no configured HF spending limit. This is not a charge upper bound; draft HF reservation remains null."
+        },
+        "judge": {
+          "path": "research/experiments/exp-03-preparation-20261216/financial-account-policy-20261216.json",
+          "sha256": "ea8013539f4b6fdfe9fea1ac132d4990e85d9501c6ea6345c4f5f2cf4bbdb664",
+          "basis": "Pro included quota only; no existing/new purchased credits or API billing. Zero additional-credits reservation does not mean internal usage or subscription allocation is measured as zero."
+        },
+        "other": {
+          "path": null,
+          "sha256": null,
+          "basis": null
+        }
+      }
+    },
+    "SINGLE_STAGE:recommend": {
+      "charges": {
+        "openai": 128512,
+        "hf": null,
+        "judge": 0,
+        "other": null
+      },
+      "evidence": {
+        "openai": {
+          "path": "research/experiments/exp-03-preparation-20261216/openai-reservation-basis.json",
+          "sha256": "dd20c580dfb66858d19c8137b3fc84e6e2f9fd83787286d7f22ac4def0a542e7",
+          "basis": "Offline conservative bound using the frozen byte counter, BASE-01 framing margin, highest frozen input tariff and full configured output cap; not measured usage."
+        },
+        "hf": {
+          "path": "research/experiments/exp-03-preparation-20261216/financial-account-policy-20261216.json",
+          "sha256": "ea8013539f4b6fdfe9fea1ac132d4990e85d9501c6ea6345c4f5f2cf4bbdb664",
+          "basis": "Latest operator correction reports USD5 credit balance and no configured HF spending limit. This is not a charge upper bound; draft HF reservation remains null."
+        },
+        "judge": {
+          "path": "research/experiments/exp-03-preparation-20261216/financial-account-policy-20261216.json",
+          "sha256": "ea8013539f4b6fdfe9fea1ac132d4990e85d9501c6ea6345c4f5f2cf4bbdb664",
+          "basis": "Pro included quota only; no existing/new purchased credits or API billing. Zero additional-credits reservation does not mean internal usage or subscription allocation is measured as zero."
+        },
+        "other": {
+          "path": null,
+          "sha256": null,
+          "basis": null
+        }
+      }
+    },
+    "ADAPTIVE:generate": {
+      "charges": {
+        "openai": 128512,
+        "hf": null,
+        "judge": 0,
+        "other": null
+      },
+      "evidence": {
+        "openai": {
+          "path": "research/experiments/exp-03-preparation-20261216/openai-reservation-basis.json",
+          "sha256": "dd20c580dfb66858d19c8137b3fc84e6e2f9fd83787286d7f22ac4def0a542e7",
+          "basis": "Offline conservative bound using the frozen byte counter, BASE-01 framing margin, highest frozen input tariff and full configured output cap; not measured usage."
+        },
+        "hf": {
+          "path": "research/experiments/exp-03-preparation-20261216/financial-account-policy-20261216.json",
+          "sha256": "ea8013539f4b6fdfe9fea1ac132d4990e85d9501c6ea6345c4f5f2cf4bbdb664",
+          "basis": "Latest operator correction reports USD5 credit balance and no configured HF spending limit. This is not a charge upper bound; draft HF reservation remains null."
+        },
+        "judge": {
+          "path": "research/experiments/exp-03-preparation-20261216/financial-account-policy-20261216.json",
+          "sha256": "ea8013539f4b6fdfe9fea1ac132d4990e85d9501c6ea6345c4f5f2cf4bbdb664",
+          "basis": "Pro included quota only; no existing/new purchased credits or API billing. Zero additional-credits reservation does not mean internal usage or subscription allocation is measured as zero."
+        },
+        "other": {
+          "path": null,
+          "sha256": null,
+          "basis": null
+        }
+      }
+    },
+    "LLM_ONLY:generate": {
+      "charges": {
+        "openai": 81617,
+        "hf": null,
+        "judge": 0,
+        "other": null
+      },
+      "evidence": {
+        "openai": {
+          "path": "research/experiments/exp-03-preparation-20261216/openai-reservation-basis.json",
+          "sha256": "dd20c580dfb66858d19c8137b3fc84e6e2f9fd83787286d7f22ac4def0a542e7",
+          "basis": "Offline conservative bound using the frozen byte counter, BASE-01 framing margin, highest frozen input tariff and full configured output cap; not measured usage."
+        },
+        "hf": {
+          "path": "research/experiments/exp-03-preparation-20261216/financial-account-policy-20261216.json",
+          "sha256": "ea8013539f4b6fdfe9fea1ac132d4990e85d9501c6ea6345c4f5f2cf4bbdb664",
+          "basis": "Latest operator correction reports USD5 credit balance and no configured HF spending limit. This is not a charge upper bound; draft HF reservation remains null."
+        },
+        "judge": {
+          "path": "research/experiments/exp-03-preparation-20261216/financial-account-policy-20261216.json",
+          "sha256": "ea8013539f4b6fdfe9fea1ac132d4990e85d9501c6ea6345c4f5f2cf4bbdb664",
+          "basis": "Pro included quota only; no existing/new purchased credits or API billing. Zero additional-credits reservation does not mean internal usage or subscription allocation is measured as zero."
+        },
+        "other": {
+          "path": null,
+          "sha256": null,
+          "basis": null
+        }
+      }
+    },
+    "SINGLE_STAGE:generate": {
+      "charges": {
+        "openai": 128512,
+        "hf": null,
+        "judge": 0,
+        "other": null
+      },
+      "evidence": {
+        "openai": {
+          "path": "research/experiments/exp-03-preparation-20261216/openai-reservation-basis.json",
+          "sha256": "dd20c580dfb66858d19c8137b3fc84e6e2f9fd83787286d7f22ac4def0a542e7",
+          "basis": "Offline conservative bound using the frozen byte counter, BASE-01 framing margin, highest frozen input tariff and full configured output cap; not measured usage."
+        },
+        "hf": {
+          "path": "research/experiments/exp-03-preparation-20261216/financial-account-policy-20261216.json",
+          "sha256": "ea8013539f4b6fdfe9fea1ac132d4990e85d9501c6ea6345c4f5f2cf4bbdb664",
+          "basis": "Latest operator correction reports USD5 credit balance and no configured HF spending limit. This is not a charge upper bound; draft HF reservation remains null."
+        },
+        "judge": {
+          "path": "research/experiments/exp-03-preparation-20261216/financial-account-policy-20261216.json",
+          "sha256": "ea8013539f4b6fdfe9fea1ac132d4990e85d9501c6ea6345c4f5f2cf4bbdb664",
+          "basis": "Pro included quota only; no existing/new purchased credits or API billing. Zero additional-credits reservation does not mean internal usage or subscription allocation is measured as zero."
+        },
+        "other": {
+          "path": null,
+          "sha256": null,
+          "basis": null
+        }
+      }
+    }
+  },
+  "cohort": {
+    "charges": {
+      "openai": 0,
+      "hf": null,
+      "judge": 0,
+      "other": 0
+    },
+    "evidence": {
+      "openai": {
+        "path": "research/experiments/exp-03-preparation-20261216/financial-account-policy-20261216.json",
+        "sha256": "ea8013539f4b6fdfe9fea1ac132d4990e85d9501c6ea6345c4f5f2cf4bbdb664",
+        "basis": "No shared reserve established for this class. Per-operation bounds or restrictions remain in the corresponding groups; draft only."
+      },
+      "hf": {
+        "path": "research/experiments/exp-03-preparation-20261216/financial-account-policy-20261216.json",
+        "sha256": "ea8013539f4b6fdfe9fea1ac132d4990e85d9501c6ea6345c4f5f2cf4bbdb664",
+        "basis": "Latest operator correction reports USD5 credit balance and no configured HF spending limit. This is not a charge upper bound; draft HF reservation remains null."
+      },
+      "judge": {
+        "path": "research/experiments/exp-03-preparation-20261216/financial-account-policy-20261216.json",
+        "sha256": "ea8013539f4b6fdfe9fea1ac132d4990e85d9501c6ea6345c4f5f2cf4bbdb664",
+        "basis": "No shared reserve established for this class. Per-operation bounds or restrictions remain in the corresponding groups; draft only."
+      },
+      "other": {
+        "path": "research/experiments/exp-03-preparation-20261216/financial-account-policy-20261216.json",
+        "sha256": "ea8013539f4b6fdfe9fea1ac132d4990e85d9501c6ea6345c4f5f2cf4bbdb664",
+        "basis": "No shared reserve established for this class. Per-operation bounds or restrictions remain in the corresponding groups; draft only."
+      }
+    }
+  }
+}

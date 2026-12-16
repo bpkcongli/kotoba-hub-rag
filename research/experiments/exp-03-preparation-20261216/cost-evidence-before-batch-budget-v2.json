@@ -1,0 +1,96 @@
+{
+  "schemaVersion": "exp-03-cost-evidence-review-v1",
+  "recordedOn": "2026-12-16",
+  "status": "HF_CREDIT_BALANCE_NOT_CAP_PRO_INCLUDED_ONLY_FINANCIAL_HOLD",
+  "financialCeilingUsd": 20,
+  "userEvidence": {
+    "source": "Pernyataan pengguna pada percakapan persiapan EXP-03, 16 Desember 2026; dashboard tidak diperiksa langsung oleh agent.",
+    "hf": [
+      {
+        "model": "BAAI/bge-m3",
+        "requestsDisplay": "1.23k",
+        "costDisplay": "< USD0.01",
+        "actualCostUsd": null
+      },
+      {
+        "model": "BAAI/bge-reranker-v2-m3",
+        "requestsDisplay": "113",
+        "costDisplay": "< USD0.01",
+        "actualCostUsd": null
+      }
+    ],
+    "codexPlan": "Pro",
+    "codexStatement": "Akun HF sudah memiliki spending limti di $5. Tolong revisi, untuk kebutuhan judge saya menggunakan Codex dengan plan Pro, batasi pada kuota included Pro tanpa memakai purchased credits",
+    "billingPeriod": null,
+    "purchasedCreditsBalance": null,
+    "subscriptionAllocationUsd": null,
+    "supersededCodexStatements": [
+      {
+        "plan": "Plus",
+        "statement": "Saat ini saya menggunakan Codex dengan plan Plus",
+        "supersededBy": "financial-account-policy-20261216.json"
+      }
+    ],
+    "judgeIncludedQuotaOnly": true,
+    "judgePurchasedCreditsAllowed": false,
+    "supersededHfStatements": [
+      {
+        "statement": "Akun HF sudah memiliki spending limti di $5. Tolong revisi, untuk kebutuhan judge saya menggunakan Codex dengan plan Pro, batasi pada kuota included Pro tanpa memakai purchased credits",
+        "claimedAccountSpendingLimitUsd": 5,
+        "withdrawnByLatestCorrection": true
+      }
+    ],
+    "hfCreditBalanceUsd": 5,
+    "hfSpendingLimitConfigured": false,
+    "hfConservativeUpperBoundUsd": null,
+    "hfStatement": "Tolong revisi, ternyata belum ada spending limit di akun HF saya, USD5 itu hanya credit yang saya punya saat ini",
+    "hfCreditBalanceIsSpendingCap": false,
+    "codexStatementScope": "Pro included-only decision remains current; the HF spending-limit clause is superseded by hfStatement."
+  },
+  "officialReferences": [
+    {
+      "url": "https://learn.chatgpt.com/docs/pricing",
+      "retrievedOn": "2026-12-16",
+      "retrievalUrl": "https://learn.chatgpt.com/docs/pricing.md",
+      "snapshot": "sources/codex-pricing-20261216.txt",
+      "sha256": "1ed4caa2f76d9563b1d4b8f42f01bb621cbddbacfa4b44b69653100224d823f3",
+      "model": "gpt-6.1-sol",
+      "speed": "Standard",
+      "unit": "CREDITS_PER_MILLION_TOKENS",
+      "input": 50,
+      "cachedInput": 2.5,
+      "output": 250,
+      "usdPerCredit": null,
+      "relevantStatements": [
+        "Credits purchase prices and applicable discounts depend on your plan or agreement.",
+        "Plus and Pro provide included usage; task consumption varies with task size and context.",
+        "Eligible Plus and Pro requests can automatically use already-purchased credits after included usage is exhausted.",
+        "API-key usage follows separate API pricing."
+      ]
+    },
+    {
+      "url": "https://learn.chatgpt.com/docs/models",
+      "retrievedOn": "2026-12-16",
+      "purpose": "Identitas model GPT-6.1 Sol; tidak mengganti model judge frozen."
+    }
+  ],
+  "interpretation": [
+    "Koreksi terbaru pengguna: akun HF belum memiliki spending limit; USD5 hanya saldo kredit saat ini. Klaim limit sebelumnya ditarik.",
+    "Saldo kredit bukan bukti batas biaya atau hard stop. PAYG, auto-recharge dan perilaku sesudah saldo habis belum diketahui.",
+    "Grafik historis HF bukan tarif per-request atau batas biaya workload mendatang; actual cost tetap null.",
+    "Plan judge tetap Pro included-only. Purchased credits yang sudah ada, pembelian baru dan API-key billing dilarang.",
+    "Saat kuota included habis, hentikan judge dan tunggu reset; operator harus mencegah auto-use credits. Agent belum mengubah pengaturan akun.",
+    "Tarif credits bukan tarif USD per sesi Pro; biaya/usage internal dan alokasi langganan yang tidak teramati tetap null.",
+    "Cadangan HF USD5 dan sisa USD15 ditarik karena didasarkan pada klaim spending limit yang sudah dikoreksi.",
+    "Catatan ini bukan financial-caps.json lengkap dan tidak meluluskan paid dispatch."
+  ],
+  "remainingForAdmission": [
+    "Establish evidence-supported HF conservative charge bounds; credit balance alone is insufficient. Record prepaid-only hard-stop/PAYG/auto-recharge behavior if used as the basis.",
+    "Resolve other incremental hosting/endpoint charge evidence; its cap remains null in the draft.",
+    "Bind derived OpenAI bounds and Pro included-only restriction in a complete observed financial policy. Conservative full-cohort OpenAI reservation alone exceeds USD20; retain the ceiling and unexecuted slots."
+  ],
+  "providerCalls": 0,
+  "accountPolicy": "financial-account-policy-20261216.json",
+  "openAiReservationBasis": "openai-reservation-basis.json",
+  "budgetProjection": "budget-projection.json"
+}

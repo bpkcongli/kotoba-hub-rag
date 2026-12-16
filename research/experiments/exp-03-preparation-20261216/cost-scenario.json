@@ -1,0 +1,58 @@
+{
+  "schemaVersion": "exp-03-frozen-cost-scenario-v1",
+  "provenance": "OFFLINE_ARITHMETIC_NOT_OBSERVED_COST_OR_FINANCIAL_ATTESTATION",
+  "scenario": "ONE_GENERATOR_CALL_PER_OPERATION_ALL_USING_CONFIGURED_MAX_OUTPUT_TOKENS",
+  "priceSource": "configs/pricing/obs-02-v1.json",
+  "priceSourceSha256": "1a395abb0add4c2172af2f03e538bda7e2ddaafbafee1f15a6adbc19cc5fd625",
+  "rows": [
+    {
+      "operation": "evaluate",
+      "scheduledOperations": 600,
+      "model": "gpt-5.6-terra",
+      "assumedCallsPerOperation": 1,
+      "outputTokensPerCallScenario": 4096,
+      "outputUsdPerMillion": "12",
+      "outputOnlyUsdPerOperation": "0.049152",
+      "outputOnlyUsdWholeGroup": "29.491200"
+    },
+    {
+      "operation": "generate",
+      "scheduledOperations": 600,
+      "model": "gpt-5.6-terra",
+      "assumedCallsPerOperation": 1,
+      "outputTokensPerCallScenario": 4096,
+      "outputUsdPerMillion": "12",
+      "outputOnlyUsdPerOperation": "0.049152",
+      "outputOnlyUsdWholeGroup": "29.491200"
+    },
+    {
+      "operation": "normalize",
+      "scheduledOperations": 600,
+      "model": "gpt-5.6-luna",
+      "assumedCallsPerOperation": 1,
+      "outputTokensPerCallScenario": 4096,
+      "outputUsdPerMillion": "1.2",
+      "outputOnlyUsdPerOperation": "0.0049152",
+      "outputOnlyUsdWholeGroup": "2.9491200"
+    },
+    {
+      "operation": "recommend",
+      "scheduledOperations": 600,
+      "model": "gpt-5.6-terra",
+      "assumedCallsPerOperation": 1,
+      "outputTokensPerCallScenario": 4096,
+      "outputUsdPerMillion": "12",
+      "outputOnlyUsdPerOperation": "0.049152",
+      "outputOnlyUsdWholeGroup": "29.491200"
+    }
+  ],
+  "outputOnlyUsdTotal": "91.4227200",
+  "includesInput": false,
+  "includesHf": false,
+  "includesJudge": false,
+  "includesOther": false,
+  "actualCostUsd": null,
+  "financialCeilingUsd": 20,
+  "conclusion": "USD20 does not guarantee all 2400 operations finish for every allowed output length. This scenario is not a forecast; do not change frozen model/token cap or raise budget automatically.",
+  "providerCalls": 0
+}

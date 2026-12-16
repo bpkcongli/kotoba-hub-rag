@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "exp-03-financial-account-policy-v1",
+  "recordedOn": "2026-12-16",
+  "authority": "PROJECT_RESEARCHER_USER",
+  "source": "Koreksi eksplisit pengguna pada percakapan persiapan EXP-03, 16 Desember 2026.",
+  "statementVerbatim": "Tolong revisi, ternyata belum ada spending limit di akun HF saya, USD5 itu hanya credit yang saya punya saat ini",
+  "status": "HF_CREDIT_BALANCE_AND_PRO_JUDGE_POLICY_RECORDED_FINANCIAL_HOLD",
+  "financialCeilingUsd": 20,
+  "hf": {
+    "creditBalanceUsd": 5,
+    "spendingLimitConfigured": false,
+    "accountSpendingLimitUsd": null,
+    "source": "LATEST_OPERATOR_ACCOUNT_CORRECTION",
+    "dashboardIndependentlyInspected": false,
+    "prepaidOnlyHardStopVerified": false,
+    "payAsYouGoEnabled": null,
+    "automaticRechargeEnabled": null,
+    "actualCostUsd": null,
+    "conservativeUpperBoundUsd": null,
+    "reservationScope": null,
+    "proposedCohortReserveUsd": null,
+    "runtimeReserveAdmitted": false,
+    "cohortReserveSupportedByRuntime": true,
+    "creditBalanceIsSpendingCap": false
+  },
+  "judge": {
+    "client": "CODEX",
+    "plan": "Pro",
+    "supersedesPlan": "Plus",
+    "model": "gpt-6.1-sol",
+    "reasoningEffort": "medium",
+    "includedQuotaOnly": true,
+    "useExistingPurchasedCreditsAllowed": false,
+    "buyAdditionalCreditsAllowed": false,
+    "apiKeyBillingAllowed": false,
+    "modelFallbackAllowed": false,
+    "onIncludedQuotaExhausted": "STOP_AND_WAIT_FOR_INCLUDED_QUOTA_RESET",
+    "usage": null,
+    "actualCostUsd": null,
+    "subscriptionAllocationUsd": null,
+    "accountSettingsChangedByAgent": false,
+    "additionalPurchasedCreditsReserveUsd": 0,
+    "reserveZeroMeans": "NO_ADDITIONAL_CREDITS_SPEND_NOT_ZERO_INTERNAL_USAGE_OR_SUBSCRIPTION_ALLOCATION"
+  },
+  "budgetAllocation": {
+    "kind": "PLANNING_NOT_ACTUAL_CHARGES",
+    "totalCeilingUsd": 20,
+    "fullHfReserveUsd": null,
+    "remainingForOpenAiAndOtherUsd": null,
+    "automaticBudgetIncreaseAllowed": false
+  },
+  "mainExecuted": false,
+  "judgeExecuted": false,
+  "providerCalls": 0,
+  "supersededStatements": [
+    {
+      "statementVerbatim": "Akun HF sudah memiliki spending limti di $5. Tolong revisi, untuk kebutuhan judge saya menggunakan Codex dengan plan Pro, batasi pada kuota included Pro tanpa memakai purchased credits",
+      "hfSpendingLimitClaimWithdrawn": true,
+      "judgeProPolicyStillCurrent": true
+    }
+  ]
+}

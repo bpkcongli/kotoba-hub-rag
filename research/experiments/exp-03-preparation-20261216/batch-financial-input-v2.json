@@ -1,0 +1,113 @@
+{
+  "schemaVersion": "exp-03-batch-financial-input-v2",
+  "status": "OPERATOR_ATTESTED_OPENAI_BOUNDS_WITH_BATCH_APPROVALS",
+  "runId": "exp-03-main-v1",
+  "planSha256": "dccfa19343a096873991447b1d43af3e2be495aebd42dd206a46dd801e18515a",
+  "currency": "USD",
+  "units": "INTEGER_MICRO_USD_PER_OPERATION",
+  "spendingControl": "OPENAI_PER_BATCH_RECONCILED_V1",
+  "approvedBy": "PROJECT_RESEARCHER_USER",
+  "approvedAt": "2026-12-16T11:06:04.506552+00:00",
+  "amendment": {
+    "path": "research/experiments/exp-03-preparation-20261216/budget-amendment-20261216.json",
+    "sha256": "75569f13e34b58672624a40934b9edc76c20fc63bc0d8873a9dc62f58f3dca29"
+  },
+  "groups": {
+    "LLM_ONLY:evaluate": {
+      "openai": 78647,
+      "evidence": {
+        "path": "research/experiments/exp-03-preparation-20261216/openai-reservation-basis.json",
+        "sha256": "dd20c580dfb66858d19c8137b3fc84e6e2f9fd83787286d7f22ac4def0a542e7",
+        "basis": "Existing offline conservative per-request derivation. Batch amendment replaces accumulated non-releasing reservations with known OpenAI charges plus the next request bound; no observed inference or settlement claimed."
+      }
+    },
+    "SINGLE_STAGE:evaluate": {
+      "openai": 128512,
+      "evidence": {
+        "path": "research/experiments/exp-03-preparation-20261216/openai-reservation-basis.json",
+        "sha256": "dd20c580dfb66858d19c8137b3fc84e6e2f9fd83787286d7f22ac4def0a542e7",
+        "basis": "Existing offline conservative per-request derivation. Batch amendment replaces accumulated non-releasing reservations with known OpenAI charges plus the next request bound; no observed inference or settlement claimed."
+      }
+    },
+    "ADAPTIVE:evaluate": {
+      "openai": 128512,
+      "evidence": {
+        "path": "research/experiments/exp-03-preparation-20261216/openai-reservation-basis.json",
+        "sha256": "dd20c580dfb66858d19c8137b3fc84e6e2f9fd83787286d7f22ac4def0a542e7",
+        "basis": "Existing offline conservative per-request derivation. Batch amendment replaces accumulated non-releasing reservations with known OpenAI charges plus the next request bound; no observed inference or settlement claimed."
+      }
+    },
+    "LLM_ONLY:normalize": {
+      "openai": 6774,
+      "evidence": {
+        "path": "research/experiments/exp-03-preparation-20261216/openai-reservation-basis.json",
+        "sha256": "dd20c580dfb66858d19c8137b3fc84e6e2f9fd83787286d7f22ac4def0a542e7",
+        "basis": "Existing offline conservative per-request derivation. Batch amendment replaces accumulated non-releasing reservations with known OpenAI charges plus the next request bound; no observed inference or settlement claimed."
+      }
+    },
+    "LLM_ONLY:recommend": {
+      "openai": 67790,
+      "evidence": {
+        "path": "research/experiments/exp-03-preparation-20261216/openai-reservation-basis.json",
+        "sha256": "dd20c580dfb66858d19c8137b3fc84e6e2f9fd83787286d7f22ac4def0a542e7",
+        "basis": "Existing offline conservative per-request derivation. Batch amendment replaces accumulated non-releasing reservations with known OpenAI charges plus the next request bound; no observed inference or settlement claimed."
+      }
+    },
+    "ADAPTIVE:normalize": {
+      "openai": 12852,
+      "evidence": {
+        "path": "research/experiments/exp-03-preparation-20261216/openai-reservation-basis.json",
+        "sha256": "dd20c580dfb66858d19c8137b3fc84e6e2f9fd83787286d7f22ac4def0a542e7",
+        "basis": "Existing offline conservative per-request derivation. Batch amendment replaces accumulated non-releasing reservations with known OpenAI charges plus the next request bound; no observed inference or settlement claimed."
+      }
+    },
+    "ADAPTIVE:recommend": {
+      "openai": 128512,
+      "evidence": {
+        "path": "research/experiments/exp-03-preparation-20261216/openai-reservation-basis.json",
+        "sha256": "dd20c580dfb66858d19c8137b3fc84e6e2f9fd83787286d7f22ac4def0a542e7",
+        "basis": "Existing offline conservative per-request derivation. Batch amendment replaces accumulated non-releasing reservations with known OpenAI charges plus the next request bound; no observed inference or settlement claimed."
+      }
+    },
+    "SINGLE_STAGE:normalize": {
+      "openai": 12852,
+      "evidence": {
+        "path": "research/experiments/exp-03-preparation-20261216/openai-reservation-basis.json",
+        "sha256": "dd20c580dfb66858d19c8137b3fc84e6e2f9fd83787286d7f22ac4def0a542e7",
+        "basis": "Existing offline conservative per-request derivation. Batch amendment replaces accumulated non-releasing reservations with known OpenAI charges plus the next request bound; no observed inference or settlement claimed."
+      }
+    },
+    "SINGLE_STAGE:recommend": {
+      "openai": 128512,
+      "evidence": {
+        "path": "research/experiments/exp-03-preparation-20261216/openai-reservation-basis.json",
+        "sha256": "dd20c580dfb66858d19c8137b3fc84e6e2f9fd83787286d7f22ac4def0a542e7",
+        "basis": "Existing offline conservative per-request derivation. Batch amendment replaces accumulated non-releasing reservations with known OpenAI charges plus the next request bound; no observed inference or settlement claimed."
+      }
+    },
+    "ADAPTIVE:generate": {
+      "openai": 128512,
+      "evidence": {
+        "path": "research/experiments/exp-03-preparation-20261216/openai-reservation-basis.json",
+        "sha256": "dd20c580dfb66858d19c8137b3fc84e6e2f9fd83787286d7f22ac4def0a542e7",
+        "basis": "Existing offline conservative per-request derivation. Batch amendment replaces accumulated non-releasing reservations with known OpenAI charges plus the next request bound; no observed inference or settlement claimed."
+      }
+    },
+    "LLM_ONLY:generate": {
+      "openai": 81617,
+      "evidence": {
+        "path": "research/experiments/exp-03-preparation-20261216/openai-reservation-basis.json",
+        "sha256": "dd20c580dfb66858d19c8137b3fc84e6e2f9fd83787286d7f22ac4def0a542e7",
+        "basis": "Existing offline conservative per-request derivation. Batch amendment replaces accumulated non-releasing reservations with known OpenAI charges plus the next request bound; no observed inference or settlement claimed."
+      }
+    },
+    "SINGLE_STAGE:generate": {
+      "openai": 128512,
+      "evidence": {
+        "path": "research/experiments/exp-03-preparation-20261216/openai-reservation-basis.json",
+        "sha256": "dd20c580dfb66858d19c8137b3fc84e6e2f9fd83787286d7f22ac4def0a542e7",
+        "basis": "Existing offline conservative per-request derivation. Batch amendment replaces accumulated non-releasing reservations with known OpenAI charges plus the next request bound; no observed inference or settlement claimed."
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "exp-03-conservative-budget-projection-v1",
+  "provenance": "OFFLINE_RESERVATION_PROJECTION_NOT_OBSERVED_COST",
+  "financialCeilingMicroUsd": 20000000,
+  "hfSharedReserveMicroUsd": null,
+  "judgeAdditionalCreditsReserveMicroUsd": 0,
+  "otherIncrementalChargesAssumedZeroForProjectionOnly": false,
+  "otherChargeEvidenceAvailable": false,
+  "fullCohortOpenAiReserveMicroUsd": 206320800,
+  "fullCohortAllInclusiveReserveUnderAssumptionsMicroUsd": null,
+  "fullCohortFitsCeiling": false,
+  "maxPrefixOperationsUnderAssumptions": null,
+  "reservedMicroUsdAtPrefix": null,
+  "neverReleaseReservations": true,
+  "actualCostUsd": null,
+  "paidDispatchReady": false,
+  "providerCalls": 0,
+  "supersededScenario": {
+    "hfSharedReserveMicroUsd": 5000000,
+    "fullCohortAllInclusiveReserveUnderAssumptionsMicroUsd": 211320800,
+    "maxPrefixOperationsUnderAssumptions": 181,
+    "reservedMicroUsdAtPrefix": 19900847,
+    "status": "WITHDRAWN_HF_CREDIT_BALANCE_WAS_MISTAKEN_FOR_SPENDING_LIMIT"
+  },
+  "hfUpperBoundEvidenceAvailable": false,
+  "reason": "OpenAI-only conservative reserve USD206.3208 exceeds USD20; HF/other caps and all-inclusive prefix remain unknown. USD5 HF credit balance is not a cap."
+}
