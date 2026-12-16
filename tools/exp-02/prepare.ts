@@ -12,6 +12,8 @@ import type { Operation, Mode } from '@/shared/operations';
 import type { Requests } from '@/contracts/types';
 
 export const root = 'research/experiments/exp-02-v1';
+export const currentCandidate = `${root}/candidate-20261216`;
+const decisionPath = `${root}/decision-20261216.json`;
 const datasetRoot = 'research/datasets/ds-02-v2';
 const datasetPath = `${datasetRoot}/main.json`;
 
@@ -257,6 +259,36 @@ export function lessonClusters(dataset: Dataset) {
   }));
 }
 
+export function lessonComponentAudit(dataset: Dataset) {
+  const clusters = lessonClusters(dataset);
+  const ids = [...new Set(clusters.map((row) => row.clusterId))].sort();
+  const families = new Map<string, Set<string>>();
+
+  for (const item of dataset.cases) {
+    const row = clusters.find((entry) => entry.caseId === item.case_id);
+
+    assert.ok(row);
+
+    const components = families.get(item.family_id) ?? new Set<string>();
+    components.add(row.clusterId);
+    families.set(item.family_id, components);
+  }
+
+  assert.ok([...families.values()].every((components) => components.size === 1));
+
+  return ids.map((clusterId) => {
+    const caseIds = clusters.filter((row) => row.clusterId === clusterId).map((row) => row.caseId);
+    const members = dataset.cases.filter((row) => caseIds.includes(row.case_id));
+
+    return {
+      clusterId,
+      cases: members.length,
+      q4Cases: members.filter((row) => row.evaluation.use_case !== 'ONBOARDING').length,
+      q3Cases: members.filter((row) => row.evaluation.use_case === 'ONBOARDING').length,
+    };
+  });
+}
+
 async function inventory(): Promise<Record<string, string>> {
   const paths = new Set([
     'package.json',
@@ -271,7 +303,9 @@ async function inventory(): Promise<Record<string, string>> {
     'docs/Andrian_41522120004_TA_Draft.docx',
     'docs/research/RES-01-protocol.md',
     'docs/research/RES-02-dense-amendment.md',
+    'docs/research/RES-03-exp-02-amendment.md',
     'docs/research/EXP-02-analysis-plan.md',
+    decisionPath,
     'docs/verification/REVIEW-01-fixes.md',
     'docs/verification/REVIEW-01-fixes-verification.json',
     'research/evaluation/eval-02-closure-20261213/closure.json',
@@ -328,8 +362,21 @@ export async function buildCandidate() {
   await verifyBindings();
   const dataset = await loadMain();
   const analysis = object(await json(`${root}/analysis-plan.json`));
+  const decision = object(await json(decisionPath));
 
-  assert.equal(analysis.status, 'PENDING_RESEARCHER_APPROVAL');
+  assert.equal(analysis.status, 'PARTIALLY_APPROVED_PENDING_VERIFICATION');
+  assert.equal(analysis.researcherDecision, decisionPath);
+  assert.equal(decision.status, 'APPROVED_SCOPED_AMENDMENT_NOT_FREEZE');
+  assert.equal(object(analysis.primary).eligibilityApproval, 'PROJECT_RESEARCHER_USER_20261216');
+  assert.equal(
+    object(analysis.onboardingQuality).definitionApproval,
+    'PROJECT_RESEARCHER_USER_20261216',
+  );
+  assert.equal(object(analysis.providerAmendment).hfServedRevisionRequiredForFreeze, false);
+  assert.equal(
+    object(analysis.operational).cost,
+    'OPENAI_LLM_ONLINE_INFERENCE_ONLY_ALL_ACTUAL_ATTEMPTS_ONCE',
+  );
 
   const scheduleSeed = 'exp-02-v1-main-schedule-20261214';
   const runId = 'exp-02-main-candidate-v1';
@@ -375,7 +422,7 @@ export async function buildCandidate() {
 
   return {
     manifest: {
-      version: 'exp-02-candidate-v1',
+      version: 'exp-02-candidate-v2',
       task: 'EXP-02',
       status: 'PREPARED_NOT_FROZEN',
       experimentFrozen: false,
@@ -384,6 +431,9 @@ export async function buildCandidate() {
       frozenAt: null,
       researcherSignoff: null,
       paidScopeBudgetApproval: null,
+      researcherDecision: decisionPath,
+      researcherDecisionSha256: sha256(await readFile(decisionPath)),
+      scopedApprovalsDoNotGrantFreeze: true,
       serviceCommit: await gitHead(),
       sourcePolicy: 'CONTENT_HASHES_AUTHORITATIVE_CANDIDATE_WORKTREE_NOT_A_RELEASE',
       datasetVersion: dataset.dataset_version,
@@ -402,6 +452,8 @@ export async function buildCandidate() {
         judgeServedRevisionVerifiedForFreeze: false,
         providerFallback: false,
         modeFallback: false,
+        hfServedRevisionRequiredForFreeze: false,
+        hfRevisionWaiver: decisionPath,
       },
       index,
       routerPolicyCandidate: policy,
@@ -431,11 +483,14 @@ export async function buildCandidate() {
         snapshot: 'configs/pricing/obs-02-v1.json',
         sha256: sha256(await readFile('configs/pricing/obs-02-v1.json')),
         currency: 'USD',
+        researchEndpoint: 'OPENAI_LLM_ONLINE_INFERENCE_ONLY',
+        researchCostObserved: null,
+        excludedFromResearchEndpoint: ['HF', 'DOCUMENT_INDEXING', 'JUDGE', 'HOSTING'],
         hfExactPrice: null,
         totalOnlineCost: null,
         unknownPolicy: 'NULL_KNOWN_SUBTOTAL_AND_COVERAGE_SEPARATE',
         indexingJudgeSeparate: true,
-        hostingAllocation: 'PENDING_APPROVAL_SEE_ANALYSIS_PLAN',
+        hostingAllocation: 'OUTSIDE_RESEARCH_COST_ENDPOINT',
       },
       effectiveMainConfig: null,
       indexQueryCompatibilityVerifiedForFreeze: false,
@@ -461,14 +516,17 @@ export async function buildCandidate() {
       slots,
     },
     populations: {
-      status: 'PENDING_RESEARCHER_APPROVAL',
+      status: 'ENDPOINT_DEFINITIONS_APPROVED_OBSERVED_PAIRS_PENDING',
       primaryEligible: eligible.map((row) => row.case_id),
       primaryExcluded: excluded.map((row) => ({
         caseId: row.case_id,
-        reason: 'ONBOARDING_Q_NULL_NO_REWEIGHT',
+        reason: 'SEPARATE_Q3_ONBOARDING_ENDPOINT_NOT_POOLED_WITH_Q4',
       })),
+      onboardingQ3Eligible: excluded.map((row) => row.case_id),
       families: dataset.cases.map((row) => ({ caseId: row.case_id, familyId: row.family_id })),
       lessonClusters: clusters,
+      lessonComponentAudit: lessonComponentAudit(dataset),
+      lessonLabelPolicy: 'FULL_120_CASE_MAPPING_RETAINED_IN_ENDPOINT_SUBSETS',
       observedCompletePairs: null,
       reviewSeed: reviewPlan.seed,
       reviewUnits,
@@ -486,9 +544,9 @@ export async function buildCandidate() {
         id: 'G-PROVIDER',
         status: 'PENDING',
         evidence: 'research/indexing/data-03-v2/rubric-index-manifest.json',
+        acceptedExceptions: ['HF_SERVED_REVISION_NOT_REQUIRED_FOR_FREEZE_20261216'],
         blockers: [
-          'Served model/tokenizer/processing revision HF null; index/query compatibility belum terbukti untuk freeze.',
-          'Region/retention/billing unknown dicatat; acceptance INF-01 tidak menutup gate freeze.',
+          'Kompatibilitas index/query, endpoint/config dan identitas generator/judge untuk freeze masih perlu bukti; pengecualian HF tidak mencakupnya.',
         ],
       },
       {
@@ -496,7 +554,7 @@ export async function buildCandidate() {
         status: 'PENDING',
         evidence: `${root}/analysis-plan.json`,
         blockers: [
-          'Persetujuan estimand 80 kasus Q, 40 onboarding dikecualikan tanpa reweight; applicability lintas mode tetap diaudit.',
+          'Definisi Q4 primer 80 kasus dan Q3 onboarding terpisah 40 kasus disetujui; agregasi/applicability Q3 serta consumer main belum diverifikasi.',
         ],
       },
       {
@@ -504,7 +562,8 @@ export async function buildCandidate() {
         status: 'PENDING',
         evidence: 'research/evaluation/eval-02-closure-20261213/closure.json',
         blockers: [
-          'Keputusan pemakaian komponen ICC rendah/NE serta kapasitas manual belum disahkan untuk main.',
+          'Keputusan pemakaian enam komponen ICC rendah/12 kelompok NE serta kapasitas manual belum disahkan; satu N/A tidak memerlukan manual.',
+          'Reliabilitas Q3 onboarding perlu dihitung dari rating pilot yang tersedia dan diaudit pada main; penerimaan Q4 tidak diwariskan.',
         ],
       },
       {
@@ -520,7 +579,7 @@ export async function buildCandidate() {
         status: 'PENDING',
         evidence: `${root}/analysis-plan.json`,
         blockers: [
-          'Preregistrasi kandidat memerlukan persetujuan estimand, dependensi family, diagnostik/uji dan effect; implementasi statistik main belum diverifikasi.',
+          'Arah primer kelompok lesson disetujui; pemetaan 11 kelompok tersedia, asumsi independensi/simetri-exchangeability serta effect/CI memerlukan sign-off dan implementasi numerik belum diverifikasi.',
         ],
       },
       {

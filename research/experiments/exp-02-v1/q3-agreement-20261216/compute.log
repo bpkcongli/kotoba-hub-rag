@@ -1,0 +1,41 @@
+{
+  "form": "TWO_WAY_MIXED_ABSOLUTE_AGREEMENT_SINGLE_ICC_A1",
+  "point": {
+    "value": 0.9435385636837951,
+    "reason": null,
+    "meanSquares": {
+      "rows": 0.05024393545592375,
+      "columns": 0.0029239766081871157,
+      "error": 0.0013807667316439254
+    }
+  },
+  "scheduledUnits": 24,
+  "completePairs": 19,
+  "excludedUnits": 5,
+  "cases": 8,
+  "completeCases": 7,
+  "missing": {
+    "human": 4,
+    "judge": 5,
+    "notApplicable": 3,
+    "notEvaluable": 2
+  },
+  "meanJudgeMinusHuman": -0.01754385964912281,
+  "meanAbsoluteDifference": 0.01754385964912281,
+  "bootstrap": {
+    "method": "STRATIFIED_CASE_CLUSTER_PERCENTILE_TYPE7",
+    "seed": "eval-02-v1-icc-bootstrap-proposed-20261130",
+    "requested": 10000,
+    "attempted": 10000,
+    "valid": 10000,
+    "undefined": 0,
+    "confidence": 0.95,
+    "interval": [
+      0.6267772511848339,
+      0.9669642939076651
+    ],
+    "reason": null
+  },
+  "pointMeetsThreshold": true,
+  "finalCalibrationApproved": false
+}

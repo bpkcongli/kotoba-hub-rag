@@ -1,0 +1,280 @@
+{
+  "schemaVersion": "exp-02-preparation-verification-v2",
+  "task": "EXP-02",
+  "date": "2026-12-16",
+  "timezone": "Asia/Jakarta",
+  "status": "SCOPED_RESEARCHER_DECISIONS_RECORDED_OFFLINE_VERIFIED_NOT_FROZEN",
+  "taskAcceptanceComplete": false,
+  "node": "v24.22.1",
+  "requiredNode": "24.22.3",
+  "requiredNodeVerified": false,
+  "checks": [
+    {
+      "command": "/home/user/.nvm/versions/node/v24.22.1/bin/node node_modules/typescript/bin/tsc -p tools/exp-02/tsconfig.json --noEmit",
+      "exitCode": 0,
+      "expectedExitCode": 0,
+      "status": "PASS",
+      "log": "docs/research/evidence/exp-02-20261216/typecheck.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": "/home/user/.nvm/versions/node/v24.22.1/bin/node node_modules/eslint/bin/eslint.js --config tools/exp-02/eslint.config.mjs tools/exp-02/*.ts",
+      "exitCode": 0,
+      "expectedExitCode": 0,
+      "status": "PASS",
+      "log": "docs/research/evidence/exp-02-20261216/lint.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": "/home/user/.nvm/versions/node/v24.22.1/bin/node --import tsx --test --test-isolation=none tools/exp-02/prepare.test.ts",
+      "exitCode": 0,
+      "expectedExitCode": 0,
+      "status": "PASS",
+      "log": "docs/research/evidence/exp-02-20261216/unit.log",
+      "logSha256": "0494060737cf590e730f62f7f95b7a68ce86ea951f01e8f90aa1d50602988943"
+    },
+    {
+      "command": "/home/user/.nvm/versions/node/v24.22.1/bin/node node_modules/prettier/bin/prettier.cjs --check --ignore-path /dev/null tools/exp-02 docs/research/RES-03-exp-02-amendment.md docs/research/EXP-02-analysis-plan.md docs/research/EXP-02-freeze-readiness.md research/experiments/exp-02-v1/analysis-plan.json research/experiments/exp-02-v1/decision-20261216.json",
+      "exitCode": 0,
+      "expectedExitCode": 0,
+      "status": "PASS",
+      "log": "docs/research/evidence/exp-02-20261216/format.log",
+      "logSha256": "17aa973d3f004560237d9a95171210b0671deff23d61628eecf7322ff5938f20"
+    },
+    {
+      "command": "/home/user/.nvm/versions/node/v24.22.1/bin/node --import tsx tools/exp-02/cli.ts prepare research/experiments/exp-02-v1/candidate-20261216",
+      "exitCode": 0,
+      "expectedExitCode": 0,
+      "status": "PASS",
+      "log": "docs/research/evidence/exp-02-20261216/prepare.log",
+      "logSha256": "ad734712d3ed057beb70ca41cf36cf601583f796d2974d896c278ecd1f787a4d"
+    },
+    {
+      "command": "/home/user/.nvm/versions/node/v24.22.1/bin/node --import tsx tools/exp-02/cli.ts verify research/experiments/exp-02-v1/candidate-20261216",
+      "exitCode": 0,
+      "expectedExitCode": 0,
+      "status": "PASS",
+      "log": "docs/research/evidence/exp-02-20261216/verify.log",
+      "logSha256": "5432a3c64425bee4f1642b13d58f73ebc409da0a1aa7d1b70b76a046e2b5f628"
+    },
+    {
+      "command": "/home/user/.nvm/versions/node/v24.22.1/bin/node --import tsx tools/exp-02/cli.ts freeze-check research/experiments/exp-02-v1/candidate-20261216",
+      "exitCode": 1,
+      "expectedExitCode": 1,
+      "status": "PASS_EXPECTED_REFUSAL",
+      "log": "docs/research/evidence/exp-02-20261216/freeze-check.log",
+      "logSha256": "d541c2ffcd2ff98175d5c732a1d64f84849772d96591184e2237db43d577149f"
+    }
+  ],
+  "tests": {
+    "new": 1,
+    "existingPreparationRerun": 8,
+    "totalMeaningful": 9,
+    "failed": 0,
+    "scope": "SCOPED_DECISION_PROPAGATION_FULL_LESSON_GRAPH_POPULATIONS_BINDINGS_AND_REFUSALS_NOT_MAIN_STATISTICS_Q3_RELIABILITY_OR_MAIN_RUNTIME"
+  },
+  "previousEvidence": {
+    "date": "2026-12-14",
+    "logs": "docs/research/evidence/exp-02-20261214",
+    "preparationTests": 8,
+    "regressionTests": 24,
+    "rerunInThisUpdate": false,
+    "scope": "Historical source version; not a claim of current full regression pass."
+  },
+  "candidate": {
+    "path": "research/experiments/exp-02-v1/candidate-20261216",
+    "bindingCount": 536,
+    "datasetSha256": "2c424e92063ffa27f8c4d9df9b38e0540b4f33a789711417a81b00532e3a67cd",
+    "parents": 1800,
+    "operations": 2400,
+    "reviewParents": 360,
+    "reviewChildren": 480,
+    "primaryQ4Eligible": 80,
+    "separateQ3Eligible": 40,
+    "tupleFamilies": 45,
+    "connectedLessonComponents": 11,
+    "lessonComponentAudit": [
+      {
+        "clusterId": "lesson-component:main-001",
+        "cases": 22,
+        "q4Cases": 15,
+        "q3Cases": 7
+      },
+      {
+        "clusterId": "lesson-component:main-004",
+        "cases": 27,
+        "q4Cases": 18,
+        "q3Cases": 9
+      },
+      {
+        "clusterId": "lesson-component:main-006",
+        "cases": 5,
+        "q4Cases": 4,
+        "q3Cases": 1
+      },
+      {
+        "clusterId": "lesson-component:main-007",
+        "cases": 21,
+        "q4Cases": 15,
+        "q3Cases": 6
+      },
+      {
+        "clusterId": "lesson-component:main-009",
+        "cases": 24,
+        "q4Cases": 15,
+        "q3Cases": 9
+      },
+      {
+        "clusterId": "lesson-component:main-010",
+        "cases": 3,
+        "q4Cases": 2,
+        "q3Cases": 1
+      },
+      {
+        "clusterId": "lesson-component:main-015",
+        "cases": 5,
+        "q4Cases": 3,
+        "q3Cases": 2
+      },
+      {
+        "clusterId": "lesson-component:main-022",
+        "cases": 3,
+        "q4Cases": 2,
+        "q3Cases": 1
+      },
+      {
+        "clusterId": "lesson-component:main-027",
+        "cases": 3,
+        "q4Cases": 2,
+        "q3Cases": 1
+      },
+      {
+        "clusterId": "lesson-component:main-033",
+        "cases": 3,
+        "q4Cases": 2,
+        "q3Cases": 1
+      },
+      {
+        "clusterId": "lesson-component:main-036",
+        "cases": 4,
+        "q4Cases": 2,
+        "q3Cases": 2
+      }
+    ],
+    "scheduleIdenticalToPreviousCandidate": true,
+    "gates": [
+      {
+        "id": "G-DATA",
+        "status": "PASS",
+        "evidence": "research/datasets/ds-02-v2/acceptance-20261214/decision.json",
+        "blockers": []
+      },
+      {
+        "id": "G-PROVIDER",
+        "status": "PENDING",
+        "evidence": "research/indexing/data-03-v2/rubric-index-manifest.json",
+        "acceptedExceptions": [
+          "HF_SERVED_REVISION_NOT_REQUIRED_FOR_FREEZE_20261216"
+        ],
+        "blockers": [
+          "Kompatibilitas index/query, endpoint/config dan identitas generator/judge untuk freeze masih perlu bukti; pengecualian HF tidak mencakupnya."
+        ]
+      },
+      {
+        "id": "G-RUBRIC",
+        "status": "PENDING",
+        "evidence": "research/experiments/exp-02-v1/analysis-plan.json",
+        "blockers": [
+          "Definisi Q4 primer 80 kasus dan Q3 onboarding terpisah 40 kasus disetujui; agregasi/applicability Q3 serta consumer main belum diverifikasi."
+        ]
+      },
+      {
+        "id": "G-JUDGE",
+        "status": "PENDING",
+        "evidence": "research/evaluation/eval-02-closure-20261213/closure.json",
+        "blockers": [
+          "Keputusan pemakaian enam komponen ICC rendah/12 kelompok NE serta kapasitas manual belum disahkan; satu N/A tidak memerlukan manual.",
+          "Reliabilitas Q3 onboarding perlu dihitung dari rating pilot yang tersedia dan diaudit pada main; penerimaan Q4 tidak diwariskan."
+        ]
+      },
+      {
+        "id": "G-PILOT",
+        "status": "PENDING",
+        "evidence": "research/experiments/exp-01-f4-v2/calibration-final-acceptance-20261212.json",
+        "blockers": [
+          "Policy pilot diterima; effective main config dan bukti penggunaan policy terpilih belum diikat/dry-run."
+        ]
+      },
+      {
+        "id": "G-ANALYSIS",
+        "status": "PENDING",
+        "evidence": "research/experiments/exp-02-v1/analysis-plan.json",
+        "blockers": [
+          "Arah primer kelompok lesson disetujui; pemetaan 11 kelompok tersedia, asumsi independensi/simetri-exchangeability serta effect/CI memerlukan sign-off dan implementasi numerik belum diverifikasi."
+        ]
+      },
+      {
+        "id": "G-RUNTIME",
+        "status": "PENDING",
+        "evidence": "docs/verification/REVIEW-01-fixes-verification.json",
+        "blockers": [
+          "Review/pilot selesai; consumer ini membentuk jadwal offline, runner/evaluator main v2 dan replay/reconciliation end-to-end main belum diverifikasi.",
+          "Environment teramati Node 24.22.1 berbeda dari pin 24.22.3; environment main belum dibekukan/diverifikasi."
+        ]
+      },
+      {
+        "id": "G-FREEZE",
+        "status": "PENDING",
+        "evidence": null,
+        "blockers": [
+          "Sign-off manifest, cohort, scope dan budget main berbayar belum tersedia."
+        ]
+      }
+    ]
+  },
+  "subagents": {
+    "assigned": 2,
+    "filesystemAccessAvailable": true,
+    "independentMappingAudit": true,
+    "independentReadOnlyReview": true,
+    "findings": 0,
+    "reviewerChecks": [
+      "CLI candidate verify PASS exit 0",
+      "CLI freeze-check expected refusal exit 1"
+    ],
+    "limitations": "Review verified scoped decisions and integrity; no independent human rating or statistical assumption validation."
+  },
+  "paidProviderCalls": 0,
+  "databaseWrites": 0,
+  "mainExecuted": false,
+  "experimentFrozen": false,
+  "mainExecutionAuthorized": false,
+  "researcherApprovalRecorded": true,
+  "approvalScope": "ONLY_THREE_DECISIONS_IN_decision-20261216.json_NOT_FINAL_FREEZE_OR_MAIN_AUTHORIZATION",
+  "notices": [
+    "Unknown HF revisions and costs remain null; excluded from the relevant freeze requirement / research cost endpoint by explicit scoped decision.",
+    "Numerical main statistics, Q3 aggregation/reliability, OpenAI-only main cost adapter and main closure/replay/dry-run are not verified by preparation tests.",
+    "No main paid scope or budget inferred from protocol decisions.",
+    "Global checks and historical regression suite were not rerun; known historical DS-02 v1 binding/formatter issues remain outside scope."
+  ],
+  "preservation": "Historical candidate, datasets, ratings, raw pilot results, DOCX/transcript/thesis and runtime retained.",
+  "files": {
+    "tools/exp-02/eslint.config.mjs": "70df2c23dd4d511200ab268c7414110dcd2ddfdc655b68ee480a691ec2a3ad30",
+    "tools/exp-02/tsconfig.json": "7e367c19158fa90e77d59ff08828c0b1b5c19eecb1138f34b47d43ebd76db9ce",
+    "tools/exp-02/prepare.test.ts": "61203d5e5a0f914a04eddc657a536648e0875ff1f3de615cb891352c672a4ac8",
+    "tools/exp-02/cli.ts": "c5ed99ab46b0fe4733cb783069e708ea27d41eb8a95453110d628643d0b2d0ed",
+    "tools/exp-02/prepare.ts": "89f689573d44bc5720af9dbbe173ab486aa7e4607ffcb680e988ae9965f3472e",
+    "research/experiments/exp-02-v1/analysis-plan.json": "677ff6e672e5a5c882473df7e648b3ea07131b95543190f38f0d527dfeaa932d",
+    "research/experiments/exp-02-v1/decision-20261216.json": "42ee43f549b4410a3a8c584cac9c3d2ab644d61b1f4f09e09dda7625563c9f25",
+    "docs/research/RES-03-exp-02-amendment.md": "5f300346f848315d1dc11b0bc4775b8e67d6f8e2116148f7499edd8f1562a3fe",
+    "docs/research/EXP-02-analysis-plan.md": "e392b4640b6c1ca6cdad484c23310e1968e4a5cb1cfa7bf1d0e641fc56c593f6",
+    "docs/research/EXP-02-freeze-readiness.md": "10af1ffe20bfb00736a972ea47e7f5360bce164d199b16ecdab1cc80b089b775",
+    "PRD.md": "655827beeb6b275ddd592510ef807b713242644ad0a25d68cd585f0a6f632fd5",
+    "ARCHITECTURE.md": "447b349ea4436ddc26e8d3c159acfa9094013b43840f2d60b9abfca816b2cad4",
+    "TASK_BREAKDOWN.md": "107fa60f1037911e532bf31d1652ca1f82084baf0be788103507fa46a2cf67ab",
+    "research/experiments/exp-02-v1/candidate-20261216/manifest.json": "af3157fc96e27aabec2db90978cd0567f609bb8f7c94abdfa5bcd13dfb4e246c",
+    "research/experiments/exp-02-v1/candidate-20261216/schedule.json": "ee20b5d51e2d6dffdbfa81efd6e6d23f5069f8931a23ed2f3a10a6b344825748",
+    "research/experiments/exp-02-v1/candidate-20261216/populations.json": "29a4ff2cc362e4b4d5deafb7e2605acc0451ab513d8d02dc9a730a22db0b697b",
+    "research/experiments/exp-02-v1/candidate-20261216/gates.json": "14307854d7f8ac4948eea8f8065c3cf12fb5ed30996ff1b58fe050b9bc321a76"
+  }
+}

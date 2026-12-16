@@ -1,0 +1,5 @@
+COMMAND ["/home/user/.nvm/versions/node/v24.22.3/bin/node", "node_modules/prettier/bin/prettier.cjs", "--check", "--ignore-path", "/dev/null", "tools/exp-02", "docs/research/EXP-02-final-decisions.md", "docs/research/EXP-02-freeze-readiness.md", "docs/research/EXP-02-analysis-plan.md", "docs/research/RES-03-exp-02-amendment.md", "docs/research/EXP-02-Q3-agreement.md", "research/experiments/exp-02-v1/final-decisions-20261216.json", "research/experiments/exp-02-v1/analysis-plan-final-20261216.json", "research/experiments/exp-02-v1/main-config-approved-20261216.json"]
+Checking formatting...
+All matched files use Prettier code style!
+
+EXIT 0

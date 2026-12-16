@@ -1,10 +1,14 @@
 {
   "schemaVersion": "exp-02-analysis-plan-candidate-v1",
   "task": "EXP-02",
-  "date": "2026-12-14",
-  "status": "PENDING_RESEARCHER_APPROVAL",
-  "authority": "PROPOSAL_ONLY_NO_NEW_RESEARCHER_DECISION",
-  "protocol": ["docs/research/RES-01-protocol.md", "docs/research/RES-02-dense-amendment.md"],
+  "date": "2026-12-16",
+  "status": "PARTIALLY_APPROVED_PENDING_VERIFICATION",
+  "authority": "PROJECT_RESEARCHER_DECISION_20261216_SCOPED",
+  "protocol": [
+    "docs/research/RES-01-protocol.md",
+    "docs/research/RES-02-dense-amendment.md",
+    "docs/research/RES-03-exp-02-amendment.md"
+  ],
   "dataset": "ds-02-main-v2",
   "contentRevision": "v2-qrels-r1",
   "design": {
@@ -16,18 +20,18 @@
     "independentRepetitions": false
   },
   "primary": {
-    "metric": "Q",
+    "metric": "Q4",
     "formula": "(faithfulness + answer_correctness + target_skill_adherence + difficulty_fit) / 4",
     "weights": [0.25, 0.25, 0.25, 0.25],
     "eligibleUseCases": ["PRACTICE_GENERATION", "ANSWER_EVALUATION"],
     "candidateEligibleCases": 80,
     "excludedUseCase": "ONBOARDING",
     "excludedCases": 40,
-    "exclusionReason": "NORMALIZE_DIFFICULTY_NA_ONBOARDING_Q_NULL_NO_REWEIGHT",
+    "exclusionReason": "ONBOARDING_HAS_SEPARATE_Q3_ENDPOINT_NO_POOLED_COMPOSITE",
     "estimand": "CASE_WEIGHTED_MEAN_PAIRED_DELTA_ON_ELIGIBLE_GENERATE_EVALUATE_SUITE",
     "direction": "ADAPTIVE_MINUS_SINGLE_STAGE",
     "aggregation": "MEAN_OF_ALL_FIVE_SCOREABLE_REPETITIONS_PER_CASE_MODE",
-    "eligibilityApproval": null,
+    "eligibilityApproval": "PROJECT_RESEARCHER_USER_20261216",
     "generalization": "FIXED_SYNTHETIC_SUITE_NOT_INDEPENDENT_PEDAGOGICAL_UNITS_OR_LEARNING_GAINS"
   },
   "family": {
@@ -48,18 +52,25 @@
     "connectedLessonComponents": 11,
     "mapping": "TRANSITIVE_SHARED_LESSON_SLUG_IN_RUNTIME_CATALOG",
     "independentCaseAssumptionVerified": false,
-    "primaryInferenceChoice": "PENDING_EXPLICIT_RESEARCHER_DECISION",
-    "proposal": "CASE_TESTS_CONDITIONAL_PLUS_LESSON_COMPONENT_SENSITIVITY_OR_APPROVED_AMENDMENT_TO_COMPONENT_PRIMARY",
-    "clusterSensitivity": {
+    "primaryInferenceChoice": "LESSON_COMPONENT_PRIMARY_CONDITIONAL_ON_MAPPING_AND_ASSUMPTIONS",
+    "proposal": "EXACT_COMPONENT_SIGN_FLIP_PRIMARY_WITH_CLUSTER_BOOTSTRAP_CI_CASE_TESTS_SUPPORTING",
+    "effectiveSampleSize": null,
+    "directionApproval": "PROJECT_RESEARCHER_USER_20261216",
+    "componentLabels": "BUILD_ON_ALL_120_CASES_THEN_RETAIN_LABELS_IN_Q4_AND_Q3_SUBSETS_NO_RECLUSTERING",
+    "mappingVerified": "INDEPENDENT_UNION_FIND_EQUALS_PREPARATION_LABELS_20261216",
+    "assumptionsVerified": false,
+    "primaryClusterTest": {
       "test": "EXACT_TWO_SIDED_COMPONENT_SIGN_FLIP",
       "signUnit": "ONE_SIGN_PER_CONNECTED_LESSON_COMPONENT_ALL_CASES_MODES_REPETITIONS_CHILDREN_TOGETHER",
       "statistic": "ABS_CASE_WEIGHTED_MEAN_DELTA",
       "enumerations": "2^G",
       "pValue": "EXTREME_OR_EQUAL_ENUMERATIONS / 2^G",
       "assumptions": "SYMMETRY_EXCHANGEABILITY_OF_COMPONENT_DIFFERENCE_VECTORS_AND_INDEPENDENCE_ACROSS_COMPONENTS",
-      "family": "SEPARATE_HOLM_THREE_PAIRS_NO_POSTHOC_SWITCH"
+      "family": "PRIMARY_HOLM_THREE_Q4_PAIRS",
+      "status": "SPECIFICATION_PENDING_NUMERICAL_VERIFICATION_AND_ASSUMPTION_SIGNOFF",
+      "degenerate": "NONFINITE_OR_MISSING_REQUIRED_INPUTS_NE; ALL_ZERO_DIFFERENCES_EXACT_P_1_DELTA_0_DZ_NE"
     },
-    "effectiveSampleSize": null
+    "assumptionFailure": "WITHHOLD_CONFIRMATORY_P_AND_CLAIM_NE_NO_SWITCH_TO_CASE_TESTS"
   },
   "pairedTestsCandidate": {
     "minimumN": 3,
@@ -78,14 +89,16 @@
     "largerNPermutations": 100000,
     "permutationSeed": "exp-02-v1-wilcoxon-20261214",
     "monteCarloP": "(EXTREME_OR_EQUAL_PLUS_ONE)/(B_PLUS_ONE)",
-    "degenerate": "ALL_ZERO_OR_ZERO_VARIANCE_OR_NONFINITE_OR_N_LT_3_NE_WITH_REASON"
+    "degenerate": "ALL_ZERO_OR_ZERO_VARIANCE_OR_NONFINITE_OR_N_LT_3_NE_WITH_REASON",
+    "role": "SUPPORTING_CONDITIONAL_NOT_PRIMARY_OR_REPLACEMENT_FOR_CLUSTER_TEST"
   },
   "effectCandidate": {
-    "magnitudeCriterion": "PAIRED_DZ_GE_0_30_FOR_BOTH_TEST_BRANCHES",
+    "magnitudeCriterion": "PAIRED_DZ_GE_0_30_DESCRIPTIVE_STANDARDIZATION_WITH_CLUSTER_CI_PENDING_SIGNOFF",
     "formula": "mean(d) / sample_sd(d)",
     "wilcoxonAdditional": "RANK_BISERIAL_NOT_ASSUMED_EQUIVALENT_AT_0_30",
     "zeroVariance": "NOT_EVALUABLE",
-    "approval": null
+    "approval": null,
+    "notIndependentCaseTest": true
   },
   "confidenceIntervals": {
     "confidence": 0.95,
@@ -138,7 +151,7 @@
     "error_rate_max": 0.02,
     "p95_latency_ratio_max": 1.5,
     "mean_llm_token_ratio_max": 1.4,
-    "mean_total_online_cost_ratio_max": 1.4
+    "mean_openai_llm_inference_cost_ratio_max": 1.4
   },
   "missing": {
     "primary": "COMPLETE_PAIRS_CONDITIONAL_ALL_FIVE_REPETITIONS",
@@ -170,26 +183,75 @@
     "manualSecondsPerChild": null,
     "manualCapacityApproval": null,
     "policyApproval": null,
-    "priorExposure": "PILOT_V2_POST_DISCLOSURE_OF_V1_NOT_INDEPENDENT_HUMAN_VALIDATION"
+    "priorExposure": "PILOT_V2_POST_DISCLOSURE_OF_V1_NOT_INDEPENDENT_HUMAN_VALIDATION",
+    "groupsNE": 12,
+    "groupsNA": 1,
+    "q3Scope": "NOT_YET_CALIBRATED_NO_AUTOMATIC_TRANSFER_OF_Q4_ACCEPTANCE"
   },
   "operational": {
     "denominator": "ALL_1800_SCHEDULED_PARENT_OUTCOMES",
     "latency": "OBSERVED_END_TO_END_INCLUDING_NETWORK_QUEUE_RETRY_WITH_COVERAGE",
-    "cost": "ALL_ACTUAL_ONLINE_ATTEMPTS_ONCE_NO_DOUBLE_COUNT_LLM_SUBTOTAL",
+    "cost": "OPENAI_LLM_ONLINE_INFERENCE_ONLY_ALL_ACTUAL_ATTEMPTS_ONCE",
     "separateCosts": ["DOCUMENT_INDEXING", "JUDGE", "HOSTING_IDLE_STARTUP_WARMUP"],
     "unknown": "NULL_WITH_KNOWN_SUBTOTAL_AND_COVERAGE",
-    "hostingAllocationCandidate": "OBSERVED_PARENT_DURATION_PROPORTIONAL_ONLY_IF_LEDGER_AND_ALL_DURATIONS_COMPLETE_ELSE_UNKNOWN",
+    "hostingAllocationCandidate": "OUTSIDE_RESEARCH_COST_ENDPOINT",
     "overallCriterion": "ALL_CRITERIA_CONJUNCTION_ANY_MISSING_NE_ANY_EXCEEDED_NOT_MET",
-    "noninferiorityClaim": false
+    "noninferiorityClaim": false,
+    "costEndpoint": "MEAN_OPENAI_LLM_INFERENCE_USD_PER_SCHEDULED_PARENT",
+    "costIncludes": [
+      "OPENAI_GENERATE",
+      "OPENAI_EVALUATE",
+      "OPENAI_NORMALIZE",
+      "OPENAI_RECOMMEND",
+      "OPENAI_ONLINE_REWRITE_REPAIR_RETRY_FAILED_ATTEMPTS"
+    ],
+    "costExcludes": [
+      "HF_QUERY_EMBEDDING",
+      "HF_RERANK",
+      "DOCUMENT_INDEXING",
+      "JUDGE",
+      "HOSTING_IDLE_STARTUP_WARMUP"
+    ],
+    "costCoverage": "COMPLETE_OPENAI_ATTEMPT_INVENTORY_AND_APPLICABLE_USAGE_PRICE_REQUIRED; UNKNOWN_HF_DOES_NOT_WITHHOLD_OPENAI_COST",
+    "costClaimLimitation": "OPENAI_LLM_INFERENCE_COST_ONLY_NOT_TOTAL_RAG_COST_OR_TOTAL_COST_OF_OWNERSHIP"
   },
   "approvalsRequired": [
-    "PRIMARY_80_CASE_ESTIMAND_AND_40_ONBOARDING_EXCLUSIONS",
-    "DEPENDENCE_AND_PRIMARY_INFERENCE_CHOICE",
-    "DIAGNOSTIC_TEST_EFFECT_CI_RULES",
-    "HARD_RETRIEVAL_NDCG_AT_5",
+    "LESSON_METHOD_ASSUMPTIONS_AND_NUMERICAL_DIAGNOSTIC_EFFECT_CI_SIGNOFF",
+    "Q3_AGGREGATION_IMPLEMENTATION_AND_RELIABILITY",
+    "HARD_RETRIEVAL_NDCG_AT_5_CONFIG_BINDING",
     "JUDGE_COMPONENT_AND_MANUAL_POLICY"
   ],
   "numericImplementationVerified": false,
   "experimentFrozen": false,
-  "paidExecutionAuthorized": false
+  "paidExecutionAuthorized": false,
+  "researcherDecision": "research/experiments/exp-02-v1/decision-20261216.json",
+  "onboardingQuality": {
+    "metric": "Q3_ONBOARDING",
+    "role": "SEPARATE_SECONDARY_DESCRIPTIVE_ENDPOINT_NO_CONFIRMATORY_TEST",
+    "eligibleUseCases": ["ONBOARDING"],
+    "candidateEligibleCases": 40,
+    "formula": "(faithfulness + answer_correctness + target_skill_adherence) / 3",
+    "weights": [0.3333333333333333, 0.3333333333333333, 0.3333333333333333],
+    "children": ["normalize", "recommend"],
+    "parentAggregation": "EQUAL_MEAN_OF_BOTH_REQUIRED_CHILD_Q3_ONLY_IF_ALL_SIX_COMPONENT_SCORES_ARE_APPLICABLE_AND_SCOREABLE",
+    "caseAggregation": "MEAN_OF_ALL_FIVE_SCOREABLE_PARENT_REPETITIONS_PER_CASE_MODE",
+    "missing": "NULL_NO_REWEIGHT_NO_DROPPING_FAILED_CHILDREN_OR_REPETITIONS",
+    "difficulty": "NORMALIZE_NA_RECOMMEND_SECONDARY_DIAGNOSTIC_ONLY",
+    "comparison": "PAIRED_CASE_MEAN_DELTAS_WITH_LESSON_COMPONENT_CLUSTER_CI_NO_P_VALUES_OR_SUCCESS_THRESHOLD",
+    "pooledWithQ4": false,
+    "inheritsQ4Thresholds": false,
+    "definitionApproval": "PROJECT_RESEARCHER_USER_20261216",
+    "aggregationStatus": "IMPLEMENTATION_SPEC_PENDING_VERIFICATION",
+    "reliability": "RECOMPUTE_HUMAN_JUDGE_Q3_AGREEMENT_ON_EXISTING_PILOT_THEN_MAIN_AUDIT_NO_INHERITED_Q4_ICC",
+    "reliabilityAccepted": false
+  },
+  "providerAmendment": {
+    "hfServedRevisionRequiredForFreeze": false,
+    "hfUnknownRevisionPolicy": "RETAIN_NULL_UNVERIFIED_AND_REPORT_REPRODUCIBILITY_LIMITATION",
+    "waiverScope": "HF_ONLY_NOT_OPENAI_OR_JUDGE",
+    "indexQueryCompatibilityRequired": true,
+    "sameInitialEmbeddingAndIndexAcrossRagModes": true,
+    "fallbackAllowed": false,
+    "approval": "PROJECT_RESEARCHER_USER_20261216"
+  }
 }

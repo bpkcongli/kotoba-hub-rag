@@ -1,0 +1,69 @@
+[
+  {
+    "id": "G-DATA",
+    "status": "PASS",
+    "evidence": "research/datasets/ds-02-v2/acceptance-20261214/decision.json",
+    "blockers": []
+  },
+  {
+    "id": "G-PROVIDER",
+    "status": "PENDING",
+    "evidence": "research/indexing/data-03-v2/rubric-index-manifest.json",
+    "acceptedExceptions": [
+      "HF_SERVED_REVISION_NOT_REQUIRED_FOR_FREEZE_20261216"
+    ],
+    "blockers": [
+      "Kompatibilitas index/query, endpoint/config dan identitas generator/judge untuk freeze masih perlu bukti; pengecualian HF tidak mencakupnya."
+    ]
+  },
+  {
+    "id": "G-RUBRIC",
+    "status": "PENDING",
+    "evidence": "research/experiments/exp-02-v1/analysis-plan.json",
+    "blockers": [
+      "Definisi Q4 primer 80 kasus dan Q3 onboarding terpisah 40 kasus disetujui; agregasi/applicability Q3 serta consumer main belum diverifikasi."
+    ]
+  },
+  {
+    "id": "G-JUDGE",
+    "status": "PENDING",
+    "evidence": "research/evaluation/eval-02-closure-20261213/closure.json",
+    "blockers": [
+      "Keputusan pemakaian enam komponen ICC rendah/12 kelompok NE serta kapasitas manual belum disahkan; satu N/A tidak memerlukan manual.",
+      "Reliabilitas Q3 onboarding perlu dihitung dari rating pilot yang tersedia dan diaudit pada main; penerimaan Q4 tidak diwariskan."
+    ]
+  },
+  {
+    "id": "G-PILOT",
+    "status": "PENDING",
+    "evidence": "research/experiments/exp-01-f4-v2/calibration-final-acceptance-20261212.json",
+    "blockers": [
+      "Policy pilot diterima; effective main config dan bukti penggunaan policy terpilih belum diikat/dry-run."
+    ]
+  },
+  {
+    "id": "G-ANALYSIS",
+    "status": "PENDING",
+    "evidence": "research/experiments/exp-02-v1/analysis-plan.json",
+    "blockers": [
+      "Arah primer kelompok lesson disetujui; pemetaan 11 kelompok tersedia, asumsi independensi/simetri-exchangeability serta effect/CI memerlukan sign-off dan implementasi numerik belum diverifikasi."
+    ]
+  },
+  {
+    "id": "G-RUNTIME",
+    "status": "PENDING",
+    "evidence": "docs/verification/REVIEW-01-fixes-verification.json",
+    "blockers": [
+      "Review/pilot selesai; consumer ini membentuk jadwal offline, runner/evaluator main v2 dan replay/reconciliation end-to-end main belum diverifikasi.",
+      "Environment teramati Node 24.22.1 berbeda dari pin 24.22.3; environment main belum dibekukan/diverifikasi."
+    ]
+  },
+  {
+    "id": "G-FREEZE",
+    "status": "PENDING",
+    "evidence": null,
+    "blockers": [
+      "Sign-off manifest, cohort, scope dan budget main berbayar belum tersedia."
+    ]
+  }
+]

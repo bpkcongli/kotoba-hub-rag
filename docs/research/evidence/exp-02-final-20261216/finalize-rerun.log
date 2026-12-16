@@ -1,0 +1,17 @@
+COMMAND ["/home/user/.nvm/versions/node/v24.22.3/bin/node", "--import", "tsx", "tools/exp-02/finalize.test.ts"]
+✔ Explicit final user approvals retain all-inclusive budget and no outstanding policy decisions (0.872255ms)
+✔ Missing alias/Q3/manual approvals cannot become a technical freeze (2.433794ms)
+✔ Larger budget, omitted charge classes and increased cohort scope are rejected (0.66539ms)
+✔ Environment mismatch, partial approvals, unknown-cost-as-zero policy and topups are rejected (0.514602ms)
+✔ Approved main policy preserves exact pilot settings except main ledger location (4.311578ms)
+✔ Dry-run proof must bind exact cohort, seed, deadline, dataset and plan; counts alone are insufficient (0.564407ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 12.274194
+
+EXIT 0

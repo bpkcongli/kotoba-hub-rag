@@ -1,0 +1,96 @@
+{
+  "schemaVersion": "exp-02-q3-offline-verification-v1",
+  "verifiedAt": "2026-12-16T03:01:21.777518+00:00",
+  "status": "PASS_OFFLINE_PILOT_ANALYSIS_NOT_RESEARCHER_ACCEPTANCE",
+  "node": "v24.22.3",
+  "resultsSha256": "8f4459574de8b5517c9784197a9fbc8e7d720c4465343ed88163630f916431d4",
+  "tests": {
+    "passed": 6,
+    "failed": 0,
+    "skipped": 0
+  },
+  "checks": [
+    {
+      "name": "unit",
+      "command": "/home/user/.nvm/versions/node/v24.22.3/bin/node --import tsx tools/exp-02/q3-agreement.test.ts",
+      "exitCode": 0,
+      "expectedExitCode": 0,
+      "status": "PASS",
+      "log": "unit.log",
+      "logSha256": "accb5860f175c9e1cdaab748f94641ee73d62a21209ff38130eb60aaf77d476f"
+    },
+    {
+      "name": "compute",
+      "command": "/home/user/.nvm/versions/node/v24.22.3/bin/node --import tsx tools/exp-02/q3-agreement.ts /tmp/q3-results-node24-20261216.json",
+      "exitCode": 0,
+      "expectedExitCode": 0,
+      "status": "PASS",
+      "log": "compute.log",
+      "logSha256": "c437a67fb6b439cbe846d99dc36d739bec5fdb1bf3d0c499419662f87498437d"
+    },
+    {
+      "name": "typecheck",
+      "command": "/home/user/.nvm/versions/node/v24.22.3/bin/node node_modules/typescript/bin/tsc -p tools/exp-02/tsconfig.json --noEmit",
+      "exitCode": 0,
+      "expectedExitCode": 0,
+      "status": "PASS",
+      "log": "typecheck.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "lint",
+      "command": "/home/user/.nvm/versions/node/v24.22.3/bin/node node_modules/eslint/bin/eslint.js --config tools/exp-02/eslint.config.mjs tools/exp-02/q3-agreement.ts tools/exp-02/q3-agreement.test.ts",
+      "exitCode": 0,
+      "expectedExitCode": 0,
+      "status": "PASS",
+      "log": "lint.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "format",
+      "command": "/home/user/.nvm/versions/node/v24.22.3/bin/node node_modules/prettier/bin/prettier.cjs --check tools/exp-02/q3-agreement.ts tools/exp-02/q3-agreement.test.ts docs/research/EXP-02-Q3-agreement.md docs/research/EXP-02-freeze-readiness.md",
+      "exitCode": 0,
+      "expectedExitCode": 0,
+      "status": "PASS",
+      "log": "format.log",
+      "logSha256": "17aa973d3f004560237d9a95171210b0671deff23d61628eecf7322ff5938f20"
+    },
+    {
+      "name": "overwrite-refusal",
+      "command": "Same compute command with the existing output: EEXIST expected; output unchanged",
+      "exitCode": 1,
+      "expectedExitCode": 1,
+      "status": "PASS",
+      "log": "overwrite-refusal.log",
+      "logSha256": "daa7175caa3ddd485d95af22d1da32a52d2ce51910c617b536c94ebf2df0f422"
+    },
+    {
+      "name": "numeric-crosscheck",
+      "command": "Python3 fractions.Fraction: read original paired-units, aggregate six components, compute ICC from independent covariance identity, check all source SHA256 and approval flags",
+      "exitCode": 0,
+      "expectedExitCode": 0,
+      "status": "PASS",
+      "log": "numeric-crosscheck.log",
+      "logSha256": "e63ce34126c378450751db90829f570bbc0fe7a084001c45fc6a5a09eabfd825"
+    }
+  ],
+  "independentReview": {
+    "role": "READ_ONLY_AGENT_TECHNICAL_REVIEW_NOT_HUMAN_VALIDATION",
+    "findings": 0,
+    "pointICC": 0.9435385636837951,
+    "method": "VARIANCE_COVARIANCE_IDENTITY",
+    "ciIndependentlyImplemented": false
+  },
+  "testRunnerNote": "Node20 default shell was replaced with pinned Node24.22.3 for final evidence. An isolated node --test attempt stalled and was interrupted; final direct node:test invocation reports six passing tests.",
+  "historicalDataUnchanged": true,
+  "sourceBindingCount": 15,
+  "generatorRuns": 0,
+  "judgeRuns": 0,
+  "providerCalls": 0,
+  "mainAggregationVerified": false,
+  "reliabilityAccepted": false,
+  "experimentFrozen": false,
+  "mainExecutionAuthorized": false,
+  "paidExecutionAuthorized": false,
+  "candidateSnapshotRewritten": false
+}

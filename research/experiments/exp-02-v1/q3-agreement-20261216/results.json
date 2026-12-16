@@ -1,0 +1,4162 @@
+{
+  "schemaVersion": "exp-02-q3-pilot-agreement-v1",
+  "task": "EXP-02",
+  "status": "COMPUTED_AWAITING_RESEARCHER_ACCEPTANCE",
+  "instrument": "eval-02-v2",
+  "runtime": {
+    "node": "v24.22.3"
+  },
+  "pilot": {
+    "cases": 8,
+    "modes": 3,
+    "repetitions": 1,
+    "scheduledParents": 24,
+    "scheduledChildren": 48
+  },
+  "provenance": {
+    "human": "ADR",
+    "humanExposedToV1JudgeScores": true,
+    "humanFrozenBeforeV2JudgeExecution": true,
+    "independentHumanValidation": false,
+    "replayStatus": "PASS_COHORT_SPECIFIC_FULL_CHAIN_REPLAY",
+    "replaySessions": 87,
+    "replayIdentical": [
+      "judge-import",
+      "paired-units",
+      "analysis except recordedAt"
+    ],
+    "bindings": {
+      "artifacts/eval-02/eval02b-v2-calibration-report-20261213/paired-units.json": "628190da6d94314f6149e0782321461912fc0c85a011ed1389eab5263dcc2d8d",
+      "research/evaluation/eval-02-v2/execution-20261213/manifest.json": "a0510fb8064e02930c30140e28808b6cc687a8f60389255acc74efeddf29cecd",
+      "artifacts/eval-02/eval02b-v2-calibration-report-20261213/analysis.json": "c7275681cf6d0a1791782f7c7f5154bebacbfcde5d63e6436a5ddad798bf755c",
+      "artifacts/eval-02/eval02b-v2-calibration-report-20261213/judge-import.json": "a4b75cca9bc1ee15f48fc325f59e98f3248c043d141b268666641176e7dd236b",
+      "artifacts/eval-02/eval02b-v2-human-frozen-final-20261213/freeze.json": "dc9a8d94f835a40aba2eab4d09228a6aaef26b460f7fa26a5fc843a20b86baa3",
+      "artifacts/eval-02/eval02b-v2-human-frozen-final-20261213/rating-sheet.json": "0354c05f24f4a5a3c7288476683bdd3a60f97e0f6ec5f186778d1b833fbbc00a",
+      "research/evaluation/eval-02-v2/protocol.json": "d2bf91b95d8cd3b60bb4ed018b77292d293c6734af1646daa4bb561d30cc34f4",
+      "research/evaluation/eval-02-v2/acceptance-20261213/decision.json": "42a4b034a12b2e8df17913bd8b19d3674986895b6d7bd1111efe97d2fa870280",
+      "docs/research/RES-03-exp-02-amendment.md": "5f300346f848315d1dc11b0bc4775b8e67d6f8e2116148f7499edd8f1562a3fe",
+      "tools/exp-02/q3-agreement.ts": "8bfcc9c63481da05c97f5cef0802af16be7020a355d04efe3cc91f62e692b819",
+      "tools/exp-02/q3-agreement.test.ts": "f37a2b92a231efea0d35800c3d9ea3adcb56e5aaf38dd08747795dd94d071bee",
+      "tools/eval-02/icc.ts": "f69f1e2f6edb8ed8e6e4c18c51e31fd54d359b67fc5d289812ee6c3c9a4708bf",
+      "tools/eval-02/replay-v2.ts": "0ce06db38661a0f37d331ad2c80d4cd03d325fa352b3f198db428df0f2dba57d",
+      "tools/eval-01/quality.ts": "98cac9d7446de95246b507db9131a3c0b83d36f3af39c74e04bb2a7b0dabe2c1",
+      "tools/eval-01/metric.ts": "792325e756ff46b7fc860dd57eadcbb94eaf07a97b55a7b566882dd9ddf5ae7f"
+    }
+  },
+  "newExecution": {
+    "generatorRuns": 0,
+    "judgeRuns": 0,
+    "providerCalls": 0
+  },
+  "metric": "Q3_ONBOARDING",
+  "formula": "MEAN(Q3_NORMALIZE,Q3_RECOMMEND); EACH_CHILD_MEAN_OF_THREE_REQUIRED_COMPONENTS",
+  "completePairRule": "ALL_SIX_COMPONENTS_OK_PER_RATER_BOTH_RATERS_REQUIRED",
+  "scheduledChildSlots": 48,
+  "observedChildSlots": 48,
+  "parent": {
+    "rows": [
+      {
+        "unitId": "05a09cc10a868ccc803ddcaa96edd74006509369a6f36209323e0f7e3e91ee88",
+        "caseId": "pilot-023",
+        "mode": "SINGLE_STAGE",
+        "repetition": 1,
+        "stratum": "ONBOARDING/EXTREME",
+        "human": {
+          "status": "OK",
+          "value": 0.9666666666666666,
+          "numerator": null,
+          "denominator": null,
+          "reason": null
+        },
+        "judge": {
+          "status": "OK",
+          "value": 0.9666666666666666,
+          "numerator": null,
+          "denominator": null,
+          "reason": null
+        }
+      },
+      {
+        "unitId": "37205347b80048a76d90b818fc0be287dce231582d4a844c11ae65d5baf10eb7",
+        "caseId": "pilot-024",
+        "mode": "LLM_ONLY",
+        "repetition": 1,
+        "stratum": "ONBOARDING/EXTREME",
+        "human": {
+          "status": "NOT_APPLICABLE",
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "reason": "Q3_REQUIRED_CHILD_UNAVAILABLE"
+        },
+        "judge": {
+          "status": "NOT_APPLICABLE",
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "reason": "Q3_REQUIRED_CHILD_UNAVAILABLE"
+        }
+      },
+      {
+        "unitId": "3e08eed9106bd61fb0cd5a907d9fb2d74fae145cb6b4045feb7f49b29b98a83a",
+        "caseId": "pilot-017",
+        "mode": "ADAPTIVE",
+        "repetition": 1,
+        "stratum": "ONBOARDING/SIMPLE",
+        "human": {
+          "status": "OK",
+          "value": 0.9444444444444444,
+          "numerator": null,
+          "denominator": null,
+          "reason": null
+        },
+        "judge": {
+          "status": "OK",
+          "value": 0.9444444444444444,
+          "numerator": null,
+          "denominator": null,
+          "reason": null
+        }
+      },
+      {
+        "unitId": "488cc0833b7522d0cd6833743c02c90ec7da8d77a6f4a79d8518b03ce1ecb505",
+        "caseId": "pilot-020",
+        "mode": "LLM_ONLY",
+        "repetition": 1,
+        "stratum": "ONBOARDING/COMPLEX",
+        "human": {
+          "status": "OK",
+          "value": 0.9666666666666666,
+          "numerator": null,
+          "denominator": null,
+          "reason": null
+        },
+        "judge": {
+          "status": "OK",
+          "value": 0.9666666666666666,
+          "numerator": null,
+          "denominator": null,
+          "reason": null
+        }
+      },
+      {
+        "unitId": "541972910953a3faaf920871bf3e5a879ea3340c2c4c294a590d322e51ca03ce",
+        "caseId": "pilot-017",
+        "mode": "SINGLE_STAGE",
+        "repetition": 1,
+        "stratum": "ONBOARDING/SIMPLE",
+        "human": {
+          "status": "OK",
+          "value": 0.9444444444444444,
+          "numerator": null,
+          "denominator": null,
+          "reason": null
+        },
+        "judge": {
+          "status": "OK",
+          "value": 0.9444444444444444,
+          "numerator": null,
+          "denominator": null,
+          "reason": null
+        }
+      },
+      {
+        "unitId": "5a8a01fe1a512c97147e70f9644029adabf2ccfb23bcf0c48f24525c28476bfd",
+        "caseId": "pilot-021",
+        "mode": "LLM_ONLY",
+        "repetition": 1,
+        "stratum": "ONBOARDING/AMBIGUOUS",
+        "human": {
+          "status": "OK",
+          "value": 0.7916666666666666,
+          "numerator": null,
+          "denominator": null,
+          "reason": null
+        },
+        "judge": {
+          "status": "OK",
+          "value": 0.7916666666666666,
+          "numerator": null,
+          "denominator": null,
+          "reason": null
+        }
+      },
+      {
+        "unitId": "627c1a2443896a92bf1989c00c5d1aeb0517da459316c3adfaf89dd47aa1049b",
+        "caseId": "pilot-020",
+        "mode": "SINGLE_STAGE",
+        "repetition": 1,
+        "stratum": "ONBOARDING/COMPLEX",
+        "human": {
+          "status": "OK",
+          "value": 0.9666666666666666,
+          "numerator": null,
+          "denominator": null,
+          "reason": null
+        },
+        "judge": {
+          "status": "OK",
+          "value": 0.9666666666666666,
+          "numerator": null,
+          "denominator": null,
+          "reason": null
+        }
+      },
+      {
+        "unitId": "77e0c394074129284e98340aa160fe1beffcaef066ef8434dcdea1dca7722b65",
+        "caseId": "pilot-017",
+        "mode": "LLM_ONLY",
+        "repetition": 1,
+        "stratum": "ONBOARDING/SIMPLE",
+        "human": {
+          "status": "OK",
+          "value": 0.7777777777777777,
+          "numerator": null,
+          "denominator": null,
+          "reason": null
+        },
+        "judge": {
+          "status": "OK",
+          "value": 0.7777777777777777,
+          "numerator": null,
+          "denominator": null,
+          "reason": null
+        }
+      },
+      {
+        "unitId": "871981e66797e12c6be1273c239fc66a3e8cfca89e4cf270081520cd97dbb5a4",
+        "caseId": "pilot-020",
+        "mode": "ADAPTIVE",
+        "repetition": 1,
+        "stratum": "ONBOARDING/COMPLEX",
+        "human": {
+          "status": "OK",
+          "value": 0.9444444444444444,
+          "numerator": null,
+          "denominator": null,
+          "reason": null
+        },
+        "judge": {
+          "status": "OK",
+          "value": 0.7777777777777777,
+          "numerator": null,
+          "denominator": null,
+          "reason": null
+        }
+      },
+      {
+        "unitId": "8c98237423c42684443a2953ec2db5d89a85e9c101854d0b202a45a964ffee8a",
+        "caseId": "pilot-019",
+        "mode": "ADAPTIVE",
+        "repetition": 1,
+        "stratum": "ONBOARDING/COMPLEX",
+        "human": {
+          "status": "OK",
+          "value": 0.9666666666666666,
+          "numerator": null,
+          "denominator": null,
+          "reason": null
+        },
+        "judge": {
+          "status": "NOT_EVALUABLE",
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "reason": "Q3_REQUIRED_CHILD_UNAVAILABLE"
+        }
+      },
+      {
+        "unitId": "905557ad7f0ac35f6d2f0f204ed45f5047e466f833af9ff5b23b1a8e14077be4",
+        "caseId": "pilot-022",
+        "mode": "SINGLE_STAGE",
+        "repetition": 1,
+        "stratum": "ONBOARDING/AMBIGUOUS",
+        "human": {
+          "status": "OK",
+          "value": 0.4583333333333333,
+          "numerator": null,
+          "denominator": null,
+          "reason": null
+        },
+        "judge": {
+          "status": "OK",
+          "value": 0.4583333333333333,
+          "numerator": null,
+          "denominator": null,
+          "reason": null
+        }
+      },
+      {
+        "unitId": "936928dec1a52c7a1400b8032d44dea659b656acb53b540bdc42530c96088da8",
+        "caseId": "pilot-022",
+        "mode": "LLM_ONLY",
+        "repetition": 1,
+        "stratum": "ONBOARDING/AMBIGUOUS",
+        "human": {
+          "status": "NOT_EVALUABLE",
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "reason": "Q3_REQUIRED_CHILD_UNAVAILABLE"
+        },
+        "judge": {
+          "status": "NOT_EVALUABLE",
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "reason": "Q3_REQUIRED_CHILD_UNAVAILABLE"
+        }
+      },
+      {
+        "unitId": "9376503d46533681431ff040cee97e5d61a8f48269b80823be6813cf0abbbdcb",
+        "caseId": "pilot-018",
+        "mode": "ADAPTIVE",
+        "repetition": 1,
+        "stratum": "ONBOARDING/SIMPLE",
+        "human": {
+          "status": "OK",
+          "value": 0.9444444444444444,
+          "numerator": null,
+          "denominator": null,
+          "reason": null
+        },
+        "judge": {
+          "status": "OK",
+          "value": 0.9444444444444444,
+          "numerator": null,
+          "denominator": null,
+          "reason": null
+        }
+      },
+      {
+        "unitId": "972095107bcd70853466f6e70c26ee62a7297509c436378a9bff3e086516c703",
+        "caseId": "pilot-022",
+        "mode": "ADAPTIVE",
+        "repetition": 1,
+        "stratum": "ONBOARDING/AMBIGUOUS",
+        "human": {
+          "status": "OK",
+          "value": 0.4583333333333333,
+          "numerator": null,
+          "denominator": null,
+          "reason": null
+        },
+        "judge": {
+          "status": "OK",
+          "value": 0.4583333333333333,
+          "numerator": null,
+          "denominator": null,
+          "reason": null
+        }
+      },
+      {
+        "unitId": "982b07eceedc17c0f3fa048449aab2915e01e334cf3882e8697383193c050382",
+        "caseId": "pilot-024",
+        "mode": "ADAPTIVE",
+        "repetition": 1,
+        "stratum": "ONBOARDING/EXTREME",
+        "human": {
+          "status": "NOT_APPLICABLE",
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "reason": "Q3_REQUIRED_CHILD_UNAVAILABLE"
+        },
+        "judge": {
+          "status": "NOT_APPLICABLE",
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "reason": "Q3_REQUIRED_CHILD_UNAVAILABLE"
+        }
+      },
+      {
+        "unitId": "9e1bcdae56a5329da89c22af6a35b7ab13cb50bf6fd601157f5ca02aab2825f6",
+        "caseId": "pilot-019",
+        "mode": "SINGLE_STAGE",
+        "repetition": 1,
+        "stratum": "ONBOARDING/COMPLEX",
+        "human": {
+          "status": "OK",
+          "value": 0.9666666666666666,
+          "numerator": null,
+          "denominator": null,
+          "reason": null
+        },
+        "judge": {
+          "status": "OK",
+          "value": 0.9666666666666666,
+          "numerator": null,
+          "denominator": null,
+          "reason": null
+        }
+      },
+      {
+        "unitId": "acff4ae63e282b1aeb676cdb0e8175cc5d835634947dccfc74d08b48d2fdb564",
+        "caseId": "pilot-023",
+        "mode": "ADAPTIVE",
+        "repetition": 1,
+        "stratum": "ONBOARDING/EXTREME",
+        "human": {
+          "status": "OK",
+          "value": 0.9666666666666666,
+          "numerator": null,
+          "denominator": null,
+          "reason": null
+        },
+        "judge": {
+          "status": "OK",
+          "value": 0.9666666666666666,
+          "numerator": null,
+          "denominator": null,
+          "reason": null
+        }
+      },
+      {
+        "unitId": "c98160f55c255e5c401b921f3d2de0f3308ac7f90e4a2f54eda90ba39c430abd",
+        "caseId": "pilot-018",
+        "mode": "LLM_ONLY",
+        "repetition": 1,
+        "stratum": "ONBOARDING/SIMPLE",
+        "human": {
+          "status": "OK",
+          "value": 0.9444444444444444,
+          "numerator": null,
+          "denominator": null,
+          "reason": null
+        },
+        "judge": {
+          "status": "OK",
+          "value": 0.9444444444444444,
+          "numerator": null,
+          "denominator": null,
+          "reason": null
+        }
+      },
+      {
+        "unitId": "ce2a470fa84af954bf2d6c8d519389bccbb54a26d4c70c2c982b4ea357c733e4",
+        "caseId": "pilot-021",
+        "mode": "SINGLE_STAGE",
+        "repetition": 1,
+        "stratum": "ONBOARDING/AMBIGUOUS",
+        "human": {
+          "status": "OK",
+          "value": 0.9583333333333333,
+          "numerator": null,
+          "denominator": null,
+          "reason": null
+        },
+        "judge": {
+          "status": "OK",
+          "value": 0.9583333333333333,
+          "numerator": null,
+          "denominator": null,
+          "reason": null
+        }
+      },
+      {
+        "unitId": "d71e9999667e44a8f4ffad01cef73367de8f3cc5a6ddc03ae99d5c88adb69fe5",
+        "caseId": "pilot-023",
+        "mode": "LLM_ONLY",
+        "repetition": 1,
+        "stratum": "ONBOARDING/EXTREME",
+        "human": {
+          "status": "OK",
+          "value": 0.9666666666666666,
+          "numerator": null,
+          "denominator": null,
+          "reason": null
+        },
+        "judge": {
+          "status": "OK",
+          "value": 0.9666666666666666,
+          "numerator": null,
+          "denominator": null,
+          "reason": null
+        }
+      },
+      {
+        "unitId": "deb3ba88fd242d531e51722d0354d484664ae4edbdd4b3e707b96072e2933a04",
+        "caseId": "pilot-019",
+        "mode": "LLM_ONLY",
+        "repetition": 1,
+        "stratum": "ONBOARDING/COMPLEX",
+        "human": {
+          "status": "OK",
+          "value": 0.9666666666666666,
+          "numerator": null,
+          "denominator": null,
+          "reason": null
+        },
+        "judge": {
+          "status": "OK",
+          "value": 0.7999999999999999,
+          "numerator": null,
+          "denominator": null,
+          "reason": null
+        }
+      },
+      {
+        "unitId": "df2549d221cbd601d74071343f4882921dd6665bd67a69345b12eca6b5387c95",
+        "caseId": "pilot-021",
+        "mode": "ADAPTIVE",
+        "repetition": 1,
+        "stratum": "ONBOARDING/AMBIGUOUS",
+        "human": {
+          "status": "OK",
+          "value": 0.9583333333333333,
+          "numerator": null,
+          "denominator": null,
+          "reason": null
+        },
+        "judge": {
+          "status": "OK",
+          "value": 0.9583333333333333,
+          "numerator": null,
+          "denominator": null,
+          "reason": null
+        }
+      },
+      {
+        "unitId": "e8a516a71fe0bd20f928c14ddd08702c9f20866bb6ada15071f167f212537807",
+        "caseId": "pilot-024",
+        "mode": "SINGLE_STAGE",
+        "repetition": 1,
+        "stratum": "ONBOARDING/EXTREME",
+        "human": {
+          "status": "NOT_APPLICABLE",
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "reason": "Q3_REQUIRED_CHILD_UNAVAILABLE"
+        },
+        "judge": {
+          "status": "NOT_APPLICABLE",
+          "value": null,
+          "numerator": null,
+          "denominator": null,
+          "reason": "Q3_REQUIRED_CHILD_UNAVAILABLE"
+        }
+      },
+      {
+        "unitId": "fcd7aed1c7ae73ade251f53eef14bbaba9510d13d1217fb123569721ec309acb",
+        "caseId": "pilot-018",
+        "mode": "SINGLE_STAGE",
+        "repetition": 1,
+        "stratum": "ONBOARDING/SIMPLE",
+        "human": {
+          "status": "OK",
+          "value": 0.9444444444444444,
+          "numerator": null,
+          "denominator": null,
+          "reason": null
+        },
+        "judge": {
+          "status": "OK",
+          "value": 0.9444444444444444,
+          "numerator": null,
+          "denominator": null,
+          "reason": null
+        }
+      }
+    ],
+    "agreement": {
+      "form": "TWO_WAY_MIXED_ABSOLUTE_AGREEMENT_SINGLE_ICC_A1",
+      "point": {
+        "value": 0.9435385636837951,
+        "reason": null,
+        "meanSquares": {
+          "rows": 0.05024393545592375,
+          "columns": 0.0029239766081871157,
+          "error": 0.0013807667316439254
+        }
+      },
+      "scheduledUnits": 24,
+      "completePairs": 19,
+      "excludedUnits": 5,
+      "cases": 8,
+      "completeCases": 7,
+      "missing": {
+        "human": 4,
+        "judge": 5,
+        "notApplicable": 3,
+        "notEvaluable": 2
+      },
+      "meanJudgeMinusHuman": -0.01754385964912281,
+      "meanAbsoluteDifference": 0.01754385964912281,
+      "bootstrap": {
+        "method": "STRATIFIED_CASE_CLUSTER_PERCENTILE_TYPE7",
+        "seed": "eval-02-v1-icc-bootstrap-proposed-20261130",
+        "requested": 10000,
+        "attempted": 10000,
+        "valid": 10000,
+        "undefined": 0,
+        "confidence": 0.95,
+        "interval": [
+          0.6267772511848339,
+          0.9669642939076651
+        ],
+        "reason": null
+      },
+      "pointMeetsThreshold": true,
+      "finalCalibrationApproved": false
+    }
+  },
+  "children": [
+    {
+      "operation": "normalize",
+      "rows": [
+        {
+          "unitId": "05a09cc10a868ccc803ddcaa96edd74006509369a6f36209323e0f7e3e91ee88/normalize",
+          "reviewId": "05a09cc10a868ccc803ddcaa96edd74006509369a6f36209323e0f7e3e91ee88",
+          "caseId": "pilot-023",
+          "mode": "SINGLE_STAGE",
+          "repetition": 1,
+          "stratum": "ONBOARDING/EXTREME",
+          "operation": "normalize",
+          "outcome": "DOMAIN_VALID_SUCCESS",
+          "sourceComponents": {
+            "human": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": 4,
+                "denominator": 4,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            },
+            "judge": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": 4,
+                "denominator": 4,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            }
+          },
+          "human": {
+            "status": "OK",
+            "value": 1,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          },
+          "judge": {
+            "status": "OK",
+            "value": 1,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          }
+        },
+        {
+          "unitId": "37205347b80048a76d90b818fc0be287dce231582d4a844c11ae65d5baf10eb7/normalize",
+          "reviewId": "37205347b80048a76d90b818fc0be287dce231582d4a844c11ae65d5baf10eb7",
+          "caseId": "pilot-024",
+          "mode": "LLM_ONLY",
+          "repetition": 1,
+          "stratum": "ONBOARDING/EXTREME",
+          "operation": "normalize",
+          "outcome": "EXPECTED_REJECTION",
+          "sourceComponents": {
+            "human": {
+              "faithfulness": {
+                "status": "NOT_APPLICABLE",
+                "value": null,
+                "numerator": null,
+                "denominator": null,
+                "reason": "EXPECTED_REJECTION_NO_DOMAIN_OUTPUT"
+              },
+              "answer_correctness": {
+                "status": "NOT_APPLICABLE",
+                "value": null,
+                "numerator": null,
+                "denominator": null,
+                "reason": "EXPECTED_REJECTION_NO_DOMAIN_OUTPUT"
+              },
+              "target_skill_adherence": {
+                "status": "NOT_APPLICABLE",
+                "value": null,
+                "numerator": null,
+                "denominator": null,
+                "reason": "EXPECTED_REJECTION_NO_DOMAIN_OUTPUT"
+              }
+            },
+            "judge": {
+              "faithfulness": {
+                "status": "NOT_APPLICABLE",
+                "value": null,
+                "numerator": null,
+                "denominator": null,
+                "reason": "EXPECTED_REJECTION"
+              },
+              "answer_correctness": {
+                "status": "NOT_APPLICABLE",
+                "value": null,
+                "numerator": null,
+                "denominator": null,
+                "reason": "EXPECTED_REJECTION"
+              },
+              "target_skill_adherence": {
+                "status": "NOT_APPLICABLE",
+                "value": null,
+                "numerator": null,
+                "denominator": null,
+                "reason": "EXPECTED_REJECTION"
+              }
+            }
+          },
+          "human": {
+            "status": "NOT_APPLICABLE",
+            "value": null,
+            "numerator": null,
+            "denominator": null,
+            "reason": "Q3_COMPONENT_UNAVAILABLE"
+          },
+          "judge": {
+            "status": "NOT_APPLICABLE",
+            "value": null,
+            "numerator": null,
+            "denominator": null,
+            "reason": "Q3_COMPONENT_UNAVAILABLE"
+          }
+        },
+        {
+          "unitId": "3e08eed9106bd61fb0cd5a907d9fb2d74fae145cb6b4045feb7f49b29b98a83a/normalize",
+          "reviewId": "3e08eed9106bd61fb0cd5a907d9fb2d74fae145cb6b4045feb7f49b29b98a83a",
+          "caseId": "pilot-017",
+          "mode": "ADAPTIVE",
+          "repetition": 1,
+          "stratum": "ONBOARDING/SIMPLE",
+          "operation": "normalize",
+          "outcome": "DOMAIN_VALID_SUCCESS",
+          "sourceComponents": {
+            "human": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": 2,
+                "denominator": 2,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            },
+            "judge": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": 2,
+                "denominator": 2,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            }
+          },
+          "human": {
+            "status": "OK",
+            "value": 1,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          },
+          "judge": {
+            "status": "OK",
+            "value": 1,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          }
+        },
+        {
+          "unitId": "488cc0833b7522d0cd6833743c02c90ec7da8d77a6f4a79d8518b03ce1ecb505/normalize",
+          "reviewId": "488cc0833b7522d0cd6833743c02c90ec7da8d77a6f4a79d8518b03ce1ecb505",
+          "caseId": "pilot-020",
+          "mode": "LLM_ONLY",
+          "repetition": 1,
+          "stratum": "ONBOARDING/COMPLEX",
+          "operation": "normalize",
+          "outcome": "DOMAIN_VALID_SUCCESS",
+          "sourceComponents": {
+            "human": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": 6,
+                "denominator": 6,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            },
+            "judge": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": 6,
+                "denominator": 6,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            }
+          },
+          "human": {
+            "status": "OK",
+            "value": 1,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          },
+          "judge": {
+            "status": "OK",
+            "value": 1,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          }
+        },
+        {
+          "unitId": "541972910953a3faaf920871bf3e5a879ea3340c2c4c294a590d322e51ca03ce/normalize",
+          "reviewId": "541972910953a3faaf920871bf3e5a879ea3340c2c4c294a590d322e51ca03ce",
+          "caseId": "pilot-017",
+          "mode": "SINGLE_STAGE",
+          "repetition": 1,
+          "stratum": "ONBOARDING/SIMPLE",
+          "operation": "normalize",
+          "outcome": "DOMAIN_VALID_SUCCESS",
+          "sourceComponents": {
+            "human": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": 2,
+                "denominator": 2,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            },
+            "judge": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": 2,
+                "denominator": 2,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            }
+          },
+          "human": {
+            "status": "OK",
+            "value": 1,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          },
+          "judge": {
+            "status": "OK",
+            "value": 1,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          }
+        },
+        {
+          "unitId": "5a8a01fe1a512c97147e70f9644029adabf2ccfb23bcf0c48f24525c28476bfd/normalize",
+          "reviewId": "5a8a01fe1a512c97147e70f9644029adabf2ccfb23bcf0c48f24525c28476bfd",
+          "caseId": "pilot-021",
+          "mode": "LLM_ONLY",
+          "repetition": 1,
+          "stratum": "ONBOARDING/AMBIGUOUS",
+          "operation": "normalize",
+          "outcome": "DOMAIN_VALID_SUCCESS",
+          "sourceComponents": {
+            "human": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 0,
+                "numerator": 0,
+                "denominator": 2,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            },
+            "judge": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 0,
+                "numerator": 0,
+                "denominator": 2,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            }
+          },
+          "human": {
+            "status": "OK",
+            "value": 0.6666666666666666,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          },
+          "judge": {
+            "status": "OK",
+            "value": 0.6666666666666666,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          }
+        },
+        {
+          "unitId": "627c1a2443896a92bf1989c00c5d1aeb0517da459316c3adfaf89dd47aa1049b/normalize",
+          "reviewId": "627c1a2443896a92bf1989c00c5d1aeb0517da459316c3adfaf89dd47aa1049b",
+          "caseId": "pilot-020",
+          "mode": "SINGLE_STAGE",
+          "repetition": 1,
+          "stratum": "ONBOARDING/COMPLEX",
+          "operation": "normalize",
+          "outcome": "DOMAIN_VALID_SUCCESS",
+          "sourceComponents": {
+            "human": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": 6,
+                "denominator": 6,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            },
+            "judge": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": 6,
+                "denominator": 6,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            }
+          },
+          "human": {
+            "status": "OK",
+            "value": 1,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          },
+          "judge": {
+            "status": "OK",
+            "value": 1,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          }
+        },
+        {
+          "unitId": "77e0c394074129284e98340aa160fe1beffcaef066ef8434dcdea1dca7722b65/normalize",
+          "reviewId": "77e0c394074129284e98340aa160fe1beffcaef066ef8434dcdea1dca7722b65",
+          "caseId": "pilot-017",
+          "mode": "LLM_ONLY",
+          "repetition": 1,
+          "stratum": "ONBOARDING/SIMPLE",
+          "operation": "normalize",
+          "outcome": "DOMAIN_VALID_SUCCESS",
+          "sourceComponents": {
+            "human": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 0,
+                "numerator": 0,
+                "denominator": 2,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            },
+            "judge": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 0,
+                "numerator": 0,
+                "denominator": 2,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            }
+          },
+          "human": {
+            "status": "OK",
+            "value": 0.6666666666666666,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          },
+          "judge": {
+            "status": "OK",
+            "value": 0.6666666666666666,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          }
+        },
+        {
+          "unitId": "871981e66797e12c6be1273c239fc66a3e8cfca89e4cf270081520cd97dbb5a4/normalize",
+          "reviewId": "871981e66797e12c6be1273c239fc66a3e8cfca89e4cf270081520cd97dbb5a4",
+          "caseId": "pilot-020",
+          "mode": "ADAPTIVE",
+          "repetition": 1,
+          "stratum": "ONBOARDING/COMPLEX",
+          "operation": "normalize",
+          "outcome": "DOMAIN_VALID_SUCCESS",
+          "sourceComponents": {
+            "human": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": 6,
+                "denominator": 6,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            },
+            "judge": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 0.5,
+                "numerator": 3,
+                "denominator": 6,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 0.5,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            }
+          },
+          "human": {
+            "status": "OK",
+            "value": 1,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          },
+          "judge": {
+            "status": "OK",
+            "value": 0.6666666666666666,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          }
+        },
+        {
+          "unitId": "8c98237423c42684443a2953ec2db5d89a85e9c101854d0b202a45a964ffee8a/normalize",
+          "reviewId": "8c98237423c42684443a2953ec2db5d89a85e9c101854d0b202a45a964ffee8a",
+          "caseId": "pilot-019",
+          "mode": "ADAPTIVE",
+          "repetition": 1,
+          "stratum": "ONBOARDING/COMPLEX",
+          "operation": "normalize",
+          "outcome": "DOMAIN_VALID_SUCCESS",
+          "sourceComponents": {
+            "human": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": 6,
+                "denominator": 6,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            },
+            "judge": {
+              "faithfulness": {
+                "status": "NOT_EVALUABLE",
+                "value": null,
+                "numerator": null,
+                "denominator": null,
+                "reason": "JUDGE_INVALID_RESPONSE"
+              },
+              "answer_correctness": {
+                "status": "NOT_EVALUABLE",
+                "value": null,
+                "numerator": null,
+                "denominator": null,
+                "reason": "JUDGE_INVALID_RESPONSE"
+              },
+              "target_skill_adherence": {
+                "status": "NOT_EVALUABLE",
+                "value": null,
+                "numerator": null,
+                "denominator": null,
+                "reason": "JUDGE_INVALID_RESPONSE"
+              }
+            }
+          },
+          "human": {
+            "status": "OK",
+            "value": 1,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          },
+          "judge": {
+            "status": "NOT_EVALUABLE",
+            "value": null,
+            "numerator": null,
+            "denominator": null,
+            "reason": "Q3_COMPONENT_UNAVAILABLE"
+          }
+        },
+        {
+          "unitId": "905557ad7f0ac35f6d2f0f204ed45f5047e466f833af9ff5b23b1a8e14077be4/normalize",
+          "reviewId": "905557ad7f0ac35f6d2f0f204ed45f5047e466f833af9ff5b23b1a8e14077be4",
+          "caseId": "pilot-022",
+          "mode": "SINGLE_STAGE",
+          "repetition": 1,
+          "stratum": "ONBOARDING/AMBIGUOUS",
+          "operation": "normalize",
+          "outcome": "DOMAIN_VALID_SUCCESS",
+          "sourceComponents": {
+            "human": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 0,
+                "numerator": 0,
+                "denominator": 4,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 0,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 0,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            },
+            "judge": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 0,
+                "numerator": 0,
+                "denominator": 4,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 0,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 0,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            }
+          },
+          "human": {
+            "status": "OK",
+            "value": 0,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          },
+          "judge": {
+            "status": "OK",
+            "value": 0,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          }
+        },
+        {
+          "unitId": "936928dec1a52c7a1400b8032d44dea659b656acb53b540bdc42530c96088da8/normalize",
+          "reviewId": "936928dec1a52c7a1400b8032d44dea659b656acb53b540bdc42530c96088da8",
+          "caseId": "pilot-022",
+          "mode": "LLM_ONLY",
+          "repetition": 1,
+          "stratum": "ONBOARDING/AMBIGUOUS",
+          "operation": "normalize",
+          "outcome": "DOMAIN_VALID_SUCCESS",
+          "sourceComponents": {
+            "human": {
+              "faithfulness": {
+                "status": "NOT_EVALUABLE",
+                "value": null,
+                "numerator": 0,
+                "denominator": 0,
+                "reason": "NO_VERIFIABLE_CLAIMS"
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            },
+            "judge": {
+              "faithfulness": {
+                "status": "NOT_EVALUABLE",
+                "value": null,
+                "numerator": 0,
+                "denominator": 0,
+                "reason": "NO_VERIFIABLE_CLAIMS"
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            }
+          },
+          "human": {
+            "status": "NOT_EVALUABLE",
+            "value": null,
+            "numerator": null,
+            "denominator": null,
+            "reason": "Q3_COMPONENT_UNAVAILABLE"
+          },
+          "judge": {
+            "status": "NOT_EVALUABLE",
+            "value": null,
+            "numerator": null,
+            "denominator": null,
+            "reason": "Q3_COMPONENT_UNAVAILABLE"
+          }
+        },
+        {
+          "unitId": "9376503d46533681431ff040cee97e5d61a8f48269b80823be6813cf0abbbdcb/normalize",
+          "reviewId": "9376503d46533681431ff040cee97e5d61a8f48269b80823be6813cf0abbbdcb",
+          "caseId": "pilot-018",
+          "mode": "ADAPTIVE",
+          "repetition": 1,
+          "stratum": "ONBOARDING/SIMPLE",
+          "operation": "normalize",
+          "outcome": "DOMAIN_VALID_SUCCESS",
+          "sourceComponents": {
+            "human": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": 2,
+                "denominator": 2,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            },
+            "judge": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": 2,
+                "denominator": 2,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            }
+          },
+          "human": {
+            "status": "OK",
+            "value": 1,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          },
+          "judge": {
+            "status": "OK",
+            "value": 1,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          }
+        },
+        {
+          "unitId": "972095107bcd70853466f6e70c26ee62a7297509c436378a9bff3e086516c703/normalize",
+          "reviewId": "972095107bcd70853466f6e70c26ee62a7297509c436378a9bff3e086516c703",
+          "caseId": "pilot-022",
+          "mode": "ADAPTIVE",
+          "repetition": 1,
+          "stratum": "ONBOARDING/AMBIGUOUS",
+          "operation": "normalize",
+          "outcome": "DOMAIN_VALID_SUCCESS",
+          "sourceComponents": {
+            "human": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 0,
+                "numerator": 0,
+                "denominator": 4,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 0,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 0,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            },
+            "judge": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 0,
+                "numerator": 0,
+                "denominator": 4,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 0,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 0,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            }
+          },
+          "human": {
+            "status": "OK",
+            "value": 0,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          },
+          "judge": {
+            "status": "OK",
+            "value": 0,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          }
+        },
+        {
+          "unitId": "982b07eceedc17c0f3fa048449aab2915e01e334cf3882e8697383193c050382/normalize",
+          "reviewId": "982b07eceedc17c0f3fa048449aab2915e01e334cf3882e8697383193c050382",
+          "caseId": "pilot-024",
+          "mode": "ADAPTIVE",
+          "repetition": 1,
+          "stratum": "ONBOARDING/EXTREME",
+          "operation": "normalize",
+          "outcome": "EXPECTED_REJECTION",
+          "sourceComponents": {
+            "human": {
+              "faithfulness": {
+                "status": "NOT_APPLICABLE",
+                "value": null,
+                "numerator": null,
+                "denominator": null,
+                "reason": "EXPECTED_REJECTION_NO_DOMAIN_OUTPUT"
+              },
+              "answer_correctness": {
+                "status": "NOT_APPLICABLE",
+                "value": null,
+                "numerator": null,
+                "denominator": null,
+                "reason": "EXPECTED_REJECTION_NO_DOMAIN_OUTPUT"
+              },
+              "target_skill_adherence": {
+                "status": "NOT_APPLICABLE",
+                "value": null,
+                "numerator": null,
+                "denominator": null,
+                "reason": "EXPECTED_REJECTION_NO_DOMAIN_OUTPUT"
+              }
+            },
+            "judge": {
+              "faithfulness": {
+                "status": "NOT_APPLICABLE",
+                "value": null,
+                "numerator": null,
+                "denominator": null,
+                "reason": "EXPECTED_REJECTION"
+              },
+              "answer_correctness": {
+                "status": "NOT_APPLICABLE",
+                "value": null,
+                "numerator": null,
+                "denominator": null,
+                "reason": "EXPECTED_REJECTION"
+              },
+              "target_skill_adherence": {
+                "status": "NOT_APPLICABLE",
+                "value": null,
+                "numerator": null,
+                "denominator": null,
+                "reason": "EXPECTED_REJECTION"
+              }
+            }
+          },
+          "human": {
+            "status": "NOT_APPLICABLE",
+            "value": null,
+            "numerator": null,
+            "denominator": null,
+            "reason": "Q3_COMPONENT_UNAVAILABLE"
+          },
+          "judge": {
+            "status": "NOT_APPLICABLE",
+            "value": null,
+            "numerator": null,
+            "denominator": null,
+            "reason": "Q3_COMPONENT_UNAVAILABLE"
+          }
+        },
+        {
+          "unitId": "9e1bcdae56a5329da89c22af6a35b7ab13cb50bf6fd601157f5ca02aab2825f6/normalize",
+          "reviewId": "9e1bcdae56a5329da89c22af6a35b7ab13cb50bf6fd601157f5ca02aab2825f6",
+          "caseId": "pilot-019",
+          "mode": "SINGLE_STAGE",
+          "repetition": 1,
+          "stratum": "ONBOARDING/COMPLEX",
+          "operation": "normalize",
+          "outcome": "DOMAIN_VALID_SUCCESS",
+          "sourceComponents": {
+            "human": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": 6,
+                "denominator": 6,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            },
+            "judge": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": 6,
+                "denominator": 6,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            }
+          },
+          "human": {
+            "status": "OK",
+            "value": 1,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          },
+          "judge": {
+            "status": "OK",
+            "value": 1,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          }
+        },
+        {
+          "unitId": "acff4ae63e282b1aeb676cdb0e8175cc5d835634947dccfc74d08b48d2fdb564/normalize",
+          "reviewId": "acff4ae63e282b1aeb676cdb0e8175cc5d835634947dccfc74d08b48d2fdb564",
+          "caseId": "pilot-023",
+          "mode": "ADAPTIVE",
+          "repetition": 1,
+          "stratum": "ONBOARDING/EXTREME",
+          "operation": "normalize",
+          "outcome": "DOMAIN_VALID_SUCCESS",
+          "sourceComponents": {
+            "human": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": 4,
+                "denominator": 4,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            },
+            "judge": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": 4,
+                "denominator": 4,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            }
+          },
+          "human": {
+            "status": "OK",
+            "value": 1,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          },
+          "judge": {
+            "status": "OK",
+            "value": 1,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          }
+        },
+        {
+          "unitId": "c98160f55c255e5c401b921f3d2de0f3308ac7f90e4a2f54eda90ba39c430abd/normalize",
+          "reviewId": "c98160f55c255e5c401b921f3d2de0f3308ac7f90e4a2f54eda90ba39c430abd",
+          "caseId": "pilot-018",
+          "mode": "LLM_ONLY",
+          "repetition": 1,
+          "stratum": "ONBOARDING/SIMPLE",
+          "operation": "normalize",
+          "outcome": "DOMAIN_VALID_SUCCESS",
+          "sourceComponents": {
+            "human": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": 2,
+                "denominator": 2,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            },
+            "judge": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": 2,
+                "denominator": 2,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            }
+          },
+          "human": {
+            "status": "OK",
+            "value": 1,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          },
+          "judge": {
+            "status": "OK",
+            "value": 1,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          }
+        },
+        {
+          "unitId": "ce2a470fa84af954bf2d6c8d519389bccbb54a26d4c70c2c982b4ea357c733e4/normalize",
+          "reviewId": "ce2a470fa84af954bf2d6c8d519389bccbb54a26d4c70c2c982b4ea357c733e4",
+          "caseId": "pilot-021",
+          "mode": "SINGLE_STAGE",
+          "repetition": 1,
+          "stratum": "ONBOARDING/AMBIGUOUS",
+          "operation": "normalize",
+          "outcome": "DOMAIN_VALID_SUCCESS",
+          "sourceComponents": {
+            "human": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": 2,
+                "denominator": 2,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            },
+            "judge": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": 2,
+                "denominator": 2,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            }
+          },
+          "human": {
+            "status": "OK",
+            "value": 1,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          },
+          "judge": {
+            "status": "OK",
+            "value": 1,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          }
+        },
+        {
+          "unitId": "d71e9999667e44a8f4ffad01cef73367de8f3cc5a6ddc03ae99d5c88adb69fe5/normalize",
+          "reviewId": "d71e9999667e44a8f4ffad01cef73367de8f3cc5a6ddc03ae99d5c88adb69fe5",
+          "caseId": "pilot-023",
+          "mode": "LLM_ONLY",
+          "repetition": 1,
+          "stratum": "ONBOARDING/EXTREME",
+          "operation": "normalize",
+          "outcome": "DOMAIN_VALID_SUCCESS",
+          "sourceComponents": {
+            "human": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": 4,
+                "denominator": 4,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            },
+            "judge": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": 4,
+                "denominator": 4,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            }
+          },
+          "human": {
+            "status": "OK",
+            "value": 1,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          },
+          "judge": {
+            "status": "OK",
+            "value": 1,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          }
+        },
+        {
+          "unitId": "deb3ba88fd242d531e51722d0354d484664ae4edbdd4b3e707b96072e2933a04/normalize",
+          "reviewId": "deb3ba88fd242d531e51722d0354d484664ae4edbdd4b3e707b96072e2933a04",
+          "caseId": "pilot-019",
+          "mode": "LLM_ONLY",
+          "repetition": 1,
+          "stratum": "ONBOARDING/COMPLEX",
+          "operation": "normalize",
+          "outcome": "DOMAIN_VALID_SUCCESS",
+          "sourceComponents": {
+            "human": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": 6,
+                "denominator": 6,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            },
+            "judge": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 0,
+                "numerator": 0,
+                "denominator": 6,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            }
+          },
+          "human": {
+            "status": "OK",
+            "value": 1,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          },
+          "judge": {
+            "status": "OK",
+            "value": 0.6666666666666666,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          }
+        },
+        {
+          "unitId": "df2549d221cbd601d74071343f4882921dd6665bd67a69345b12eca6b5387c95/normalize",
+          "reviewId": "df2549d221cbd601d74071343f4882921dd6665bd67a69345b12eca6b5387c95",
+          "caseId": "pilot-021",
+          "mode": "ADAPTIVE",
+          "repetition": 1,
+          "stratum": "ONBOARDING/AMBIGUOUS",
+          "operation": "normalize",
+          "outcome": "DOMAIN_VALID_SUCCESS",
+          "sourceComponents": {
+            "human": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": 2,
+                "denominator": 2,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            },
+            "judge": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": 2,
+                "denominator": 2,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            }
+          },
+          "human": {
+            "status": "OK",
+            "value": 1,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          },
+          "judge": {
+            "status": "OK",
+            "value": 1,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          }
+        },
+        {
+          "unitId": "e8a516a71fe0bd20f928c14ddd08702c9f20866bb6ada15071f167f212537807/normalize",
+          "reviewId": "e8a516a71fe0bd20f928c14ddd08702c9f20866bb6ada15071f167f212537807",
+          "caseId": "pilot-024",
+          "mode": "SINGLE_STAGE",
+          "repetition": 1,
+          "stratum": "ONBOARDING/EXTREME",
+          "operation": "normalize",
+          "outcome": "EXPECTED_REJECTION",
+          "sourceComponents": {
+            "human": {
+              "faithfulness": {
+                "status": "NOT_APPLICABLE",
+                "value": null,
+                "numerator": null,
+                "denominator": null,
+                "reason": "EXPECTED_REJECTION_NO_DOMAIN_OUTPUT"
+              },
+              "answer_correctness": {
+                "status": "NOT_APPLICABLE",
+                "value": null,
+                "numerator": null,
+                "denominator": null,
+                "reason": "EXPECTED_REJECTION_NO_DOMAIN_OUTPUT"
+              },
+              "target_skill_adherence": {
+                "status": "NOT_APPLICABLE",
+                "value": null,
+                "numerator": null,
+                "denominator": null,
+                "reason": "EXPECTED_REJECTION_NO_DOMAIN_OUTPUT"
+              }
+            },
+            "judge": {
+              "faithfulness": {
+                "status": "NOT_APPLICABLE",
+                "value": null,
+                "numerator": null,
+                "denominator": null,
+                "reason": "EXPECTED_REJECTION"
+              },
+              "answer_correctness": {
+                "status": "NOT_APPLICABLE",
+                "value": null,
+                "numerator": null,
+                "denominator": null,
+                "reason": "EXPECTED_REJECTION"
+              },
+              "target_skill_adherence": {
+                "status": "NOT_APPLICABLE",
+                "value": null,
+                "numerator": null,
+                "denominator": null,
+                "reason": "EXPECTED_REJECTION"
+              }
+            }
+          },
+          "human": {
+            "status": "NOT_APPLICABLE",
+            "value": null,
+            "numerator": null,
+            "denominator": null,
+            "reason": "Q3_COMPONENT_UNAVAILABLE"
+          },
+          "judge": {
+            "status": "NOT_APPLICABLE",
+            "value": null,
+            "numerator": null,
+            "denominator": null,
+            "reason": "Q3_COMPONENT_UNAVAILABLE"
+          }
+        },
+        {
+          "unitId": "fcd7aed1c7ae73ade251f53eef14bbaba9510d13d1217fb123569721ec309acb/normalize",
+          "reviewId": "fcd7aed1c7ae73ade251f53eef14bbaba9510d13d1217fb123569721ec309acb",
+          "caseId": "pilot-018",
+          "mode": "SINGLE_STAGE",
+          "repetition": 1,
+          "stratum": "ONBOARDING/SIMPLE",
+          "operation": "normalize",
+          "outcome": "DOMAIN_VALID_SUCCESS",
+          "sourceComponents": {
+            "human": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": 2,
+                "denominator": 2,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            },
+            "judge": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": 2,
+                "denominator": 2,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            }
+          },
+          "human": {
+            "status": "OK",
+            "value": 1,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          },
+          "judge": {
+            "status": "OK",
+            "value": 1,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          }
+        }
+      ],
+      "agreement": {
+        "form": "TWO_WAY_MIXED_ABSOLUTE_AGREEMENT_SINGLE_ICC_A1",
+        "point": {
+          "value": 0.9433962264150944,
+          "reason": null,
+          "meanSquares": {
+            "rows": 0.200454840805718,
+            "columns": 0.011695906432748612,
+            "error": 0.005523066926575701
+          }
+        },
+        "scheduledUnits": 24,
+        "completePairs": 19,
+        "excludedUnits": 5,
+        "cases": 8,
+        "completeCases": 7,
+        "missing": {
+          "human": 4,
+          "judge": 5,
+          "notApplicable": 3,
+          "notEvaluable": 2
+        },
+        "meanJudgeMinusHuman": -0.03508771929824562,
+        "meanAbsoluteDifference": 0.03508771929824562,
+        "bootstrap": {
+          "method": "STRATIFIED_CASE_CLUSTER_PERCENTILE_TYPE7",
+          "seed": "eval-02-v1-icc-bootstrap-proposed-20261130",
+          "requested": 10000,
+          "attempted": 10000,
+          "valid": 10000,
+          "undefined": 0,
+          "confidence": 0.95,
+          "interval": [
+            0.6274509803921567,
+            0.9667774086378736
+          ],
+          "reason": null
+        },
+        "pointMeetsThreshold": true,
+        "finalCalibrationApproved": false
+      },
+      "diagnosticOnly": true
+    },
+    {
+      "operation": "recommend",
+      "rows": [
+        {
+          "unitId": "05a09cc10a868ccc803ddcaa96edd74006509369a6f36209323e0f7e3e91ee88/recommend",
+          "reviewId": "05a09cc10a868ccc803ddcaa96edd74006509369a6f36209323e0f7e3e91ee88",
+          "caseId": "pilot-023",
+          "mode": "SINGLE_STAGE",
+          "repetition": 1,
+          "stratum": "ONBOARDING/EXTREME",
+          "operation": "recommend",
+          "outcome": "DOMAIN_VALID_SUCCESS",
+          "sourceComponents": {
+            "human": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 0.8,
+                "numerator": 4,
+                "denominator": 5,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            },
+            "judge": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 0.8,
+                "numerator": 4,
+                "denominator": 5,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            }
+          },
+          "human": {
+            "status": "OK",
+            "value": 0.9333333333333332,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          },
+          "judge": {
+            "status": "OK",
+            "value": 0.9333333333333332,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          }
+        },
+        {
+          "unitId": "37205347b80048a76d90b818fc0be287dce231582d4a844c11ae65d5baf10eb7/recommend",
+          "reviewId": "37205347b80048a76d90b818fc0be287dce231582d4a844c11ae65d5baf10eb7",
+          "caseId": "pilot-024",
+          "mode": "LLM_ONLY",
+          "repetition": 1,
+          "stratum": "ONBOARDING/EXTREME",
+          "operation": "recommend",
+          "outcome": "EXPECTED_REJECTION",
+          "sourceComponents": {
+            "human": {
+              "faithfulness": {
+                "status": "NOT_APPLICABLE",
+                "value": null,
+                "numerator": null,
+                "denominator": null,
+                "reason": "EXPECTED_REJECTION_NO_DOMAIN_OUTPUT"
+              },
+              "answer_correctness": {
+                "status": "NOT_APPLICABLE",
+                "value": null,
+                "numerator": null,
+                "denominator": null,
+                "reason": "EXPECTED_REJECTION_NO_DOMAIN_OUTPUT"
+              },
+              "target_skill_adherence": {
+                "status": "NOT_APPLICABLE",
+                "value": null,
+                "numerator": null,
+                "denominator": null,
+                "reason": "EXPECTED_REJECTION_NO_DOMAIN_OUTPUT"
+              }
+            },
+            "judge": {
+              "faithfulness": {
+                "status": "NOT_APPLICABLE",
+                "value": null,
+                "numerator": null,
+                "denominator": null,
+                "reason": "EXPECTED_REJECTION"
+              },
+              "answer_correctness": {
+                "status": "NOT_APPLICABLE",
+                "value": null,
+                "numerator": null,
+                "denominator": null,
+                "reason": "EXPECTED_REJECTION"
+              },
+              "target_skill_adherence": {
+                "status": "NOT_APPLICABLE",
+                "value": null,
+                "numerator": null,
+                "denominator": null,
+                "reason": "EXPECTED_REJECTION"
+              }
+            }
+          },
+          "human": {
+            "status": "NOT_APPLICABLE",
+            "value": null,
+            "numerator": null,
+            "denominator": null,
+            "reason": "Q3_COMPONENT_UNAVAILABLE"
+          },
+          "judge": {
+            "status": "NOT_APPLICABLE",
+            "value": null,
+            "numerator": null,
+            "denominator": null,
+            "reason": "Q3_COMPONENT_UNAVAILABLE"
+          }
+        },
+        {
+          "unitId": "3e08eed9106bd61fb0cd5a907d9fb2d74fae145cb6b4045feb7f49b29b98a83a/recommend",
+          "reviewId": "3e08eed9106bd61fb0cd5a907d9fb2d74fae145cb6b4045feb7f49b29b98a83a",
+          "caseId": "pilot-017",
+          "mode": "ADAPTIVE",
+          "repetition": 1,
+          "stratum": "ONBOARDING/SIMPLE",
+          "operation": "recommend",
+          "outcome": "DOMAIN_VALID_SUCCESS",
+          "sourceComponents": {
+            "human": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 0.6666666666666666,
+                "numerator": 2,
+                "denominator": 3,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            },
+            "judge": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 0.6666666666666666,
+                "numerator": 2,
+                "denominator": 3,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            }
+          },
+          "human": {
+            "status": "OK",
+            "value": 0.8888888888888888,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          },
+          "judge": {
+            "status": "OK",
+            "value": 0.8888888888888888,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          }
+        },
+        {
+          "unitId": "488cc0833b7522d0cd6833743c02c90ec7da8d77a6f4a79d8518b03ce1ecb505/recommend",
+          "reviewId": "488cc0833b7522d0cd6833743c02c90ec7da8d77a6f4a79d8518b03ce1ecb505",
+          "caseId": "pilot-020",
+          "mode": "LLM_ONLY",
+          "repetition": 1,
+          "stratum": "ONBOARDING/COMPLEX",
+          "operation": "recommend",
+          "outcome": "DOMAIN_VALID_SUCCESS",
+          "sourceComponents": {
+            "human": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 0.8,
+                "numerator": 4,
+                "denominator": 5,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            },
+            "judge": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 0.8,
+                "numerator": 4,
+                "denominator": 5,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            }
+          },
+          "human": {
+            "status": "OK",
+            "value": 0.9333333333333332,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          },
+          "judge": {
+            "status": "OK",
+            "value": 0.9333333333333332,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          }
+        },
+        {
+          "unitId": "541972910953a3faaf920871bf3e5a879ea3340c2c4c294a590d322e51ca03ce/recommend",
+          "reviewId": "541972910953a3faaf920871bf3e5a879ea3340c2c4c294a590d322e51ca03ce",
+          "caseId": "pilot-017",
+          "mode": "SINGLE_STAGE",
+          "repetition": 1,
+          "stratum": "ONBOARDING/SIMPLE",
+          "operation": "recommend",
+          "outcome": "DOMAIN_VALID_SUCCESS",
+          "sourceComponents": {
+            "human": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 0.6666666666666666,
+                "numerator": 2,
+                "denominator": 3,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            },
+            "judge": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 0.6666666666666666,
+                "numerator": 2,
+                "denominator": 3,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            }
+          },
+          "human": {
+            "status": "OK",
+            "value": 0.8888888888888888,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          },
+          "judge": {
+            "status": "OK",
+            "value": 0.8888888888888888,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          }
+        },
+        {
+          "unitId": "5a8a01fe1a512c97147e70f9644029adabf2ccfb23bcf0c48f24525c28476bfd/recommend",
+          "reviewId": "5a8a01fe1a512c97147e70f9644029adabf2ccfb23bcf0c48f24525c28476bfd",
+          "caseId": "pilot-021",
+          "mode": "LLM_ONLY",
+          "repetition": 1,
+          "stratum": "ONBOARDING/AMBIGUOUS",
+          "operation": "recommend",
+          "outcome": "DOMAIN_VALID_SUCCESS",
+          "sourceComponents": {
+            "human": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 0.75,
+                "numerator": 3,
+                "denominator": 4,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            },
+            "judge": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 0.75,
+                "numerator": 3,
+                "denominator": 4,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            }
+          },
+          "human": {
+            "status": "OK",
+            "value": 0.9166666666666666,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          },
+          "judge": {
+            "status": "OK",
+            "value": 0.9166666666666666,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          }
+        },
+        {
+          "unitId": "627c1a2443896a92bf1989c00c5d1aeb0517da459316c3adfaf89dd47aa1049b/recommend",
+          "reviewId": "627c1a2443896a92bf1989c00c5d1aeb0517da459316c3adfaf89dd47aa1049b",
+          "caseId": "pilot-020",
+          "mode": "SINGLE_STAGE",
+          "repetition": 1,
+          "stratum": "ONBOARDING/COMPLEX",
+          "operation": "recommend",
+          "outcome": "DOMAIN_VALID_SUCCESS",
+          "sourceComponents": {
+            "human": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 0.8,
+                "numerator": 4,
+                "denominator": 5,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            },
+            "judge": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 0.8,
+                "numerator": 4,
+                "denominator": 5,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            }
+          },
+          "human": {
+            "status": "OK",
+            "value": 0.9333333333333332,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          },
+          "judge": {
+            "status": "OK",
+            "value": 0.9333333333333332,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          }
+        },
+        {
+          "unitId": "77e0c394074129284e98340aa160fe1beffcaef066ef8434dcdea1dca7722b65/recommend",
+          "reviewId": "77e0c394074129284e98340aa160fe1beffcaef066ef8434dcdea1dca7722b65",
+          "caseId": "pilot-017",
+          "mode": "LLM_ONLY",
+          "repetition": 1,
+          "stratum": "ONBOARDING/SIMPLE",
+          "operation": "recommend",
+          "outcome": "DOMAIN_VALID_SUCCESS",
+          "sourceComponents": {
+            "human": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 0.6666666666666666,
+                "numerator": 2,
+                "denominator": 3,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            },
+            "judge": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 0.6666666666666666,
+                "numerator": 2,
+                "denominator": 3,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            }
+          },
+          "human": {
+            "status": "OK",
+            "value": 0.8888888888888888,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          },
+          "judge": {
+            "status": "OK",
+            "value": 0.8888888888888888,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          }
+        },
+        {
+          "unitId": "871981e66797e12c6be1273c239fc66a3e8cfca89e4cf270081520cd97dbb5a4/recommend",
+          "reviewId": "871981e66797e12c6be1273c239fc66a3e8cfca89e4cf270081520cd97dbb5a4",
+          "caseId": "pilot-020",
+          "mode": "ADAPTIVE",
+          "repetition": 1,
+          "stratum": "ONBOARDING/COMPLEX",
+          "operation": "recommend",
+          "outcome": "DOMAIN_VALID_SUCCESS",
+          "sourceComponents": {
+            "human": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 0.6666666666666666,
+                "numerator": 2,
+                "denominator": 3,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            },
+            "judge": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 0.6666666666666666,
+                "numerator": 2,
+                "denominator": 3,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            }
+          },
+          "human": {
+            "status": "OK",
+            "value": 0.8888888888888888,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          },
+          "judge": {
+            "status": "OK",
+            "value": 0.8888888888888888,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          }
+        },
+        {
+          "unitId": "8c98237423c42684443a2953ec2db5d89a85e9c101854d0b202a45a964ffee8a/recommend",
+          "reviewId": "8c98237423c42684443a2953ec2db5d89a85e9c101854d0b202a45a964ffee8a",
+          "caseId": "pilot-019",
+          "mode": "ADAPTIVE",
+          "repetition": 1,
+          "stratum": "ONBOARDING/COMPLEX",
+          "operation": "recommend",
+          "outcome": "DOMAIN_VALID_SUCCESS",
+          "sourceComponents": {
+            "human": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 0.8,
+                "numerator": 4,
+                "denominator": 5,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            },
+            "judge": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 0.8,
+                "numerator": 4,
+                "denominator": 5,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            }
+          },
+          "human": {
+            "status": "OK",
+            "value": 0.9333333333333332,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          },
+          "judge": {
+            "status": "OK",
+            "value": 0.9333333333333332,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          }
+        },
+        {
+          "unitId": "905557ad7f0ac35f6d2f0f204ed45f5047e466f833af9ff5b23b1a8e14077be4/recommend",
+          "reviewId": "905557ad7f0ac35f6d2f0f204ed45f5047e466f833af9ff5b23b1a8e14077be4",
+          "caseId": "pilot-022",
+          "mode": "SINGLE_STAGE",
+          "repetition": 1,
+          "stratum": "ONBOARDING/AMBIGUOUS",
+          "operation": "recommend",
+          "outcome": "DOMAIN_VALID_SUCCESS",
+          "sourceComponents": {
+            "human": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 0.75,
+                "numerator": 3,
+                "denominator": 4,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            },
+            "judge": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 0.75,
+                "numerator": 3,
+                "denominator": 4,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            }
+          },
+          "human": {
+            "status": "OK",
+            "value": 0.9166666666666666,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          },
+          "judge": {
+            "status": "OK",
+            "value": 0.9166666666666666,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          }
+        },
+        {
+          "unitId": "936928dec1a52c7a1400b8032d44dea659b656acb53b540bdc42530c96088da8/recommend",
+          "reviewId": "936928dec1a52c7a1400b8032d44dea659b656acb53b540bdc42530c96088da8",
+          "caseId": "pilot-022",
+          "mode": "LLM_ONLY",
+          "repetition": 1,
+          "stratum": "ONBOARDING/AMBIGUOUS",
+          "operation": "recommend",
+          "outcome": "DOMAIN_VALID_SUCCESS",
+          "sourceComponents": {
+            "human": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 0.75,
+                "numerator": 3,
+                "denominator": 4,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            },
+            "judge": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 0.75,
+                "numerator": 3,
+                "denominator": 4,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            }
+          },
+          "human": {
+            "status": "OK",
+            "value": 0.9166666666666666,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          },
+          "judge": {
+            "status": "OK",
+            "value": 0.9166666666666666,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          }
+        },
+        {
+          "unitId": "9376503d46533681431ff040cee97e5d61a8f48269b80823be6813cf0abbbdcb/recommend",
+          "reviewId": "9376503d46533681431ff040cee97e5d61a8f48269b80823be6813cf0abbbdcb",
+          "caseId": "pilot-018",
+          "mode": "ADAPTIVE",
+          "repetition": 1,
+          "stratum": "ONBOARDING/SIMPLE",
+          "operation": "recommend",
+          "outcome": "DOMAIN_VALID_SUCCESS",
+          "sourceComponents": {
+            "human": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 0.6666666666666666,
+                "numerator": 2,
+                "denominator": 3,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            },
+            "judge": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 0.6666666666666666,
+                "numerator": 2,
+                "denominator": 3,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            }
+          },
+          "human": {
+            "status": "OK",
+            "value": 0.8888888888888888,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          },
+          "judge": {
+            "status": "OK",
+            "value": 0.8888888888888888,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          }
+        },
+        {
+          "unitId": "972095107bcd70853466f6e70c26ee62a7297509c436378a9bff3e086516c703/recommend",
+          "reviewId": "972095107bcd70853466f6e70c26ee62a7297509c436378a9bff3e086516c703",
+          "caseId": "pilot-022",
+          "mode": "ADAPTIVE",
+          "repetition": 1,
+          "stratum": "ONBOARDING/AMBIGUOUS",
+          "operation": "recommend",
+          "outcome": "DOMAIN_VALID_SUCCESS",
+          "sourceComponents": {
+            "human": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 0.75,
+                "numerator": 3,
+                "denominator": 4,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            },
+            "judge": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 0.75,
+                "numerator": 3,
+                "denominator": 4,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            }
+          },
+          "human": {
+            "status": "OK",
+            "value": 0.9166666666666666,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          },
+          "judge": {
+            "status": "OK",
+            "value": 0.9166666666666666,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          }
+        },
+        {
+          "unitId": "982b07eceedc17c0f3fa048449aab2915e01e334cf3882e8697383193c050382/recommend",
+          "reviewId": "982b07eceedc17c0f3fa048449aab2915e01e334cf3882e8697383193c050382",
+          "caseId": "pilot-024",
+          "mode": "ADAPTIVE",
+          "repetition": 1,
+          "stratum": "ONBOARDING/EXTREME",
+          "operation": "recommend",
+          "outcome": "EXPECTED_REJECTION",
+          "sourceComponents": {
+            "human": {
+              "faithfulness": {
+                "status": "NOT_APPLICABLE",
+                "value": null,
+                "numerator": null,
+                "denominator": null,
+                "reason": "EXPECTED_REJECTION_NO_DOMAIN_OUTPUT"
+              },
+              "answer_correctness": {
+                "status": "NOT_APPLICABLE",
+                "value": null,
+                "numerator": null,
+                "denominator": null,
+                "reason": "EXPECTED_REJECTION_NO_DOMAIN_OUTPUT"
+              },
+              "target_skill_adherence": {
+                "status": "NOT_APPLICABLE",
+                "value": null,
+                "numerator": null,
+                "denominator": null,
+                "reason": "EXPECTED_REJECTION_NO_DOMAIN_OUTPUT"
+              }
+            },
+            "judge": {
+              "faithfulness": {
+                "status": "NOT_APPLICABLE",
+                "value": null,
+                "numerator": null,
+                "denominator": null,
+                "reason": "EXPECTED_REJECTION"
+              },
+              "answer_correctness": {
+                "status": "NOT_APPLICABLE",
+                "value": null,
+                "numerator": null,
+                "denominator": null,
+                "reason": "EXPECTED_REJECTION"
+              },
+              "target_skill_adherence": {
+                "status": "NOT_APPLICABLE",
+                "value": null,
+                "numerator": null,
+                "denominator": null,
+                "reason": "EXPECTED_REJECTION"
+              }
+            }
+          },
+          "human": {
+            "status": "NOT_APPLICABLE",
+            "value": null,
+            "numerator": null,
+            "denominator": null,
+            "reason": "Q3_COMPONENT_UNAVAILABLE"
+          },
+          "judge": {
+            "status": "NOT_APPLICABLE",
+            "value": null,
+            "numerator": null,
+            "denominator": null,
+            "reason": "Q3_COMPONENT_UNAVAILABLE"
+          }
+        },
+        {
+          "unitId": "9e1bcdae56a5329da89c22af6a35b7ab13cb50bf6fd601157f5ca02aab2825f6/recommend",
+          "reviewId": "9e1bcdae56a5329da89c22af6a35b7ab13cb50bf6fd601157f5ca02aab2825f6",
+          "caseId": "pilot-019",
+          "mode": "SINGLE_STAGE",
+          "repetition": 1,
+          "stratum": "ONBOARDING/COMPLEX",
+          "operation": "recommend",
+          "outcome": "DOMAIN_VALID_SUCCESS",
+          "sourceComponents": {
+            "human": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 0.8,
+                "numerator": 4,
+                "denominator": 5,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            },
+            "judge": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 0.8,
+                "numerator": 4,
+                "denominator": 5,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            }
+          },
+          "human": {
+            "status": "OK",
+            "value": 0.9333333333333332,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          },
+          "judge": {
+            "status": "OK",
+            "value": 0.9333333333333332,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          }
+        },
+        {
+          "unitId": "acff4ae63e282b1aeb676cdb0e8175cc5d835634947dccfc74d08b48d2fdb564/recommend",
+          "reviewId": "acff4ae63e282b1aeb676cdb0e8175cc5d835634947dccfc74d08b48d2fdb564",
+          "caseId": "pilot-023",
+          "mode": "ADAPTIVE",
+          "repetition": 1,
+          "stratum": "ONBOARDING/EXTREME",
+          "operation": "recommend",
+          "outcome": "DOMAIN_VALID_SUCCESS",
+          "sourceComponents": {
+            "human": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 0.8,
+                "numerator": 4,
+                "denominator": 5,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            },
+            "judge": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 0.8,
+                "numerator": 4,
+                "denominator": 5,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            }
+          },
+          "human": {
+            "status": "OK",
+            "value": 0.9333333333333332,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          },
+          "judge": {
+            "status": "OK",
+            "value": 0.9333333333333332,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          }
+        },
+        {
+          "unitId": "c98160f55c255e5c401b921f3d2de0f3308ac7f90e4a2f54eda90ba39c430abd/recommend",
+          "reviewId": "c98160f55c255e5c401b921f3d2de0f3308ac7f90e4a2f54eda90ba39c430abd",
+          "caseId": "pilot-018",
+          "mode": "LLM_ONLY",
+          "repetition": 1,
+          "stratum": "ONBOARDING/SIMPLE",
+          "operation": "recommend",
+          "outcome": "DOMAIN_VALID_SUCCESS",
+          "sourceComponents": {
+            "human": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 0.6666666666666666,
+                "numerator": 2,
+                "denominator": 3,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            },
+            "judge": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 0.6666666666666666,
+                "numerator": 2,
+                "denominator": 3,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            }
+          },
+          "human": {
+            "status": "OK",
+            "value": 0.8888888888888888,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          },
+          "judge": {
+            "status": "OK",
+            "value": 0.8888888888888888,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          }
+        },
+        {
+          "unitId": "ce2a470fa84af954bf2d6c8d519389bccbb54a26d4c70c2c982b4ea357c733e4/recommend",
+          "reviewId": "ce2a470fa84af954bf2d6c8d519389bccbb54a26d4c70c2c982b4ea357c733e4",
+          "caseId": "pilot-021",
+          "mode": "SINGLE_STAGE",
+          "repetition": 1,
+          "stratum": "ONBOARDING/AMBIGUOUS",
+          "operation": "recommend",
+          "outcome": "DOMAIN_VALID_SUCCESS",
+          "sourceComponents": {
+            "human": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 0.75,
+                "numerator": 3,
+                "denominator": 4,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            },
+            "judge": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 0.75,
+                "numerator": 3,
+                "denominator": 4,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            }
+          },
+          "human": {
+            "status": "OK",
+            "value": 0.9166666666666666,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          },
+          "judge": {
+            "status": "OK",
+            "value": 0.9166666666666666,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          }
+        },
+        {
+          "unitId": "d71e9999667e44a8f4ffad01cef73367de8f3cc5a6ddc03ae99d5c88adb69fe5/recommend",
+          "reviewId": "d71e9999667e44a8f4ffad01cef73367de8f3cc5a6ddc03ae99d5c88adb69fe5",
+          "caseId": "pilot-023",
+          "mode": "LLM_ONLY",
+          "repetition": 1,
+          "stratum": "ONBOARDING/EXTREME",
+          "operation": "recommend",
+          "outcome": "DOMAIN_VALID_SUCCESS",
+          "sourceComponents": {
+            "human": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 0.8,
+                "numerator": 4,
+                "denominator": 5,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            },
+            "judge": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 0.8,
+                "numerator": 4,
+                "denominator": 5,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            }
+          },
+          "human": {
+            "status": "OK",
+            "value": 0.9333333333333332,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          },
+          "judge": {
+            "status": "OK",
+            "value": 0.9333333333333332,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          }
+        },
+        {
+          "unitId": "deb3ba88fd242d531e51722d0354d484664ae4edbdd4b3e707b96072e2933a04/recommend",
+          "reviewId": "deb3ba88fd242d531e51722d0354d484664ae4edbdd4b3e707b96072e2933a04",
+          "caseId": "pilot-019",
+          "mode": "LLM_ONLY",
+          "repetition": 1,
+          "stratum": "ONBOARDING/COMPLEX",
+          "operation": "recommend",
+          "outcome": "DOMAIN_VALID_SUCCESS",
+          "sourceComponents": {
+            "human": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 0.8,
+                "numerator": 4,
+                "denominator": 5,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            },
+            "judge": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 0.8,
+                "numerator": 4,
+                "denominator": 5,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            }
+          },
+          "human": {
+            "status": "OK",
+            "value": 0.9333333333333332,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          },
+          "judge": {
+            "status": "OK",
+            "value": 0.9333333333333332,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          }
+        },
+        {
+          "unitId": "df2549d221cbd601d74071343f4882921dd6665bd67a69345b12eca6b5387c95/recommend",
+          "reviewId": "df2549d221cbd601d74071343f4882921dd6665bd67a69345b12eca6b5387c95",
+          "caseId": "pilot-021",
+          "mode": "ADAPTIVE",
+          "repetition": 1,
+          "stratum": "ONBOARDING/AMBIGUOUS",
+          "operation": "recommend",
+          "outcome": "DOMAIN_VALID_SUCCESS",
+          "sourceComponents": {
+            "human": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 0.75,
+                "numerator": 3,
+                "denominator": 4,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            },
+            "judge": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 0.75,
+                "numerator": 3,
+                "denominator": 4,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            }
+          },
+          "human": {
+            "status": "OK",
+            "value": 0.9166666666666666,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          },
+          "judge": {
+            "status": "OK",
+            "value": 0.9166666666666666,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          }
+        },
+        {
+          "unitId": "e8a516a71fe0bd20f928c14ddd08702c9f20866bb6ada15071f167f212537807/recommend",
+          "reviewId": "e8a516a71fe0bd20f928c14ddd08702c9f20866bb6ada15071f167f212537807",
+          "caseId": "pilot-024",
+          "mode": "SINGLE_STAGE",
+          "repetition": 1,
+          "stratum": "ONBOARDING/EXTREME",
+          "operation": "recommend",
+          "outcome": "EXPECTED_REJECTION",
+          "sourceComponents": {
+            "human": {
+              "faithfulness": {
+                "status": "NOT_APPLICABLE",
+                "value": null,
+                "numerator": null,
+                "denominator": null,
+                "reason": "EXPECTED_REJECTION_NO_DOMAIN_OUTPUT"
+              },
+              "answer_correctness": {
+                "status": "NOT_APPLICABLE",
+                "value": null,
+                "numerator": null,
+                "denominator": null,
+                "reason": "EXPECTED_REJECTION_NO_DOMAIN_OUTPUT"
+              },
+              "target_skill_adherence": {
+                "status": "NOT_APPLICABLE",
+                "value": null,
+                "numerator": null,
+                "denominator": null,
+                "reason": "EXPECTED_REJECTION_NO_DOMAIN_OUTPUT"
+              }
+            },
+            "judge": {
+              "faithfulness": {
+                "status": "NOT_APPLICABLE",
+                "value": null,
+                "numerator": null,
+                "denominator": null,
+                "reason": "EXPECTED_REJECTION"
+              },
+              "answer_correctness": {
+                "status": "NOT_APPLICABLE",
+                "value": null,
+                "numerator": null,
+                "denominator": null,
+                "reason": "EXPECTED_REJECTION"
+              },
+              "target_skill_adherence": {
+                "status": "NOT_APPLICABLE",
+                "value": null,
+                "numerator": null,
+                "denominator": null,
+                "reason": "EXPECTED_REJECTION"
+              }
+            }
+          },
+          "human": {
+            "status": "NOT_APPLICABLE",
+            "value": null,
+            "numerator": null,
+            "denominator": null,
+            "reason": "Q3_COMPONENT_UNAVAILABLE"
+          },
+          "judge": {
+            "status": "NOT_APPLICABLE",
+            "value": null,
+            "numerator": null,
+            "denominator": null,
+            "reason": "Q3_COMPONENT_UNAVAILABLE"
+          }
+        },
+        {
+          "unitId": "fcd7aed1c7ae73ade251f53eef14bbaba9510d13d1217fb123569721ec309acb/recommend",
+          "reviewId": "fcd7aed1c7ae73ade251f53eef14bbaba9510d13d1217fb123569721ec309acb",
+          "caseId": "pilot-018",
+          "mode": "SINGLE_STAGE",
+          "repetition": 1,
+          "stratum": "ONBOARDING/SIMPLE",
+          "operation": "recommend",
+          "outcome": "DOMAIN_VALID_SUCCESS",
+          "sourceComponents": {
+            "human": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 0.6666666666666666,
+                "numerator": 2,
+                "denominator": 3,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            },
+            "judge": {
+              "faithfulness": {
+                "status": "OK",
+                "value": 0.6666666666666666,
+                "numerator": 2,
+                "denominator": 3,
+                "reason": null
+              },
+              "answer_correctness": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              },
+              "target_skill_adherence": {
+                "status": "OK",
+                "value": 1,
+                "numerator": null,
+                "denominator": null,
+                "reason": null
+              }
+            }
+          },
+          "human": {
+            "status": "OK",
+            "value": 0.8888888888888888,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          },
+          "judge": {
+            "status": "OK",
+            "value": 0.8888888888888888,
+            "numerator": null,
+            "denominator": null,
+            "reason": null
+          }
+        }
+      ],
+      "agreement": {
+        "form": "TWO_WAY_MIXED_ABSOLUTE_AGREEMENT_SINGLE_ICC_A1",
+        "point": {
+          "value": 1,
+          "reason": null,
+          "meanSquares": {
+            "rows": 0.0007445620223397988,
+            "columns": 0,
+            "error": 0
+          }
+        },
+        "scheduledUnits": 24,
+        "completePairs": 21,
+        "excludedUnits": 3,
+        "cases": 8,
+        "completeCases": 7,
+        "missing": {
+          "human": 3,
+          "judge": 3,
+          "notApplicable": 3,
+          "notEvaluable": 0
+        },
+        "meanJudgeMinusHuman": 0,
+        "meanAbsoluteDifference": 0,
+        "bootstrap": {
+          "method": "STRATIFIED_CASE_CLUSTER_PERCENTILE_TYPE7",
+          "seed": "eval-02-v1-icc-bootstrap-proposed-20261130",
+          "requested": 10000,
+          "attempted": 10000,
+          "valid": 10000,
+          "undefined": 0,
+          "confidence": 0.95,
+          "interval": [
+            1,
+            1
+          ],
+          "reason": null
+        },
+        "pointMeetsThreshold": true,
+        "finalCalibrationApproved": false
+      },
+      "diagnosticOnly": true
+    }
+  ],
+  "reliabilityAccepted": false,
+  "mainAggregationVerified": false,
+  "experimentFrozen": false,
+  "mainExecutionAuthorized": false,
+  "paidExecutionAuthorized": false
+}

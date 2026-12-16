@@ -6,6 +6,7 @@ import { after, before, test } from 'node:test';
 
 import {
   assertFrozen,
+  lessonComponentAudit,
   lessonClusters,
   loadMain,
   materializeMain,
@@ -116,6 +117,10 @@ void test('candidate verifies bindings, eligible population and review sample wi
 
   assert.equal(candidate.populations.primaryEligible.length, 80);
   assert.equal(candidate.populations.primaryExcluded.length, 40);
+  assert.deepEqual(
+    candidate.populations.onboardingQ3Eligible,
+    candidate.populations.primaryExcluded.map((row) => row.caseId),
+  );
   assert.equal(candidate.populations.reviewParentCount, 360);
   assert.equal(candidate.populations.reviewChildCount, 480);
   assert.equal(new Set(candidate.populations.reviewUnits.map((row) => row.caseId)).size, 120);
@@ -123,8 +128,88 @@ void test('candidate verifies bindings, eligible population and review sample wi
   assert.equal(candidate.gates.filter((gate) => gate.status === 'PENDING').length, 7);
   assert.equal(candidate.manifest.experimentFrozen, false);
   assert.equal(candidate.manifest.index.embeddingModelRevision, null);
+  assert.equal(candidate.manifest.providersObserved.hfServedRevisionRequiredForFreeze, false);
+  assert.equal(candidate.manifest.pricing.researchEndpoint, 'OPENAI_LLM_ONLINE_INFERENCE_ONLY');
+  assert.equal(candidate.manifest.pricing.totalOnlineCost, null);
+  assert.equal(candidate.manifest.mainExecutionAuthorized, false);
   assert.equal(candidate.manifest.effectiveMainConfig, null);
   assert.equal(candidate.schedule.executable, false);
+});
+
+void test('independent graph traversal matches full-dataset labels retained in both quality endpoints', async () => {
+  const dataset = await loadMain();
+  const lessons = new Map(
+    dataset.cases.map((row) => [
+      row.case_id,
+      new Set(
+        row.runtime_input.operations.flatMap((child) =>
+          child.payload.context.catalog.map((entry) => entry.lessonSlug),
+        ),
+      ),
+    ]),
+  );
+  const independent = new Map<string, string>();
+
+  for (const id of lessons.keys()) {
+    if (independent.has(id)) continue;
+
+    const pending = [id];
+    const connected = new Set<string>();
+
+    while (pending.length > 0) {
+      const current = pending.pop();
+
+      assert.ok(current);
+
+      if (connected.has(current)) continue;
+
+      connected.add(current);
+
+      for (const [other, otherLessons] of lessons) {
+        if ([...(lessons.get(current) ?? [])].some((lesson) => otherLessons.has(lesson))) {
+          pending.push(other);
+        }
+      }
+    }
+
+    const minimum = [...connected].sort()[0];
+
+    for (const member of connected) independent.set(member, `lesson-component:${String(minimum)}`);
+  }
+
+  const actual = lessonClusters(dataset);
+
+  assert.deepEqual(
+    actual.map((row) => [row.caseId, row.clusterId]),
+    [...independent].sort(([a], [b]) => a.localeCompare(b)),
+  );
+  assert.deepEqual(
+    lessonClusters({ ...dataset, cases: [...dataset.cases].reverse() }).sort((a, b) =>
+      a.caseId.localeCompare(b.caseId),
+    ),
+    actual,
+  );
+
+  const audit = lessonComponentAudit(dataset);
+
+  assert.deepEqual(
+    audit.map((row) => [row.cases, row.q4Cases, row.q3Cases]),
+    [
+      [22, 15, 7],
+      [27, 18, 9],
+      [5, 4, 1],
+      [21, 15, 6],
+      [24, 15, 9],
+      [3, 2, 1],
+      [5, 3, 2],
+      [3, 2, 1],
+      [3, 2, 1],
+      [3, 2, 1],
+      [4, 2, 2],
+    ],
+  );
+  assert.equal(audit.filter((row) => row.q4Cases > 0).length, 11);
+  assert.equal(audit.filter((row) => row.q3Cases > 0).length, 11);
 });
 
 void test('writer refuses to overwrite an existing candidate', async () => {

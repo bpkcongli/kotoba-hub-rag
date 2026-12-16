@@ -1,0 +1,372 @@
+{
+  "schemaVersion": "exp-02-final-technical-verification-v1",
+  "task": "EXP-02",
+  "date": "2026-12-16",
+  "recordedAt": "2026-12-16T03:37:59.387904+00:00",
+  "status": "PASS_OFFLINE",
+  "node": "24.22.3",
+  "python": "3.14.4",
+  "numpy": "2.3.5",
+  "scipy": "1.16.3",
+  "executedProviderCalls": 0,
+  "mainOutputsObserved": false,
+  "liveEffectiveConfigVerified": false,
+  "paidDispatchReady": false,
+  "tests": {
+    "typescriptMeaningful": 72,
+    "pythonMeaningful": 18,
+    "totalMeaningful": 90,
+    "new": 75,
+    "existingPreparationAndQ3": 15,
+    "failed": 0,
+    "rerunFinalizeAfterMetadataFix": 6,
+    "rerunDoesNotIncreaseUniqueTestCount": true
+  },
+  "checks": {
+    "pythonTests": {
+      "exitCode": 0,
+      "commands": [
+        [
+          "python3",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tools/exp-02",
+          "-p",
+          "test_support_statistics.py",
+          "-v"
+        ]
+      ],
+      "tests": 18,
+      "log": "docs/research/evidence/exp-02-final-20261216/pythonTests.log",
+      "logSha256": "c920bf6c434889141993cfb3096a577c85559ab9ece923d2acc15872972a163e"
+    },
+    "format": {
+      "exitCode": 0,
+      "commands": [
+        [
+          "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+          "node_modules/prettier/bin/prettier.cjs",
+          "--check",
+          "--ignore-path",
+          "/dev/null",
+          "tools/exp-02",
+          "docs/research/EXP-02-final-decisions.md",
+          "docs/research/EXP-02-freeze-readiness.md",
+          "docs/research/EXP-02-analysis-plan.md",
+          "docs/research/RES-03-exp-02-amendment.md",
+          "docs/research/EXP-02-Q3-agreement.md",
+          "research/experiments/exp-02-v1/final-decisions-20261216.json",
+          "research/experiments/exp-02-v1/analysis-plan-final-20261216.json",
+          "research/experiments/exp-02-v1/main-config-approved-20261216.json"
+        ]
+      ],
+      "tests": 0,
+      "log": "docs/research/evidence/exp-02-final-20261216/format.log",
+      "logSha256": "6eb4f86b36dce49ec612c19cc92410f5382995ade84a87f217c72833e637be81"
+    },
+    "lint": {
+      "exitCode": 0,
+      "commands": [
+        [
+          "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+          "node_modules/eslint/bin/eslint.js",
+          "--config",
+          "tools/exp-02/eslint.config.mjs",
+          "tools/exp-02/audit-frozen.ts",
+          "tools/exp-02/cli.ts",
+          "tools/exp-02/cluster-statistics.test.ts",
+          "tools/exp-02/cluster-statistics.ts",
+          "tools/exp-02/dry-run-cli.ts",
+          "tools/exp-02/finalize-cli.ts",
+          "tools/exp-02/finalize.test.ts",
+          "tools/exp-02/finalize.ts",
+          "tools/exp-02/main-cost.test.ts",
+          "tools/exp-02/main-cost.ts",
+          "tools/exp-02/main-quality.test.ts",
+          "tools/exp-02/main-quality.ts",
+          "tools/exp-02/main-runtime.test.ts",
+          "tools/exp-02/main-runtime.ts",
+          "tools/exp-02/prepare.test.ts",
+          "tools/exp-02/prepare.ts",
+          "tools/exp-02/q3-agreement.test.ts",
+          "tools/exp-02/q3-agreement.ts",
+          "tools/exp-02/score-source.test.ts",
+          "tools/exp-02/score-source.ts"
+        ]
+      ],
+      "tests": 0,
+      "log": "docs/research/evidence/exp-02-final-20261216/lint.log",
+      "logSha256": "7c2cd3d1a4b13628b4f29dd18023c3a6c96f5098339f51b565539985535d773a"
+    },
+    "typecheck": {
+      "exitCode": 0,
+      "commands": [
+        [
+          "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+          "node_modules/typescript/bin/tsc",
+          "-p",
+          "tools/exp-02/tsconfig.json",
+          "--noEmit"
+        ]
+      ],
+      "tests": 0,
+      "log": "docs/research/evidence/exp-02-final-20261216/typecheck.log",
+      "logSha256": "c53847a983b8943f8ed8e2527af630946818209254f2d62a7e381ac03d807c33"
+    },
+    "whitespace": {
+      "exitCode": 0,
+      "commands": [
+        [
+          "git",
+          "diff",
+          "--check"
+        ]
+      ],
+      "tests": 0,
+      "log": "docs/research/evidence/exp-02-final-20261216/whitespace.log",
+      "logSha256": "046c10d210010d122572198b0072d4dfd0cb1566b83830c0f4c73402707a16d7"
+    },
+    "inheritedBindings": {
+      "exitCode": 0,
+      "commands": [
+        [
+          "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+          "--import",
+          "tsx",
+          "--input-type=module",
+          "-e",
+          "import { buildCandidate } from './tools/exp-02/prepare.ts'; const c=await buildCandidate(); console.log(JSON.stringify({status:'PASS',scope:'INHERITED_PILOT_CALIBRATION_DATASET_AND_REVIEW_CONSUMER_BINDINGS_REVALIDATED',sourceBindings:Object.keys(c.manifest.bindings).length,mainProviderCalls:0},null,2));"
+        ]
+      ],
+      "tests": 0,
+      "log": "docs/research/evidence/exp-02-final-20261216/inheritedBindings.log",
+      "logSha256": "2ef953949c998a5d9ab415fe7c5ce678c72fc8d470475c69b8b3fd6fb56913ba"
+    },
+    "mainDryRun": {
+      "exitCode": 0,
+      "commands": [
+        [
+          "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+          "--import",
+          "tsx",
+          "tools/exp-02/dry-run-cli.ts",
+          "/tmp/exp02-main-final-dryrun-20261216"
+        ]
+      ],
+      "tests": 0,
+      "log": "docs/research/evidence/exp-02-final-20261216/mainDryRun.log",
+      "logSha256": "679829912a102b7e7cb414bf64d1eb8eb5c5f20fbeda6afede187041acdf7ef4"
+    },
+    "typescriptTests": {
+      "exitCode": 0,
+      "commands": [
+        [
+          "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+          "--import",
+          "tsx",
+          "tools/exp-02/cluster-statistics.test.ts"
+        ],
+        [
+          "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+          "--import",
+          "tsx",
+          "tools/exp-02/finalize.test.ts"
+        ],
+        [
+          "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+          "--import",
+          "tsx",
+          "tools/exp-02/main-cost.test.ts"
+        ],
+        [
+          "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+          "--import",
+          "tsx",
+          "tools/exp-02/main-quality.test.ts"
+        ],
+        [
+          "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+          "--import",
+          "tsx",
+          "tools/exp-02/main-runtime.test.ts"
+        ],
+        [
+          "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+          "--import",
+          "tsx",
+          "tools/exp-02/prepare.test.ts"
+        ],
+        [
+          "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+          "--import",
+          "tsx",
+          "tools/exp-02/q3-agreement.test.ts"
+        ],
+        [
+          "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+          "--import",
+          "tsx",
+          "tools/exp-02/score-source.test.ts"
+        ]
+      ],
+      "tests": 72,
+      "log": "docs/research/evidence/exp-02-final-20261216/typescriptTests.log",
+      "logSha256": "748e7c5e7f1da99f9ab2b76c4d993f8c1c848362ad19e165a972f4945832d573"
+    },
+    "finalizeRerun": {
+      "exitCode": 0,
+      "commands": [
+        [
+          "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+          "--import",
+          "tsx",
+          "tools/exp-02/finalize.test.ts"
+        ]
+      ],
+      "tests": 6,
+      "log": "docs/research/evidence/exp-02-final-20261216/finalize-rerun.log",
+      "logSha256": "489136f4ef7b315901761f466e3af8742dfb047c003b4429c68b6653993d53a8"
+    }
+  },
+  "mainDryRun": {
+    "schemaVersion": "exp-02-offline-main-consumer-evidence-v1",
+    "status": "OFFLINE_MAIN_CONSUMER_VERIFIED",
+    "provenance": "SYNTHETIC_TEST_ONLY",
+    "node": "v24.22.3",
+    "options": {
+      "runId": "exp-03-main-v1",
+      "seed": "exp-02-v1-main-schedule-20261214",
+      "createdAt": "2026-12-16T00:00:00.000Z",
+      "timeoutMs": 120000
+    },
+    "planSha256": "dccfa19343a096873991447b1d43af3e2be495aebd42dd206a46dd801e18515a",
+    "runtimeConfigurationSha256": "f41679a12b2b6cc77d1a084b533c12e8c97a10bb98b85f29e892c520137c2ceb",
+    "datasetSha256": "139b11f23a46f607f2d89cb7d67bb20edbab7828ec244388fbc515d8abbdcd89",
+    "scheduledCases": 120,
+    "scheduledParents": 1800,
+    "scheduledChildren": 2400,
+    "financialEvidence": "SYNTHETIC_ESTIMATES_ONLY_NOT_A_REAL_BUDGET_CERTIFICATION",
+    "syntheticChargesPerSlotMicroUsd": {
+      "openai": 500,
+      "hf": 100,
+      "judge": 200,
+      "other": 0
+    },
+    "first": {
+      "planSha256": "dccfa19343a096873991447b1d43af3e2be495aebd42dd206a46dd801e18515a",
+      "policySha256": "18b4067b20ce3b71d9f21551621bac5a3cf5836c29f12f9afb3fb99bda415d93",
+      "scheduledParents": 1800,
+      "scheduledChildren": 2400,
+      "dispatched": 2400,
+      "completed": 2400,
+      "reservedMicroUsd": 1920000,
+      "financialCeilingUsd": 20,
+      "holdReason": null,
+      "complete": true
+    },
+    "resumed": {
+      "planSha256": "dccfa19343a096873991447b1d43af3e2be495aebd42dd206a46dd801e18515a",
+      "policySha256": "18b4067b20ce3b71d9f21551621bac5a3cf5836c29f12f9afb3fb99bda415d93",
+      "scheduledParents": 1800,
+      "scheduledChildren": 2400,
+      "dispatched": 0,
+      "completed": 2400,
+      "reservedMicroUsd": 1920000,
+      "financialCeilingUsd": 20,
+      "holdReason": null,
+      "complete": true
+    },
+    "newExecution": {
+      "generatorRuns": 0,
+      "judgeRuns": 0,
+      "providerCalls": 0,
+      "fakeTransportDispatches": 2400
+    },
+    "observedQuality": null,
+    "observedCostUsd": null,
+    "liveEffectiveConfigVerified": false,
+    "paidDispatchReady": false,
+    "journalSha256": "1c4c1083dd0aa8f5bce11b377a57ea5b65fbfa748e5286f4771b6f99d2622d0a",
+    "journalReceiptCount": 4801,
+    "journalRecordCount": 4801
+  },
+  "inheritedRuntimeEvidence": {
+    "scope": "UNCHANGED_CORE_RUNTIME_PILOT_INTEGRATION_REPLAY_RECONCILIATION_BOUND_AND_REVALIDATED",
+    "fullHistorical1054SuiteRerunThisTurn": false,
+    "sourcePolicy": "FROZEN_SOURCE_CONTENT_HASHES_WITH_EXISTING_REVIEW_01_PILOT_BINDINGS",
+    "researchResultsRewritten": false
+  },
+  "review": {
+    "independentTestsBeforeFinalIntegration": 68,
+    "includes": [
+      "CLUSTER_16",
+      "MAIN_QUALITY_10",
+      "SUPPORT_18",
+      "SOURCE_7",
+      "COST_6",
+      "RUNTIME_PRE_PATCH_11"
+    ],
+    "fixedFindings": [
+      "WILCOXON_SEED_BOUND_TO_APPROVED_LABEL",
+      "OMNIBUS_PREDECLARED_FRIEDMAN_ON_RESIDUAL_REJECTION",
+      "OBSERVED_FREEZE_AND_FINANCIAL_ADMISSION_VERIFICATION",
+      "FINALIZER_DRYRUN_FULL_PLAN_IDENTITY",
+      "FINALIZER_EXACT_APPROVED_PILOT_CONFIG"
+    ],
+    "scope": "READ_ONLY_NO_HUMAN_QUALITY_VALIDATION_CLAIM"
+  },
+  "sourceBindings": {
+    "tools/exp-02/audit-frozen.ts": "ac1c5edfc42ac31fd19ee42dce7db5c2e01c09d28e380c130558ce77183d392c",
+    "tools/exp-02/cli.ts": "c5ed99ab46b0fe4733cb783069e708ea27d41eb8a95453110d628643d0b2d0ed",
+    "tools/exp-02/cluster-statistics.test.ts": "284ec4253a5e5e00ff7403b6c64438a78fa9d3943289b1b1bde32ef419943db0",
+    "tools/exp-02/cluster-statistics.ts": "12d9a2b610bbb170d9b8755e85076db46197ac77935d25bd9a0456d2465cdc81",
+    "tools/exp-02/dry-run-cli.ts": "5f210dae48d1a6e9bee51df93f2b2ab7c9679ff5feabd8fafea49fec196820dd",
+    "tools/exp-02/eslint.config.mjs": "70df2c23dd4d511200ab268c7414110dcd2ddfdc655b68ee480a691ec2a3ad30",
+    "tools/exp-02/finalize-cli.ts": "38bbfe28389ea1dfe1b41789165340b1f4c34486f3faa87cf631a1fcfa5d965d",
+    "tools/exp-02/finalize.test.ts": "6219dea14913d3000eec19c187019d05fd503d16207517752db36788d4429710",
+    "tools/exp-02/finalize.ts": "fe291fb1ce064d2bc7757fade9033be641f26adda7ce20c9ee2ae4f1b035ab9c",
+    "tools/exp-02/main-cost.test.ts": "de74cd75c3d33b8826b257d2c8e63996d49bb1ac4a35251bad23803f567a4af8",
+    "tools/exp-02/main-cost.ts": "09a11e8538d63204ea8e96e9fbc8f4f54dd36ff7eccf864b7ad1330ac6e03a40",
+    "tools/exp-02/main-quality.test.ts": "2d4fefab2528c8c457502a6b947371b24cd17e5fb09b4dbcfe78466a8ca427f6",
+    "tools/exp-02/main-quality.ts": "7377addafb098158382bbc265b98804bbfe7867b5536953487d0339291fe6758",
+    "tools/exp-02/main-runtime.test.ts": "6c1b5b5128a567947ec70170c3e75644111ef32027d2acf36fd269a54b72ddb0",
+    "tools/exp-02/main-runtime.ts": "4e40051e1bb9906ed93f2068f1889cc12c8d95b51bb1c1bedd60063ed32ac7f0",
+    "tools/exp-02/prepare.test.ts": "61203d5e5a0f914a04eddc657a536648e0875ff1f3de615cb891352c672a4ac8",
+    "tools/exp-02/prepare.ts": "89f689573d44bc5720af9dbbe173ab486aa7e4607ffcb680e988ae9965f3472e",
+    "tools/exp-02/q3-agreement.test.ts": "f37a2b92a231efea0d35800c3d9ea3adcb56e5aaf38dd08747795dd94d071bee",
+    "tools/exp-02/q3-agreement.ts": "ebf3e071ad427470ffee2dccb28b0ec4838d6aa984a39784ea6b4d717dffff06",
+    "tools/exp-02/requirements-analysis.txt": "e61c0604d9f478a6da0cc20f6d99197cafcd682fc98b0d7c25bc6057d9b228cb",
+    "tools/exp-02/score-source.test.ts": "152b5c260eb71c79e5f68494879f441281543d034d206b8c5942fc17276365e8",
+    "tools/exp-02/score-source.ts": "83c84262e2bb75b6208bb98f976fa3f58c10acb1ab815115abca2287f1972e63",
+    "tools/exp-02/support_statistics.py": "c1cbfcf9e3bf657d77c992cf0d9e12fd00c39e4ade36d2c3e1c779949cd2105b",
+    "tools/exp-02/test_support_statistics.py": "e625c947b116376d290caf14b2ccfa91321659e86f82b58412be7bd36291312b",
+    "tools/exp-02/tsconfig.json": "7e367c19158fa90e77d59ff08828c0b1b5c19eecb1138f34b47d43ebd76db9ce",
+    "research/experiments/exp-02-v1/final-decisions-20261216.json": "a32abebfb55ded9201e5224dbcc2c31c469fd7f8c4d33c949cc7a2d112962fa2",
+    "research/experiments/exp-02-v1/analysis-plan-final-20261216.json": "b3f345434fa843934cbdfea39c70a4e2896fec9272b68845c1ce8c8e16572de2",
+    "research/experiments/exp-02-v1/main-config-approved-20261216.json": "b004c59dd4950ca0b182eb86ea76e1a8e3ea431eb5b03e51c5e790fbeafabafb"
+  },
+  "evidenceBindings": {
+    "docs/research/evidence/exp-02-final-20261216/finalize-rerun.log": "489136f4ef7b315901761f466e3af8742dfb047c003b4429c68b6653993d53a8",
+    "docs/research/evidence/exp-02-final-20261216/format.log": "6eb4f86b36dce49ec612c19cc92410f5382995ade84a87f217c72833e637be81",
+    "docs/research/evidence/exp-02-final-20261216/inheritedBindings.log": "2ef953949c998a5d9ab415fe7c5ce678c72fc8d470475c69b8b3fd6fb56913ba",
+    "docs/research/evidence/exp-02-final-20261216/lint.log": "7c2cd3d1a4b13628b4f29dd18023c3a6c96f5098339f51b565539985535d773a",
+    "docs/research/evidence/exp-02-final-20261216/main-dry-run.json": "9d849dd284aa907acedff3d2ed4edd9ef6d98cb63fb03b0ef59e376ecc86239e",
+    "docs/research/evidence/exp-02-final-20261216/mainDryRun.log": "679829912a102b7e7cb414bf64d1eb8eb5c5f20fbeda6afede187041acdf7ef4",
+    "docs/research/evidence/exp-02-final-20261216/pythonTests.log": "c920bf6c434889141993cfb3096a577c85559ab9ece923d2acc15872972a163e",
+    "docs/research/evidence/exp-02-final-20261216/synthetic-journal.jsonl.gz": "702aedef24d70b0c439d6b8fe0b4d2cdb2432e92527527b31db3a70053f986db",
+    "docs/research/evidence/exp-02-final-20261216/typecheck.log": "c53847a983b8943f8ed8e2527af630946818209254f2d62a7e381ac03d807c33",
+    "docs/research/evidence/exp-02-final-20261216/typescriptTests.log": "748e7c5e7f1da99f9ab2b76c4d993f8c1c848362ad19e165a972f4945832d573",
+    "docs/research/evidence/exp-02-final-20261216/whitespace.log": "046c10d210010d122572198b0072d4dfd0cb1566b83830c0f4c73402707a16d7"
+  },
+  "limitations": [
+    "SYNTHETIC_DRYRUN_NOT_MAIN_OUTCOMES",
+    "FINANCIAL_CAPS_SYNTHETIC_NO_PROVIDER_COST_CERTIFICATION",
+    "ACTUAL_LIVE_CONFIG_AND_INDEX_CHECKS_REQUIRED_BEFORE_EXP03",
+    "OPENAI_HF_SERVED_REVISIONS_REMAIN_NULL_ACCEPTED_LIMITATIONS",
+    "STATISTICAL_ASSUMPTIONS_NOT_EMPIRICALLY_VERIFIED",
+    "FULL_MANUAL_CAPACITY_NOT_COMMITTED_NE_FALLBACK_APPROVED",
+    "NO_GENERATOR_JUDGE_OR_PROVIDER_CALLS"
+  ]
+}

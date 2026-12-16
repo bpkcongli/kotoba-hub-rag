@@ -1,0 +1,26 @@
+COMMAND ["python3", "-m", "unittest", "discover", "-s", "tools/exp-02", "-p", "test_support_statistics.py", "-v"]
+test_omnibus_ne_guards (test_support_statistics.OmnibusTests.test_omnibus_ne_guards) ... ok
+test_residual_rejection_selects_predeclared_friedman_branch (test_support_statistics.OmnibusTests.test_residual_rejection_selects_predeclared_friedman_branch) ... ok
+test_synthetic_friedman_perfect_rank_reference (test_support_statistics.OmnibusTests.test_synthetic_friedman_perfect_rank_reference) ... ok
+test_synthetic_friedman_ties_match_scipy (test_support_statistics.OmnibusTests.test_synthetic_friedman_ties_match_scipy) ... ok
+test_synthetic_rm_anova_matches_independent_ss_and_contrasts (test_support_statistics.OmnibusTests.test_synthetic_rm_anova_matches_independent_ss_and_contrasts) ... ok
+test_asymmetric_rejected_normality_is_ne (test_support_statistics.PairedSupportTests.test_asymmetric_rejected_normality_is_ne) ... ok
+test_degenerate_and_missing_values_remain_ne (test_support_statistics.PairedSupportTests.test_degenerate_and_missing_values_remain_ne) ... ok
+test_flags_must_be_explicit_boolean (test_support_statistics.PairedSupportTests.test_flags_must_be_explicit_boolean) ... ok
+test_independence_false_retains_descriptive_results_but_no_test (test_support_statistics.PairedSupportTests.test_independence_false_retains_descriptive_results_but_no_test) ... ok
+test_symmetric_rejected_normality_uses_wilcoxon (test_support_statistics.PairedSupportTests.test_symmetric_rejected_normality_uses_wilcoxon) ... ok
+test_synthetic_shapiro_skew_and_t_match_pinned_scipy (test_support_statistics.PairedSupportTests.test_synthetic_shapiro_skew_and_t_match_pinned_scipy) ... ok
+test_synthetic_three_case_t_has_analytic_reference (test_support_statistics.PairedSupportTests.test_synthetic_three_case_t_has_analytic_reference) ... ok
+test_candidate_seed_label_derivation_and_replay_reference (test_support_statistics.WilcoxonTests.test_candidate_seed_label_derivation_and_replay_reference) ... ok
+test_exact_ties_match_independent_brute_force_signs (test_support_statistics.WilcoxonTests.test_exact_ties_match_independent_brute_force_signs) ... ok
+test_exact_twenty_and_seeded_twenty_one_boundary (test_support_statistics.WilcoxonTests.test_exact_twenty_and_seeded_twenty_one_boundary) ... ok
+test_synthetic_all_positive_three_ranks_exact_reference (test_support_statistics.WilcoxonTests.test_synthetic_all_positive_three_ranks_exact_reference) ... ok
+test_synthetic_three_nonzero_ranks_matches_hand_enumeration (test_support_statistics.WilcoxonTests.test_synthetic_three_nonzero_ranks_matches_hand_enumeration) ... ok
+test_zero_drop_and_midrank_ties_have_hand_reference (test_support_statistics.WilcoxonTests.test_zero_drop_and_midrank_ties_have_hand_reference) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.036s
+
+OK
+
+EXIT 0

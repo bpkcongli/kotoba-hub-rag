@@ -1,0 +1,14 @@
+✔ Q3 uses equal child means and ignores difficulty and secondary components (7.023403ms)
+✔ Q3 withholds parent for any required NE or N/A component without reweighting (3.880222ms)
+✔ Q3 keeps unavailable required children and outcome overrides in the denominator (2.591482ms)
+✔ Q3 rejects duplicate child identities, mismatched parent IDs and case metadata (19.828116ms)
+✔ Q3 preserves modes/repetitions within case clusters, excludes other use cases and does not mutate sources (4.16118ms)
+✔ Q3 pilot regression uses immutable v2 pairs: 19/24 parents, distinct NA/NE, fixed-seed case bootstrap (395.802348ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 446.763799

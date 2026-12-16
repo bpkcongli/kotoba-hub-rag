@@ -1,0 +1,105 @@
+{
+  "schemaVersion": "exp-02-final-researcher-decisions-v1",
+  "task": "EXP-02",
+  "date": "2026-12-16",
+  "recordedAt": "2026-12-16T03:16:20.598681+00:00",
+  "authority": "PROJECT_RESEARCHER_USER",
+  "source": "Keputusan eksplisit pengguna untuk menutup EXP-02 beserta dua jawaban klarifikasi pada percakapan 16 Desember 2026.",
+  "status": "APPROVED_POLICIES_SCOPE_BUDGET_PENDING_TECHNICAL_FREEZE",
+  "supersedesPendingApprovalFieldsIn": "research/experiments/exp-02-v1/decision-20261216.json",
+  "statements": [
+    {
+      "id": "MAIN_POLICY",
+      "text": "Konfigurasi main, environment, dan manifest final: pertahankan policy hasil pilot sebagai konfigurasi main: DENSE, sparse OFF, top-k 5, candidate limit 20, rerank pool 10, maksimal dua retrieval stage, rewrite OFF, retry nol, deadline 120 detik, concurrency satu, dan response/query cache OFF."
+    },
+    {
+      "id": "MAIN_SCOPE",
+      "text": "Scope dan pagu pengeluaran main berbayar: saya mengotorisasi satu cohort main yang telah dibekukan, dengan 120 kasus × lima repetition × tiga mode: 1.800 parent/2.400 operasi terjadwal"
+    },
+    {
+      "id": "Q3_ACCEPTANCE",
+      "text": "Penerimaan reliabilitas Q3 onboarding: Saya sudah menghitung agreement Q3, dan saya menerima reliabilitas Q3. Anda menilai kelayakan judge atau menetapkan fallback manual sesuai kebijakan nomor 1."
+    },
+    {
+      "id": "FINAL_ANALYSIS",
+      "text": "Metode analisis final, asumsi, dan kriteria ukuran efek: gunakan kandidat yang sudah ditulis sebagai dasar final"
+    },
+    {
+      "id": "JUDGE_MANUAL_POLICY",
+      "text": "Kebijakan judge, penilaian manual, dan kapasitas Anda: pertahankan judge v2 pada scope kalibrasi yang sudah diterima. Untuk komponen low-ICC/NE, gunakan penilaian manual atas seluruh output terkait sebelum menyatakan batas kualitasnya terpenuhi. Jika cakupan manual tidak tersedia, hasil terkait tetap NE. Pemilihan sumber skor harus konsisten menurut kelompok yang ditetapkan sebelumnya, tanpa memilih manual atau judge berdasarkan skor yang lebih menguntungkan."
+    },
+    {
+      "id": "TOTAL_BUDGET",
+      "text": "USD 20 dan sudah mencakup judge/HF"
+    },
+    {
+      "id": "OPENAI_ALIAS_LIMITATION",
+      "text": "Terima alias dan keterbatasan revision (rekomendasi untuk melanjutkan freeze)"
+    }
+  ],
+  "scope": {
+    "cohorts": 1,
+    "cases": 120,
+    "repetitions": 5,
+    "modes": ["LLM_ONLY", "SINGLE_STAGE", "ADAPTIVE"],
+    "scheduledParents": 1800,
+    "scheduledOperations": 2400,
+    "condition": "ONE_FROZEN_COHORT_ONLY_NO_RERUN_OR_REPLACEMENT_OF_FAILURES"
+  },
+  "budget": {
+    "currency": "USD",
+    "maximum": 20,
+    "scope": "ALL_COHORT_CHARGES_INCLUDING_OPENAI_ONLINE_JUDGE_AND_HF",
+    "researchCostEndpointUnchanged": "OPENAI_LLM_ONLINE_INFERENCE_ONLY",
+    "unknownCostPolicy": "HOLD_DISPATCH_UNLESS_CONSERVATIVE_FINANCIAL_UPPER_BOUND_RESERVED_WITHIN_TOTAL_CEILING",
+    "ceilingExhausted": "STOP_NO_AUTOMATIC_BUDGET_INCREASE_OR_NEW_COHORT",
+    "topUpAuthorized": false
+  },
+  "q3": {
+    "accepted": true,
+    "evidence": "research/experiments/exp-02-v1/q3-agreement-20261216/results.json",
+    "sha256": "8f4459574de8b5517c9784197a9fbc8e7d720c4465343ed88163630f916431d4",
+    "pointICC": 0.9435385636837951,
+    "scope": "PILOT_V2_POST_DISCLOSURE_EXISTING_PAIRS_MAIN_AUDIT_REQUIRED"
+  },
+  "manual": {
+    "policyApproved": true,
+    "group": "OPERATION_X_COMPONENT_ALL_MODES_AND_REPETITIONS",
+    "coverageRequired": "ALL_RELATED_SCHEDULED_OUTPUTS_BEFORE_COMPONENT_BOUND_CLAIM",
+    "missingCoverage": "NOT_EVALUABLE_FOR_ENTIRE_GROUP_NO_PARTIAL_MANUAL_JUDGE_MIX",
+    "sourceSelection": "PREDECLARED_GROUP_ONLY_NEVER_PREFERRED_SCORE",
+    "capacityCommitted": false,
+    "secondsPerChild": null,
+    "mainAuditParents": 360,
+    "mainAuditChildren": 480,
+    "selectedFailuresReplaced": false
+  },
+  "analysis": {
+    "basis": "research/experiments/exp-02-v1/analysis-plan.json",
+    "basisSha256": "677ff6e672e5a5c882473df7e648b3ea07131b95543190f38f0d527dfeaa932d",
+    "methodAndEffectApproved": true,
+    "assumptionsEmpiricallyVerified": false,
+    "assumptionFailure": "CONFIRMATORY_NE_NO_PROMOTION_OF_CASE_TESTS",
+    "numericalVerificationRequiredBeforeFreeze": true
+  },
+  "modelIdentity": {
+    "generator": "gpt-5.6-terra",
+    "normalizer": "gpt-5.6-luna",
+    "servedRevision": null,
+    "requestedAliasWithPilotEvidenceAccepted": true,
+    "judge": "gpt-6.1-sol",
+    "judgeScope": "ACCEPTED_EVAL_02_V2_OPERATOR_ATTESTATION",
+    "hiddenFallbackAllowed": false,
+    "reproducibilityLimitation": "ACTUAL_SERVED_REVISION_UNVERIFIED_NO_IDENTICAL_BACKEND_REPRODUCTION_CLAIM"
+  },
+  "configurationApproved": true,
+  "environmentPin": "24.22.3",
+  "finalManifestToBeBoundByTechnicalVerification": true,
+  "mainExecutionScopeApproved": true,
+  "paidExecutionScopeApproved": true,
+  "experimentFrozen": false,
+  "mainExecutionAuthorized": false,
+  "paidExecutionAuthorized": false,
+  "executedProviderCalls": 0,
+  "remainingResearcherPolicyApprovals": []
+}

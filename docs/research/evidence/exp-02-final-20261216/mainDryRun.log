@@ -1,0 +1,62 @@
+COMMAND ["/home/user/.nvm/versions/node/v24.22.3/bin/node", "--import", "tsx", "tools/exp-02/dry-run-cli.ts", "/tmp/exp02-main-final-dryrun-20261216"]
+{
+  "schemaVersion": "exp-02-offline-main-consumer-evidence-v1",
+  "status": "OFFLINE_MAIN_CONSUMER_VERIFIED",
+  "provenance": "SYNTHETIC_TEST_ONLY",
+  "node": "v24.22.3",
+  "options": {
+    "runId": "exp-03-main-v1",
+    "seed": "exp-02-v1-main-schedule-20261214",
+    "createdAt": "2026-12-16T00:00:00.000Z",
+    "timeoutMs": 120000
+  },
+  "planSha256": "dccfa19343a096873991447b1d43af3e2be495aebd42dd206a46dd801e18515a",
+  "runtimeConfigurationSha256": "f41679a12b2b6cc77d1a084b533c12e8c97a10bb98b85f29e892c520137c2ceb",
+  "datasetSha256": "139b11f23a46f607f2d89cb7d67bb20edbab7828ec244388fbc515d8abbdcd89",
+  "scheduledCases": 120,
+  "scheduledParents": 1800,
+  "scheduledChildren": 2400,
+  "financialEvidence": "SYNTHETIC_ESTIMATES_ONLY_NOT_A_REAL_BUDGET_CERTIFICATION",
+  "syntheticChargesPerSlotMicroUsd": {
+    "openai": 500,
+    "hf": 100,
+    "judge": 200,
+    "other": 0
+  },
+  "first": {
+    "planSha256": "dccfa19343a096873991447b1d43af3e2be495aebd42dd206a46dd801e18515a",
+    "policySha256": "18b4067b20ce3b71d9f21551621bac5a3cf5836c29f12f9afb3fb99bda415d93",
+    "scheduledParents": 1800,
+    "scheduledChildren": 2400,
+    "dispatched": 2400,
+    "completed": 2400,
+    "reservedMicroUsd": 1920000,
+    "financialCeilingUsd": 20,
+    "holdReason": null,
+    "complete": true
+  },
+  "resumed": {
+    "planSha256": "dccfa19343a096873991447b1d43af3e2be495aebd42dd206a46dd801e18515a",
+    "policySha256": "18b4067b20ce3b71d9f21551621bac5a3cf5836c29f12f9afb3fb99bda415d93",
+    "scheduledParents": 1800,
+    "scheduledChildren": 2400,
+    "dispatched": 0,
+    "completed": 2400,
+    "reservedMicroUsd": 1920000,
+    "financialCeilingUsd": 20,
+    "holdReason": null,
+    "complete": true
+  },
+  "newExecution": {
+    "generatorRuns": 0,
+    "judgeRuns": 0,
+    "providerCalls": 0,
+    "fakeTransportDispatches": 2400
+  },
+  "observedQuality": null,
+  "observedCostUsd": null,
+  "liveEffectiveConfigVerified": false,
+  "paidDispatchReady": false
+}
+
+EXIT 0

@@ -1,0 +1,176 @@
+{
+  "schemaVersion": "exp-02-score-source-policy-v1",
+  "group": "OPERATION_X_COMPONENT_ALL_MODES_REPETITIONS",
+  "groups": [
+    {
+      "operation": "generate",
+      "component": "faithfulness",
+      "pilotICC": 0.8589010227075748,
+      "source": "JUDGE_V2_WITH_MAIN_AUDIT"
+    },
+    {
+      "operation": "generate",
+      "component": "answer_correctness",
+      "pilotICC": 0.8076923076923076,
+      "source": "JUDGE_V2_WITH_MAIN_AUDIT"
+    },
+    {
+      "operation": "generate",
+      "component": "target_skill_adherence",
+      "pilotICC": 0.5876288659793814,
+      "source": "MANUAL_ALL_OR_NE"
+    },
+    {
+      "operation": "generate",
+      "component": "difficulty_fit",
+      "pilotICC": 0.6,
+      "source": "MANUAL_ALL_OR_NE"
+    },
+    {
+      "operation": "generate",
+      "component": "response_relevancy",
+      "pilotICC": -9.714451465470112e-17,
+      "source": "MANUAL_ALL_OR_NE"
+    },
+    {
+      "operation": "generate",
+      "component": "profile_alignment",
+      "pilotICC": 0.361702127659575,
+      "source": "MANUAL_ALL_OR_NE"
+    },
+    {
+      "operation": "generate",
+      "component": "syllabus_compliance",
+      "pilotICC": -1.4571677198205177e-16,
+      "source": "MANUAL_ALL_OR_NE"
+    },
+    {
+      "operation": "evaluate",
+      "component": "faithfulness",
+      "pilotICC": 0.5014603457092769,
+      "source": "MANUAL_ALL_OR_NE"
+    },
+    {
+      "operation": "evaluate",
+      "component": "answer_correctness",
+      "pilotICC": null,
+      "source": "MANUAL_ALL_OR_NE"
+    },
+    {
+      "operation": "evaluate",
+      "component": "target_skill_adherence",
+      "pilotICC": null,
+      "source": "MANUAL_ALL_OR_NE"
+    },
+    {
+      "operation": "evaluate",
+      "component": "difficulty_fit",
+      "pilotICC": null,
+      "source": "MANUAL_ALL_OR_NE"
+    },
+    {
+      "operation": "evaluate",
+      "component": "response_relevancy",
+      "pilotICC": null,
+      "source": "MANUAL_ALL_OR_NE"
+    },
+    {
+      "operation": "evaluate",
+      "component": "profile_alignment",
+      "pilotICC": null,
+      "source": "MANUAL_ALL_OR_NE"
+    },
+    {
+      "operation": "evaluate",
+      "component": "syllabus_compliance",
+      "pilotICC": null,
+      "source": "MANUAL_ALL_OR_NE"
+    },
+    {
+      "operation": "normalize",
+      "component": "faithfulness",
+      "pilotICC": 0.8275862068965516,
+      "source": "JUDGE_V2_WITH_MAIN_AUDIT"
+    },
+    {
+      "operation": "normalize",
+      "component": "answer_correctness",
+      "pilotICC": 0.9364548494983277,
+      "source": "JUDGE_V2_WITH_MAIN_AUDIT"
+    },
+    {
+      "operation": "normalize",
+      "component": "target_skill_adherence",
+      "pilotICC": 1,
+      "source": "JUDGE_V2_WITH_MAIN_AUDIT"
+    },
+    {
+      "operation": "normalize",
+      "component": "difficulty_fit",
+      "pilotICC": null,
+      "source": "NOT_APPLICABLE"
+    },
+    {
+      "operation": "normalize",
+      "component": "response_relevancy",
+      "pilotICC": 0.7912087912087914,
+      "source": "JUDGE_V2_WITH_MAIN_AUDIT"
+    },
+    {
+      "operation": "normalize",
+      "component": "profile_alignment",
+      "pilotICC": 1,
+      "source": "JUDGE_V2_WITH_MAIN_AUDIT"
+    },
+    {
+      "operation": "normalize",
+      "component": "syllabus_compliance",
+      "pilotICC": null,
+      "source": "MANUAL_ALL_OR_NE"
+    },
+    {
+      "operation": "recommend",
+      "component": "faithfulness",
+      "pilotICC": 1,
+      "source": "JUDGE_V2_WITH_MAIN_AUDIT"
+    },
+    {
+      "operation": "recommend",
+      "component": "answer_correctness",
+      "pilotICC": null,
+      "source": "MANUAL_ALL_OR_NE"
+    },
+    {
+      "operation": "recommend",
+      "component": "target_skill_adherence",
+      "pilotICC": null,
+      "source": "MANUAL_ALL_OR_NE"
+    },
+    {
+      "operation": "recommend",
+      "component": "difficulty_fit",
+      "pilotICC": 1,
+      "source": "JUDGE_V2_WITH_MAIN_AUDIT"
+    },
+    {
+      "operation": "recommend",
+      "component": "response_relevancy",
+      "pilotICC": null,
+      "source": "MANUAL_ALL_OR_NE"
+    },
+    {
+      "operation": "recommend",
+      "component": "profile_alignment",
+      "pilotICC": null,
+      "source": "MANUAL_ALL_OR_NE"
+    },
+    {
+      "operation": "recommend",
+      "component": "syllabus_compliance",
+      "pilotICC": null,
+      "source": "MANUAL_ALL_OR_NE"
+    }
+  ],
+  "manualCoverage": null,
+  "compositeSource": "JUDGE_V2_ACCEPTED_SCOPE_WITH_MAIN_AUDIT_NOT_SELECTIVE_COMPONENT_MIX"
+}

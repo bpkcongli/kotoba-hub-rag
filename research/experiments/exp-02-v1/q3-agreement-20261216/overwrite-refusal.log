@@ -1,0 +1,15 @@
+node:internal/fs/promises:1345
+  return new FileHandle(await PromisePrototypeThen(
+                        ^
+
+Error: EEXIST: file already exists, open '/tmp/q3-results-node24-20261216.json'
+    at async open (node:internal/fs/promises:1345:25)
+    at async writeFile (node:internal/fs/promises:1972:14)
+    at async <anonymous> (/home/user/Testing/kotoba-hub-rag/tools/exp-02/q3-agreement.ts:240:3) {
+  errno: -17,
+  code: 'EEXIST',
+  syscall: 'open',
+  path: '/tmp/q3-results-node24-20261216.json'
+}
+
+Node.js v24.22.3

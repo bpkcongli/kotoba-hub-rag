@@ -1,0 +1,5431 @@
+{
+  "status": "ENDPOINT_DEFINITIONS_APPROVED_OBSERVED_PAIRS_PENDING",
+  "primaryEligible": [
+    "main-001",
+    "main-002",
+    "main-003",
+    "main-004",
+    "main-005",
+    "main-006",
+    "main-007",
+    "main-008",
+    "main-009",
+    "main-010",
+    "main-011",
+    "main-012",
+    "main-013",
+    "main-014",
+    "main-015",
+    "main-016",
+    "main-017",
+    "main-018",
+    "main-019",
+    "main-020",
+    "main-021",
+    "main-022",
+    "main-023",
+    "main-024",
+    "main-025",
+    "main-026",
+    "main-027",
+    "main-028",
+    "main-029",
+    "main-030",
+    "main-031",
+    "main-032",
+    "main-033",
+    "main-034",
+    "main-035",
+    "main-036",
+    "main-037",
+    "main-038",
+    "main-039",
+    "main-040",
+    "main-041",
+    "main-042",
+    "main-043",
+    "main-044",
+    "main-045",
+    "main-046",
+    "main-047",
+    "main-048",
+    "main-049",
+    "main-050",
+    "main-051",
+    "main-052",
+    "main-053",
+    "main-054",
+    "main-055",
+    "main-056",
+    "main-057",
+    "main-058",
+    "main-059",
+    "main-060",
+    "main-061",
+    "main-062",
+    "main-063",
+    "main-064",
+    "main-065",
+    "main-066",
+    "main-067",
+    "main-068",
+    "main-069",
+    "main-070",
+    "main-071",
+    "main-072",
+    "main-073",
+    "main-074",
+    "main-075",
+    "main-076",
+    "main-077",
+    "main-078",
+    "main-079",
+    "main-080"
+  ],
+  "primaryExcluded": [
+    {
+      "caseId": "main-081",
+      "reason": "SEPARATE_Q3_ONBOARDING_ENDPOINT_NOT_POOLED_WITH_Q4"
+    },
+    {
+      "caseId": "main-082",
+      "reason": "SEPARATE_Q3_ONBOARDING_ENDPOINT_NOT_POOLED_WITH_Q4"
+    },
+    {
+      "caseId": "main-083",
+      "reason": "SEPARATE_Q3_ONBOARDING_ENDPOINT_NOT_POOLED_WITH_Q4"
+    },
+    {
+      "caseId": "main-084",
+      "reason": "SEPARATE_Q3_ONBOARDING_ENDPOINT_NOT_POOLED_WITH_Q4"
+    },
+    {
+      "caseId": "main-085",
+      "reason": "SEPARATE_Q3_ONBOARDING_ENDPOINT_NOT_POOLED_WITH_Q4"
+    },
+    {
+      "caseId": "main-086",
+      "reason": "SEPARATE_Q3_ONBOARDING_ENDPOINT_NOT_POOLED_WITH_Q4"
+    },
+    {
+      "caseId": "main-087",
+      "reason": "SEPARATE_Q3_ONBOARDING_ENDPOINT_NOT_POOLED_WITH_Q4"
+    },
+    {
+      "caseId": "main-088",
+      "reason": "SEPARATE_Q3_ONBOARDING_ENDPOINT_NOT_POOLED_WITH_Q4"
+    },
+    {
+      "caseId": "main-089",
+      "reason": "SEPARATE_Q3_ONBOARDING_ENDPOINT_NOT_POOLED_WITH_Q4"
+    },
+    {
+      "caseId": "main-090",
+      "reason": "SEPARATE_Q3_ONBOARDING_ENDPOINT_NOT_POOLED_WITH_Q4"
+    },
+    {
+      "caseId": "main-091",
+      "reason": "SEPARATE_Q3_ONBOARDING_ENDPOINT_NOT_POOLED_WITH_Q4"
+    },
+    {
+      "caseId": "main-092",
+      "reason": "SEPARATE_Q3_ONBOARDING_ENDPOINT_NOT_POOLED_WITH_Q4"
+    },
+    {
+      "caseId": "main-093",
+      "reason": "SEPARATE_Q3_ONBOARDING_ENDPOINT_NOT_POOLED_WITH_Q4"
+    },
+    {
+      "caseId": "main-094",
+      "reason": "SEPARATE_Q3_ONBOARDING_ENDPOINT_NOT_POOLED_WITH_Q4"
+    },
+    {
+      "caseId": "main-095",
+      "reason": "SEPARATE_Q3_ONBOARDING_ENDPOINT_NOT_POOLED_WITH_Q4"
+    },
+    {
+      "caseId": "main-096",
+      "reason": "SEPARATE_Q3_ONBOARDING_ENDPOINT_NOT_POOLED_WITH_Q4"
+    },
+    {
+      "caseId": "main-097",
+      "reason": "SEPARATE_Q3_ONBOARDING_ENDPOINT_NOT_POOLED_WITH_Q4"
+    },
+    {
+      "caseId": "main-098",
+      "reason": "SEPARATE_Q3_ONBOARDING_ENDPOINT_NOT_POOLED_WITH_Q4"
+    },
+    {
+      "caseId": "main-099",
+      "reason": "SEPARATE_Q3_ONBOARDING_ENDPOINT_NOT_POOLED_WITH_Q4"
+    },
+    {
+      "caseId": "main-100",
+      "reason": "SEPARATE_Q3_ONBOARDING_ENDPOINT_NOT_POOLED_WITH_Q4"
+    },
+    {
+      "caseId": "main-101",
+      "reason": "SEPARATE_Q3_ONBOARDING_ENDPOINT_NOT_POOLED_WITH_Q4"
+    },
+    {
+      "caseId": "main-102",
+      "reason": "SEPARATE_Q3_ONBOARDING_ENDPOINT_NOT_POOLED_WITH_Q4"
+    },
+    {
+      "caseId": "main-103",
+      "reason": "SEPARATE_Q3_ONBOARDING_ENDPOINT_NOT_POOLED_WITH_Q4"
+    },
+    {
+      "caseId": "main-104",
+      "reason": "SEPARATE_Q3_ONBOARDING_ENDPOINT_NOT_POOLED_WITH_Q4"
+    },
+    {
+      "caseId": "main-105",
+      "reason": "SEPARATE_Q3_ONBOARDING_ENDPOINT_NOT_POOLED_WITH_Q4"
+    },
+    {
+      "caseId": "main-106",
+      "reason": "SEPARATE_Q3_ONBOARDING_ENDPOINT_NOT_POOLED_WITH_Q4"
+    },
+    {
+      "caseId": "main-107",
+      "reason": "SEPARATE_Q3_ONBOARDING_ENDPOINT_NOT_POOLED_WITH_Q4"
+    },
+    {
+      "caseId": "main-108",
+      "reason": "SEPARATE_Q3_ONBOARDING_ENDPOINT_NOT_POOLED_WITH_Q4"
+    },
+    {
+      "caseId": "main-109",
+      "reason": "SEPARATE_Q3_ONBOARDING_ENDPOINT_NOT_POOLED_WITH_Q4"
+    },
+    {
+      "caseId": "main-110",
+      "reason": "SEPARATE_Q3_ONBOARDING_ENDPOINT_NOT_POOLED_WITH_Q4"
+    },
+    {
+      "caseId": "main-111",
+      "reason": "SEPARATE_Q3_ONBOARDING_ENDPOINT_NOT_POOLED_WITH_Q4"
+    },
+    {
+      "caseId": "main-112",
+      "reason": "SEPARATE_Q3_ONBOARDING_ENDPOINT_NOT_POOLED_WITH_Q4"
+    },
+    {
+      "caseId": "main-113",
+      "reason": "SEPARATE_Q3_ONBOARDING_ENDPOINT_NOT_POOLED_WITH_Q4"
+    },
+    {
+      "caseId": "main-114",
+      "reason": "SEPARATE_Q3_ONBOARDING_ENDPOINT_NOT_POOLED_WITH_Q4"
+    },
+    {
+      "caseId": "main-115",
+      "reason": "SEPARATE_Q3_ONBOARDING_ENDPOINT_NOT_POOLED_WITH_Q4"
+    },
+    {
+      "caseId": "main-116",
+      "reason": "SEPARATE_Q3_ONBOARDING_ENDPOINT_NOT_POOLED_WITH_Q4"
+    },
+    {
+      "caseId": "main-117",
+      "reason": "SEPARATE_Q3_ONBOARDING_ENDPOINT_NOT_POOLED_WITH_Q4"
+    },
+    {
+      "caseId": "main-118",
+      "reason": "SEPARATE_Q3_ONBOARDING_ENDPOINT_NOT_POOLED_WITH_Q4"
+    },
+    {
+      "caseId": "main-119",
+      "reason": "SEPARATE_Q3_ONBOARDING_ENDPOINT_NOT_POOLED_WITH_Q4"
+    },
+    {
+      "caseId": "main-120",
+      "reason": "SEPARATE_Q3_ONBOARDING_ENDPOINT_NOT_POOLED_WITH_Q4"
+    }
+  ],
+  "onboardingQ3Eligible": [
+    "main-081",
+    "main-082",
+    "main-083",
+    "main-084",
+    "main-085",
+    "main-086",
+    "main-087",
+    "main-088",
+    "main-089",
+    "main-090",
+    "main-091",
+    "main-092",
+    "main-093",
+    "main-094",
+    "main-095",
+    "main-096",
+    "main-097",
+    "main-098",
+    "main-099",
+    "main-100",
+    "main-101",
+    "main-102",
+    "main-103",
+    "main-104",
+    "main-105",
+    "main-106",
+    "main-107",
+    "main-108",
+    "main-109",
+    "main-110",
+    "main-111",
+    "main-112",
+    "main-113",
+    "main-114",
+    "main-115",
+    "main-116",
+    "main-117",
+    "main-118",
+    "main-119",
+    "main-120"
+  ],
+  "families": [
+    {
+      "caseId": "main-001",
+      "familyId": "lesson-family:i-adjective-core-usage"
+    },
+    {
+      "caseId": "main-002",
+      "familyId": "lesson-family:na-adjective-core-usage"
+    },
+    {
+      "caseId": "main-003",
+      "familyId": "lesson-family:existence-of-things-and-people"
+    },
+    {
+      "caseId": "main-004",
+      "familyId": "lesson-family:before-after-and-status-checks"
+    },
+    {
+      "caseId": "main-005",
+      "familyId": "lesson-family:requests-permission-and-prohibition"
+    },
+    {
+      "caseId": "main-006",
+      "familyId": "lesson-family:ability-and-potential"
+    },
+    {
+      "caseId": "main-007",
+      "familyId": "lesson-family:plans-intentions-and-trying"
+    },
+    {
+      "caseId": "main-008",
+      "familyId": "lesson-family:preparation-result-state-and-movement"
+    },
+    {
+      "caseId": "main-009",
+      "familyId": "lesson-family:ease-difficulty-and-emotional-signals"
+    },
+    {
+      "caseId": "main-010",
+      "familyId": "lesson-family:necessity-prohibition-and-allowance"
+    },
+    {
+      "caseId": "main-011",
+      "familyId": "lesson-family:adjective-past-negative-and-joining+na-adjective-core-usage"
+    },
+    {
+      "caseId": "main-012",
+      "familyId": "lesson-family:existence-of-things-and-people"
+    },
+    {
+      "caseId": "main-013",
+      "familyId": "lesson-family:before-after-and-status-checks+ongoing-state-and-sequencing"
+    },
+    {
+      "caseId": "main-014",
+      "familyId": "lesson-family:requests-permission-and-prohibition"
+    },
+    {
+      "caseId": "main-015",
+      "familyId": "lesson-family:giving-and-receiving-basics"
+    },
+    {
+      "caseId": "main-016",
+      "familyId": "lesson-family:ability-and-potential"
+    },
+    {
+      "caseId": "main-017",
+      "familyId": "lesson-family:preparation-result-state-and-movement"
+    },
+    {
+      "caseId": "main-018",
+      "familyId": "lesson-family:giving-receiving-core"
+    },
+    {
+      "caseId": "main-019",
+      "familyId": "lesson-family:if-when-and-possible-cases+plans-intentions-and-trying"
+    },
+    {
+      "caseId": "main-020",
+      "familyId": "lesson-family:while-during-and-in-the-middle"
+    },
+    {
+      "caseId": "main-021",
+      "familyId": "lesson-family:before-after-and-status-checks"
+    },
+    {
+      "caseId": "main-022",
+      "familyId": "lesson-family:becoming-and-evaluating"
+    },
+    {
+      "caseId": "main-023",
+      "familyId": "lesson-family:reasons-and-soft-explanations"
+    },
+    {
+      "caseId": "main-024",
+      "familyId": "lesson-family:adjective-past-negative-and-joining"
+    },
+    {
+      "caseId": "main-025",
+      "familyId": "lesson-family:ongoing-state-and-sequencing"
+    },
+    {
+      "caseId": "main-026",
+      "familyId": "lesson-family:becoming-seeming-and-looking"
+    },
+    {
+      "caseId": "main-027",
+      "familyId": "lesson-family:despite-limits-and-extremes+only-except-and-not-much"
+    },
+    {
+      "caseId": "main-028",
+      "familyId": "lesson-family:guessing-probability-and-uncertainty"
+    },
+    {
+      "caseId": "main-029",
+      "familyId": "lesson-family:ease-difficulty-and-emotional-signals"
+    },
+    {
+      "caseId": "main-030",
+      "familyId": "lesson-family:preparation-result-state-and-movement"
+    },
+    {
+      "caseId": "main-031",
+      "familyId": "lesson-family:i-adjective-core-usage+na-adjective-core-usage"
+    },
+    {
+      "caseId": "main-032",
+      "familyId": "lesson-family:obligation-and-better-not"
+    },
+    {
+      "caseId": "main-033",
+      "familyId": "lesson-family:likes-dislikes-skill-and-comparison"
+    },
+    {
+      "caseId": "main-034",
+      "familyId": "lesson-family:adjective-past-negative-and-joining+existence-of-things-and-people+na-adjective-core-usage"
+    },
+    {
+      "caseId": "main-035",
+      "familyId": "lesson-family:requests-permission-and-prohibition"
+    },
+    {
+      "caseId": "main-036",
+      "familyId": "lesson-family:causative-and-passive"
+    },
+    {
+      "caseId": "main-037",
+      "familyId": "lesson-family:advice-wishes-and-regret+gratitude-and-unintended-outcome"
+    },
+    {
+      "caseId": "main-038",
+      "familyId": "lesson-family:after-before-and-order-of-actions+while-during-and-in-the-middle"
+    },
+    {
+      "caseId": "main-039",
+      "familyId": "lesson-family:if-when-and-possible-cases"
+    },
+    {
+      "caseId": "main-040",
+      "familyId": "lesson-family:necessity-prohibition-and-allowance+requests-and-help-in-context"
+    },
+    {
+      "caseId": "main-041",
+      "familyId": "lesson-family:i-adjective-core-usage"
+    },
+    {
+      "caseId": "main-042",
+      "familyId": "lesson-family:i-adjective-core-usage"
+    },
+    {
+      "caseId": "main-043",
+      "familyId": "lesson-family:na-adjective-core-usage"
+    },
+    {
+      "caseId": "main-044",
+      "familyId": "lesson-family:na-adjective-core-usage"
+    },
+    {
+      "caseId": "main-045",
+      "familyId": "lesson-family:adjective-past-negative-and-joining"
+    },
+    {
+      "caseId": "main-046",
+      "familyId": "lesson-family:ability-and-potential"
+    },
+    {
+      "caseId": "main-047",
+      "familyId": "lesson-family:ability-and-potential"
+    },
+    {
+      "caseId": "main-048",
+      "familyId": "lesson-family:plans-intentions-and-trying"
+    },
+    {
+      "caseId": "main-049",
+      "familyId": "lesson-family:plans-intentions-and-trying"
+    },
+    {
+      "caseId": "main-050",
+      "familyId": "lesson-family:plans-intentions-and-trying"
+    },
+    {
+      "caseId": "main-051",
+      "familyId": "lesson-family:adjective-past-negative-and-joining+i-adjective-core-usage"
+    },
+    {
+      "caseId": "main-052",
+      "familyId": "lesson-family:before-after-and-status-checks+requests-permission-and-prohibition"
+    },
+    {
+      "caseId": "main-053",
+      "familyId": "lesson-family:existence-of-things-and-people"
+    },
+    {
+      "caseId": "main-054",
+      "familyId": "lesson-family:ongoing-state-and-sequencing"
+    },
+    {
+      "caseId": "main-055",
+      "familyId": "lesson-family:ongoing-state-and-sequencing"
+    },
+    {
+      "caseId": "main-056",
+      "familyId": "lesson-family:plans-intentions-and-trying+preparation-result-state-and-movement"
+    },
+    {
+      "caseId": "main-057",
+      "familyId": "lesson-family:preparation-result-state-and-movement"
+    },
+    {
+      "caseId": "main-058",
+      "familyId": "lesson-family:preparation-result-state-and-movement"
+    },
+    {
+      "caseId": "main-059",
+      "familyId": "lesson-family:ease-difficulty-and-emotional-signals+while-during-and-in-the-middle"
+    },
+    {
+      "caseId": "main-060",
+      "familyId": "lesson-family:gratitude-and-unintended-outcome+while-during-and-in-the-middle"
+    },
+    {
+      "caseId": "main-061",
+      "familyId": "lesson-family:requests-permission-and-prohibition"
+    },
+    {
+      "caseId": "main-062",
+      "familyId": "lesson-family:giving-and-receiving-basics"
+    },
+    {
+      "caseId": "main-063",
+      "familyId": "lesson-family:giving-and-receiving-basics"
+    },
+    {
+      "caseId": "main-064",
+      "familyId": "lesson-family:reasons-and-soft-explanations"
+    },
+    {
+      "caseId": "main-065",
+      "familyId": "lesson-family:becoming-and-evaluating"
+    },
+    {
+      "caseId": "main-066",
+      "familyId": "lesson-family:if-when-and-possible-cases"
+    },
+    {
+      "caseId": "main-067",
+      "familyId": "lesson-family:if-when-and-possible-cases"
+    },
+    {
+      "caseId": "main-068",
+      "familyId": "lesson-family:if-when-and-possible-cases"
+    },
+    {
+      "caseId": "main-069",
+      "familyId": "lesson-family:guessing-probability-and-uncertainty"
+    },
+    {
+      "caseId": "main-070",
+      "familyId": "lesson-family:becoming-seeming-and-looking"
+    },
+    {
+      "caseId": "main-071",
+      "familyId": "lesson-family:before-after-and-status-checks"
+    },
+    {
+      "caseId": "main-072",
+      "familyId": "lesson-family:before-after-and-status-checks"
+    },
+    {
+      "caseId": "main-073",
+      "familyId": "lesson-family:requests-permission-and-prohibition"
+    },
+    {
+      "caseId": "main-074",
+      "familyId": "lesson-family:obligation-and-better-not+reasons-and-soft-explanations"
+    },
+    {
+      "caseId": "main-075",
+      "familyId": "lesson-family:likes-dislikes-skill-and-comparison"
+    },
+    {
+      "caseId": "main-076",
+      "familyId": "lesson-family:gratitude-and-unintended-outcome+guessing-probability-and-uncertainty"
+    },
+    {
+      "caseId": "main-077",
+      "familyId": "lesson-family:becoming-seeming-and-looking+giving-receiving-core"
+    },
+    {
+      "caseId": "main-078",
+      "familyId": "lesson-family:only-except-and-not-much"
+    },
+    {
+      "caseId": "main-079",
+      "familyId": "lesson-family:causative-and-passive"
+    },
+    {
+      "caseId": "main-080",
+      "familyId": "lesson-family:after-before-and-order-of-actions"
+    },
+    {
+      "caseId": "main-081",
+      "familyId": "lesson-family:i-adjective-core-usage"
+    },
+    {
+      "caseId": "main-082",
+      "familyId": "lesson-family:requests-permission-and-prohibition"
+    },
+    {
+      "caseId": "main-083",
+      "familyId": "lesson-family:existence-of-things-and-people"
+    },
+    {
+      "caseId": "main-084",
+      "familyId": "lesson-family:before-after-and-status-checks"
+    },
+    {
+      "caseId": "main-085",
+      "familyId": "lesson-family:becoming-and-evaluating"
+    },
+    {
+      "caseId": "main-086",
+      "familyId": "lesson-family:plans-intentions-and-trying"
+    },
+    {
+      "caseId": "main-087",
+      "familyId": "lesson-family:preparation-result-state-and-movement"
+    },
+    {
+      "caseId": "main-088",
+      "familyId": "lesson-family:guessing-probability-and-uncertainty"
+    },
+    {
+      "caseId": "main-089",
+      "familyId": "lesson-family:necessity-prohibition-and-allowance"
+    },
+    {
+      "caseId": "main-090",
+      "familyId": "lesson-family:ease-difficulty-and-emotional-signals"
+    },
+    {
+      "caseId": "main-091",
+      "familyId": "lesson-family:i-adjective-core-usage+na-adjective-core-usage"
+    },
+    {
+      "caseId": "main-092",
+      "familyId": "lesson-family:adjective-past-negative-and-joining"
+    },
+    {
+      "caseId": "main-093",
+      "familyId": "lesson-family:before-after-and-status-checks"
+    },
+    {
+      "caseId": "main-094",
+      "familyId": "lesson-family:requests-permission-and-prohibition"
+    },
+    {
+      "caseId": "main-095",
+      "familyId": "lesson-family:likes-dislikes-skill-and-comparison"
+    },
+    {
+      "caseId": "main-096",
+      "familyId": "lesson-family:ability-and-potential"
+    },
+    {
+      "caseId": "main-097",
+      "familyId": "lesson-family:plans-intentions-and-trying"
+    },
+    {
+      "caseId": "main-098",
+      "familyId": "lesson-family:while-during-and-in-the-middle"
+    },
+    {
+      "caseId": "main-099",
+      "familyId": "lesson-family:if-when-and-possible-cases"
+    },
+    {
+      "caseId": "main-100",
+      "familyId": "lesson-family:giving-receiving-core"
+    },
+    {
+      "caseId": "main-101",
+      "familyId": "lesson-family:na-adjective-core-usage"
+    },
+    {
+      "caseId": "main-102",
+      "familyId": "lesson-family:adjective-past-negative-and-joining"
+    },
+    {
+      "caseId": "main-103",
+      "familyId": "lesson-family:ongoing-state-and-sequencing"
+    },
+    {
+      "caseId": "main-104",
+      "familyId": "lesson-family:reasons-and-soft-explanations"
+    },
+    {
+      "caseId": "main-105",
+      "familyId": "lesson-family:giving-and-receiving-basics"
+    },
+    {
+      "caseId": "main-106",
+      "familyId": "lesson-family:becoming-seeming-and-looking"
+    },
+    {
+      "caseId": "main-107",
+      "familyId": "lesson-family:becoming-seeming-and-looking+guessing-probability-and-uncertainty"
+    },
+    {
+      "caseId": "main-108",
+      "familyId": "lesson-family:only-except-and-not-much"
+    },
+    {
+      "caseId": "main-109",
+      "familyId": "lesson-family:causative-and-passive"
+    },
+    {
+      "caseId": "main-110",
+      "familyId": "lesson-family:after-before-and-order-of-actions"
+    },
+    {
+      "caseId": "main-111",
+      "familyId": "lesson-family:existence-of-things-and-people"
+    },
+    {
+      "caseId": "main-112",
+      "familyId": "lesson-family:before-after-and-status-checks+ongoing-state-and-sequencing"
+    },
+    {
+      "caseId": "main-113",
+      "familyId": "lesson-family:obligation-and-better-not+requests-permission-and-prohibition"
+    },
+    {
+      "caseId": "main-114",
+      "familyId": "lesson-family:reasons-and-soft-explanations"
+    },
+    {
+      "caseId": "main-115",
+      "familyId": "lesson-family:giving-and-receiving-basics"
+    },
+    {
+      "caseId": "main-116",
+      "familyId": "lesson-family:preparation-result-state-and-movement"
+    },
+    {
+      "caseId": "main-117",
+      "familyId": "lesson-family:preparation-result-state-and-movement"
+    },
+    {
+      "caseId": "main-118",
+      "familyId": "lesson-family:ease-difficulty-and-emotional-signals"
+    },
+    {
+      "caseId": "main-119",
+      "familyId": "lesson-family:after-before-and-order-of-actions+gratitude-and-unintended-outcome"
+    },
+    {
+      "caseId": "main-120",
+      "familyId": "lesson-family:causative-and-passive"
+    }
+  ],
+  "lessonClusters": [
+    {
+      "caseId": "main-001",
+      "clusterId": "lesson-component:main-001",
+      "lessons": [
+        "i-adjective-core-usage"
+      ]
+    },
+    {
+      "caseId": "main-002",
+      "clusterId": "lesson-component:main-001",
+      "lessons": [
+        "na-adjective-core-usage"
+      ]
+    },
+    {
+      "caseId": "main-003",
+      "clusterId": "lesson-component:main-001",
+      "lessons": [
+        "existence-of-things-and-people"
+      ]
+    },
+    {
+      "caseId": "main-004",
+      "clusterId": "lesson-component:main-004",
+      "lessons": [
+        "before-after-and-status-checks"
+      ]
+    },
+    {
+      "caseId": "main-005",
+      "clusterId": "lesson-component:main-004",
+      "lessons": [
+        "requests-permission-and-prohibition"
+      ]
+    },
+    {
+      "caseId": "main-006",
+      "clusterId": "lesson-component:main-006",
+      "lessons": [
+        "ability-and-potential"
+      ]
+    },
+    {
+      "caseId": "main-007",
+      "clusterId": "lesson-component:main-007",
+      "lessons": [
+        "plans-intentions-and-trying"
+      ]
+    },
+    {
+      "caseId": "main-008",
+      "clusterId": "lesson-component:main-007",
+      "lessons": [
+        "preparation-result-state-and-movement"
+      ]
+    },
+    {
+      "caseId": "main-009",
+      "clusterId": "lesson-component:main-009",
+      "lessons": [
+        "ease-difficulty-and-emotional-signals"
+      ]
+    },
+    {
+      "caseId": "main-010",
+      "clusterId": "lesson-component:main-010",
+      "lessons": [
+        "necessity-prohibition-and-allowance"
+      ]
+    },
+    {
+      "caseId": "main-011",
+      "clusterId": "lesson-component:main-001",
+      "lessons": [
+        "adjective-past-negative-and-joining",
+        "na-adjective-core-usage"
+      ]
+    },
+    {
+      "caseId": "main-012",
+      "clusterId": "lesson-component:main-001",
+      "lessons": [
+        "existence-of-things-and-people"
+      ]
+    },
+    {
+      "caseId": "main-013",
+      "clusterId": "lesson-component:main-004",
+      "lessons": [
+        "before-after-and-status-checks",
+        "ongoing-state-and-sequencing"
+      ]
+    },
+    {
+      "caseId": "main-014",
+      "clusterId": "lesson-component:main-004",
+      "lessons": [
+        "requests-permission-and-prohibition"
+      ]
+    },
+    {
+      "caseId": "main-015",
+      "clusterId": "lesson-component:main-015",
+      "lessons": [
+        "giving-and-receiving-basics"
+      ]
+    },
+    {
+      "caseId": "main-016",
+      "clusterId": "lesson-component:main-006",
+      "lessons": [
+        "ability-and-potential"
+      ]
+    },
+    {
+      "caseId": "main-017",
+      "clusterId": "lesson-component:main-007",
+      "lessons": [
+        "preparation-result-state-and-movement"
+      ]
+    },
+    {
+      "caseId": "main-018",
+      "clusterId": "lesson-component:main-009",
+      "lessons": [
+        "giving-receiving-core"
+      ]
+    },
+    {
+      "caseId": "main-019",
+      "clusterId": "lesson-component:main-007",
+      "lessons": [
+        "if-when-and-possible-cases",
+        "plans-intentions-and-trying"
+      ]
+    },
+    {
+      "caseId": "main-020",
+      "clusterId": "lesson-component:main-009",
+      "lessons": [
+        "while-during-and-in-the-middle"
+      ]
+    },
+    {
+      "caseId": "main-021",
+      "clusterId": "lesson-component:main-004",
+      "lessons": [
+        "before-after-and-status-checks"
+      ]
+    },
+    {
+      "caseId": "main-022",
+      "clusterId": "lesson-component:main-022",
+      "lessons": [
+        "becoming-and-evaluating"
+      ]
+    },
+    {
+      "caseId": "main-023",
+      "clusterId": "lesson-component:main-004",
+      "lessons": [
+        "reasons-and-soft-explanations"
+      ]
+    },
+    {
+      "caseId": "main-024",
+      "clusterId": "lesson-component:main-001",
+      "lessons": [
+        "adjective-past-negative-and-joining"
+      ]
+    },
+    {
+      "caseId": "main-025",
+      "clusterId": "lesson-component:main-004",
+      "lessons": [
+        "ongoing-state-and-sequencing"
+      ]
+    },
+    {
+      "caseId": "main-026",
+      "clusterId": "lesson-component:main-009",
+      "lessons": [
+        "becoming-seeming-and-looking"
+      ]
+    },
+    {
+      "caseId": "main-027",
+      "clusterId": "lesson-component:main-027",
+      "lessons": [
+        "despite-limits-and-extremes",
+        "only-except-and-not-much"
+      ]
+    },
+    {
+      "caseId": "main-028",
+      "clusterId": "lesson-component:main-009",
+      "lessons": [
+        "guessing-probability-and-uncertainty"
+      ]
+    },
+    {
+      "caseId": "main-029",
+      "clusterId": "lesson-component:main-009",
+      "lessons": [
+        "ease-difficulty-and-emotional-signals"
+      ]
+    },
+    {
+      "caseId": "main-030",
+      "clusterId": "lesson-component:main-007",
+      "lessons": [
+        "preparation-result-state-and-movement"
+      ]
+    },
+    {
+      "caseId": "main-031",
+      "clusterId": "lesson-component:main-001",
+      "lessons": [
+        "i-adjective-core-usage",
+        "na-adjective-core-usage"
+      ]
+    },
+    {
+      "caseId": "main-032",
+      "clusterId": "lesson-component:main-004",
+      "lessons": [
+        "obligation-and-better-not"
+      ]
+    },
+    {
+      "caseId": "main-033",
+      "clusterId": "lesson-component:main-033",
+      "lessons": [
+        "likes-dislikes-skill-and-comparison"
+      ]
+    },
+    {
+      "caseId": "main-034",
+      "clusterId": "lesson-component:main-001",
+      "lessons": [
+        "adjective-past-negative-and-joining",
+        "existence-of-things-and-people",
+        "na-adjective-core-usage"
+      ]
+    },
+    {
+      "caseId": "main-035",
+      "clusterId": "lesson-component:main-004",
+      "lessons": [
+        "requests-permission-and-prohibition"
+      ]
+    },
+    {
+      "caseId": "main-036",
+      "clusterId": "lesson-component:main-036",
+      "lessons": [
+        "causative-and-passive"
+      ]
+    },
+    {
+      "caseId": "main-037",
+      "clusterId": "lesson-component:main-009",
+      "lessons": [
+        "advice-wishes-and-regret",
+        "gratitude-and-unintended-outcome"
+      ]
+    },
+    {
+      "caseId": "main-038",
+      "clusterId": "lesson-component:main-009",
+      "lessons": [
+        "after-before-and-order-of-actions",
+        "while-during-and-in-the-middle"
+      ]
+    },
+    {
+      "caseId": "main-039",
+      "clusterId": "lesson-component:main-007",
+      "lessons": [
+        "if-when-and-possible-cases"
+      ]
+    },
+    {
+      "caseId": "main-040",
+      "clusterId": "lesson-component:main-010",
+      "lessons": [
+        "necessity-prohibition-and-allowance",
+        "requests-and-help-in-context"
+      ]
+    },
+    {
+      "caseId": "main-041",
+      "clusterId": "lesson-component:main-001",
+      "lessons": [
+        "i-adjective-core-usage"
+      ]
+    },
+    {
+      "caseId": "main-042",
+      "clusterId": "lesson-component:main-001",
+      "lessons": [
+        "i-adjective-core-usage"
+      ]
+    },
+    {
+      "caseId": "main-043",
+      "clusterId": "lesson-component:main-001",
+      "lessons": [
+        "na-adjective-core-usage"
+      ]
+    },
+    {
+      "caseId": "main-044",
+      "clusterId": "lesson-component:main-001",
+      "lessons": [
+        "na-adjective-core-usage"
+      ]
+    },
+    {
+      "caseId": "main-045",
+      "clusterId": "lesson-component:main-001",
+      "lessons": [
+        "adjective-past-negative-and-joining"
+      ]
+    },
+    {
+      "caseId": "main-046",
+      "clusterId": "lesson-component:main-006",
+      "lessons": [
+        "ability-and-potential"
+      ]
+    },
+    {
+      "caseId": "main-047",
+      "clusterId": "lesson-component:main-006",
+      "lessons": [
+        "ability-and-potential"
+      ]
+    },
+    {
+      "caseId": "main-048",
+      "clusterId": "lesson-component:main-007",
+      "lessons": [
+        "plans-intentions-and-trying"
+      ]
+    },
+    {
+      "caseId": "main-049",
+      "clusterId": "lesson-component:main-007",
+      "lessons": [
+        "plans-intentions-and-trying"
+      ]
+    },
+    {
+      "caseId": "main-050",
+      "clusterId": "lesson-component:main-007",
+      "lessons": [
+        "plans-intentions-and-trying"
+      ]
+    },
+    {
+      "caseId": "main-051",
+      "clusterId": "lesson-component:main-001",
+      "lessons": [
+        "adjective-past-negative-and-joining",
+        "i-adjective-core-usage"
+      ]
+    },
+    {
+      "caseId": "main-052",
+      "clusterId": "lesson-component:main-004",
+      "lessons": [
+        "before-after-and-status-checks",
+        "requests-permission-and-prohibition"
+      ]
+    },
+    {
+      "caseId": "main-053",
+      "clusterId": "lesson-component:main-001",
+      "lessons": [
+        "existence-of-things-and-people"
+      ]
+    },
+    {
+      "caseId": "main-054",
+      "clusterId": "lesson-component:main-004",
+      "lessons": [
+        "ongoing-state-and-sequencing"
+      ]
+    },
+    {
+      "caseId": "main-055",
+      "clusterId": "lesson-component:main-004",
+      "lessons": [
+        "ongoing-state-and-sequencing"
+      ]
+    },
+    {
+      "caseId": "main-056",
+      "clusterId": "lesson-component:main-007",
+      "lessons": [
+        "plans-intentions-and-trying",
+        "preparation-result-state-and-movement"
+      ]
+    },
+    {
+      "caseId": "main-057",
+      "clusterId": "lesson-component:main-007",
+      "lessons": [
+        "preparation-result-state-and-movement"
+      ]
+    },
+    {
+      "caseId": "main-058",
+      "clusterId": "lesson-component:main-007",
+      "lessons": [
+        "preparation-result-state-and-movement"
+      ]
+    },
+    {
+      "caseId": "main-059",
+      "clusterId": "lesson-component:main-009",
+      "lessons": [
+        "ease-difficulty-and-emotional-signals",
+        "while-during-and-in-the-middle"
+      ]
+    },
+    {
+      "caseId": "main-060",
+      "clusterId": "lesson-component:main-009",
+      "lessons": [
+        "gratitude-and-unintended-outcome",
+        "while-during-and-in-the-middle"
+      ]
+    },
+    {
+      "caseId": "main-061",
+      "clusterId": "lesson-component:main-004",
+      "lessons": [
+        "requests-permission-and-prohibition"
+      ]
+    },
+    {
+      "caseId": "main-062",
+      "clusterId": "lesson-component:main-015",
+      "lessons": [
+        "giving-and-receiving-basics"
+      ]
+    },
+    {
+      "caseId": "main-063",
+      "clusterId": "lesson-component:main-015",
+      "lessons": [
+        "giving-and-receiving-basics"
+      ]
+    },
+    {
+      "caseId": "main-064",
+      "clusterId": "lesson-component:main-004",
+      "lessons": [
+        "reasons-and-soft-explanations"
+      ]
+    },
+    {
+      "caseId": "main-065",
+      "clusterId": "lesson-component:main-022",
+      "lessons": [
+        "becoming-and-evaluating"
+      ]
+    },
+    {
+      "caseId": "main-066",
+      "clusterId": "lesson-component:main-007",
+      "lessons": [
+        "if-when-and-possible-cases"
+      ]
+    },
+    {
+      "caseId": "main-067",
+      "clusterId": "lesson-component:main-007",
+      "lessons": [
+        "if-when-and-possible-cases"
+      ]
+    },
+    {
+      "caseId": "main-068",
+      "clusterId": "lesson-component:main-007",
+      "lessons": [
+        "if-when-and-possible-cases"
+      ]
+    },
+    {
+      "caseId": "main-069",
+      "clusterId": "lesson-component:main-009",
+      "lessons": [
+        "guessing-probability-and-uncertainty"
+      ]
+    },
+    {
+      "caseId": "main-070",
+      "clusterId": "lesson-component:main-009",
+      "lessons": [
+        "becoming-seeming-and-looking"
+      ]
+    },
+    {
+      "caseId": "main-071",
+      "clusterId": "lesson-component:main-004",
+      "lessons": [
+        "before-after-and-status-checks"
+      ]
+    },
+    {
+      "caseId": "main-072",
+      "clusterId": "lesson-component:main-004",
+      "lessons": [
+        "before-after-and-status-checks"
+      ]
+    },
+    {
+      "caseId": "main-073",
+      "clusterId": "lesson-component:main-004",
+      "lessons": [
+        "requests-permission-and-prohibition"
+      ]
+    },
+    {
+      "caseId": "main-074",
+      "clusterId": "lesson-component:main-004",
+      "lessons": [
+        "obligation-and-better-not",
+        "reasons-and-soft-explanations"
+      ]
+    },
+    {
+      "caseId": "main-075",
+      "clusterId": "lesson-component:main-033",
+      "lessons": [
+        "likes-dislikes-skill-and-comparison"
+      ]
+    },
+    {
+      "caseId": "main-076",
+      "clusterId": "lesson-component:main-009",
+      "lessons": [
+        "gratitude-and-unintended-outcome",
+        "guessing-probability-and-uncertainty"
+      ]
+    },
+    {
+      "caseId": "main-077",
+      "clusterId": "lesson-component:main-009",
+      "lessons": [
+        "becoming-seeming-and-looking",
+        "giving-receiving-core"
+      ]
+    },
+    {
+      "caseId": "main-078",
+      "clusterId": "lesson-component:main-027",
+      "lessons": [
+        "only-except-and-not-much"
+      ]
+    },
+    {
+      "caseId": "main-079",
+      "clusterId": "lesson-component:main-036",
+      "lessons": [
+        "causative-and-passive"
+      ]
+    },
+    {
+      "caseId": "main-080",
+      "clusterId": "lesson-component:main-009",
+      "lessons": [
+        "after-before-and-order-of-actions"
+      ]
+    },
+    {
+      "caseId": "main-081",
+      "clusterId": "lesson-component:main-001",
+      "lessons": [
+        "i-adjective-core-usage"
+      ]
+    },
+    {
+      "caseId": "main-082",
+      "clusterId": "lesson-component:main-004",
+      "lessons": [
+        "requests-permission-and-prohibition"
+      ]
+    },
+    {
+      "caseId": "main-083",
+      "clusterId": "lesson-component:main-001",
+      "lessons": [
+        "existence-of-things-and-people"
+      ]
+    },
+    {
+      "caseId": "main-084",
+      "clusterId": "lesson-component:main-004",
+      "lessons": [
+        "before-after-and-status-checks"
+      ]
+    },
+    {
+      "caseId": "main-085",
+      "clusterId": "lesson-component:main-022",
+      "lessons": [
+        "becoming-and-evaluating"
+      ]
+    },
+    {
+      "caseId": "main-086",
+      "clusterId": "lesson-component:main-007",
+      "lessons": [
+        "plans-intentions-and-trying"
+      ]
+    },
+    {
+      "caseId": "main-087",
+      "clusterId": "lesson-component:main-007",
+      "lessons": [
+        "preparation-result-state-and-movement"
+      ]
+    },
+    {
+      "caseId": "main-088",
+      "clusterId": "lesson-component:main-009",
+      "lessons": [
+        "guessing-probability-and-uncertainty"
+      ]
+    },
+    {
+      "caseId": "main-089",
+      "clusterId": "lesson-component:main-010",
+      "lessons": [
+        "necessity-prohibition-and-allowance"
+      ]
+    },
+    {
+      "caseId": "main-090",
+      "clusterId": "lesson-component:main-009",
+      "lessons": [
+        "ease-difficulty-and-emotional-signals"
+      ]
+    },
+    {
+      "caseId": "main-091",
+      "clusterId": "lesson-component:main-001",
+      "lessons": [
+        "i-adjective-core-usage",
+        "na-adjective-core-usage"
+      ]
+    },
+    {
+      "caseId": "main-092",
+      "clusterId": "lesson-component:main-001",
+      "lessons": [
+        "adjective-past-negative-and-joining"
+      ]
+    },
+    {
+      "caseId": "main-093",
+      "clusterId": "lesson-component:main-004",
+      "lessons": [
+        "before-after-and-status-checks"
+      ]
+    },
+    {
+      "caseId": "main-094",
+      "clusterId": "lesson-component:main-004",
+      "lessons": [
+        "requests-permission-and-prohibition"
+      ]
+    },
+    {
+      "caseId": "main-095",
+      "clusterId": "lesson-component:main-033",
+      "lessons": [
+        "likes-dislikes-skill-and-comparison"
+      ]
+    },
+    {
+      "caseId": "main-096",
+      "clusterId": "lesson-component:main-006",
+      "lessons": [
+        "ability-and-potential"
+      ]
+    },
+    {
+      "caseId": "main-097",
+      "clusterId": "lesson-component:main-007",
+      "lessons": [
+        "plans-intentions-and-trying"
+      ]
+    },
+    {
+      "caseId": "main-098",
+      "clusterId": "lesson-component:main-009",
+      "lessons": [
+        "while-during-and-in-the-middle"
+      ]
+    },
+    {
+      "caseId": "main-099",
+      "clusterId": "lesson-component:main-007",
+      "lessons": [
+        "if-when-and-possible-cases"
+      ]
+    },
+    {
+      "caseId": "main-100",
+      "clusterId": "lesson-component:main-009",
+      "lessons": [
+        "giving-receiving-core"
+      ]
+    },
+    {
+      "caseId": "main-101",
+      "clusterId": "lesson-component:main-001",
+      "lessons": [
+        "na-adjective-core-usage"
+      ]
+    },
+    {
+      "caseId": "main-102",
+      "clusterId": "lesson-component:main-001",
+      "lessons": [
+        "adjective-past-negative-and-joining"
+      ]
+    },
+    {
+      "caseId": "main-103",
+      "clusterId": "lesson-component:main-004",
+      "lessons": [
+        "ongoing-state-and-sequencing"
+      ]
+    },
+    {
+      "caseId": "main-104",
+      "clusterId": "lesson-component:main-004",
+      "lessons": [
+        "reasons-and-soft-explanations"
+      ]
+    },
+    {
+      "caseId": "main-105",
+      "clusterId": "lesson-component:main-015",
+      "lessons": [
+        "giving-and-receiving-basics"
+      ]
+    },
+    {
+      "caseId": "main-106",
+      "clusterId": "lesson-component:main-009",
+      "lessons": [
+        "becoming-seeming-and-looking"
+      ]
+    },
+    {
+      "caseId": "main-107",
+      "clusterId": "lesson-component:main-009",
+      "lessons": [
+        "becoming-seeming-and-looking",
+        "guessing-probability-and-uncertainty"
+      ]
+    },
+    {
+      "caseId": "main-108",
+      "clusterId": "lesson-component:main-027",
+      "lessons": [
+        "only-except-and-not-much"
+      ]
+    },
+    {
+      "caseId": "main-109",
+      "clusterId": "lesson-component:main-036",
+      "lessons": [
+        "causative-and-passive"
+      ]
+    },
+    {
+      "caseId": "main-110",
+      "clusterId": "lesson-component:main-009",
+      "lessons": [
+        "after-before-and-order-of-actions"
+      ]
+    },
+    {
+      "caseId": "main-111",
+      "clusterId": "lesson-component:main-001",
+      "lessons": [
+        "existence-of-things-and-people"
+      ]
+    },
+    {
+      "caseId": "main-112",
+      "clusterId": "lesson-component:main-004",
+      "lessons": [
+        "before-after-and-status-checks",
+        "ongoing-state-and-sequencing"
+      ]
+    },
+    {
+      "caseId": "main-113",
+      "clusterId": "lesson-component:main-004",
+      "lessons": [
+        "obligation-and-better-not",
+        "requests-permission-and-prohibition"
+      ]
+    },
+    {
+      "caseId": "main-114",
+      "clusterId": "lesson-component:main-004",
+      "lessons": [
+        "reasons-and-soft-explanations"
+      ]
+    },
+    {
+      "caseId": "main-115",
+      "clusterId": "lesson-component:main-015",
+      "lessons": [
+        "giving-and-receiving-basics"
+      ]
+    },
+    {
+      "caseId": "main-116",
+      "clusterId": "lesson-component:main-007",
+      "lessons": [
+        "preparation-result-state-and-movement"
+      ]
+    },
+    {
+      "caseId": "main-117",
+      "clusterId": "lesson-component:main-007",
+      "lessons": [
+        "preparation-result-state-and-movement"
+      ]
+    },
+    {
+      "caseId": "main-118",
+      "clusterId": "lesson-component:main-009",
+      "lessons": [
+        "ease-difficulty-and-emotional-signals"
+      ]
+    },
+    {
+      "caseId": "main-119",
+      "clusterId": "lesson-component:main-009",
+      "lessons": [
+        "after-before-and-order-of-actions",
+        "gratitude-and-unintended-outcome"
+      ]
+    },
+    {
+      "caseId": "main-120",
+      "clusterId": "lesson-component:main-036",
+      "lessons": [
+        "causative-and-passive"
+      ]
+    }
+  ],
+  "lessonComponentAudit": [
+    {
+      "clusterId": "lesson-component:main-001",
+      "cases": 22,
+      "q4Cases": 15,
+      "q3Cases": 7
+    },
+    {
+      "clusterId": "lesson-component:main-004",
+      "cases": 27,
+      "q4Cases": 18,
+      "q3Cases": 9
+    },
+    {
+      "clusterId": "lesson-component:main-006",
+      "cases": 5,
+      "q4Cases": 4,
+      "q3Cases": 1
+    },
+    {
+      "clusterId": "lesson-component:main-007",
+      "cases": 21,
+      "q4Cases": 15,
+      "q3Cases": 6
+    },
+    {
+      "clusterId": "lesson-component:main-009",
+      "cases": 24,
+      "q4Cases": 15,
+      "q3Cases": 9
+    },
+    {
+      "clusterId": "lesson-component:main-010",
+      "cases": 3,
+      "q4Cases": 2,
+      "q3Cases": 1
+    },
+    {
+      "clusterId": "lesson-component:main-015",
+      "cases": 5,
+      "q4Cases": 3,
+      "q3Cases": 2
+    },
+    {
+      "clusterId": "lesson-component:main-022",
+      "cases": 3,
+      "q4Cases": 2,
+      "q3Cases": 1
+    },
+    {
+      "clusterId": "lesson-component:main-027",
+      "cases": 3,
+      "q4Cases": 2,
+      "q3Cases": 1
+    },
+    {
+      "clusterId": "lesson-component:main-033",
+      "cases": 3,
+      "q4Cases": 2,
+      "q3Cases": 1
+    },
+    {
+      "clusterId": "lesson-component:main-036",
+      "cases": 4,
+      "q4Cases": 2,
+      "q3Cases": 2
+    }
+  ],
+  "lessonLabelPolicy": "FULL_120_CASE_MAPPING_RETAINED_IN_ENDPOINT_SUBSETS",
+  "observedCompletePairs": null,
+  "reviewSeed": "eval-02-v1-main-review-proposed-20261130",
+  "reviewUnits": [
+    {
+      "caseId": "main-005",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "generate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-005",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "generate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-005",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "generate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-003",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "generate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-003",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "generate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-003",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "generate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-008",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "generate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-008",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "generate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-008",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "generate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-002",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "generate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-002",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "generate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-002",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "generate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-009",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "generate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-009",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "generate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-009",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "generate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-004",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "generate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-004",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "generate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-004",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "generate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-001",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "generate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-001",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "generate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-001",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "generate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-006",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "generate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-006",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "generate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-006",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "generate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-010",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "generate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-010",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "generate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-010",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "generate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-007",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "generate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-007",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "generate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-007",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "generate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-015",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "generate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-015",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "generate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-015",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "generate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-020",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "generate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-020",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "generate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-020",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "generate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-019",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "generate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-019",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "generate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-019",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "generate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-017",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "generate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-017",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "generate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-017",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "generate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-016",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "generate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-016",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "generate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-016",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "generate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-014",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "generate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-014",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "generate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-014",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "generate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-011",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "generate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-011",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "generate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-011",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "generate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-018",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "generate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-018",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "generate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-018",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "generate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-012",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "generate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-012",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "generate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-012",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "generate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-013",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "generate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-013",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "generate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-013",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "generate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-028",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "generate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-028",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "generate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-028",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "generate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-026",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "generate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-026",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "generate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-026",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "generate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-030",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "generate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-030",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "generate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-030",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "generate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-029",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "generate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-029",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "generate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-029",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "generate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-027",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "generate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-027",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "generate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-027",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "generate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-022",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "generate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-022",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "generate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-022",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "generate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-023",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "generate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-023",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "generate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-023",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "generate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-025",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "generate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-025",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "generate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-025",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "generate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-024",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "generate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-024",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "generate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-024",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "generate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-021",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "generate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-021",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "generate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-021",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "generate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-037",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "generate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-037",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "generate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-037",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "generate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-038",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "generate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-038",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "generate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-038",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "generate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-039",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "generate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-039",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "generate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-039",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "generate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-034",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "generate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-034",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "generate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-034",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "generate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-031",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "generate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-031",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "generate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-031",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "generate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-035",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "generate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-035",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "generate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-035",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "generate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-032",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "generate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-032",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "generate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-032",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "generate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-040",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "generate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-040",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "generate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-040",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "generate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-033",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "generate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-033",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "generate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-033",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "generate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-036",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "generate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-036",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "generate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-036",
+      "useCase": "PRACTICE_GENERATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "generate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-049",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-049",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-049",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-044",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-044",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-044",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-048",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-048",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-048",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-047",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-047",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-047",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-045",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-045",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-045",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-043",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-043",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-043",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-041",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-041",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-041",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-042",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-042",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-042",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-046",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-046",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-046",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-050",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-050",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-050",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "SIMPLE",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-052",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-052",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-052",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-051",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-051",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-051",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-057",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-057",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-057",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-054",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-054",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-054",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-055",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-055",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-055",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-053",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-053",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-053",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-058",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-058",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-058",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-056",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-056",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-056",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-059",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-059",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-059",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-060",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-060",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-060",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "COMPLEX",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-068",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-068",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-068",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-062",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-062",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-062",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-064",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-064",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-064",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-061",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-061",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-061",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-065",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-065",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-065",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-063",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-063",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-063",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-069",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-069",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-069",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-070",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-070",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-070",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-067",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-067",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-067",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-066",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-066",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-066",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-080",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-080",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-080",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-073",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-073",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-073",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-075",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-075",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-075",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-074",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-074",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-074",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-079",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-079",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-079",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-078",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-078",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-078",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-076",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-076",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-076",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-072",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-072",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-072",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-071",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-071",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-071",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-077",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-077",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-077",
+      "useCase": "ANSWER_EVALUATION",
+      "complexity": "EXTREME",
+      "operations": [
+        "evaluate"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-089",
+      "useCase": "ONBOARDING",
+      "complexity": "SIMPLE",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-089",
+      "useCase": "ONBOARDING",
+      "complexity": "SIMPLE",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-089",
+      "useCase": "ONBOARDING",
+      "complexity": "SIMPLE",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-090",
+      "useCase": "ONBOARDING",
+      "complexity": "SIMPLE",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-090",
+      "useCase": "ONBOARDING",
+      "complexity": "SIMPLE",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-090",
+      "useCase": "ONBOARDING",
+      "complexity": "SIMPLE",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-086",
+      "useCase": "ONBOARDING",
+      "complexity": "SIMPLE",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-086",
+      "useCase": "ONBOARDING",
+      "complexity": "SIMPLE",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-086",
+      "useCase": "ONBOARDING",
+      "complexity": "SIMPLE",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-084",
+      "useCase": "ONBOARDING",
+      "complexity": "SIMPLE",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-084",
+      "useCase": "ONBOARDING",
+      "complexity": "SIMPLE",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-084",
+      "useCase": "ONBOARDING",
+      "complexity": "SIMPLE",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-083",
+      "useCase": "ONBOARDING",
+      "complexity": "SIMPLE",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-083",
+      "useCase": "ONBOARDING",
+      "complexity": "SIMPLE",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-083",
+      "useCase": "ONBOARDING",
+      "complexity": "SIMPLE",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-082",
+      "useCase": "ONBOARDING",
+      "complexity": "SIMPLE",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-082",
+      "useCase": "ONBOARDING",
+      "complexity": "SIMPLE",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-082",
+      "useCase": "ONBOARDING",
+      "complexity": "SIMPLE",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-085",
+      "useCase": "ONBOARDING",
+      "complexity": "SIMPLE",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-085",
+      "useCase": "ONBOARDING",
+      "complexity": "SIMPLE",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-085",
+      "useCase": "ONBOARDING",
+      "complexity": "SIMPLE",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-081",
+      "useCase": "ONBOARDING",
+      "complexity": "SIMPLE",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-081",
+      "useCase": "ONBOARDING",
+      "complexity": "SIMPLE",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-081",
+      "useCase": "ONBOARDING",
+      "complexity": "SIMPLE",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-088",
+      "useCase": "ONBOARDING",
+      "complexity": "SIMPLE",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-088",
+      "useCase": "ONBOARDING",
+      "complexity": "SIMPLE",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-088",
+      "useCase": "ONBOARDING",
+      "complexity": "SIMPLE",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-087",
+      "useCase": "ONBOARDING",
+      "complexity": "SIMPLE",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-087",
+      "useCase": "ONBOARDING",
+      "complexity": "SIMPLE",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-087",
+      "useCase": "ONBOARDING",
+      "complexity": "SIMPLE",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-100",
+      "useCase": "ONBOARDING",
+      "complexity": "COMPLEX",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-100",
+      "useCase": "ONBOARDING",
+      "complexity": "COMPLEX",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-100",
+      "useCase": "ONBOARDING",
+      "complexity": "COMPLEX",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-094",
+      "useCase": "ONBOARDING",
+      "complexity": "COMPLEX",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-094",
+      "useCase": "ONBOARDING",
+      "complexity": "COMPLEX",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-094",
+      "useCase": "ONBOARDING",
+      "complexity": "COMPLEX",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-098",
+      "useCase": "ONBOARDING",
+      "complexity": "COMPLEX",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-098",
+      "useCase": "ONBOARDING",
+      "complexity": "COMPLEX",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-098",
+      "useCase": "ONBOARDING",
+      "complexity": "COMPLEX",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-093",
+      "useCase": "ONBOARDING",
+      "complexity": "COMPLEX",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-093",
+      "useCase": "ONBOARDING",
+      "complexity": "COMPLEX",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-093",
+      "useCase": "ONBOARDING",
+      "complexity": "COMPLEX",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-095",
+      "useCase": "ONBOARDING",
+      "complexity": "COMPLEX",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-095",
+      "useCase": "ONBOARDING",
+      "complexity": "COMPLEX",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-095",
+      "useCase": "ONBOARDING",
+      "complexity": "COMPLEX",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-097",
+      "useCase": "ONBOARDING",
+      "complexity": "COMPLEX",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-097",
+      "useCase": "ONBOARDING",
+      "complexity": "COMPLEX",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-097",
+      "useCase": "ONBOARDING",
+      "complexity": "COMPLEX",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-091",
+      "useCase": "ONBOARDING",
+      "complexity": "COMPLEX",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-091",
+      "useCase": "ONBOARDING",
+      "complexity": "COMPLEX",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-091",
+      "useCase": "ONBOARDING",
+      "complexity": "COMPLEX",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-096",
+      "useCase": "ONBOARDING",
+      "complexity": "COMPLEX",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-096",
+      "useCase": "ONBOARDING",
+      "complexity": "COMPLEX",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-096",
+      "useCase": "ONBOARDING",
+      "complexity": "COMPLEX",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-092",
+      "useCase": "ONBOARDING",
+      "complexity": "COMPLEX",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-092",
+      "useCase": "ONBOARDING",
+      "complexity": "COMPLEX",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-092",
+      "useCase": "ONBOARDING",
+      "complexity": "COMPLEX",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-099",
+      "useCase": "ONBOARDING",
+      "complexity": "COMPLEX",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-099",
+      "useCase": "ONBOARDING",
+      "complexity": "COMPLEX",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-099",
+      "useCase": "ONBOARDING",
+      "complexity": "COMPLEX",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-104",
+      "useCase": "ONBOARDING",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-104",
+      "useCase": "ONBOARDING",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-104",
+      "useCase": "ONBOARDING",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-102",
+      "useCase": "ONBOARDING",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-102",
+      "useCase": "ONBOARDING",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-102",
+      "useCase": "ONBOARDING",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-110",
+      "useCase": "ONBOARDING",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-110",
+      "useCase": "ONBOARDING",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-110",
+      "useCase": "ONBOARDING",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-108",
+      "useCase": "ONBOARDING",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-108",
+      "useCase": "ONBOARDING",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-108",
+      "useCase": "ONBOARDING",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-105",
+      "useCase": "ONBOARDING",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-105",
+      "useCase": "ONBOARDING",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-105",
+      "useCase": "ONBOARDING",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-106",
+      "useCase": "ONBOARDING",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-106",
+      "useCase": "ONBOARDING",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-106",
+      "useCase": "ONBOARDING",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-103",
+      "useCase": "ONBOARDING",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-103",
+      "useCase": "ONBOARDING",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-103",
+      "useCase": "ONBOARDING",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-101",
+      "useCase": "ONBOARDING",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-101",
+      "useCase": "ONBOARDING",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-101",
+      "useCase": "ONBOARDING",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-107",
+      "useCase": "ONBOARDING",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-107",
+      "useCase": "ONBOARDING",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-107",
+      "useCase": "ONBOARDING",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-109",
+      "useCase": "ONBOARDING",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-109",
+      "useCase": "ONBOARDING",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-109",
+      "useCase": "ONBOARDING",
+      "complexity": "AMBIGUOUS",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-112",
+      "useCase": "ONBOARDING",
+      "complexity": "EXTREME",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-112",
+      "useCase": "ONBOARDING",
+      "complexity": "EXTREME",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-112",
+      "useCase": "ONBOARDING",
+      "complexity": "EXTREME",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-115",
+      "useCase": "ONBOARDING",
+      "complexity": "EXTREME",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-115",
+      "useCase": "ONBOARDING",
+      "complexity": "EXTREME",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-115",
+      "useCase": "ONBOARDING",
+      "complexity": "EXTREME",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-117",
+      "useCase": "ONBOARDING",
+      "complexity": "EXTREME",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-117",
+      "useCase": "ONBOARDING",
+      "complexity": "EXTREME",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-117",
+      "useCase": "ONBOARDING",
+      "complexity": "EXTREME",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-111",
+      "useCase": "ONBOARDING",
+      "complexity": "EXTREME",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-111",
+      "useCase": "ONBOARDING",
+      "complexity": "EXTREME",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-111",
+      "useCase": "ONBOARDING",
+      "complexity": "EXTREME",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-119",
+      "useCase": "ONBOARDING",
+      "complexity": "EXTREME",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-119",
+      "useCase": "ONBOARDING",
+      "complexity": "EXTREME",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-119",
+      "useCase": "ONBOARDING",
+      "complexity": "EXTREME",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-118",
+      "useCase": "ONBOARDING",
+      "complexity": "EXTREME",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-118",
+      "useCase": "ONBOARDING",
+      "complexity": "EXTREME",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-118",
+      "useCase": "ONBOARDING",
+      "complexity": "EXTREME",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 1
+    },
+    {
+      "caseId": "main-114",
+      "useCase": "ONBOARDING",
+      "complexity": "EXTREME",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-114",
+      "useCase": "ONBOARDING",
+      "complexity": "EXTREME",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-114",
+      "useCase": "ONBOARDING",
+      "complexity": "EXTREME",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 2
+    },
+    {
+      "caseId": "main-116",
+      "useCase": "ONBOARDING",
+      "complexity": "EXTREME",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-116",
+      "useCase": "ONBOARDING",
+      "complexity": "EXTREME",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-116",
+      "useCase": "ONBOARDING",
+      "complexity": "EXTREME",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 3
+    },
+    {
+      "caseId": "main-113",
+      "useCase": "ONBOARDING",
+      "complexity": "EXTREME",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-113",
+      "useCase": "ONBOARDING",
+      "complexity": "EXTREME",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-113",
+      "useCase": "ONBOARDING",
+      "complexity": "EXTREME",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 4
+    },
+    {
+      "caseId": "main-120",
+      "useCase": "ONBOARDING",
+      "complexity": "EXTREME",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "LLM_ONLY",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-120",
+      "useCase": "ONBOARDING",
+      "complexity": "EXTREME",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "SINGLE_STAGE",
+      "repetition": 5
+    },
+    {
+      "caseId": "main-120",
+      "useCase": "ONBOARDING",
+      "complexity": "EXTREME",
+      "operations": [
+        "normalize",
+        "recommend"
+      ],
+      "mode": "ADAPTIVE",
+      "repetition": 5
+    }
+  ],
+  "reviewParentCount": 360,
+  "reviewChildCount": 480
+}

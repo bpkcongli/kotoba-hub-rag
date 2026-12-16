@@ -1,0 +1,9 @@
+COMMAND ["/home/user/.nvm/versions/node/v24.22.3/bin/node", "--import", "tsx", "--input-type=module", "-e", "import { buildCandidate } from './tools/exp-02/prepare.ts'; const c=await buildCandidate(); console.log(JSON.stringify({status:'PASS',scope:'INHERITED_PILOT_CALIBRATION_DATASET_AND_REVIEW_CONSUMER_BINDINGS_REVALIDATED',sourceBindings:Object.keys(c.manifest.bindings).length,mainProviderCalls:0},null,2));"]
+{
+  "status": "PASS",
+  "scope": "INHERITED_PILOT_CALIBRATION_DATASET_AND_REVIEW_CONSUMER_BINDINGS_REVALIDATED",
+  "sourceBindings": 556,
+  "mainProviderCalls": 0
+}
+
+EXIT 0

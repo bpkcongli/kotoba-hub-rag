@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "exp-02-researcher-decision-v1",
+  "task": "EXP-02",
+  "date": "2026-12-16",
+  "authority": "PROJECT_RESEARCHER_USER",
+  "status": "APPROVED_SCOPED_AMENDMENT_NOT_FREEZE",
+  "source": "Keputusan eksplisit pengguna pada percakapan EXP-02, 16 Desember 2026.",
+  "decisions": [
+    {
+      "id": "Q4_PRIMARY_Q3_ONBOARDING_SEPARATE",
+      "statement": "Saya menyetujui untuk memakai Q3 onboarding sebagai metrik kualitas tersendiri terlebih dahulu, sambil mempertahankan Q4 sebagai metrik primer generate/evaluate.",
+      "scope": "Q4 primer pada 80 kasus generate/evaluate; Q3 terpisah pada 40 kasus onboarding, tanpa pooled Q3/Q4 atau ambang konfirmatori Q3 baru."
+    },
+    {
+      "id": "HF_REVISION_WAIVED_OPENAI_LLM_COST_ONLY",
+      "statement": "Abaikan served revision HF dan biaya HF. Untuk perhitungan biaya, yang dihitung hanya biaya inferensi LLM, yaitu provider OpenAI, biaya HF tidak masuk hitungan.",
+      "scope": "Served revision HF tidak lagi menjadi blocker freeze; nilai unknown tetap null. Endpoint/model/config dan kompatibilitas index/query tetap diperiksa. Endpoint biaya penelitian hanya inferensi LLM OpenAI online, termasuk seluruh attempt/retry; HF, hosting, indexing dan judge dikecualikan dari endpoint ini."
+    },
+    {
+      "id": "LESSON_GROUPS_PRIMARY_CASE_TESTS_SUPPORTING",
+      "statement": "Prioritaskan analisis utama yang memperhitungkan kelompok lesson, setelah pemetaan dan asumsi metodenya diperiksa. Uji per kasus dapat menjadi analisis pendamping.",
+      "scope": "Arah analisis primer pada kelompok lesson disetujui dengan syarat pemeriksaan pemetaan/asumsi; persetujuan ini tidak membuktikan independensi atau exchangeability dan tidak menyatakan implementasi numerik telah diverifikasi."
+    }
+  ],
+  "notApprovedByThisDecision": [
+    "JUDGE_LOW_ICC_NE_COMPONENT_POLICY_AND_MANUAL_CAPACITY",
+    "Q3_HUMAN_JUDGE_RELIABILITY_ACCEPTANCE",
+    "FINAL_NUMERICAL_ANALYSIS_SIGNOFF_AND_EFFECT_CRITERION",
+    "FINAL_MAIN_CONFIG_MANIFEST_AND_ENVIRONMENT_SIGNOFF",
+    "MAIN_PAID_EXECUTION_SCOPE_AND_BUDGET"
+  ],
+  "experimentFrozen": false,
+  "mainExecutionAuthorized": false,
+  "paidExecutionAuthorized": false
+}

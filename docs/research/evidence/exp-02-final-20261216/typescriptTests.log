@@ -1,0 +1,160 @@
+COMMAND ["/home/user/.nvm/versions/node/v24.22.3/bin/node", "--import", "tsx", "tools/exp-02/cluster-statistics.test.ts"]
+✔ exact component sign flip matches hand enumeration with unequal component sizes (1.034806ms)
+✔ exact enumeration matches independent recursive reference including ties and cancellation (2.430169ms)
+✔ all-zero differences yield p=1 and delta=0 while dz remains NE (0.243805ms)
+✔ full-dataset labels survive filtering and case order cannot change results (1.155145ms)
+✔ missing, omitted and nonfinite required inputs retain coverage and withhold inference (0.556112ms)
+✔ assumptions must be explicitly true; descriptive complete-case delta remains (0.232915ms)
+✔ invalid case identities and bounded exact workload never silently change units (0.320952ms)
+✔ dz uses sample SD and rejects degenerate or unavailable differences (0.148443ms)
+✔ Holm keeps exactly three hypotheses, applies monotone adjusted p and strict p<alpha (0.410885ms)
+✔ any NE hypothesis withholds the whole Holm family without synthetic p or reduced family (0.177679ms)
+✔ percentile type 7 matches hand interpolation and leaves input untouched (0.175776ms)
+✔ fixed-seed 10000-draw cluster CI agrees with analytically enumerated two-cluster support (38.855622ms)
+✔ bootstrap samples whole components with multiplicity and case-count weighting (7.450966ms)
+✔ cluster bootstrap matches independent Python statistics and type-7 reference (24.287676ms)
+✔ all-zero bootstrap withholds only effect CI and reports every undefined draw (2.518017ms)
+✔ empty eligible populations are NE and invalid bootstrap controls are rejected (0.186176ms)
+ℹ tests 16
+ℹ suites 0
+ℹ pass 16
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 89.974167
+
+EXIT 0
+COMMAND ["/home/user/.nvm/versions/node/v24.22.3/bin/node", "--import", "tsx", "tools/exp-02/finalize.test.ts"]
+✔ Explicit final user approvals retain all-inclusive budget and no outstanding policy decisions (1.111382ms)
+✔ Missing alias/Q3/manual approvals cannot become a technical freeze (3.091332ms)
+✔ Larger budget, omitted charge classes and increased cohort scope are rejected (0.768468ms)
+✔ Environment mismatch, partial approvals, unknown-cost-as-zero policy and topups are rejected (0.621256ms)
+✔ Approved main policy preserves exact pilot settings except main ledger location (5.753385ms)
+✔ Dry-run proof must bind exact cohort, seed, deadline, dataset and plan; counts alone are insufficient (0.693244ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 16.84775
+
+EXIT 0
+COMMAND ["/home/user/.nvm/versions/node/v24.22.3/bin/node", "--import", "tsx", "tools/exp-02/main-cost.test.ts"]
+✔ Unknown resources do not withhold OpenAI-only endpoint; all scheduled denominators retained (21.328304ms)
+✔ Identical replay counted once while additional failed/retry attempts still add cost (6.261817ms)
+✔ HF unknown and judge costs are excluded without being assigned zero (6.561027ms)
+✔ Unknown OpenAI usage and incomplete attempt inventory each withhold ratio (11.273336ms)
+✔ Missing scheduled parent is null, never omitted from denominator (4.057347ms)
+✔ Zero cost denominator and conflicting attempt replay cannot produce favorable ratio (9.436659ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 65.787053
+
+EXIT 0
+COMMAND ["/home/user/.nvm/versions/node/v24.22.3/bin/node", "--import", "tsx", "tools/exp-02/main-quality.test.ts"]
+✔ Q3 gives equal weight to normalize/recommend, requires six components and retains legacy Q4 N/A (1.396456ms)
+✔ each of the six Q3 components must be OK; NE/N/A remain null without reweight (0.903415ms)
+✔ failed, timeout, unknown, not-executed and missing child are retained rather than dropped (0.528379ms)
+✔ expected rejection remains N/A and missing takes precedence over N/A (0.362002ms)
+✔ Q4 generate/evaluate uses all four components and does not pool with onboarding (2.292628ms)
+✔ case/mode requires all five parents, not four, and uses equal repetition weights (0.958541ms)
+✔ explicit schedule retains completely missing case and every missing parent (0.3457ms)
+✔ unknown and duplicate schedule/observation identities and wrong required operations fail closed (1.091895ms)
+✔ aggregation does not mutate caller schedule, observations or ratings (2.740784ms)
+✔ actual DS-02 120-case schedule with TEST-ONLY synthetic ratings yields 1800 parents/2400 child slots without sample inflation (63.089833ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 84.931648
+
+EXIT 0
+COMMAND ["/home/user/.nvm/versions/node/v24.22.3/bin/node", "--import", "tsx", "tools/exp-02/main-runtime.test.ts"]
+✔ main plan regenerates actual accepted DS-02 with internal/HTTP-valid five-repetition requests (1123.511772ms)
+✔ 2400 fake sends persist BEGIN before transport, preserve order, failures, serial execution and idempotent resume (3417.153509ms)
+✔ bounded pause/resume skips terminal failures and keeps their full reservations (782.248433ms)
+✔ all-inclusive USD20 ceiling reserves judge/HF and never releases lower actual charges (782.600194ms)
+✔ unknown reservation in any charge class holds before the first send (1646.511454ms)
+✔ unknown result costs, exceeded reservation and thrown transport persist global holds without retry (2577.711048ms)
+✔ uncertain in-flight BEGIN on resume blocks all sends with no redelivery (889.685007ms)
+✔ plan/config/scope/policy mismatches fail before transport and policy cannot change across resumes (1687.226867ms)
+✔ journal tamper, partial write, receipt tamper and truncation fail closed (3348.906386ms)
+✔ directory lock prevents overlapping consumers (849.961179ms)
+✔ caller policy mutation cannot alter the admitted snapshot and config drift prevents another send (877.717153ms)
+✔ OBSERVED_OUTPUTS rejects arbitrary freeze hash, missing financial evidence and unknown manifest before run-directory admission (2019.949001ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 20041.102225
+
+EXIT 0
+COMMAND ["/home/user/.nvm/versions/node/v24.22.3/bin/node", "--import", "tsx", "tools/exp-02/prepare.test.ts"]
+✔ actual accepted DS-02 produces 600 balanced blocks, distinct repetitions and fixed inputs (733.933111ms)
+✔ invalid main quota and duplicate cases cannot form a schedule (155.228271ms)
+✔ lesson components include transitive overlap and retain every case exactly once (155.398225ms)
+✔ candidate verifies bindings, eligible population and review sample without closing gates (324.655207ms)
+✔ independent graph traversal matches full-dataset labels retained in both quality endpoints (143.4625ms)
+✔ writer refuses to overwrite an existing candidate (558.716022ms)
+✔ removing a mandatory source binding is rejected (595.423132ms)
+✔ tampered schedule and forged freeze flags are rejected (1144.9195ms)
+✔ valid candidate integrity never grants main execution authorization (0.191135ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3819.971809
+
+EXIT 0
+COMMAND ["/home/user/.nvm/versions/node/v24.22.3/bin/node", "--import", "tsx", "tools/exp-02/q3-agreement.test.ts"]
+✔ Q3 uses equal child means and ignores difficulty and secondary components (1.686519ms)
+✔ Q3 withholds parent for any required NE or N/A component without reweighting (0.768867ms)
+✔ Q3 keeps unavailable required children and outcome overrides in the denominator (0.464046ms)
+✔ Q3 rejects duplicate child identities, mismatched parent IDs and case metadata (4.300459ms)
+✔ Q3 preserves modes/repetitions within case clusters, excludes other use cases and does not mutate sources (0.91117ms)
+✔ Q3 pilot regression uses immutable v2 pairs: 19/24 parents, distinct NA/NE, fixed-seed case bootstrap (126.144983ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 137.601424
+
+EXIT 0
+COMMAND ["/home/user/.nvm/versions/node/v24.22.3/bin/node", "--import", "tsx", "tools/exp-02/score-source.test.ts"]
+✔ Actual calibration fixes 18 manual groups, nine judge groups and one N/A (6.302802ms)
+✔ Full judge coverage cannot replace a missing manual output (0.294472ms)
+✔ Full manual group is selected even when judge scores are more favorable (0.492761ms)
+✔ Duplicate identities and unknown output cannot fake full manual coverage (3.438814ms)
+✔ Unscoreable manual output keeps the entire group NE (0.139246ms)
+✔ Failed main audit requires all manual group even for previously reliable component (0.16795ms)
+✔ Normalize difficulty N/A never demands manual ratings (0.093118ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 15.748863
+
+EXIT 0
