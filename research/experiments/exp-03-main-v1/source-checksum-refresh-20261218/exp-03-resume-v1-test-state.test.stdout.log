@@ -1,0 +1,22 @@
+✔ resume retries 229 first and dispatches every frozen position through 300 once (3.69434ms)
+✔ missing, reordered, repeated and unauthorized retries cannot advance the checkpoint (0.776777ms)
+✔ a known-charge new timeout gets one retry before advancing (0.234708ms)
+✔ an unknown-charge new timeout gets one retry then holds even when retry succeeds (0.283979ms)
+✔ an unknown-charge retry stops without treating success as financial reconciliation (0.170988ms)
+✔ a retry failure or second timeout holds and cannot cause another retry (0.394555ms)
+✔ known failed primary outcomes remain terminal and receive no retry (0.105606ms)
+✔ remote UNKNOWN and unknown charge without TIMEOUT stop immediately (0.103162ms)
+✔ a charge exceeding its conservative reservation holds before dispatching more (0.1239ms)
+✔ both financial caps include retained unknown reservations and the next dispatch bound (0.325006ms)
+✔ unknown usage retains the full new reservation separately from known costs (0.119283ms)
+✔ known failed and zero-call charges count accurately without adding held reservations (0.070331ms)
+✔ negative, fractional and unsafe financial inputs cannot authorize a dispatch (4.428747ms)
+✔ retry request identity is deterministic and distinct from the original and other slots (0.175908ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 19.679431

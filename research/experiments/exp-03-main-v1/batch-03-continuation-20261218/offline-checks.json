@@ -1,0 +1,41 @@
+{
+  "checkedAt": "2026-12-17T21:59:10.261852+00:00",
+  "nodeVersion": "24.22.3",
+  "stateTests": {
+    "command": "node --import tsx tools/exp-03-continue-v3/state.test.ts",
+    "passed": 13,
+    "failed": 0,
+    "exitCode": 0
+  },
+  "reusedJournalTests": {
+    "command": "node --import tsx tools/exp-03-resume-v1/journal.test.ts",
+    "passed": 6,
+    "failed": 0,
+    "exitCode": 0
+  },
+  "reusedHttpRequestTest": {
+    "command": "node --import tsx tools/exp-03-resume-v1/request.test.ts",
+    "passed": 1,
+    "failed": 0,
+    "exitCode": 0
+  },
+  "timeoutConfigTests": {
+    "command": "node --import tsx tools/exp-03-timeout-v2/live.test.ts",
+    "passed": 4,
+    "failed": 0,
+    "exitCode": 0
+  },
+  "typecheck": {
+    "command": "node node_modules/typescript/bin/tsc --noEmit -p tools/exp-03-continue-v3/tsconfig.json",
+    "exitCode": 0
+  },
+  "lint": {
+    "command": "node node_modules/eslint/bin/eslint.js --config tools/exp-03-continue-v3/eslint.config.mjs tools/exp-03-continue-v3",
+    "exitCode": 0
+  },
+  "format": {
+    "command": "node node_modules/prettier/bin/prettier.cjs --check tools/exp-03-continue-v3",
+    "exitCode": 0
+  },
+  "providerCalls": 0
+}

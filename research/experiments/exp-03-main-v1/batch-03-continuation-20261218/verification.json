@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "checkedAt": "2026-12-17T22:08:18.414894+00:00",
+  "protectedInventories": {
+    "sourceBindings": 5,
+    "priorSourceBindings": 11,
+    "timeoutSourceBindings": 5,
+    "priorSegmentBindings": 10,
+    "priorArchiveBindings": 40,
+    "timeoutArchiveBindings": 9,
+    "originalMainBindings": 1647
+  },
+  "protectedFileContentsUnchanged": true,
+  "frozenBindingsVerified": 583,
+  "primaryOutcome229Unchanged": true,
+  "retry229NotReset": true,
+  "primaryInventoryOperations": 2400,
+  "primaryInventoryParents": 1800,
+  "segmentPrimaryOrder": {
+    "first": 230,
+    "last": 300,
+    "count": 71
+  },
+  "traceIntegrityValid": true,
+  "noUncertainInFlight": true,
+  "originalMainCheckpoint": 229,
+  "combinedMainCheckpoint": 300,
+  "actualOpenaiTotalUsd": null,
+  "heldHistoricalUnknownReservationMicroUsd": 163234,
+  "noBatch4": true,
+  "providerTimeoutMs": 60000,
+  "operationDeadlineMs": 120000,
+  "testsPassed": 24,
+  "typecheck": "PASS",
+  "lint": "PASS",
+  "format": "PASS"
+}

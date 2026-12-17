@@ -1,0 +1,114 @@
+[
+  {
+    "check": "typecheck",
+    "command": [
+      "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+      "node_modules/typescript/bin/tsc",
+      "--noEmit",
+      "-p",
+      "tools/exp-03-resume-v1/tsconfig.json"
+    ],
+    "startedAt": "2026-12-17T22:55:15.080978+00:00",
+    "finishedAt": "2026-12-17T22:55:19.081112+00:00",
+    "exitCode": 0,
+    "stdout": "exp-03-resume-v1-typecheck.stdout.log",
+    "stderr": "exp-03-resume-v1-typecheck.stderr.log"
+  },
+  {
+    "check": "lint",
+    "command": [
+      "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+      "node_modules/eslint/bin/eslint.js",
+      "--config",
+      "tools/exp-03-resume-v1/eslint.config.mjs",
+      "tools/exp-03-resume-v1"
+    ],
+    "startedAt": "2026-12-17T22:55:19.081220+00:00",
+    "finishedAt": "2026-12-17T22:55:21.683939+00:00",
+    "exitCode": 0,
+    "stdout": "exp-03-resume-v1-lint.stdout.log",
+    "stderr": "exp-03-resume-v1-lint.stderr.log"
+  },
+  {
+    "check": "format",
+    "command": [
+      "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+      "node_modules/prettier/bin/prettier.cjs",
+      "--check",
+      "tools/exp-03-resume-v1"
+    ],
+    "startedAt": "2026-12-17T22:55:21.684124+00:00",
+    "finishedAt": "2026-12-17T22:55:21.990347+00:00",
+    "exitCode": 0,
+    "stdout": "exp-03-resume-v1-format.stdout.log",
+    "stderr": "exp-03-resume-v1-format.stderr.log"
+  },
+  {
+    "check": "test-journal.test",
+    "command": [
+      "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+      "--import",
+      "tsx",
+      "tools/exp-03-resume-v1/journal.test.ts"
+    ],
+    "startedAt": "2026-12-17T22:55:21.990593+00:00",
+    "finishedAt": "2026-12-17T22:55:22.213887+00:00",
+    "exitCode": 0,
+    "stdout": "exp-03-resume-v1-test-journal.test.stdout.log",
+    "stderr": "exp-03-resume-v1-test-journal.test.stderr.log",
+    "tests": 6,
+    "pass": 6,
+    "fail": 0
+  },
+  {
+    "check": "test-live.test",
+    "command": [
+      "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+      "--import",
+      "tsx",
+      "tools/exp-03-resume-v1/live.test.ts"
+    ],
+    "startedAt": "2026-12-17T22:55:22.214461+00:00",
+    "finishedAt": "2026-12-17T22:55:22.974663+00:00",
+    "exitCode": 0,
+    "stdout": "exp-03-resume-v1-test-live.test.stdout.log",
+    "stderr": "exp-03-resume-v1-test-live.test.stderr.log",
+    "tests": 3,
+    "pass": 3,
+    "fail": 0
+  },
+  {
+    "check": "test-request.test",
+    "command": [
+      "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+      "--import",
+      "tsx",
+      "tools/exp-03-resume-v1/request.test.ts"
+    ],
+    "startedAt": "2026-12-17T22:55:22.974970+00:00",
+    "finishedAt": "2026-12-17T22:55:24.172976+00:00",
+    "exitCode": 0,
+    "stdout": "exp-03-resume-v1-test-request.test.stdout.log",
+    "stderr": "exp-03-resume-v1-test-request.test.stderr.log",
+    "tests": 1,
+    "pass": 1,
+    "fail": 0
+  },
+  {
+    "check": "test-state.test",
+    "command": [
+      "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+      "--import",
+      "tsx",
+      "tools/exp-03-resume-v1/state.test.ts"
+    ],
+    "startedAt": "2026-12-17T22:55:24.173298+00:00",
+    "finishedAt": "2026-12-17T22:55:24.299708+00:00",
+    "exitCode": 0,
+    "stdout": "exp-03-resume-v1-test-state.test.stdout.log",
+    "stderr": "exp-03-resume-v1-test-state.test.stderr.log",
+    "tests": 14,
+    "pass": 14,
+    "fail": 0
+  }
+]

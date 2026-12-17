@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "checkedAt": "2026-12-17T21:51:05.339711+00:00",
+  "providerTimeoutMs": 60000,
+  "operationDeadlineMs": 120000,
+  "effectiveConfigSha256": "20a7a45bb20bc2d938448d3ddc983df4f433caeead305b4b5f51012776314f68",
+  "allowedConfigurationDifferences": [
+    "app.observationDirectory",
+    "openAi.timeoutMs"
+  ],
+  "frozenBindingsVerified": 583,
+  "protectedInventories": {
+    "protectedMainBindings": 1647,
+    "protectedPriorSegmentBindings": 10,
+    "protectedPriorArchiveBindings": 40,
+    "protectedPriorSourceBindings": 11
+  },
+  "protectedFileContentsUnchanged": true,
+  "originalMainCheckpoint": 229,
+  "remainingBatchOperations": 71,
+  "providerCalls": 0,
+  "paidDispatchReady": false,
+  "holdReason": "NEW_UNKNOWN_OPENAI_CHARGE",
+  "retainedReservationMicroUsd": 163234,
+  "additionalRetryPosition229": false,
+  "testsPassed": 4,
+  "typecheck": "PASS",
+  "lint": "PASS",
+  "format": "PASS"
+}

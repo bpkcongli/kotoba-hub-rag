@@ -1,0 +1,17 @@
+{
+  "scope": "New continuation tooling only; independent AI read-only code review, not human validation",
+  "initialFindings": [
+    {
+      "severity": "P1",
+      "finding": "Retry metadata requestId mismatch",
+      "resolution": "executionSlot updates both IDs; real HTTP fixture passed"
+    },
+    {
+      "severity": "P2",
+      "finding": "UNKNOWN without ledger could abort report",
+      "resolution": "Unreconciled UNKNOWN is exported with retained null cost"
+    }
+  ],
+  "finalReview": "No remaining definite paid-dispatch blocker in reviewed scope",
+  "reviewerProviderCalls": 0
+}

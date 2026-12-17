@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "root": "artifacts/exp-03/exp-03-main-v1-financial-retry-v1",
+      "records": 2,
+      "status": "PASS",
+      "manifestSha256": "585370ffdaa68e2f0b62c4f41036e5f7f14797fdbd28afec38f68bc0ffa70d6f",
+      "lastRecordSha256": "63864392ae3caf4d3b99c42b355bc303a687fd6f558585ca8d24712a420ebc1d"
+    },
+    {
+      "root": "artifacts/exp-03/exp-03-main-v1-continue-v3",
+      "records": 142,
+      "status": "PASS",
+      "manifestSha256": "b36d59c474a99c5a4388b5b46c79c6e19eda6235db670cd6b18603046630b580",
+      "lastRecordSha256": "6ea41be31ea8b6bd85320419f5bcdf810c0b9f2397a4c9d035ec9ad54de8ca8c"
+    },
+    {
+      "root": "research/experiments/exp-03-main-v1/batch-03-amendment-20261218",
+      "records": 2,
+      "status": "PASS",
+      "manifestSha256": "585370ffdaa68e2f0b62c4f41036e5f7f14797fdbd28afec38f68bc0ffa70d6f",
+      "lastRecordSha256": "63864392ae3caf4d3b99c42b355bc303a687fd6f558585ca8d24712a420ebc1d"
+    },
+    {
+      "root": "research/experiments/exp-03-main-v1/batch-03-continuation-20261218",
+      "records": 142,
+      "status": "PASS",
+      "manifestSha256": "b36d59c474a99c5a4388b5b46c79c6e19eda6235db670cd6b18603046630b580",
+      "lastRecordSha256": "6ea41be31ea8b6bd85320419f5bcdf810c0b9f2397a4c9d035ec9ad54de8ca8c"
+    }
+  ],
+  "journalRewritten": false
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "exp-03-diagnostic-verification-v1",
+  "recordedAt": "2026-12-17T21:23:14.824614+00:00",
+  "status": "ONE_DIAGNOSTIC_COMPLETED_MAIN_UNCHANGED",
+  "runId": "exp-03-position-229-diagnostic-20261218",
+  "scope": "SEPARATE_PROVIDER_DIAGNOSTIC_NOT_MAIN_REPLACEMENT",
+  "providerCalls": 1,
+  "hfCalls": 0,
+  "retryCalls": 0,
+  "providerHttpStatus": 200,
+  "providerDurationMs": 24767.887375,
+  "timeoutMs": 30000,
+  "timedOut": false,
+  "payloadSameAsOriginal": true,
+  "promptSchemaModelSameAsOriginal": true,
+  "generatedJsonSchemaValid": true,
+  "fullServiceDomainValidationPerformed": false,
+  "openaiCostUsd": "0.035311",
+  "openaiLimitUsd": "0.10",
+  "conservativeReservationUsd": "0.081617",
+  "providerSettledInvoiceUsd": null,
+  "mainProtectedFilesUnchanged": 1646,
+  "mainFileInventoryUnchanged": true,
+  "sourceBindingsVerified": 5,
+  "originalMainTimeoutUnchanged": true,
+  "originalMainChargeUnknown": true,
+  "mainContinuationAllowed": false,
+  "checks": {
+    "singleDispatchGuardTestsPassed": 2,
+    "typecheckExitCode": 0,
+    "lintExitCode": 0,
+    "frozenContentBindingsVerified": 583,
+    "mainCheckpointUnchanged": true,
+    "formatCheckExitCode": 0,
+    "gitDiffWhitespaceExitCode": 0
+  },
+  "limitations": [
+    "One completed diagnostic does not establish a timeout rate, root cause, or a need to change the frozen provider timeout.",
+    "Provider cache usage and shared-load conditions can differ between calls; the successful response does not establish completion or cost of the original attempt.",
+    "Direct provider adapter diagnostic validates the generated JSON schema, not full service domain validation or semantic quality.",
+    "Diagnostic costs are separate from the main endpoint; original unknown cost remains null."
+  ]
+}

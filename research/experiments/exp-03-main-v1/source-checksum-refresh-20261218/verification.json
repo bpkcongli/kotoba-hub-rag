@@ -1,0 +1,184 @@
+{
+  "schemaVersion": "exp-03-source-checksum-refresh-verification-v1",
+  "checkedAt": "2026-12-17T23:00:02.353199+00:00",
+  "status": "PASS",
+  "currentSourceBindingsVerified": 26,
+  "changedRequestedFiles": 16,
+  "unchangedSourceFiles": 10,
+  "historicalManifestContentsUnchanged": 7,
+  "v3ProtectedBindingsUnchanged": 1714,
+  "v3ExpectedSourceDrift": [
+    {
+      "path": "tools/exp-03-continue-v3/cli.ts",
+      "field": "sourceBindings",
+      "previousSha256": "0a4c37379a9c6d400033de3b39612ab8192a0cda02bc000c8692ac2835cfec1d",
+      "sha256": "bca60cd28b756da78d548078c5da42f2ab7cf5db84f7a861a13bfbbf6ad777eb"
+    },
+    {
+      "path": "tools/exp-03-continue-v3/state.test.ts",
+      "field": "sourceBindings",
+      "previousSha256": "ec352481550efc9c8867570de9b6209e873ed3362fb3f09df2094e7d857e7f8d",
+      "sha256": "7e7ce80571f1f2fe2a696c922697a6616d7ca28cffb8a557d7ac8c6e9be96d25"
+    },
+    {
+      "path": "tools/exp-03-continue-v3/state.ts",
+      "field": "sourceBindings",
+      "previousSha256": "76026a5f073447c0605b46112c9d770fe639a8bed041b7c59f7fd43e5fd6063c",
+      "sha256": "3f9be229fcd287fc801931bac4471817d6c127213a4a6db24777db69285ab1b0"
+    },
+    {
+      "path": "tools/exp-03-resume-v1/cli.ts",
+      "field": "priorSourceBindings",
+      "previousSha256": "a572fd1216bbaa94c4a939f8646e3e32bc6ff06ad2068cf7c46b169297cd4daf",
+      "sha256": "864a9371ec44fd0be9e9dae3808f2ad3a61486ca65588f75eb6f50aa02c58882"
+    },
+    {
+      "path": "tools/exp-03-resume-v1/journal.test.ts",
+      "field": "priorSourceBindings",
+      "previousSha256": "99dc6889e2435a0ba6ffd7c92bd7c7b2f8d86608a6202837e402b04ed11c72cc",
+      "sha256": "aa9e90a4bc2479f6d1576c6cd875c6756d79570cc44f60530278734a83247323"
+    },
+    {
+      "path": "tools/exp-03-resume-v1/journal.ts",
+      "field": "priorSourceBindings",
+      "previousSha256": "1675e27d22d26b1947cf77c165b79b60b8dce89ff4f9873f15f23f75d8b34376",
+      "sha256": "55626e4f8aa00f685bdd5d9dc8bd72a28be2c6d8675ef8d14147f45dc159b4f9"
+    },
+    {
+      "path": "tools/exp-03-resume-v1/live.test.ts",
+      "field": "priorSourceBindings",
+      "previousSha256": "a24d422e5d6307d1c150fb9680562af84d2f8a946571e7ae0a0d58aecd5d63d9",
+      "sha256": "ceff391fbf519de8af1246ac90d2fc3e0deda7ce487a88d23d87b2e5d185df88"
+    },
+    {
+      "path": "tools/exp-03-resume-v1/live.ts",
+      "field": "priorSourceBindings",
+      "previousSha256": "44aef6e792a7bd9faa273f205ebd75cf3b94d4f6d6758f668a7ab80ea1072286",
+      "sha256": "6482810aef09332f058de72467d120209807f3468d2a92836f545aaa1734d791"
+    },
+    {
+      "path": "tools/exp-03-resume-v1/request.test.ts",
+      "field": "priorSourceBindings",
+      "previousSha256": "9e466083b86c092104a30a179d3d2a2db750d7ba04a019acc4b5844cdcd8eae2",
+      "sha256": "bd6b99d8f8ab7d7cc3a003ddc13e0188ce518b286221cc4738c592316335b47d"
+    },
+    {
+      "path": "tools/exp-03-resume-v1/state.test.ts",
+      "field": "priorSourceBindings",
+      "previousSha256": "e276d06c917d84b319a85692a836706a9ed64df55882c2ef14fcc9b84f13f1f2",
+      "sha256": "b5f447331291094762a8c3989f4a37c57dc289701dc88d5ad855aca581a25966"
+    },
+    {
+      "path": "tools/exp-03-resume-v1/state.ts",
+      "field": "priorSourceBindings",
+      "previousSha256": "9e18e712e7042d4a798ef060df9a0770480399855801e13ce7e79b67c4384d62",
+      "sha256": "2c4ae6afabac2f5bbd1799e9e812b521e1b1b84ad2241383e1c2dfa8bbc6384c"
+    },
+    {
+      "path": "tools/exp-03-timeout-v2/cli.ts",
+      "field": "timeoutSourceBindings",
+      "previousSha256": "0ec2dc6835a07a6f8d42a428eddd95bd6f19beb4babf056f5daad04bab3776b7",
+      "sha256": "382f6e5abe0434b5024435835ae85c312a0cbcfc2f4eb4a28b725a63ac23964b"
+    },
+    {
+      "path": "tools/exp-03-timeout-v2/live.ts",
+      "field": "timeoutSourceBindings",
+      "previousSha256": "e033729d15d9e167a7d1f3325b745a581eee52d6e8b9227779bbeb03a1fe8b91",
+      "sha256": "e7d9f6461a0dd6f7f2b0a6db3ecdd59ab1e5837130f7ab0f42c57b3cf62da129"
+    }
+  ],
+  "archiveVerification": [
+    {
+      "manifest": "research/experiments/exp-03-position-229-diagnostic-20261218/evidence-manifest.json",
+      "sha256": "7b206e6e3057bdfd041edc976f452a5ea0a18e1c4a76fee630a04fc9b3754b0e",
+      "archiveFilesVerified": 16,
+      "status": "PASS"
+    },
+    {
+      "manifest": "research/experiments/exp-03-main-v1/batch-03-amendment-20261218/evidence-manifest.json",
+      "sha256": "2adbcae7e28e5466b5ea80cae54ae51cffa06dc1e723e25135213aa4cdf71a15",
+      "archiveFilesVerified": 39,
+      "status": "PASS"
+    },
+    {
+      "manifest": "research/experiments/exp-03-main-v1/timeout-60s-amendment-20261218/evidence-manifest.json",
+      "sha256": "d778a8a85c4e58d18741f8c6e735816f4b6bc78dc8acba661aa4a0c59d61cb77",
+      "archiveFilesVerified": 8,
+      "status": "PASS"
+    },
+    {
+      "manifest": "research/experiments/exp-03-main-v1/batch-03-continuation-20261218/evidence-manifest.json",
+      "sha256": "2314f2ba8f484263c3815818b2e6d081cf01fae1513a97369523f04428d85008",
+      "archiveFilesVerified": 534,
+      "status": "PASS"
+    }
+  ],
+  "historicalExternalBindings": [
+    {
+      "path": "tools/exp-03-diagnostic/dispatch-guard.test.ts",
+      "historicalSha256": "a53f18f9f81a14cc233434b542293097beae936958356a1669be7ae859654e00",
+      "currentSha256": "b9960ebfffa1ce7552f66b9d8cb1185d2ebe10d888d3052629f5b55bdd6ea7d2",
+      "matches": false
+    },
+    {
+      "path": "tools/exp-03-diagnostic/dispatch-guard.ts",
+      "historicalSha256": "4d7d6aa0833b8c91979141bf760940f65faaa87e6f0433d55cf05c2ff5a72740",
+      "currentSha256": "5718aea4d9b6d9ab6a194bcab549061ec2179085718a7e17e433d51cf0f242d0",
+      "matches": false
+    },
+    {
+      "path": "tools/exp-03-diagnostic/eslint.config.mjs",
+      "historicalSha256": "70df2c23dd4d511200ab268c7414110dcd2ddfdc655b68ee480a691ec2a3ad30",
+      "currentSha256": "70df2c23dd4d511200ab268c7414110dcd2ddfdc655b68ee480a691ec2a3ad30",
+      "matches": true
+    },
+    {
+      "path": "tools/exp-03-diagnostic/position-229.ts",
+      "historicalSha256": "13827eb2b2652dbb2692cb2ccda293a18ca4a07e1d15f2abc2cfb0c3cec95a08",
+      "currentSha256": "7f80e919d4d2598c03243dbfb6cd2e212b27df471507bac3d903215d09103d9c",
+      "matches": false
+    },
+    {
+      "path": "tools/exp-03-diagnostic/tsconfig.json",
+      "historicalSha256": "7e367c19158fa90e77d59ff08828c0b1b5c19eecb1138f34b47d43ebd76db9ce",
+      "currentSha256": "7e367c19158fa90e77d59ff08828c0b1b5c19eecb1138f34b47d43ebd76db9ce",
+      "matches": true
+    },
+    {
+      "path": "docs/research/EXP-03-position-229-diagnostic.md",
+      "historicalSha256": "6b06e7b73028e72a2eea0d48be2c9ba85316f7438580f7da88f7a3a6147dbb7c",
+      "currentSha256": "6b06e7b73028e72a2eea0d48be2c9ba85316f7438580f7da88f7a3a6147dbb7c",
+      "matches": true
+    },
+    {
+      "path": "docs/research/EXP-03-preparation.md",
+      "historicalSha256": "29da878343b343658b7261023153104e0af54ed3d4096ef9cc2648f5d0b50e89",
+      "currentSha256": "282a97e6dd12ac46a4af310eacab0db23a968824dc43e93c1f874eea0cf2a91c",
+      "matches": false
+    }
+  ],
+  "historicalDocumentationDrift": [
+    {
+      "path": "docs/research/EXP-03-preparation.md",
+      "historicalSha256": "29da878343b343658b7261023153104e0af54ed3d4096ef9cc2648f5d0b50e89",
+      "currentSha256": "282a97e6dd12ac46a4af310eacab0db23a968824dc43e93c1f874eea0cf2a91c",
+      "matches": false
+    }
+  ],
+  "journalVerification": "journal-verification.json",
+  "frozenBindingsVerified": 583,
+  "emptyHistoricalLogsRestored": 12,
+  "emptyLogRestorationRecords": [
+    "empty-log-restoration.json",
+    "additional-empty-log-restoration.json"
+  ],
+  "testsPassed": 43,
+  "testsFailed": 0,
+  "typecheckProjectsPassed": 4,
+  "lintProjectsPassed": 4,
+  "formatProjectsPassed": 4,
+  "sourceBehaviorEquivalenceToExecutedVersions": "NOT_ESTABLISHED",
+  "legacyCliHistoricalSourceChecks": "EXPECTED_TO_REJECT_CHANGED_SOURCE_CURRENT_CHECKSUMS_ARE_SEPARATE",
+  "mainExecutionReplayed": false,
+  "providerCalls": 0
+}

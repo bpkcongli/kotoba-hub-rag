@@ -1,0 +1,51 @@
+{
+  "recordedAt": "2026-12-17T21:40:13.932877+00:00",
+  "source": "Executed in this Codex session; subtest counts additionally verified by assigned SDET",
+  "providerCalls": 0,
+  "checks": [
+    {
+      "command": [
+        "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+        "--import",
+        "tsx",
+        "--test",
+        "tools/exp-03-resume-v1/state.test.ts",
+        "tools/exp-03-resume-v1/journal.test.ts",
+        "tools/exp-03-resume-v1/live.test.ts",
+        "tools/exp-03-resume-v1/request.test.ts"
+      ],
+      "exitCode": 0,
+      "passedTestFiles": 4,
+      "assertionCases": 24
+    },
+    {
+      "command": [
+        "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+        "node_modules/typescript/bin/tsc",
+        "--noEmit",
+        "-p",
+        "tools/exp-03-resume-v1/tsconfig.json"
+      ],
+      "exitCode": 0
+    },
+    {
+      "command": [
+        "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+        "node_modules/eslint/bin/eslint.js",
+        "--config",
+        "tools/exp-03-resume-v1/eslint.config.mjs",
+        "tools/exp-03-resume-v1"
+      ],
+      "exitCode": 0
+    },
+    {
+      "command": [
+        "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+        "node_modules/prettier/bin/prettier.cjs",
+        "--check",
+        "tools/exp-03-resume-v1"
+      ],
+      "exitCode": 0
+    }
+  ]
+}

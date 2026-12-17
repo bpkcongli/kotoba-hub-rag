@@ -1,0 +1,63 @@
+[
+  {
+    "check": "typecheck",
+    "command": [
+      "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+      "node_modules/typescript/bin/tsc",
+      "--noEmit",
+      "-p",
+      "tools/exp-03-diagnostic/tsconfig.json"
+    ],
+    "startedAt": "2026-12-17T22:55:15.085561+00:00",
+    "finishedAt": "2026-12-17T22:55:18.989255+00:00",
+    "exitCode": 0,
+    "stdout": "exp-03-diagnostic-typecheck.stdout.log",
+    "stderr": "exp-03-diagnostic-typecheck.stderr.log"
+  },
+  {
+    "check": "lint",
+    "command": [
+      "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+      "node_modules/eslint/bin/eslint.js",
+      "--config",
+      "tools/exp-03-diagnostic/eslint.config.mjs",
+      "tools/exp-03-diagnostic"
+    ],
+    "startedAt": "2026-12-17T22:55:18.989462+00:00",
+    "finishedAt": "2026-12-17T22:55:21.113074+00:00",
+    "exitCode": 0,
+    "stdout": "exp-03-diagnostic-lint.stdout.log",
+    "stderr": "exp-03-diagnostic-lint.stderr.log"
+  },
+  {
+    "check": "format",
+    "command": [
+      "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+      "node_modules/prettier/bin/prettier.cjs",
+      "--check",
+      "tools/exp-03-diagnostic"
+    ],
+    "startedAt": "2026-12-17T22:55:21.113237+00:00",
+    "finishedAt": "2026-12-17T22:55:21.323521+00:00",
+    "exitCode": 0,
+    "stdout": "exp-03-diagnostic-format.stdout.log",
+    "stderr": "exp-03-diagnostic-format.stderr.log"
+  },
+  {
+    "check": "test-dispatch-guard.test",
+    "command": [
+      "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+      "--import",
+      "tsx",
+      "tools/exp-03-diagnostic/dispatch-guard.test.ts"
+    ],
+    "startedAt": "2026-12-17T22:55:21.323781+00:00",
+    "finishedAt": "2026-12-17T22:55:21.520213+00:00",
+    "exitCode": 0,
+    "stdout": "exp-03-diagnostic-test-dispatch-guard.test.stdout.log",
+    "stderr": "exp-03-diagnostic-test-dispatch-guard.test.stderr.log",
+    "tests": 2,
+    "pass": 2,
+    "fail": 0
+  }
+]

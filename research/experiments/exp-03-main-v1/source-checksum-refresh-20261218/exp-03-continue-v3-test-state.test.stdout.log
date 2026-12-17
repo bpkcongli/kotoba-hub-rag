@@ -1,0 +1,21 @@
+✔ v3 starts at 230 and completes only after each ordered primary through 300 (3.342815ms)
+✔ 229 cannot run again and skipping, duplicates or unsolicited retries are rejected (0.961921ms)
+✔ a known-charge TIMEOUT allows one successful retry before the next primary (0.375288ms)
+✔ one retry at every position remains bounded and final position retry can complete (1.988884ms)
+✔ a new unknown-charge TIMEOUT permits one retry then holds even if it succeeds (0.616568ms)
+✔ a failed retry or second TIMEOUT cannot cause another retry or advance (0.494892ms)
+✔ unknown retry charge and remote UNKNOWN stop without financially reconciling prior attempts (0.124041ms)
+✔ known FAILED and expected rejection primary outcomes remain recorded without a retry (0.105627ms)
+✔ both historical reservations remain charged against both caps before admitting the next bound (0.475976ms)
+✔ new unknown reservation is retained after a priced retry and never becomes a known charge (0.188701ms)
+✔ priced failures and proven zero-call attempts affect known costs without releasing held reservations (0.091199ms)
+✔ out-of-bound actual costs stop further work and invalid admission inputs are rejected (6.964501ms)
+✔ v3 retry IDs are stable and distinct from original, other slots and the preceding consumer (0.36514ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 28.407603

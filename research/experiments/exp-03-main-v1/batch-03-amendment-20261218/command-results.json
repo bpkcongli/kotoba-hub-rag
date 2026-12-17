@@ -1,0 +1,57 @@
+{
+  "commands": [
+    {
+      "command": [
+        "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+        "--import",
+        "tsx",
+        "tools/exp-03-resume-v1/cli.ts",
+        "preflight"
+      ],
+      "startedAt": "2026-12-17T21:39:46.930974+00:00",
+      "finishedAt": "2026-12-17T21:39:59.543950+00:00",
+      "exitCode": 0
+    },
+    {
+      "command": [
+        "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+        "--import",
+        "tsx",
+        "tools/exp-03-resume-v1/cli.ts",
+        "execute",
+        "--dispatch-paid"
+      ],
+      "startedAt": "2026-12-17T21:40:34.247227+00:00",
+      "finishedAt": "2026-12-17T21:41:17.433088+00:00",
+      "exitCode": 0
+    },
+    {
+      "command": [
+        "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+        "--import",
+        "tsx",
+        "tools/exp-03-resume-v1/cli.ts",
+        "report"
+      ],
+      "startedAt": "2026-12-17T21:41:35.839777+00:00",
+      "finishedAt": "2026-12-17T21:41:48.066476+00:00",
+      "exitCode": 0
+    },
+    {
+      "command": [
+        "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+        "--import",
+        "tsx",
+        "tools/exp-03/cli.ts",
+        "verify"
+      ],
+      "startedAt": "2026-12-17T21:44:08.140333+00:00",
+      "finishedAt": "2026-12-17T21:44:10.190252+00:00",
+      "exitCode": 0
+    }
+  ],
+  "offlineChecks": "offline-checks.json",
+  "inferenceExecutedOnce": true,
+  "executeExit0Meaning": "CLEAN_RECEIPT_PUBLISHED_NOT_BATCH_SUCCESS",
+  "result": "HELD_AFTER_ONE_TIMEOUT_RETRY"
+}

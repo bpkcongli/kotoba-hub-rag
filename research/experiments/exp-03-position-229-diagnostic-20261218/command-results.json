@@ -1,0 +1,47 @@
+{
+  "schemaVersion": "exp-03-diagnostic-command-results-v1",
+  "prepare": {
+    "exitCode": 0,
+    "providerCalls": 0
+  },
+  "execute": {
+    "exitCode": 0,
+    "providerCalls": 1
+  },
+  "guardTests": {
+    "command": "node --import tsx tools/exp-03-diagnostic/dispatch-guard.test.ts",
+    "exitCode": 0,
+    "testsPassed": 2
+  },
+  "typecheck": {
+    "command": "node node_modules/typescript/bin/tsc --noEmit -p tools/exp-03-diagnostic/tsconfig.json",
+    "exitCode": 0
+  },
+  "lint": {
+    "command": "node node_modules/eslint/bin/eslint.js --config tools/exp-03-diagnostic/eslint.config.mjs tools/exp-03-diagnostic/*.ts",
+    "exitCode": 0
+  },
+  "format": {
+    "command": "node node_modules/prettier/bin/prettier.cjs --write tools/exp-03-diagnostic",
+    "exitCode": 0
+  },
+  "nodeVersion": "24.22.3",
+  "frozenVerifyAfter": {
+    "exitCode": 0,
+    "providerCalls": 0,
+    "bindingsVerified": 583
+  },
+  "mainStatusAfter": {
+    "exitCode": 0,
+    "providerCalls": 0,
+    "started": 229,
+    "completed": 229,
+    "nextBatch": 3
+  },
+  "formatCheck": {
+    "exitCode": 0
+  },
+  "gitDiffWhitespace": {
+    "exitCode": 0
+  }
+}

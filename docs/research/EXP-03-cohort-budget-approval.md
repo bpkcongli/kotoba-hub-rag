@@ -1,5 +1,33 @@
 # EXP-03: persetujuan finansial seluruh batch
 
+> Pembaruan terbaru 18 Desember 2026: [kelanjutan posisi 230-300 selesai](EXP-03-batch-03-continuation.md)
+> dengan timeout OpenAI 60 detik: 67 sukses domain, empat gagal, tanpa timeout
+> atau retry baru. Batch 3 gabungan: 91 sukses, delapan gagal dan satu timeout.
+> Checkpoint gabungan 300; CLI frozen tetap pada checkpoint historis 229.
+> Subtotal OpenAI main diketahui USD1,63161777; total tetap `null` karena dua
+> biaya timeout lama unknown, dengan reservasi USD0,163234 tetap ditahan.
+> Instruksi melanjutkan posisi 230 menerima retensi kedua reservasi untuk
+> admission; hasil lama tidak diubah. Uraian HOLD di bawah adalah riwayat.
+> Batch 4 belum dijalankan.
+
+> Pembaruan 18 Desember 2026: [timeout v2 menjadi 60 detik](EXP-03-timeout-60s-amendment.md)
+> atas instruksi peneliti. Perubahan konfigurasi tidak mengubah cap USD5/USD20,
+> melepaskan reservasi USD0,163234, mereset retry atau merekonsiliasi dua biaya
+> unknown. Belum ada dispatch v2; hold finansial tetap berlaku.
+
+> Pembaruan 18 Desember 2026, setelah amendemen finansial disetujui:
+> [satu retry posisi 229 kembali TIMEOUT](EXP-03-batch-03-amendment.md).
+> Original dan retry memiliki biaya unknown; reservasi USD0,163234 ditahan.
+> Subtotal OpenAI diketahui tetap USD0,95077999; total aktual tetap `null`.
+> Guard kumulatif diketahui ditambah reservasi adalah USD1,114099, bukan
+> biaya aktual. Cap USD5 per batch/USD20 kumulatif tetap; runner berhenti
+> dengan `NEW_UNKNOWN_OPENAI_CHARGE` sebelum posisi 230.
+
+> Pembaruan 18 Desember 2026, setelah batch 2: [batch 3 dijalankan sebagian](EXP-03-batch-03.md),
+> lalu ditahan setelah 29 operasi karena `UNKNOWN_OPENAI_CHARGE` pada timeout.
+> Subtotal OpenAI kumulatif yang diketahui USD0,95077999; total tetap `null`.
+> Approval USD5 per batch dan USD20 kumulatif tidak menghapus hold accounting.
+
 > Pembaruan 18 Desember 2026: [batch 2 sudah dijalankan](EXP-03-batch-02.md)
 > atas instruksi terpisah peneliti. Biaya OpenAI kumulatif batch 1-2
 > USD0,85627419; batas USD5 per batch dan USD20 kumulatif tetap berlaku.

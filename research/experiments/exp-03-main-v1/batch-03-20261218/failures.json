@@ -1,0 +1,62 @@
+[
+  {
+    "position": 201,
+    "requestId": "8b5737ce-4d42-4f05-8c22-4aca9d0a624e",
+    "parentId": "main-084:ADAPTIVE:1",
+    "caseId": "main-084",
+    "mode": "ADAPTIVE",
+    "operation": "recommend",
+    "status": "FAILED",
+    "httpStatus": 502,
+    "code": "INFERENCE_FAILED",
+    "replacementExecuted": false
+  },
+  {
+    "position": 205,
+    "requestId": "f12e7254-fdf4-47f0-8a51-014dc14bf3dc",
+    "parentId": "main-064:SINGLE_STAGE:1",
+    "caseId": "main-064",
+    "mode": "SINGLE_STAGE",
+    "operation": "evaluate",
+    "status": "FAILED",
+    "httpStatus": 422,
+    "code": "POST_VALIDATION_FAILED",
+    "replacementExecuted": false
+  },
+  {
+    "position": 206,
+    "requestId": "ba37f653-eef0-4bc4-8a50-96f7b825a87c",
+    "parentId": "main-064:LLM_ONLY:1",
+    "caseId": "main-064",
+    "mode": "LLM_ONLY",
+    "operation": "evaluate",
+    "status": "FAILED",
+    "httpStatus": 422,
+    "code": "POST_VALIDATION_FAILED",
+    "replacementExecuted": false
+  },
+  {
+    "position": 207,
+    "requestId": "aba7b7ec-3324-42bc-8339-d74096574cf2",
+    "parentId": "main-064:ADAPTIVE:1",
+    "caseId": "main-064",
+    "mode": "ADAPTIVE",
+    "operation": "evaluate",
+    "status": "FAILED",
+    "httpStatus": 422,
+    "code": "POST_VALIDATION_FAILED",
+    "replacementExecuted": false
+  },
+  {
+    "position": 229,
+    "requestId": "56555a8a-f7e0-4eeb-8a57-40c1a1397783",
+    "parentId": "main-031:LLM_ONLY:1",
+    "caseId": "main-031",
+    "mode": "LLM_ONLY",
+    "operation": "generate",
+    "status": "TIMEOUT",
+    "httpStatus": 504,
+    "code": "TIMEOUT",
+    "replacementExecuted": false
+  }
+]

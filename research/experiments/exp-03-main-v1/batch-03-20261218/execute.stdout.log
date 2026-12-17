@@ -1,0 +1,23 @@
+{"level":30,"time":1797541205335,"pid":204910,"hostname":"mampu-PC","msg":"Server listening at http://127.0.0.1:3000"}
+{
+  "planSha256": "dccfa19343a096873991447b1d43af3e2be495aebd42dd206a46dd801e18515a",
+  "policySha256": "1794606e7e3db0ce228cadb86cd902797b6c009353629f001eb35c58ad287a85",
+  "scheduledParents": 1800,
+  "scheduledChildren": 2400,
+  "batch": 3,
+  "batchSize": 100,
+  "batchComplete": false,
+  "dispatched": 29,
+  "completed": 229,
+  "reservedMicroUsd": 81617,
+  "cohortReservedMicroUsd": 0,
+  "financialCeilingUsd": null,
+  "spendingControl": "OPENAI_PER_BATCH_RECONCILED_V1",
+  "batchOpenaiLimitMicroUsd": 5000000,
+  "cohortOpenaiLimitMicroUsd": 20000000,
+  "knownBatchOpenaiMicroUsd": 94516,
+  "knownCohortOpenaiMicroUsd": 950865,
+  "budgetApprovalSha256": "18a665e5491e088e52d4fda1d9e0f40654043e56150b3b46c66320d133e0c72e",
+  "holdReason": "UNKNOWN_OPENAI_CHARGE",
+  "complete": false
+}

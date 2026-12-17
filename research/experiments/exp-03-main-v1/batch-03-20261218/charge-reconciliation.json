@@ -1,0 +1,68 @@
+{
+  "schemaVersion": "exp-03-openai-charge-reconciliation-assessment-v1",
+  "recordedAt": "2026-12-17T21:05:39.971505+00:00",
+  "runId": "exp-03-main-v1",
+  "batch": 3,
+  "status": "HOLD_NO_LOCAL_EVIDENCE_TO_RECONCILE",
+  "frozenPosition": 229,
+  "requestId": "56555a8a-f7e0-4eeb-8a57-40c1a1397783",
+  "executionId": "ee01622b-7fd4-4898-838e-be1d471b2bb8",
+  "traceId": "b775844f-1db6-473a-b41e-530783581805",
+  "mode": "LLM_ONLY",
+  "operation": "generate",
+  "experiment": {
+    "experimentId": "exp-03-main-v1",
+    "caseId": "main-031",
+    "repetition": 1
+  },
+  "attemptId": "c632defe-f3eb-4332-b4c0-7e31a6c3fa83",
+  "attemptTimestampUtc": "2026-12-17T21:01:50.455Z",
+  "durationMs": 30002.68173299999,
+  "terminalOutcome": "TIMEOUT",
+  "remoteOutcome": "unknown",
+  "httpStatus": null,
+  "providerRequestIdHash": null,
+  "usage": null,
+  "reportedCost": null,
+  "cost": {
+    "kind": "PER_CALL",
+    "origin": "UNKNOWN",
+    "reason": "NO_MATCHING_PRICE",
+    "components": [
+      {
+        "unit": "UNKNOWN_CALL",
+        "quantity": null,
+        "rateUsd": null,
+        "perUnits": 1,
+        "amountUsd": null
+      }
+    ],
+    "totalUsd": null,
+    "knownSubtotalUsd": "0",
+    "status": "UNKNOWN",
+    "knownComponents": 0,
+    "unknownComponents": 1
+  },
+  "heldReservationMicroUsd": 81617,
+  "heldReservationIsActualCost": false,
+  "sourcesReviewed": [
+    "export/executions.json",
+    "export/accounting.json",
+    "export/operation-outcomes.json",
+    "journal-after.jsonl",
+    "cost-report.json"
+  ],
+  "generatorTranscript": {
+    "available": true,
+    "sha256": "44763e228e29a8ade5d63ecae6efa93364a4f94554c769bacb20a5c1197fc749",
+    "contains": "REQUEST_INSTRUCTIONS_INPUT_SCHEMA_NO_PROVIDER_RESPONSE_OR_USAGE"
+  },
+  "providerBillingEvidenceAvailable": false,
+  "providerRequestOrResponseIdAvailable": false,
+  "localReconciliationPossible": false,
+  "requiredEvidence": "Auditable provider usage/cost or billing evidence attributable to this attempt, with a reviewed reconciliation procedure preserving original TIMEOUT and immutable history. No inferred zero or replacement request.",
+  "continuationAllowed": false,
+  "resumeByRepeatingExecuteAllowedWithoutReconciliation": false,
+  "newProviderCallsDuringAssessment": 0,
+  "runtimeOrPolicyChanged": false
+}

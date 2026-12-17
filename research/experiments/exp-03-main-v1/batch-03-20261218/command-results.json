@@ -1,0 +1,38 @@
+{
+  "preflightLive": {
+    "exitCode": 0,
+    "providerCalls": 0,
+    "requestedBatch": 3
+  },
+  "executeBatch3": {
+    "exitCode": 1,
+    "batchComplete": false,
+    "postBatchReportFailed": true
+  },
+  "standaloneCostReport": {
+    "exitCode": 0,
+    "providerCalls": 0
+  },
+  "export": {
+    "exitCode": 0,
+    "providerCalls": 0
+  },
+  "statusAfter": {
+    "exitCode": 0
+  },
+  "frozenVerifyAfter": {
+    "exitCode": 0,
+    "providerCalls": 0
+  },
+  "markdownFormat": {
+    "exitCode": 0,
+    "matchedFiles": 3
+  },
+  "gitDiffWhitespace": {
+    "exitCode": 0
+  },
+  "localChargeReconciliationAssessment": {
+    "providerCalls": 0,
+    "status": "HOLD_NO_LOCAL_EVIDENCE_TO_RECONCILE"
+  }
+}

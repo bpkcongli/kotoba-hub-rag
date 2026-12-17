@@ -1,0 +1,164 @@
+{
+  "schemaVersion": "exp-03-batch-execution-verification-v1",
+  "recordedAt": "2026-12-17T21:04:19.872246+00:00",
+  "runId": "exp-03-main-v1",
+  "batch": 3,
+  "status": "BATCH_PARTIAL_HELD_UNKNOWN_OPENAI_CHARGE",
+  "eventTimeRangeUtc": {
+    "first": "2026-12-17T21:00:06.782Z",
+    "last": "2026-12-17T21:02:20.467Z"
+  },
+  "batchComplete": false,
+  "mainCohortComplete": false,
+  "batchOperationOutcomes": {
+    "FAILED": 4,
+    "DOMAIN_VALID_SUCCESS": 24,
+    "TIMEOUT": 1
+  },
+  "cumulativeOperationOutcomes": {
+    "DOMAIN_VALID_SUCCESS": 220,
+    "FAILED": 8,
+    "TIMEOUT": 1,
+    "NOT_EXECUTED": 2171
+  },
+  "cumulativeParentOutcomes": {
+    "DOMAIN_VALID_SUCCESS": 157,
+    "FAILED": 8,
+    "TIMEOUT": 1,
+    "NOT_EXECUTED": 1634
+  },
+  "partiallyExecutedParents": 0,
+  "modeCounts": {
+    "ADAPTIVE": 10,
+    "LLM_ONLY": 10,
+    "SINGLE_STAGE": 9
+  },
+  "operationCounts": {
+    "recommend": 10,
+    "generate": 7,
+    "evaluate": 3,
+    "normalize": 9
+  },
+  "modelCallsByProvider": {
+    "hf-inference": 19,
+    "openai": 28
+  },
+  "modelCallsByPurpose": {
+    "query": 19,
+    "recommend": 9,
+    "normalize": 9,
+    "evaluate": 3,
+    "generate": 7
+  },
+  "generatorTranscriptCount": 28,
+  "openai": {
+    "usageBasedCostUsd": null,
+    "knownGuardRoundedCostMicroUsd": 94516,
+    "cumulativeUsageBasedCostUsd": null,
+    "knownCumulativeGuardRoundedCostMicroUsd": 950865,
+    "remainingCohortCapByGuardMicroUsd": null,
+    "unknownRequestHeldReservationMicroUsd": 81617,
+    "knownSubtotalUsd": "0.0945058",
+    "cumulativeKnownSubtotalUsd": "0.95077999",
+    "knownCostCalls": 27,
+    "unknownCostCalls": 1,
+    "holdReason": "UNKNOWN_OPENAI_CHARGE",
+    "batchLimitUsd": 5,
+    "cohortLimitUsd": 20,
+    "completeForAttempted": false,
+    "retryCalls": 0,
+    "providerSettledInvoiceUsd": null,
+    "tokens": {
+      "inputTokens": {
+        "total": null,
+        "knownSubtotal": 56680,
+        "missingCalls": 1
+      },
+      "cachedInputTokens": {
+        "total": null,
+        "knownSubtotal": 31292,
+        "missingCalls": 1
+      },
+      "cacheWriteInputTokens": {
+        "total": null,
+        "knownSubtotal": 22042,
+        "missingCalls": 1
+      },
+      "outputTokens": {
+        "total": null,
+        "knownSubtotal": 5125,
+        "missingCalls": 1
+      },
+      "reasoningTokens": {
+        "total": null,
+        "knownSubtotal": 1678,
+        "missingCalls": 1
+      },
+      "totalTokens": {
+        "total": null,
+        "knownSubtotal": 61805,
+        "missingCalls": 1
+      }
+    }
+  },
+  "hfCostUsd": null,
+  "allInclusiveCostUsd": null,
+  "judgeExecuted": false,
+  "humanReviewExecuted": false,
+  "checks": {
+    "frozenContentBindings": 583,
+    "toolingBindings": 23,
+    "priorActiveFilesUnchangedExcludingAppendOnlyJournal": 1441,
+    "priorJournalPreservedAsExactPrefix": true,
+    "priorBatchExportOutcomesUnchanged": 200,
+    "priorBatchCostReportsUnchanged": 2,
+    "journalHashChain": "PASS_VIA_STATUS_CLI",
+    "journalReceipts": 459,
+    "traceIntegrityValid": 229,
+    "responseIntegrityValid": 229,
+    "unaccountedAttempts": 0,
+    "remainingBatch3NotExecuted": 71,
+    "remainingCohortNotExecuted": 2171,
+    "nextBatch": 3,
+    "nextFrozenPosition": 230,
+    "unknownOpenaiUsageAndCostPreserved": true,
+    "consumerAndLedgerLocksReleased": true,
+    "frozenVerifiedAfterDocumentation": true,
+    "markdownFormat": "PASS_3_FILES",
+    "gitDiffWhitespace": "PASS",
+    "noDispatchAfterAccountingHold": true
+  },
+  "operationalIssue": {
+    "stage": "AUTOMATIC_POST_BATCH_COST_REPORT",
+    "executeCommandExitCode": 1,
+    "error": "ObservationError: TRACE_WRITE_FAILED",
+    "batchReceiptPersistedBeforeError": true,
+    "cause": "Known exclusive ledger writer lock conflict when reportMainCosts constructs a second application before execution app closes.",
+    "standaloneCostReportExitCode": 0,
+    "standaloneExportExitCode": 0,
+    "runtimeSourceModified": false,
+    "requestsReplayedForRecovery": 0
+  },
+  "limitations": [
+    "Domain-valid success is not semantic quality or research effectiveness.",
+    "All terminal outcomes and failed attempts are retained without retry or replacement.",
+    "OpenAI cost uses recorded usage and frozen prices; provider settlement remains unknown.",
+    "HF and hosting costs remain unknown and excluded from the OpenAI cap.",
+    "Batch 3 stopped after 29 operations; 71 batch positions remain NOT_EXECUTED. No batch 4, judge, or human review was performed.",
+    "The TIMEOUT terminal has unknown remote provider outcome and no usage, cost, HTTP status, or provider request identifier; local records cannot reconcile its charge."
+  ],
+  "continuation": {
+    "batch": 3,
+    "nextFrozenPosition": 230,
+    "remainingBatchOperations": 71,
+    "holdReason": "UNKNOWN_OPENAI_CHARGE",
+    "dispatchAllowed": false,
+    "batch4Allowed": false,
+    "localReconciliationPossible": false,
+    "reference": "charge-reconciliation.json"
+  },
+  "scheduledBatchOperations": 100,
+  "batchStartedOperations": 29,
+  "batchTerminalOperations": 29,
+  "batchNotExecutedOperations": 71
+}

@@ -1,0 +1,30 @@
+{
+  "reviewer": "CODE_REVIEWER_SUBAGENT_READ_ONLY",
+  "status": "NO_DISPATCH_BLOCKER_FOUND",
+  "scope": [
+    "positions230_to300_no229",
+    "both_historical_reservations_and_caps",
+    "one_retry_then_new_unknown_hold",
+    "original_plus_v1_plus_new_segment_accounting_once",
+    "primary_outcomes_retained"
+  ],
+  "priorBindingsChecked": 1713,
+  "priorBindingMismatches": 0,
+  "hardeningAppliedBeforeBinding": "context_verifies_all_previous_v2_binding_maps_and_config_hash",
+  "limitations": "Source and historical hashes reviewed; no provider call by reviewer.",
+  "finalEvidenceReview": {
+    "status": "NO_MATERIAL_FINDINGS",
+    "journalRecords": 142,
+    "primaryOperations": 71,
+    "newRetries": 0,
+    "archivedLedgerFilesMatchRuntime": 356,
+    "traceAndResponseValidExecutions": 71,
+    "protectedBindingsMatched": 1727,
+    "uniqueOpenaiAttempts": 300,
+    "knownOpenaiSubtotalUsd": "1.63161777",
+    "unknownOpenaiAttempts": 2,
+    "position247": "HTTP200_PROVIDER_RESPONSE_38137.55752_MS_BUT_PROVIDER_FAILED_SERVICE502_PRIMARY_FAILED",
+    "readOnly": true,
+    "providerCalls": 0
+  }
+}

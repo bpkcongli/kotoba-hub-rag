@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "exp-03-empty-log-restoration-v1",
+  "recordedAt": "2026-12-17T22:58:56.986784+00:00",
+  "instructionVerbatim": "Pulihkan lima log kosong sesuai checksum historis, lalu lanjutkan verifikasi",
+  "historicalManifest": "research/experiments/exp-03-main-v1/batch-03-continuation-20261218/manifest.json",
+  "historicalManifestSha256": "451d1dd41e60f7d46061f187ebc7be80647dd5ddf6645abdfa4d0bedc9f0ef9a",
+  "restored": [
+    {
+      "path": "research/experiments/exp-03-main-v1/batch-03-amendment-20261218/execute.stderr.log",
+      "sizeBytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matchesHistoricalChecksum": true
+    },
+    {
+      "path": "research/experiments/exp-03-main-v1/batch-03-amendment-20261218/frozen-verification-after.stderr.log",
+      "sizeBytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matchesHistoricalChecksum": true
+    },
+    {
+      "path": "research/experiments/exp-03-main-v1/batch-03-amendment-20261218/preflight-command.stderr.log",
+      "sizeBytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matchesHistoricalChecksum": true
+    },
+    {
+      "path": "research/experiments/exp-03-main-v1/batch-03-amendment-20261218/report.stderr.log",
+      "sizeBytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matchesHistoricalChecksum": true
+    },
+    {
+      "path": "research/experiments/exp-03-main-v1/timeout-60s-amendment-20261218/verify.stderr.log",
+      "sizeBytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matchesHistoricalChecksum": true
+    }
+  ],
+  "providerCalls": 0,
+  "historicalManifestRewritten": false
+}

@@ -1,0 +1,49 @@
+{
+  "checkedAt": "2026-12-17T21:42:31.692174+00:00",
+  "status": "PASS",
+  "originalMainFileCount": 1647,
+  "originalMainInventoryAndContentsUnchanged": true,
+  "newSourceBindingsVerified": 11,
+  "primaryScheduledOperations": 2400,
+  "primaryScheduledParents": 1800,
+  "primaryCompleted": 229,
+  "primaryOutcomes": {
+    "DOMAIN_VALID_SUCCESS": 220,
+    "FAILED": 8,
+    "TIMEOUT": 1
+  },
+  "newHttpExecutions": 1,
+  "operationRetries": 1,
+  "openaiActualAttemptsAdded": 1,
+  "hfAttemptsAdded": 0,
+  "internalProviderOrSchemaRetries": 0,
+  "traceIntegrity": "VALID",
+  "responseIntegrity": "VALID",
+  "retryTranscriptScientificFieldsIdentical": {
+    "operation": true,
+    "model": true,
+    "instructions": true,
+    "input": true,
+    "schemaName": true,
+    "jsonSchema": true
+  },
+  "retryAttemptDurationMs": 30006.681307,
+  "originalAndRetryOpenaiCharge": null,
+  "unknownOpenaiAttemptsIncludingOriginal": 2,
+  "knownMainOpenaiSubtotalUsd": "0.95077999",
+  "actualMainOpenaiTotalUsd": null,
+  "retainedMainReservationMicroUsd": 163234,
+  "batch3AdmissionCommittedMicroUsd": 257750,
+  "cohortAdmissionCommittedMicroUsd": 1114099,
+  "next": {
+    "kind": "HOLD",
+    "reason": "NEW_UNKNOWN_OPENAI_CHARGE"
+  },
+  "position230Dispatched": false,
+  "batch3Complete": false,
+  "allPrimaryOperationsAndParentsIdenticalToPreAmendmentExport": true,
+  "oldAndRetryAttemptIdsDisjoint": true,
+  "combinedActualOpenaiAttempts": 229,
+  "combinedPricedOpenaiAttempts": 227,
+  "frozenBindingsVerifiedAfterExecution": 583
+}

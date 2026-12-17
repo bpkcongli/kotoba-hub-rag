@@ -1,5 +1,40 @@
 # EXP-03: persiapan main dengan kontrol biaya per batch
 
+> Pembaruan terbaru 18 Desember 2026: [kelanjutan posisi 230-300 selesai](EXP-03-batch-03-continuation.md)
+> dengan timeout OpenAI 60 detik: 67 sukses domain, empat gagal, tanpa timeout
+> atau retry baru. Batch 3 gabungan: 91 sukses, delapan gagal dan satu timeout.
+> Checkpoint gabungan 300; CLI frozen tetap pada checkpoint historis 229.
+> Subtotal OpenAI main diketahui USD1,63161777; total tetap `null` karena dua
+> biaya timeout lama unknown, dengan reservasi USD0,163234 tetap ditahan.
+> Instruksi melanjutkan posisi 230 menerima retensi kedua reservasi untuk
+> admission; hasil lama tidak diubah. Uraian HOLD di bawah adalah riwayat.
+> Batch 4 belum dijalankan.
+
+> Pembaruan 18 Desember 2026: [amendemen timeout v2](EXP-03-timeout-60s-amendment.md)
+> menyiapkan OpenAI timeout 60 detik untuk sisa batch 3. Konfigurasi dan
+> source berversi terpisah; hasil lama tetap pada timeout 30 detik.
+> Checkpoint tetap 229 dan belum ada inferensi v2. Hold finansial atas charge
+> unknown retry serta reservasi gabungan USD0,163234 tetap berlaku.
+
+> Pembaruan 18 Desember 2026, setelah persetujuan amendemen finansial dan retry:
+> [satu retry posisi 229 kembali TIMEOUT](EXP-03-batch-03-amendment.md) pada
+> 30,007 detik. Runner segmen berversi berhenti dengan
+> `NEW_UNKNOWN_OPENAI_CHARGE`; posisi 230-300 belum dikirim. Outcome primer
+> dan seluruh 1647 berkas main awal tetap identik. Ada dua charge OpenAI
+> unknown, reservasi total USD0,163234 tetap ditahan. Total biaya tetap `null`.
+> Consumer/status kelanjutan memakai `tools/exp-03-resume-v1/`; CLI frozen
+> tetap menampilkan checkpoint awal 229. Batas provider 60 detik belum diterapkan.
+
+> Pembaruan 18 Desember 2026, setelah hold batch 3: [satu uji diagnostik terpisah](EXP-03-position-229-diagnostic.md)
+> untuk input posisi 229 menerima HTTP 200 dalam 24,77 detik dengan timeout
+> tetap 30 detik, biaya OpenAI USD0,035311 dari pagu diagnostik USD0,10.
+> Hasil main TIMEOUT dan hold `UNKNOWN_OPENAI_CHARGE` tetap; batch tidak dilanjutkan.
+
+> Pembaruan 18 Desember 2026, setelah batch 2: [batch 3 berhenti parsial](EXP-03-batch-03.md)
+> pada 29/100 operasi, dengan 24 sukses domain, empat failure dan satu timeout.
+> Hold `UNKNOWN_OPENAI_CHARGE` menahan posisi 230-300. Subtotal OpenAI batch 3
+> USD0,0945058; total batch dan kumulatif tetap `null`. Batch 4 belum dijalankan.
+
 > Pembaruan 18 Desember 2026: [batch 2 selesai](EXP-03-batch-02.md), 96 sukses
 > domain dan empat failure dari 100 operasi. Biaya OpenAI batch 2 USD0,40522066,
 > kumulatif USD0,85627419. Checkpoint berikutnya batch 3; belum dijalankan.

@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "exp-03-empty-log-restoration-v1",
+  "recordedAt": "2026-12-17T22:59:32.002110+00:00",
+  "authorizationBasis": "Same historical empty-log recovery approved by user; seven additional missing stderr logs discovered during full archive verification.",
+  "initialRestoration": "empty-log-restoration.json",
+  "additionalRestored": [
+    {
+      "path": "research/experiments/exp-03-position-229-diagnostic-20261218/execute.stderr.log",
+      "sizeBytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matchesHistoricalChecksum": true,
+      "historicalManifest": "research/experiments/exp-03-position-229-diagnostic-20261218/evidence-manifest.json"
+    },
+    {
+      "path": "research/experiments/exp-03-position-229-diagnostic-20261218/frozen-verification-after.stderr.log",
+      "sizeBytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matchesHistoricalChecksum": true,
+      "historicalManifest": "research/experiments/exp-03-position-229-diagnostic-20261218/evidence-manifest.json"
+    },
+    {
+      "path": "research/experiments/exp-03-main-v1/batch-03-continuation-20261218/execute.stderr.log",
+      "sizeBytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matchesHistoricalChecksum": true,
+      "historicalManifest": "research/experiments/exp-03-main-v1/batch-03-continuation-20261218/evidence-manifest.json"
+    },
+    {
+      "path": "research/experiments/exp-03-main-v1/batch-03-continuation-20261218/frozen-verification-after.stderr.log",
+      "sizeBytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matchesHistoricalChecksum": true,
+      "historicalManifest": "research/experiments/exp-03-main-v1/batch-03-continuation-20261218/evidence-manifest.json"
+    },
+    {
+      "path": "research/experiments/exp-03-main-v1/batch-03-continuation-20261218/preflight.stderr.log",
+      "sizeBytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matchesHistoricalChecksum": true,
+      "historicalManifest": "research/experiments/exp-03-main-v1/batch-03-continuation-20261218/evidence-manifest.json"
+    },
+    {
+      "path": "research/experiments/exp-03-main-v1/batch-03-continuation-20261218/prepare.stderr.log",
+      "sizeBytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matchesHistoricalChecksum": true,
+      "historicalManifest": "research/experiments/exp-03-main-v1/batch-03-continuation-20261218/evidence-manifest.json"
+    },
+    {
+      "path": "research/experiments/exp-03-main-v1/batch-03-continuation-20261218/report.stderr.log",
+      "sizeBytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matchesHistoricalChecksum": true,
+      "historicalManifest": "research/experiments/exp-03-main-v1/batch-03-continuation-20261218/evidence-manifest.json"
+    }
+  ],
+  "totalRestoredAcrossBothRecords": 12,
+  "providerCalls": 0,
+  "historicalManifestRewritten": false
+}
