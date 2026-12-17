@@ -1,0 +1,9 @@
+{
+  "command": "node --import tsx tools/exp-03/cli.ts execute 1 --dispatch-paid",
+  "exitCode": 1,
+  "stage": "AFTER_COMPLETED_BATCH_RECEIPT_DURING_AUTOMATIC_COST_REPORT",
+  "error": "ObservationError: TRACE_WRITE_FAILED",
+  "errorLocation": "src/modules/execution/interface/secondary/persistence/file-execution-registry.ts:371",
+  "inferenceRetryOrReplayPerformed": false,
+  "resolution": "Standalone cost-report succeeded after original application closed; all 100 completed operations and accounting were retained."
+}

@@ -1,5 +1,12 @@
 # EXP-03: persiapan main dengan kontrol biaya per batch
 
+> Pembaruan 17 Desember 2026: batch 1 sudah selesai. Peneliti menyetujui
+> USD5 per batch untuk seluruh 24 batch dan cap kumulatif OpenAI USD20,
+> termasuk biaya batch 1. Persetujuan ini tidak menjalankan batch berikutnya.
+> Lihat [keputusan dan verifikasi terbaru](EXP-03-cohort-budget-approval.md)
+> serta [hasil batch 1](EXP-03-batch-01.md). Uraian bertanggal 16 Desember
+> berikut mempertahankan riwayat persiapan dan kebijakan saat itu.
+
 Tanggal: 16 Desember 2026. Scope: verifikasi paket frozen, rekonsiliasi commit,
 komposisi runtime, batch/checkpoint, guard biaya dan ekspor. Dependensi: EXP-02
 DONE/FROZEN, DS-02 v2, EVAL-02 v2 dan indeks rubric DATA-03 v2. Implementasi

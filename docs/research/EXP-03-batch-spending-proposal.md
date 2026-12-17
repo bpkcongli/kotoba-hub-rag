@@ -1,5 +1,11 @@
 # EXP-03: amendemen kontrol pengeluaran per batch
 
+> Pembaruan 17 Desember 2026: setelah batch 1, peneliti menyetujui seluruh
+> batch dengan batas OpenAI USD5 per batch dan USD20 kumulatif, termasuk biaya
+> batch 1. Persetujuan finansial terpisah dari instruksi eksekusi tiap batch.
+> [Keputusan terbaru](EXP-03-cohort-budget-approval.md) melengkapi riwayat
+> amendemen 16 Desember berikut; paket frozen dan approval batch 1 tetap utuh.
+
 Tanggal: 16 Desember 2026. Status: **DISETUJUI SEBELUM MAIN, DIIMPLEMENTASIKAN
 PADA POLICY V2**. Nama berkas mempertahankan path usulan awal.
 
