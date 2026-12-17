@@ -1,0 +1,138 @@
+{
+  "schemaVersion": "exp-03-batch-04-command-results-v1",
+  "node": "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+  "commands": [
+    {
+      "arguments": [
+        "--import",
+        "tsx",
+        "tools/exp-03-batch-04/cli.ts",
+        "prepare"
+      ],
+      "exitCode": 0,
+      "providerCalls": 0
+    },
+    {
+      "arguments": [
+        "node_modules/typescript/bin/tsc",
+        "-p",
+        "tools/exp-03-batch-04/tsconfig.json",
+        "--noEmit"
+      ],
+      "exitCode": 0,
+      "stdout": "typecheck-final.stdout.log",
+      "stderr": "typecheck-final.stderr.log"
+    },
+    {
+      "arguments": [
+        "node_modules/eslint/bin/eslint.js",
+        "--config",
+        "tools/exp-03-batch-04/eslint.config.mjs",
+        "tools/exp-03-batch-04/*.ts"
+      ],
+      "exitCode": 0,
+      "stdout": "lint-final.stdout.log",
+      "stderr": "lint-final.stderr.log"
+    },
+    {
+      "arguments": [
+        "node_modules/prettier/bin/prettier.cjs",
+        "--check",
+        "tools/exp-03-batch-04"
+      ],
+      "exitCode": 0,
+      "stdout": "format-final.stdout.log",
+      "stderr": "format-final.stderr.log"
+    },
+    {
+      "arguments": [
+        "--import",
+        "tsx",
+        "tools/exp-03-batch-04/state.test.ts"
+      ],
+      "exitCode": 0,
+      "tests": 5,
+      "stdout": "state-tests.stdout.log",
+      "stderr": "state-tests.stderr.log"
+    },
+    {
+      "arguments": [
+        "--import",
+        "tsx",
+        "tools/exp-03-batch-04/live.test.ts"
+      ],
+      "exitCode": 0,
+      "tests": 4,
+      "stdout": "live-tests.stdout.log",
+      "stderr": "live-tests.stderr.log"
+    },
+    {
+      "arguments": [
+        "--import",
+        "tsx",
+        "tools/exp-03-resume-v1/journal.test.ts"
+      ],
+      "exitCode": 0,
+      "tests": 6,
+      "stdout": "journal-tests.stdout.log",
+      "stderr": "journal-tests.stderr.log"
+    },
+    {
+      "arguments": [
+        "--import",
+        "tsx",
+        "tools/exp-03/transport.test.ts"
+      ],
+      "exitCode": 0,
+      "tests": 1,
+      "stdout": "transport-tests.stdout.log",
+      "stderr": "transport-tests.stderr.log"
+    },
+    {
+      "arguments": [
+        "--import",
+        "tsx",
+        "tools/exp-03-batch-04/cli.ts",
+        "execute",
+        "--dispatch-paid"
+      ],
+      "exitCode": 0,
+      "stdout": "execute.stdout.log",
+      "stderr": "execute.stderr.log"
+    },
+    {
+      "arguments": [
+        "--import",
+        "tsx",
+        "tools/exp-03-batch-04/cli.ts",
+        "report"
+      ],
+      "exitCode": 0,
+      "providerCalls": 0,
+      "stdout": "report.stdout.log",
+      "stderr": "report.stderr.log"
+    },
+    {
+      "arguments": [
+        "--import",
+        "tsx",
+        "tools/exp-03-batch-04/cli.ts",
+        "preflight"
+      ],
+      "exitCode": 0,
+      "providerCalls": 0,
+      "stdout": "preflight-after.json",
+      "stderr": "preflight-after.stderr.log"
+    },
+    {
+      "executable": "python3",
+      "arguments": [
+        "/tmp/exp03-batch04-finalize.py"
+      ],
+      "exitCode": 0,
+      "stdout": "finalize.stdout.log",
+      "stderr": "finalize.stderr.log"
+    }
+  ],
+  "initialIssues": "See verification.json and batch-04-precheck-20261218; failed prechecks and interrupted isolation-none attempt are not counted as successful checks."
+}

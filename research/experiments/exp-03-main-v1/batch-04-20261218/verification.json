@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "exp-03-batch-04-verification-v1",
+  "checkedAt": "2026-12-17T23:24:34.969630+00:00",
+  "status": "PASS",
+  "protectedBindingsVerified": 2715,
+  "frozenBindingsVerified": 583,
+  "primaryScheduledOperations": 2400,
+  "primaryScheduledParents": 1800,
+  "batchPrimaryTerminals": 100,
+  "validBatchTraces": 100,
+  "historicalOutcomesUnchanged": true,
+  "priorRetriesUnchanged": true,
+  "unknownCostNotReplaced": true,
+  "historicalReservationRetainedMicroUsd": 163234,
+  "testsPassed": 16,
+  "strictTypecheck": "PASS",
+  "lint": "PASS",
+  "format": "PASS",
+  "reviewScope": "EXCERPT_ONLY_NO_FILESYSTEM_ACCESS_IN_SUBAGENT",
+  "providerCallsByVerifier": 0,
+  "nextBatchAuthorized": false,
+  "initialPreflightIssue": "SANDBOX_BLOCKED_LOCAL_QDRANT; UNSANDBOXED_PREFLIGHT_PASSED",
+  "initialCheckIssues": "Initial shell Node20 rejected by freeze; switched to frozen Node24.22.3. Type/lint fixes completed before paid dispatch. test-isolation=none hung and was interrupted; 16 tests executed directly and passed.",
+  "priorCliSource": {
+    "path": "tools/exp-03-continue-v3/cli.ts",
+    "refreshSha256": "bca60cd28b756da78d548078c5da42f2ab7cf5db84f7a861a13bfbbf6ad777eb",
+    "currentSha256": "35233ffb06789f7900ff685de09dbd1c806bd52bd400c03a197408d4cee5d33b",
+    "importedByBatch04": false,
+    "policy": "PRESERVE_HISTORICAL_HASH_PIN_CURRENT_SOURCE_SEPARATELY"
+  }
+}
