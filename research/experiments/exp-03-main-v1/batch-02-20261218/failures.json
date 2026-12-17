@@ -1,0 +1,50 @@
+[
+  {
+    "position": 137,
+    "requestId": "e1e6aac9-5ca2-495a-88d4-5e157524abdb",
+    "parentId": "main-063:ADAPTIVE:1",
+    "caseId": "main-063",
+    "mode": "ADAPTIVE",
+    "operation": "evaluate",
+    "status": "FAILED",
+    "httpStatus": 422,
+    "code": "POST_VALIDATION_FAILED",
+    "replacementExecuted": false
+  },
+  {
+    "position": 181,
+    "requestId": "4431a057-c864-45da-83b6-069624c1da31",
+    "parentId": "main-069:LLM_ONLY:1",
+    "caseId": "main-069",
+    "mode": "LLM_ONLY",
+    "operation": "evaluate",
+    "status": "FAILED",
+    "httpStatus": 422,
+    "code": "POST_VALIDATION_FAILED",
+    "replacementExecuted": false
+  },
+  {
+    "position": 182,
+    "requestId": "7e954d51-8002-4a26-8ead-693ae03f64c6",
+    "parentId": "main-069:ADAPTIVE:1",
+    "caseId": "main-069",
+    "mode": "ADAPTIVE",
+    "operation": "evaluate",
+    "status": "FAILED",
+    "httpStatus": 422,
+    "code": "POST_VALIDATION_FAILED",
+    "replacementExecuted": false
+  },
+  {
+    "position": 183,
+    "requestId": "d434dbac-7221-4417-81f3-ce45c8810578",
+    "parentId": "main-069:SINGLE_STAGE:1",
+    "caseId": "main-069",
+    "mode": "SINGLE_STAGE",
+    "operation": "evaluate",
+    "status": "FAILED",
+    "httpStatus": 422,
+    "code": "POST_VALIDATION_FAILED",
+    "replacementExecuted": false
+  }
+]

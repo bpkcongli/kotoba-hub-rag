@@ -1,0 +1,144 @@
+{
+  "schemaVersion": "exp-03-batch-execution-verification-v1",
+  "recordedAt": "2026-12-17T20:47:28.640806+00:00",
+  "runId": "exp-03-main-v1",
+  "batch": 2,
+  "status": "BATCH_COMPLETE_ACCOUNTING_VERIFIED",
+  "eventTimeRangeUtc": {
+    "first": "2026-12-17T20:38:19.233Z",
+    "last": "2026-12-17T20:45:38.936Z"
+  },
+  "batchComplete": true,
+  "mainCohortComplete": false,
+  "batchOperationOutcomes": {
+    "DOMAIN_VALID_SUCCESS": 96,
+    "FAILED": 4
+  },
+  "cumulativeOperationOutcomes": {
+    "DOMAIN_VALID_SUCCESS": 196,
+    "FAILED": 4,
+    "NOT_EXECUTED": 2200
+  },
+  "cumulativeParentOutcomes": {
+    "DOMAIN_VALID_SUCCESS": 142,
+    "FAILED": 4,
+    "NOT_EXECUTED": 1654
+  },
+  "partiallyExecutedParents": 1,
+  "modeCounts": {
+    "LLM_ONLY": 33,
+    "ADAPTIVE": 33,
+    "SINGLE_STAGE": 34
+  },
+  "operationCounts": {
+    "recommend": 29,
+    "normalize": 29,
+    "generate": 18,
+    "evaluate": 24
+  },
+  "modelCallsByProvider": {
+    "openai": 100,
+    "hf-inference": 78
+  },
+  "modelCallsByPurpose": {
+    "recommend": 29,
+    "normalize": 29,
+    "query": 70,
+    "generate": 18,
+    "rerank": 8,
+    "evaluate": 24
+  },
+  "generatorTranscriptCount": 100,
+  "openai": {
+    "usageBasedCostUsd": "0.40522066",
+    "guardRoundedCostMicroUsd": 405258,
+    "cumulativeUsageBasedCostUsd": "0.85627419",
+    "cumulativeGuardRoundedCostMicroUsd": 856349,
+    "remainingCohortCapByGuardMicroUsd": 19143651,
+    "batchLimitUsd": 5,
+    "cohortLimitUsd": 20,
+    "completeForAttempted": true,
+    "retryCalls": 0,
+    "providerSettledInvoiceUsd": null,
+    "tokens": {
+      "inputTokens": {
+        "total": 219029,
+        "knownSubtotal": 219029,
+        "missingCalls": 0
+      },
+      "cachedInputTokens": {
+        "total": 117570,
+        "knownSubtotal": 117570,
+        "missingCalls": 0
+      },
+      "cacheWriteInputTokens": {
+        "total": 90717,
+        "knownSubtotal": 90717,
+        "missingCalls": 0
+      },
+      "outputTokens": {
+        "total": 21862,
+        "knownSubtotal": 21862,
+        "missingCalls": 0
+      },
+      "reasoningTokens": {
+        "total": 8410,
+        "knownSubtotal": 8410,
+        "missingCalls": 0
+      },
+      "totalTokens": {
+        "total": 240891,
+        "knownSubtotal": 240891,
+        "missingCalls": 0
+      }
+    }
+  },
+  "hfCostUsd": null,
+  "allInclusiveCostUsd": null,
+  "judgeExecuted": false,
+  "humanReviewExecuted": false,
+  "checks": {
+    "frozenContentBindings": 583,
+    "toolingBindings": 23,
+    "priorActiveFilesUnchangedExcludingAppendOnlyJournal": 738,
+    "priorJournalPreservedAsExactPrefix": true,
+    "batch1ExportOutcomesUnchanged": true,
+    "journalHashChain": "PASS_VIA_STATUS_CLI",
+    "journalReceipts": 401,
+    "traceIntegrityValid": 200,
+    "responseIntegrityValid": 200,
+    "unaccountedAttempts": 0,
+    "operationsAfterBatch2NotExecuted": 2200,
+    "nextBatch": 3,
+    "consumerAndLedgerLocksReleased": true,
+    "frozenVerifiedAfterDocumentation": true,
+    "markdownFormat": "PASS_3_FILES",
+    "gitDiffWhitespace": "PASS"
+  },
+  "operationalIssue": {
+    "stage": "AUTOMATIC_POST_BATCH_COST_REPORT",
+    "executeCommandExitCode": 1,
+    "error": "ObservationError: TRACE_WRITE_FAILED",
+    "batchReceiptPersistedBeforeError": true,
+    "cause": "Known exclusive ledger writer lock conflict when reportMainCosts constructs a second application before execution app closes.",
+    "standaloneCostReportExitCode": 0,
+    "standaloneExportExitCode": 0,
+    "runtimeSourceModified": false,
+    "requestsReplayedForRecovery": 0
+  },
+  "limitations": [
+    "Domain-valid success is not semantic quality or research effectiveness.",
+    "Four evaluate post-validation failures are retained without retry or replacement.",
+    "OpenAI cost uses recorded usage and frozen prices; provider settlement remains unknown.",
+    "HF and hosting costs remain unknown and excluded from the OpenAI cap.",
+    "No batch 3 execution, judge, or human review was performed."
+  ],
+  "nextBatch": {
+    "number": 3,
+    "financiallyApproved": true,
+    "preflightStatus": "READY_TO_DISPATCH",
+    "preflightExitCode": 0,
+    "executed": false,
+    "executionAuthorized": false
+  }
+}

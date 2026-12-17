@@ -1,0 +1,40 @@
+{
+  "preflightSandbox": {
+    "exitCode": 1,
+    "code": "QDRANT_PROBE_FAILED",
+    "providerCalls": 0
+  },
+  "preflightLive": {
+    "exitCode": 0,
+    "providerCalls": 0
+  },
+  "executeBatch2": {
+    "exitCode": 1,
+    "batchComplete": true,
+    "postBatchReportFailed": true
+  },
+  "standaloneCostReport": {
+    "exitCode": 0,
+    "providerCalls": 0
+  },
+  "export": {
+    "exitCode": 0,
+    "providerCalls": 0
+  },
+  "statusAfter": {
+    "exitCode": 0
+  },
+  "preflightAfter": {
+    "exitCode": 0,
+    "providerCalls": 0,
+    "requestedBatch": 3
+  },
+  "frozenVerifyAfter": {
+    "exitCode": 0,
+    "providerCalls": 0
+  },
+  "markdownFormat": {
+    "exitCode": 0,
+    "matchedFiles": 3
+  }
+}

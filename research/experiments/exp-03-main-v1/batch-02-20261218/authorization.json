@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "exp-03-batch-execution-authorization-v1",
+  "recordedAt": "2026-12-17T20:37:31.461714+00:00",
+  "operator": "PROJECT_RESEARCHER_USER",
+  "instructionVerbatim": "Tolong jalankan batch 2 main experiment",
+  "scope": {
+    "runId": "exp-03-main-v1",
+    "batch": 2,
+    "frozenPositions": [
+      101,
+      200
+    ],
+    "maxHttpOperations": 100,
+    "openaiLimitUsd": 5,
+    "cohortOpenaiLimitUsd": 20,
+    "cohortIncludesBatch1": true,
+    "laterBatchesAuthorized": false,
+    "judgeAuthorized": false
+  },
+  "command": "node --import tsx tools/exp-03/cli.ts execute 2 --dispatch-paid",
+  "nodeVersion": "24.22.3",
+  "checkoutCommit": "faf97865bd782293e90e79fac5cbaaf3c3c9c3ff",
+  "budgetApprovalPath": "artifacts/exp-03/exp-03-main-v1/budget-approvals/2.json",
+  "budgetApprovalSha256": "44fd9de21d72aa8c4034060e40a1846c04ab505b3bea63aae3e196811a8bc183"
+}

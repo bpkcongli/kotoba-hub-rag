@@ -1,0 +1,2672 @@
+{
+  "schemaVersion": "exp-03-batch-cost-report-v1",
+  "runId": "exp-03-main-v1",
+  "planSha256": "dccfa19343a096873991447b1d43af3e2be495aebd42dd206a46dd801e18515a",
+  "currency": "USD",
+  "endpoint": "OPENAI_LLM_ONLINE_INFERENCE_ONLY",
+  "costBasis": "RECORDED_USAGE_AND_FROZEN_PRICING_OR_PROVIDER_REPORTED_COST",
+  "providerSettledInvoiceUsd": null,
+  "providerCallsByReporter": 0,
+  "allInclusiveBudgetEnforcement": false,
+  "excluded": [
+    "HF",
+    "DOCUMENT_INDEXING",
+    "JUDGE",
+    "HOSTING"
+  ],
+  "unaccountedAttemptIds": [],
+  "activeBudgetPolicy": "OPENAI_PER_BATCH_RECONCILED_V1",
+  "budget": {
+    "kind": "OPENAI_PER_BATCH_RECONCILED_V1",
+    "cohortLimitUsd": 20,
+    "approvedBatchLimitsMicroUsd": {
+      "1": 5000000,
+      "2": 5000000,
+      "3": 5000000,
+      "4": 5000000,
+      "5": 5000000,
+      "6": 5000000,
+      "7": 5000000,
+      "8": 5000000,
+      "9": 5000000,
+      "10": 5000000,
+      "11": 5000000,
+      "12": 5000000,
+      "13": 5000000,
+      "14": 5000000,
+      "15": 5000000,
+      "16": 5000000,
+      "17": 5000000,
+      "18": 5000000,
+      "19": 5000000,
+      "20": 5000000,
+      "21": 5000000,
+      "22": 5000000,
+      "23": 5000000,
+      "24": 5000000
+    }
+  },
+  "dispatchBoundsMeaning": "SUM_OF_UPPER_BOUNDS_AT_DISPATCH_NOT_CURRENT_SPEND_OR_HELD_RESERVATIONS",
+  "continuation": "MANUAL_NEXT_BATCH_COMMAND_REQUIRED_SUBJECT_TO_PREFLIGHT",
+  "batches": [
+    {
+      "batch": 1,
+      "firstOperation": 1,
+      "lastOperation": 100,
+      "openai": {
+        "scheduledOperations": 100,
+        "startedOperations": 100,
+        "terminalOperations": 100,
+        "failedOrTimeoutOperations": 0,
+        "unresolvedOperations": 0,
+        "batchComplete": true,
+        "usageBasedCostUsd": "0.45105353",
+        "knownSubtotalUsd": "0.45105353",
+        "completeForAttempted": true,
+        "status": "KNOWN",
+        "modelAttempts": 100,
+        "tariffEstimatedCalls": 100,
+        "providerReportedCalls": 0,
+        "completelyPricedCalls": 100,
+        "retryCalls": 0,
+        "replayRowsIgnored": 0,
+        "tokens": {
+          "inputTokens": {
+            "total": 216423,
+            "knownSubtotal": 216423,
+            "missingCalls": 0
+          },
+          "cachedInputTokens": {
+            "total": 118242,
+            "knownSubtotal": 118242,
+            "missingCalls": 0
+          },
+          "cacheWriteInputTokens": {
+            "total": 88690,
+            "knownSubtotal": 88690,
+            "missingCalls": 0
+          },
+          "outputTokens": {
+            "total": 24071,
+            "knownSubtotal": 24071,
+            "missingCalls": 0
+          },
+          "reasoningTokens": {
+            "total": 6943,
+            "knownSubtotal": 6943,
+            "missingCalls": 0
+          },
+          "totalTokens": {
+            "total": 240494,
+            "knownSubtotal": 240494,
+            "missingCalls": 0
+          }
+        },
+        "summedDispatchOpenAiBoundsMicroUsd": 8583397
+      },
+      "cumulativeOpenai": {
+        "scheduledOperations": 100,
+        "startedOperations": 100,
+        "terminalOperations": 100,
+        "failedOrTimeoutOperations": 0,
+        "unresolvedOperations": 0,
+        "batchComplete": true,
+        "usageBasedCostUsd": "0.45105353",
+        "knownSubtotalUsd": "0.45105353",
+        "completeForAttempted": true,
+        "status": "KNOWN",
+        "modelAttempts": 100,
+        "tariffEstimatedCalls": 100,
+        "providerReportedCalls": 0,
+        "completelyPricedCalls": 100,
+        "retryCalls": 0,
+        "replayRowsIgnored": 0,
+        "tokens": {
+          "inputTokens": {
+            "total": 216423,
+            "knownSubtotal": 216423,
+            "missingCalls": 0
+          },
+          "cachedInputTokens": {
+            "total": 118242,
+            "knownSubtotal": 118242,
+            "missingCalls": 0
+          },
+          "cacheWriteInputTokens": {
+            "total": 88690,
+            "knownSubtotal": 88690,
+            "missingCalls": 0
+          },
+          "outputTokens": {
+            "total": 24071,
+            "knownSubtotal": 24071,
+            "missingCalls": 0
+          },
+          "reasoningTokens": {
+            "total": 6943,
+            "knownSubtotal": 6943,
+            "missingCalls": 0
+          },
+          "totalTokens": {
+            "total": 240494,
+            "knownSubtotal": 240494,
+            "missingCalls": 0
+          }
+        },
+        "summedDispatchOpenAiBoundsMicroUsd": 8583397
+      }
+    },
+    {
+      "batch": 2,
+      "firstOperation": 101,
+      "lastOperation": 200,
+      "openai": {
+        "scheduledOperations": 100,
+        "startedOperations": 100,
+        "terminalOperations": 100,
+        "failedOrTimeoutOperations": 4,
+        "unresolvedOperations": 0,
+        "batchComplete": true,
+        "usageBasedCostUsd": "0.40522066",
+        "knownSubtotalUsd": "0.40522066",
+        "completeForAttempted": true,
+        "status": "KNOWN",
+        "modelAttempts": 100,
+        "tariffEstimatedCalls": 100,
+        "providerReportedCalls": 0,
+        "completelyPricedCalls": 100,
+        "retryCalls": 0,
+        "replayRowsIgnored": 0,
+        "tokens": {
+          "inputTokens": {
+            "total": 219029,
+            "knownSubtotal": 219029,
+            "missingCalls": 0
+          },
+          "cachedInputTokens": {
+            "total": 117570,
+            "knownSubtotal": 117570,
+            "missingCalls": 0
+          },
+          "cacheWriteInputTokens": {
+            "total": 90717,
+            "knownSubtotal": 90717,
+            "missingCalls": 0
+          },
+          "outputTokens": {
+            "total": 21862,
+            "knownSubtotal": 21862,
+            "missingCalls": 0
+          },
+          "reasoningTokens": {
+            "total": 8410,
+            "knownSubtotal": 8410,
+            "missingCalls": 0
+          },
+          "totalTokens": {
+            "total": 240891,
+            "knownSubtotal": 240891,
+            "missingCalls": 0
+          }
+        },
+        "summedDispatchOpenAiBoundsMicroUsd": 8154848
+      },
+      "cumulativeOpenai": {
+        "scheduledOperations": 200,
+        "startedOperations": 200,
+        "terminalOperations": 200,
+        "failedOrTimeoutOperations": 4,
+        "unresolvedOperations": 0,
+        "batchComplete": true,
+        "usageBasedCostUsd": "0.85627419",
+        "knownSubtotalUsd": "0.85627419",
+        "completeForAttempted": true,
+        "status": "KNOWN",
+        "modelAttempts": 200,
+        "tariffEstimatedCalls": 200,
+        "providerReportedCalls": 0,
+        "completelyPricedCalls": 200,
+        "retryCalls": 0,
+        "replayRowsIgnored": 0,
+        "tokens": {
+          "inputTokens": {
+            "total": 435452,
+            "knownSubtotal": 435452,
+            "missingCalls": 0
+          },
+          "cachedInputTokens": {
+            "total": 235812,
+            "knownSubtotal": 235812,
+            "missingCalls": 0
+          },
+          "cacheWriteInputTokens": {
+            "total": 179407,
+            "knownSubtotal": 179407,
+            "missingCalls": 0
+          },
+          "outputTokens": {
+            "total": 45933,
+            "knownSubtotal": 45933,
+            "missingCalls": 0
+          },
+          "reasoningTokens": {
+            "total": 15353,
+            "knownSubtotal": 15353,
+            "missingCalls": 0
+          },
+          "totalTokens": {
+            "total": 481385,
+            "knownSubtotal": 481385,
+            "missingCalls": 0
+          }
+        },
+        "summedDispatchOpenAiBoundsMicroUsd": 16738245
+      }
+    },
+    {
+      "batch": 3,
+      "firstOperation": 201,
+      "lastOperation": 300,
+      "openai": {
+        "scheduledOperations": 100,
+        "startedOperations": 0,
+        "terminalOperations": 0,
+        "failedOrTimeoutOperations": 0,
+        "unresolvedOperations": 0,
+        "batchComplete": false,
+        "usageBasedCostUsd": null,
+        "knownSubtotalUsd": "0",
+        "completeForAttempted": false,
+        "status": "NOT_STARTED",
+        "modelAttempts": 0,
+        "tariffEstimatedCalls": 0,
+        "providerReportedCalls": 0,
+        "completelyPricedCalls": 0,
+        "retryCalls": 0,
+        "replayRowsIgnored": 0,
+        "tokens": {
+          "inputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "cachedInputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "cacheWriteInputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "outputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "reasoningTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "totalTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          }
+        },
+        "summedDispatchOpenAiBoundsMicroUsd": 0
+      },
+      "cumulativeOpenai": {
+        "scheduledOperations": 300,
+        "startedOperations": 200,
+        "terminalOperations": 200,
+        "failedOrTimeoutOperations": 4,
+        "unresolvedOperations": 0,
+        "batchComplete": false,
+        "usageBasedCostUsd": "0.85627419",
+        "knownSubtotalUsd": "0.85627419",
+        "completeForAttempted": true,
+        "status": "KNOWN",
+        "modelAttempts": 200,
+        "tariffEstimatedCalls": 200,
+        "providerReportedCalls": 0,
+        "completelyPricedCalls": 200,
+        "retryCalls": 0,
+        "replayRowsIgnored": 0,
+        "tokens": {
+          "inputTokens": {
+            "total": 435452,
+            "knownSubtotal": 435452,
+            "missingCalls": 0
+          },
+          "cachedInputTokens": {
+            "total": 235812,
+            "knownSubtotal": 235812,
+            "missingCalls": 0
+          },
+          "cacheWriteInputTokens": {
+            "total": 179407,
+            "knownSubtotal": 179407,
+            "missingCalls": 0
+          },
+          "outputTokens": {
+            "total": 45933,
+            "knownSubtotal": 45933,
+            "missingCalls": 0
+          },
+          "reasoningTokens": {
+            "total": 15353,
+            "knownSubtotal": 15353,
+            "missingCalls": 0
+          },
+          "totalTokens": {
+            "total": 481385,
+            "knownSubtotal": 481385,
+            "missingCalls": 0
+          }
+        },
+        "summedDispatchOpenAiBoundsMicroUsd": 16738245
+      }
+    },
+    {
+      "batch": 4,
+      "firstOperation": 301,
+      "lastOperation": 400,
+      "openai": {
+        "scheduledOperations": 100,
+        "startedOperations": 0,
+        "terminalOperations": 0,
+        "failedOrTimeoutOperations": 0,
+        "unresolvedOperations": 0,
+        "batchComplete": false,
+        "usageBasedCostUsd": null,
+        "knownSubtotalUsd": "0",
+        "completeForAttempted": false,
+        "status": "NOT_STARTED",
+        "modelAttempts": 0,
+        "tariffEstimatedCalls": 0,
+        "providerReportedCalls": 0,
+        "completelyPricedCalls": 0,
+        "retryCalls": 0,
+        "replayRowsIgnored": 0,
+        "tokens": {
+          "inputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "cachedInputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "cacheWriteInputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "outputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "reasoningTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "totalTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          }
+        },
+        "summedDispatchOpenAiBoundsMicroUsd": 0
+      },
+      "cumulativeOpenai": {
+        "scheduledOperations": 400,
+        "startedOperations": 200,
+        "terminalOperations": 200,
+        "failedOrTimeoutOperations": 4,
+        "unresolvedOperations": 0,
+        "batchComplete": false,
+        "usageBasedCostUsd": "0.85627419",
+        "knownSubtotalUsd": "0.85627419",
+        "completeForAttempted": true,
+        "status": "KNOWN",
+        "modelAttempts": 200,
+        "tariffEstimatedCalls": 200,
+        "providerReportedCalls": 0,
+        "completelyPricedCalls": 200,
+        "retryCalls": 0,
+        "replayRowsIgnored": 0,
+        "tokens": {
+          "inputTokens": {
+            "total": 435452,
+            "knownSubtotal": 435452,
+            "missingCalls": 0
+          },
+          "cachedInputTokens": {
+            "total": 235812,
+            "knownSubtotal": 235812,
+            "missingCalls": 0
+          },
+          "cacheWriteInputTokens": {
+            "total": 179407,
+            "knownSubtotal": 179407,
+            "missingCalls": 0
+          },
+          "outputTokens": {
+            "total": 45933,
+            "knownSubtotal": 45933,
+            "missingCalls": 0
+          },
+          "reasoningTokens": {
+            "total": 15353,
+            "knownSubtotal": 15353,
+            "missingCalls": 0
+          },
+          "totalTokens": {
+            "total": 481385,
+            "knownSubtotal": 481385,
+            "missingCalls": 0
+          }
+        },
+        "summedDispatchOpenAiBoundsMicroUsd": 16738245
+      }
+    },
+    {
+      "batch": 5,
+      "firstOperation": 401,
+      "lastOperation": 500,
+      "openai": {
+        "scheduledOperations": 100,
+        "startedOperations": 0,
+        "terminalOperations": 0,
+        "failedOrTimeoutOperations": 0,
+        "unresolvedOperations": 0,
+        "batchComplete": false,
+        "usageBasedCostUsd": null,
+        "knownSubtotalUsd": "0",
+        "completeForAttempted": false,
+        "status": "NOT_STARTED",
+        "modelAttempts": 0,
+        "tariffEstimatedCalls": 0,
+        "providerReportedCalls": 0,
+        "completelyPricedCalls": 0,
+        "retryCalls": 0,
+        "replayRowsIgnored": 0,
+        "tokens": {
+          "inputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "cachedInputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "cacheWriteInputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "outputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "reasoningTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "totalTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          }
+        },
+        "summedDispatchOpenAiBoundsMicroUsd": 0
+      },
+      "cumulativeOpenai": {
+        "scheduledOperations": 500,
+        "startedOperations": 200,
+        "terminalOperations": 200,
+        "failedOrTimeoutOperations": 4,
+        "unresolvedOperations": 0,
+        "batchComplete": false,
+        "usageBasedCostUsd": "0.85627419",
+        "knownSubtotalUsd": "0.85627419",
+        "completeForAttempted": true,
+        "status": "KNOWN",
+        "modelAttempts": 200,
+        "tariffEstimatedCalls": 200,
+        "providerReportedCalls": 0,
+        "completelyPricedCalls": 200,
+        "retryCalls": 0,
+        "replayRowsIgnored": 0,
+        "tokens": {
+          "inputTokens": {
+            "total": 435452,
+            "knownSubtotal": 435452,
+            "missingCalls": 0
+          },
+          "cachedInputTokens": {
+            "total": 235812,
+            "knownSubtotal": 235812,
+            "missingCalls": 0
+          },
+          "cacheWriteInputTokens": {
+            "total": 179407,
+            "knownSubtotal": 179407,
+            "missingCalls": 0
+          },
+          "outputTokens": {
+            "total": 45933,
+            "knownSubtotal": 45933,
+            "missingCalls": 0
+          },
+          "reasoningTokens": {
+            "total": 15353,
+            "knownSubtotal": 15353,
+            "missingCalls": 0
+          },
+          "totalTokens": {
+            "total": 481385,
+            "knownSubtotal": 481385,
+            "missingCalls": 0
+          }
+        },
+        "summedDispatchOpenAiBoundsMicroUsd": 16738245
+      }
+    },
+    {
+      "batch": 6,
+      "firstOperation": 501,
+      "lastOperation": 600,
+      "openai": {
+        "scheduledOperations": 100,
+        "startedOperations": 0,
+        "terminalOperations": 0,
+        "failedOrTimeoutOperations": 0,
+        "unresolvedOperations": 0,
+        "batchComplete": false,
+        "usageBasedCostUsd": null,
+        "knownSubtotalUsd": "0",
+        "completeForAttempted": false,
+        "status": "NOT_STARTED",
+        "modelAttempts": 0,
+        "tariffEstimatedCalls": 0,
+        "providerReportedCalls": 0,
+        "completelyPricedCalls": 0,
+        "retryCalls": 0,
+        "replayRowsIgnored": 0,
+        "tokens": {
+          "inputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "cachedInputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "cacheWriteInputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "outputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "reasoningTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "totalTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          }
+        },
+        "summedDispatchOpenAiBoundsMicroUsd": 0
+      },
+      "cumulativeOpenai": {
+        "scheduledOperations": 600,
+        "startedOperations": 200,
+        "terminalOperations": 200,
+        "failedOrTimeoutOperations": 4,
+        "unresolvedOperations": 0,
+        "batchComplete": false,
+        "usageBasedCostUsd": "0.85627419",
+        "knownSubtotalUsd": "0.85627419",
+        "completeForAttempted": true,
+        "status": "KNOWN",
+        "modelAttempts": 200,
+        "tariffEstimatedCalls": 200,
+        "providerReportedCalls": 0,
+        "completelyPricedCalls": 200,
+        "retryCalls": 0,
+        "replayRowsIgnored": 0,
+        "tokens": {
+          "inputTokens": {
+            "total": 435452,
+            "knownSubtotal": 435452,
+            "missingCalls": 0
+          },
+          "cachedInputTokens": {
+            "total": 235812,
+            "knownSubtotal": 235812,
+            "missingCalls": 0
+          },
+          "cacheWriteInputTokens": {
+            "total": 179407,
+            "knownSubtotal": 179407,
+            "missingCalls": 0
+          },
+          "outputTokens": {
+            "total": 45933,
+            "knownSubtotal": 45933,
+            "missingCalls": 0
+          },
+          "reasoningTokens": {
+            "total": 15353,
+            "knownSubtotal": 15353,
+            "missingCalls": 0
+          },
+          "totalTokens": {
+            "total": 481385,
+            "knownSubtotal": 481385,
+            "missingCalls": 0
+          }
+        },
+        "summedDispatchOpenAiBoundsMicroUsd": 16738245
+      }
+    },
+    {
+      "batch": 7,
+      "firstOperation": 601,
+      "lastOperation": 700,
+      "openai": {
+        "scheduledOperations": 100,
+        "startedOperations": 0,
+        "terminalOperations": 0,
+        "failedOrTimeoutOperations": 0,
+        "unresolvedOperations": 0,
+        "batchComplete": false,
+        "usageBasedCostUsd": null,
+        "knownSubtotalUsd": "0",
+        "completeForAttempted": false,
+        "status": "NOT_STARTED",
+        "modelAttempts": 0,
+        "tariffEstimatedCalls": 0,
+        "providerReportedCalls": 0,
+        "completelyPricedCalls": 0,
+        "retryCalls": 0,
+        "replayRowsIgnored": 0,
+        "tokens": {
+          "inputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "cachedInputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "cacheWriteInputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "outputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "reasoningTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "totalTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          }
+        },
+        "summedDispatchOpenAiBoundsMicroUsd": 0
+      },
+      "cumulativeOpenai": {
+        "scheduledOperations": 700,
+        "startedOperations": 200,
+        "terminalOperations": 200,
+        "failedOrTimeoutOperations": 4,
+        "unresolvedOperations": 0,
+        "batchComplete": false,
+        "usageBasedCostUsd": "0.85627419",
+        "knownSubtotalUsd": "0.85627419",
+        "completeForAttempted": true,
+        "status": "KNOWN",
+        "modelAttempts": 200,
+        "tariffEstimatedCalls": 200,
+        "providerReportedCalls": 0,
+        "completelyPricedCalls": 200,
+        "retryCalls": 0,
+        "replayRowsIgnored": 0,
+        "tokens": {
+          "inputTokens": {
+            "total": 435452,
+            "knownSubtotal": 435452,
+            "missingCalls": 0
+          },
+          "cachedInputTokens": {
+            "total": 235812,
+            "knownSubtotal": 235812,
+            "missingCalls": 0
+          },
+          "cacheWriteInputTokens": {
+            "total": 179407,
+            "knownSubtotal": 179407,
+            "missingCalls": 0
+          },
+          "outputTokens": {
+            "total": 45933,
+            "knownSubtotal": 45933,
+            "missingCalls": 0
+          },
+          "reasoningTokens": {
+            "total": 15353,
+            "knownSubtotal": 15353,
+            "missingCalls": 0
+          },
+          "totalTokens": {
+            "total": 481385,
+            "knownSubtotal": 481385,
+            "missingCalls": 0
+          }
+        },
+        "summedDispatchOpenAiBoundsMicroUsd": 16738245
+      }
+    },
+    {
+      "batch": 8,
+      "firstOperation": 701,
+      "lastOperation": 800,
+      "openai": {
+        "scheduledOperations": 100,
+        "startedOperations": 0,
+        "terminalOperations": 0,
+        "failedOrTimeoutOperations": 0,
+        "unresolvedOperations": 0,
+        "batchComplete": false,
+        "usageBasedCostUsd": null,
+        "knownSubtotalUsd": "0",
+        "completeForAttempted": false,
+        "status": "NOT_STARTED",
+        "modelAttempts": 0,
+        "tariffEstimatedCalls": 0,
+        "providerReportedCalls": 0,
+        "completelyPricedCalls": 0,
+        "retryCalls": 0,
+        "replayRowsIgnored": 0,
+        "tokens": {
+          "inputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "cachedInputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "cacheWriteInputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "outputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "reasoningTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "totalTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          }
+        },
+        "summedDispatchOpenAiBoundsMicroUsd": 0
+      },
+      "cumulativeOpenai": {
+        "scheduledOperations": 800,
+        "startedOperations": 200,
+        "terminalOperations": 200,
+        "failedOrTimeoutOperations": 4,
+        "unresolvedOperations": 0,
+        "batchComplete": false,
+        "usageBasedCostUsd": "0.85627419",
+        "knownSubtotalUsd": "0.85627419",
+        "completeForAttempted": true,
+        "status": "KNOWN",
+        "modelAttempts": 200,
+        "tariffEstimatedCalls": 200,
+        "providerReportedCalls": 0,
+        "completelyPricedCalls": 200,
+        "retryCalls": 0,
+        "replayRowsIgnored": 0,
+        "tokens": {
+          "inputTokens": {
+            "total": 435452,
+            "knownSubtotal": 435452,
+            "missingCalls": 0
+          },
+          "cachedInputTokens": {
+            "total": 235812,
+            "knownSubtotal": 235812,
+            "missingCalls": 0
+          },
+          "cacheWriteInputTokens": {
+            "total": 179407,
+            "knownSubtotal": 179407,
+            "missingCalls": 0
+          },
+          "outputTokens": {
+            "total": 45933,
+            "knownSubtotal": 45933,
+            "missingCalls": 0
+          },
+          "reasoningTokens": {
+            "total": 15353,
+            "knownSubtotal": 15353,
+            "missingCalls": 0
+          },
+          "totalTokens": {
+            "total": 481385,
+            "knownSubtotal": 481385,
+            "missingCalls": 0
+          }
+        },
+        "summedDispatchOpenAiBoundsMicroUsd": 16738245
+      }
+    },
+    {
+      "batch": 9,
+      "firstOperation": 801,
+      "lastOperation": 900,
+      "openai": {
+        "scheduledOperations": 100,
+        "startedOperations": 0,
+        "terminalOperations": 0,
+        "failedOrTimeoutOperations": 0,
+        "unresolvedOperations": 0,
+        "batchComplete": false,
+        "usageBasedCostUsd": null,
+        "knownSubtotalUsd": "0",
+        "completeForAttempted": false,
+        "status": "NOT_STARTED",
+        "modelAttempts": 0,
+        "tariffEstimatedCalls": 0,
+        "providerReportedCalls": 0,
+        "completelyPricedCalls": 0,
+        "retryCalls": 0,
+        "replayRowsIgnored": 0,
+        "tokens": {
+          "inputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "cachedInputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "cacheWriteInputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "outputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "reasoningTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "totalTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          }
+        },
+        "summedDispatchOpenAiBoundsMicroUsd": 0
+      },
+      "cumulativeOpenai": {
+        "scheduledOperations": 900,
+        "startedOperations": 200,
+        "terminalOperations": 200,
+        "failedOrTimeoutOperations": 4,
+        "unresolvedOperations": 0,
+        "batchComplete": false,
+        "usageBasedCostUsd": "0.85627419",
+        "knownSubtotalUsd": "0.85627419",
+        "completeForAttempted": true,
+        "status": "KNOWN",
+        "modelAttempts": 200,
+        "tariffEstimatedCalls": 200,
+        "providerReportedCalls": 0,
+        "completelyPricedCalls": 200,
+        "retryCalls": 0,
+        "replayRowsIgnored": 0,
+        "tokens": {
+          "inputTokens": {
+            "total": 435452,
+            "knownSubtotal": 435452,
+            "missingCalls": 0
+          },
+          "cachedInputTokens": {
+            "total": 235812,
+            "knownSubtotal": 235812,
+            "missingCalls": 0
+          },
+          "cacheWriteInputTokens": {
+            "total": 179407,
+            "knownSubtotal": 179407,
+            "missingCalls": 0
+          },
+          "outputTokens": {
+            "total": 45933,
+            "knownSubtotal": 45933,
+            "missingCalls": 0
+          },
+          "reasoningTokens": {
+            "total": 15353,
+            "knownSubtotal": 15353,
+            "missingCalls": 0
+          },
+          "totalTokens": {
+            "total": 481385,
+            "knownSubtotal": 481385,
+            "missingCalls": 0
+          }
+        },
+        "summedDispatchOpenAiBoundsMicroUsd": 16738245
+      }
+    },
+    {
+      "batch": 10,
+      "firstOperation": 901,
+      "lastOperation": 1000,
+      "openai": {
+        "scheduledOperations": 100,
+        "startedOperations": 0,
+        "terminalOperations": 0,
+        "failedOrTimeoutOperations": 0,
+        "unresolvedOperations": 0,
+        "batchComplete": false,
+        "usageBasedCostUsd": null,
+        "knownSubtotalUsd": "0",
+        "completeForAttempted": false,
+        "status": "NOT_STARTED",
+        "modelAttempts": 0,
+        "tariffEstimatedCalls": 0,
+        "providerReportedCalls": 0,
+        "completelyPricedCalls": 0,
+        "retryCalls": 0,
+        "replayRowsIgnored": 0,
+        "tokens": {
+          "inputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "cachedInputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "cacheWriteInputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "outputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "reasoningTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "totalTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          }
+        },
+        "summedDispatchOpenAiBoundsMicroUsd": 0
+      },
+      "cumulativeOpenai": {
+        "scheduledOperations": 1000,
+        "startedOperations": 200,
+        "terminalOperations": 200,
+        "failedOrTimeoutOperations": 4,
+        "unresolvedOperations": 0,
+        "batchComplete": false,
+        "usageBasedCostUsd": "0.85627419",
+        "knownSubtotalUsd": "0.85627419",
+        "completeForAttempted": true,
+        "status": "KNOWN",
+        "modelAttempts": 200,
+        "tariffEstimatedCalls": 200,
+        "providerReportedCalls": 0,
+        "completelyPricedCalls": 200,
+        "retryCalls": 0,
+        "replayRowsIgnored": 0,
+        "tokens": {
+          "inputTokens": {
+            "total": 435452,
+            "knownSubtotal": 435452,
+            "missingCalls": 0
+          },
+          "cachedInputTokens": {
+            "total": 235812,
+            "knownSubtotal": 235812,
+            "missingCalls": 0
+          },
+          "cacheWriteInputTokens": {
+            "total": 179407,
+            "knownSubtotal": 179407,
+            "missingCalls": 0
+          },
+          "outputTokens": {
+            "total": 45933,
+            "knownSubtotal": 45933,
+            "missingCalls": 0
+          },
+          "reasoningTokens": {
+            "total": 15353,
+            "knownSubtotal": 15353,
+            "missingCalls": 0
+          },
+          "totalTokens": {
+            "total": 481385,
+            "knownSubtotal": 481385,
+            "missingCalls": 0
+          }
+        },
+        "summedDispatchOpenAiBoundsMicroUsd": 16738245
+      }
+    },
+    {
+      "batch": 11,
+      "firstOperation": 1001,
+      "lastOperation": 1100,
+      "openai": {
+        "scheduledOperations": 100,
+        "startedOperations": 0,
+        "terminalOperations": 0,
+        "failedOrTimeoutOperations": 0,
+        "unresolvedOperations": 0,
+        "batchComplete": false,
+        "usageBasedCostUsd": null,
+        "knownSubtotalUsd": "0",
+        "completeForAttempted": false,
+        "status": "NOT_STARTED",
+        "modelAttempts": 0,
+        "tariffEstimatedCalls": 0,
+        "providerReportedCalls": 0,
+        "completelyPricedCalls": 0,
+        "retryCalls": 0,
+        "replayRowsIgnored": 0,
+        "tokens": {
+          "inputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "cachedInputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "cacheWriteInputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "outputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "reasoningTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "totalTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          }
+        },
+        "summedDispatchOpenAiBoundsMicroUsd": 0
+      },
+      "cumulativeOpenai": {
+        "scheduledOperations": 1100,
+        "startedOperations": 200,
+        "terminalOperations": 200,
+        "failedOrTimeoutOperations": 4,
+        "unresolvedOperations": 0,
+        "batchComplete": false,
+        "usageBasedCostUsd": "0.85627419",
+        "knownSubtotalUsd": "0.85627419",
+        "completeForAttempted": true,
+        "status": "KNOWN",
+        "modelAttempts": 200,
+        "tariffEstimatedCalls": 200,
+        "providerReportedCalls": 0,
+        "completelyPricedCalls": 200,
+        "retryCalls": 0,
+        "replayRowsIgnored": 0,
+        "tokens": {
+          "inputTokens": {
+            "total": 435452,
+            "knownSubtotal": 435452,
+            "missingCalls": 0
+          },
+          "cachedInputTokens": {
+            "total": 235812,
+            "knownSubtotal": 235812,
+            "missingCalls": 0
+          },
+          "cacheWriteInputTokens": {
+            "total": 179407,
+            "knownSubtotal": 179407,
+            "missingCalls": 0
+          },
+          "outputTokens": {
+            "total": 45933,
+            "knownSubtotal": 45933,
+            "missingCalls": 0
+          },
+          "reasoningTokens": {
+            "total": 15353,
+            "knownSubtotal": 15353,
+            "missingCalls": 0
+          },
+          "totalTokens": {
+            "total": 481385,
+            "knownSubtotal": 481385,
+            "missingCalls": 0
+          }
+        },
+        "summedDispatchOpenAiBoundsMicroUsd": 16738245
+      }
+    },
+    {
+      "batch": 12,
+      "firstOperation": 1101,
+      "lastOperation": 1200,
+      "openai": {
+        "scheduledOperations": 100,
+        "startedOperations": 0,
+        "terminalOperations": 0,
+        "failedOrTimeoutOperations": 0,
+        "unresolvedOperations": 0,
+        "batchComplete": false,
+        "usageBasedCostUsd": null,
+        "knownSubtotalUsd": "0",
+        "completeForAttempted": false,
+        "status": "NOT_STARTED",
+        "modelAttempts": 0,
+        "tariffEstimatedCalls": 0,
+        "providerReportedCalls": 0,
+        "completelyPricedCalls": 0,
+        "retryCalls": 0,
+        "replayRowsIgnored": 0,
+        "tokens": {
+          "inputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "cachedInputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "cacheWriteInputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "outputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "reasoningTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "totalTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          }
+        },
+        "summedDispatchOpenAiBoundsMicroUsd": 0
+      },
+      "cumulativeOpenai": {
+        "scheduledOperations": 1200,
+        "startedOperations": 200,
+        "terminalOperations": 200,
+        "failedOrTimeoutOperations": 4,
+        "unresolvedOperations": 0,
+        "batchComplete": false,
+        "usageBasedCostUsd": "0.85627419",
+        "knownSubtotalUsd": "0.85627419",
+        "completeForAttempted": true,
+        "status": "KNOWN",
+        "modelAttempts": 200,
+        "tariffEstimatedCalls": 200,
+        "providerReportedCalls": 0,
+        "completelyPricedCalls": 200,
+        "retryCalls": 0,
+        "replayRowsIgnored": 0,
+        "tokens": {
+          "inputTokens": {
+            "total": 435452,
+            "knownSubtotal": 435452,
+            "missingCalls": 0
+          },
+          "cachedInputTokens": {
+            "total": 235812,
+            "knownSubtotal": 235812,
+            "missingCalls": 0
+          },
+          "cacheWriteInputTokens": {
+            "total": 179407,
+            "knownSubtotal": 179407,
+            "missingCalls": 0
+          },
+          "outputTokens": {
+            "total": 45933,
+            "knownSubtotal": 45933,
+            "missingCalls": 0
+          },
+          "reasoningTokens": {
+            "total": 15353,
+            "knownSubtotal": 15353,
+            "missingCalls": 0
+          },
+          "totalTokens": {
+            "total": 481385,
+            "knownSubtotal": 481385,
+            "missingCalls": 0
+          }
+        },
+        "summedDispatchOpenAiBoundsMicroUsd": 16738245
+      }
+    },
+    {
+      "batch": 13,
+      "firstOperation": 1201,
+      "lastOperation": 1300,
+      "openai": {
+        "scheduledOperations": 100,
+        "startedOperations": 0,
+        "terminalOperations": 0,
+        "failedOrTimeoutOperations": 0,
+        "unresolvedOperations": 0,
+        "batchComplete": false,
+        "usageBasedCostUsd": null,
+        "knownSubtotalUsd": "0",
+        "completeForAttempted": false,
+        "status": "NOT_STARTED",
+        "modelAttempts": 0,
+        "tariffEstimatedCalls": 0,
+        "providerReportedCalls": 0,
+        "completelyPricedCalls": 0,
+        "retryCalls": 0,
+        "replayRowsIgnored": 0,
+        "tokens": {
+          "inputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "cachedInputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "cacheWriteInputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "outputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "reasoningTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "totalTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          }
+        },
+        "summedDispatchOpenAiBoundsMicroUsd": 0
+      },
+      "cumulativeOpenai": {
+        "scheduledOperations": 1300,
+        "startedOperations": 200,
+        "terminalOperations": 200,
+        "failedOrTimeoutOperations": 4,
+        "unresolvedOperations": 0,
+        "batchComplete": false,
+        "usageBasedCostUsd": "0.85627419",
+        "knownSubtotalUsd": "0.85627419",
+        "completeForAttempted": true,
+        "status": "KNOWN",
+        "modelAttempts": 200,
+        "tariffEstimatedCalls": 200,
+        "providerReportedCalls": 0,
+        "completelyPricedCalls": 200,
+        "retryCalls": 0,
+        "replayRowsIgnored": 0,
+        "tokens": {
+          "inputTokens": {
+            "total": 435452,
+            "knownSubtotal": 435452,
+            "missingCalls": 0
+          },
+          "cachedInputTokens": {
+            "total": 235812,
+            "knownSubtotal": 235812,
+            "missingCalls": 0
+          },
+          "cacheWriteInputTokens": {
+            "total": 179407,
+            "knownSubtotal": 179407,
+            "missingCalls": 0
+          },
+          "outputTokens": {
+            "total": 45933,
+            "knownSubtotal": 45933,
+            "missingCalls": 0
+          },
+          "reasoningTokens": {
+            "total": 15353,
+            "knownSubtotal": 15353,
+            "missingCalls": 0
+          },
+          "totalTokens": {
+            "total": 481385,
+            "knownSubtotal": 481385,
+            "missingCalls": 0
+          }
+        },
+        "summedDispatchOpenAiBoundsMicroUsd": 16738245
+      }
+    },
+    {
+      "batch": 14,
+      "firstOperation": 1301,
+      "lastOperation": 1400,
+      "openai": {
+        "scheduledOperations": 100,
+        "startedOperations": 0,
+        "terminalOperations": 0,
+        "failedOrTimeoutOperations": 0,
+        "unresolvedOperations": 0,
+        "batchComplete": false,
+        "usageBasedCostUsd": null,
+        "knownSubtotalUsd": "0",
+        "completeForAttempted": false,
+        "status": "NOT_STARTED",
+        "modelAttempts": 0,
+        "tariffEstimatedCalls": 0,
+        "providerReportedCalls": 0,
+        "completelyPricedCalls": 0,
+        "retryCalls": 0,
+        "replayRowsIgnored": 0,
+        "tokens": {
+          "inputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "cachedInputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "cacheWriteInputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "outputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "reasoningTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "totalTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          }
+        },
+        "summedDispatchOpenAiBoundsMicroUsd": 0
+      },
+      "cumulativeOpenai": {
+        "scheduledOperations": 1400,
+        "startedOperations": 200,
+        "terminalOperations": 200,
+        "failedOrTimeoutOperations": 4,
+        "unresolvedOperations": 0,
+        "batchComplete": false,
+        "usageBasedCostUsd": "0.85627419",
+        "knownSubtotalUsd": "0.85627419",
+        "completeForAttempted": true,
+        "status": "KNOWN",
+        "modelAttempts": 200,
+        "tariffEstimatedCalls": 200,
+        "providerReportedCalls": 0,
+        "completelyPricedCalls": 200,
+        "retryCalls": 0,
+        "replayRowsIgnored": 0,
+        "tokens": {
+          "inputTokens": {
+            "total": 435452,
+            "knownSubtotal": 435452,
+            "missingCalls": 0
+          },
+          "cachedInputTokens": {
+            "total": 235812,
+            "knownSubtotal": 235812,
+            "missingCalls": 0
+          },
+          "cacheWriteInputTokens": {
+            "total": 179407,
+            "knownSubtotal": 179407,
+            "missingCalls": 0
+          },
+          "outputTokens": {
+            "total": 45933,
+            "knownSubtotal": 45933,
+            "missingCalls": 0
+          },
+          "reasoningTokens": {
+            "total": 15353,
+            "knownSubtotal": 15353,
+            "missingCalls": 0
+          },
+          "totalTokens": {
+            "total": 481385,
+            "knownSubtotal": 481385,
+            "missingCalls": 0
+          }
+        },
+        "summedDispatchOpenAiBoundsMicroUsd": 16738245
+      }
+    },
+    {
+      "batch": 15,
+      "firstOperation": 1401,
+      "lastOperation": 1500,
+      "openai": {
+        "scheduledOperations": 100,
+        "startedOperations": 0,
+        "terminalOperations": 0,
+        "failedOrTimeoutOperations": 0,
+        "unresolvedOperations": 0,
+        "batchComplete": false,
+        "usageBasedCostUsd": null,
+        "knownSubtotalUsd": "0",
+        "completeForAttempted": false,
+        "status": "NOT_STARTED",
+        "modelAttempts": 0,
+        "tariffEstimatedCalls": 0,
+        "providerReportedCalls": 0,
+        "completelyPricedCalls": 0,
+        "retryCalls": 0,
+        "replayRowsIgnored": 0,
+        "tokens": {
+          "inputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "cachedInputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "cacheWriteInputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "outputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "reasoningTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "totalTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          }
+        },
+        "summedDispatchOpenAiBoundsMicroUsd": 0
+      },
+      "cumulativeOpenai": {
+        "scheduledOperations": 1500,
+        "startedOperations": 200,
+        "terminalOperations": 200,
+        "failedOrTimeoutOperations": 4,
+        "unresolvedOperations": 0,
+        "batchComplete": false,
+        "usageBasedCostUsd": "0.85627419",
+        "knownSubtotalUsd": "0.85627419",
+        "completeForAttempted": true,
+        "status": "KNOWN",
+        "modelAttempts": 200,
+        "tariffEstimatedCalls": 200,
+        "providerReportedCalls": 0,
+        "completelyPricedCalls": 200,
+        "retryCalls": 0,
+        "replayRowsIgnored": 0,
+        "tokens": {
+          "inputTokens": {
+            "total": 435452,
+            "knownSubtotal": 435452,
+            "missingCalls": 0
+          },
+          "cachedInputTokens": {
+            "total": 235812,
+            "knownSubtotal": 235812,
+            "missingCalls": 0
+          },
+          "cacheWriteInputTokens": {
+            "total": 179407,
+            "knownSubtotal": 179407,
+            "missingCalls": 0
+          },
+          "outputTokens": {
+            "total": 45933,
+            "knownSubtotal": 45933,
+            "missingCalls": 0
+          },
+          "reasoningTokens": {
+            "total": 15353,
+            "knownSubtotal": 15353,
+            "missingCalls": 0
+          },
+          "totalTokens": {
+            "total": 481385,
+            "knownSubtotal": 481385,
+            "missingCalls": 0
+          }
+        },
+        "summedDispatchOpenAiBoundsMicroUsd": 16738245
+      }
+    },
+    {
+      "batch": 16,
+      "firstOperation": 1501,
+      "lastOperation": 1600,
+      "openai": {
+        "scheduledOperations": 100,
+        "startedOperations": 0,
+        "terminalOperations": 0,
+        "failedOrTimeoutOperations": 0,
+        "unresolvedOperations": 0,
+        "batchComplete": false,
+        "usageBasedCostUsd": null,
+        "knownSubtotalUsd": "0",
+        "completeForAttempted": false,
+        "status": "NOT_STARTED",
+        "modelAttempts": 0,
+        "tariffEstimatedCalls": 0,
+        "providerReportedCalls": 0,
+        "completelyPricedCalls": 0,
+        "retryCalls": 0,
+        "replayRowsIgnored": 0,
+        "tokens": {
+          "inputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "cachedInputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "cacheWriteInputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "outputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "reasoningTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "totalTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          }
+        },
+        "summedDispatchOpenAiBoundsMicroUsd": 0
+      },
+      "cumulativeOpenai": {
+        "scheduledOperations": 1600,
+        "startedOperations": 200,
+        "terminalOperations": 200,
+        "failedOrTimeoutOperations": 4,
+        "unresolvedOperations": 0,
+        "batchComplete": false,
+        "usageBasedCostUsd": "0.85627419",
+        "knownSubtotalUsd": "0.85627419",
+        "completeForAttempted": true,
+        "status": "KNOWN",
+        "modelAttempts": 200,
+        "tariffEstimatedCalls": 200,
+        "providerReportedCalls": 0,
+        "completelyPricedCalls": 200,
+        "retryCalls": 0,
+        "replayRowsIgnored": 0,
+        "tokens": {
+          "inputTokens": {
+            "total": 435452,
+            "knownSubtotal": 435452,
+            "missingCalls": 0
+          },
+          "cachedInputTokens": {
+            "total": 235812,
+            "knownSubtotal": 235812,
+            "missingCalls": 0
+          },
+          "cacheWriteInputTokens": {
+            "total": 179407,
+            "knownSubtotal": 179407,
+            "missingCalls": 0
+          },
+          "outputTokens": {
+            "total": 45933,
+            "knownSubtotal": 45933,
+            "missingCalls": 0
+          },
+          "reasoningTokens": {
+            "total": 15353,
+            "knownSubtotal": 15353,
+            "missingCalls": 0
+          },
+          "totalTokens": {
+            "total": 481385,
+            "knownSubtotal": 481385,
+            "missingCalls": 0
+          }
+        },
+        "summedDispatchOpenAiBoundsMicroUsd": 16738245
+      }
+    },
+    {
+      "batch": 17,
+      "firstOperation": 1601,
+      "lastOperation": 1700,
+      "openai": {
+        "scheduledOperations": 100,
+        "startedOperations": 0,
+        "terminalOperations": 0,
+        "failedOrTimeoutOperations": 0,
+        "unresolvedOperations": 0,
+        "batchComplete": false,
+        "usageBasedCostUsd": null,
+        "knownSubtotalUsd": "0",
+        "completeForAttempted": false,
+        "status": "NOT_STARTED",
+        "modelAttempts": 0,
+        "tariffEstimatedCalls": 0,
+        "providerReportedCalls": 0,
+        "completelyPricedCalls": 0,
+        "retryCalls": 0,
+        "replayRowsIgnored": 0,
+        "tokens": {
+          "inputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "cachedInputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "cacheWriteInputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "outputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "reasoningTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "totalTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          }
+        },
+        "summedDispatchOpenAiBoundsMicroUsd": 0
+      },
+      "cumulativeOpenai": {
+        "scheduledOperations": 1700,
+        "startedOperations": 200,
+        "terminalOperations": 200,
+        "failedOrTimeoutOperations": 4,
+        "unresolvedOperations": 0,
+        "batchComplete": false,
+        "usageBasedCostUsd": "0.85627419",
+        "knownSubtotalUsd": "0.85627419",
+        "completeForAttempted": true,
+        "status": "KNOWN",
+        "modelAttempts": 200,
+        "tariffEstimatedCalls": 200,
+        "providerReportedCalls": 0,
+        "completelyPricedCalls": 200,
+        "retryCalls": 0,
+        "replayRowsIgnored": 0,
+        "tokens": {
+          "inputTokens": {
+            "total": 435452,
+            "knownSubtotal": 435452,
+            "missingCalls": 0
+          },
+          "cachedInputTokens": {
+            "total": 235812,
+            "knownSubtotal": 235812,
+            "missingCalls": 0
+          },
+          "cacheWriteInputTokens": {
+            "total": 179407,
+            "knownSubtotal": 179407,
+            "missingCalls": 0
+          },
+          "outputTokens": {
+            "total": 45933,
+            "knownSubtotal": 45933,
+            "missingCalls": 0
+          },
+          "reasoningTokens": {
+            "total": 15353,
+            "knownSubtotal": 15353,
+            "missingCalls": 0
+          },
+          "totalTokens": {
+            "total": 481385,
+            "knownSubtotal": 481385,
+            "missingCalls": 0
+          }
+        },
+        "summedDispatchOpenAiBoundsMicroUsd": 16738245
+      }
+    },
+    {
+      "batch": 18,
+      "firstOperation": 1701,
+      "lastOperation": 1800,
+      "openai": {
+        "scheduledOperations": 100,
+        "startedOperations": 0,
+        "terminalOperations": 0,
+        "failedOrTimeoutOperations": 0,
+        "unresolvedOperations": 0,
+        "batchComplete": false,
+        "usageBasedCostUsd": null,
+        "knownSubtotalUsd": "0",
+        "completeForAttempted": false,
+        "status": "NOT_STARTED",
+        "modelAttempts": 0,
+        "tariffEstimatedCalls": 0,
+        "providerReportedCalls": 0,
+        "completelyPricedCalls": 0,
+        "retryCalls": 0,
+        "replayRowsIgnored": 0,
+        "tokens": {
+          "inputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "cachedInputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "cacheWriteInputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "outputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "reasoningTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "totalTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          }
+        },
+        "summedDispatchOpenAiBoundsMicroUsd": 0
+      },
+      "cumulativeOpenai": {
+        "scheduledOperations": 1800,
+        "startedOperations": 200,
+        "terminalOperations": 200,
+        "failedOrTimeoutOperations": 4,
+        "unresolvedOperations": 0,
+        "batchComplete": false,
+        "usageBasedCostUsd": "0.85627419",
+        "knownSubtotalUsd": "0.85627419",
+        "completeForAttempted": true,
+        "status": "KNOWN",
+        "modelAttempts": 200,
+        "tariffEstimatedCalls": 200,
+        "providerReportedCalls": 0,
+        "completelyPricedCalls": 200,
+        "retryCalls": 0,
+        "replayRowsIgnored": 0,
+        "tokens": {
+          "inputTokens": {
+            "total": 435452,
+            "knownSubtotal": 435452,
+            "missingCalls": 0
+          },
+          "cachedInputTokens": {
+            "total": 235812,
+            "knownSubtotal": 235812,
+            "missingCalls": 0
+          },
+          "cacheWriteInputTokens": {
+            "total": 179407,
+            "knownSubtotal": 179407,
+            "missingCalls": 0
+          },
+          "outputTokens": {
+            "total": 45933,
+            "knownSubtotal": 45933,
+            "missingCalls": 0
+          },
+          "reasoningTokens": {
+            "total": 15353,
+            "knownSubtotal": 15353,
+            "missingCalls": 0
+          },
+          "totalTokens": {
+            "total": 481385,
+            "knownSubtotal": 481385,
+            "missingCalls": 0
+          }
+        },
+        "summedDispatchOpenAiBoundsMicroUsd": 16738245
+      }
+    },
+    {
+      "batch": 19,
+      "firstOperation": 1801,
+      "lastOperation": 1900,
+      "openai": {
+        "scheduledOperations": 100,
+        "startedOperations": 0,
+        "terminalOperations": 0,
+        "failedOrTimeoutOperations": 0,
+        "unresolvedOperations": 0,
+        "batchComplete": false,
+        "usageBasedCostUsd": null,
+        "knownSubtotalUsd": "0",
+        "completeForAttempted": false,
+        "status": "NOT_STARTED",
+        "modelAttempts": 0,
+        "tariffEstimatedCalls": 0,
+        "providerReportedCalls": 0,
+        "completelyPricedCalls": 0,
+        "retryCalls": 0,
+        "replayRowsIgnored": 0,
+        "tokens": {
+          "inputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "cachedInputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "cacheWriteInputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "outputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "reasoningTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "totalTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          }
+        },
+        "summedDispatchOpenAiBoundsMicroUsd": 0
+      },
+      "cumulativeOpenai": {
+        "scheduledOperations": 1900,
+        "startedOperations": 200,
+        "terminalOperations": 200,
+        "failedOrTimeoutOperations": 4,
+        "unresolvedOperations": 0,
+        "batchComplete": false,
+        "usageBasedCostUsd": "0.85627419",
+        "knownSubtotalUsd": "0.85627419",
+        "completeForAttempted": true,
+        "status": "KNOWN",
+        "modelAttempts": 200,
+        "tariffEstimatedCalls": 200,
+        "providerReportedCalls": 0,
+        "completelyPricedCalls": 200,
+        "retryCalls": 0,
+        "replayRowsIgnored": 0,
+        "tokens": {
+          "inputTokens": {
+            "total": 435452,
+            "knownSubtotal": 435452,
+            "missingCalls": 0
+          },
+          "cachedInputTokens": {
+            "total": 235812,
+            "knownSubtotal": 235812,
+            "missingCalls": 0
+          },
+          "cacheWriteInputTokens": {
+            "total": 179407,
+            "knownSubtotal": 179407,
+            "missingCalls": 0
+          },
+          "outputTokens": {
+            "total": 45933,
+            "knownSubtotal": 45933,
+            "missingCalls": 0
+          },
+          "reasoningTokens": {
+            "total": 15353,
+            "knownSubtotal": 15353,
+            "missingCalls": 0
+          },
+          "totalTokens": {
+            "total": 481385,
+            "knownSubtotal": 481385,
+            "missingCalls": 0
+          }
+        },
+        "summedDispatchOpenAiBoundsMicroUsd": 16738245
+      }
+    },
+    {
+      "batch": 20,
+      "firstOperation": 1901,
+      "lastOperation": 2000,
+      "openai": {
+        "scheduledOperations": 100,
+        "startedOperations": 0,
+        "terminalOperations": 0,
+        "failedOrTimeoutOperations": 0,
+        "unresolvedOperations": 0,
+        "batchComplete": false,
+        "usageBasedCostUsd": null,
+        "knownSubtotalUsd": "0",
+        "completeForAttempted": false,
+        "status": "NOT_STARTED",
+        "modelAttempts": 0,
+        "tariffEstimatedCalls": 0,
+        "providerReportedCalls": 0,
+        "completelyPricedCalls": 0,
+        "retryCalls": 0,
+        "replayRowsIgnored": 0,
+        "tokens": {
+          "inputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "cachedInputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "cacheWriteInputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "outputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "reasoningTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "totalTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          }
+        },
+        "summedDispatchOpenAiBoundsMicroUsd": 0
+      },
+      "cumulativeOpenai": {
+        "scheduledOperations": 2000,
+        "startedOperations": 200,
+        "terminalOperations": 200,
+        "failedOrTimeoutOperations": 4,
+        "unresolvedOperations": 0,
+        "batchComplete": false,
+        "usageBasedCostUsd": "0.85627419",
+        "knownSubtotalUsd": "0.85627419",
+        "completeForAttempted": true,
+        "status": "KNOWN",
+        "modelAttempts": 200,
+        "tariffEstimatedCalls": 200,
+        "providerReportedCalls": 0,
+        "completelyPricedCalls": 200,
+        "retryCalls": 0,
+        "replayRowsIgnored": 0,
+        "tokens": {
+          "inputTokens": {
+            "total": 435452,
+            "knownSubtotal": 435452,
+            "missingCalls": 0
+          },
+          "cachedInputTokens": {
+            "total": 235812,
+            "knownSubtotal": 235812,
+            "missingCalls": 0
+          },
+          "cacheWriteInputTokens": {
+            "total": 179407,
+            "knownSubtotal": 179407,
+            "missingCalls": 0
+          },
+          "outputTokens": {
+            "total": 45933,
+            "knownSubtotal": 45933,
+            "missingCalls": 0
+          },
+          "reasoningTokens": {
+            "total": 15353,
+            "knownSubtotal": 15353,
+            "missingCalls": 0
+          },
+          "totalTokens": {
+            "total": 481385,
+            "knownSubtotal": 481385,
+            "missingCalls": 0
+          }
+        },
+        "summedDispatchOpenAiBoundsMicroUsd": 16738245
+      }
+    },
+    {
+      "batch": 21,
+      "firstOperation": 2001,
+      "lastOperation": 2100,
+      "openai": {
+        "scheduledOperations": 100,
+        "startedOperations": 0,
+        "terminalOperations": 0,
+        "failedOrTimeoutOperations": 0,
+        "unresolvedOperations": 0,
+        "batchComplete": false,
+        "usageBasedCostUsd": null,
+        "knownSubtotalUsd": "0",
+        "completeForAttempted": false,
+        "status": "NOT_STARTED",
+        "modelAttempts": 0,
+        "tariffEstimatedCalls": 0,
+        "providerReportedCalls": 0,
+        "completelyPricedCalls": 0,
+        "retryCalls": 0,
+        "replayRowsIgnored": 0,
+        "tokens": {
+          "inputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "cachedInputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "cacheWriteInputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "outputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "reasoningTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "totalTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          }
+        },
+        "summedDispatchOpenAiBoundsMicroUsd": 0
+      },
+      "cumulativeOpenai": {
+        "scheduledOperations": 2100,
+        "startedOperations": 200,
+        "terminalOperations": 200,
+        "failedOrTimeoutOperations": 4,
+        "unresolvedOperations": 0,
+        "batchComplete": false,
+        "usageBasedCostUsd": "0.85627419",
+        "knownSubtotalUsd": "0.85627419",
+        "completeForAttempted": true,
+        "status": "KNOWN",
+        "modelAttempts": 200,
+        "tariffEstimatedCalls": 200,
+        "providerReportedCalls": 0,
+        "completelyPricedCalls": 200,
+        "retryCalls": 0,
+        "replayRowsIgnored": 0,
+        "tokens": {
+          "inputTokens": {
+            "total": 435452,
+            "knownSubtotal": 435452,
+            "missingCalls": 0
+          },
+          "cachedInputTokens": {
+            "total": 235812,
+            "knownSubtotal": 235812,
+            "missingCalls": 0
+          },
+          "cacheWriteInputTokens": {
+            "total": 179407,
+            "knownSubtotal": 179407,
+            "missingCalls": 0
+          },
+          "outputTokens": {
+            "total": 45933,
+            "knownSubtotal": 45933,
+            "missingCalls": 0
+          },
+          "reasoningTokens": {
+            "total": 15353,
+            "knownSubtotal": 15353,
+            "missingCalls": 0
+          },
+          "totalTokens": {
+            "total": 481385,
+            "knownSubtotal": 481385,
+            "missingCalls": 0
+          }
+        },
+        "summedDispatchOpenAiBoundsMicroUsd": 16738245
+      }
+    },
+    {
+      "batch": 22,
+      "firstOperation": 2101,
+      "lastOperation": 2200,
+      "openai": {
+        "scheduledOperations": 100,
+        "startedOperations": 0,
+        "terminalOperations": 0,
+        "failedOrTimeoutOperations": 0,
+        "unresolvedOperations": 0,
+        "batchComplete": false,
+        "usageBasedCostUsd": null,
+        "knownSubtotalUsd": "0",
+        "completeForAttempted": false,
+        "status": "NOT_STARTED",
+        "modelAttempts": 0,
+        "tariffEstimatedCalls": 0,
+        "providerReportedCalls": 0,
+        "completelyPricedCalls": 0,
+        "retryCalls": 0,
+        "replayRowsIgnored": 0,
+        "tokens": {
+          "inputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "cachedInputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "cacheWriteInputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "outputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "reasoningTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "totalTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          }
+        },
+        "summedDispatchOpenAiBoundsMicroUsd": 0
+      },
+      "cumulativeOpenai": {
+        "scheduledOperations": 2200,
+        "startedOperations": 200,
+        "terminalOperations": 200,
+        "failedOrTimeoutOperations": 4,
+        "unresolvedOperations": 0,
+        "batchComplete": false,
+        "usageBasedCostUsd": "0.85627419",
+        "knownSubtotalUsd": "0.85627419",
+        "completeForAttempted": true,
+        "status": "KNOWN",
+        "modelAttempts": 200,
+        "tariffEstimatedCalls": 200,
+        "providerReportedCalls": 0,
+        "completelyPricedCalls": 200,
+        "retryCalls": 0,
+        "replayRowsIgnored": 0,
+        "tokens": {
+          "inputTokens": {
+            "total": 435452,
+            "knownSubtotal": 435452,
+            "missingCalls": 0
+          },
+          "cachedInputTokens": {
+            "total": 235812,
+            "knownSubtotal": 235812,
+            "missingCalls": 0
+          },
+          "cacheWriteInputTokens": {
+            "total": 179407,
+            "knownSubtotal": 179407,
+            "missingCalls": 0
+          },
+          "outputTokens": {
+            "total": 45933,
+            "knownSubtotal": 45933,
+            "missingCalls": 0
+          },
+          "reasoningTokens": {
+            "total": 15353,
+            "knownSubtotal": 15353,
+            "missingCalls": 0
+          },
+          "totalTokens": {
+            "total": 481385,
+            "knownSubtotal": 481385,
+            "missingCalls": 0
+          }
+        },
+        "summedDispatchOpenAiBoundsMicroUsd": 16738245
+      }
+    },
+    {
+      "batch": 23,
+      "firstOperation": 2201,
+      "lastOperation": 2300,
+      "openai": {
+        "scheduledOperations": 100,
+        "startedOperations": 0,
+        "terminalOperations": 0,
+        "failedOrTimeoutOperations": 0,
+        "unresolvedOperations": 0,
+        "batchComplete": false,
+        "usageBasedCostUsd": null,
+        "knownSubtotalUsd": "0",
+        "completeForAttempted": false,
+        "status": "NOT_STARTED",
+        "modelAttempts": 0,
+        "tariffEstimatedCalls": 0,
+        "providerReportedCalls": 0,
+        "completelyPricedCalls": 0,
+        "retryCalls": 0,
+        "replayRowsIgnored": 0,
+        "tokens": {
+          "inputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "cachedInputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "cacheWriteInputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "outputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "reasoningTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "totalTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          }
+        },
+        "summedDispatchOpenAiBoundsMicroUsd": 0
+      },
+      "cumulativeOpenai": {
+        "scheduledOperations": 2300,
+        "startedOperations": 200,
+        "terminalOperations": 200,
+        "failedOrTimeoutOperations": 4,
+        "unresolvedOperations": 0,
+        "batchComplete": false,
+        "usageBasedCostUsd": "0.85627419",
+        "knownSubtotalUsd": "0.85627419",
+        "completeForAttempted": true,
+        "status": "KNOWN",
+        "modelAttempts": 200,
+        "tariffEstimatedCalls": 200,
+        "providerReportedCalls": 0,
+        "completelyPricedCalls": 200,
+        "retryCalls": 0,
+        "replayRowsIgnored": 0,
+        "tokens": {
+          "inputTokens": {
+            "total": 435452,
+            "knownSubtotal": 435452,
+            "missingCalls": 0
+          },
+          "cachedInputTokens": {
+            "total": 235812,
+            "knownSubtotal": 235812,
+            "missingCalls": 0
+          },
+          "cacheWriteInputTokens": {
+            "total": 179407,
+            "knownSubtotal": 179407,
+            "missingCalls": 0
+          },
+          "outputTokens": {
+            "total": 45933,
+            "knownSubtotal": 45933,
+            "missingCalls": 0
+          },
+          "reasoningTokens": {
+            "total": 15353,
+            "knownSubtotal": 15353,
+            "missingCalls": 0
+          },
+          "totalTokens": {
+            "total": 481385,
+            "knownSubtotal": 481385,
+            "missingCalls": 0
+          }
+        },
+        "summedDispatchOpenAiBoundsMicroUsd": 16738245
+      }
+    },
+    {
+      "batch": 24,
+      "firstOperation": 2301,
+      "lastOperation": 2400,
+      "openai": {
+        "scheduledOperations": 100,
+        "startedOperations": 0,
+        "terminalOperations": 0,
+        "failedOrTimeoutOperations": 0,
+        "unresolvedOperations": 0,
+        "batchComplete": false,
+        "usageBasedCostUsd": null,
+        "knownSubtotalUsd": "0",
+        "completeForAttempted": false,
+        "status": "NOT_STARTED",
+        "modelAttempts": 0,
+        "tariffEstimatedCalls": 0,
+        "providerReportedCalls": 0,
+        "completelyPricedCalls": 0,
+        "retryCalls": 0,
+        "replayRowsIgnored": 0,
+        "tokens": {
+          "inputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "cachedInputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "cacheWriteInputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "outputTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "reasoningTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          },
+          "totalTokens": {
+            "total": 0,
+            "knownSubtotal": 0,
+            "missingCalls": 0
+          }
+        },
+        "summedDispatchOpenAiBoundsMicroUsd": 0
+      },
+      "cumulativeOpenai": {
+        "scheduledOperations": 2400,
+        "startedOperations": 200,
+        "terminalOperations": 200,
+        "failedOrTimeoutOperations": 4,
+        "unresolvedOperations": 0,
+        "batchComplete": false,
+        "usageBasedCostUsd": "0.85627419",
+        "knownSubtotalUsd": "0.85627419",
+        "completeForAttempted": true,
+        "status": "KNOWN",
+        "modelAttempts": 200,
+        "tariffEstimatedCalls": 200,
+        "providerReportedCalls": 0,
+        "completelyPricedCalls": 200,
+        "retryCalls": 0,
+        "replayRowsIgnored": 0,
+        "tokens": {
+          "inputTokens": {
+            "total": 435452,
+            "knownSubtotal": 435452,
+            "missingCalls": 0
+          },
+          "cachedInputTokens": {
+            "total": 235812,
+            "knownSubtotal": 235812,
+            "missingCalls": 0
+          },
+          "cacheWriteInputTokens": {
+            "total": 179407,
+            "knownSubtotal": 179407,
+            "missingCalls": 0
+          },
+          "outputTokens": {
+            "total": 45933,
+            "knownSubtotal": 45933,
+            "missingCalls": 0
+          },
+          "reasoningTokens": {
+            "total": 15353,
+            "knownSubtotal": 15353,
+            "missingCalls": 0
+          },
+          "totalTokens": {
+            "total": 481385,
+            "knownSubtotal": 481385,
+            "missingCalls": 0
+          }
+        },
+        "summedDispatchOpenAiBoundsMicroUsd": 16738245
+      }
+    }
+  ],
+  "cumulativeOpenai": {
+    "scheduledOperations": 2400,
+    "startedOperations": 200,
+    "terminalOperations": 200,
+    "failedOrTimeoutOperations": 4,
+    "unresolvedOperations": 0,
+    "batchComplete": false,
+    "usageBasedCostUsd": "0.85627419",
+    "knownSubtotalUsd": "0.85627419",
+    "completeForAttempted": true,
+    "status": "KNOWN",
+    "modelAttempts": 200,
+    "tariffEstimatedCalls": 200,
+    "providerReportedCalls": 0,
+    "completelyPricedCalls": 200,
+    "retryCalls": 0,
+    "replayRowsIgnored": 0,
+    "tokens": {
+      "inputTokens": {
+        "total": 435452,
+        "knownSubtotal": 435452,
+        "missingCalls": 0
+      },
+      "cachedInputTokens": {
+        "total": 235812,
+        "knownSubtotal": 235812,
+        "missingCalls": 0
+      },
+      "cacheWriteInputTokens": {
+        "total": 179407,
+        "knownSubtotal": 179407,
+        "missingCalls": 0
+      },
+      "outputTokens": {
+        "total": 45933,
+        "knownSubtotal": 45933,
+        "missingCalls": 0
+      },
+      "reasoningTokens": {
+        "total": 15353,
+        "knownSubtotal": 15353,
+        "missingCalls": 0
+      },
+      "totalTokens": {
+        "total": 481385,
+        "knownSubtotal": 481385,
+        "missingCalls": 0
+      }
+    },
+    "summedDispatchOpenAiBoundsMicroUsd": 16738245
+  }
+}

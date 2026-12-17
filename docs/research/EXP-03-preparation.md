@@ -1,5 +1,9 @@
 # EXP-03: persiapan main dengan kontrol biaya per batch
 
+> Pembaruan 18 Desember 2026: [batch 2 selesai](EXP-03-batch-02.md), 96 sukses
+> domain dan empat failure dari 100 operasi. Biaya OpenAI batch 2 USD0,40522066,
+> kumulatif USD0,85627419. Checkpoint berikutnya batch 3; belum dijalankan.
+
 > Pembaruan 17 Desember 2026: batch 1 sudah selesai. Peneliti menyetujui
 > USD5 per batch untuk seluruh 24 batch dan cap kumulatif OpenAI USD20,
 > termasuk biaya batch 1. Persetujuan ini tidak menjalankan batch berikutnya.

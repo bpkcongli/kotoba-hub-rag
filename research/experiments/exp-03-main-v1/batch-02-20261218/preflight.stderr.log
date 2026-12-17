@@ -1,0 +1,15 @@
+/home/user/Testing/kotoba-hub-rag/src/bootstrap/deployment-check.ts:98
+    throw new DeploymentCheckError(
+          ^
+
+DeploymentCheckError: QDRANT_PROBE_FAILED
+    at checkMountedRuntime (/home/user/Testing/kotoba-hub-rag/src/bootstrap/deployment-check.ts:98:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async checkMain (/home/user/Testing/kotoba-hub-rag/tools/exp-03/preparation.ts:122:3)
+    at async withoutProviderNetwork (/home/user/Testing/kotoba-hub-rag/tools/exp-03/network.ts:20:20)
+    at async <anonymous> (/home/user/Testing/kotoba-hub-rag/tools/exp-03/cli.ts:24:18) {
+  stage: 'qdrant-index',
+  code: 'QDRANT_PROBE_FAILED'
+}
+
+Node.js v24.22.3

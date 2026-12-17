@@ -1,5 +1,10 @@
 # EXP-03: persetujuan finansial seluruh batch
 
+> Pembaruan 18 Desember 2026: [batch 2 sudah dijalankan](EXP-03-batch-02.md)
+> atas instruksi terpisah peneliti. Biaya OpenAI kumulatif batch 1-2
+> USD0,85627419; batas USD5 per batch dan USD20 kumulatif tetap berlaku.
+> Uraian bertanggal 17 Desember berikut adalah riwayat admission sebelum batch 2.
+
 Tanggal: 17 Desember 2026. Run: `exp-03-main-v1`.
 Status: **seluruh batch disetujui secara finansial; batch 2 belum dijalankan**.
 

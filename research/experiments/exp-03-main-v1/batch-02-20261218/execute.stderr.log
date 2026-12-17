@@ -1,0 +1,10 @@
+/home/user/Testing/kotoba-hub-rag/src/modules/execution/interface/secondary/persistence/file-execution-registry.ts:371
+        throw new ObservationError('TRACE_WRITE_FAILED');
+              ^
+
+ObservationError: TRACE_WRITE_FAILED
+    at <anonymous> (/home/user/Testing/kotoba-hub-rag/src/modules/execution/interface/secondary/persistence/file-execution-registry.ts:371:15) {
+  code: 'TRACE_WRITE_FAILED'
+}
+
+Node.js v24.22.3
