@@ -1,0 +1,363 @@
+{
+  "schemaVersion": "exp-03-batch-24-summary-v1",
+  "batch": 24,
+  "batchComplete": true,
+  "firstPosition": 2301,
+  "lastCompletedPosition": 2400,
+  "primaryCompleted": 2400,
+  "primaryExecutionComplete": true,
+  "batchOutcomes": {
+    "DOMAIN_VALID_SUCCESS": 100
+  },
+  "cumulativeOperationOutcomes": {
+    "DOMAIN_VALID_SUCCESS": 2324,
+    "FAILED": 70,
+    "TIMEOUT": 6
+  },
+  "cumulativeParentOutcomes": {
+    "DOMAIN_VALID_SUCCESS": 1725,
+    "FAILED": 70,
+    "TIMEOUT": 5
+  },
+  "batchOpenai": {
+    "cost": {
+      "totalUsd": "0.56698743",
+      "knownSubtotalUsd": "0.56698743",
+      "status": "KNOWN",
+      "knownComponents": 400,
+      "unknownComponents": 0
+    },
+    "directCost": {
+      "totalUsd": "0.56698743",
+      "knownSubtotalUsd": "0.56698743",
+      "status": "KNOWN",
+      "knownComponents": 400,
+      "unknownComponents": 0
+    },
+    "byPurpose": {
+      "document": {
+        "totalUsd": "0",
+        "knownSubtotalUsd": "0",
+        "status": "KNOWN",
+        "knownComponents": 0,
+        "unknownComponents": 0
+      },
+      "query": {
+        "totalUsd": "0",
+        "knownSubtotalUsd": "0",
+        "status": "KNOWN",
+        "knownComponents": 0,
+        "unknownComponents": 0
+      },
+      "rerank": {
+        "totalUsd": "0",
+        "knownSubtotalUsd": "0",
+        "status": "KNOWN",
+        "knownComponents": 0,
+        "unknownComponents": 0
+      },
+      "generate": {
+        "totalUsd": "0.387755",
+        "knownSubtotalUsd": "0.387755",
+        "status": "KNOWN",
+        "knownComponents": 112,
+        "unknownComponents": 0
+      },
+      "evaluate": {
+        "totalUsd": "0.0652444",
+        "knownSubtotalUsd": "0.0652444",
+        "status": "KNOWN",
+        "knownComponents": 72,
+        "unknownComponents": 0
+      },
+      "normalize": {
+        "totalUsd": "0.01128043",
+        "knownSubtotalUsd": "0.01128043",
+        "status": "KNOWN",
+        "knownComponents": 108,
+        "unknownComponents": 0
+      },
+      "recommend": {
+        "totalUsd": "0.1027076",
+        "knownSubtotalUsd": "0.1027076",
+        "status": "KNOWN",
+        "knownComponents": 108,
+        "unknownComponents": 0
+      },
+      "rewrite": {
+        "totalUsd": "0",
+        "knownSubtotalUsd": "0",
+        "status": "KNOWN",
+        "knownComponents": 0,
+        "unknownComponents": 0
+      },
+      "repair": {
+        "totalUsd": "0",
+        "knownSubtotalUsd": "0",
+        "status": "KNOWN",
+        "knownComponents": 0,
+        "unknownComponents": 0
+      },
+      "judge": {
+        "totalUsd": "0",
+        "knownSubtotalUsd": "0",
+        "status": "KNOWN",
+        "knownComponents": 0,
+        "unknownComponents": 0
+      }
+    },
+    "resources": {
+      "INFERENCE_HOSTING": {
+        "totalUsd": "0",
+        "knownSubtotalUsd": "0",
+        "status": "KNOWN",
+        "knownComponents": 0,
+        "unknownComponents": 0
+      },
+      "APP_HOSTING": {
+        "totalUsd": "0",
+        "knownSubtotalUsd": "0",
+        "status": "KNOWN",
+        "knownComponents": 0,
+        "unknownComponents": 0
+      },
+      "IDLE": {
+        "totalUsd": "0",
+        "knownSubtotalUsd": "0",
+        "status": "KNOWN",
+        "knownComponents": 0,
+        "unknownComponents": 0
+      },
+      "STARTUP": {
+        "totalUsd": "0",
+        "knownSubtotalUsd": "0",
+        "status": "KNOWN",
+        "knownComponents": 0,
+        "unknownComponents": 0
+      },
+      "WARMUP": {
+        "totalUsd": "0",
+        "knownSubtotalUsd": "0",
+        "status": "KNOWN",
+        "knownComponents": 0,
+        "unknownComponents": 0
+      }
+    },
+    "llmTokens": {
+      "inputTokens": {
+        "total": 218830,
+        "knownSubtotal": 218830,
+        "missingCalls": 0
+      },
+      "cachedInputTokens": {
+        "total": 123639,
+        "knownSubtotal": 123639,
+        "missingCalls": 0
+      },
+      "cacheWriteInputTokens": {
+        "total": 85571,
+        "knownSubtotal": 85571,
+        "missingCalls": 0
+      },
+      "outputTokens": {
+        "total": 34218,
+        "knownSubtotal": 34218,
+        "missingCalls": 0
+      },
+      "reasoningTokens": {
+        "total": 8349,
+        "knownSubtotal": 8349,
+        "missingCalls": 0
+      },
+      "totalTokens": {
+        "total": 253048,
+        "knownSubtotal": 253048,
+        "missingCalls": 0
+      }
+    },
+    "callCount": 100,
+    "providerRetryCount": 0,
+    "schemaRetryCount": 0,
+    "hostedCallCount": 0,
+    "tariffEstimatedCallCount": 100,
+    "providerReportedCallCount": 0,
+    "completelyPricedDirectCallCount": 100
+  },
+  "cumulativeOpenai": {
+    "cost": {
+      "totalUsd": null,
+      "knownSubtotalUsd": "14.10915817",
+      "status": "PARTIAL",
+      "knownComponents": 9572,
+      "unknownComponents": 3
+    },
+    "directCost": {
+      "totalUsd": null,
+      "knownSubtotalUsd": "14.10915817",
+      "status": "PARTIAL",
+      "knownComponents": 9572,
+      "unknownComponents": 3
+    },
+    "byPurpose": {
+      "document": {
+        "totalUsd": "0",
+        "knownSubtotalUsd": "0",
+        "status": "KNOWN",
+        "knownComponents": 0,
+        "unknownComponents": 0
+      },
+      "query": {
+        "totalUsd": "0",
+        "knownSubtotalUsd": "0",
+        "status": "KNOWN",
+        "knownComponents": 0,
+        "unknownComponents": 0
+      },
+      "rerank": {
+        "totalUsd": "0",
+        "knownSubtotalUsd": "0",
+        "status": "KNOWN",
+        "knownComponents": 0,
+        "unknownComponents": 0
+      },
+      "generate": {
+        "totalUsd": null,
+        "knownSubtotalUsd": "9.111959",
+        "status": "PARTIAL",
+        "knownComponents": 2396,
+        "unknownComponents": 2
+      },
+      "evaluate": {
+        "totalUsd": "2.4037113",
+        "knownSubtotalUsd": "2.4037113",
+        "status": "KNOWN",
+        "knownComponents": 2396,
+        "unknownComponents": 0
+      },
+      "normalize": {
+        "totalUsd": "0.27240337",
+        "knownSubtotalUsd": "0.27240337",
+        "status": "KNOWN",
+        "knownComponents": 2392,
+        "unknownComponents": 0
+      },
+      "recommend": {
+        "totalUsd": null,
+        "knownSubtotalUsd": "2.3210845",
+        "status": "PARTIAL",
+        "knownComponents": 2388,
+        "unknownComponents": 1
+      },
+      "rewrite": {
+        "totalUsd": "0",
+        "knownSubtotalUsd": "0",
+        "status": "KNOWN",
+        "knownComponents": 0,
+        "unknownComponents": 0
+      },
+      "repair": {
+        "totalUsd": "0",
+        "knownSubtotalUsd": "0",
+        "status": "KNOWN",
+        "knownComponents": 0,
+        "unknownComponents": 0
+      },
+      "judge": {
+        "totalUsd": "0",
+        "knownSubtotalUsd": "0",
+        "status": "KNOWN",
+        "knownComponents": 0,
+        "unknownComponents": 0
+      }
+    },
+    "resources": {
+      "INFERENCE_HOSTING": {
+        "totalUsd": "0",
+        "knownSubtotalUsd": "0",
+        "status": "KNOWN",
+        "knownComponents": 0,
+        "unknownComponents": 0
+      },
+      "APP_HOSTING": {
+        "totalUsd": "0",
+        "knownSubtotalUsd": "0",
+        "status": "KNOWN",
+        "knownComponents": 0,
+        "unknownComponents": 0
+      },
+      "IDLE": {
+        "totalUsd": "0",
+        "knownSubtotalUsd": "0",
+        "status": "KNOWN",
+        "knownComponents": 0,
+        "unknownComponents": 0
+      },
+      "STARTUP": {
+        "totalUsd": "0",
+        "knownSubtotalUsd": "0",
+        "status": "KNOWN",
+        "knownComponents": 0,
+        "unknownComponents": 0
+      },
+      "WARMUP": {
+        "totalUsd": "0",
+        "knownSubtotalUsd": "0",
+        "status": "KNOWN",
+        "knownComponents": 0,
+        "unknownComponents": 0
+      }
+    },
+    "llmTokens": {
+      "inputTokens": {
+        "total": null,
+        "knownSubtotal": 5310322,
+        "missingCalls": 3
+      },
+      "cachedInputTokens": {
+        "total": null,
+        "knownSubtotal": 2990895,
+        "missingCalls": 3
+      },
+      "cacheWriteInputTokens": {
+        "total": null,
+        "knownSubtotal": 2094463,
+        "missingCalls": 3
+      },
+      "outputTokens": {
+        "total": null,
+        "knownSubtotal": 856377,
+        "missingCalls": 3
+      },
+      "reasoningTokens": {
+        "total": null,
+        "knownSubtotal": 213557,
+        "missingCalls": 3
+      },
+      "totalTokens": {
+        "total": null,
+        "knownSubtotal": 6166699,
+        "missingCalls": 3
+      }
+    },
+    "callCount": 2396,
+    "providerRetryCount": 0,
+    "schemaRetryCount": 0,
+    "hostedCallCount": 0,
+    "tariffEstimatedCallCount": 2393,
+    "providerReportedCallCount": 0,
+    "completelyPricedDirectCallCount": 2393
+  },
+  "budget": {
+    "knownBatchMicroUsd": 567017,
+    "knownCohortMicroUsd": 14110040,
+    "heldBatchMicroUsd": 0,
+    "heldCohortMicroUsd": 291746
+  },
+  "next": {
+    "kind": "COMPLETE"
+  },
+  "secondaryRetries": 2,
+  "newRetries": 0,
+  "unreconciled": [],
+  "hfAttemptCount": 76
+}

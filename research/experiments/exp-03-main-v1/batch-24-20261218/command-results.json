@@ -1,0 +1,95 @@
+{
+  "schemaVersion": "exp-03-batch-24-command-results-v1",
+  "prepare": {
+    "command": [
+      "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+      "--import",
+      "tsx",
+      "tools/exp-03-batch-24/cli.ts",
+      "prepare"
+    ],
+    "exitCode": 0,
+    "providerCalls": 0
+  },
+  "offlineCommands": "offline-command-results.json",
+  "commands": [
+    {
+      "name": "execute",
+      "command": [
+        "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+        "--import",
+        "tsx",
+        "tools/exp-03-batch-24/cli.ts",
+        "execute",
+        "--dispatch-paid"
+      ],
+      "startedAt": "2026-12-18T07:33:10.346771+00:00",
+      "completedAt": "2026-12-18T07:40:37.544095+00:00",
+      "exitCode": 0,
+      "stdout": "execute.stdout.log",
+      "stderr": "execute.stderr.log"
+    },
+    {
+      "name": "preflight-after",
+      "command": [
+        "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+        "--import",
+        "tsx",
+        "tools/exp-03-batch-24/cli.ts",
+        "preflight"
+      ],
+      "startedAt": "2026-12-18T07:40:58.431218+00:00",
+      "completedAt": "2026-12-18T07:41:04.400490+00:00",
+      "exitCode": 0,
+      "stdout": "preflight-after.json",
+      "stderr": "preflight-after.stderr.log"
+    },
+    {
+      "name": "preflight-before",
+      "command": [
+        "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+        "--import",
+        "tsx",
+        "tools/exp-03-batch-24/cli.ts",
+        "preflight"
+      ],
+      "startedAt": "2026-12-18T07:32:44.392978+00:00",
+      "completedAt": "2026-12-18T07:32:50.543946+00:00",
+      "exitCode": 0,
+      "stdout": "preflight-before.json",
+      "stderr": "preflight-before.stderr.log"
+    },
+    {
+      "name": "report",
+      "command": [
+        "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+        "--import",
+        "tsx",
+        "tools/exp-03-batch-24/cli.ts",
+        "report"
+      ],
+      "startedAt": "2026-12-18T07:40:41.596235+00:00",
+      "completedAt": "2026-12-18T07:40:49.739445+00:00",
+      "exitCode": 0,
+      "stdout": "report.stdout.log",
+      "stderr": "report.stderr.log"
+    }
+  ],
+  "finalize": {
+    "command": [
+      "python3",
+      "/tmp/exp03-batch24-finalize.py"
+    ],
+    "exitCode": 0,
+    "providerCalls": 0
+  },
+  "diffCheck": {
+    "command": [
+      "git",
+      "diff",
+      "--check"
+    ],
+    "exitCode": 0,
+    "providerCalls": 0
+  }
+}

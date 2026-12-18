@@ -1,0 +1,13 @@
+✔ batch 24 dispatches exactly 2301 through 2400 and rejects duplicate, skipped or out of range records (9.973341ms)
+✔ a durable BEGIN holds without redelivery and retains its full reservation (0.610869ms)
+✔ unknown remote outcome, unknown charge and over-reservation costs hold even on the final slot (2.264488ms)
+✔ known failures and timeouts stay primary outcomes without retries; unsolicited retries reject (0.329881ms)
+✔ reservation over cap and terminal without matching BEGIN cannot enter the journal state (0.800284ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 25.128454
