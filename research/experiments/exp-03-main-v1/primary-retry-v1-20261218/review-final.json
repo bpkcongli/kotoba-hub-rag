@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "exp-03-primary-retry-v1-final-output-review-v1",
+  "checkedAt": "2026-12-18T08:32:11.512216+00:00",
+  "reviewer": "/root/review_primary_retry",
+  "reviewType": "INDEPENDENT_AI_AGENT_READ_ONLY_NOT_HUMAN_VALIDATION",
+  "findings": [],
+  "conclusion": "NO_FINDINGS",
+  "verified": [
+    "Entire batch24 evidence and external binding hashes verified",
+    "3798 protected binding hashes verified",
+    "originalPrimary and historicalSecondaryRetries exact preserved",
+    "Journal replay and projectPrimary reproduce actual amended primary",
+    "aggregateAccounting reproduces combined accounting aggregate",
+    "2333 successful/67 POST_VALIDATION_FAILED operations;1733 successful/67 failed parents",
+    "Nine exact history rows selected new terminal unconditionally",
+    "Nine actual HTTP200 terminal SUCCESS traceComplete VALID results;no false success reclassification",
+    "Nine new OpenAI calls/seven HF;OpenAI subtotal USD0.11064055",
+    "All2405 OpenAI calls retained;three unknown charges;known subtotal USD14.21979872",
+    "Financial commitment14512430 microUSD",
+    "Amendment doc accurately discloses post-main selection and retained first-attempt results"
+  ],
+  "limitations": [
+    "Final evidence seal not yet created at review time"
+  ],
+  "providerCalls": 0,
+  "humanValidation": false
+}

@@ -1,0 +1,16 @@
+✔ selects the authorized retry as primary for all terminal outcomes and preserves originals (529.80398ms)
+✔ keeps scheduled IDs and parent identity while using the actual selected request IDs (108.833273ms)
+✔ rejects unauthorized positions, duplicate retries, incorrect retry namespace and retry ordinal (51.781557ms)
+✔ only original TIMEOUT or approved technical FAILED can be replaced (306.369134ms)
+✔ technical FAILED classification is opt-in and retains the actual service result (82.869273ms)
+✔ POST_VALIDATION_FAILED stays FAILED in both views, including untouched original failures (82.476266ms)
+✔ missing or malformed wire error codes remain technical errors without changing result bodies (196.786517ms)
+✔ shared parent is recomputed from both selected children and retains TIMEOUT when one still times out (103.491331ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1475.510536

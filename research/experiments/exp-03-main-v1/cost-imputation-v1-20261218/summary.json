@@ -1,0 +1,94 @@
+{
+  "schemaVersion": "exp-03-cost-imputation-v1-summary-v1",
+  "costAnalysisVersion": "exp-03-cost-imputation-v1",
+  "primaryAnalysisVersion": "exp-03-amended-primary-v1",
+  "postMainCostAnalysisAmendment": true,
+  "sourceReport": "research/experiments/exp-03-main-v1/primary-retry-v1-20261218/report.json",
+  "recordedOpenaiCost": {
+    "totalUsd": null,
+    "knownSubtotalUsd": "14.21979872",
+    "status": "PARTIAL",
+    "knownComponents": 9608,
+    "unknownComponents": 3
+  },
+  "openaiCost": {
+    "currency": "USD",
+    "status": "ESTIMATED_WITH_IMPUTATION",
+    "totalUsd": "14.302339702814",
+    "knownSubtotalUsd": "14.21979872",
+    "imputedSubtotalUsd": "0.082540982814",
+    "callCount": 2405,
+    "knownCostCallCount": 2402,
+    "imputedCallCount": 3,
+    "remainingUnimputedCallCount": 0,
+    "actualUnknownCallCount": 3
+  },
+  "meanReference": {
+    "numeratorKnownCostUsd": "14.21979872",
+    "denominatorCallCount": 2402,
+    "meanCostUsd": "0.005919982814",
+    "includesImputedValues": false,
+    "population": "ALL_OBSERVED_COST_OPENAI_ONLINE_CALLS_INCLUDING_RETRIES"
+  },
+  "imputations": [
+    {
+      "position": 229,
+      "originalBatch": 3,
+      "positionWithinBatch": 29,
+      "attemptRole": "ORIGINAL",
+      "executionId": "ee01622b-7fd4-4898-838e-be1d471b2bb8",
+      "requestId": "56555a8a-f7e0-4eeb-8a57-40c1a1397783",
+      "attemptId": "c632defe-f3eb-4332-b4c0-7e31a6c3fa83",
+      "recordedCostUsd": null,
+      "imputedCostUsd": "0.0383105",
+      "method": "LAST_SUCCESS_SAME_OPERATION",
+      "referenceAttemptId": "385fe827-9a9e-493e-ac90-af69e90dfcb3",
+      "referenceRequestId": "37dc77b0-063e-5c49-a801-590f4a105228"
+    },
+    {
+      "position": 229,
+      "originalBatch": 3,
+      "positionWithinBatch": 29,
+      "attemptRole": "HISTORICAL_RETRY_1",
+      "executionId": "960fcb3a-ba39-462a-afe2-8b9dbe4ead30",
+      "requestId": "f8ab2474-13ac-5a0b-aed4-d040b200edc3",
+      "attemptId": "fd81d8c8-03e5-486c-83dd-9e46ba4ea7f8",
+      "recordedCostUsd": null,
+      "imputedCostUsd": "0.0383105",
+      "method": "LAST_SUCCESS_SAME_OPERATION",
+      "referenceAttemptId": "385fe827-9a9e-493e-ac90-af69e90dfcb3",
+      "referenceRequestId": "37dc77b0-063e-5c49-a801-590f4a105228"
+    },
+    {
+      "position": 1887,
+      "originalBatch": 19,
+      "positionWithinBatch": 87,
+      "attemptRole": "ORIGINAL",
+      "executionId": "e52b0d87-49cb-4973-a597-6dedde18fdd1",
+      "requestId": "8872fed0-bba1-43dc-89e5-2a357a9cc88d",
+      "attemptId": "ba542cc5-fb75-47ae-954c-b1321174dddb",
+      "recordedCostUsd": null,
+      "imputedCostUsd": "0.005919982814",
+      "method": "MEAN_KNOWN_OPENAI_ONLINE_CALLS",
+      "referenceAttemptId": null,
+      "referenceRequestId": null
+    }
+  ],
+  "amendedOperationOutcomes": {
+    "DOMAIN_VALID_SUCCESS": 2333,
+    "FAILED": 67
+  },
+  "amendedParentOutcomes": {
+    "DOMAIN_VALID_SUCCESS": 1733,
+    "FAILED": 67
+  },
+  "historicalBudgetUnchanged": {
+    "knownBatchMicroUsd": 110644,
+    "knownCohortMicroUsd": 14220684,
+    "heldBatchMicroUsd": 0,
+    "heldCohortMicroUsd": 291746
+  },
+  "hfCostsImputed": false,
+  "usageImputed": false,
+  "providerCalls": 0
+}

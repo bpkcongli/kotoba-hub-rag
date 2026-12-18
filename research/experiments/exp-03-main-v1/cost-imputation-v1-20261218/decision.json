@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "exp-03-cost-imputation-v1-decision-v1",
+  "authorizedDate": "2026-12-18",
+  "instructionVerbatim": "Posisi 229 dari batch 3 sebelumnya sudah berhasil di-retry, apakah kamu tidak mencatat biayanya? Gunakan biaya dari attempt terakhir yang berhasil. Untuk posisi 1887 dari batch 87, gunakan mean dari biaya inference OpenAI",
+  "positionClarification": "1887 = batch 19, posisi dalam batch 87",
+  "scope": "ESTIMATE_ALL_THREE_HISTORICAL_UNKNOWN_OPENAI_CALLS",
+  "position229": "Use latest successful same-operation call cost for each of two unknown historical calls; latest successful call remains counted once separately",
+  "position1887": "Arithmetic mean across 2402 observed-cost OpenAI ONLINE calls, including successful/failed/retry calls with known cost; exclude unknown and imputed values",
+  "meanPrecisionUsd": "0.000000000001",
+  "meanRounding": "ROUND_HALF_EVEN",
+  "recordedUsageAndCostPreserved": true,
+  "historicalBudgetReservationsPreserved": true,
+  "postMainCostAnalysisAmendment": true,
+  "providerCalls": 0
+}

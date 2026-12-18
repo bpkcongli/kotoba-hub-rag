@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "exp-03-cost-imputation-v1-evidence-v1",
+  "createdAt": "2026-12-18T09:00:18.215012+00:00",
+  "files": {
+    "build-evidence.py": "dc3ef23f7b60a04ccb42d00d843617ccd3c5b99c8acbdffbc0712eea45828471",
+    "decision.json": "75eb56f53999de5bbbee45399dbb925f286aaccc52b01c62688e6c8da92ebb2e",
+    "summary.json": "804df4b74e10b5a8f54dac4f9dc6e37d69a8220fd7b5381a78475d13665d8c14",
+    "verification.json": "6cdaea694196d756c4676c7a940f0d73e8d03c99d68a3c4a553542c553816e42"
+  },
+  "externalBindings": {
+    "docs/research/EXP-03-cost-imputation-v1.md": "063cfe58250e63016951b0679621743538408b4b7bc91fd5171ff540f8088fb9"
+  },
+  "sourceEvidenceManifest": "research/experiments/exp-03-main-v1/primary-retry-v1-20261218/evidence-manifest.json",
+  "sourceEvidenceManifestSha256": "ead3a5186e635cfe142f6c2405203e9992eeb7530e1a4025b7f60cc58207e616",
+  "status": "COST_IMPUTATION_COMPLETE"
+}

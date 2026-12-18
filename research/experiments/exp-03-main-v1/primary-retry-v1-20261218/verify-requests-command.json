@@ -1,0 +1,13 @@
+{
+  "name": "verify-requests",
+  "command": [
+    "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+    "--import",
+    "tsx",
+    "research/experiments/exp-03-main-v1/primary-retry-v1-20261218/verify-requests.mts"
+  ],
+  "startedAt": "2026-12-18T08:30:12.975787+00:00",
+  "completedAt": "2026-12-18T08:30:15.878482+00:00",
+  "exitCode": 0,
+  "providerCalls": 0
+}

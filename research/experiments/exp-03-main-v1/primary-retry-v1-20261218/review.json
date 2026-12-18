@@ -1,0 +1,34 @@
+{
+  "schemaVersion": "exp-03-primary-retry-v1-readonly-review-v1",
+  "reviewer": "/root/review_primary_retry",
+  "reviewType": "INDEPENDENT_AI_AGENT_READ_ONLY_NOT_HUMAN_VALIDATION",
+  "findings": [],
+  "conclusion": "NO_BLOCKING_CORRECTNESS_DEFECT_FOUND",
+  "scope": [
+    "cli.ts",
+    "state.ts",
+    "projection.ts",
+    "live.ts",
+    "tests",
+    "imported request/journal/transport/accounting"
+  ],
+  "verified": [
+    "Nine exact authorized positions; maximum one new retry each",
+    "Durable BEGIN before dispatch; immutable started prevents segment redelivery",
+    "HOLD pending/UNKNOWN/unknown OpenAI/new charge over reservation",
+    "Unconditional amended primary selection; immutable original and two historical secondary retries",
+    "Actual nine requests equal frozen requests after normalizing envelope and payload request IDs",
+    "Combined all-attempt accounting and retained unknown reservations; original batch/segment/cohort guards",
+    "TECHNICAL_ERROR non-success preserving raw FAILED service outcome"
+  ],
+  "offlineChecks": [
+    "Typecheck passed",
+    "State/projection/live tests passed",
+    "Synthetic all-success projection on actual batch24 report matched expected counts; this is not provider output"
+  ],
+  "limitations": [
+    "No provider/network/preflight/paid dispatch performed by reviewer",
+    "Final output/ledger/document/seal not reviewed by this reviewer"
+  ],
+  "providerCalls": 0
+}

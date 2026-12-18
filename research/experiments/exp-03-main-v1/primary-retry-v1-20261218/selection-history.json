@@ -1,0 +1,2117 @@
+[
+  {
+    "position": 201,
+    "originalBatch": 3,
+    "positionWithinBatch": 1,
+    "caseId": "main-084",
+    "mode": "ADAPTIVE",
+    "operation": "recommend",
+    "repetition": 1,
+    "scheduledRequestId": "8b5737ce-4d42-4f05-8c22-4aca9d0a624e",
+    "requestId": "aa6c749c-3a43-50c3-abb8-800c60c9a7a5",
+    "status": "DOMAIN_VALID_SUCCESS",
+    "serviceOutcome": "DOMAIN_VALID_SUCCESS",
+    "errorCode": null,
+    "originalStatus": "FAILED",
+    "originalResult": {
+      "outcome": "FAILED",
+      "charges": {
+        "openai": 0,
+        "hf": null,
+        "judge": 0,
+        "other": null
+      },
+      "body": {
+        "httpStatus": 502,
+        "response": {
+          "schemaVersion": "1",
+          "requestId": "8b5737ce-4d42-4f05-8c22-4aca9d0a624e",
+          "executionId": "ecbfb9c7-4345-49bc-8f1f-0f7f37356131",
+          "mode": "ADAPTIVE",
+          "error": {
+            "code": "INFERENCE_FAILED",
+            "message": "INFERENCE_FAILED",
+            "retryable": true
+          },
+          "meta": {
+            "traceId": "b6a2e73b-676a-4b4d-96ec-7af7dc1256c1"
+          }
+        }
+      }
+    },
+    "selectedResult": {
+      "outcome": "DOMAIN_VALID_SUCCESS",
+      "charges": {
+        "openai": 6777,
+        "hf": null,
+        "judge": 0,
+        "other": null
+      },
+      "body": {
+        "httpStatus": 200,
+        "response": {
+          "schemaVersion": "1",
+          "requestId": "aa6c749c-3a43-50c3-abb8-800c60c9a7a5",
+          "executionId": "52c957c4-0fcb-48ad-9df7-4de13dc2b309",
+          "mode": "ADAPTIVE",
+          "data": {
+            "recommendedTrackSlug": "jlpt-n5-foundation",
+            "recommendedUnitSlug": "n5-time-counting-and-schedules",
+            "nextLessonSlug": "before-after-and-status-checks",
+            "targetSkillCodes": [
+              "n5_before_mae_ni"
+            ],
+            "difficultyBand": "STRETCH",
+            "allowedQuestionTypes": [
+              "SHORT_FREE_RESPONSE",
+              "SLOT_FILL",
+              "ARRANGE_TOKEN",
+              "FREE_RESPONSE"
+            ]
+          },
+          "meta": {
+            "traceId": "979d0c2f-b010-41ff-8b54-09a1211304ea",
+            "corpusVersion": "uc-02-rubric-v3",
+            "path": "FAST",
+            "sources": [
+              {
+                "sourceId": "kotobahub:lesson-text:887bcb46-ceb7-527a-aee5-95987f90e563:EN",
+                "chunkId": "chunk_8c4eacc823b375ebee278b59909f54f1a4d19a7d9d17f337f864f934374aef6a"
+              },
+              {
+                "sourceId": "kotobahub:lesson-text:887bcb46-ceb7-527a-aee5-95987f90e563:ID",
+                "chunkId": "chunk_7db4b3f5643285a8c34346f124200abf70f371114a3b2826b89ad616c19d035a"
+              },
+              {
+                "sourceId": "kotobahub:lesson-text:887bcb46-ceb7-527a-aee5-95987f90e563:ID",
+                "chunkId": "chunk_2f245f3fa62d454f239552be4bad1c11ca28e15f880859fde07521e784096ecf"
+              }
+            ],
+            "durationMs": 5354.087106,
+            "usage": {
+              "inputTokens": 2308,
+              "cachedInputTokens": 0,
+              "outputTokens": 84,
+              "totalTokens": 2392
+            },
+            "cost": {
+              "currency": "USD",
+              "inferenceTotalUsd": 0.0067765,
+              "queryEmbeddingUsd": null,
+              "rerankUsd": 0,
+              "totalOnlineUsd": null,
+              "knownSubtotalUsd": 0.0067765,
+              "status": "PARTIAL"
+            },
+            "counters": {
+              "retrievalStageCount": 1,
+              "rewriteCallCount": 0,
+              "rerankCallCount": 0,
+              "providerRetryCount": 0,
+              "schemaRetryCount": 0,
+              "modelCallCount": 2
+            }
+          }
+        }
+      }
+    },
+    "absoluteOperationalAttemptOrdinal": 1,
+    "selectionPolicy": "NEW_TERMINAL_UNCONDITIONAL"
+  },
+  {
+    "position": 229,
+    "originalBatch": 3,
+    "positionWithinBatch": 29,
+    "caseId": "main-031",
+    "mode": "LLM_ONLY",
+    "operation": "generate",
+    "repetition": 1,
+    "scheduledRequestId": "56555a8a-f7e0-4eeb-8a57-40c1a1397783",
+    "requestId": "37dc77b0-063e-5c49-a801-590f4a105228",
+    "status": "DOMAIN_VALID_SUCCESS",
+    "serviceOutcome": "DOMAIN_VALID_SUCCESS",
+    "errorCode": null,
+    "originalStatus": "TIMEOUT",
+    "originalResult": {
+      "outcome": "TIMEOUT",
+      "charges": {
+        "openai": null,
+        "hf": 0,
+        "judge": 0,
+        "other": null
+      },
+      "body": {
+        "httpStatus": 504,
+        "response": {
+          "schemaVersion": "1",
+          "requestId": "56555a8a-f7e0-4eeb-8a57-40c1a1397783",
+          "executionId": "ee01622b-7fd4-4898-838e-be1d471b2bb8",
+          "mode": "LLM_ONLY",
+          "error": {
+            "code": "TIMEOUT",
+            "message": "TIMEOUT",
+            "retryable": true
+          },
+          "meta": {
+            "traceId": "b775844f-1db6-473a-b41e-530783581805"
+          }
+        }
+      }
+    },
+    "selectedResult": {
+      "outcome": "DOMAIN_VALID_SUCCESS",
+      "charges": {
+        "openai": 38311,
+        "hf": 0,
+        "judge": 0,
+        "other": null
+      },
+      "body": {
+        "httpStatus": 200,
+        "response": {
+          "schemaVersion": "1",
+          "requestId": "37dc77b0-063e-5c49-a801-590f4a105228",
+          "executionId": "4a2b5c0e-640a-4984-b00e-7595ac2b8893",
+          "mode": "LLM_ONLY",
+          "data": {
+            "questions": [
+              {
+                "skillCode": "n5_i_adjective_noun_modifier",
+                "difficultyBand": "STRETCH",
+                "questionType": "SHORT_FREE_RESPONSE",
+                "gradingStrategy": "DETERMINISTIC",
+                "promptPayload": {
+                  "schemaVersion": 1,
+                  "promptLanguage": "JA",
+                  "answerLanguage": "JA",
+                  "slotCount": 1,
+                  "sentenceTemplate": "これは ___ ほんです。",
+                  "blankInputMode": "ROMAJI_TO_KANA",
+                  "inputMethod": {
+                    "acceptsRomaji": true,
+                    "transformsTo": "KANA"
+                  }
+                },
+                "expectedAnswer": {
+                  "acceptedTextAnswers": [
+                    "おもしろい"
+                  ]
+                }
+              },
+              {
+                "skillCode": "n5_i_adjective_noun_modifier",
+                "difficultyBand": "STRETCH",
+                "questionType": "SHORT_FREE_RESPONSE",
+                "gradingStrategy": "DETERMINISTIC",
+                "promptPayload": {
+                  "schemaVersion": 1,
+                  "promptLanguage": "JA",
+                  "answerLanguage": "JA",
+                  "slotCount": 1,
+                  "sentenceTemplate": "わたしは ___ みちを あるきます。",
+                  "blankInputMode": "ROMAJI_TO_KANA",
+                  "inputMethod": {
+                    "acceptsRomaji": true,
+                    "transformsTo": "KANA"
+                  }
+                },
+                "expectedAnswer": {
+                  "acceptedTextAnswers": [
+                    "ながい"
+                  ]
+                }
+              },
+              {
+                "skillCode": "n5_i_adjective_noun_modifier",
+                "difficultyBand": "STRETCH",
+                "questionType": "SHORT_FREE_RESPONSE",
+                "gradingStrategy": "DETERMINISTIC",
+                "promptPayload": {
+                  "schemaVersion": 1,
+                  "promptLanguage": "JA",
+                  "answerLanguage": "JA",
+                  "slotCount": 1,
+                  "sentenceTemplate": "きのう、___ えいがを みました。",
+                  "blankInputMode": "ROMAJI_TO_KANA",
+                  "inputMethod": {
+                    "acceptsRomaji": true,
+                    "transformsTo": "KANA"
+                  }
+                },
+                "expectedAnswer": {
+                  "acceptedTextAnswers": [
+                    "かなしい"
+                  ]
+                }
+              },
+              {
+                "skillCode": "n5_i_adjective_noun_modifier",
+                "difficultyBand": "STRETCH",
+                "questionType": "SHORT_FREE_RESPONSE",
+                "gradingStrategy": "DETERMINISTIC",
+                "promptPayload": {
+                  "schemaVersion": 1,
+                  "promptLanguage": "JA",
+                  "answerLanguage": "JA",
+                  "slotCount": 1,
+                  "sentenceTemplate": "これは ___ りょうりです。",
+                  "blankInputMode": "ROMAJI_TO_KANA",
+                  "inputMethod": {
+                    "acceptsRomaji": true,
+                    "transformsTo": "KANA"
+                  }
+                },
+                "expectedAnswer": {
+                  "acceptedTextAnswers": [
+                    "からい"
+                  ]
+                }
+              },
+              {
+                "skillCode": "n5_i_adjective_noun_modifier",
+                "difficultyBand": "STRETCH",
+                "questionType": "SHORT_FREE_RESPONSE",
+                "gradingStrategy": "DETERMINISTIC",
+                "promptPayload": {
+                  "schemaVersion": 1,
+                  "promptLanguage": "JA",
+                  "answerLanguage": "JA",
+                  "slotCount": 1,
+                  "sentenceTemplate": "あの ___ いぬは わたしの ペットです。",
+                  "blankInputMode": "ROMAJI_TO_KANA",
+                  "inputMethod": {
+                    "acceptsRomaji": true,
+                    "transformsTo": "KANA"
+                  }
+                },
+                "expectedAnswer": {
+                  "acceptedTextAnswers": [
+                    "ちいさい"
+                  ]
+                }
+              },
+              {
+                "skillCode": "n5_i_adjective_noun_modifier",
+                "difficultyBand": "STRETCH",
+                "questionType": "SHORT_FREE_RESPONSE",
+                "gradingStrategy": "DETERMINISTIC",
+                "promptPayload": {
+                  "schemaVersion": 1,
+                  "promptLanguage": "JA",
+                  "answerLanguage": "JA",
+                  "slotCount": 1,
+                  "sentenceTemplate": "___ かばんを かいました。",
+                  "blankInputMode": "ROMAJI_TO_KANA",
+                  "inputMethod": {
+                    "acceptsRomaji": true,
+                    "transformsTo": "KANA"
+                  }
+                },
+                "expectedAnswer": {
+                  "acceptedTextAnswers": [
+                    "あたらしい"
+                  ]
+                }
+              },
+              {
+                "skillCode": "n5_i_adjective_noun_modifier",
+                "difficultyBand": "STRETCH",
+                "questionType": "SHORT_FREE_RESPONSE",
+                "gradingStrategy": "DETERMINISTIC",
+                "promptPayload": {
+                  "schemaVersion": 1,
+                  "promptLanguage": "JA",
+                  "answerLanguage": "JA",
+                  "slotCount": 1,
+                  "sentenceTemplate": "これは ___ しゅくだいです。",
+                  "blankInputMode": "ROMAJI_TO_KANA",
+                  "inputMethod": {
+                    "acceptsRomaji": true,
+                    "transformsTo": "KANA"
+                  }
+                },
+                "expectedAnswer": {
+                  "acceptedTextAnswers": [
+                    "むずかしい"
+                  ]
+                }
+              },
+              {
+                "skillCode": "n5_i_adjective_noun_modifier",
+                "difficultyBand": "STRETCH",
+                "questionType": "SHORT_FREE_RESPONSE",
+                "gradingStrategy": "DETERMINISTIC",
+                "promptPayload": {
+                  "schemaVersion": 1,
+                  "promptLanguage": "JA",
+                  "answerLanguage": "JA",
+                  "slotCount": 1,
+                  "sentenceTemplate": "わたしは ___ コーヒーが すきです。",
+                  "blankInputMode": "ROMAJI_TO_KANA",
+                  "inputMethod": {
+                    "acceptsRomaji": true,
+                    "transformsTo": "KANA"
+                  }
+                },
+                "expectedAnswer": {
+                  "acceptedTextAnswers": [
+                    "あつい"
+                  ]
+                }
+              },
+              {
+                "skillCode": "n5_i_adjective_noun_modifier",
+                "difficultyBand": "STRETCH",
+                "questionType": "SLOT_FILL",
+                "gradingStrategy": "DETERMINISTIC",
+                "promptPayload": {
+                  "schemaVersion": 1,
+                  "promptLanguage": "JA",
+                  "optionLanguage": "JA",
+                  "slotCount": 1,
+                  "sentenceTemplate": "これは ___ へやです。",
+                  "options": [
+                    {
+                      "id": "a",
+                      "label": "ひろい"
+                    },
+                    {
+                      "id": "b",
+                      "label": "ひろく"
+                    },
+                    {
+                      "id": "c",
+                      "label": "ひろいです"
+                    },
+                    {
+                      "id": "d",
+                      "label": "ひろくて"
+                    }
+                  ]
+                },
+                "expectedAnswer": {
+                  "correctOptionId": "a"
+                }
+              },
+              {
+                "skillCode": "n5_i_adjective_noun_modifier",
+                "difficultyBand": "STRETCH",
+                "questionType": "SLOT_FILL",
+                "gradingStrategy": "DETERMINISTIC",
+                "promptPayload": {
+                  "schemaVersion": 1,
+                  "promptLanguage": "JA",
+                  "optionLanguage": "JA",
+                  "slotCount": 1,
+                  "sentenceTemplate": "___ くるまで いきます。",
+                  "options": [
+                    {
+                      "id": "a",
+                      "label": "はやい"
+                    },
+                    {
+                      "id": "b",
+                      "label": "はやく"
+                    },
+                    {
+                      "id": "c",
+                      "label": "はやいです"
+                    },
+                    {
+                      "id": "d",
+                      "label": "はやかった"
+                    }
+                  ]
+                },
+                "expectedAnswer": {
+                  "correctOptionId": "a"
+                }
+              },
+              {
+                "skillCode": "n5_i_adjective_noun_modifier",
+                "difficultyBand": "STRETCH",
+                "questionType": "ARRANGE_TOKEN",
+                "gradingStrategy": "DETERMINISTIC",
+                "promptPayload": {
+                  "schemaVersion": 1,
+                  "promptLanguage": "ID",
+                  "answerLanguage": "JA",
+                  "direction": "ID_TO_JA",
+                  "sourceSentence": "Saya membeli sepatu yang murah.",
+                  "arrangeTokens": [
+                    {
+                      "id": "t1",
+                      "label": "わたしは"
+                    },
+                    {
+                      "id": "t2",
+                      "label": "やすい"
+                    },
+                    {
+                      "id": "t3",
+                      "label": "くつを"
+                    },
+                    {
+                      "id": "t4",
+                      "label": "かいました"
+                    }
+                  ]
+                },
+                "expectedAnswer": {
+                  "acceptedTokenOrders": [
+                    [
+                      "t1",
+                      "t2",
+                      "t3",
+                      "t4"
+                    ]
+                  ]
+                }
+              },
+              {
+                "skillCode": "n5_i_adjective_noun_modifier",
+                "difficultyBand": "STRETCH",
+                "questionType": "FREE_RESPONSE",
+                "gradingStrategy": "AI",
+                "promptPayload": {
+                  "schemaVersion": 1,
+                  "promptLanguage": "ID",
+                  "answerLanguage": "JA",
+                  "sourceSentence": "Saya tinggal di rumah tua.",
+                  "inputMethod": {
+                    "acceptsRomaji": true,
+                    "transformsTo": "KANA"
+                  }
+                },
+                "expectedAnswer": {
+                  "referenceAnswer": "わたしは ふるい いえに すんでいます。"
+                }
+              },
+              {
+                "skillCode": "n5_na_adjective_predicate",
+                "difficultyBand": "STRETCH",
+                "questionType": "SHORT_FREE_RESPONSE",
+                "gradingStrategy": "DETERMINISTIC",
+                "promptPayload": {
+                  "schemaVersion": 1,
+                  "promptLanguage": "JA",
+                  "answerLanguage": "JA",
+                  "slotCount": 1,
+                  "sentenceTemplate": "この まちは ___ です。",
+                  "blankInputMode": "ROMAJI_TO_KANA",
+                  "inputMethod": {
+                    "acceptsRomaji": true,
+                    "transformsTo": "KANA"
+                  }
+                },
+                "expectedAnswer": {
+                  "acceptedTextAnswers": [
+                    "しずか"
+                  ]
+                }
+              },
+              {
+                "skillCode": "n5_na_adjective_predicate",
+                "difficultyBand": "STRETCH",
+                "questionType": "SHORT_FREE_RESPONSE",
+                "gradingStrategy": "DETERMINISTIC",
+                "promptPayload": {
+                  "schemaVersion": 1,
+                  "promptLanguage": "JA",
+                  "answerLanguage": "JA",
+                  "slotCount": 1,
+                  "sentenceTemplate": "この へやは ___ です。",
+                  "blankInputMode": "ROMAJI_TO_KANA",
+                  "inputMethod": {
+                    "acceptsRomaji": true,
+                    "transformsTo": "KANA"
+                  }
+                },
+                "expectedAnswer": {
+                  "acceptedTextAnswers": [
+                    "きれい"
+                  ]
+                }
+              },
+              {
+                "skillCode": "n5_na_adjective_predicate",
+                "difficultyBand": "STRETCH",
+                "questionType": "SLOT_FILL",
+                "gradingStrategy": "DETERMINISTIC",
+                "promptPayload": {
+                  "schemaVersion": 1,
+                  "promptLanguage": "JA",
+                  "optionLanguage": "JA",
+                  "slotCount": 1,
+                  "sentenceTemplate": "この しごとは ___ です。",
+                  "options": [
+                    {
+                      "id": "a",
+                      "label": "たいへん"
+                    },
+                    {
+                      "id": "b",
+                      "label": "たいへんな"
+                    },
+                    {
+                      "id": "c",
+                      "label": "たいへんに"
+                    },
+                    {
+                      "id": "d",
+                      "label": "たいへんです"
+                    }
+                  ]
+                },
+                "expectedAnswer": {
+                  "correctOptionId": "a"
+                }
+              },
+              {
+                "skillCode": "n5_na_adjective_predicate",
+                "difficultyBand": "STRETCH",
+                "questionType": "SLOT_FILL",
+                "gradingStrategy": "DETERMINISTIC",
+                "promptPayload": {
+                  "schemaVersion": 1,
+                  "promptLanguage": "JA",
+                  "optionLanguage": "JA",
+                  "slotCount": 1,
+                  "sentenceTemplate": "あの ひとは ___ です。",
+                  "options": [
+                    {
+                      "id": "a",
+                      "label": "しんせつ"
+                    },
+                    {
+                      "id": "b",
+                      "label": "しんせつな"
+                    },
+                    {
+                      "id": "c",
+                      "label": "しんせつに"
+                    },
+                    {
+                      "id": "d",
+                      "label": "しんせつだ"
+                    }
+                  ]
+                },
+                "expectedAnswer": {
+                  "correctOptionId": "a"
+                }
+              },
+              {
+                "skillCode": "n5_na_adjective_predicate",
+                "difficultyBand": "STRETCH",
+                "questionType": "ARRANGE_TOKEN",
+                "gradingStrategy": "DETERMINISTIC",
+                "promptPayload": {
+                  "schemaVersion": 1,
+                  "promptLanguage": "ID",
+                  "answerLanguage": "JA",
+                  "direction": "ID_TO_JA",
+                  "sourceSentence": "Kota ini ramai.",
+                  "arrangeTokens": [
+                    {
+                      "id": "t1",
+                      "label": "この"
+                    },
+                    {
+                      "id": "t2",
+                      "label": "まちは"
+                    },
+                    {
+                      "id": "t3",
+                      "label": "にぎやか"
+                    },
+                    {
+                      "id": "t4",
+                      "label": "です"
+                    }
+                  ]
+                },
+                "expectedAnswer": {
+                  "acceptedTokenOrders": [
+                    [
+                      "t1",
+                      "t2",
+                      "t3",
+                      "t4"
+                    ]
+                  ]
+                }
+              },
+              {
+                "skillCode": "n5_na_adjective_predicate",
+                "difficultyBand": "STRETCH",
+                "questionType": "FREE_RESPONSE",
+                "gradingStrategy": "AI",
+                "promptPayload": {
+                  "schemaVersion": 1,
+                  "promptLanguage": "ID",
+                  "answerLanguage": "JA",
+                  "sourceSentence": "Perpustakaan itu tenang.",
+                  "inputMethod": {
+                    "acceptsRomaji": true,
+                    "transformsTo": "KANA"
+                  }
+                },
+                "expectedAnswer": {
+                  "referenceAnswer": "あの としょかんは しずかです。"
+                }
+              },
+              {
+                "skillCode": "n5_i_adjective_noun_modifier",
+                "difficultyBand": "STRETCH",
+                "questionType": "ARRANGE_TOKEN",
+                "gradingStrategy": "DETERMINISTIC",
+                "promptPayload": {
+                  "schemaVersion": 1,
+                  "promptLanguage": "ID",
+                  "answerLanguage": "JA",
+                  "direction": "ID_TO_JA",
+                  "sourceSentence": "Itu adalah restoran yang enak.",
+                  "arrangeTokens": [
+                    {
+                      "id": "t1",
+                      "label": "あれは"
+                    },
+                    {
+                      "id": "t2",
+                      "label": "おいしい"
+                    },
+                    {
+                      "id": "t3",
+                      "label": "レストラン"
+                    },
+                    {
+                      "id": "t4",
+                      "label": "です"
+                    }
+                  ]
+                },
+                "expectedAnswer": {
+                  "acceptedTokenOrders": [
+                    [
+                      "t1",
+                      "t2",
+                      "t3",
+                      "t4"
+                    ]
+                  ]
+                }
+              },
+              {
+                "skillCode": "n5_na_adjective_predicate",
+                "difficultyBand": "STRETCH",
+                "questionType": "FREE_RESPONSE",
+                "gradingStrategy": "AI",
+                "promptPayload": {
+                  "schemaVersion": 1,
+                  "promptLanguage": "ID",
+                  "answerLanguage": "JA",
+                  "sourceSentence": "Kamar saya nyaman.",
+                  "inputMethod": {
+                    "acceptsRomaji": true,
+                    "transformsTo": "KANA"
+                  }
+                },
+                "expectedAnswer": {
+                  "referenceAnswer": "わたしの へやは べんりです。"
+                }
+              }
+            ]
+          },
+          "meta": {
+            "traceId": "04058a51-a797-4ee5-be32-e5e97657c90f",
+            "corpusVersion": "uc-02-rubric-v3",
+            "path": "LLM_ONLY",
+            "sources": [],
+            "durationMs": 22824.361329,
+            "usage": {
+              "inputTokens": 1448,
+              "cachedInputTokens": 0,
+              "outputTokens": 2891,
+              "totalTokens": 4339
+            },
+            "cost": {
+              "currency": "USD",
+              "inferenceTotalUsd": 0.0383105,
+              "queryEmbeddingUsd": 0,
+              "rerankUsd": 0,
+              "totalOnlineUsd": 0.0383105,
+              "knownSubtotalUsd": 0.0383105,
+              "status": "KNOWN"
+            },
+            "counters": {
+              "retrievalStageCount": 0,
+              "rewriteCallCount": 0,
+              "rerankCallCount": 0,
+              "providerRetryCount": 0,
+              "schemaRetryCount": 0,
+              "modelCallCount": 1
+            }
+          }
+        }
+      }
+    },
+    "absoluteOperationalAttemptOrdinal": 2,
+    "selectionPolicy": "NEW_TERMINAL_UNCONDITIONAL"
+  },
+  {
+    "position": 247,
+    "originalBatch": 3,
+    "positionWithinBatch": 47,
+    "caseId": "main-040",
+    "mode": "LLM_ONLY",
+    "operation": "generate",
+    "repetition": 1,
+    "scheduledRequestId": "0499dc20-ae58-4158-8080-65aab049fbc9",
+    "requestId": "83f26baf-944b-5815-ab07-d700da53684a",
+    "status": "DOMAIN_VALID_SUCCESS",
+    "serviceOutcome": "DOMAIN_VALID_SUCCESS",
+    "errorCode": null,
+    "originalStatus": "FAILED",
+    "originalResult": {
+      "outcome": "FAILED",
+      "charges": {
+        "openai": 50329,
+        "hf": 0,
+        "judge": 0,
+        "other": null
+      },
+      "body": {
+        "httpStatus": 502,
+        "response": {
+          "schemaVersion": "1",
+          "requestId": "0499dc20-ae58-4158-8080-65aab049fbc9",
+          "executionId": "e9bbfb80-e0a1-4ef8-a4ac-1d170c71790b",
+          "mode": "LLM_ONLY",
+          "error": {
+            "code": "PROVIDER_FAILED",
+            "message": "PROVIDER_FAILED",
+            "retryable": true
+          },
+          "meta": {
+            "traceId": "1dc42da5-f7b9-43f1-b5b8-9e55c0e2b1b8"
+          }
+        }
+      }
+    },
+    "selectedResult": {
+      "outcome": "DOMAIN_VALID_SUCCESS",
+      "charges": {
+        "openai": 38053,
+        "hf": 0,
+        "judge": 0,
+        "other": null
+      },
+      "body": {
+        "httpStatus": 200,
+        "response": {
+          "schemaVersion": "1",
+          "requestId": "83f26baf-944b-5815-ab07-d700da53684a",
+          "executionId": "c119be7e-83fe-4bc4-89a7-b75f4de8619b",
+          "mode": "LLM_ONLY",
+          "data": {
+            "questions": [
+              {
+                "skillCode": "n4_nakereba_naranai",
+                "difficultyBand": "STRETCH",
+                "questionType": "SHORT_FREE_RESPONSE",
+                "gradingStrategy": "DETERMINISTIC",
+                "promptPayload": {
+                  "schemaVersion": 1,
+                  "promptLanguage": "JA",
+                  "answerLanguage": "JA",
+                  "slotCount": 1,
+                  "sentenceTemplate": "海外旅行の前に、パスポートを ___ なりません。",
+                  "blankInputMode": "ROMAJI_TO_KANA",
+                  "inputMethod": {
+                    "acceptsRomaji": true,
+                    "transformsTo": "KANA"
+                  }
+                },
+                "expectedAnswer": {
+                  "acceptedTextAnswers": [
+                    "じゅんびしなければ"
+                  ]
+                }
+              },
+              {
+                "skillCode": "n4_nakereba_naranai",
+                "difficultyBand": "STRETCH",
+                "questionType": "SHORT_FREE_RESPONSE",
+                "gradingStrategy": "DETERMINISTIC",
+                "promptPayload": {
+                  "schemaVersion": 1,
+                  "promptLanguage": "JA",
+                  "answerLanguage": "JA",
+                  "slotCount": 1,
+                  "sentenceTemplate": "申込書は金曜日までに ___ なりません。",
+                  "blankInputMode": "ROMAJI_TO_KANA",
+                  "inputMethod": {
+                    "acceptsRomaji": true,
+                    "transformsTo": "KANA"
+                  }
+                },
+                "expectedAnswer": {
+                  "acceptedTextAnswers": [
+                    "ていしゅつしなければ"
+                  ]
+                }
+              },
+              {
+                "skillCode": "n4_nakereba_naranai",
+                "difficultyBand": "STRETCH",
+                "questionType": "SHORT_FREE_RESPONSE",
+                "gradingStrategy": "DETERMINISTIC",
+                "promptPayload": {
+                  "schemaVersion": 1,
+                  "promptLanguage": "JA",
+                  "answerLanguage": "JA",
+                  "slotCount": 1,
+                  "sentenceTemplate": "この薬は、食後に ___ なりません。",
+                  "blankInputMode": "ROMAJI_TO_KANA",
+                  "inputMethod": {
+                    "acceptsRomaji": true,
+                    "transformsTo": "KANA"
+                  }
+                },
+                "expectedAnswer": {
+                  "acceptedTextAnswers": [
+                    "のまなければ"
+                  ]
+                }
+              },
+              {
+                "skillCode": "n4_nakereba_naranai",
+                "difficultyBand": "STRETCH",
+                "questionType": "SHORT_FREE_RESPONSE",
+                "gradingStrategy": "DETERMINISTIC",
+                "promptPayload": {
+                  "schemaVersion": 1,
+                  "promptLanguage": "JA",
+                  "answerLanguage": "JA",
+                  "slotCount": 1,
+                  "sentenceTemplate": "図書館の本は、来週までに ___ なりません。",
+                  "blankInputMode": "ROMAJI_TO_KANA",
+                  "inputMethod": {
+                    "acceptsRomaji": true,
+                    "transformsTo": "KANA"
+                  }
+                },
+                "expectedAnswer": {
+                  "acceptedTextAnswers": [
+                    "かえさなければ"
+                  ]
+                }
+              },
+              {
+                "skillCode": "n4_nakereba_naranai",
+                "difficultyBand": "STRETCH",
+                "questionType": "SHORT_FREE_RESPONSE",
+                "gradingStrategy": "DETERMINISTIC",
+                "promptPayload": {
+                  "schemaVersion": 1,
+                  "promptLanguage": "JA",
+                  "answerLanguage": "JA",
+                  "slotCount": 1,
+                  "sentenceTemplate": "会議に出る人は、名前を ___ なりません。",
+                  "blankInputMode": "ROMAJI_TO_KANA",
+                  "inputMethod": {
+                    "acceptsRomaji": true,
+                    "transformsTo": "KANA"
+                  }
+                },
+                "expectedAnswer": {
+                  "acceptedTextAnswers": [
+                    "かかなければ"
+                  ]
+                }
+              },
+              {
+                "skillCode": "n4_nakereba_naranai",
+                "difficultyBand": "STRETCH",
+                "questionType": "SHORT_FREE_RESPONSE",
+                "gradingStrategy": "DETERMINISTIC",
+                "promptPayload": {
+                  "schemaVersion": 1,
+                  "promptLanguage": "JA",
+                  "answerLanguage": "JA",
+                  "slotCount": 1,
+                  "sentenceTemplate": "飛行機に乗る前に、荷物を ___ なりません。",
+                  "blankInputMode": "ROMAJI_TO_KANA",
+                  "inputMethod": {
+                    "acceptsRomaji": true,
+                    "transformsTo": "KANA"
+                  }
+                },
+                "expectedAnswer": {
+                  "acceptedTextAnswers": [
+                    "あずけなければ"
+                  ]
+                }
+              },
+              {
+                "skillCode": "n4_nakereba_naranai",
+                "difficultyBand": "STRETCH",
+                "questionType": "SHORT_FREE_RESPONSE",
+                "gradingStrategy": "DETERMINISTIC",
+                "promptPayload": {
+                  "schemaVersion": 1,
+                  "promptLanguage": "JA",
+                  "answerLanguage": "JA",
+                  "slotCount": 1,
+                  "sentenceTemplate": "留学生は毎学期、授業料を ___ なりません。",
+                  "blankInputMode": "ROMAJI_TO_KANA",
+                  "inputMethod": {
+                    "acceptsRomaji": true,
+                    "transformsTo": "KANA"
+                  }
+                },
+                "expectedAnswer": {
+                  "acceptedTextAnswers": [
+                    "はらわなければ"
+                  ]
+                }
+              },
+              {
+                "skillCode": "n4_nakereba_naranai",
+                "difficultyBand": "STRETCH",
+                "questionType": "ARRANGE_TOKEN",
+                "gradingStrategy": "DETERMINISTIC",
+                "promptPayload": {
+                  "schemaVersion": 1,
+                  "promptLanguage": "EN",
+                  "answerLanguage": "JA",
+                  "direction": "EN_TO_JA",
+                  "sourceSentence": "You must submit the report by Friday.",
+                  "arrangeTokens": [
+                    {
+                      "id": "a",
+                      "label": "金曜日までに"
+                    },
+                    {
+                      "id": "b",
+                      "label": "レポートを"
+                    },
+                    {
+                      "id": "c",
+                      "label": "提出しなければ"
+                    },
+                    {
+                      "id": "d",
+                      "label": "なりません。"
+                    }
+                  ]
+                },
+                "expectedAnswer": {
+                  "acceptedTokenOrders": [
+                    [
+                      "a",
+                      "b",
+                      "c",
+                      "d"
+                    ]
+                  ]
+                }
+              },
+              {
+                "skillCode": "n4_nakereba_naranai",
+                "difficultyBand": "STRETCH",
+                "questionType": "ARRANGE_TOKEN",
+                "gradingStrategy": "DETERMINISTIC",
+                "promptPayload": {
+                  "schemaVersion": 1,
+                  "promptLanguage": "EN",
+                  "answerLanguage": "JA",
+                  "direction": "EN_TO_JA",
+                  "sourceSentence": "To enter this building, you must show your ID.",
+                  "arrangeTokens": [
+                    {
+                      "id": "a",
+                      "label": "この建物に"
+                    },
+                    {
+                      "id": "b",
+                      "label": "入るには、"
+                    },
+                    {
+                      "id": "c",
+                      "label": "身分証を"
+                    },
+                    {
+                      "id": "d",
+                      "label": "見せなければ"
+                    },
+                    {
+                      "id": "e",
+                      "label": "なりません。"
+                    }
+                  ]
+                },
+                "expectedAnswer": {
+                  "acceptedTokenOrders": [
+                    [
+                      "a",
+                      "b",
+                      "c",
+                      "d",
+                      "e"
+                    ]
+                  ]
+                }
+              },
+              {
+                "skillCode": "n4_nakereba_naranai",
+                "difficultyBand": "STRETCH",
+                "questionType": "ARRANGE_TOKEN",
+                "gradingStrategy": "DETERMINISTIC",
+                "promptPayload": {
+                  "schemaVersion": 1,
+                  "promptLanguage": "EN",
+                  "answerLanguage": "JA",
+                  "direction": "EN_TO_JA",
+                  "sourceSentence": "You must make a reservation before using the meeting room.",
+                  "arrangeTokens": [
+                    {
+                      "id": "a",
+                      "label": "会議室を"
+                    },
+                    {
+                      "id": "b",
+                      "label": "使う前に、"
+                    },
+                    {
+                      "id": "c",
+                      "label": "予約しなければ"
+                    },
+                    {
+                      "id": "d",
+                      "label": "なりません。"
+                    }
+                  ]
+                },
+                "expectedAnswer": {
+                  "acceptedTokenOrders": [
+                    [
+                      "a",
+                      "b",
+                      "c",
+                      "d"
+                    ]
+                  ]
+                }
+              },
+              {
+                "skillCode": "n4_nakereba_naranai",
+                "difficultyBand": "STRETCH",
+                "questionType": "FREE_RESPONSE",
+                "gradingStrategy": "AI",
+                "promptPayload": {
+                  "schemaVersion": 1,
+                  "promptLanguage": "EN",
+                  "answerLanguage": "JA",
+                  "sourceSentence": "You must turn off your mobile phone in the hospital.",
+                  "inputMethod": {
+                    "acceptsRomaji": true,
+                    "transformsTo": "KANA"
+                  }
+                },
+                "expectedAnswer": {
+                  "referenceAnswer": "病院では携帯電話の電源を切らなければなりません。"
+                }
+              },
+              {
+                "skillCode": "n4_nakereba_naranai",
+                "difficultyBand": "STRETCH",
+                "questionType": "FREE_RESPONSE",
+                "gradingStrategy": "AI",
+                "promptPayload": {
+                  "schemaVersion": 1,
+                  "promptLanguage": "EN",
+                  "answerLanguage": "JA",
+                  "sourceSentence": "All participants must register by tomorrow.",
+                  "inputMethod": {
+                    "acceptsRomaji": true,
+                    "transformsTo": "KANA"
+                  }
+                },
+                "expectedAnswer": {
+                  "referenceAnswer": "参加者は全員、明日までに登録しなければなりません。"
+                }
+              },
+              {
+                "skillCode": "n4_nakutemo_ii",
+                "difficultyBand": "STRETCH",
+                "questionType": "SHORT_FREE_RESPONSE",
+                "gradingStrategy": "DETERMINISTIC",
+                "promptPayload": {
+                  "schemaVersion": 1,
+                  "promptLanguage": "JA",
+                  "answerLanguage": "JA",
+                  "slotCount": 1,
+                  "sentenceTemplate": "この書類は今日出さ ___ いいです。明日でも大丈夫です。",
+                  "blankInputMode": "ROMAJI_TO_KANA",
+                  "inputMethod": {
+                    "acceptsRomaji": true,
+                    "transformsTo": "KANA"
+                  }
+                },
+                "expectedAnswer": {
+                  "acceptedTextAnswers": [
+                    "なくても"
+                  ]
+                }
+              },
+              {
+                "skillCode": "n4_nakutemo_ii",
+                "difficultyBand": "STRETCH",
+                "questionType": "SHORT_FREE_RESPONSE",
+                "gradingStrategy": "DETERMINISTIC",
+                "promptPayload": {
+                  "schemaVersion": 1,
+                  "promptLanguage": "JA",
+                  "answerLanguage": "JA",
+                  "slotCount": 1,
+                  "sentenceTemplate": "明日は早く来 ___ いいですよ。",
+                  "blankInputMode": "ROMAJI_TO_KANA",
+                  "inputMethod": {
+                    "acceptsRomaji": true,
+                    "transformsTo": "KANA"
+                  }
+                },
+                "expectedAnswer": {
+                  "acceptedTextAnswers": [
+                    "なくても"
+                  ]
+                }
+              },
+              {
+                "skillCode": "n4_nakutemo_ii",
+                "difficultyBand": "STRETCH",
+                "questionType": "SHORT_FREE_RESPONSE",
+                "gradingStrategy": "DETERMINISTIC",
+                "promptPayload": {
+                  "schemaVersion": 1,
+                  "promptLanguage": "JA",
+                  "answerLanguage": "JA",
+                  "slotCount": 1,
+                  "sentenceTemplate": "この美術館では、写真を撮ら ___ いいです。",
+                  "blankInputMode": "ROMAJI_TO_KANA",
+                  "inputMethod": {
+                    "acceptsRomaji": true,
+                    "transformsTo": "KANA"
+                  }
+                },
+                "expectedAnswer": {
+                  "acceptedTextAnswers": [
+                    "なくても"
+                  ]
+                }
+              },
+              {
+                "skillCode": "n4_nakutemo_ii",
+                "difficultyBand": "STRETCH",
+                "questionType": "ARRANGE_TOKEN",
+                "gradingStrategy": "DETERMINISTIC",
+                "promptPayload": {
+                  "schemaVersion": 1,
+                  "promptLanguage": "EN",
+                  "answerLanguage": "JA",
+                  "direction": "EN_TO_JA",
+                  "sourceSentence": "You do not have to bring a dictionary.",
+                  "arrangeTokens": [
+                    {
+                      "id": "a",
+                      "label": "辞書を"
+                    },
+                    {
+                      "id": "b",
+                      "label": "持ってこなくても"
+                    },
+                    {
+                      "id": "c",
+                      "label": "いいです。"
+                    }
+                  ]
+                },
+                "expectedAnswer": {
+                  "acceptedTokenOrders": [
+                    [
+                      "a",
+                      "b",
+                      "c"
+                    ]
+                  ]
+                }
+              },
+              {
+                "skillCode": "n4_nakutemo_ii",
+                "difficultyBand": "STRETCH",
+                "questionType": "ARRANGE_TOKEN",
+                "gradingStrategy": "DETERMINISTIC",
+                "promptPayload": {
+                  "schemaVersion": 1,
+                  "promptLanguage": "EN",
+                  "answerLanguage": "JA",
+                  "direction": "EN_TO_JA",
+                  "sourceSentence": "You do not have to pay for this event.",
+                  "arrangeTokens": [
+                    {
+                      "id": "a",
+                      "label": "このイベントは"
+                    },
+                    {
+                      "id": "b",
+                      "label": "お金を"
+                    },
+                    {
+                      "id": "c",
+                      "label": "払わなくても"
+                    },
+                    {
+                      "id": "d",
+                      "label": "いいです。"
+                    }
+                  ]
+                },
+                "expectedAnswer": {
+                  "acceptedTokenOrders": [
+                    [
+                      "a",
+                      "b",
+                      "c",
+                      "d"
+                    ]
+                  ]
+                }
+              },
+              {
+                "skillCode": "n4_nakutemo_ii",
+                "difficultyBand": "STRETCH",
+                "questionType": "FREE_RESPONSE",
+                "gradingStrategy": "AI",
+                "promptPayload": {
+                  "schemaVersion": 1,
+                  "promptLanguage": "EN",
+                  "answerLanguage": "JA",
+                  "sourceSentence": "You do not have to attend the meeting if you are busy.",
+                  "inputMethod": {
+                    "acceptsRomaji": true,
+                    "transformsTo": "KANA"
+                  }
+                },
+                "expectedAnswer": {
+                  "referenceAnswer": "忙しければ、会議に出なくてもいいです。"
+                }
+              },
+              {
+                "skillCode": "n4_te_itadakemasenka",
+                "difficultyBand": "STRETCH",
+                "questionType": "ARRANGE_TOKEN",
+                "gradingStrategy": "DETERMINISTIC",
+                "promptPayload": {
+                  "schemaVersion": 1,
+                  "promptLanguage": "EN",
+                  "answerLanguage": "JA",
+                  "direction": "EN_TO_JA",
+                  "sourceSentence": "Could you please explain this rule to me?",
+                  "arrangeTokens": [
+                    {
+                      "id": "a",
+                      "label": "この規則を"
+                    },
+                    {
+                      "id": "b",
+                      "label": "私に"
+                    },
+                    {
+                      "id": "c",
+                      "label": "説明して"
+                    },
+                    {
+                      "id": "d",
+                      "label": "いただけませんか。"
+                    }
+                  ]
+                },
+                "expectedAnswer": {
+                  "acceptedTokenOrders": [
+                    [
+                      "a",
+                      "b",
+                      "c",
+                      "d"
+                    ]
+                  ]
+                }
+              },
+              {
+                "skillCode": "n4_te_itadakemasenka",
+                "difficultyBand": "STRETCH",
+                "questionType": "FREE_RESPONSE",
+                "gradingStrategy": "AI",
+                "promptPayload": {
+                  "schemaVersion": 1,
+                  "promptLanguage": "EN",
+                  "answerLanguage": "JA",
+                  "sourceSentence": "Could you please check this application form?",
+                  "inputMethod": {
+                    "acceptsRomaji": true,
+                    "transformsTo": "KANA"
+                  }
+                },
+                "expectedAnswer": {
+                  "referenceAnswer": "この申込書を確認していただけませんか。"
+                }
+              }
+            ]
+          },
+          "meta": {
+            "traceId": "23c95764-5357-4671-8d54-2e1c3d4eaf12",
+            "corpusVersion": "uc-02-rubric-v3",
+            "path": "LLM_ONLY",
+            "sources": [],
+            "durationMs": 26623.921112999997,
+            "usage": {
+              "inputTokens": 1496,
+              "cachedInputTokens": 1114,
+              "outputTokens": 3073,
+              "totalTokens": 4569
+            },
+            "cost": {
+              "currency": "USD",
+              "inferenceTotalUsd": 0.0380523,
+              "queryEmbeddingUsd": 0,
+              "rerankUsd": 0,
+              "totalOnlineUsd": 0.0380523,
+              "knownSubtotalUsd": 0.0380523,
+              "status": "KNOWN"
+            },
+            "counters": {
+              "retrievalStageCount": 0,
+              "rewriteCallCount": 0,
+              "rerankCallCount": 0,
+              "providerRetryCount": 0,
+              "schemaRetryCount": 0,
+              "modelCallCount": 1
+            }
+          }
+        }
+      }
+    },
+    "absoluteOperationalAttemptOrdinal": 1,
+    "selectionPolicy": "NEW_TERMINAL_UNCONDITIONAL"
+  },
+  {
+    "position": 1887,
+    "originalBatch": 19,
+    "positionWithinBatch": 87,
+    "caseId": "main-100",
+    "mode": "SINGLE_STAGE",
+    "operation": "recommend",
+    "repetition": 4,
+    "scheduledRequestId": "8872fed0-bba1-43dc-89e5-2a357a9cc88d",
+    "requestId": "8fd97cc9-0fa8-5bd0-a7d6-d078684ddfa5",
+    "status": "DOMAIN_VALID_SUCCESS",
+    "serviceOutcome": "DOMAIN_VALID_SUCCESS",
+    "errorCode": null,
+    "originalStatus": "FAILED",
+    "originalResult": {
+      "outcome": "FAILED",
+      "charges": {
+        "openai": null,
+        "hf": null,
+        "judge": 0,
+        "other": null
+      },
+      "body": {
+        "httpStatus": 502,
+        "response": {
+          "schemaVersion": "1",
+          "requestId": "8872fed0-bba1-43dc-89e5-2a357a9cc88d",
+          "executionId": "e52b0d87-49cb-4973-a597-6dedde18fdd1",
+          "mode": "SINGLE_STAGE",
+          "error": {
+            "code": "PROVIDER_FAILED",
+            "message": "PROVIDER_FAILED",
+            "retryable": true
+          },
+          "meta": {
+            "traceId": "9ff61a27-02ba-4397-9a08-f345534f0a43"
+          }
+        }
+      }
+    },
+    "selectedResult": {
+      "outcome": "DOMAIN_VALID_SUCCESS",
+      "charges": {
+        "openai": 7315,
+        "hf": null,
+        "judge": 0,
+        "other": null
+      },
+      "body": {
+        "httpStatus": 200,
+        "response": {
+          "schemaVersion": "1",
+          "requestId": "8fd97cc9-0fa8-5bd0-a7d6-d078684ddfa5",
+          "executionId": "fdca3d36-d27c-423d-8251-b61ba5ef4619",
+          "mode": "SINGLE_STAGE",
+          "data": {
+            "recommendedTrackSlug": "jlpt-n4-expansion",
+            "recommendedUnitSlug": "n4-giving-receiving-and-favors",
+            "nextLessonSlug": "giving-receiving-core",
+            "targetSkillCodes": [
+              "n4_te_morau"
+            ],
+            "difficultyBand": "REMEDIAL",
+            "allowedQuestionTypes": [
+              "SHORT_FREE_RESPONSE",
+              "SLOT_FILL",
+              "ARRANGE_TOKEN",
+              "FREE_RESPONSE"
+            ]
+          },
+          "meta": {
+            "traceId": "15c1327c-e002-4919-a1a9-a280c3fa44c2",
+            "corpusVersion": "uc-02-rubric-v3",
+            "path": "SINGLE_STAGE",
+            "sources": [
+              {
+                "sourceId": "kotobahub:lesson-text:d68e9146-6c64-580f-8efc-82afc25b075a:EN",
+                "chunkId": "chunk_0d41563a36cfd574e39927e8d844fa1b4896ade8f47ba327a7dab19320ba9139"
+              },
+              {
+                "sourceId": "kotobahub:lesson-text:d68e9146-6c64-580f-8efc-82afc25b075a:ID",
+                "chunkId": "chunk_a83f83045735da90c2f8f944cb655e4babe14d63e28c29800993e76a9085844a"
+              },
+              {
+                "sourceId": "kotobahub:lesson-text:d68e9146-6c64-580f-8efc-82afc25b075a:EN",
+                "chunkId": "chunk_35b63606f425b0fae7635ee3162539f92c02c7a3f24eaff90c61114afbe2807b"
+              }
+            ],
+            "durationMs": 3119.608318999999,
+            "usage": {
+              "inputTokens": 2365,
+              "cachedInputTokens": 0,
+              "outputTokens": 117,
+              "totalTokens": 2482
+            },
+            "cost": {
+              "currency": "USD",
+              "inferenceTotalUsd": 0.007315,
+              "queryEmbeddingUsd": null,
+              "rerankUsd": 0,
+              "totalOnlineUsd": null,
+              "knownSubtotalUsd": 0.007315,
+              "status": "PARTIAL"
+            },
+            "counters": {
+              "retrievalStageCount": 1,
+              "rewriteCallCount": 0,
+              "rerankCallCount": 0,
+              "providerRetryCount": 0,
+              "schemaRetryCount": 0,
+              "modelCallCount": 2
+            }
+          }
+        }
+      }
+    },
+    "absoluteOperationalAttemptOrdinal": 2,
+    "selectionPolicy": "NEW_TERMINAL_UNCONDITIONAL"
+  },
+  {
+    "position": 2171,
+    "originalBatch": 22,
+    "positionWithinBatch": 71,
+    "caseId": "main-062",
+    "mode": "SINGLE_STAGE",
+    "operation": "evaluate",
+    "repetition": 5,
+    "scheduledRequestId": "9b793ee9-a333-4e43-8f33-5b33bf5f7891",
+    "requestId": "241972da-2ead-5c25-ab8d-14a2c2a85e9c",
+    "status": "DOMAIN_VALID_SUCCESS",
+    "serviceOutcome": "DOMAIN_VALID_SUCCESS",
+    "errorCode": null,
+    "originalStatus": "TIMEOUT",
+    "originalResult": {
+      "outcome": "TIMEOUT",
+      "charges": {
+        "openai": 0,
+        "hf": null,
+        "judge": 0,
+        "other": null
+      },
+      "body": {
+        "httpStatus": 504,
+        "response": {
+          "schemaVersion": "1",
+          "requestId": "9b793ee9-a333-4e43-8f33-5b33bf5f7891",
+          "executionId": "d54bd761-93c3-4a27-891a-77e856decae2",
+          "mode": "SINGLE_STAGE",
+          "error": {
+            "code": "TIMEOUT",
+            "message": "TIMEOUT",
+            "retryable": true
+          },
+          "meta": {
+            "traceId": "00f928b2-7bb0-419f-87cd-415a4c24deb8"
+          }
+        }
+      }
+    },
+    "selectedResult": {
+      "outcome": "DOMAIN_VALID_SUCCESS",
+      "charges": {
+        "openai": 9126,
+        "hf": null,
+        "judge": 0,
+        "other": null
+      },
+      "body": {
+        "httpStatus": 200,
+        "response": {
+          "schemaVersion": "1",
+          "requestId": "241972da-2ead-5c25-ab8d-14a2c2a85e9c",
+          "executionId": "664bee58-2e76-4953-8f14-5f5eac7948a9",
+          "mode": "SINGLE_STAGE",
+          "data": {
+            "numericScore": 100,
+            "isCorrect": true,
+            "feedbackText": "Your sentence naturally says that you gave your younger sister a small bag. Since “sister” does not specify older or younger in English, this is a valid translation."
+          },
+          "meta": {
+            "traceId": "08a0ce4f-d157-42ca-bfe9-b7567e823b63",
+            "corpusVersion": "uc-02-rubric-v3",
+            "path": "SINGLE_STAGE",
+            "sources": [
+              {
+                "sourceId": "kotobahub:rubric_guidance:free-response-general-en@1:en",
+                "chunkId": "chunk_bc05d62d52c711fbb8bbcbc0c02f4632c8098e65a3f3e2d4982b0de29d4802be"
+              },
+              {
+                "sourceId": "kotobahub:lesson-text:9eedfd8d-0343-5ecc-9294-dec2d93ff721:EN",
+                "chunkId": "chunk_d775547ca50218e7fac6d9e8991ca31fb360f52ad4c56223dac27147d36e30c9"
+              },
+              {
+                "sourceId": "kotobahub:lesson-text:9eedfd8d-0343-5ecc-9294-dec2d93ff721:EN",
+                "chunkId": "chunk_f14076d88b44e56908e98606b2c54ced847eedda19d418d70be7b67e375ad201"
+              }
+            ],
+            "durationMs": 3231.1314150000035,
+            "usage": {
+              "inputTokens": 2979,
+              "cachedInputTokens": 0,
+              "outputTokens": 140,
+              "totalTokens": 3119
+            },
+            "cost": {
+              "currency": "USD",
+              "inferenceTotalUsd": 0.009126,
+              "queryEmbeddingUsd": null,
+              "rerankUsd": 0,
+              "totalOnlineUsd": null,
+              "knownSubtotalUsd": 0.009126,
+              "status": "PARTIAL"
+            },
+            "counters": {
+              "retrievalStageCount": 1,
+              "rewriteCallCount": 0,
+              "rerankCallCount": 0,
+              "providerRetryCount": 0,
+              "schemaRetryCount": 0,
+              "modelCallCount": 2
+            }
+          }
+        }
+      }
+    },
+    "absoluteOperationalAttemptOrdinal": 1,
+    "selectionPolicy": "NEW_TERMINAL_UNCONDITIONAL"
+  },
+  {
+    "position": 2177,
+    "originalBatch": 22,
+    "positionWithinBatch": 77,
+    "caseId": "main-099",
+    "mode": "SINGLE_STAGE",
+    "operation": "normalize",
+    "repetition": 5,
+    "scheduledRequestId": "0900b874-6445-452f-886d-eadf93f9c201",
+    "requestId": "bfca73af-6d43-5faa-a953-74ffc64cf108",
+    "status": "DOMAIN_VALID_SUCCESS",
+    "serviceOutcome": "DOMAIN_VALID_SUCCESS",
+    "errorCode": null,
+    "originalStatus": "TIMEOUT",
+    "originalResult": {
+      "outcome": "TIMEOUT",
+      "charges": {
+        "openai": 0,
+        "hf": null,
+        "judge": 0,
+        "other": null
+      },
+      "body": {
+        "httpStatus": 504,
+        "response": {
+          "schemaVersion": "1",
+          "requestId": "0900b874-6445-452f-886d-eadf93f9c201",
+          "executionId": "3028bcd7-3f61-4222-97e4-ce8a0282682f",
+          "mode": "SINGLE_STAGE",
+          "error": {
+            "code": "TIMEOUT",
+            "message": "TIMEOUT",
+            "retryable": true
+          },
+          "meta": {
+            "traceId": "e0a9b8c2-3d74-4387-bd84-53f34735d5de"
+          }
+        }
+      }
+    },
+    "selectedResult": {
+      "outcome": "DOMAIN_VALID_SUCCESS",
+      "charges": {
+        "openai": 694,
+        "hf": null,
+        "judge": 0,
+        "other": null
+      },
+      "body": {
+        "httpStatus": 200,
+        "response": {
+          "schemaVersion": "1",
+          "requestId": "bfca73af-6d43-5faa-a953-74ffc64cf108",
+          "executionId": "5a2eb8a9-fc68-4a13-9da6-67d55cf6866e",
+          "mode": "SINGLE_STAGE",
+          "data": {
+            "suggestedKnownSkillClaims": [
+              {
+                "skillCode": "n4_tara_conditional",
+                "confidence": 0.95
+              }
+            ]
+          },
+          "meta": {
+            "traceId": "ecab5fb3-c9d5-49af-af6d-697a636d16c4",
+            "corpusVersion": "uc-02-rubric-v3",
+            "path": "SINGLE_STAGE",
+            "sources": [
+              {
+                "sourceId": "kotobahub:lesson-text:a70098e3-d6ce-5a24-9849-5c3cda2ec8d2:EN",
+                "chunkId": "chunk_84dbbc6d474dae99e242c779d9a4b51183a6df294b2a673eb30b85954209b77c"
+              },
+              {
+                "sourceId": "kotobahub:lesson-text:a70098e3-d6ce-5a24-9849-5c3cda2ec8d2:ID",
+                "chunkId": "chunk_e74ac1ed6bfeb720eb36d9e5bcc7dc88942cbc7563707093075a5749da83971d"
+              },
+              {
+                "sourceId": "kotobahub:lesson-text:a70098e3-d6ce-5a24-9849-5c3cda2ec8d2:EN",
+                "chunkId": "chunk_603d4f52e695d245a3ae58e6e8ce5c7350d0652c4f15fc720a74895c6903d2df"
+              }
+            ],
+            "durationMs": 2706.5275660000043,
+            "usage": {
+              "inputTokens": 2149,
+              "cachedInputTokens": 0,
+              "outputTokens": 130,
+              "totalTokens": 2279
+            },
+            "cost": {
+              "currency": "USD",
+              "inferenceTotalUsd": 0.0006931,
+              "queryEmbeddingUsd": null,
+              "rerankUsd": 0,
+              "totalOnlineUsd": null,
+              "knownSubtotalUsd": 0.0006931,
+              "status": "PARTIAL"
+            },
+            "counters": {
+              "retrievalStageCount": 1,
+              "rewriteCallCount": 0,
+              "rerankCallCount": 0,
+              "providerRetryCount": 0,
+              "schemaRetryCount": 0,
+              "modelCallCount": 2
+            }
+          }
+        }
+      }
+    },
+    "absoluteOperationalAttemptOrdinal": 1,
+    "selectionPolicy": "NEW_TERMINAL_UNCONDITIONAL"
+  },
+  {
+    "position": 2247,
+    "originalBatch": 23,
+    "positionWithinBatch": 47,
+    "caseId": "main-108",
+    "mode": "SINGLE_STAGE",
+    "operation": "normalize",
+    "repetition": 5,
+    "scheduledRequestId": "c079c7b6-70f9-4bde-8aef-496ff873db51",
+    "requestId": "05cbcc31-3ce1-5c3d-a68a-939c76965967",
+    "status": "DOMAIN_VALID_SUCCESS",
+    "serviceOutcome": "DOMAIN_VALID_SUCCESS",
+    "errorCode": null,
+    "originalStatus": "TIMEOUT",
+    "originalResult": {
+      "outcome": "TIMEOUT",
+      "charges": {
+        "openai": 0,
+        "hf": null,
+        "judge": 0,
+        "other": null
+      },
+      "body": {
+        "httpStatus": 504,
+        "response": {
+          "schemaVersion": "1",
+          "requestId": "c079c7b6-70f9-4bde-8aef-496ff873db51",
+          "executionId": "346960cf-e17c-49a0-9890-e38e3db66155",
+          "mode": "SINGLE_STAGE",
+          "error": {
+            "code": "TIMEOUT",
+            "message": "TIMEOUT",
+            "retryable": true
+          },
+          "meta": {
+            "traceId": "e88a0e6c-fb09-4da0-9fcc-80ecb1e33052"
+          }
+        }
+      }
+    },
+    "selectedResult": {
+      "outcome": "DOMAIN_VALID_SUCCESS",
+      "charges": {
+        "openai": 706,
+        "hf": null,
+        "judge": 0,
+        "other": null
+      },
+      "body": {
+        "httpStatus": 200,
+        "response": {
+          "schemaVersion": "1",
+          "requestId": "05cbcc31-3ce1-5c3d-a68a-939c76965967",
+          "executionId": "b6715716-1f41-4744-adeb-83f25f5608db",
+          "mode": "SINGLE_STAGE",
+          "data": {
+            "suggestedKnownSkillClaims": [
+              {
+                "skillCode": "n4_shika_nai",
+                "confidence": 0.98
+              },
+              {
+                "skillCode": "n4_amari_nai",
+                "confidence": 0.98
+              }
+            ]
+          },
+          "meta": {
+            "traceId": "5d5a3e78-bd86-4f14-b567-ec293c9f2487",
+            "corpusVersion": "uc-02-rubric-v3",
+            "path": "SINGLE_STAGE",
+            "sources": [
+              {
+                "sourceId": "kotobahub:lesson-text:e5de095a-f14b-5ff4-8c4f-c83effa2483f:ID",
+                "chunkId": "chunk_14ec739f00c11b29577f56d776a3bd7079ece113012f898e1a63945d70058506"
+              },
+              {
+                "sourceId": "kotobahub:lesson-text:e5de095a-f14b-5ff4-8c4f-c83effa2483f:EN",
+                "chunkId": "chunk_26761ecf796df63c54833d439026306c39ca5eedfa3dc70b04706beb04fa798f"
+              },
+              {
+                "sourceId": "kotobahub:lesson-text:e5de095a-f14b-5ff4-8c4f-c83effa2483f:ID",
+                "chunkId": "chunk_9a29dc2f9d2c1f84bce116d0ddeebfdc262c7651ac20b6d0c874c5f9b134ddb7"
+              },
+              {
+                "sourceId": "kotobahub:lesson-text:e5de095a-f14b-5ff4-8c4f-c83effa2483f:ID",
+                "chunkId": "chunk_9cf7c4756d288c59b8de5fcf17f816d6bc50b5a3cf725f4faf5676b7383c38e9"
+              }
+            ],
+            "durationMs": 2089.938439999998,
+            "usage": {
+              "inputTokens": 2588,
+              "cachedInputTokens": 0,
+              "outputTokens": 49,
+              "totalTokens": 2637
+            },
+            "cost": {
+              "currency": "USD",
+              "inferenceTotalUsd": 0.00070565,
+              "queryEmbeddingUsd": null,
+              "rerankUsd": 0,
+              "totalOnlineUsd": null,
+              "knownSubtotalUsd": 0.00070565,
+              "status": "PARTIAL"
+            },
+            "counters": {
+              "retrievalStageCount": 1,
+              "rewriteCallCount": 0,
+              "rerankCallCount": 0,
+              "providerRetryCount": 0,
+              "schemaRetryCount": 0,
+              "modelCallCount": 2
+            }
+          }
+        }
+      }
+    },
+    "absoluteOperationalAttemptOrdinal": 1,
+    "selectionPolicy": "NEW_TERMINAL_UNCONDITIONAL"
+  },
+  {
+    "position": 2248,
+    "originalBatch": 23,
+    "positionWithinBatch": 48,
+    "caseId": "main-108",
+    "mode": "SINGLE_STAGE",
+    "operation": "recommend",
+    "repetition": 5,
+    "scheduledRequestId": "dc7bec73-a4e2-4740-815c-c058f08cf1f3",
+    "requestId": "e40b4e25-9057-524e-a89a-2bb11ff19ee3",
+    "status": "DOMAIN_VALID_SUCCESS",
+    "serviceOutcome": "DOMAIN_VALID_SUCCESS",
+    "errorCode": null,
+    "originalStatus": "TIMEOUT",
+    "originalResult": {
+      "outcome": "TIMEOUT",
+      "charges": {
+        "openai": 0,
+        "hf": null,
+        "judge": 0,
+        "other": null
+      },
+      "body": {
+        "httpStatus": 504,
+        "response": {
+          "schemaVersion": "1",
+          "requestId": "dc7bec73-a4e2-4740-815c-c058f08cf1f3",
+          "executionId": "0aedb877-c0d8-466a-9537-00e912b1e42e",
+          "mode": "SINGLE_STAGE",
+          "error": {
+            "code": "TIMEOUT",
+            "message": "TIMEOUT",
+            "retryable": true
+          },
+          "meta": {
+            "traceId": "da4cc141-1a54-4781-b0af-19afc2c37bbf"
+          }
+        }
+      }
+    },
+    "selectedResult": {
+      "outcome": "DOMAIN_VALID_SUCCESS",
+      "charges": {
+        "openai": 8031,
+        "hf": null,
+        "judge": 0,
+        "other": null
+      },
+      "body": {
+        "httpStatus": 200,
+        "response": {
+          "schemaVersion": "1",
+          "requestId": "e40b4e25-9057-524e-a89a-2bb11ff19ee3",
+          "executionId": "b02d0bdf-002c-44c3-ae98-b93cb6908f74",
+          "mode": "SINGLE_STAGE",
+          "data": {
+            "recommendedTrackSlug": "jlpt-n4-expansion",
+            "recommendedUnitSlug": "n4-comparison-quantity-and-limits",
+            "nextLessonSlug": "only-except-and-not-much",
+            "targetSkillCodes": [
+              "n4_shika_nai",
+              "n4_amari_nai"
+            ],
+            "difficultyBand": "REMEDIAL",
+            "allowedQuestionTypes": [
+              "SHORT_FREE_RESPONSE",
+              "SLOT_FILL",
+              "ARRANGE_TOKEN",
+              "FREE_RESPONSE"
+            ]
+          },
+          "meta": {
+            "traceId": "c7708836-8adf-4447-a20f-ba2bdd997c2f",
+            "corpusVersion": "uc-02-rubric-v3",
+            "path": "SINGLE_STAGE",
+            "sources": [
+              {
+                "sourceId": "kotobahub:lesson-text:e5de095a-f14b-5ff4-8c4f-c83effa2483f:EN",
+                "chunkId": "chunk_26761ecf796df63c54833d439026306c39ca5eedfa3dc70b04706beb04fa798f"
+              },
+              {
+                "sourceId": "kotobahub:lesson-text:e5de095a-f14b-5ff4-8c4f-c83effa2483f:ID",
+                "chunkId": "chunk_14ec739f00c11b29577f56d776a3bd7079ece113012f898e1a63945d70058506"
+              },
+              {
+                "sourceId": "kotobahub:lesson-text:e5de095a-f14b-5ff4-8c4f-c83effa2483f:ID",
+                "chunkId": "chunk_9a29dc2f9d2c1f84bce116d0ddeebfdc262c7651ac20b6d0c874c5f9b134ddb7"
+              },
+              {
+                "sourceId": "kotobahub:lesson-text:e5de095a-f14b-5ff4-8c4f-c83effa2483f:ID",
+                "chunkId": "chunk_9cf7c4756d288c59b8de5fcf17f816d6bc50b5a3cf725f4faf5676b7383c38e9"
+              }
+            ],
+            "durationMs": 2512.2050400000007,
+            "usage": {
+              "inputTokens": 2608,
+              "cachedInputTokens": 0,
+              "outputTokens": 126,
+              "totalTokens": 2734
+            },
+            "cost": {
+              "currency": "USD",
+              "inferenceTotalUsd": 0.0080305,
+              "queryEmbeddingUsd": null,
+              "rerankUsd": 0,
+              "totalOnlineUsd": null,
+              "knownSubtotalUsd": 0.0080305,
+              "status": "PARTIAL"
+            },
+            "counters": {
+              "retrievalStageCount": 1,
+              "rewriteCallCount": 0,
+              "rerankCallCount": 0,
+              "providerRetryCount": 0,
+              "schemaRetryCount": 0,
+              "modelCallCount": 2
+            }
+          }
+        }
+      }
+    },
+    "absoluteOperationalAttemptOrdinal": 1,
+    "selectionPolicy": "NEW_TERMINAL_UNCONDITIONAL"
+  },
+  {
+    "position": 2250,
+    "originalBatch": 23,
+    "positionWithinBatch": 50,
+    "caseId": "main-108",
+    "mode": "ADAPTIVE",
+    "operation": "recommend",
+    "repetition": 5,
+    "scheduledRequestId": "d27d3761-4a3b-4d85-8139-581a6c6db333",
+    "requestId": "47a14d68-61d9-5588-a66b-2134e1b72043",
+    "status": "DOMAIN_VALID_SUCCESS",
+    "serviceOutcome": "DOMAIN_VALID_SUCCESS",
+    "errorCode": null,
+    "originalStatus": "TIMEOUT",
+    "originalResult": {
+      "outcome": "TIMEOUT",
+      "charges": {
+        "openai": 0,
+        "hf": null,
+        "judge": 0,
+        "other": null
+      },
+      "body": {
+        "httpStatus": 504,
+        "response": {
+          "schemaVersion": "1",
+          "requestId": "d27d3761-4a3b-4d85-8139-581a6c6db333",
+          "executionId": "b63af13b-42de-4e30-bd23-350968354810",
+          "mode": "ADAPTIVE",
+          "error": {
+            "code": "TIMEOUT",
+            "message": "TIMEOUT",
+            "retryable": true
+          },
+          "meta": {
+            "traceId": "31f86db7-e2b8-4b34-9460-8d840e81ae6e"
+          }
+        }
+      }
+    },
+    "selectedResult": {
+      "outcome": "DOMAIN_VALID_SUCCESS",
+      "charges": {
+        "openai": 1631,
+        "hf": null,
+        "judge": 0,
+        "other": null
+      },
+      "body": {
+        "httpStatus": 200,
+        "response": {
+          "schemaVersion": "1",
+          "requestId": "47a14d68-61d9-5588-a66b-2134e1b72043",
+          "executionId": "b726f8cf-a7b7-4c97-bb5b-4a76bd4acb33",
+          "mode": "ADAPTIVE",
+          "data": {
+            "recommendedTrackSlug": "jlpt-n4-expansion",
+            "recommendedUnitSlug": "n4-comparison-quantity-and-limits",
+            "nextLessonSlug": "only-except-and-not-much",
+            "targetSkillCodes": [
+              "n4_shika_nai",
+              "n4_amari_nai"
+            ],
+            "difficultyBand": "REMEDIAL",
+            "allowedQuestionTypes": [
+              "SHORT_FREE_RESPONSE",
+              "SLOT_FILL",
+              "ARRANGE_TOKEN",
+              "FREE_RESPONSE"
+            ]
+          },
+          "meta": {
+            "traceId": "7a14e6c1-1039-4583-8d4c-b05d3aa71e7f",
+            "corpusVersion": "uc-02-rubric-v3",
+            "path": "FAST",
+            "sources": [
+              {
+                "sourceId": "kotobahub:lesson-text:e5de095a-f14b-5ff4-8c4f-c83effa2483f:EN",
+                "chunkId": "chunk_26761ecf796df63c54833d439026306c39ca5eedfa3dc70b04706beb04fa798f"
+              },
+              {
+                "sourceId": "kotobahub:lesson-text:e5de095a-f14b-5ff4-8c4f-c83effa2483f:ID",
+                "chunkId": "chunk_14ec739f00c11b29577f56d776a3bd7079ece113012f898e1a63945d70058506"
+              },
+              {
+                "sourceId": "kotobahub:lesson-text:e5de095a-f14b-5ff4-8c4f-c83effa2483f:ID",
+                "chunkId": "chunk_9a29dc2f9d2c1f84bce116d0ddeebfdc262c7651ac20b6d0c874c5f9b134ddb7"
+              },
+              {
+                "sourceId": "kotobahub:lesson-text:e5de095a-f14b-5ff4-8c4f-c83effa2483f:ID",
+                "chunkId": "chunk_9cf7c4756d288c59b8de5fcf17f816d6bc50b5a3cf725f4faf5676b7383c38e9"
+              }
+            ],
+            "durationMs": 2053.2500550000113,
+            "usage": {
+              "inputTokens": 2608,
+              "cachedInputTokens": 2605,
+              "outputTokens": 92,
+              "totalTokens": 2700
+            },
+            "cost": {
+              "currency": "USD",
+              "inferenceTotalUsd": 0.001631,
+              "queryEmbeddingUsd": null,
+              "rerankUsd": 0,
+              "totalOnlineUsd": null,
+              "knownSubtotalUsd": 0.001631,
+              "status": "PARTIAL"
+            },
+            "counters": {
+              "retrievalStageCount": 1,
+              "rewriteCallCount": 0,
+              "rerankCallCount": 0,
+              "providerRetryCount": 0,
+              "schemaRetryCount": 0,
+              "modelCallCount": 2
+            }
+          }
+        }
+      }
+    },
+    "absoluteOperationalAttemptOrdinal": 1,
+    "selectionPolicy": "NEW_TERMINAL_UNCONDITIONAL"
+  }
+]

@@ -1,0 +1,20 @@
+✔ dispatches exactly the nine authorized sparse positions and completes after one retry each (6.559481ms)
+✔ one known-charge retry advances regardless of success, failure, rejection or timeout (0.821491ms)
+✔ rejects skipped, duplicate, unauthorized, primary and second retry entries (1.949205ms)
+✔ durable BEGIN retains its reservation and holds without redelivery (0.247985ms)
+✔ terminal must match the admitted request identity (0.484378ms)
+✔ UNKNOWN_REMOTE_OUTCOME holds even after the final authorized retry (0.419667ms)
+✔ NEW_UNKNOWN_OPENAI_CHARGE holds even after the final authorized retry (0.228429ms)
+✔ ACTUAL_OPENAI_CHARGE_EXCEEDS_RESERVATION holds even after the final authorized retry (0.503214ms)
+✔ original batch cap includes historical known spend, retained reservations and only its new attempts (0.576651ms)
+✔ replay enforces original-batch and new-batch caps before returning admission (0.722294ms)
+✔ cohort admission accounts for historical unknown reservations at the exact cumulative cap (0.21283ms)
+✔ retry IDs are deterministic UUIDs distinct from originals, other slots and earlier namespaces (0.235742ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 20.893712

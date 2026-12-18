@@ -1,0 +1,108 @@
+{
+  "schemaVersion": "exp-03-primary-retry-v1-command-results-v1",
+  "prepare": {
+    "command": [
+      "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+      "--import",
+      "tsx",
+      "tools/exp-03-primary-retry-v1/cli.ts",
+      "prepare"
+    ],
+    "exitCode": 0,
+    "providerCalls": 0
+  },
+  "offlineCommands": "offline-command-results.json",
+  "commands": [
+    {
+      "name": "execute",
+      "command": [
+        "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+        "--import",
+        "tsx",
+        "tools/exp-03-primary-retry-v1/cli.ts",
+        "execute",
+        "--dispatch-paid"
+      ],
+      "startedAt": "2026-12-18T08:27:51.680952+00:00",
+      "completedAt": "2026-12-18T08:29:08.907829+00:00",
+      "exitCode": 0,
+      "stdout": "execute.stdout.log",
+      "stderr": "execute.stderr.log"
+    },
+    {
+      "name": "preflight-after",
+      "command": [
+        "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+        "--import",
+        "tsx",
+        "tools/exp-03-primary-retry-v1/cli.ts",
+        "preflight"
+      ],
+      "startedAt": "2026-12-18T08:29:32.933734+00:00",
+      "completedAt": "2026-12-18T08:29:39.189756+00:00",
+      "exitCode": 0,
+      "stdout": "preflight-after.json",
+      "stderr": "preflight-after.stderr.log"
+    },
+    {
+      "name": "preflight-before",
+      "command": [
+        "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+        "--import",
+        "tsx",
+        "tools/exp-03-primary-retry-v1/cli.ts",
+        "preflight"
+      ],
+      "startedAt": "2026-12-18T08:27:23.562716+00:00",
+      "completedAt": "2026-12-18T08:27:29.426690+00:00",
+      "exitCode": 0,
+      "stdout": "preflight-before.json",
+      "stderr": "preflight-before.stderr.log"
+    },
+    {
+      "name": "report",
+      "command": [
+        "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+        "--import",
+        "tsx",
+        "tools/exp-03-primary-retry-v1/cli.ts",
+        "report"
+      ],
+      "startedAt": "2026-12-18T08:29:16.134883+00:00",
+      "completedAt": "2026-12-18T08:29:24.345230+00:00",
+      "exitCode": 0,
+      "stdout": "report.stdout.log",
+      "stderr": "report.stderr.log"
+    },
+    {
+      "name": "verify-requests",
+      "command": [
+        "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+        "--import",
+        "tsx",
+        "research/experiments/exp-03-main-v1/primary-retry-v1-20261218/verify-requests.mts"
+      ],
+      "startedAt": "2026-12-18T08:30:12.975787+00:00",
+      "completedAt": "2026-12-18T08:30:15.878482+00:00",
+      "exitCode": 0,
+      "providerCalls": 0
+    }
+  ],
+  "finalize": {
+    "command": [
+      "python3",
+      "/tmp/exp03-primary-retry-v1-finalize.py"
+    ],
+    "exitCode": 0,
+    "providerCalls": 0
+  },
+  "diffCheck": {
+    "command": [
+      "git",
+      "diff",
+      "--check"
+    ],
+    "exitCode": 0,
+    "providerCalls": 0
+  }
+}

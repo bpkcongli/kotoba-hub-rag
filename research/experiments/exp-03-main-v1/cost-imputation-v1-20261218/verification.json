@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "exp-03-cost-imputation-v1-verification-v1",
+  "checkedAt": "2026-12-18T09:00:18.214531+00:00",
+  "status": "PASS",
+  "sourceBindingsVerifiedBeforeAndAfter": 169,
+  "sourceUnchanged": true,
+  "sourceUnknownCostsRetained": 3,
+  "lastSuccess229CostUsd": "0.0383105",
+  "lastSuccess229ChronologyVerified": true,
+  "exactThreeAuthorizedUnknownAttemptIds": true,
+  "meanExcludesUnknownAndImputedCalls": true,
+  "allCallProjectedSumMatchesSubtotalPlusImputation": true,
+  "callCountPreservedWithoutDuplicates": 2405,
+  "budgetAndPrimaryOutcomesUnchanged": true,
+  "providerCalls": 0
+}
