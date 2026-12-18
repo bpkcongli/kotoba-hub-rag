@@ -1,0 +1,164 @@
+{
+  "schemaVersion": "exp-03-batch-22-timeout-diagnosis-v1",
+  "status": "VERIFIED",
+  "providerCallsByVerifier": 0,
+  "serviceTerminalOutcomesKnown": true,
+  "remoteHfOutcomesRemainUnknown": true,
+  "unknownHfCostsNotReplaced": true,
+  "timeouts": [
+    {
+      "position": 2171,
+      "requestId": "9b793ee9-a333-4e43-8f33-5b33bf5f7891",
+      "terminalOutcome": "TIMEOUT",
+      "serviceHttpStatus": 504,
+      "openaiAttemptCount": 0,
+      "openaiMicroUsd": 0,
+      "openaiZeroReason": "NO_OPENAI_CALL_OCCURRED",
+      "hfAttempt": {
+        "kind": "model_attempt",
+        "attemptId": "e893982c-bb12-4859-ac18-2bac89592e45",
+        "purpose": "query",
+        "provider": "hf-inference",
+        "model": "BAAI/bge-m3",
+        "configVersion": "hf-inf-02-v1",
+        "configurationHash": "8d5e251e36159a1434f57e39eb10421e9cb01d9b584bce3d9c29912b0248371f",
+        "endpointHash": "d4fba8902bbdfd4f453e1e7ab4760165cb0e591a9cb1311a1e0a049903225112",
+        "profile": "DENSE",
+        "servedRevision": null,
+        "itemCount": 1,
+        "httpStatus": null,
+        "retryAfterMs": null,
+        "providerRequestIdHash": null,
+        "errorCode": "DEADLINE_EXCEEDED",
+        "remoteOutcome": "unknown",
+        "transportFailure": {
+          "phase": "FETCH",
+          "code": "LOCAL_TIMEOUT"
+        },
+        "accounting": {
+          "attemptId": "e893982c-bb12-4859-ac18-2bac89592e45",
+          "purpose": "query",
+          "phase": "ONLINE",
+          "retryKind": "INITIAL",
+          "provider": "hf-inference",
+          "model": "BAAI/bge-m3",
+          "billingProfile": "hf-serverless-compute",
+          "timestamp": "2026-12-18T06:52:17.180Z",
+          "usage": null,
+          "billableUnits": [
+            {
+              "unit": "COMPUTE_SECOND",
+              "quantity": null,
+              "evidenceHash": null
+            }
+          ],
+          "reportedCost": null,
+          "hostingChargeId": null,
+          "schemaVersion": "obs-02-call-v1",
+          "priceSnapshotId": "obs-02-2026-11-25-v1",
+          "priceSnapshotHash": "936450e31b06481f1c07f71a9a866b8a5afd26dd24069efe0013bbae562c74ee",
+          "priceEntryId": "hf-bge-m3-unverified-hardware",
+          "cost": {
+            "kind": "PER_CALL",
+            "origin": "TARIFF_ESTIMATE",
+            "reason": "MISSING_USAGE_OR_RATE",
+            "components": [
+              {
+                "unit": "COMPUTE_SECOND",
+                "quantity": null,
+                "rateUsd": null,
+                "perUnits": 1,
+                "amountUsd": null
+              }
+            ],
+            "totalUsd": null,
+            "knownSubtotalUsd": "0",
+            "status": "UNKNOWN",
+            "knownComponents": 0,
+            "unknownComponents": 1
+          }
+        }
+      },
+      "hfCostUsd": null,
+      "retryIndex": 0,
+      "traceIntegrity": "VALID"
+    },
+    {
+      "position": 2177,
+      "requestId": "0900b874-6445-452f-886d-eadf93f9c201",
+      "terminalOutcome": "TIMEOUT",
+      "serviceHttpStatus": 504,
+      "openaiAttemptCount": 0,
+      "openaiMicroUsd": 0,
+      "openaiZeroReason": "NO_OPENAI_CALL_OCCURRED",
+      "hfAttempt": {
+        "kind": "model_attempt",
+        "attemptId": "0cb923c2-1b43-4bf9-873c-df52a99e9578",
+        "purpose": "query",
+        "provider": "hf-inference",
+        "model": "BAAI/bge-m3",
+        "configVersion": "hf-inf-02-v1",
+        "configurationHash": "8d5e251e36159a1434f57e39eb10421e9cb01d9b584bce3d9c29912b0248371f",
+        "endpointHash": "d4fba8902bbdfd4f453e1e7ab4760165cb0e591a9cb1311a1e0a049903225112",
+        "profile": "DENSE",
+        "servedRevision": null,
+        "itemCount": 1,
+        "httpStatus": null,
+        "retryAfterMs": null,
+        "providerRequestIdHash": null,
+        "errorCode": "DEADLINE_EXCEEDED",
+        "remoteOutcome": "unknown",
+        "transportFailure": {
+          "phase": "FETCH",
+          "code": "LOCAL_TIMEOUT"
+        },
+        "accounting": {
+          "attemptId": "0cb923c2-1b43-4bf9-873c-df52a99e9578",
+          "purpose": "query",
+          "phase": "ONLINE",
+          "retryKind": "INITIAL",
+          "provider": "hf-inference",
+          "model": "BAAI/bge-m3",
+          "billingProfile": "hf-serverless-compute",
+          "timestamp": "2026-12-18T06:53:06.641Z",
+          "usage": null,
+          "billableUnits": [
+            {
+              "unit": "COMPUTE_SECOND",
+              "quantity": null,
+              "evidenceHash": null
+            }
+          ],
+          "reportedCost": null,
+          "hostingChargeId": null,
+          "schemaVersion": "obs-02-call-v1",
+          "priceSnapshotId": "obs-02-2026-11-25-v1",
+          "priceSnapshotHash": "936450e31b06481f1c07f71a9a866b8a5afd26dd24069efe0013bbae562c74ee",
+          "priceEntryId": "hf-bge-m3-unverified-hardware",
+          "cost": {
+            "kind": "PER_CALL",
+            "origin": "TARIFF_ESTIMATE",
+            "reason": "MISSING_USAGE_OR_RATE",
+            "components": [
+              {
+                "unit": "COMPUTE_SECOND",
+                "quantity": null,
+                "rateUsd": null,
+                "perUnits": 1,
+                "amountUsd": null
+              }
+            ],
+            "totalUsd": null,
+            "knownSubtotalUsd": "0",
+            "status": "UNKNOWN",
+            "knownComponents": 0,
+            "unknownComponents": 1
+          }
+        }
+      },
+      "hfCostUsd": null,
+      "retryIndex": 0,
+      "traceIntegrity": "VALID"
+    }
+  ]
+}
