@@ -1,0 +1,28 @@
+[
+  {
+    "position": 1749,
+    "caseId": "main-032",
+    "mode": "ADAPTIVE",
+    "operation": "generate",
+    "repetition": 4,
+    "outcome": "FAILED",
+    "body": {
+      "httpStatus": 422,
+      "response": {
+        "schemaVersion": "1",
+        "requestId": "f69de4b1-46cb-4d84-8bc9-e29e95e70ec7",
+        "executionId": "ce6d6c53-82a2-486d-a0bc-67b884c6dcdd",
+        "mode": "ADAPTIVE",
+        "error": {
+          "code": "POST_VALIDATION_FAILED",
+          "message": "POST_VALIDATION_FAILED",
+          "retryable": false
+        },
+        "meta": {
+          "traceId": "142b8d9c-6238-4230-bc2f-79ddb29ffb5a"
+        }
+      }
+    },
+    "openaiMicroUsd": 29444
+  }
+]
