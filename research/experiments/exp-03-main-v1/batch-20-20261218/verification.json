@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "exp-03-batch-20-verification-v1",
+  "checkedAt": "2026-12-18T06:29:02.907431+00:00",
+  "status": "PASS",
+  "protectedBindingsVerified": 2557,
+  "frozenBindingsVerified": 583,
+  "primaryScheduledOperations": 2400,
+  "primaryScheduledParents": 1800,
+  "batchPrimaryTerminals": 100,
+  "validBatchTraces": 100,
+  "historicalOutcomesUnchanged": true,
+  "priorRetriesUnchanged": true,
+  "unknownCostNotReplaced": true,
+  "historicalReservationRetainedMicroUsd": 291746,
+  "accountingInventoriesMergedWithoutDuplicateAttempts": true,
+  "openaiDecimalSubtotalAndPerOperationGuardIndependentlyRecomputed": true,
+  "testsPassed": 17,
+  "strictTypecheck": "PASS",
+  "lint": "PASS",
+  "format": "PASS",
+  "reviewScope": "MAIN_AGENT_DIFF_AND_BEHAVIOR_VERIFICATION",
+  "independentAgentReview": "UNAVAILABLE_SUBAGENT_REPORTED_NO_FILESYSTEM_TOOLS",
+  "humanValidation": false,
+  "providerCallsByVerifier": 0,
+  "nextBatchAuthorized": false,
+  "initialSandboxPreflight": {
+    "exitCode": 1,
+    "reason": "QDRANT_PROBE_FAILED",
+    "providerCalls": 0
+  }
+}
