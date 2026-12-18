@@ -1,0 +1,80 @@
+[
+  {
+    "position": 1141,
+    "caseId": "main-069",
+    "mode": "SINGLE_STAGE",
+    "operation": "evaluate",
+    "repetition": 3,
+    "outcome": "FAILED",
+    "body": {
+      "httpStatus": 422,
+      "response": {
+        "schemaVersion": "1",
+        "requestId": "f369da7b-a4d6-4a65-8756-91e8a86b7083",
+        "executionId": "d78ed54a-94a0-4979-8cca-c7bd42028ea3",
+        "mode": "SINGLE_STAGE",
+        "error": {
+          "code": "POST_VALIDATION_FAILED",
+          "message": "POST_VALIDATION_FAILED",
+          "retryable": false
+        },
+        "meta": {
+          "traceId": "79c3d760-d607-4397-9478-672d753e2136"
+        }
+      }
+    },
+    "openaiMicroUsd": 7813
+  },
+  {
+    "position": 1142,
+    "caseId": "main-069",
+    "mode": "ADAPTIVE",
+    "operation": "evaluate",
+    "repetition": 3,
+    "outcome": "FAILED",
+    "body": {
+      "httpStatus": 422,
+      "response": {
+        "schemaVersion": "1",
+        "requestId": "ab08ac11-c629-4182-84f8-76210c8654cd",
+        "executionId": "cb4bffd0-5aa5-4a7d-a0bf-8d1e5cd12285",
+        "mode": "ADAPTIVE",
+        "error": {
+          "code": "POST_VALIDATION_FAILED",
+          "message": "POST_VALIDATION_FAILED",
+          "retryable": false
+        },
+        "meta": {
+          "traceId": "84eab8a7-c396-405c-88b2-47517e8e46cd"
+        }
+      }
+    },
+    "openaiMicroUsd": 2487
+  },
+  {
+    "position": 1176,
+    "caseId": "main-021",
+    "mode": "ADAPTIVE",
+    "operation": "generate",
+    "repetition": 3,
+    "outcome": "FAILED",
+    "body": {
+      "httpStatus": 422,
+      "response": {
+        "schemaVersion": "1",
+        "requestId": "271b4b27-7d9d-4947-883f-8c418f560382",
+        "executionId": "82af275b-e5f7-4f27-ab0e-b85e8d8db80f",
+        "mode": "ADAPTIVE",
+        "error": {
+          "code": "POST_VALIDATION_FAILED",
+          "message": "POST_VALIDATION_FAILED",
+          "retryable": false
+        },
+        "meta": {
+          "traceId": "53cb79dc-60e3-4f06-8d3c-ce121a5e783b"
+        }
+      }
+    },
+    "openaiMicroUsd": 5223
+  }
+]
