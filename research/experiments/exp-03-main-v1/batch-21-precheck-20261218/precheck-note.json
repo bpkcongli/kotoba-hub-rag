@@ -1,0 +1,5 @@
+{
+  "status": "SUPERSEDED_BEFORE_INFERENCE",
+  "providerCalls": 0,
+  "reason": "Substring replacement changed replay cohort cap to21000000; caught by manual diff and corrected to20000000. Outer CLI admission already required20000000. No dispatch or durable BEGIN occurred."
+}
