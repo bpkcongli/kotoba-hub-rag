@@ -1,0 +1,15 @@
+{
+  "name": "preflight-after",
+  "command": [
+    "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+    "--import",
+    "tsx",
+    "tools/exp-03-batch-23/cli.ts",
+    "preflight"
+  ],
+  "startedAt": "2026-12-18T07:16:58.682681+00:00",
+  "completedAt": "2026-12-18T07:17:05.403212+00:00",
+  "exitCode": 0,
+  "stdout": "preflight-after.json",
+  "stderr": "preflight-after.stderr.log"
+}
