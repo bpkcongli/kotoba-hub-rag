@@ -1,0 +1,12 @@
+✔ only the approved timeout and storage location may differ from the frozen configuration (0.975616ms)
+✔ other timeouts, model, output cap, retries, HF and operation deadline drift are rejected (2.71097ms)
+✔ existing ledgers and an unexpected baseline timeout cannot be normalized (0.376903ms)
+✔ actual composition applies 60 seconds while the original factory remains at 30 seconds (373.652726ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 380.428988
