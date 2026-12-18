@@ -1,0 +1,13 @@
+✔ batch 6 dispatches exactly 501 through 600 and rejects duplicate, skipped or out of range records (8.286403ms)
+✔ a durable BEGIN holds without redelivery and retains its full reservation (0.505711ms)
+✔ unknown remote outcome, unknown charge and over-reservation costs hold even on the final slot (1.746315ms)
+✔ known failures and timeouts stay primary outcomes without retries; unsolicited retries reject (0.270359ms)
+✔ reservation over cap and terminal without matching BEGIN cannot enter the journal state (0.592645ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 20.430392
