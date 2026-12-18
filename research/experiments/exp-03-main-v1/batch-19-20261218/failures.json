@@ -1,0 +1,54 @@
+[
+  {
+    "position": 1832,
+    "caseId": "main-038",
+    "mode": "SINGLE_STAGE",
+    "operation": "generate",
+    "repetition": 4,
+    "outcome": "FAILED",
+    "body": {
+      "httpStatus": 422,
+      "response": {
+        "schemaVersion": "1",
+        "requestId": "37d423be-629d-4260-85da-a93f892ff2e0",
+        "executionId": "c128c211-ed88-4562-9c0d-4a680d164c5e",
+        "mode": "SINGLE_STAGE",
+        "error": {
+          "code": "POST_VALIDATION_FAILED",
+          "message": "POST_VALIDATION_FAILED",
+          "retryable": false
+        },
+        "meta": {
+          "traceId": "865eb317-7b3f-451d-89ae-3d3b92cb6b80"
+        }
+      }
+    },
+    "openaiMicroUsd": 25332
+  },
+  {
+    "position": 1887,
+    "caseId": "main-100",
+    "mode": "SINGLE_STAGE",
+    "operation": "recommend",
+    "repetition": 4,
+    "outcome": "FAILED",
+    "body": {
+      "httpStatus": 502,
+      "response": {
+        "schemaVersion": "1",
+        "requestId": "8872fed0-bba1-43dc-89e5-2a357a9cc88d",
+        "executionId": "e52b0d87-49cb-4973-a597-6dedde18fdd1",
+        "mode": "SINGLE_STAGE",
+        "error": {
+          "code": "PROVIDER_FAILED",
+          "message": "PROVIDER_FAILED",
+          "retryable": true
+        },
+        "meta": {
+          "traceId": "9ff61a27-02ba-4397-9a08-f345534f0a43"
+        }
+      }
+    },
+    "openaiMicroUsd": null
+  }
+]

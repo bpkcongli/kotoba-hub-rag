@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "exp-03-batch-19-verification-v1",
+  "checkedAt": "2026-12-18T05:52:52.125294+00:00",
+  "status": "PASS",
+  "protectedBindingsVerified": 3734,
+  "frozenBindingsVerified": 583,
+  "primaryScheduledOperations": 2400,
+  "primaryScheduledParents": 1800,
+  "batchPrimaryTerminals": 87,
+  "validBatchTraces": 87,
+  "historicalOutcomesUnchanged": true,
+  "priorRetriesUnchanged": true,
+  "unknownCostNotReplaced": true,
+  "historicalReservationRetainedMicroUsd": 163234,
+  "testsPassed": 16,
+  "strictTypecheck": "PASS",
+  "lint": "PASS",
+  "format": "PASS",
+  "reviewScope": "MAIN_AGENT_DIFF_AND_BEHAVIOR_VERIFICATION",
+  "providerCallsByVerifier": 0,
+  "nextBatchAuthorized": false
+}

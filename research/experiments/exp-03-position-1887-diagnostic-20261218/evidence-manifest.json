@@ -1,0 +1,39 @@
+{
+  "schemaVersion": "exp-03-position-1887-diagnostic-evidence-v1",
+  "createdAt": "2026-12-18T06:02:28.876902+00:00",
+  "status": "DIAGNOSTIC_COMPLETE_MAIN_HOLD_UNCHANGED",
+  "files": {
+    "accounting.json": "aaca339e1ba53e55544de1e0caab67d16378911fe3b8fa5c597cf712c3ff6d06",
+    "attempt.json": "e6778098bb8c01d393f59033e809fea02894bc1aa6a28dfd64833e52f457e1f5",
+    "command-results.json": "f18be5d719e151a7ac7bd55315f80da1246b9402dc664c152d465932e713e2f7",
+    "dispatch-guard-tests.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "dispatch-guard-tests.stdout.log": "5f8c47c84c12a088e2dcad04276a01b947a97179109e7aa5e2aa07f433e4bb7d",
+    "execute.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "execute.stdout.log": "747ca436e784cee4d7a9a044d482d32102b638b60eb658e0471e7a5575872fcb",
+    "format.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "format.stdout.log": "17aa973d3f004560237d9a95171210b0671deff23d61628eecf7322ff5938f20",
+    "lint.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lint.stdout.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "offline-command-results.json": "b7bebb945d054884282157d4a26bd846e996077adaa63c0445cb012772bafd22",
+    "plan.json": "5c392f29297ef4c82c5b141ece35fde214fd32759c9820de90aeafd54dc55d0e",
+    "provider-dispatch.json": "a4166d4e9527a9c62aa73d8b4842f2a08fe44ef91a4f3ba37caced96390fd930",
+    "provider-result.json": "2e2dc0baeb45354112c0221b02be44a183b461df4ddfa4d9cc608044bd2496f0",
+    "result.json": "5db5ad6e244312a4f70b4f6450b35a363358e84bdb27f6d65dac77da392f7211",
+    "shared-diagnostic-source/dispatch-guard.test.ts": "b9960ebfffa1ce7552f66b9d8cb1185d2ebe10d888d3052629f5b55bdd6ea7d2",
+    "shared-diagnostic-source/dispatch-guard.ts": "5718aea4d9b6d9ab6a194bcab549061ec2179085718a7e17e433d51cf0f242d0",
+    "shared-diagnostic-source/eslint.config.mjs": "70df2c23dd4d511200ab268c7414110dcd2ddfdc655b68ee480a691ec2a3ad30",
+    "shared-diagnostic-source/position-229.ts": "7f80e919d4d2598c03243dbfb6cd2e212b27df471507bac3d903215d09103d9c",
+    "shared-diagnostic-source/tsconfig.json": "7e367c19158fa90e77d59ff08828c0b1b5c19eecb1138f34b47d43ebd76db9ce",
+    "source/eslint.config.mjs": "70df2c23dd4d511200ab268c7414110dcd2ddfdc655b68ee480a691ec2a3ad30",
+    "source/position-1887.ts": "35de84b4612028c5ffe1d94266492ad1b9b193cb1f5f85a3b311647810cb26ba",
+    "source/tsconfig.json": "7e367c19158fa90e77d59ff08828c0b1b5c19eecb1138f34b47d43ebd76db9ce",
+    "started.json": "9e53c561fcd1919b627915c2668a3819042f7e66b4faebc9c1d1f5aaf58a8ec6",
+    "transcript.json": "aaed43774ed7e2be42c5e1fc9f15b008048f0e2ff7e56c93316a37c2e1f25be1",
+    "typecheck.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "typecheck.stdout.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "verification.json": "96e6cd0435be5b793feb53c7ffc9aacd06e363d509ced5ce85817996b6c51ae6"
+  },
+  "externalBindings": {
+    "docs/research/EXP-03-position-1887-diagnostic.md": "13cf19dedd20cc6967ef9b43a20e9d023ac611fede52807c015c8f9a79a8dfd9"
+  }
+}

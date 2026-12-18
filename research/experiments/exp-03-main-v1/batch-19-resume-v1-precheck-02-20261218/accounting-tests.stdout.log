@@ -1,0 +1,41 @@
+✖ historical and continuation calls retain execution inventory, unknown costs and exact totals (231.14073ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 0
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 237.33006
+
+✖ failing tests:
+
+test at tools/exp-03-batch-19-resume-v1/accounting.test.ts:1:413
+✖ historical and continuation calls retain execution inventory, unknown costs and exact totals (231.14073ms)
+  AssertionError [ERR_ASSERTION]: The input did not match the regular expression /Execution call/. Input:
+  
+  'Error: Input agregasi accounting tidak valid'
+  
+      at TestContext.<anonymous> (/home/user/Testing/kotoba-hub-rag/tools/exp-03-batch-19-resume-v1/accounting.test.ts:44:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.start (node:internal/test_runner/test:1262:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17)
+      at async <anonymous> (/home/user/Testing/kotoba-hub-rag/tools/exp-03-batch-19-resume-v1/accounting.test.ts:12:1) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: Error: Input agregasi accounting tidak valid
+        at aggregateAccounting (/home/user/Testing/kotoba-hub-rag/src/modules/observability/application/aggregation.ts:383:11)
+        at online (/home/user/Testing/kotoba-hub-rag/tools/exp-03-batch-19-resume-v1/accounting.test.ts:36:5)
+        at <anonymous> (/home/user/Testing/kotoba-hub-rag/tools/exp-03-batch-19-resume-v1/accounting.test.ts:45:11)
+        at getActual (node:assert:611:5)
+        at strict.throws (node:assert:759:24)
+        at TestContext.<anonymous> (/home/user/Testing/kotoba-hub-rag/tools/exp-03-batch-19-resume-v1/accounting.test.ts:44:10)
+        at Test.runInAsyncScope (node:async_hooks:227:14)
+        at Test.run (node:internal/test_runner/test:1402:25)
+        at Test.start (node:internal/test_runner/test:1262:17)
+        at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17),
+    expected: /Execution call/,
+    operator: 'throws',
+    diff: 'simple'
+  }

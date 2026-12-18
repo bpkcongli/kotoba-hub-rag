@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "exp-03-batch-19-resume-v1-verification-v1",
+  "checkedAt": "2026-12-18T06:13:01.566321+00:00",
+  "status": "PASS",
+  "protectedBindingsVerified": 3592,
+  "frozenBindingsVerified": 583,
+  "primaryScheduledOperations": 2400,
+  "primaryScheduledParents": 1800,
+  "newPrimaryTerminals": 13,
+  "validNewTraces": 14,
+  "historicalFirst1887OutcomesUnchanged": true,
+  "priorRetriesUnchanged": true,
+  "unknownCostNotReplaced": true,
+  "historicalReservationRetainedMicroUsd": 291746,
+  "testsPassed": 18,
+  "strictTypecheck": "PASS",
+  "lint": "PASS",
+  "format": "PASS",
+  "independentAgentReview": "PASS_AFTER_REPORTING_FIX",
+  "humanValidationClaimed": false,
+  "providerCallsByVerifier": 0,
+  "nextBatchAuthorized": false
+}

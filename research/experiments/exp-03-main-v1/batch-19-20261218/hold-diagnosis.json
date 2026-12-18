@@ -1,0 +1,214 @@
+{
+  "status": "HOLD",
+  "reason": "NEW_UNKNOWN_OPENAI_CHARGE",
+  "position": 1887,
+  "serviceHttpStatus": 502,
+  "providerAttempt": {
+    "kind": "model_attempt",
+    "attemptId": "ba542cc5-fb75-47ae-954c-b1321174dddb",
+    "purpose": "recommend",
+    "provider": "openai",
+    "model": "gpt-5.6-terra",
+    "configVersion": "base-01-v1",
+    "configurationHash": "a6c32ed660c39b9472a22d61bbbfa1f3713c7e9f544824896cd147db0cf29c80",
+    "endpointHash": "ee0291cefbb5b6136483fb38ba9efe9264f9b685d5006c273e293a54b43a1883",
+    "profile": null,
+    "servedRevision": null,
+    "itemCount": 1,
+    "httpStatus": 503,
+    "retryAfterMs": 6000,
+    "providerRequestIdHash": "7ea9bbe7aa0104d69a5cbfc1608fc75d9227b2261c2552a0f4bd555082c4aa2e",
+    "errorCode": "PROVIDER_FAILED",
+    "remoteOutcome": "response_received",
+    "accounting": {
+      "attemptId": "ba542cc5-fb75-47ae-954c-b1321174dddb",
+      "purpose": "recommend",
+      "phase": "ONLINE",
+      "retryKind": "INITIAL",
+      "provider": "openai",
+      "model": "gpt-5.6-terra",
+      "billingProfile": "unverified-openai-text",
+      "timestamp": "2026-12-18T05:51:34.696Z",
+      "usage": null,
+      "billableUnits": [],
+      "reportedCost": null,
+      "hostingChargeId": null,
+      "schemaVersion": "obs-02-call-v1",
+      "priceSnapshotId": "obs-02-2026-11-25-v1",
+      "priceSnapshotHash": "936450e31b06481f1c07f71a9a866b8a5afd26dd24069efe0013bbae562c74ee",
+      "priceEntryId": null,
+      "cost": {
+        "kind": "PER_CALL",
+        "origin": "UNKNOWN",
+        "reason": "NO_MATCHING_PRICE",
+        "components": [
+          {
+            "unit": "UNKNOWN_CALL",
+            "quantity": null,
+            "rateUsd": null,
+            "perUnits": 1,
+            "amountUsd": null
+          }
+        ],
+        "totalUsd": null,
+        "knownSubtotalUsd": "0",
+        "status": "UNKNOWN",
+        "knownComponents": 0,
+        "unknownComponents": 1
+      }
+    }
+  },
+  "newReservationMicroUsd": 128512,
+  "historicalReservationMicroUsd": 163234,
+  "totalHeldMicroUsd": 291746,
+  "remainingBatchPositions": [
+    1888,
+    1889,
+    1890,
+    1891,
+    1892,
+    1893,
+    1894,
+    1895,
+    1896,
+    1897,
+    1898,
+    1899,
+    1900
+  ],
+  "remainingBatchOperations": [
+    {
+      "requestId": "de7e0670-cd45-45e9-801e-70b628da67e7",
+      "parentId": "main-007:ADAPTIVE:4",
+      "caseId": "main-007",
+      "mode": "ADAPTIVE",
+      "repetition": 4,
+      "operation": "generate",
+      "status": "NOT_EXECUTED",
+      "result": null
+    },
+    {
+      "requestId": "ac1fbb57-c291-48b1-859f-2bc262a36491",
+      "parentId": "main-007:SINGLE_STAGE:4",
+      "caseId": "main-007",
+      "mode": "SINGLE_STAGE",
+      "repetition": 4,
+      "operation": "generate",
+      "status": "NOT_EXECUTED",
+      "result": null
+    },
+    {
+      "requestId": "ab613a3f-3702-45d5-8970-1bc41c38fc28",
+      "parentId": "main-007:LLM_ONLY:4",
+      "caseId": "main-007",
+      "mode": "LLM_ONLY",
+      "repetition": 4,
+      "operation": "generate",
+      "status": "NOT_EXECUTED",
+      "result": null
+    },
+    {
+      "requestId": "80fb16ac-a539-4c5f-8480-0d1fa6f4d606",
+      "parentId": "main-075:LLM_ONLY:4",
+      "caseId": "main-075",
+      "mode": "LLM_ONLY",
+      "repetition": 4,
+      "operation": "evaluate",
+      "status": "NOT_EXECUTED",
+      "result": null
+    },
+    {
+      "requestId": "06d13ba6-a165-4a8a-88af-a4adfc88ce62",
+      "parentId": "main-075:SINGLE_STAGE:4",
+      "caseId": "main-075",
+      "mode": "SINGLE_STAGE",
+      "repetition": 4,
+      "operation": "evaluate",
+      "status": "NOT_EXECUTED",
+      "result": null
+    },
+    {
+      "requestId": "ce3218df-435e-4d05-8d4a-a0c305a06c26",
+      "parentId": "main-075:ADAPTIVE:4",
+      "caseId": "main-075",
+      "mode": "ADAPTIVE",
+      "repetition": 4,
+      "operation": "evaluate",
+      "status": "NOT_EXECUTED",
+      "result": null
+    },
+    {
+      "requestId": "26d78548-87dc-452b-875e-6bd7ff0b643e",
+      "parentId": "main-018:LLM_ONLY:4",
+      "caseId": "main-018",
+      "mode": "LLM_ONLY",
+      "repetition": 4,
+      "operation": "generate",
+      "status": "NOT_EXECUTED",
+      "result": null
+    },
+    {
+      "requestId": "9da6c74d-14af-4f21-8f14-4c10f7a750b2",
+      "parentId": "main-018:ADAPTIVE:4",
+      "caseId": "main-018",
+      "mode": "ADAPTIVE",
+      "repetition": 4,
+      "operation": "generate",
+      "status": "NOT_EXECUTED",
+      "result": null
+    },
+    {
+      "requestId": "e6dd89f8-bed0-4447-8d0c-0af6c4a10bb9",
+      "parentId": "main-018:SINGLE_STAGE:4",
+      "caseId": "main-018",
+      "mode": "SINGLE_STAGE",
+      "repetition": 4,
+      "operation": "generate",
+      "status": "NOT_EXECUTED",
+      "result": null
+    },
+    {
+      "requestId": "35404d71-36c2-46ac-83b6-ff827ee24683",
+      "parentId": "main-060:SINGLE_STAGE:4",
+      "caseId": "main-060",
+      "mode": "SINGLE_STAGE",
+      "repetition": 4,
+      "operation": "evaluate",
+      "status": "NOT_EXECUTED",
+      "result": null
+    },
+    {
+      "requestId": "c2017a64-50b0-4e22-8495-1e37bd720854",
+      "parentId": "main-060:LLM_ONLY:4",
+      "caseId": "main-060",
+      "mode": "LLM_ONLY",
+      "repetition": 4,
+      "operation": "evaluate",
+      "status": "NOT_EXECUTED",
+      "result": null
+    },
+    {
+      "requestId": "2f5b3f58-d38d-42f1-8756-a7de44942e83",
+      "parentId": "main-060:ADAPTIVE:4",
+      "caseId": "main-060",
+      "mode": "ADAPTIVE",
+      "repetition": 4,
+      "operation": "evaluate",
+      "status": "NOT_EXECUTED",
+      "result": null
+    },
+    {
+      "requestId": "f9b6792b-7b24-43f9-826e-a27a90d8b382",
+      "parentId": "main-068:SINGLE_STAGE:4",
+      "caseId": "main-068",
+      "mode": "SINGLE_STAGE",
+      "repetition": 4,
+      "operation": "evaluate",
+      "status": "NOT_EXECUTED",
+      "result": null
+    }
+  ],
+  "newRetries": 0,
+  "automaticContinuationAllowed": false,
+  "resolution": "RECONCILE_UNKNOWN_CHARGE_OR_EXPLICIT_RESEARCHER_AMENDMENT_WITH_RESERVATION_RETAINED"
+}

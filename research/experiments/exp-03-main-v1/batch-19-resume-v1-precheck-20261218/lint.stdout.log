@@ -1,0 +1,8 @@
+
+/home/user/Testing/kotoba-hub-rag/tools/exp-03-batch-19-resume-v1/cli.ts
+  543:15  error  Unsafe assignment of an `any` value                       @typescript-eslint/no-unsafe-assignment
+  544:42  error  Unsafe member access .originalPosition on an `any` value  @typescript-eslint/no-unsafe-member-access
+  545:18  error  Unsafe member access .inspection on an `any` value        @typescript-eslint/no-unsafe-member-access
+
+✖ 3 problems (3 errors, 0 warnings)
+

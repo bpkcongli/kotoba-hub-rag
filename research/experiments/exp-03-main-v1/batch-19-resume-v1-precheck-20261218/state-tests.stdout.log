@@ -1,0 +1,13 @@
+✔ one retry precedes thirteen primaries without resetting batch expenses or reservations (5.312826ms)
+✔ pending BEGIN retains the old reservation and holds its new reservation without redelivery (0.777035ms)
+✔ unknown, unpriced, over-reservation or failed retry holds rather than advancing (0.7375ms)
+✔ final-slot unknown cost still holds; known primary failures remain terminal without extra retry (0.26546ms)
+✔ unauthorized retry index, missing BEGIN, mismatched task and cumulative batch cap reject (1.58621ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 21.172375
