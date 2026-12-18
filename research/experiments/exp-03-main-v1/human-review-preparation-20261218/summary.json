@@ -1,0 +1,34 @@
+{
+  "schemaVersion": "exp-03-human-review-preparation-v1",
+  "task": "EXP-03",
+  "status": "PREPARED_PENDING_HUMAN_RATINGS",
+  "primaryAnalysisVersion": "exp-03-amended-primary-v1",
+  "postMainPrimarySelectionAmendment": true,
+  "sampling": "FROZEN_36_STRATA_X_10_PARENTS_NO_FAILURE_REPLACEMENT",
+  "parentUnits": 360,
+  "childSlots": 480,
+  "scoreableSlots": 467,
+  "unavailableSlots": 13,
+  "selectedOutcomes": {
+    "DOMAIN_VALID_SUCCESS": 467,
+    "FAILED": 13
+  },
+  "selectedFirstAttemptOutcomes": {
+    "DOMAIN_VALID_SUCCESS": 466,
+    "FAILED": 13,
+    "TIMEOUT": 1
+  },
+  "selectedAmendedSlots": 1,
+  "selectedAmendedParents": 1,
+  "observedHumanRatings": 0,
+  "judgeSessionsExecuted": 0,
+  "providerCalls": 0,
+  "icc": null,
+  "humanRaterId": null,
+  "frozenAt": null,
+  "mainManualCoverageAvailable": false,
+  "manualAllOrNEGroups": 18,
+  "entireGroupManualScoringSatisfiedBySample": false,
+  "verifiedSourceFiles": 7994,
+  "blindingLimitation": "Mode/case/repetition/outcome/route/judge scores omitted; domain text and evidence may reveal treatment. Operator exposure must be disclosed by the human rater."
+}

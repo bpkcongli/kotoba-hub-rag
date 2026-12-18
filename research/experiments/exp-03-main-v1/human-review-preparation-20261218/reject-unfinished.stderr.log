@@ -1,0 +1,19 @@
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Rating manusia belum lengkap
+
+467 !== 0
+
+    at progress (/home/user/Testing/kotoba-hub-rag/tools/exp-03-human-review/validate.ts:176:12)
+    at async <anonymous> (/home/user/Testing/kotoba-hub-rag/tools/exp-03-human-review/cli.ts:28:30) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 467,
+  expected: 0,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.22.3

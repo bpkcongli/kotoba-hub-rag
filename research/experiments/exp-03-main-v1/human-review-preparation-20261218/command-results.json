@@ -1,0 +1,112 @@
+[
+  {
+    "name": "unit-tests",
+    "executable": "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+    "args": [
+      "--import",
+      "tsx",
+      "tools/exp-03-human-review/review.test.ts"
+    ],
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "passed": true
+  },
+  {
+    "name": "typecheck",
+    "executable": "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+    "args": [
+      "node_modules/typescript/bin/tsc",
+      "-p",
+      "tools/exp-03-human-review/tsconfig.json",
+      "--noEmit"
+    ],
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "passed": true
+  },
+  {
+    "name": "lint",
+    "executable": "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+    "args": [
+      "node_modules/eslint/bin/eslint.js",
+      "--config",
+      "tools/exp-03-human-review/eslint.config.mjs",
+      "tools/exp-03-human-review/cli.ts",
+      "tools/exp-03-human-review/prepare.ts",
+      "tools/exp-03-human-review/review.test.ts",
+      "tools/exp-03-human-review/sources.ts",
+      "tools/exp-03-human-review/validate.ts"
+    ],
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "passed": true
+  },
+  {
+    "name": "format",
+    "executable": "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+    "args": [
+      "node_modules/prettier/bin/prettier.cjs",
+      "--check",
+      "tools/exp-03-human-review"
+    ],
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "passed": true
+  },
+  {
+    "name": "package-verify",
+    "executable": "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+    "args": [
+      "--import",
+      "tsx",
+      "tools/exp-03-human-review/cli.ts",
+      "verify",
+      "artifacts/exp-03/exp-03-main-v1-human-review-20261218"
+    ],
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "passed": true
+  },
+  {
+    "name": "progress",
+    "executable": "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+    "args": [
+      "--import",
+      "tsx",
+      "tools/exp-03-human-review/cli.ts",
+      "progress",
+      "artifacts/exp-03/exp-03-main-v1-human-review-20261218"
+    ],
+    "exitCode": 0,
+    "expectedExitCode": 0,
+    "passed": true
+  },
+  {
+    "name": "reject-unfinished",
+    "executable": "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+    "args": [
+      "--import",
+      "tsx",
+      "tools/exp-03-human-review/cli.ts",
+      "validate",
+      "artifacts/exp-03/exp-03-main-v1-human-review-20261218"
+    ],
+    "exitCode": 1,
+    "expectedExitCode": 1,
+    "passed": true
+  },
+  {
+    "name": "reject-overwrite",
+    "executable": "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+    "args": [
+      "--import",
+      "tsx",
+      "tools/exp-03-human-review/cli.ts",
+      "prepare",
+      "artifacts/exp-03/exp-03-main-v1-human-review-20261218"
+    ],
+    "exitCode": 1,
+    "expectedExitCode": 1,
+    "passed": true
+  }
+]

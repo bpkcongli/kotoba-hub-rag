@@ -1,0 +1,15 @@
+node:internal/fs/promises:1571
+  return await PromisePrototypeThen(
+         ^
+
+Error: EEXIST: file already exists, mkdir '/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-human-review-20261218'
+    at async mkdir (node:internal/fs/promises:1571:10)
+    at async prepare (/home/user/Testing/kotoba-hub-rag/tools/exp-03-human-review/prepare.ts:186:3)
+    at async <anonymous> (/home/user/Testing/kotoba-hub-rag/tools/exp-03-human-review/cli.ts:13:30) {
+  errno: -17,
+  code: 'EEXIST',
+  syscall: 'mkdir',
+  path: '/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-human-review-20261218'
+}
+
+Node.js v24.22.3

@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "exp-03-human-review-verification-v1",
+  "recordedAt": "2026-12-18T09:59:55.402Z",
+  "task": "EXP-03",
+  "status": "PASS_PACKAGE_READY_HUMAN_RATINGS_PENDING",
+  "node": "v24.22.3",
+  "bundle": "artifacts/exp-03/exp-03-main-v1-human-review-20261218",
+  "primaryAnalysisVersion": "exp-03-amended-primary-v1",
+  "parentUnits": 360,
+  "childSlots": 480,
+  "strata": 36,
+  "parentsPerStratum": 10,
+  "scoreableSlots": 467,
+  "unavailableSlots": 13,
+  "allHumanRatingsBlank": true,
+  "observedHumanRatings": 0,
+  "judgeSessionsExecuted": 0,
+  "providerCalls": 0,
+  "structuralOnly": true,
+  "independentReview": false,
+  "testsPassed": 7,
+  "commands": [
+    {
+      "name": "unit-tests",
+      "exitCode": 0,
+      "passed": true
+    },
+    {
+      "name": "typecheck",
+      "exitCode": 0,
+      "passed": true
+    },
+    {
+      "name": "lint",
+      "exitCode": 0,
+      "passed": true
+    },
+    {
+      "name": "format",
+      "exitCode": 0,
+      "passed": true
+    },
+    {
+      "name": "package-verify",
+      "exitCode": 0,
+      "passed": true
+    },
+    {
+      "name": "progress",
+      "exitCode": 0,
+      "passed": true
+    },
+    {
+      "name": "reject-unfinished",
+      "exitCode": 1,
+      "passed": true
+    },
+    {
+      "name": "reject-overwrite",
+      "exitCode": 1,
+      "passed": true
+    }
+  ],
+  "zip": {
+    "path": "artifacts/exp-03/exp-03-main-v1-human-review-20261218-human-only.zip",
+    "sha256": "3cdfced3d392f5db95be5fb9f2cb0535197bec91cbd481059ef975ec0c4c1eb4",
+    "files": 729,
+    "humanOnly": true,
+    "integrityChecked": true
+  },
+  "packageBindingsSha256": "b613971292fc8ee79067419542cccf97b649971b2fe0aef1fb097f09d18e257e",
+  "verifiedSourceFiles": 7994,
+  "remaining": [
+    "HUMAN_RATING_AND_DISCLOSURE",
+    "HUMAN_FREEZE_BEFORE_MAIN_JUDGE_DISCLOSURE",
+    "JUDGE_MAIN_AND_ICC_AUDIT",
+    "MANUAL_ALL_OR_NE_COVERAGE_DECISION",
+    "FINAL_EXPERIMENT_RECONCILIATION_AND_EXP04"
+  ]
+}
