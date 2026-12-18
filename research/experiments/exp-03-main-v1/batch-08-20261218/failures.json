@@ -1,0 +1,106 @@
+[
+  {
+    "position": 710,
+    "caseId": "main-031",
+    "mode": "LLM_ONLY",
+    "operation": "generate",
+    "repetition": 2,
+    "outcome": "FAILED",
+    "body": {
+      "httpStatus": 422,
+      "response": {
+        "schemaVersion": "1",
+        "requestId": "4f351180-c80b-470c-88e5-61ba1114de2e",
+        "executionId": "16bd130b-8fc3-4436-ab6f-b0f62b5ddacc",
+        "mode": "LLM_ONLY",
+        "error": {
+          "code": "POST_VALIDATION_FAILED",
+          "message": "POST_VALIDATION_FAILED",
+          "retryable": false
+        },
+        "meta": {
+          "traceId": "924a6965-043b-43b5-bddc-49899f47bfde"
+        }
+      }
+    },
+    "openaiMicroUsd": 36433
+  },
+  {
+    "position": 731,
+    "caseId": "main-062",
+    "mode": "ADAPTIVE",
+    "operation": "evaluate",
+    "repetition": 2,
+    "outcome": "FAILED",
+    "body": {
+      "httpStatus": 422,
+      "response": {
+        "schemaVersion": "1",
+        "requestId": "8b696bcd-50bc-4ce6-845e-85290ed199e7",
+        "executionId": "ff325404-3557-4831-b6cd-24e76914597a",
+        "mode": "ADAPTIVE",
+        "error": {
+          "code": "POST_VALIDATION_FAILED",
+          "message": "POST_VALIDATION_FAILED",
+          "retryable": false
+        },
+        "meta": {
+          "traceId": "890a4fdb-1eb4-4a23-99d0-f76bc5e8cf92"
+        }
+      }
+    },
+    "openaiMicroUsd": 2702
+  },
+  {
+    "position": 732,
+    "caseId": "main-062",
+    "mode": "LLM_ONLY",
+    "operation": "evaluate",
+    "repetition": 2,
+    "outcome": "FAILED",
+    "body": {
+      "httpStatus": 422,
+      "response": {
+        "schemaVersion": "1",
+        "requestId": "2362623d-f729-46a3-897c-53c0fcf7ac9f",
+        "executionId": "a6b69e6a-74ad-48d7-8f6e-c03cfbb5a3c3",
+        "mode": "LLM_ONLY",
+        "error": {
+          "code": "POST_VALIDATION_FAILED",
+          "message": "POST_VALIDATION_FAILED",
+          "retryable": false
+        },
+        "meta": {
+          "traceId": "05b8d4d6-39b1-4881-8219-28114a713ea7"
+        }
+      }
+    },
+    "openaiMicroUsd": 2219
+  },
+  {
+    "position": 789,
+    "caseId": "main-032",
+    "mode": "SINGLE_STAGE",
+    "operation": "generate",
+    "repetition": 2,
+    "outcome": "FAILED",
+    "body": {
+      "httpStatus": 422,
+      "response": {
+        "schemaVersion": "1",
+        "requestId": "5a078f90-19a1-438c-8b59-b25233e542b5",
+        "executionId": "17ca7a3c-fe58-46c5-b52d-16e156b6e297",
+        "mode": "SINGLE_STAGE",
+        "error": {
+          "code": "POST_VALIDATION_FAILED",
+          "message": "POST_VALIDATION_FAILED",
+          "retryable": false
+        },
+        "meta": {
+          "traceId": "ee13de5f-84f6-4abb-85d5-1d06d2096944"
+        }
+      }
+    },
+    "openaiMicroUsd": 34112
+  }
+]
