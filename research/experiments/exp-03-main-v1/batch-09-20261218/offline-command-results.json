@@ -1,0 +1,92 @@
+[
+  {
+    "name": "typecheck",
+    "command": [
+      "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+      "node_modules/typescript/bin/tsc",
+      "-p",
+      "tools/exp-03-batch-09/tsconfig.json",
+      "--noEmit"
+    ],
+    "startedAt": "2026-12-18T03:17:38.973995+00:00",
+    "exitCode": 0,
+    "providerCalls": 0
+  },
+  {
+    "name": "lint",
+    "command": [
+      "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+      "node_modules/eslint/bin/eslint.js",
+      "--config",
+      "tools/exp-03-batch-09/eslint.config.mjs",
+      "tools/exp-03-batch-09/cli.ts",
+      "tools/exp-03-batch-09/live.test.ts",
+      "tools/exp-03-batch-09/live.ts",
+      "tools/exp-03-batch-09/state.test.ts",
+      "tools/exp-03-batch-09/state.ts"
+    ],
+    "startedAt": "2026-12-18T03:17:41.495171+00:00",
+    "exitCode": 0,
+    "providerCalls": 0
+  },
+  {
+    "name": "format",
+    "command": [
+      "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+      "node_modules/prettier/bin/prettier.cjs",
+      "--check",
+      "tools/exp-03-batch-09"
+    ],
+    "startedAt": "2026-12-18T03:17:43.122421+00:00",
+    "exitCode": 0,
+    "providerCalls": 0
+  },
+  {
+    "name": "state-tests",
+    "command": [
+      "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+      "--import",
+      "tsx",
+      "tools/exp-03-batch-09/state.test.ts"
+    ],
+    "startedAt": "2026-12-18T03:17:43.336269+00:00",
+    "exitCode": 0,
+    "providerCalls": 0
+  },
+  {
+    "name": "live-tests",
+    "command": [
+      "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+      "--import",
+      "tsx",
+      "tools/exp-03-batch-09/live.test.ts"
+    ],
+    "startedAt": "2026-12-18T03:17:43.455604+00:00",
+    "exitCode": 0,
+    "providerCalls": 0
+  },
+  {
+    "name": "journal-tests",
+    "command": [
+      "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+      "--import",
+      "tsx",
+      "tools/exp-03-resume-v1/journal.test.ts"
+    ],
+    "startedAt": "2026-12-18T03:17:44.511900+00:00",
+    "exitCode": 0,
+    "providerCalls": 0
+  },
+  {
+    "name": "transport-tests",
+    "command": [
+      "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+      "--import",
+      "tsx",
+      "tools/exp-03/transport.test.ts"
+    ],
+    "startedAt": "2026-12-18T03:17:44.656675+00:00",
+    "exitCode": 0,
+    "providerCalls": 0
+  }
+]

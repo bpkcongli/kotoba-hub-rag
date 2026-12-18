@@ -1,0 +1,81 @@
+{
+  "schemaVersion": "exp-03-batch-09-command-results-v1",
+  "offlineCommands": "offline-command-results.json",
+  "commands": [
+    {
+      "command": [
+        "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+        "--import",
+        "tsx",
+        "tools/exp-03-batch-09/cli.ts",
+        "prepare"
+      ],
+      "exitCode": 0,
+      "providerCalls": 0
+    },
+    {
+      "command": [
+        "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+        "--import",
+        "tsx",
+        "tools/exp-03-batch-09/cli.ts",
+        "preflight"
+      ],
+      "exitCode": 0,
+      "providerCalls": 0,
+      "stdout": "preflight-before.json",
+      "stderr": "preflight-before.stderr.log"
+    },
+    {
+      "command": [
+        "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+        "--import",
+        "tsx",
+        "tools/exp-03-batch-09/cli.ts",
+        "execute",
+        "--dispatch-paid"
+      ],
+      "exitCode": 0,
+      "startedAt": "2026-12-18T03:18:21.943Z",
+      "completedAt": "2026-12-18T03:26:52.240Z",
+      "stdout": "execute.stdout.log",
+      "stderr": "execute.stderr.log"
+    },
+    {
+      "command": [
+        "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+        "--import",
+        "tsx",
+        "tools/exp-03-batch-09/cli.ts",
+        "report"
+      ],
+      "exitCode": 0,
+      "providerCalls": 0,
+      "stdout": "report.stdout.log",
+      "stderr": "report.stderr.log"
+    },
+    {
+      "command": [
+        "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+        "--import",
+        "tsx",
+        "tools/exp-03-batch-09/cli.ts",
+        "preflight"
+      ],
+      "exitCode": 0,
+      "providerCalls": 0,
+      "stdout": "preflight-after.json",
+      "stderr": "preflight-after.stderr.log"
+    },
+    {
+      "command": [
+        "python3",
+        "/tmp/exp03-batch09-finalize.py"
+      ],
+      "exitCode": 0,
+      "providerCalls": 0,
+      "stdout": "finalize.stdout.log",
+      "stderr": "finalize.stderr.log"
+    }
+  ]
+}
