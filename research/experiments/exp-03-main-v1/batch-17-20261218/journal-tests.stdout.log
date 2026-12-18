@@ -1,0 +1,14 @@
+✔ durable BEGIN and TERMINAL round-trip as an ordered chain retaining failed outcome (10.397225ms)
+✔ duplicate append cannot overwrite an existing BEGIN or mutate stale caller state (2.835739ms)
+✔ an incomplete BEGIN remains visible for conservative pending-dispatch recovery (1.192752ms)
+✔ a different manifest binding cannot read an otherwise intact journal (2.868618ms)
+✔ changed payload, predecessor, sequence or digest is rejected (5.128914ms)
+✔ a gap or unexpected file prevents silently reading only part of the journal (1.663943ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 28.618808
