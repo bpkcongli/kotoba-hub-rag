@@ -1,0 +1,20 @@
+{
+  "startedAt": "2026-12-19T22:32:58.204917+00:00",
+  "finishedAt": "2026-12-19T22:33:00.352058+00:00",
+  "arguments": [
+    "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+    "--import",
+    "tsx",
+    "tools/exp-03-scoring/sessions.ts",
+    "run-batch",
+    "artifacts/exp-03/exp-03-main-v1-scoring-batch17-orbit-20261220/export",
+    "artifacts/exp-03/exp-03-main-v1-scoring-batch17-orbit-20261220/sessions",
+    "research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batches/batch-17.json",
+    "research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batch-17-orbit-20261220/failure-reconciliation.json",
+    "research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batch-17-orbit-20261220/authorization.json"
+  ],
+  "exitCode": 1,
+  "logSha256": "30b8cbd3e6018f58991e5d1b22d679ad7112520148d5cc4086750753252f9017",
+  "authorizationSha256": "4e5f5fd5d97976416b8529588059b4febad423123d84d0ba9cedf8320897acad",
+  "automaticRetry": false
+}

@@ -1,0 +1,14 @@
+{
+  "recordedAt": "2026-12-19T23:06:38.255512+00:00",
+  "files": {
+    "research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batch-17-orbit-20261220/operator/continue.py": "b445afd51dc2f653e5b4b8d90bf83405b9d8a491fe16d0895262c753bfe5615d",
+    "research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batch-17-orbit-20261220/operator/finalize.py": "e849832781501fb752be520aa551a14130b03ce003fee19319687ac92d0b6faa",
+    "research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batch-17-orbit-20261220/operator/prepare.py": "ed588ad9f23ae920a7ddc939ef4b1a231be8b0c1701812b3f137375d62f3310a",
+    "research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batch-17-orbit-20261220/operator/progress.py": "952899f6f406e1ff047efd749feaf0dae3f00d3f90cd5de4ae2ddda4f5dc6b8d",
+    "research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batch-17-orbit-20261220/operator/run-dispatch02.py": "334624db651923127cef415a5876d0abccb25f1fc4b5f58d190fe826872fdbe7",
+    "research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batch-17-orbit-20261220/operator/run.py": "dfecaa0b77773da4c3553118551f66e1830d8aa33fbd51bd382df3bd2b73305d",
+    "research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batch-17-orbit-20261220/operator/seal.py": "34cc395b62b98708e59e5fa4d63d99d2e4894275d0e0be4cec320d7dd8adbfa6",
+    "research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batch-17-orbit-20261220/operator/update-docs.py": "250974243175915967f71922d5c8806a509d72fddab0e7cda9922de140326f20"
+  },
+  "purpose": "Operator preparation, dispatch, failure reconciliation, unattempted-only continuation, progress, finalization, documentation and evidence sealing; no judge prompt or runtime source changes."
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": "exp-03-judge-failure-diagnostic-v1",
+  "recordedAt": "2026-12-19T22:43:11.188Z",
+  "task": "EXP-03",
+  "batch": 17,
+  "taskId": "979376a63e2ee7f2ce4e9d52bcf8433df9dbabb5dd7ffdc6b446338bca6041f4-generate",
+  "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch17-orbit-20261220/sessions/979376a63e2ee7f2ce4e9d52bcf8433df9dbabb5dd7ffdc6b446338bca6041f4-generate.result.json",
+  "resultSha256": "ef2090b055062cf5af27bc1b91b01c07c579ab16040df89e27464dde6d55ebd3",
+  "status": "FAILED",
+  "strictImportError": "Response Codex tidak sesuai schema strict",
+  "schemaErrors": [
+    {
+      "instancePath": "/requestSha256",
+      "schemaPath": "#/properties/requestSha256/pattern",
+      "keyword": "pattern",
+      "params": {
+        "pattern": "^[a-f0-9]{64}$"
+      },
+      "message": "must match pattern \"^[a-f0-9]{64}$\""
+    }
+  ],
+  "expectedTaskId": "979376a63e2ee7f2ce4e9d52bcf8433df9dbabb5dd7ffdc6b446338bca6041f4-generate",
+  "observedTaskId": "979376a63e2ee7f2ce4e9d52bcf8433df9dbabb5dd7ffdc6b446338bca6041f4-generate",
+  "expectedRequestSha256": "900a9d6cb1cb8459658acc050d808d7c8c7691a4a65006d9f0696a4db44f6551",
+  "observedRequestSha256": "900a9d6cb1cb8459658acc050d808d7c8c7691a4a65006d9f0696a4a65006d9f0696a4db44f6551",
+  "expectedRequestSha256Length": 64,
+  "observedRequestSha256Length": 79,
+  "eventAudit": {
+    "threadCount": 1,
+    "sessionReference": "01a29076-3cbf-74c1-9a3b-d539d321fefd",
+    "completedTurns": 1,
+    "externalToolEvents": 0,
+    "errorEvents": 0,
+    "usageLimitReached": false,
+    "observedCliUsage": {
+      "input_tokens": 20364,
+      "cached_input_tokens": 8320,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 5747,
+      "reasoning_output_tokens": 516
+    }
+  },
+  "classification": "STRICT_SCHEMA_INVALID_REQUEST_SHA256_LENGTH",
+  "retryAuthorized": false,
+  "originalResponseModified": false,
+  "disposition": "RETAIN_FAILED_NO_SEMANTIC_SCORES"
+}
