@@ -41,6 +41,32 @@ Kebijakan autentikasi ChatGPT/Pro-only pada manifest historis digantikan
 khusus scope tersebut, tanpa menulis ulang manifest. Cohort Orbit
 `exp-03-judge-orbit-v1` terpisah dari `exp-03-judge-chatgpt-login-v1`.
 
+Permintaan peneliti berikutnya mengotorisasi tepat 100 task batch 03 melalui
+Orbit. [Otorisasi batch 03](../../research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batch-03-orbit-20261219/authorization.json)
+mengikat daftar task dan hash batch tanpa memperluas izin delapan task
+historis. Launcher menerima 1 sampai 100 ID unik per otorisasi, memeriksa
+jumlahnya terhadap batas sesi, serta mencocokkan nomor batch sebelum dispatch.
+Batch berikutnya tetap memerlukan permintaan peneliti.
+
+[Pelaksanaan awal batch 03](../../docs/research/EXP-03-judge-batch-03.md) tertahan
+setelah 29 respons valid dan tiga kegagalan stream transport. Guard frozen
+menolak kelanjutan kegagalan exit code 1 selain `CODEX_USAGE_LIMIT`, sehingga
+68 task belum dicoba. Peneliti kemudian mengotorisasi tepat tiga retry manual
+dan kelanjutan 68 task tersebut. [Pemulihan batch 03](../../docs/research/EXP-03-judge-batch-03-recovery-v1.md)
+menyelesaikan 71 sesi baru, seluruhnya valid. Otorisasi pemulihan memakai
+`operatorRetries=3` khusus tiga ID yang terikat hash attempt asli; retry
+request/stream client tetap nol. Tidak ada izin retry tambahan.
+
+Workspace baru `artifacts/exp-03/exp-03-main-v1-scoring-batch03-recovery-v1-20261219`
+menyimpan salinan baseline dan attempt baru. `recovery.json` mengikat otorisasi,
+receipt/audit asli, inventaris artefak asli dan salinan. `recovery.ts` memeriksa
+semua binding sebelum dispatch dan audit. Ledger asli tidak ditimpa atau dihapus.
+Attempt ulang memakai `attemptNumber=2` dengan `priorResultSha256`, sedangkan
+68 task baru tetap attempt pertama. Analyzer memilih attempt terbaru yang
+diotorisasi dan mempertahankan kegagalan lama sebagai riwayat aktual; sebelum
+retry selesai, audit tetap memakai hasil gagal asli. Hasil terpilih kumulatif
+300 task dibedakan dari 303 attempt aktual.
+
 ```sh
 node --import tsx tools/exp-03-scoring/cli.ts batches /tmp/new-exp03-scoring /tmp/new-exp03-batches
 ```
@@ -56,7 +82,7 @@ Batch setelah 100 sesi pertama hanya dijalankan saat peneliti meminta lanjut.
 Untuk menjalankan satu batch yang sudah diotorisasi, gunakan file batch tersebut:
 
 ```sh
-node --import tsx tools/exp-03-scoring/sessions.ts run-batch artifacts/exp-03/exp-03-main-v1-scoring-20261219/export artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batches/batch-02.json research/experiments/exp-03-main-v1/human-review-return-20261219/batch-02-continuation-01/failure-reconciliation.json research/experiments/exp-03-main-v1/human-review-return-20261219/judge-orbit-v1-20261219/amendment.json
+node --import tsx tools/exp-03-scoring/sessions.ts run-batch artifacts/exp-03/exp-03-main-v1-scoring-batch03-recovery-v1-20261219/export artifacts/exp-03/exp-03-main-v1-scoring-batch03-recovery-v1-20261219/sessions research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batches/batch-03.json research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batch-03-recovery-v1-20261219/baseline-failure-reconciliation.json research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batch-03-recovery-v1-20261219/authorization.json
 ```
 
 `run-batch` hanya memilih task pada file batch yang belum memiliki artefak attempt.
@@ -99,7 +125,7 @@ alasan tersebut. Import main dilakukan lewat `audit`.
 ## Audit dan sumber skor
 
 ```sh
-node --import tsx tools/exp-03-scoring/cli.ts audit artifacts/exp-03/exp-03-main-v1-human-frozen-20261219 artifacts/exp-03/exp-03-main-v1-scoring-20261219 /tmp/new-exp03-audit
+node --import tsx tools/exp-03-scoring/cli.ts audit artifacts/exp-03/exp-03-main-v1-human-frozen-20261219 artifacts/exp-03/exp-03-main-v1-scoring-batch03-recovery-v1-20261219 /tmp/new-exp03-audit
 ```
 
 Command ini membuat snapshot import, pasangan manusia/judge, serta laporan.
@@ -127,6 +153,7 @@ seluruh outcome dan biaya, serta bukti handoff yang dapat diverifikasi.
 node --import tsx tools/exp-03-scoring/scoring.test.ts
 node --import tsx tools/exp-03-scoring/reconciliation.test.ts
 node --import tsx tools/exp-03-scoring/provider.test.ts
+node --import tsx tools/exp-03-scoring/recovery.test.ts
 node node_modules/typescript/bin/tsc -p tools/exp-03-scoring/tsconfig.json --noEmit
 node node_modules/eslint/bin/eslint.js --config tools/exp-03-scoring/eslint.config.mjs tools/exp-03-scoring/*.ts
 node node_modules/prettier/bin/prettier.cjs --check tools/exp-03-scoring

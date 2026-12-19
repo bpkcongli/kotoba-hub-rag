@@ -9,8 +9,12 @@ const amendment = {
   cohortId: 'exp-03-judge-orbit-v1',
   model: 'gpt-6.1-sol',
   reasoningEffort: 'medium',
+  batch: 2,
   maximumNewSessions: 8,
+  maximumConcurrentSessions: 3,
   operatorRetries: 0,
+  clientRequestRetries: 0,
+  clientStreamRetries: 0,
   modelFallback: false,
   purchasedCreditsAllowed: false,
   sourceConfigPath: '/home/user/.codex/config.toml',
@@ -67,7 +71,16 @@ await test('Provider amendments reject model, effort, destination, auth, retry, 
     { reasoningEffort: 'high' },
     { modelFallback: true },
     { operatorRetries: 1 },
+    { clientRequestRetries: 1 },
+    { clientStreamRetries: 1 },
+    { maximumConcurrentSessions: 4 },
     { maximumNewSessions: 100 },
+    { maximumNewSessions: 0 },
+    { maximumNewSessions: 101 },
+    { maximumNewSessions: 8.5 },
+    { maximumNewSessions: '8' },
+    { batch: 0 },
+    { batch: 25 },
     { purchasedCreditsAllowed: true },
     { authorizedTaskIds: amendment.authorizedTaskIds.slice(1) },
     { authorizedTaskIds: Array<string>(8).fill(amendment.authorizedTaskIds[0]!) },
@@ -76,6 +89,31 @@ await test('Provider amendments reject model, effort, destination, auth, retry, 
   ]) {
     assert.throws(() => orbitExecution({ ...amendment, ...changed }));
   }
+});
+
+await test('Orbit accepts one explicitly authorized batch of 100 unique tasks and retains the eight-task scope', () => {
+  const batch = {
+    ...amendment,
+    batch: 3,
+    maximumNewSessions: 100,
+    authorizedTaskIds: Array.from(
+      { length: 100 },
+      (_, index) => `${String(index).padStart(64, '0')}-evaluate`,
+    ),
+  };
+
+  const execution = orbitExecution(batch);
+
+  assert.equal(execution.batch, 3);
+  assert.deepEqual(execution.taskIds, batch.authorizedTaskIds);
+  assert.equal(orbitExecution(amendment).taskIds.length, 8);
+  assert.throws(() =>
+    orbitExecution({
+      ...batch,
+      maximumNewSessions: 101,
+      authorizedTaskIds: [...batch.authorizedTaskIds, `${'f'.repeat(64)}-evaluate`],
+    }),
+  );
 });
 
 await test('A complete human sample does not authorize pooling ChatGPT-login and Orbit judge cohorts', () => {

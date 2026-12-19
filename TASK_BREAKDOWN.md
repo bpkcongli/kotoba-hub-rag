@@ -1,5 +1,9 @@
 # Task Breakdown — KotobaHub RAG
 
+[Pemulihan EXP-03 batch 03, 19 Desember 2026](docs/research/EXP-03-judge-batch-03-recovery-v1.md): tiga retry manual dan 68 task belum dicoba selesai, seluruh 71 respons valid. Batch 03 terminal dengan 100 hasil valid; 103 attempt aktual termasuk tiga gagal awal tetap disimpan. Kumulatif 298 valid/dua gagal terpilih dari 300 task; riwayat 303 attempt mencakup lima gagal. Sebanyak 2.033 task belum dicoba; antrean batch 04 tanpa dispatch otomatis. ICC dan checklist EXP-03 tetap terbuka.
+
+[EXP-03 judge batch 03, 19 Desember 2026](docs/research/EXP-03-judge-batch-03.md): pelaksanaan Orbit berizin 100 task tertahan timeout transport setelah 32 sesi, dengan 29 valid/tiga gagal dan 68 belum dicoba. Kumulatif 232 sesi, 227 valid/lima gagal. Kelanjutan memerlukan keputusan amendemen guard kegagalan; ICC lintas provider ditahan dan checklist EXP-03 tetap terbuka.
+
 [Keputusan EXP-02, 16 Desember 2026](docs/research/RES-03-exp-02-amendment.md): peneliti menyetujui Q4 primer pada 80 kasus generate/evaluate dan Q3 onboarding terpisah pada 40 kasus; arah inferensi primer memperhitungkan kelompok lesson, dengan uji kasus sebagai pendamping. Served revision HF tidak lagi blocker freeze, tetap null/unverified. Endpoint biaya penelitian hanya inferensi LLM OpenAI online, termasuk seluruh attempt/retry; HF/hosting tidak masuk endpoint dan tidak dianggap gratis. Pemetaan 11 kelompok diverifikasi; kelayakan asumsi, implementasi numerik, reliabilitas Q3, kebijakan judge/manual, consumer/config main, environment serta manifest/scope/budget tetap terbuka. **EXP-02 IN_PROGRESS / belum freeze; EXP-03 belum diotorisasi.**
 
 [Penutupan EVAL-02, 13 Desember 2026](docs/research/EVAL-02-closure.md): **DONE**

@@ -1,17 +1,17 @@
 {
   "schemaVersion": "exp-03-judge-queue-state-v1",
-  "recordedAt": "2026-12-19T01:29:54.536283+00:00",
+  "recordedAt": "2026-12-19T04:05:37.338952+00:00",
   "batchManifestSha256": "ff50efd3c505ad65c7b4aedd7cb2cfdbf551af6e8214d50efa7502f5754b810a",
-  "completedBatches": 2,
-  "completedSessions": 200,
-  "strictValidResponses": 198,
+  "completedBatches": 3,
+  "completedSessions": 300,
+  "strictValidResponses": 298,
   "failedResponses": 2,
-  "remainingSessions": 2133,
-  "remainingBatches": 22,
-  "nextBatch": 3,
+  "remainingSessions": 2033,
+  "remainingBatches": 21,
+  "nextBatch": 4,
   "automaticDispatch": false,
   "executionTrigger": "EXPLICIT_USER_CONTINUE_REQUEST",
-  "reconciliationPath": "research/experiments/exp-03-main-v1/human-review-return-20261219/batch-02-continuation-01/failure-reconciliation.json",
+  "reconciliationPath": "research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batch-03-orbit-20261219/failure-reconciliation.json",
   "batches": [
     {
       "batch": 1,
@@ -42,7 +42,19 @@
       "file": "batch-03.json",
       "sessions": 100,
       "sampledAuditSessions": 100,
-      "status": "WAIT_USER_CONTINUE"
+      "status": "TERMINAL_ALL_VALID_AFTER_EXPLICIT_MANUAL_RECOVERY",
+      "terminalSessions": 100,
+      "strictValidResponses": 100,
+      "failedResponses": 0,
+      "notExecutedSessions": 0,
+      "unknownSessions": 0,
+      "inFlightSessions": 0,
+      "judgeCohorts": {
+        "exp-03-judge-orbit-v1": 100
+      },
+      "actualSessionAttempts": 103,
+      "preservedHistoricalFailedAttempts": 3,
+      "manualRetries": 3
     },
     {
       "batch": 4,
@@ -194,21 +206,26 @@
   ],
   "holdReason": null,
   "currentBatchRemainingSessions": 0,
-  "latestBatchReceiptPath": "research/experiments/exp-03-main-v1/human-review-return-20261219/judge-orbit-v1-20261219/receipt.json",
-  "latestBatchReceiptSha256": "ecd947b20c78dbd5d83f4d6e3705d4ed03d2b4eb222ba4edbe2b9730077271ef",
-  "reconciliationSha256": "5c15711fa1dd4cd8e2584a1a51c38db58aaba14a2b292643b880b22196c598cf",
+  "latestBatchReceiptPath": "research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batch-03-recovery-v1-20261219/receipt.json",
+  "latestBatchReceiptSha256": "072b11edad6b8b2bc696972d8b18164c3bee887db63300c1e3a64dc6d62af450",
+  "reconciliationSha256": "b276f8672ce300da2fea5977f3bdea04bde3aaa3e17bb0872e2639132bee989c",
   "latestContinuationReceiptPath": "research/experiments/exp-03-main-v1/human-review-return-20261219/judge-orbit-v1-20261219/receipt.json",
   "latestContinuationReceiptSha256": "ecd947b20c78dbd5d83f4d6e3705d4ed03d2b4eb222ba4edbe2b9730077271ef",
   "latestQuotaCheckPath": "research/experiments/exp-03-main-v1/human-review-return-20261219/batch-02-continuation-01/quota-check.json",
   "primaryResetsAtWib": "2026-12-19T11:22:10+07:00",
   "judgeProvider": "orbit",
   "judgeCohortId": "exp-03-judge-orbit-v1",
-  "judgeProviderAmendmentPath": "research/experiments/exp-03-main-v1/human-review-return-20261219/judge-orbit-v1-20261219/amendment.json",
-  "judgeProviderAmendmentSha256": "10d65907aa1af472315870a7f7fabafd9f1ec0965dc35921bd0c086c5e78dc90",
+  "judgeProviderAmendmentPath": "research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batch-03-recovery-v1-20261219/authorization.json",
+  "judgeProviderAmendmentSha256": "7812ac44b61a15e4e3265c3d98436ef7c1b36619c462d2ff5995081ae861e119",
   "judgeCohorts": {
-    "exp-03-judge-orbit-v1": 8,
+    "exp-03-judge-orbit-v1": 108,
     "exp-03-judge-chatgpt-login-v1": 192
   },
   "iccHoldReason": "MIXED_JUDGE_PROVIDER_COHORTS_NOT_CALIBRATED",
-  "nextBatchProviderAuthorization": "NOT_AUTHORIZED_BY_EIGHT_TASK_AMENDMENT"
+  "nextBatchProviderAuthorization": "WAIT_EXPLICIT_USER_CONTINUE_REQUEST",
+  "actualSessionAttempts": 303,
+  "actualFailedAttempts": 5,
+  "manualRetries": 3,
+  "activeScoringWorkspacePath": "artifacts/exp-03/exp-03-main-v1-scoring-batch03-recovery-v1-20261219",
+  "recoveryCohortId": "exp-03-judge-orbit-batch03-recovery-v1"
 }

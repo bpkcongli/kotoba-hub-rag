@@ -48,7 +48,14 @@ export function assertPlanBinding(
     if (key !== 'status') assert.deepEqual(result[key], value, `Plan/result mismatch: ${key}`);
   }
   for (const [key, value] of Object.entries(expected)) assert.equal(plan[key], value, key);
-  assert.equal(plan.retry, false);
+  if (plan.retry === true) {
+    assert.equal(plan.recoveryCohortId, 'exp-03-judge-orbit-batch03-recovery-v1');
+    assert.equal(plan.attemptNumber, 2);
+    assert.match(String(plan.priorResultSha256), /^[a-f0-9]{64}$/u);
+    assert.match(String(plan.recoveryAuthorizationSha256), /^[a-f0-9]{64}$/u);
+  } else {
+    assert.equal(plan.retry, false);
+  }
   assert.equal(plan.clientVersion, '0.177.3');
   assert.ok(Array.isArray(plan.arguments));
   const args = plan.arguments as unknown[];

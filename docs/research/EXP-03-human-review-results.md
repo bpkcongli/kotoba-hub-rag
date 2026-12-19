@@ -1,9 +1,11 @@
 # EXP-03: hasil penilaian manusia dan audit judge main
 
 Tanggal: 19 Desember 2026. Penilaian manusia sudah diterima, divalidasi dan
-dikunci. Batch judge 01 selesai; batch 02 tertahan batas penggunaan setelah
-92 sesi terminal. Total kumulatif 192 sesi mencakup 190 penilaian valid dan dua
-kegagalan yang dipertahankan. EXP-03 belum ditutup.
+dikunci. Batch judge 01 sampai 03 selesai. Pemulihan batch 03 melalui Orbit
+menyelesaikan tiga retry manual berizin dan 68 task yang belum dicoba, seluruhnya
+valid. Kumulatif 300 task memiliki 298 penilaian valid dan dua kegagalan
+historis. Seluruh 303 percobaan aktual, termasuk lima kegagalan, dipertahankan.
+Sebanyak 2.033 task judge belum dicoba. EXP-03 belum ditutup.
 
 Laporan ini melanjutkan [persiapan penilaian manusia](EXP-03-human-review.md).
 Dasarnya tetap primer `exp-03-amended-primary-v1`, instrumen EVAL-02 v2,
@@ -102,13 +104,16 @@ Pelaksanaan dimulai dari sampel audit. Checkpoint ditulis sebelum dispatch;
 event sesi diperiksa untuk session ID, turn selesai, error dan tool eksternal.
 Response divalidasi terhadap request, anchor, klaim dan evidence. Task gagal,
 unknown, belum dieksekusi dan checkpoint belum selesai dicatat terpisah.
-Tidak ada retry aplikasi atau perbaikan skor otomatis.
+Tidak ada retry atau perbaikan skor otomatis. Tiga retry manual pada pemulihan
+batch 03 dicatat sebagai amendemen berizin dengan lineage terpisah.
 
 ## Batas eksekusi dan antrean
 
 Peneliti membatasi gelombang ini sampai total 100 sesi judge. Sesi gagal ikut
 dihitung sebagai satu sesi, tanpa diganti oleh percobaan baru pada task yang sama.
-Batch setelahnya hanya dijalankan ketika peneliti meminta lanjut.
+Batch setelahnya hanya dijalankan ketika peneliti meminta lanjut. Amendemen
+pemulihan batch 03 berikutnya mengizinkan tiga retry manual secara eksplisit;
+jumlah task unik dan jumlah percobaan aktual dilaporkan terpisah.
 
 [Antrean batch](../../research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batches/manifest.json)
 mencakup seluruh 2.333 task secara unik dengan urutan sampel audit lebih dahulu:
@@ -117,7 +122,8 @@ mencakup seluruh 2.333 task secara unik dengan urutan sampel audit lebih dahulu:
 | ------------ | -------- | ---------------------------------------------------------- |
 | 01           | 100      | Terminal: 99 valid, 1 gagal tanpa retry                    |
 | 02           | 100      | Terminal: 99 valid, 1 gagal; 8 sesi terakhir melalui Orbit |
-| 03 sampai 23 | 21 x 100 | Menunggu permintaan lanjut                                 |
+| 03           | 100      | Terminal: 100 valid; 103 attempt termasuk 3 gagal awal     |
+| 04 sampai 23 | 20 x 100 | Menunggu permintaan lanjut                                 |
 | 24           | 33       | Menunggu permintaan lanjut                                 |
 
 Setelah batch pertama, tersisa 2.233 task dalam 23 batch. Sebanyak 367 task
@@ -177,7 +183,7 @@ batch 02 dengan hold batas penggunaan. Pada pemeriksaan kelanjutan 19 Desember
 2026 pukul 08:12:22 WIB, kuota masih 100% dan penggunaan biasa ditolak layanan;
 reset tercatat pukul 11:22:10 WIB. Dukungan rekonsiliasi kegagalan kuota exit
 code 1 telah diverifikasi offline, tetapi tidak ada sesi judge baru. Delapan
-task tetap belum dicoba. Batch 03 belum dijalankan.
+task tetap belum dicoba. Pada pemeriksaan tersebut, batch 03 belum dijalankan.
 
 Pada koreksi provider berikutnya, peneliti meminta `orbit` dari
 `/home/user/.codex/config.toml`, tetap `gpt-6.1-sol` reasoning `medium`.
@@ -195,8 +201,58 @@ task belum dieksekusi. Sampel audit memiliki 213/480 slot terminal, dengan
 267 task sampel tersisa. [Receipt Orbit](../../research/experiments/exp-03-main-v1/human-review-return-20261219/judge-orbit-v1-20261219/receipt.json)
 serta [audit baru](../../research/experiments/exp-03-main-v1/human-review-return-20261219/judge-orbit-v1-20261219/audit/analysis.json)
 mempertahankan audit/receipt sebelumnya sebagai snapshot historis. Seluruh
-960 artefak sesi lama terverifikasi identik. Antrean kini menunjuk batch 03;
-batch tersebut belum dijalankan atau diotorisasi oleh amendemen delapan task.
+960 artefak sesi lama terverifikasi identik. Antrean saat itu menunjuk batch 03;
+amendemen delapan task tidak mengotorisasi batch berikutnya.
+
+### Batch 03 melalui Orbit
+
+Atas permintaan peneliti berikutnya, batch 03 diotorisasi untuk tepat 100 task
+melalui Orbit dengan model dan reasoning yang sama. Pelaksanaan pada
+08:41:42.903 sampai 08:56:15.679 WIB menutup 32 sesi: 29 valid dan tiga
+`FAILED` dengan pesan `stream disconnected before completion: Transport error:
+timeout`. Launcher menghentikan penjadwalan dan menunggu sesi aktif selesai;
+68 task belum dicoba, tanpa retry aplikasi/klien atau task historis dikirim ulang.
+
+[Laporan batch 03](EXP-03-judge-batch-03.md) dan
+[receipt](../../research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batch-03-orbit-20261219/receipt.json)
+mencatat 32 session ID baru, concurrency maksimum tiga, nol tool eksternal,
+serta tidak ada sesi aktif atau status ledger UNKNOWN. Guard kelanjutan
+menolak timeout transport exit code 1 karena exception yang tersedia hanya
+untuk batas penggunaan. Penyelesaian backend dan biaya tidak terverifikasi;
+hasil gagal tidak diberi skor semantik atau dilabel ulang. Kelanjutan 68 task
+memerlukan keputusan amendemen peneliti.
+
+[Audit baru](../../research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batch-03-orbit-20261219/audit/analysis.json)
+mencatat kumulatif 232 sesi, 227 valid/lima gagal dan 2.101 task belum dicoba.
+Sampel audit mencapai 245/480 slot terminal dengan 235 task tersisa. Cohort
+Orbit kini 40 sesi, sedangkan login ChatGPT tetap 192 sesi. Seluruh 1.000
+hash artefak sebelumnya identik dan 1.160 hash artefak sesi terverifikasi;
+hanya 32 baris import yang berubah. Antrean tetap pada batch 03 dengan hold
+timeout transport. Batch 04 belum dijalankan.
+
+### Pemulihan batch 03 yang diotorisasi
+
+Peneliti melaporkan bahwa laptop ditutup saat sesi gagal, sehingga koneksi
+internet mungkin terputus, lalu mengotorisasi ulang tepat tiga sesi gagal dan
+68 task belum dicoba. Penjelasan jaringan tersebut dicatat sebagai self-report;
+akar masalah tidak diverifikasi secara independen.
+
+[Pemulihan versi baru](EXP-03-judge-batch-03-recovery-v1.md) berjalan pada
+10:42:52.026 sampai 11:04:44.697 WIB. Seluruh 71 respons lulus impor strict,
+tanpa kegagalan baru, retry otomatis atau sesi aktif tersisa. Batch 03 memiliki
+100 hasil task valid dari 103 attempt aktual. Ketiga attempt gagal asli tetap
+immutable di workspace lama. Workspace recovery memilih attempt terbaru yang
+diotorisasi secara eksplisit, tanpa memilih berdasarkan nilai skor.
+
+[Receipt pemulihan](../../research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batch-03-recovery-v1-20261219/receipt.json)
+dan [audit recovery](../../research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batch-03-recovery-v1-20261219/audit/analysis.json)
+mencatat 300 hasil task terpilih: 298 valid dan dua kegagalan historis. Riwayat
+aktual mencakup 303 attempt, dengan 298 valid dan lima gagal; usage/biaya
+kegagalan asli tetap null jika tidak diketahui. Sebanyak 2.033 task belum dicoba.
+Sampel manusia memiliki 313/480 slot terminal, dengan 167 task judge tersisa.
+Seluruh 1.160 artefak attempt asli dan 1.145 salinan baseline tetap identik;
+audit memverifikasi 1.500 hash artefak terpilih. Antrean menunjuk batch 04,
+tanpa dispatch otomatis. Batch 04 belum dijalankan.
 
 ## Keputusan sumber skor
 
@@ -206,8 +262,10 @@ berstrata 10.000 kali dan seed frozen. Q4 generate/evaluate serta Q3 onboarding
 diaudit terpisah. Bootstrap kasus tidak menyelesaikan ketergantungan antarkasus
 yang berbagi lesson; batas ini tetap dilaporkan.
 
-Delapan sesi Orbit masuk cohort `exp-03-judge-orbit-v1`, terpisah dari 192
-sesi `exp-03-judge-chatgpt-login-v1`. Analyzer menahan pooling ICC lintas
+Sebanyak 108 hasil task terpilih Orbit masuk cohort `exp-03-judge-orbit-v1`,
+terpisah dari 192 hasil `exp-03-judge-chatgpt-login-v1`. Dengan tiga attempt
+gagal yang telah diulang, riwayat aktual Orbit mencakup 111 attempt. Analyzer
+menahan pooling ICC lintas
 provider dengan alasan `MIXED_JUDGE_PROVIDER_COHORTS_NOT_CALIBRATED`.
 Selain kelengkapan sampel, penggunaan skor Orbit memerlukan keputusan atau
 kalibrasi provider tersendiri; model alias yang sama tidak membuktikan backend

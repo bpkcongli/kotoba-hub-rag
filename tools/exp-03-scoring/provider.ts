@@ -2,6 +2,28 @@ import assert from 'node:assert/strict';
 
 import { object } from '../exp-03-human-review/sources.ts';
 
+export function manualRetryScope(raw: unknown, authorizedTaskIds: readonly string[]) {
+  if (raw === undefined) return null;
+
+  const retry = object(raw);
+  assert.equal(retry.schemaVersion, 'exp-03-manual-retry-authorization-v1');
+  assert.equal(retry.recoveryCohortId, 'exp-03-judge-orbit-batch03-recovery-v1');
+  assert.equal(retry.maximumAttemptsPerRetriedTask, 2);
+  assert.equal(retry.preserveOriginalArtifacts, true);
+  assert.equal(retry.automaticRetries, 0);
+  assert.equal(retry.selectionPolicy, 'LATEST_EXPLICITLY_AUTHORIZED_ATTEMPT');
+  const originals = object(retry.originalResults);
+  const ids = Object.keys(originals);
+  assert.equal(ids.length, 3);
+
+  for (const id of ids) {
+    assert.ok(authorizedTaskIds.includes(id), 'Retry outside the authorized scope');
+    assert.match(String(originals[id]), /^[a-f0-9]{64}$/u);
+  }
+
+  return { cohortId: String(retry.recoveryCohortId), originals };
+}
+
 export function orbitExecution(raw: unknown) {
   const amendment = object(raw);
   const provider = object(amendment.provider);
@@ -10,8 +32,20 @@ export function orbitExecution(raw: unknown) {
   assert.equal(amendment.cohortId, 'exp-03-judge-orbit-v1');
   assert.equal(amendment.model, 'gpt-6.1-sol');
   assert.equal(amendment.reasoningEffort, 'medium');
-  assert.equal(amendment.maximumNewSessions, 8);
-  assert.equal(amendment.operatorRetries, 0);
+  assert.ok(
+    Number.isInteger(amendment.maximumNewSessions) &&
+      Number(amendment.maximumNewSessions) >= 1 &&
+      Number(amendment.maximumNewSessions) <= 100,
+    'Orbit authorization must contain 1 to 100 sessions',
+  );
+  assert.ok(
+    Number.isInteger(amendment.batch) &&
+      Number(amendment.batch) >= 1 &&
+      Number(amendment.batch) <= 24,
+  );
+  assert.equal(amendment.maximumConcurrentSessions, 3);
+  assert.equal(amendment.clientRequestRetries, 0);
+  assert.equal(amendment.clientStreamRetries, 0);
   assert.equal(amendment.modelFallback, false);
   assert.equal(amendment.purchasedCreditsAllowed, false);
   assert.equal(amendment.sourceConfigPath, '/home/user/.codex/config.toml');
@@ -30,16 +64,21 @@ export function orbitExecution(raw: unknown) {
 
     return String(id);
   });
-  assert.equal(taskIds.length, 8);
+  assert.equal(taskIds.length, amendment.maximumNewSessions);
   assert.equal(new Set(taskIds).size, taskIds.length);
+  const manualRetry = manualRetryScope(amendment.manualRetry, taskIds);
+  assert.equal(amendment.operatorRetries, manualRetry ? 3 : 0);
+  if (manualRetry) assert.equal(amendment.batch, 3);
 
   return {
+    batch: Number(amendment.batch),
     cohortId: 'exp-03-judge-orbit-v1',
     endpoint: String(provider.base_url),
     sourceConfigPath: String(amendment.sourceConfigPath),
     sourceConfigSha256: String(amendment.sourceConfigSha256),
     exportManifestSha256: String(amendment.exportManifestSha256),
     taskIds,
+    manualRetry,
     settings: {
       model_provider: 'orbit',
       model_reasoning_effort: 'medium',

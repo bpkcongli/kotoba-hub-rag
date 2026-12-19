@@ -13,6 +13,7 @@ import { verifyHumanFreeze, writeJson } from './export.ts';
 import { componentEligibility, judgeCohortReadiness, judgeEligibility } from './policy.ts';
 import { auditEvents } from './session-audit.ts';
 import { assertPlanBinding, attemptState, validateAttemptInventory } from './attempts.ts';
+import { assertRecoveryPlan, verifyRecovery } from './recovery.ts';
 
 export async function analyzeMain(
   frozenDirectory: string,
@@ -25,6 +26,7 @@ export async function analyzeMain(
   const manifestBytes = await readFile(`${exported}/manifest.json`);
   const manifest = object(JSON.parse(manifestBytes.toString('utf8')));
   const manifestHash = hash(manifestBytes);
+  const recovery = await verifyRecovery(scoringDirectory, manifestHash);
   assert.equal(manifest.schemaVersion, 'exp-03-codex-export-v1');
   assert.equal(
     manifest.humanFreezeSha256,
@@ -64,16 +66,23 @@ export async function analyzeMain(
     if (row.taskId) {
       const id = text(row.taskId);
       const resultName = `${id}.result.json`;
-      const state = attemptState(sessionFiles, id);
+      const fallback = Boolean(
+        recovery?.retries.has(id) && attemptState(sessionFiles, id) === 'NOT_EXECUTED',
+      );
+      const selectedDirectory =
+        fallback && recovery ? recovery.originalDirectory : sessionDirectory;
+      const selectedFiles = fallback ? new Set(await readdir(selectedDirectory)) : sessionFiles;
+      const state = attemptState(selectedFiles, id);
       if (state === 'TERMINAL_CANDIDATE') {
-        const resultPath = `${sessionDirectory}/${resultName}`;
+        const resultPath = `${selectedDirectory}/${resultName}`;
         const result = object(await readJson(resultPath));
+        if (!fallback) assertRecoveryPlan(result, recovery);
         judgeCohortId =
           result.judgeCohortId === undefined
             ? 'exp-03-judge-chatgpt-login-v1'
             : text(result.judgeCohortId);
         judgeCohorts.set(judgeCohortId, (judgeCohorts.get(judgeCohortId) ?? 0) + 1);
-        const planPath = `${sessionDirectory}/${id}.plan.json`;
+        const planPath = `${selectedDirectory}/${id}.plan.json`;
         assertPlanBinding(object(await readJson(planPath)), result, {
           taskId: id,
           requestSha256: text(tasks.find((task) => task.taskId === id)?.requestSha256),
@@ -81,7 +90,7 @@ export async function analyzeMain(
           inputSha256: hash(await readFile(`${exported}/${id}/prompt.txt`)),
         });
         sourceBindings[planPath] = hash(await readFile(planPath));
-        const audit = await auditEvents(`${sessionDirectory}/${id}.events.jsonl`);
+        const audit = await auditEvents(`${selectedDirectory}/${id}.events.jsonl`);
         assert.equal(result.exportManifestSha256, manifestHash);
         assert.equal(result.taskId, id);
         assert.equal(result.requestSha256, tasks.find((task) => task.taskId === id)?.requestSha256);
@@ -91,7 +100,7 @@ export async function analyzeMain(
           ['events.jsonl', result.eventsSha256],
           ['stderr.log', result.stderrSha256],
         ] as const) {
-          const path = `${sessionDirectory}/${id}.${suffix}`;
+          const path = `${selectedDirectory}/${id}.${suffix}`;
           const actual = hash(await readFile(path));
           assert.equal(actual, expected, path);
           sourceBindings[path] = actual;
@@ -120,14 +129,14 @@ export async function analyzeMain(
           typeof result.strictImportError === 'string' ? result.strictImportError : null;
 
         if (result.responseSha256 !== null) {
-          const path = `${sessionDirectory}/${id}.response.json`;
+          const path = `${selectedDirectory}/${id}.response.json`;
           const actual = hash(await readFile(path));
           assert.equal(actual, result.responseSha256);
           sourceBindings[path] = actual;
         }
 
         if (safe) {
-          const path = `${sessionDirectory}/${id}.response.json`;
+          const path = `${selectedDirectory}/${id}.response.json`;
           assert.equal(hash(await readFile(path)), result.responseSha256);
           sourceBindings[path] = hash(await readFile(path));
 
@@ -281,6 +290,28 @@ export async function analyzeMain(
     scheduledMainChildren: 2400,
     sampledChildren: sample.length,
     recordedSessions: sessions.size,
+    ...(recovery
+      ? {
+          recovery: {
+            cohortId: recovery.cohortId,
+            workspacePath: recovery.path,
+            workspaceSha256: recovery.sha256,
+            authorizationPath: recovery.authorityPath,
+            authorizationSha256: recovery.authoritySha256,
+            selectionPolicy: 'LATEST_EXPLICITLY_AUTHORIZED_ATTEMPT',
+            originalTerminalAttempts: recovery.originalResults.size,
+            newTerminalAttempts: recovery.taskIds.filter((id) =>
+              sessionFiles.has(`${id}.result.json`),
+            ).length,
+            actualTerminalAttempts:
+              recovery.originalResults.size +
+              recovery.taskIds.filter((id) => sessionFiles.has(`${id}.result.json`)).length,
+            preservedPriorFailedAttempts: [...recovery.retries.values()],
+            usage: null,
+            costUsd: null,
+          },
+        }
+      : {}),
     statuses,
     sampleTerminalChildren: sample.filter(terminal).length,
     sampleStatusCounts: Object.fromEntries(

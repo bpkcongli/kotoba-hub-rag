@@ -10,6 +10,7 @@ import type { Mode, Operation } from '@eval/metric';
 import { object } from '../exp-03-human-review/sources.ts';
 import { auditEvents } from './session-audit.ts';
 import { assertOrbitPlan, orbitExecution } from './provider.ts';
+import { assertRecoveryPlan, recoveryPlanMetadata, verifyRecovery } from './recovery.ts';
 import {
   assertPlanBinding,
   assertReconciledFailure,
@@ -30,12 +31,18 @@ const input = resolve(exportPath);
 const output = resolve(outputPath);
 const manifest = object(await readJson(`${input}/manifest.json`));
 const execution = providerPath ? orbitExecution(await readJson(providerPath)) : null;
+const recovery = await verifyRecovery(
+  dirname(output),
+  hash(await readFile(`${input}/manifest.json`)),
+);
 
 if (action === 'run-batch') {
   assert.ok(execution && providerPath, 'An explicit Orbit provider amendment is required');
   assert.equal(hash(await readFile(execution.sourceConfigPath)), execution.sourceConfigSha256);
   assert.equal(hash(await readFile(`${input}/manifest.json`)), execution.exportManifestSha256);
   assert.ok(process.env.ORBIT_API_KEY, 'ORBIT_API_KEY must be available; no ChatGPT fallback');
+  assert.equal(Boolean(execution.manualRetry), Boolean(recovery));
+  if (recovery) assert.equal(recovery.authoritySha256, hash(await readFile(providerPath)));
 }
 
 assert.equal(manifest.schemaVersion, 'exp-03-codex-export-v1');
@@ -156,12 +163,14 @@ async function runTask(task: Record<string, unknown>) {
     judgeEndpoint: execution.endpoint,
     judgeCohortId: execution.cohortId,
     providerAmendmentSha256: hash(await readFile(providerPath)),
-    retry: false,
+    ...recoveryPlanMetadata(id, recovery),
+    retry: Boolean(recovery?.retries.has(id)),
     status: 'CHECKPOINT_BEFORE_DISPATCH',
   };
 
   assert.ok(Date.parse(plan.startedAt) > Date.parse(String(manifest.frozenAt)));
   assertOrbitPlan(plan);
+  assertRecoveryPlan(plan, recovery);
 
   await write(checkpoint, plan);
 
@@ -294,6 +303,7 @@ if (action === 'plan') {
   const queue = object(await readJson(resolve(dirname(batchPath), 'manifest.json')));
   assert.equal(hash(await readFile(batchPath)), object(queue.files)[basename(batchPath)]);
   assert.equal(batch.schemaVersion, 'exp-03-judge-batch-v1');
+  assert.equal(batch.batch, execution?.batch, 'Batch must match the Orbit authorization');
   assert.equal(batch.exportManifestSha256, hash(await readFile(`${input}/manifest.json`)));
   assert.equal(batch.humanFreezeSha256, manifest.humanFreezeSha256);
   assert.equal(batch.executionTrigger, 'EXPLICIT_USER_CONTINUE_REQUEST');
@@ -338,6 +348,7 @@ if (action === 'plan') {
 
     const resultPath = `${output}/${id}.result.json`;
     const result = object(await readJson(resultPath));
+    assertRecoveryPlan(result, recovery);
     assertPlanBinding(object(await readJson(`${output}/${id}.plan.json`)), result, {
       taskId: id,
       requestSha256: String(task.requestSha256),

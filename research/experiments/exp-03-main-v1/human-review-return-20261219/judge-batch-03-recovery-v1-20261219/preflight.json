@@ -1,0 +1,23 @@
+{
+  "recordedAt": "2026-12-19T03:42:43.403535+00:00",
+  "status": "READY_FOR_EXPLICIT_BATCH03_MANUAL_RETRY_AND_CONTINUATION",
+  "maximumNewSessions": 71,
+  "authorizedManualRetries": 3,
+  "previouslyUnexecutedTasks": 68,
+  "originalSessionArtifactsVerified": 1160,
+  "originalTerminalAttempts": 232,
+  "baselineCopiedTaskOutcomes": 229,
+  "preflightImportMatchesPriorAudit": true,
+  "newSessionsBeforeDispatch": 0,
+  "testFilesPassed": 4,
+  "typecheckExitCode": 0,
+  "lintExitCode": 0,
+  "recoveryVerifierExitCode": 0,
+  "authorizationSha256": "7812ac44b61a15e4e3265c3d98436ef7c1b36619c462d2ff5995081ae861e119",
+  "workspaceManifestSha256": "5157b10c3e8d2a5d0379be9e0b8c0f28d4c61ad6ea3775c0b2b87dd70aa58f3a",
+  "launcherManifestSha256": "abb50f276607c0965eb6aadd6a13b64de8113de053637681582202f6ca14cc45",
+  "review": "Subagent unavailable: no filesystem tools; parent performed source and evidence checks.",
+  "secretsStored": false,
+  "usage": null,
+  "costUsd": null
+}
