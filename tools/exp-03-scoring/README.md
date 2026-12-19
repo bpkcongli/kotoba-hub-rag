@@ -116,6 +116,10 @@ terbaru yang diotorisasi. [Batch 06](../../docs/research/EXP-03-judge-batch-06.m
 
 [Batch 17](../../docs/research/EXP-03-judge-batch-17.md) memakai 100 task baru melalui Orbit dengan persetujuan eksplisit peneliti. Workspace menyalin 1600 outcome dan metadata recovery empat lapisan. Percobaan launcher pertama berhenti sebelum dispatch karena `EPERM`; eksekusi berikutnya memakai izin yang diperlukan tanpa mengulang sesi model. Batch selesai dengan 99 valid/1 gagal dari 100 sesi baru; 0 task belum dicoba. Accounting kumulatif memisahkan 1700 outcome terpilih dari 1711 attempt aktual.
 
+[Batch 18](../../docs/research/EXP-03-judge-batch-18.md) memakai 100 task baru melalui Orbit dengan persetujuan eksplisit peneliti. Workspace menyalin 1700 outcome dan metadata recovery empat lapisan. Batch parsial / HOLD dengan 93 valid/1 gagal dari 94 sesi baru; enam task belum dicoba. Guard menolak kelanjutan biasa setelah failure stream transport exit code 1; diperlukan keputusan recovery eksplisit. Accounting kumulatif memisahkan 1794 outcome terpilih dari 1805 attempt aktual.
+
+[Pemulihan batch 18](../../docs/research/EXP-03-judge-batch-18-recovery-v1.md) menambahkan workspace v5/lapisan kelima khusus satu retry failure stream transport dan enam task baru yang diotorisasi peneliti. Tujuh sesi selesai: 6 valid/1 gagal. Batch 18 memiliki 99 valid/1 gagal terpilih dari 101 attempt aktual; accounting kumulatif memisahkan 1800 outcome terpilih dari 1812 attempt aktual dengan dua belas failure asli pemulihan dipertahankan. Guard kelanjutan biasa tetap; siklus, lapisan keenam dan attempt ketiga ditolak. Failure transport baru mempertahankan HOLD meskipun seluruh tujuh sesi telah terminal.
+
 ```sh
 node --import tsx tools/exp-03-scoring/cli.ts batches /tmp/new-exp03-scoring /tmp/new-exp03-batches
 ```

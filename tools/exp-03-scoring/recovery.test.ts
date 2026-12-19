@@ -768,8 +768,12 @@ await test('Batch07 fourth recovery layer preserves eleven failures and accounts
     await writeFile(path, JSON.stringify(metadata));
     await assert.rejects(
       () =>
-        verifyRecovery(data.workspace, 'a'.repeat(64), new Set(['one', 'two', 'three', 'four'])),
-      /four authorized/,
+        verifyRecovery(
+          data.workspace,
+          'a'.repeat(64),
+          new Set(['one', 'two', 'three', 'four', 'five']),
+        ),
+      /five authorized/,
     );
 
     await writeFile(recovery.retries.get(retryId)!.path, Buffer.concat([before, Buffer.from(' ')]));
@@ -823,6 +827,258 @@ await test('Batch07 retry classification stays specific and does not relax ordin
       audit,
       [message],
       'exp-03-judge-orbit-batch05-recovery-v2',
+    ),
+  );
+});
+
+const batch18Message =
+  'stream disconnected before completion: Transport error: network error: error decoding response body';
+
+async function fifthLayerFixture() {
+  const prior = await fourthLayerFixture();
+  const retryId = `${'9'.repeat(64)}-generate`;
+  const freshIds = Array.from(
+    { length: 6 },
+    (_, index) => `${String(index + 3000).padStart(64, '0')}-recommend`,
+  );
+  const events = [
+    { type: 'thread.started', thread_id: 'batch18-failed-original' },
+    { type: 'error', message: batch18Message },
+    { type: 'turn.failed', error: { message: batch18Message } },
+  ]
+    .map((event) => JSON.stringify(event))
+    .join('\n');
+  const result = {
+    taskId: retryId,
+    status: 'FAILED',
+    retry: false,
+    exitCode: 1,
+    timedOut: false,
+    strictImportError: null,
+    ...inspectEvents(events),
+    eventsSha256: hash(events),
+    stderrSha256: hash(''),
+    responseSha256: hash(''),
+  };
+  const original = join(prior.workspace, 'sessions');
+
+  for (const [suffix, contents] of Object.entries({
+    'plan.json': '{}',
+    'result.json': JSON.stringify(result),
+    'events.jsonl': events,
+    'stderr.log': '',
+    'response.json': '',
+  })) {
+    await writeFile(join(original, `${retryId}.${suffix}`), contents);
+  }
+
+  const workspace = join(prior.prior.root, 'layer-5');
+  await mkdir(join(workspace, 'sessions'), { recursive: true });
+  const originalFiles: Record<string, string> = {};
+  const baselineFiles: Record<string, string> = {};
+
+  for (const name of await readdir(original)) {
+    originalFiles[name] = hash(await readFile(join(original, name)));
+    if (!name.startsWith(`${retryId}.`)) {
+      baselineFiles[name] = originalFiles[name]!;
+      await copyFile(join(original, name), join(workspace, 'sessions', name));
+    }
+  }
+
+  const auditPath = join(prior.prior.root, 'layer-5-prior-audit.json');
+  const audit = JSON.stringify({
+    bindings: {
+      sessionFiles: Object.fromEntries(
+        Object.entries(originalFiles).map(([name, digest]) => [join(original, name), digest]),
+      ),
+    },
+  });
+  await writeFile(auditPath, audit);
+  const receiptPath = join(prior.prior.root, 'layer-5-prior-receipt.json');
+  const receipt = JSON.stringify({ auditPath, auditSha256: hash(audit) });
+  await writeFile(receiptPath, receipt);
+  const authority = {
+    ...prior.authority,
+    batch: 18,
+    operatorRetries: 1,
+    maximumNewSessions: 7,
+    authorizedTaskIds: [retryId, ...freshIds],
+    priorReceiptPath: receiptPath,
+    priorReceiptSha256: hash(receipt),
+    manualRetry: {
+      ...prior.authority.manualRetry,
+      recoveryCohortId: 'exp-03-judge-orbit-batch18-recovery-v1',
+      originalResults: { [retryId]: hash(JSON.stringify(result)) },
+    },
+  };
+  const authorityPath = join(prior.prior.root, 'layer-5-authority.json');
+  const authorityBytes = JSON.stringify(authority);
+  await writeFile(authorityPath, authorityBytes);
+  const metadata = {
+    schemaVersion: 'exp-03-judge-recovery-workspace-v5',
+    exportManifestSha256: 'a'.repeat(64),
+    authorizationPath: authorityPath,
+    authorizationSha256: hash(authorityBytes),
+    originalSessionDirectory: original,
+    originalFiles,
+    baselineFiles,
+    previousScoringDirectory: prior.workspace,
+    previousRecoverySha256: hash(await readFile(join(prior.workspace, 'recovery.json'))),
+  };
+  await writeFile(join(workspace, 'recovery.json'), JSON.stringify(metadata));
+
+  return { prior, workspace, authority, authorityPath, metadata, retryId, freshIds, result };
+}
+
+await test('Batch18 fifth recovery layer binds seven tasks, preserves twelve failures, and rejects tampering', async () => {
+  const data = await fifthLayerFixture();
+
+  try {
+    const recovery = await verifyRecovery(data.workspace, 'a'.repeat(64));
+    assert.ok(recovery);
+    const execution = orbitExecution(data.authority);
+    const retried: Record<string, unknown> = {
+      taskId: data.retryId,
+      retry: true,
+      ...recoveryPlanMetadata(data.retryId, recovery),
+    };
+    const fresh: Record<string, unknown> = {
+      taskId: data.freshIds[0],
+      retry: false,
+      ...recoveryPlanMetadata(data.freshIds[0]!, recovery),
+    };
+
+    assertRecoveryDispatch(execution, recovery, recovery.authoritySha256);
+    assertRecoveryPlan(retried, recovery);
+    assertRecoveryPlan(fresh, recovery);
+
+    assert.equal(execution.taskIds.length, 7);
+    assert.equal(recovery.retries.size, 1);
+    assert.equal(retried.attemptNumber, 2);
+    assert.equal(fresh.attemptNumber, 1);
+    assert.equal(preservedRecoveryAttempts(recovery).length, 12);
+    assert.throws(() => assertRecoveryPlan({ ...retried, attemptNumber: 3 }, recovery));
+    assert.throws(() => assertRecoveryDispatch(execution, recovery, 'f'.repeat(64)));
+    assert.throws(() =>
+      assertRecoveryDispatch(
+        { ...execution, manualRetry: null },
+        recovery,
+        recovery.authoritySha256,
+      ),
+    );
+
+    const originalResults = new Map(
+      [data.retryId, ...Array.from({ length: 1793 }, (_, index) => `baseline-${index}`)].map(
+        (id) => [id, {}] as const,
+      ),
+    );
+    const names = new Set(
+      [...originalResults.keys()]
+        .filter((id) => id !== data.retryId)
+        .map((id) => `${id}.result.json`),
+    );
+
+    assert.equal(
+      recoveryAttemptCounts({ ...recovery, originalResults }, names).actualTerminalAttempts,
+      1805,
+    );
+
+    for (const id of execution.taskIds) names.add(`${id}.result.json`);
+
+    assert.equal(names.size, 1800);
+    assert.deepEqual(recoveryAttemptCounts({ ...recovery, originalResults }, names), {
+      originalTerminalAttempts: 1794,
+      newTerminalAttempts: 7,
+      additionalHistoricalAttempts: 11,
+      actualTerminalAttempts: 1812,
+    });
+
+    const path = join(data.workspace, 'recovery.json');
+    for (const changed of [
+      { previousRecoverySha256: 'f'.repeat(64) },
+      { previousScoringDirectory: data.workspace },
+      { schemaVersion: 'exp-03-judge-recovery-workspace-v6' },
+    ]) {
+      await writeFile(path, JSON.stringify({ ...data.metadata, ...changed }));
+
+      await assert.rejects(() => verifyRecovery(data.workspace, 'a'.repeat(64)));
+    }
+    await writeFile(path, JSON.stringify(data.metadata));
+
+    await assert.rejects(
+      () => verifyRecovery(data.workspace, 'a'.repeat(64), new Set(['1', '2', '3', '4', '5'])),
+      /five authorized/,
+    );
+
+    const originalPath = recovery.retries.get(data.retryId)!.path;
+    const originalBytes = await readFile(originalPath);
+    await writeFile(originalPath, Buffer.concat([originalBytes, Buffer.from(' ')]));
+
+    await assert.rejects(() => verifyRecovery(data.workspace, 'a'.repeat(64)));
+
+    await writeFile(originalPath, originalBytes);
+    const baselineName = Object.keys(data.metadata.baselineFiles)[0]!;
+    const baselinePath = join(data.workspace, 'sessions', baselineName);
+    await writeFile(baselinePath, Buffer.concat([await readFile(baselinePath), Buffer.from(' ')]));
+
+    await assert.rejects(() => verifyRecovery(data.workspace, 'a'.repeat(64)));
+  } finally {
+    await rm(data.prior.prior.root, { recursive: true, force: true });
+  }
+});
+
+await test('Batch18 accepts only the authorized response-body transport failure and preserves the ordinary guard', () => {
+  const cohort = 'exp-03-judge-orbit-batch18-recovery-v1';
+  const audit = inspectEvents(
+    [
+      { type: 'thread.started', thread_id: 'batch18-transport' },
+      { type: 'error', message: batch18Message },
+      { type: 'turn.failed', error: { message: batch18Message } },
+    ]
+      .map((event) => JSON.stringify(event))
+      .join('\n'),
+  );
+  const result = {
+    ...audit,
+    status: 'FAILED',
+    retry: false,
+    exitCode: 1,
+    timedOut: false,
+    strictImportError: null,
+  };
+
+  assertAuthorizedRetryOriginal(result, audit, [batch18Message, batch18Message], cohort);
+
+  assert.throws(() =>
+    assertReconciledFailure(result, 'bound', 'bound', audit, 'CODEX_USAGE_LIMIT'),
+  );
+  for (const changed of [
+    { retry: true },
+    { attemptNumber: 1 },
+    { attemptNumber: 2 },
+    { status: 'UNKNOWN' },
+    { timedOut: true },
+    { exitCode: 0 },
+    { strictImportError: 'other' },
+  ]) {
+    assert.throws(() =>
+      assertAuthorizedRetryOriginal(
+        { ...result, ...changed },
+        audit,
+        [batch18Message, batch18Message],
+        cohort,
+      ),
+    );
+  }
+  assert.throws(() =>
+    assertAuthorizedRetryOriginal(result, audit, [batch18Message, 'other error'], cohort),
+  );
+  assert.throws(() =>
+    assertAuthorizedRetryOriginal(
+      result,
+      audit,
+      [batch18Message, batch18Message],
+      'exp-03-judge-orbit-batch07-recovery-v1',
     ),
   );
 });

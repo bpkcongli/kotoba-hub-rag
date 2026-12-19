@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "exp-03-judge-explicit-dispatch-consent-v1",
+  "recordedAt": "2026-12-19T23:46:21.415646+00:00",
+  "task": "EXP-03",
+  "batch": 18,
+  "request": "Iya, saya menyetujui pemulihan satu retry untuk task gagal dan enam task yang belum dicoba",
+  "context": "Persetujuan eksplisit peneliti atas pemulihan batch 18: satu retry failure transport berikat hash dan enam task belum dicoba, maksimal tujuh sesi Orbit; tanpa batch berikutnya.",
+  "provider": "orbit",
+  "endpoint": "https://orbit.digitalcommunitylabs.com/api/v1",
+  "maximumNewSessions": 7,
+  "maximumConcurrentSessions": 3,
+  "operatorRetries": 1,
+  "purchasedCreditsAllowed": false,
+  "modelFallback": false,
+  "nextBatchAuthorized": false,
+  "authorizationPath": "research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batch-18-recovery-v1-20261220/authorization.json",
+  "authorizationSha256": "9e329149f0994ca522d9b536f2f1ee455cc49410a65f499bc26949afede3e128",
+  "usage": null,
+  "costUsd": null,
+  "recoveryCohortId": "exp-03-judge-orbit-batch18-recovery-v1"
+}

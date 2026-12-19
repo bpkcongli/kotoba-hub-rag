@@ -1,0 +1,76 @@
+{"arguments": ["/home/user/.nvm/versions/node/v24.22.3/bin/node", "--import", "tsx", "tools/exp-03-scoring/scoring.test.ts"], "exitCode": 0}
+✔ Batches cover every task once, prioritize audit tasks, and cap each dispatch at 100 (15.383846ms)
+✔ Orphan artifacts and unfinished checkpoints prevent dispatch; terminal tasks never repeat (1.65624ms)
+✔ Terminal results must retain the exact checkpoint and frozen task/prompt/model bindings (0.615535ms)
+✔ An isolated completed session retains actual session ID and observable CLI usage (0.265141ms)
+✔ Tool use, errors, repeated sessions and unfinished turns remain visible (0.254531ms)
+✔ Main audit uses the frozen point threshold and withholds incomplete/undefined decisions (0.221115ms)
+✔ A favorable sample ICC cannot replace missing all-output manual coverage (0.189365ms)
+✔ A changed frozen rating is rejected before export or scoring can proceed (4.987945ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 27.643594
+
+{"arguments": ["/home/user/.nvm/versions/node/v24.22.3/bin/node", "--import", "tsx", "tools/exp-03-scoring/reconciliation.test.ts"], "exitCode": 0}
+✔ A hash-bound usage-limit failure permits only previously unattempted tasks (1.298621ms)
+✔ Reconciliation rejects unknown, timeout, tool-use, mismatched, and unclassified failures (2.664681ms)
+✔ Completed invalid responses remain reconcilable without enabling process-failure fallback (0.257105ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 10.072216
+
+{"arguments": ["/home/user/.nvm/versions/node/v24.22.3/bin/node", "--import", "tsx", "tools/exp-03-scoring/provider.test.ts"], "exitCode": 0}
+✔ Orbit arguments pin the requested provider, medium effort, env auth, and zero client retries (4.401396ms)
+✔ Provider amendments reject model, effort, destination, auth, retry, and task-scope drift (4.586883ms)
+✔ Orbit accepts one explicitly authorized batch of 100 unique tasks and retains the eight-task scope (0.370263ms)
+✔ A complete human sample does not authorize pooling ChatGPT-login and Orbit judge cohorts (0.16095ms)
+✔ Batch07 recovery authorizes exactly two bound retries within 51 tasks and rejects scope drift (1.257482ms)
+✔ Batch18 recovery permits exactly one retry and six new tasks under its separate authority (0.940551ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 18.110376
+
+{"arguments": ["/home/user/.nvm/versions/node/v24.22.3/bin/node", "--import", "tsx", "tools/exp-03-scoring/recovery.test.ts"], "exitCode": 0}
+✔ Recovery binds three preserved failures, marks only their second attempts, and rejects other retries (23.290261ms)
+✔ Batch05 recovery preserves both generations of failed attempts and counts only actual calls (37.953388ms)
+✔ Batch05 recovery rejects mismatched batch, missing lineage, and changed inherited authority (33.55105ms)
+✔ The second batch05 recovery accepts only its bound first-attempt validation/network failures (0.902097ms)
+✔ Three recovery generations preserve nine original failures without counting copied baseline again (35.391053ms)
+✔ Recovery rejects mutated originals, copied baseline, and authority hash before dispatch (19.117766ms)
+✔ A later batch preserves recovery lineage without extending retry authority (13.629998ms)
+✔ Batch07 fourth recovery layer preserves eleven failures and accounts for 711 actual attempts (145.327111ms)
+✔ Batch07 retry classification stays specific and does not relax ordinary continuation (1.670056ms)
+✔ Batch18 fifth recovery layer binds seven tasks, preserves twelve failures, and rejects tampering (210.54914ms)
+✔ Batch18 accepts only the authorized response-body transport failure and preserves the ordinary guard (1.538763ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 529.644461
+
+{"arguments": ["/home/user/.nvm/versions/node/v24.22.3/bin/node", "node_modules/typescript/bin/tsc", "-p", "tools/exp-03-scoring/tsconfig.json", "--noEmit"], "exitCode": 0}
+
+{"arguments": ["/home/user/.nvm/versions/node/v24.22.3/bin/node", "node_modules/eslint/bin/eslint.js", "--config", "tools/exp-03-scoring/eslint.config.mjs", "tools/exp-03-scoring/analysis.ts", "tools/exp-03-scoring/attempts.ts", "tools/exp-03-scoring/batches.ts", "tools/exp-03-scoring/cli.ts", "tools/exp-03-scoring/export.ts", "tools/exp-03-scoring/policy.ts", "tools/exp-03-scoring/provider.test.ts", "tools/exp-03-scoring/provider.ts", "tools/exp-03-scoring/reconciliation.test.ts", "tools/exp-03-scoring/recovery.test.ts", "tools/exp-03-scoring/recovery.ts", "tools/exp-03-scoring/scoring.test.ts", "tools/exp-03-scoring/session-audit.ts", "tools/exp-03-scoring/sessions.ts"], "exitCode": 0}
+
+{"arguments": ["/home/user/.nvm/versions/node/v24.22.3/bin/node", "node_modules/prettier/bin/prettier.cjs", "--check", "tools/exp-03-scoring"], "exitCode": 0}
+Checking formatting...
+All matched files use Prettier code style!
+

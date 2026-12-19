@@ -177,3 +177,52 @@ await test('Batch07 recovery authorizes exactly two bound retries within 51 task
     assert.throws(() => orbitExecution({ ...recovery, ...changed }));
   }
 });
+
+await test('Batch18 recovery permits exactly one retry and six new tasks under its separate authority', () => {
+  const taskIds = amendment.authorizedTaskIds.slice(0, 7);
+  const recovery = {
+    ...amendment,
+    batch: 18,
+    maximumNewSessions: 7,
+    operatorRetries: 1,
+    authorizedTaskIds: taskIds,
+    manualRetry: {
+      schemaVersion: 'exp-03-manual-retry-authorization-v1',
+      recoveryCohortId: 'exp-03-judge-orbit-batch18-recovery-v1',
+      maximumAttemptsPerRetriedTask: 2,
+      preserveOriginalArtifacts: true,
+      automaticRetries: 0,
+      selectionPolicy: 'LATEST_EXPLICITLY_AUTHORIZED_ATTEMPT',
+      originalResults: { [taskIds[0]!]: 'd'.repeat(64) },
+    },
+  };
+
+  const execution = orbitExecution(recovery);
+
+  assert.equal(execution.batch, 18);
+  assert.equal(execution.taskIds.length, 7);
+  assert.equal(Object.keys(execution.manualRetry!.originals).length, 1);
+  for (const changed of [
+    { batch: 19 },
+    { operatorRetries: 2 },
+    { authorizedTaskIds: amendment.authorizedTaskIds, maximumNewSessions: 8 },
+    { authorizedTaskIds: taskIds.slice(0, 6), maximumNewSessions: 6 },
+    { manualRetry: { ...recovery.manualRetry, maximumAttemptsPerRetriedTask: 3 } },
+    { manualRetry: { ...recovery.manualRetry, automaticRetries: 1 } },
+    { manualRetry: { ...recovery.manualRetry, originalResults: { [taskIds[1]!]: 'invalid' } } },
+    {
+      manualRetry: {
+        ...recovery.manualRetry,
+        originalResults: { [amendment.authorizedTaskIds[7]!]: 'd'.repeat(64) },
+      },
+    },
+    {
+      manualRetry: {
+        ...recovery.manualRetry,
+        originalResults: { ...recovery.manualRetry.originalResults, [taskIds[1]!]: 'e'.repeat(64) },
+      },
+    },
+  ]) {
+    assert.throws(() => orbitExecution({ ...recovery, ...changed }));
+  }
+});

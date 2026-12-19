@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "exp-03-judge-provider-amendment-v1",
+  "task": "EXP-03",
+  "cohortId": "exp-03-judge-orbit-v1",
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "medium",
+  "maximumConcurrentSessions": 3,
+  "operatorRetries": 1,
+  "clientRequestRetries": 0,
+  "clientStreamRetries": 0,
+  "modelFallback": false,
+  "purchasedCreditsAllowed": false,
+  "sourceConfigPath": "/home/user/.codex/config.toml",
+  "sourceConfigSha256": "843da519eb777167772fac619227faf20e04be070e625252746d515898250fd2",
+  "exportManifestSha256": "84f6e272a4fe0b5cc98e772e388260596642c6699420197130c53f8836867fb8",
+  "provider": {
+    "id": "orbit",
+    "name": "Mampu Orbit",
+    "base_url": "https://orbit.digitalcommunitylabs.com/api/v1",
+    "env_key": "ORBIT_API_KEY",
+    "wire_api": "responses"
+  },
+  "supersedesForTheseTasks": [
+    "ChatGPT-login-only authentication",
+    "judgeIncludedProOnly"
+  ],
+  "retainedHistoricalCohort": "exp-03-judge-chatgpt-login-v1",
+  "policy": "Model, reasoning, prompt, rubric, assessment, human ratings, dan export frozen dipertahankan. Perubahan provider dicatat sebagai cohort baru; ICC lintas provider ditahan sampai ada keputusan/kalibrasi terpisah.",
+  "sourceConfigEffort": "high",
+  "effectiveEffortOverride": "medium",
+  "actualProviderAccountIdentity": null,
+  "servedModelRevision": null,
+  "providerInternalRetries": null,
+  "usage": null,
+  "costUsd": null,
+  "billingNote": "Tarif, kuota, dan settlement Orbit belum terverifikasi; tidak mengklaim memakai kuota ChatGPT Pro atau biaya nol.",
+  "secretsStored": false,
+  "globalConfigModified": false,
+  "recordedAt": "2026-12-19T23:45:49.877039+00:00",
+  "batch": 18,
+  "maximumNewSessions": 7,
+  "authorizedTaskIds": [
+    "aade1292e4cc0fc4f454c693f84d84df3f1b8bacbaff23958bdd4fb4183d33af-generate",
+    "aba2ed0f3c29eb42658f631ada319bc2ffb34b30348b29e1cf23b0f27713952b-recommend",
+    "abbb95a2525365fea68e485b41c11b8273c9d12a1a1e88f19dc66f906f2ee4cf-normalize",
+    "abbb95a2525365fea68e485b41c11b8273c9d12a1a1e88f19dc66f906f2ee4cf-recommend",
+    "abcf9d2d9b104bf2471bbed7cae9bf16e0bfcb92691bd5240d0eab2dbb29b179-normalize",
+    "abcf9d2d9b104bf2471bbed7cae9bf16e0bfcb92691bd5240d0eab2dbb29b179-recommend",
+    "abd417440405fab8f31ae191485541bd16587f17245816bcb76b1838b64234a6-evaluate"
+  ],
+  "authorization": {
+    "request": "Iya, saya menyetujui pemulihan satu retry untuk task gagal dan enam task yang belum dicoba",
+    "scope": "Satu retry untuk failure transport asli batch 18 dan enam task belum dicoba; maksimum tujuh sesi Orbit. Tanpa attempt ketiga, retry otomatis, pembelian kredit atau batch 19."
+  },
+  "historicalSessions": 1794,
+  "historicalArtifactsSha256": "531529b4b4bb5578771391ec6a76ff34007a3c0c001e7a047dd09422d31d8fdd",
+  "batchFilePath": "research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batches/batch-18.json",
+  "batchFileSha256": "dc6179c50150ed83c1754ed6895a578c9e3216e7914ad02613ea6cf59188f809",
+  "previousAmendmentPath": "research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batch-18-orbit-20261220/authorization.json",
+  "previousAmendmentSha256": "21da996529d2f7f175ea1679cf1ad8bc316f4c0bcae29ea35166305fc0bba5db",
+  "historicalSessionAttempts": 1805,
+  "priorReceiptPath": "research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batch-18-orbit-20261220/receipt.json",
+  "priorReceiptSha256": "38d7a71ba69028892d38b65a2e031f9a696d363e3e534eb9de656aebf46fb73a",
+  "workspacePath": "artifacts/exp-03/exp-03-main-v1-scoring-batch18-recovery-v1-20261220",
+  "priorSourceConfigSha256": "843da519eb777167772fac619227faf20e04be070e625252746d515898250fd2",
+  "configProvenanceNote": "Launcher ignores user config and pins Orbit endpoint/model/reasoning/retry explicitly; no global config edits. Current and prior config hashes recorded separately.",
+  "manualRetry": {
+    "schemaVersion": "exp-03-manual-retry-authorization-v1",
+    "recoveryCohortId": "exp-03-judge-orbit-batch18-recovery-v1",
+    "originalResults": {
+      "aade1292e4cc0fc4f454c693f84d84df3f1b8bacbaff23958bdd4fb4183d33af-generate": "ebd013ab8dd7fbb0f50643b8b0c6da7bcc1f14e4a99f549dfe89334af9c37d95"
+    },
+    "maximumAttemptsPerRetriedTask": 2,
+    "preserveOriginalArtifacts": true,
+    "automaticRetries": 0,
+    "selectionPolicy": "LATEST_EXPLICITLY_AUTHORIZED_ATTEMPT"
+  },
+  "recoveryWorkspacePath": "artifacts/exp-03/exp-03-main-v1-scoring-batch18-recovery-v1-20261220",
+  "previouslyUnexecutedTaskIds": [
+    "aba2ed0f3c29eb42658f631ada319bc2ffb34b30348b29e1cf23b0f27713952b-recommend",
+    "abbb95a2525365fea68e485b41c11b8273c9d12a1a1e88f19dc66f906f2ee4cf-normalize",
+    "abbb95a2525365fea68e485b41c11b8273c9d12a1a1e88f19dc66f906f2ee4cf-recommend",
+    "abcf9d2d9b104bf2471bbed7cae9bf16e0bfcb92691bd5240d0eab2dbb29b179-normalize",
+    "abcf9d2d9b104bf2471bbed7cae9bf16e0bfcb92691bd5240d0eab2dbb29b179-recommend",
+    "abd417440405fab8f31ae191485541bd16587f17245816bcb76b1838b64234a6-evaluate"
+  ]
+}
