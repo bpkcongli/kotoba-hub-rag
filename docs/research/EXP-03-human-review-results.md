@@ -2,8 +2,8 @@
 
 Tanggal: 19 Desember 2026. Penilaian manusia sudah diterima, divalidasi dan
 dikunci. Batch judge 01–05 telah terminal setelah dua putaran pemulihan batch 05.
-Batch 06 selesai; pemulihan batch 07 selesai dengan 51 valid/0 gagal dari 51 sesi baru. Audit judge dan
-EXP-03 masih terbuka.
+Batch 06 dan pemulihan batch 07 selesai. Batch 08 selesai dengan 100 valid/0 gagal
+dari 100 sesi baru. Audit judge dan EXP-03 masih terbuka.
 
 Laporan ini melanjutkan [persiapan penilaian manusia](EXP-03-human-review.md).
 Dasarnya tetap primer `exp-03-amended-primary-v1`, instrumen EVAL-02 v2,
@@ -91,7 +91,7 @@ prompt judge.
 
 Judge memakai `gpt-6.1-sol`, reasoning `medium`, client Codex 0.177.3, satu sesi
 baru per output dan maksimum tiga sesi bersamaan. Eksekusi dimulai dengan login
-ChatGPT; delapan task terakhir batch 02 serta batch 03–07 memakai Orbit atas
+ChatGPT; delapan task terakhir batch 02 serta batch 03–08 memakai Orbit atas
 permintaan peneliti. Kedua provider dicatat sebagai cohort terpisah. Served
 revision, retry internal provider, usage dan biaya yang tidak teramati tetap
 null; Orbit tidak diklaim memakai kuota ChatGPT Pro atau berbiaya nol.
@@ -120,7 +120,8 @@ permintaan peneliti; antrean tidak memberi izin dispatch otomatis.
 | 05    | Orbit                | 100           | 100            | 0              | 106            | [Pemulihan](EXP-03-judge-batch-05-recovery-v2.md)                                                       |
 | 06    | Orbit                | 100           | 100            | 0              | 100            | [Laporan](EXP-03-judge-batch-06.md)                                                                     |
 | 07 | Orbit | 100 | 100 | 0 | 102 | [Pemulihan](EXP-03-judge-batch-07-recovery-v1.md) |
-| Total | | 700 | 697 | 3 | 711 | |
+| 08 | Orbit | 100 | 100 | 0 | 100 | [Laporan](EXP-03-judge-batch-08.md) |
+| Total | | 800 | 797 | 3 | 811 | |
 
 Tiga kegagalan terpilih sampai batch 04 berasal dari task ID tidak cocok pada batch 01, batas
 penggunaan pada batch 02, dan faithfulness yang tidak sesuai inventaris klaim
@@ -132,8 +133,8 @@ transport. Peneliti kemudian mengotorisasi satu retry untuk tiap task gagal
 serta kelanjutan 68 task belum dicoba. Semua 71 respons baru valid; pemilihan
 mengikuti `LATEST_EXPLICITLY_AUTHORIZED_ATTEMPT`, tanpa membandingkan skor.
 Ketiga attempt gagal asli tetap tersimpan, sehingga riwayat aktual mencakup
-711 attempt dengan 14 kegagalan, sedangkan hasil terpilih mencakup 700
-task dengan 3 kegagalan setelah pemulihan batch 07. Salinan workspace
+811 attempt dengan 14 kegagalan, sedangkan hasil terpilih mencakup 800
+task dengan 3 kegagalan setelah batch 08. Salinan workspace
 tidak dihitung sebagai call baru.
 
 ## Status audit terkini
@@ -160,14 +161,18 @@ Metadata v4 menambah lapisan keempat dan mempertahankan sebelas failure asli
 pemulihan dalam accounting. Tidak ada attempt ketiga atau perubahan guard
 kelanjutan biasa. Seluruh sesi telah terminal; 0 task scope pemulihan belum dicoba.
 
+[Batch 08](EXP-03-judge-batch-08.md) selesai: 100 sesi baru,
+100 respons valid, 0 gagal dan 0 task batch belum dicoba.
+Seluruh attempt baru melalui Orbit; tidak ada retry operator.
+
 Sampel manusia tetap 480/480 slot terminal, termasuk 13 output unavailable
 dan failure yang dipertahankan. Status terminal tidak berarti seluruh slot
-memiliki skor semantik valid. Tersisa 1.633 task judge seluruh antrean.
-Antrean menunjuk batch 08 dengan `automaticDispatch=false`. Batch berikutnya memerlukan permintaan peneliti tersendiri.
+memiliki skor semantik valid. Tersisa 1.533 task judge seluruh antrean.
+Antrean menunjuk batch 09 dengan `automaticDispatch=false`. Batch berikutnya memerlukan permintaan peneliti tersendiri.
 
-[Audit kumulatif](../../research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batch-07-recovery-v1-20261219/audit/analysis.json)
-dan [receipt terbaru](../../research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batch-07-recovery-v1-20261219/receipt.json) menjadi acuan angka terkini.
-Audit memverifikasi seluruh hash artefak terpilih dan 711 session ID
+[Audit kumulatif](../../research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batch-08-orbit-20261219/audit/analysis.json)
+dan [receipt terbaru](../../research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batch-08-orbit-20261219/receipt.json) menjadi acuan angka terkini.
+Audit memverifikasi seluruh hash artefak terpilih dan 811 session ID
 aktual unik; seluruh ledger lama dan lineage empat lapisan dipertahankan.
 
 ## Keputusan sumber skor
@@ -178,9 +183,9 @@ berstrata 10.000 kali dan seed frozen. Q4 generate/evaluate serta Q3 onboarding
 diaudit terpisah. Bootstrap kasus tidak menyelesaikan ketergantungan antarkasus
 yang berbagi lesson; batas ini tetap dilaporkan.
 
-Sebanyak 508 hasil task terpilih Orbit masuk cohort `exp-03-judge-orbit-v1`,
+Sebanyak 608 hasil task terpilih Orbit masuk cohort `exp-03-judge-orbit-v1`,
 terpisah dari 192 hasil `exp-03-judge-chatgpt-login-v1`. Dengan sebelas attempt
-gagal yang telah diulang, riwayat aktual Orbit mencakup 519 attempt. Analyzer
+gagal yang telah diulang, riwayat aktual Orbit mencakup 619 attempt. Analyzer
 menahan pooling ICC lintas provider dengan alasan `MIXED_JUDGE_PROVIDER_COHORTS_NOT_CALIBRATED`.
 Meskipun sampel telah terminal, penggunaan skor Orbit memerlukan keputusan atau
 kalibrasi provider tersendiri; model alias yang sama tidak membuktikan backend
@@ -200,6 +205,6 @@ serta rekonsiliasi akhir seluruh hasil dan biaya untuk handoff EXP-04.
 Analisis statistik berpasangan, CI/effect size akhir dan pembahasan trade-off
 tetap berada di EXP-04. Checklist dokumen frozen belum diubah.
 
-[Verifikasi batch terbaru](../../research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batch-07-recovery-v1-20261219/verification.json)
+[Verifikasi batch terbaru](../../research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batch-08-orbit-20261219/verification.json)
 mencatat test tooling, typecheck, lint, format serta pemeriksaan integritas
 artefak. Batas review dan bukti historis dijelaskan pada laporan tiap batch.

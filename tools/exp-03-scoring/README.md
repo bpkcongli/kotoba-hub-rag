@@ -96,6 +96,8 @@ terbaru yang diotorisasi. [Batch 06](../../docs/research/EXP-03-judge-batch-06.m
 
 [Pemulihan batch 07](../../docs/research/EXP-03-judge-batch-07-recovery-v1.md) menambahkan schema workspace v4 untuk dua retry berikat hash dan 49 task baru. Verifier menerima lapisan keempat sesudah batch05 recovery v2, menolak lapisan kelima/siklus/attempt ketiga, dan mempertahankan guard kelanjutan biasa. Pemulihan selesai: 51 valid/0 gagal dari 51 sesi baru. Seluruh sebelas failure asli pemulihan tetap masuk accounting; hasil terpilih memakai attempt terbaru yang diotorisasi.
 
+[Batch 08](../../docs/research/EXP-03-judge-batch-08.md) memakai 100 task baru melalui Orbit. Workspace menyalin 700 outcome dan metadata recovery empat lapisan. Batch selesai dengan 100 valid/0 gagal dari 100 sesi baru; 0 task belum dicoba. Accounting kumulatif memisahkan 800 outcome terpilih dari 811 attempt aktual.
+
 ```sh
 node --import tsx tools/exp-03-scoring/cli.ts batches /tmp/new-exp03-scoring /tmp/new-exp03-batches
 ```
