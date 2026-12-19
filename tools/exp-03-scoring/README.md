@@ -100,6 +100,8 @@ terbaru yang diotorisasi. [Batch 06](../../docs/research/EXP-03-judge-batch-06.m
 
 [Batch 09](../../docs/research/EXP-03-judge-batch-09.md) memakai 100 task baru melalui Orbit. Workspace menyalin 800 outcome dan metadata recovery empat lapisan. Batch selesai dengan 100 valid/0 gagal dari 100 sesi baru; 0 task belum dicoba. Accounting kumulatif memisahkan 900 outcome terpilih dari 911 attempt aktual.
 
+[Batch 10](../../docs/research/EXP-03-judge-batch-10.md) memakai 100 task baru melalui Orbit setelah persetujuan eksplisit payload/biaya. Penolakan awal sebelum dispatch tetap disimpan. Workspace menyalin 900 outcome dan metadata recovery empat lapisan. Batch selesai dengan 99 valid/1 gagal dari 100 sesi baru; 0 task belum dicoba. Accounting kumulatif memisahkan 1000 outcome terpilih dari 1011 attempt aktual.
+
 ```sh
 node --import tsx tools/exp-03-scoring/cli.ts batches /tmp/new-exp03-scoring /tmp/new-exp03-batches
 ```

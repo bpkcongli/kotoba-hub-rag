@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "exp-03-judge-dispatch-approval-hold-v1",
+  "recordedAt": "2026-12-19T17:26:30.801559+00:00",
+  "task": "EXP-03",
+  "batch": 10,
+  "status": "HOLD_APPROVAL_REVIEW_REJECTED_BEFORE_DISPATCH",
+  "provider": "orbit",
+  "endpoint": "https://orbit.digitalcommunitylabs.com/api/v1",
+  "authorizedTaskCount": 100,
+  "executedNewSessions": 0,
+  "newCheckpoints": 0,
+  "queueUnchanged": true,
+  "queueSha256": "5714ddfa218c694ea00a94b04c69dd993358342277796f767995801e3e505d90",
+  "automaticDispatch": false,
+  "approvalReviewReason": "The command dispatches 100 judge sessions to the external Orbit provider, exporting frozen research prompts/artifacts and potentially incurring provider usage, while the user request names the provider and batch but does not explicitly authorize sending that specific sensitive payload or its cost to that destination.",
+  "requiredDecision": "Explicit consent to send frozen prompt/rubric/packet payloads for 100 batch-10 tasks to Orbit and consume existing provider balance/quota with actual cost unverified; no purchase, retry, fallback or next batch.",
+  "usage": null,
+  "costUsd": null,
+  "independentRepositoryReviewPerformed": false,
+  "independentReviewLimitation": "Reviewer subagent reported no filesystem or terminal tools.",
+  "exp03Complete": false
+}

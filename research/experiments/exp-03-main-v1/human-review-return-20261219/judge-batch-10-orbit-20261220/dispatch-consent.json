@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "exp-03-judge-explicit-dispatch-consent-v1",
+  "recordedAt": "2026-12-19T17:42:56.580923+00:00",
+  "task": "EXP-03",
+  "batch": 10,
+  "request": "Saya menyetujui eksekusi batch 10",
+  "context": "Persetujuan diberikan sebagai jawaban langsung atas permintaan persetujuan pengiriman prompt, rubric, dan packet untuk tepat 100 task frozen batch 10 ke Orbit beserta penggunaan saldo/kuota existing dengan biaya aktual belum terverifikasi.",
+  "provider": "orbit",
+  "endpoint": "https://orbit.digitalcommunitylabs.com/api/v1",
+  "maximumNewSessions": 100,
+  "maximumConcurrentSessions": 3,
+  "operatorRetries": 0,
+  "purchasedCreditsAllowed": false,
+  "modelFallback": false,
+  "nextBatchAuthorized": false,
+  "authorizationPath": "research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batch-10-orbit-20261220/authorization.json",
+  "authorizationSha256": "73e68bb7f7e9235b6a81054c9bb15a54afa9467e0aa2a82dc7f9c587d1e53bd3",
+  "resolvesHoldPath": "research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batch-10-orbit-20261220/approval-hold.json",
+  "resolvesHoldSha256": "e60b2369ddc43d2a32ecabf03998787744c91f606c904610cc617515c4c111f2",
+  "usage": null,
+  "costUsd": null
+}

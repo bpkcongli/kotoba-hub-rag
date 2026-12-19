@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "exp-03-judge-batch-pre-dispatch-verification-v1",
+  "recordedAt": "2026-12-19T17:26:53.536680+00:00",
+  "task": "EXP-03",
+  "batch": 10,
+  "status": "HOLD_APPROVAL_REVIEW_REJECTED_BEFORE_DISPATCH",
+  "testsPassed": 25,
+  "testFilesPassed": 4,
+  "typecheckExitCode": 0,
+  "lintExitCode": 0,
+  "formatToolingExitCode": 0,
+  "preflightAuditExitCode": 0,
+  "priorImportRowsCompared": 2400,
+  "priorImportRowsChanged": 0,
+  "historicalSelectedArtifactsVerifiedUnchanged": 4500,
+  "executedNewSessions": 0,
+  "queueUnchanged": true,
+  "independentRepositoryReviewPerformed": false,
+  "documentationLocalLinksVerified": true,
+  "documentationEvidenceFiles": {
+    "PRD.md": "ffccdc442420b820a91389480391ecc78bee5a028705e3d00fa2baccb2d9b1b5",
+    "ARCHITECTURE.md": "2dc872c70ef34916768ae839fceaade06bdb1afc8d60593adfcf9ac8fc297f75",
+    "TASK_BREAKDOWN.md": "0af52ce74f30130007ad847e12315a900d42292234ba2d2769d11050c8cefff9",
+    "docs/research/EXP-03-human-review-results.md": "80d41ffb4241cf5c216cdaeb151bf53e45469ae8c89ff0f1a8618cab000cdf1c",
+    "docs/research/EXP-03-judge-batch-10.md": "64de0bd2cdbbdb9646fe66cc164130134eae99315fc727c3af7ca8101b443325"
+  },
+  "usage": null,
+  "costUsd": null,
+  "exp03Complete": false
+}
