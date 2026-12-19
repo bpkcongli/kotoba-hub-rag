@@ -162,6 +162,41 @@ export async function verifyRecovery(scoringDirectory: string, exportManifestSha
 
 export type Recovery = NonNullable<Awaited<ReturnType<typeof verifyRecovery>>>;
 
+export function assertRecoveryDispatch(
+  execution: ReturnType<typeof orbitExecution>,
+  recovery: Recovery | null,
+  authoritySha256: string,
+) {
+  if (execution.manualRetry) {
+    assert.ok(recovery, 'Manual retries require a verified recovery workspace');
+    assert.equal(recovery.authoritySha256, authoritySha256);
+    return;
+  }
+
+  if (!recovery) return;
+
+  for (const id of execution.taskIds) {
+    assert.ok(!recovery.taskIds.includes(id), 'Recovery tasks require their original authority');
+    assert.ok(!recovery.originalResults.has(id), 'No new authority may redispatch an old task');
+  }
+}
+
+export function recoveryAttemptCounts(recovery: Recovery, sessionFiles: ReadonlySet<string>) {
+  const newTerminalAttempts = [...sessionFiles].filter((name) => {
+    if (!name.endsWith('.result.json')) return false;
+
+    const id = name.slice(0, -'.result.json'.length);
+
+    return !recovery.originalResults.has(id) || recovery.retries.has(id);
+  }).length;
+
+  return {
+    originalTerminalAttempts: recovery.originalResults.size,
+    newTerminalAttempts,
+    actualTerminalAttempts: recovery.originalResults.size + newTerminalAttempts,
+  };
+}
+
 export function recoveryPlanMetadata(
   id: string,
   recovery: Recovery | null,

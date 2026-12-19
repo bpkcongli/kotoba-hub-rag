@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "exp-03-limited-review-v1",
+  "recordedAt": "2026-12-19T04:25:07.337714+00:00",
+  "role": "code-reviewer",
+  "basis": "Ringkasan logika persis dari parent; filesystem dan terminal tidak tersedia pada subagent.",
+  "independentFilesystemReview": false,
+  "independentTestsRun": false,
+  "confirmedFindings": [],
+  "scope": [
+    "Pemisahan authority batch baru dan retry recovery",
+    "Penolakan dispatch task lama/recovery",
+    "Penerapan metadata recovery hanya pada task yang berhak",
+    "Accounting original, retry, task baru dan salinan baseline"
+  ],
+  "limitation": "Tidak membaca diff/file atau memeriksa nomor baris. Test/typecheck/lint dilakukan parent. Tidak membuktikan perilaku provider."
+}

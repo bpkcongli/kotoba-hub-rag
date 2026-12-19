@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "exp-03-judge-dispatch-v1",
+  "task": "EXP-03",
+  "batch": 4,
+  "segment": 2,
+  "startedAt": "2026-12-19T04:31:45.064793+00:00",
+  "finishedAt": "2026-12-19T05:00:17.205206+00:00",
+  "exitCode": 0,
+  "arguments": [
+    "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+    "--import",
+    "tsx",
+    "tools/exp-03-scoring/sessions.ts",
+    "run-batch",
+    "artifacts/exp-03/exp-03-main-v1-scoring-batch04-orbit-20261219/export",
+    "artifacts/exp-03/exp-03-main-v1-scoring-batch04-orbit-20261219/sessions",
+    "research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batches/batch-04.json",
+    "research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batch-04-orbit-20261219/failure-reconciliation-02.json",
+    "research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batch-04-orbit-20261219/authorization.json"
+  ],
+  "automaticRetry": false,
+  "reconciledFailureRetried": false
+}

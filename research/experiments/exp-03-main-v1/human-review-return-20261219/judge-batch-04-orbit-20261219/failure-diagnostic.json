@@ -1,0 +1,52 @@
+{
+  "schemaVersion": "exp-03-judge-validation-failure-reconciliation-v1",
+  "recordedAt": "2026-12-19T04:31:24.765Z",
+  "task": "EXP-03",
+  "batch": 4,
+  "taskId": "a35defd7906d87e725b824621689a245f44537c2c9b9b141fd25b23053200f0a-generate",
+  "status": "FAILED",
+  "failure": "Faithfulness judge tidak cocok dengan claim inventory",
+  "exitCode": 0,
+  "timedOut": false,
+  "claimInventory": {
+    "total": 60,
+    "supported": 36,
+    "unsupported": 24
+  },
+  "reportedFaithfulness": {
+    "status": "NOT_EVALUABLE",
+    "value": null,
+    "numerator": null,
+    "denominator": null,
+    "reason": "Inventaris belum konsisten: claim-002 berlabel SUPPORTED tetapi alasannya mengakui pembacaan kana tidak tersedia dalam evidence. Penilaian final tidak dapat dinyatakan tervalidasi tanpa memperbaiki inventaris."
+  },
+  "audit": {
+    "threadCount": 1,
+    "sessionReference": "01a28c8e-342d-7963-85bb-bc5962c59dc5",
+    "completedTurns": 1,
+    "externalToolEvents": 0,
+    "errorEvents": 0,
+    "usageLimitReached": false,
+    "observedCliUsage": {
+      "input_tokens": 21616,
+      "cached_input_tokens": 8320,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 5830,
+      "reasoning_output_tokens": 516
+    }
+  },
+  "hashes": {
+    "plan.json": "c972b601332733c46f38aaaf11e5845d323fb3827b4a3bd8c2212b15d5724eff",
+    "result.json": "0f7bc3448d31c9486703eb44b226210007b98aba4d0d1652d4127e6bf3e89fdc",
+    "events.jsonl": "40cdb2efa7f9db57da4c3b443c04f35cc5da784643af140ccc59cc91f8512f55",
+    "stderr.log": "81ce70d3ab173bc5b069e6d87444dbeea02f14158205c67f59932a022e555597",
+    "response.json": "09dbfe899d5bc4dedffbda641c23f31f0ca1a35d8bdd6a108f62bec0dd901a9d"
+  },
+  "existingFailureGuardAccepted": true,
+  "guardPolicyChanged": false,
+  "responseModified": false,
+  "retryAuthorized": false,
+  "continueUnattemptedOnly": true,
+  "remainingUnattemptedTasks": 82,
+  "authorizationSha256": "84627b36434d174521bf690c4ef95289141eff6e809c478dc2567fb839266598"
+}

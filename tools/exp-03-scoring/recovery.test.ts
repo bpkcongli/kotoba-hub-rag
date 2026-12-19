@@ -5,8 +5,14 @@ import { join } from 'node:path';
 import { test } from 'node:test';
 import { hash } from '@eval02/package';
 
-import { manualRetryScope } from './provider.ts';
-import { assertRecoveryPlan, recoveryPlanMetadata, verifyRecovery } from './recovery.ts';
+import { manualRetryScope, orbitExecution } from './provider.ts';
+import {
+  assertRecoveryDispatch,
+  assertRecoveryPlan,
+  recoveryAttemptCounts,
+  recoveryPlanMetadata,
+  verifyRecovery,
+} from './recovery.ts';
 import { inspectEvents } from './session-audit.ts';
 
 const ids = Array.from({ length: 71 }, (_, i) => `${String(i).padStart(64, '0')}-generate`);
@@ -185,5 +191,55 @@ await test('Recovery rejects mutated originals, copied baseline, and authority h
     } finally {
       await rm(data.root, { recursive: true, force: true });
     }
+  }
+});
+
+await test('A later batch preserves recovery lineage without extending retry authority', async () => {
+  const data = await fixture();
+
+  try {
+    const recovery = await verifyRecovery(data.workspace, 'a'.repeat(64));
+    assert.ok(recovery);
+    const laterId = `${'e'.repeat(64)}-generate`;
+    const execution = orbitExecution({
+      ...data.authority,
+      manualRetry: undefined,
+      operatorRetries: 0,
+      batch: 4,
+      maximumNewSessions: 1,
+      authorizedTaskIds: [laterId],
+    });
+    const manual = orbitExecution(data.authority);
+
+    assertRecoveryDispatch(execution, recovery, 'c'.repeat(64));
+    assertRecoveryPlan({ taskId: laterId, retry: false }, recovery);
+    assertRecoveryDispatch(manual, recovery, recovery.authoritySha256);
+
+    assert.throws(() => assertRecoveryDispatch(manual, null, recovery.authoritySha256));
+    assert.throws(() => assertRecoveryDispatch(manual, recovery, 'c'.repeat(64)));
+    for (const oldId of [ids[0]!, ids[3]!, `${'f'.repeat(64)}-generate`]) {
+      assert.throws(() =>
+        assertRecoveryDispatch({ ...execution, taskIds: [oldId] }, recovery, 'c'.repeat(64)),
+      );
+    }
+    assert.throws(() => assertRecoveryPlan({ taskId: laterId, retry: true }, recovery));
+    assert.throws(() => recoveryPlanMetadata(laterId, recovery));
+
+    const sessionFiles = new Set([
+      `${'f'.repeat(64)}-generate.result.json`,
+      `${ids[0]}.result.json`,
+      `${ids[3]}.result.json`,
+      `${laterId}.result.json`,
+      `${ids[1]}.plan.json`,
+    ]);
+    const counts = recoveryAttemptCounts(recovery, sessionFiles);
+
+    assert.deepEqual(counts, {
+      originalTerminalAttempts: 4,
+      newTerminalAttempts: 3,
+      actualTerminalAttempts: 7,
+    });
+  } finally {
+    await rm(data.root, { recursive: true, force: true });
   }
 });

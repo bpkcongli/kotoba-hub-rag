@@ -67,6 +67,17 @@ diotorisasi dan mempertahankan kegagalan lama sebagai riwayat aktual; sebelum
 retry selesai, audit tetap memakai hasil gagal asli. Hasil terpilih kumulatif
 300 task dibedakan dari 303 attempt aktual.
 
+Permintaan batch 04 mengotorisasi 100 task baru melalui Orbit dengan konfigurasi
+judge yang sama. [Otorisasi batch 04](../../research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batch-04-orbit-20261219/authorization.json)
+mengikat seluruh ID dan hash batch. Workspace
+`artifacts/exp-03/exp-03-main-v1-scoring-batch04-orbit-20261219` menyalin 300 hasil
+terpilih dan metadata recovery, sehingga workspace sebelumnya tetap immutable.
+Guard dispatch membedakan otorisasi batch baru dari otorisasi retry recovery:
+otorisasi biasa menolak seluruh task recovery dan seluruh task yang sudah ada
+pada ledger asli. Pemeriksaan artefak tetap menolak pengiriman ulang serta
+checkpoint yang belum selesai. Accounting menambahkan attempt batch berikutnya
+tanpa menghitung ulang salinan baseline atau menghilangkan tiga kegagalan asli.
+
 ```sh
 node --import tsx tools/exp-03-scoring/cli.ts batches /tmp/new-exp03-scoring /tmp/new-exp03-batches
 ```

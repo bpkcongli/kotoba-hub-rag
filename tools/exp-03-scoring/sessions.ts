@@ -10,7 +10,12 @@ import type { Mode, Operation } from '@eval/metric';
 import { object } from '../exp-03-human-review/sources.ts';
 import { auditEvents } from './session-audit.ts';
 import { assertOrbitPlan, orbitExecution } from './provider.ts';
-import { assertRecoveryPlan, recoveryPlanMetadata, verifyRecovery } from './recovery.ts';
+import {
+  assertRecoveryDispatch,
+  assertRecoveryPlan,
+  recoveryPlanMetadata,
+  verifyRecovery,
+} from './recovery.ts';
 import {
   assertPlanBinding,
   assertReconciledFailure,
@@ -41,8 +46,7 @@ if (action === 'run-batch') {
   assert.equal(hash(await readFile(execution.sourceConfigPath)), execution.sourceConfigSha256);
   assert.equal(hash(await readFile(`${input}/manifest.json`)), execution.exportManifestSha256);
   assert.ok(process.env.ORBIT_API_KEY, 'ORBIT_API_KEY must be available; no ChatGPT fallback');
-  assert.equal(Boolean(execution.manualRetry), Boolean(recovery));
-  if (recovery) assert.equal(recovery.authoritySha256, hash(await readFile(providerPath)));
+  assertRecoveryDispatch(execution, recovery, hash(await readFile(providerPath)));
 }
 
 assert.equal(manifest.schemaVersion, 'exp-03-codex-export-v1');
@@ -163,7 +167,7 @@ async function runTask(task: Record<string, unknown>) {
     judgeEndpoint: execution.endpoint,
     judgeCohortId: execution.cohortId,
     providerAmendmentSha256: hash(await readFile(providerPath)),
-    ...recoveryPlanMetadata(id, recovery),
+    ...recoveryPlanMetadata(id, recovery?.taskIds.includes(id) ? recovery : null),
     retry: Boolean(recovery?.retries.has(id)),
     status: 'CHECKPOINT_BEFORE_DISPATCH',
   };
