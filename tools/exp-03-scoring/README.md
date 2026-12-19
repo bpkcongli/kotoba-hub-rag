@@ -92,7 +92,7 @@ pertama, lalu berhenti karena tiga failure baru. Putaran kedua menjalankan satu
 retry per failure baru ditambah 23 task tersisa. Recovery v3 memverifikasi tiga
 lapisan otorisasi/audit dan menolak siklus atau attempt ketiga. Seluruh sembilan
 failure asli pemulihan tetap masuk accounting; hasil terpilih memakai attempt
-terbaru yang diotorisasi. Batch 06 menunggu permintaan peneliti.
+terbaru yang diotorisasi. [Batch 06](../../docs/research/EXP-03-judge-batch-06.md) diotorisasi untuk 100 task baru melalui Orbit. Workspace baru menyalin 500 outcome terpilih dan metadata recovery tiga lapisan; tidak ada izin retry baru. Pelaksanaan selesai dengan 100 valid/0 gagal dari 100 sesi baru.
 
 ```sh
 node --import tsx tools/exp-03-scoring/cli.ts batches /tmp/new-exp03-scoring /tmp/new-exp03-batches

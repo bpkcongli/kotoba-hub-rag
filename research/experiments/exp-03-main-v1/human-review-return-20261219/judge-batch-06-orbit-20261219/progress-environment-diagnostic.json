@@ -1,0 +1,17 @@
+{
+  "recordedAt": "2026-12-19T11:09:21.781719+00:00",
+  "failedAction": "Read-only progress poll through default sandbox",
+  "error": "failed to register synthetic bubblewrap mount target /tmp/.git: Quota exceeded (os error 122)",
+  "followup": "Read-only elevated progress poll succeeded; existing dispatch was not restarted",
+  "terminalTasksAtFollowup": 63,
+  "strictValidTasksAtFollowup": 63,
+  "activeTasksAtFollowup": 3,
+  "tmpAvailableObserved": "1.5G",
+  "tmpInodeUsePercent": 2,
+  "workspaceAvailableObserved": "127G",
+  "workspaceInodeUsePercent": 19,
+  "rootCause": null,
+  "providerCallsFromDiagnostic": 0,
+  "automaticRetry": false,
+  "artifactsDeleted": false
+}
