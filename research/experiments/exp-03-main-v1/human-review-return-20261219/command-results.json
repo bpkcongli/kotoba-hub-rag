@@ -1,0 +1,35 @@
+[
+  {
+    "command": "/home/user/.nvm/versions/node/v24.22.3/bin/node --import tsx tools/exp-03-human-review/cli.ts verify artifacts/exp-03/exp-03-main-v1-human-review-returned-20261219",
+    "status": "fulfilled",
+    "value": {
+      "chunk_id": "c09248",
+      "wall_time_seconds": 2.449067964,
+      "exit_code": 0,
+      "original_token_count": 18,
+      "output": "{\n  \"verifiedFiles\": 1306,\n  \"parentUnits\": 360,\n  \"providerCalls\": 0\n}\n"
+    }
+  },
+  {
+    "command": "/home/user/.nvm/versions/node/v24.22.3/bin/node --import tsx tools/exp-03-human-review/cli.ts progress artifacts/exp-03/exp-03-main-v1-human-review-returned-20261219",
+    "status": "fulfilled",
+    "value": {
+      "chunk_id": "5afec2",
+      "wall_time_seconds": 0.595659936,
+      "exit_code": 0,
+      "original_token_count": 63,
+      "output": "{\n  \"complete\": 467,\n  \"pending\": 0,\n  \"unavailable\": 13,\n  \"parentUnits\": 360,\n  \"childSlots\": 480,\n  \"raterIdentified\": false,\n  \"validation\": \"STRUCTURAL_ONLY_NOT_HUMAN_SEMANTIC_VALIDATION\",\n  \"humanFrozen\": false,\n  \"judgeSessionsExecuted\": 0\n}\n"
+    }
+  },
+  {
+    "command": "/home/user/.nvm/versions/node/v24.22.3/bin/node --import tsx tools/exp-03-human-review/cli.ts validate artifacts/exp-03/exp-03-main-v1-human-review-returned-20261219",
+    "status": "fulfilled",
+    "value": {
+      "chunk_id": "9d3d87",
+      "wall_time_seconds": 0.589901518,
+      "exit_code": 1,
+      "original_token_count": 160,
+      "output": "node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\nAssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:\n\n  assert.ok(typeof value === 'string' && value.length > 0)\n\n    at text (/home/user/Testing/kotoba-hub-rag/tools/exp-03-human-review/sources.ts:33:10)\n    at progress (/home/user/Testing/kotoba-hub-rag/tools/exp-03-human-review/validate.ts:191:15)\n    at async <anonymous> (/home/user/Testing/kotoba-hub-rag/tools/exp-03-human-review/cli.ts:28:30) {\n  generatedMessage: true,\n  code: 'ERR_ASSERTION',\n  actual: false,\n  expected: true,\n  operator: '==',\n  diff: 'simple'\n}\n\nNode.js v24.22.3\n"
+    }
+  }
+]

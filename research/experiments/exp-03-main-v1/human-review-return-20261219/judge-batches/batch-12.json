@@ -1,0 +1,413 @@
+{
+  "schemaVersion": "exp-03-judge-batch-v1",
+  "batch": 12,
+  "tasks": [
+    {
+      "taskId": "56be694401c54dabf29bbb83f0f1491568cf20d408b27a0641b8a861c942e1b2-recommend",
+      "requestSha256": "22cae51ae3b3f22cd82cba7707d5c0dd455a2516c7f60473a99cece2d9d3800c"
+    },
+    {
+      "taskId": "56d08c67887ae035ca952d7a4e7a0363ee8d234a1902091a39d316a41192db04-normalize",
+      "requestSha256": "32d8699d7a487a8f4d1f908e3a7b880bc5e8d76e6409afea97be874500cb035c"
+    },
+    {
+      "taskId": "56d08c67887ae035ca952d7a4e7a0363ee8d234a1902091a39d316a41192db04-recommend",
+      "requestSha256": "3f62029b139bddbdf750d1ee001a91b73793bb5362423957bc7afa471ce17659"
+    },
+    {
+      "taskId": "56fa9b11b5cefcf47c17d46199fed7cd36e6f30fc38904a7b95d4ab21f013c34-generate",
+      "requestSha256": "8b61c59dc62167ebe4bba60cba85d5c4fd5f4fa6f1cad780ff8d89e1d5bc53a9"
+    },
+    {
+      "taskId": "56fee1613f1b823edfc2d7dd6c3f73ef58166db37551ed2ffd232ec55732c187-normalize",
+      "requestSha256": "55b905bdd4e1d6e9758f5f8468cf8c12a3b56720b37f88466a96e63b12661f7f"
+    },
+    {
+      "taskId": "56fee1613f1b823edfc2d7dd6c3f73ef58166db37551ed2ffd232ec55732c187-recommend",
+      "requestSha256": "de695b548fa6429e0efcdfeff3689147d9fa925389ecf1fbaa52b0b3aeb1da4f"
+    },
+    {
+      "taskId": "57068ecec3bcf42a991bf1e776ded461dbf7a3557e584bf53cc797b5d6a85052-generate",
+      "requestSha256": "5dd6c6ce881ce7e8ac8ffee4d70862627ed29c76b481454f98249b0a34aa866a"
+    },
+    {
+      "taskId": "5740f4360c973a3b612d43542bd2f05b2ca04713720374fd40219df61c51b802-normalize",
+      "requestSha256": "281f6abbdfefe124b19105a56561895788a3768e407c253083e2d16c7df592aa"
+    },
+    {
+      "taskId": "5740f4360c973a3b612d43542bd2f05b2ca04713720374fd40219df61c51b802-recommend",
+      "requestSha256": "8fd011fdca822ff95e68cff66aeea8fa3f9c72cbf27f2ff9dbccb46fdc4fd223"
+    },
+    {
+      "taskId": "576db9dda166b8bdd59dd198275416361d439c449fe9d7ad019de65f5e6c4f1f-normalize",
+      "requestSha256": "dbbe2e58870028e94bc8adf160ad03720a2dda7ef93043c7fa6291969848d33c"
+    },
+    {
+      "taskId": "576db9dda166b8bdd59dd198275416361d439c449fe9d7ad019de65f5e6c4f1f-recommend",
+      "requestSha256": "47814031a01fabfe4b7744340a3933d19c27459f5a1bd3af4e608e916aef70fd"
+    },
+    {
+      "taskId": "57a34bd83e6d6c59e0ad25cfdaaad9706418afd23389876f63e9f738639fd179-generate",
+      "requestSha256": "dc76bb05b13cc9ca270223c4ea2cb7fae70571df824737a66a2c62d242cd7665"
+    },
+    {
+      "taskId": "57a983e2090d235382d1377a2c5d5da8fe348ce65167f59e7f38968339f98de8-evaluate",
+      "requestSha256": "f1c90317232b29f59d2e5d4e952e97612b8753ce5889162ea661798a680b1d4c"
+    },
+    {
+      "taskId": "580bde7186f2f6357a8851350f02b410de806324465d7ce02130c52c9a1dfc68-normalize",
+      "requestSha256": "f4e4ab0f00ddd6992d6a1a54e018a856e9b87c133cdb8c725848bc0d021eb8e4"
+    },
+    {
+      "taskId": "580bde7186f2f6357a8851350f02b410de806324465d7ce02130c52c9a1dfc68-recommend",
+      "requestSha256": "9b2c6453befd7e7927cb03fe78b048fa035b7d205e3ac472f9fea07f25d268cc"
+    },
+    {
+      "taskId": "582a1f90c8cf319af0f0e2d4c32932ff5890e142efd8c46422a8e02fbb449b0e-generate",
+      "requestSha256": "1c7378b43d0cde0322abe1aca285143ddcde37b2f3bb6d3119af3b62169012a2"
+    },
+    {
+      "taskId": "5840ab607aeb0f6541fb800782bfcca26d0c8d0195b8c450c9559cbbe2ed0f1a-generate",
+      "requestSha256": "4a01432d8263c4c1c20681c776e9f7f138bc328011ba5bb5be5b45133c509a77"
+    },
+    {
+      "taskId": "584941ba973d165da587a408416326bb16207d0a032eaedc1834ef58b3323a11-generate",
+      "requestSha256": "afcf8af3121c50368ad230db453d7087093b1cd96ba029ad6a433ac4589d3eb5"
+    },
+    {
+      "taskId": "5885a9682675a1fba0bcba184ebe86afbb56f749ea0ee3730536dfcf42bde51f-normalize",
+      "requestSha256": "153b1a17f19f24692ea2506d5e5b65fef1a0df4f5d0205abd682f1fc0839982f"
+    },
+    {
+      "taskId": "5885a9682675a1fba0bcba184ebe86afbb56f749ea0ee3730536dfcf42bde51f-recommend",
+      "requestSha256": "f94d5854983fee3040d136b52719f9da41bfea728510e4d1fcec6734cb7095e1"
+    },
+    {
+      "taskId": "58b122257263cd75bc764a7fca9d99e401975d7000f70f5c2c2d286dfa55d413-normalize",
+      "requestSha256": "b7392a9ea8194798e4321f19eee9b72fe040216bd8bfb5231429ae7c650312e9"
+    },
+    {
+      "taskId": "58b122257263cd75bc764a7fca9d99e401975d7000f70f5c2c2d286dfa55d413-recommend",
+      "requestSha256": "db3331b59f6b2736148def849457bf41bd03714a2fcb34234bbce32f3116cc37"
+    },
+    {
+      "taskId": "58c46446b83b558e52519b711044736a7d19aacd0e0c1b2f547888908296906f-generate",
+      "requestSha256": "51ce22715177c93d610abd5f53f0b4dd74d9c94d3c40a2bed5c2076623d2b369"
+    },
+    {
+      "taskId": "596d0da8757e2464c5baade2e08682995cb385c9849970d4cc78fb6325ed1b15-normalize",
+      "requestSha256": "b4ea416c4f0079ecb8b2685d50ddde0c8e832a3efd3741ad167c2765f5685277"
+    },
+    {
+      "taskId": "596d0da8757e2464c5baade2e08682995cb385c9849970d4cc78fb6325ed1b15-recommend",
+      "requestSha256": "51aefb06916b3352ab095fbb0ff96876d17370ee0ad7df0653d21b50ea6bccf8"
+    },
+    {
+      "taskId": "59737bb42b1177848a58f2728c008e79d77bb917ac56cfe0daed8f3cf45c4bf1-normalize",
+      "requestSha256": "160631f36fc57f286befe42bbce48f078ec517bcba1e55bf9f61d92ef3bfbcb2"
+    },
+    {
+      "taskId": "59737bb42b1177848a58f2728c008e79d77bb917ac56cfe0daed8f3cf45c4bf1-recommend",
+      "requestSha256": "df2c0156c707bbd21fc79a85a959769b7e3aba5f7ca41c1a95ecde03c7a857b1"
+    },
+    {
+      "taskId": "59a6a52e15bee6cdc8d6d49db1b5930d5de230a59a58dbf5f6f85dba3dc9e942-normalize",
+      "requestSha256": "68cb7cfd5241fb917b88aba7b0bb0a2c86a71404ecabdbeffa92004d584cdb58"
+    },
+    {
+      "taskId": "59a6a52e15bee6cdc8d6d49db1b5930d5de230a59a58dbf5f6f85dba3dc9e942-recommend",
+      "requestSha256": "d65f31d5c36f12d396b03be12b2bc6b9dbb623ad7f2fddbd6c37cd578aad948c"
+    },
+    {
+      "taskId": "59c5fab8ece7ce41ce338d329864aad8395e094e94272e3a5dfdea25a315df86-normalize",
+      "requestSha256": "b7ac9def7d1bd4804b6dd54e8961bf78d61c1079ac5f6161f8df1cd66eb2fbee"
+    },
+    {
+      "taskId": "59c5fab8ece7ce41ce338d329864aad8395e094e94272e3a5dfdea25a315df86-recommend",
+      "requestSha256": "d642a7d978899a9fc551d4dbe9614ac74547884bec7f558bfe6f2415e06c2475"
+    },
+    {
+      "taskId": "59dc51566a5d753174f9b9bd57cc96e5feca131e13bcaf4d3bb8f9d3de0da79d-evaluate",
+      "requestSha256": "ed11665af713a544edfce88e521ab362cd3b56d393adec9afa21400262ec9794"
+    },
+    {
+      "taskId": "59fe8f5477dbe18cf4f8113ddbae40b8ddb153c68cc4824b854316de17ae3994-evaluate",
+      "requestSha256": "818a0d8e67d9e087ec2cc086101ca4dc0e3474528ef026580207d7ae0b41f078"
+    },
+    {
+      "taskId": "5a13d628df7fc0b4a7cbabd3dc0e11c70275045fbf2d50b91ef8641d3c2e541f-generate",
+      "requestSha256": "36dd2abafa5a94e29e0552e64eed452255d7cc16248eb4db9f0073343cc4332f"
+    },
+    {
+      "taskId": "5a63780af6cc0a1ad16a82937645391b7e6aedce346dce7c3c1b0b036e4374a0-evaluate",
+      "requestSha256": "69e71cdb696c85f42d3641a43b5a67d891932a6b1a1e26d12e27d295ffc85653"
+    },
+    {
+      "taskId": "5b38c9787830c890664aa49d172a2ecbb4eca0c99ed951c6acb51a0e85d51254-generate",
+      "requestSha256": "a47f7069c70f8d40695a4423cd061229237efbefad5e5e1d9a4905c4b914d945"
+    },
+    {
+      "taskId": "5bb91333ef986b7d8f0a233cc704c57c3745c156adfbcc78dcc0c6271fb05506-evaluate",
+      "requestSha256": "d01413d1353111b1c9eb513c97fd26db5bca0bb756d0027442b3b3e6b40752ec"
+    },
+    {
+      "taskId": "5bc4b79965c77346ec49c64f028451f06f4afe676716515c6b04a8ff2c345a5a-evaluate",
+      "requestSha256": "1e3cc62ba95d75293754931c8aab557d509bccb8ee1c62f05e0347c56612b58e"
+    },
+    {
+      "taskId": "5be05d8e98a3c35cbe8498839fed2b61f9db0342e4e4e08e980d45384bd03d23-evaluate",
+      "requestSha256": "f661b20f75f3c302a91a3953ab643a3eca7a22dfaf8f4fb7989fc5ee96e95ca3"
+    },
+    {
+      "taskId": "5c0f8525a843067c9e682aa0c22b25474e3e0769cfe3dd525fa76008a13eb42e-normalize",
+      "requestSha256": "98eafe6b9efb79dec7b3fd272ef6c6d23ecf3586211c683498764cec3c4cf11a"
+    },
+    {
+      "taskId": "5c0f8525a843067c9e682aa0c22b25474e3e0769cfe3dd525fa76008a13eb42e-recommend",
+      "requestSha256": "a43b6c7c139818e22e9da5d0bcb8542076d5756ebb7ac8b6d34aa0bfbca679b9"
+    },
+    {
+      "taskId": "5c463b0c38733f5c9084e15e8f664f4352fa799941870b8133e29b5701427c23-generate",
+      "requestSha256": "449bab5380aab089dadefc1e743589ea8391f125b1fdccb424f75bd75f3d9ba7"
+    },
+    {
+      "taskId": "5c4bbb836b6da92e68d904c225d76ab1a68d5c8db46973f2ac58e35ce49413a6-evaluate",
+      "requestSha256": "8510403cd5a5ee6fa59c5e25140f1f098528ea363ca45214d4c10514d6fcbebe"
+    },
+    {
+      "taskId": "5c5f7b9770dbb356f384933168337f7608f0fe32391f729e09f412eb05158dde-normalize",
+      "requestSha256": "6a429046e6b465eb28dc8b578b3228b5fdf14f762f3e49d7b303eed63fd15c9d"
+    },
+    {
+      "taskId": "5c5f7b9770dbb356f384933168337f7608f0fe32391f729e09f412eb05158dde-recommend",
+      "requestSha256": "37f66b35232d4bdf1604c48d835b8739c2a4fd534bb79ad6efc21c4dea965069"
+    },
+    {
+      "taskId": "5cab5455970a2ab4df7c33092c681459508c01279fabfc194bb99f25f6aefbfa-normalize",
+      "requestSha256": "3e6f36b735d7712f49f568deecc6aa19a9ad6caf6c507936f18b09749dbe24d6"
+    },
+    {
+      "taskId": "5cab5455970a2ab4df7c33092c681459508c01279fabfc194bb99f25f6aefbfa-recommend",
+      "requestSha256": "22e3e31c138276614f924689b289682301d93676bd5d0a5e0391fc644a219fae"
+    },
+    {
+      "taskId": "5cb1c7032a9281d96bab1bac976d9f1c9b8459dd166601f086cc2fb20e9be410-normalize",
+      "requestSha256": "3b33d56223bd84e2c857bee7768166e2085c87ae5fbf711b0337605ebaf7a551"
+    },
+    {
+      "taskId": "5cb1c7032a9281d96bab1bac976d9f1c9b8459dd166601f086cc2fb20e9be410-recommend",
+      "requestSha256": "bfcf642562e0f36f0d21bd47bd0fd9a4d427be9c96f9fa16490118a60fef5d90"
+    },
+    {
+      "taskId": "5cc96e030dac7dc316c7d9d503dfba296a83beecaed4ff3477437dfad203ff0c-normalize",
+      "requestSha256": "00a1396648206a172b27fab47db293305d694cb1f2b0d3323497a80822f5d805"
+    },
+    {
+      "taskId": "5cc96e030dac7dc316c7d9d503dfba296a83beecaed4ff3477437dfad203ff0c-recommend",
+      "requestSha256": "1b5c0fd47a5a453041ea2dd3007fbef6c5ac61011ff226778c3260d177305b08"
+    },
+    {
+      "taskId": "5d29597a987a31aa748ffef490810bea2ecd6647a96185cce8acf59e24d5ec5a-generate",
+      "requestSha256": "22dd3779b1c1ab3bc63918e69963cd7603cd1cb8cf346ca37edc575d4f43ba74"
+    },
+    {
+      "taskId": "5d91bb3c4a4e6256a9d3b8fffbf355e5824e0d8cad933f6b62587eaf92e7e56a-generate",
+      "requestSha256": "4f717a5f6db8c9f0f1f037c8c1c190b8537f32f725836bba23faea6c63bbe5f1"
+    },
+    {
+      "taskId": "5e063c2ec3b706e10e9bb839572d4111696b04f6801a30038c6a4a04d1b1f86b-normalize",
+      "requestSha256": "0645fa23806571fd59e4eb294057c0d96c59dafe0c22119e48245215fcaff360"
+    },
+    {
+      "taskId": "5e063c2ec3b706e10e9bb839572d4111696b04f6801a30038c6a4a04d1b1f86b-recommend",
+      "requestSha256": "edc3c053008be7951924a7809f1aa37c702cc9d34a8ba2ab9be7c9e77ca9020c"
+    },
+    {
+      "taskId": "5e2055cd9b5907c6ca7e4ab92200bbe988153e99614c9cf03d7a9ad686a31405-evaluate",
+      "requestSha256": "710870d581d041126cbe500cdb2b844ea1e91552a574de68a42e4ccd011ce156"
+    },
+    {
+      "taskId": "5e6157d1ea5e1854a105c66173e9fc8906a19a3189a9de8934ded5483e359e67-evaluate",
+      "requestSha256": "be9870174c6401e271fcb15c14eb58a870e810d5b4414c304463c6c18e3fc42f"
+    },
+    {
+      "taskId": "5e82c2fc0fa05c22eedb36561ed4b10ac6ca54075f33250ecf5b07b9f2bc7eb6-generate",
+      "requestSha256": "ace855af9766ebfb7706847be4dece14243c1daca1d87fedb41dcb7181d98264"
+    },
+    {
+      "taskId": "5e889d65b2bc5493636c271e5888179bed2c5fbd7a98246eeaff547a224f0c2f-generate",
+      "requestSha256": "b83286f270d9ab615809e3fb68b232485b55540f234798f50de633ff24f1d961"
+    },
+    {
+      "taskId": "5eb3d1375e2cc091ef10bd38329f5f4139f8d3b5551b03fad0210039b9d0e02a-normalize",
+      "requestSha256": "795c1f06a30d38d79d4ef2d8fb470add8665f8a0c388cfa11fa5a125caabb1f0"
+    },
+    {
+      "taskId": "5eb3d1375e2cc091ef10bd38329f5f4139f8d3b5551b03fad0210039b9d0e02a-recommend",
+      "requestSha256": "fee9f3ab6a9aebc417bda03cb90139bbb0b6c01865ea3ffd3bae9fa73e092318"
+    },
+    {
+      "taskId": "5ec98a3ffa5d82d8b646941457dd469f011318348cf6750788c77aeff5e1036e-generate",
+      "requestSha256": "c88aef6febc85fd5daa1e2cd38751815fb0e0072323c56e2e7d105247ebb0b28"
+    },
+    {
+      "taskId": "5ef198e0c4f83088362c6cb8d8aea3af5e76b7e7470b46543aeeb04ef66b95f8-evaluate",
+      "requestSha256": "04aad002789c56f6516c23ad3f34added2404be72b5d2d854669a4cc392fc3f5"
+    },
+    {
+      "taskId": "5efcf2e4fae3bf0616f76e78fb94025de831874ab641db891480cdb843d9b02d-generate",
+      "requestSha256": "8d85b2a4a462cd8ccc49bfce8fed0274651d497155c2802a641adbb4e1d97823"
+    },
+    {
+      "taskId": "5f29c4a73e509bce36e3adc6341111a08e79e12bdf2e0c5bc6f302294ddaf721-generate",
+      "requestSha256": "d476e0652afc6a5453f2546ad257c695f584a8dc80b3ff6dc19f262f7bf9293a"
+    },
+    {
+      "taskId": "5f33f025d63af4155136f0d537041a562c6695ec4f97aacb3aaf9402db96e0fd-generate",
+      "requestSha256": "e02ec2530d1bf27b490385579abb32af7e5f5b693509e195d348ac84b339d683"
+    },
+    {
+      "taskId": "5f92afa4151770e40853a090c0c11a67316ad34bec22da49a2793e30e7e2af8a-normalize",
+      "requestSha256": "1ef5722094c6264d395db1ce33c7871ef6ce86eb07182aa8ca989e9fb1c2687f"
+    },
+    {
+      "taskId": "5f92afa4151770e40853a090c0c11a67316ad34bec22da49a2793e30e7e2af8a-recommend",
+      "requestSha256": "f1d764f9cf018e42a4993a6bd208d692eeaabb73f2d48306690fc865df2f5cb5"
+    },
+    {
+      "taskId": "5fdedd192608bd2a2c5e4399ed25c1112dd6e07666adda0d979d9797775f398d-normalize",
+      "requestSha256": "64f8fbe846b3a95b41376b799bf56efb4b8a3ee31359d7177a6ba773ea5b8237"
+    },
+    {
+      "taskId": "5fdedd192608bd2a2c5e4399ed25c1112dd6e07666adda0d979d9797775f398d-recommend",
+      "requestSha256": "453b6df7e3694ec728d383ba4c297dfc5e73537a21b2349c5ab10c3082eea38e"
+    },
+    {
+      "taskId": "601d1b4f4866c7b59615f09ee4a1698696924975e96b178698ddab743d75b11e-generate",
+      "requestSha256": "7c95fd0b50a79610aa8ef3b5828f88f828a126310c4335846f8e98927cbbee0f"
+    },
+    {
+      "taskId": "6023978ad27322ccab0e24ac608923aa9d0ee725405a58181cd9a53cb40ce8aa-normalize",
+      "requestSha256": "21171aa97bb97529ae6f5b438bdebd3780ac035f5f59a456ae8cce6fda9713e4"
+    },
+    {
+      "taskId": "6023978ad27322ccab0e24ac608923aa9d0ee725405a58181cd9a53cb40ce8aa-recommend",
+      "requestSha256": "0ff3e7a71d04261ad4df28c3bb75f45c9ec00b44441fdbe778be1e5ef3e21a86"
+    },
+    {
+      "taskId": "60310ba76d6ce2220548ff70c5bf45d61ecb4a7296390c064659a8843c63a270-evaluate",
+      "requestSha256": "7a5762a584c65cf247b52f3c84a359c6afc78f766af999f2b284ea48785b042f"
+    },
+    {
+      "taskId": "605bac5e9ab48ee4c37612348bba24adf320d192c81cf4b76bea81a07bd87aa5-evaluate",
+      "requestSha256": "f39183624198ccb955a60e33067156bdad6da0384abec05f09ae957a547f3182"
+    },
+    {
+      "taskId": "6076f892d0aa05e9a18796dcd7d25f2b3cc764d316a640a5817c05c2d7474884-generate",
+      "requestSha256": "40e16270880d2fb5539731ba48892ff8a2d9f3df269ed8e69790f5992e679bfa"
+    },
+    {
+      "taskId": "60948ad7ec8e11de38b8e78b49c049cc9f250c4f5a3a113b2dd6ada2776cf557-generate",
+      "requestSha256": "95880d3ecc5a886be9db2bdbbaecf69fffb6c1096e8eb4e6adc513299a57358d"
+    },
+    {
+      "taskId": "609ca695efcc8473a58788d9fef175a4634c9cb11d86f29714400ab06aa62e92-generate",
+      "requestSha256": "1a743e6d0a3bf3bc90791cf3bf000b525d463ece4b79501188f705fca7236401"
+    },
+    {
+      "taskId": "60e9d5d4021ed962ea9a5b5bbdaf977ee7cbef07479cf306a7eacf029fdeddfe-generate",
+      "requestSha256": "9b63a078d55aed4e0da2c95ef21b434bb877666a946abdb2bf4c6d43c17aa373"
+    },
+    {
+      "taskId": "60f4bfde7f2093cba08c50866977f318afb573996f147715249afc7776314a8f-normalize",
+      "requestSha256": "c72945e5b2fd4e19bc07a787002ffeecaca9aeec3e689f7d37e8a413b1bb0f71"
+    },
+    {
+      "taskId": "60f4bfde7f2093cba08c50866977f318afb573996f147715249afc7776314a8f-recommend",
+      "requestSha256": "1f7a11e06662541a4ea133d2335a75a8b4bab7312d9eb510e03be63c0cc8d421"
+    },
+    {
+      "taskId": "6118da46d553c62fa9ffba5f51e7b9d98b62a0149a24af0a6594d0f0594a8792-generate",
+      "requestSha256": "d7926638039c1a1371d812af609acb9fc8e5f4cb22f621e6fe4455a63666e313"
+    },
+    {
+      "taskId": "617979aa0cbf4739b6ed942b98fb470367da924222c50885278451e56a633941-evaluate",
+      "requestSha256": "88d8d5443e2b3d5a2e46d7c1c89a43670c3ff842581e8baf05d81e12a80e6e3b"
+    },
+    {
+      "taskId": "61864beebd30cf84d229ec863c29cbbf872b1c509a328fecc4db310dbe15ee35-generate",
+      "requestSha256": "aaf89e14230f52faa53de51a545c0e0ae18df04ca3fc9abf65982a9407b3955d"
+    },
+    {
+      "taskId": "6192ad77774862358d579a34193c8ee429fd5c4be3707156b5da896c374cbb41-generate",
+      "requestSha256": "12eda79a7f5c00c39ce20d708f0d967a00255261b33d321ef0fd999d168b9a66"
+    },
+    {
+      "taskId": "61d492fb89dd4b77d011018f6ff8bb5c43fe806e551827b7c359f3deda9a8438-evaluate",
+      "requestSha256": "1d671fc759fa9be9eb08f45a5803c69ffa61451ee6a5ffc17e5a244b5c1e7f21"
+    },
+    {
+      "taskId": "61e01ce297cab617ccdf62fbd2e3133335587cd0221c8c934afeb034ad2053b2-evaluate",
+      "requestSha256": "1b22a80712a7ff72ce78b328871fb394b6a26734fb7cf72ab0795c104f7dd372"
+    },
+    {
+      "taskId": "62415e2c90d85a23d940a6db6aa3de7bd8cbda97bf9a04cd309ba32e21fe6a25-generate",
+      "requestSha256": "f3ce6672f4c6097d3f175c0e53f6bc4f9bcf6833948d01d30c1c1a705489f1f0"
+    },
+    {
+      "taskId": "628252ed02c6d14774f6dd87fa2c3736687e1cf43782f64f427455f5972ca946-evaluate",
+      "requestSha256": "d40e1a6bed182e411e87ae128e97301cd7907e0ec3a190b2be18df34b16c10ed"
+    },
+    {
+      "taskId": "62b0f664ecf13bf56149b271f52cf4c88f7e6ac3061eb1e6389ec06df0ba6cf4-evaluate",
+      "requestSha256": "800255e31ef1ddc88c92dbe367718a61b4e32c9ba919ebebb700e50d29d34eb3"
+    },
+    {
+      "taskId": "62c7de863c51ca02b9e9b3059a6f5d583091b2af7da78d70818063bed77cd5eb-normalize",
+      "requestSha256": "9a82cef023da5b284bb2cd0429b293b5b4ba04231f2efe07272e47336a26ceff"
+    },
+    {
+      "taskId": "62c7de863c51ca02b9e9b3059a6f5d583091b2af7da78d70818063bed77cd5eb-recommend",
+      "requestSha256": "71c720740190472759f80d88f3355cce7b97d186fd49bb554238582a1cb75769"
+    },
+    {
+      "taskId": "62c9ca7aa0f965350821c3c712321a86cb310b33228b8411e04d2a1606b80c91-evaluate",
+      "requestSha256": "3d718d15dafd9b4f5ba4a183d90a9abe47dd84ebc1e63bdeaa8f3ac2bb3e89dd"
+    },
+    {
+      "taskId": "62d1b8dafdf7500d59ce5610108da4a501b4fe388af0681d219fd4631f77cbff-generate",
+      "requestSha256": "bc7b628d6bea1642bb34e0ce5ec037c505f1b0d1b7e1475d2373728e949680ab"
+    },
+    {
+      "taskId": "62ee5af5c39a3b6f00efef9ca7905fc83e9ace759d06669f4e164d7d00f73857-evaluate",
+      "requestSha256": "a4311b75d3572c7037d1a8b523ec69535dc7f1ee7367348632a7ebae4203c561"
+    },
+    {
+      "taskId": "630f053ae31e0e2787b7c3070f8a731605362209cf273f417f1afcca875b9e98-normalize",
+      "requestSha256": "cf0abc446e1b22bf26b0a439bb3e3d2855d31d5b0e2c82aa0c9e820fe6f8f82c"
+    },
+    {
+      "taskId": "630f053ae31e0e2787b7c3070f8a731605362209cf273f417f1afcca875b9e98-recommend",
+      "requestSha256": "305bebf77f1b635b3a19d36f08bd069353e7e0e8df0a6b25b7c1732203faa08e"
+    },
+    {
+      "taskId": "6352f28438d2dfb4cadb3c6a707fefff133194e30072f3aec83935688e95db68-generate",
+      "requestSha256": "f05b9c8fc58756454208b1e29ab1b352e5fcbc7e7096177117bffffc17d6124c"
+    },
+    {
+      "taskId": "6378bb360cdaf0c4c6291ee31bb1cb6e86fbf2e86572968a3346af8720a72ae4-normalize",
+      "requestSha256": "972d0f7cacd6a4bd2fc9afe18980386981f7059a8d045efeddc5c077c8bcf995"
+    },
+    {
+      "taskId": "6378bb360cdaf0c4c6291ee31bb1cb6e86fbf2e86572968a3346af8720a72ae4-recommend",
+      "requestSha256": "c851fef7f61792915182a1c63245f4b722e27197abfc43e8cd87a610f5b246af"
+    }
+  ],
+  "sessions": 100,
+  "sampledAuditSessions": 0,
+  "exportManifestSha256": "84f6e272a4fe0b5cc98e772e388260596642c6699420197130c53f8836867fb8",
+  "humanFreezeSha256": "2c58c8cbad0607368c7f608347e6e21b9193f3b71ff49aa7bde50d46034c242f",
+  "maximumConcurrentSessions": 3,
+  "operatorRetries": 0,
+  "executionTrigger": "EXPLICIT_USER_CONTINUE_REQUEST"
+}

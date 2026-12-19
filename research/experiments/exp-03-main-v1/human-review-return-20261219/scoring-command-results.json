@@ -1,0 +1,79 @@
+[
+  {
+    "status": "fulfilled",
+    "value": {
+      "command": "/home/user/.nvm/versions/node/v24.22.3/bin/node --import tsx tools/exp-03-scoring/scoring.test.ts",
+      "chunk_id": "daaed4",
+      "wall_time_seconds": 0.309551322,
+      "exit_code": 0,
+      "original_token_count": 225,
+      "output": "✔ Batches cover every task once, prioritize audit tasks, and cap each dispatch at 100 (21.56514ms)\n✔ Orphan artifacts and unfinished checkpoints prevent dispatch; terminal tasks never repeat (3.897751ms)\n✔ Terminal results must retain the exact checkpoint and frozen task/prompt/model bindings (1.135339ms)\n✔ An isolated completed session retains actual session ID and observable CLI usage (0.473019ms)\n✔ Tool use, errors, repeated sessions and unfinished turns remain visible (0.395252ms)\n✔ Main audit uses the frozen point threshold and withholds incomplete/undefined decisions (0.293879ms)\n✔ A favorable sample ICC cannot replace missing all-output manual coverage (0.250106ms)\n✔ A changed frozen rating is rejected before export or scoring can proceed (10.194002ms)\nℹ tests 8\nℹ suites 0\nℹ pass 8\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 43.952204\n"
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "command": "/home/user/.nvm/versions/node/v24.22.3/bin/node --import tsx tools/exp-03-human-review/review.test.ts",
+      "chunk_id": "cf1c45",
+      "wall_time_seconds": 0.451398254,
+      "exit_code": 0,
+      "original_token_count": 195,
+      "output": "✔ Pending template stays pending; valid synthetic assessment can complete a child (16.66256ms)\n✔ Packet, identity, order and extra-field edits are rejected (5.006578ms)\n✔ Unavailable slots retain placeholders and cannot receive numeric semantic ratings (1.011343ms)\n✔ Completed ratings reject invalid anchors, counts, pointers and unsupported evidence IDs (2.013619ms)\n✔ Normalize requires difficulty N/A and preserves valid NE faithfulness (1.022223ms)\n✔ Actual transcript serialization is checked; hash tampering, input drift and invalid output fail (126.919463ms)\n✔ Reading JSON stays fenced when learner text contains Markdown fences (0.64669ms)\nℹ tests 7\nℹ suites 0\nℹ pass 7\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 160.983917\n"
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "command": "/home/user/.nvm/versions/node/v24.22.3/bin/node node_modules/typescript/bin/tsc -p tools/exp-03-scoring/tsconfig.json --noEmit",
+      "chunk_id": "64481d",
+      "wall_time_seconds": 2.512091129,
+      "exit_code": 0,
+      "original_token_count": 0,
+      "output": ""
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "command": "/home/user/.nvm/versions/node/v24.22.3/bin/node node_modules/eslint/bin/eslint.js --config tools/exp-03-scoring/eslint.config.mjs tools/exp-03-scoring/*.ts",
+      "chunk_id": "3cacd8",
+      "wall_time_seconds": 2.064910592,
+      "exit_code": 0,
+      "original_token_count": 0,
+      "output": ""
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "command": "/home/user/.nvm/versions/node/v24.22.3/bin/node node_modules/prettier/bin/prettier.cjs --check tools/exp-03-scoring",
+      "chunk_id": "b3b86e",
+      "wall_time_seconds": 0.440771861,
+      "exit_code": 0,
+      "original_token_count": 17,
+      "output": "Checking formatting...\nAll matched files use Prettier code style!\n"
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "command": "/home/user/.nvm/versions/node/v24.22.3/bin/node --import tsx tools/exp-03-scoring/cli.ts verify-freeze artifacts/exp-03/exp-03-main-v1-human-frozen-20261219",
+      "chunk_id": "65bfba",
+      "wall_time_seconds": 2.045445746,
+      "exit_code": 0,
+      "original_token_count": 284,
+      "output": "{\n  \"schemaVersion\": \"exp-03-human-freeze-v1\",\n  \"task\": \"EXP-03\",\n  \"status\": \"FROZEN_BEFORE_MAIN_JUDGE_EXECUTION\",\n  \"recordedAt\": \"2026-12-18T23:16:25.268014+00:00\",\n  \"completedAt\": \"2026-12-19T06:00:00+07:00\",\n  \"humanRaterId\": \"ADR\",\n  \"primaryAnalysisVersion\": \"exp-03-amended-primary-v1\",\n  \"sourceZip\": \"artifacts/exp-03/exp-03-main-v1-human-review-20261218-human-only-after-review.zip\",\n  \"sourceZipSha256\": \"1dbf5ed94a87ea3372607ce7075deb777143a2c453481b5628963043cc77a6b1\",\n  \"parentUnits\": 360,\n  \"childSlots\": 480,\n  \"observedAssessments\": 467,\n  \"unavailableChildren\": 13,\n  \"humanFrozen\": true,\n  \"humanFrozenBeforeMainJudgeDisclosure\": true,\n  \"attestationSource\": \"EXPLICIT_USER_REPLY_IN_CHAT\",\n  \"blindingBasis\": \"HUMAN_SELF_REPORT_NOT_INDEPENDENTLY_OBSERVED\",\n  \"historicalPilotExposureDiscrepancyRetained\": true,\n  \"ratingsModifiedByAgent\": false,\n  \"metadataCompletedFromUserReply\": true,\n  \"sourceTimingPreserved\": true,\n  \"normalizedTimingSeparate\": true,\n  \"judgeSessionsExecutedAtFreeze\": 0,\n  \"providerCallsByFinalizer\": 0,\n  \"semanticCorrectnessVerifiedByTooling\": false,\n  \"icc\": null,\n  \"files\": 1676\n}\n"
+    }
+  },
+  {
+    "status": "fulfilled",
+    "value": {
+      "command": "/home/user/.nvm/versions/node/v24.22.3/bin/node --import tsx tools/exp-03-scoring/sessions.ts plan artifacts/exp-03/exp-03-main-v1-scoring-20261219/export artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions",
+      "chunk_id": "1ce731",
+      "wall_time_seconds": 0.906100839,
+      "exit_code": 0,
+      "original_token_count": 29,
+      "output": "{\"maximumSessions\":2333,\"maximumConcurrentSessions\":3,\"operatorRetries\":0,\"tasks\":2333,\"toolingProviderCalls\":0}\n"
+    }
+  }
+]

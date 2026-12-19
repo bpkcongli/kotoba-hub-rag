@@ -1,0 +1,825 @@
+{
+  "schemaVersion": "exp-03-main-judge-audit-v1",
+  "recordedAt": "2026-12-18T23:41:32.729Z",
+  "status": "MAIN_AUDIT_INCOMPLETE",
+  "primaryAnalysisVersion": "exp-03-amended-primary-v1",
+  "humanFrozenAt": "2026-12-18T23:16:25.268014+00:00",
+  "humanRaterId": "ADR",
+  "independentHumanBlindingClaimed": false,
+  "auditComplete": false,
+  "scheduledMainChildren": 2400,
+  "sampledChildren": 480,
+  "recordedSessions": 59,
+  "statuses": {
+    "NOT_EXECUTED": 2271,
+    "SCORED": 58,
+    "OUTPUT_UNAVAILABLE": 67,
+    "FAILED": 1,
+    "IN_FLIGHT_OR_UNRESOLVED_CHECKPOINT": 3
+  },
+  "sampleTerminalChildren": 72,
+  "sampleStatusCounts": {
+    "NOT_EXECUTED": 405,
+    "SCORED": 58,
+    "OUTPUT_UNAVAILABLE": 13,
+    "FAILED": 1,
+    "IN_FLIGHT_OR_UNRESOLVED_CHECKPOINT": 3
+  },
+  "groups": [
+    {
+      "operation": "generate",
+      "component": "faithfulness",
+      "pilotICC": 0.8589010227075748,
+      "source": "JUDGE_V2_WITH_MAIN_AUDIT",
+      "mainAuditComplete": false,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 572,
+        "covered": 114,
+        "complete": false
+      },
+      "decision": {
+        "source": "PENDING_MAIN_AUDIT",
+        "reason": "AUDIT_NOT_COMPLETE"
+      }
+    },
+    {
+      "operation": "generate",
+      "component": "answer_correctness",
+      "pilotICC": 0.8076923076923076,
+      "source": "JUDGE_V2_WITH_MAIN_AUDIT",
+      "mainAuditComplete": false,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 572,
+        "covered": 114,
+        "complete": false
+      },
+      "decision": {
+        "source": "PENDING_MAIN_AUDIT",
+        "reason": "AUDIT_NOT_COMPLETE"
+      }
+    },
+    {
+      "operation": "generate",
+      "component": "target_skill_adherence",
+      "pilotICC": 0.5876288659793814,
+      "source": "MANUAL_ALL_OR_NE",
+      "mainAuditComplete": false,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 572,
+        "covered": 114,
+        "complete": false
+      },
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "generate",
+      "component": "difficulty_fit",
+      "pilotICC": 0.6,
+      "source": "MANUAL_ALL_OR_NE",
+      "mainAuditComplete": false,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 572,
+        "covered": 114,
+        "complete": false
+      },
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "generate",
+      "component": "response_relevancy",
+      "pilotICC": -9.714451465470112e-17,
+      "source": "MANUAL_ALL_OR_NE",
+      "mainAuditComplete": false,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 572,
+        "covered": 114,
+        "complete": false
+      },
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "generate",
+      "component": "profile_alignment",
+      "pilotICC": 0.361702127659575,
+      "source": "MANUAL_ALL_OR_NE",
+      "mainAuditComplete": false,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 572,
+        "covered": 114,
+        "complete": false
+      },
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "generate",
+      "component": "syllabus_compliance",
+      "pilotICC": -1.4571677198205177e-16,
+      "source": "MANUAL_ALL_OR_NE",
+      "mainAuditComplete": false,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 572,
+        "covered": 114,
+        "complete": false
+      },
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "evaluate",
+      "component": "faithfulness",
+      "pilotICC": 0.5014603457092769,
+      "source": "MANUAL_ALL_OR_NE",
+      "mainAuditComplete": false,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 561,
+        "covered": 113,
+        "complete": false
+      },
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "evaluate",
+      "component": "answer_correctness",
+      "pilotICC": null,
+      "source": "MANUAL_ALL_OR_NE",
+      "mainAuditComplete": false,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 561,
+        "covered": 113,
+        "complete": false
+      },
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "evaluate",
+      "component": "target_skill_adherence",
+      "pilotICC": null,
+      "source": "MANUAL_ALL_OR_NE",
+      "mainAuditComplete": false,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 561,
+        "covered": 113,
+        "complete": false
+      },
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "evaluate",
+      "component": "difficulty_fit",
+      "pilotICC": null,
+      "source": "MANUAL_ALL_OR_NE",
+      "mainAuditComplete": false,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 561,
+        "covered": 113,
+        "complete": false
+      },
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "evaluate",
+      "component": "response_relevancy",
+      "pilotICC": null,
+      "source": "MANUAL_ALL_OR_NE",
+      "mainAuditComplete": false,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 561,
+        "covered": 113,
+        "complete": false
+      },
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "evaluate",
+      "component": "profile_alignment",
+      "pilotICC": null,
+      "source": "MANUAL_ALL_OR_NE",
+      "mainAuditComplete": false,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 561,
+        "covered": 113,
+        "complete": false
+      },
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "evaluate",
+      "component": "syllabus_compliance",
+      "pilotICC": null,
+      "source": "MANUAL_ALL_OR_NE",
+      "mainAuditComplete": false,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 561,
+        "covered": 113,
+        "complete": false
+      },
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "normalize",
+      "component": "faithfulness",
+      "pilotICC": 0.8275862068965516,
+      "source": "JUDGE_V2_WITH_MAIN_AUDIT",
+      "mainAuditComplete": false,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 600,
+        "covered": 120,
+        "complete": false
+      },
+      "decision": {
+        "source": "PENDING_MAIN_AUDIT",
+        "reason": "AUDIT_NOT_COMPLETE"
+      }
+    },
+    {
+      "operation": "normalize",
+      "component": "answer_correctness",
+      "pilotICC": 0.9364548494983277,
+      "source": "JUDGE_V2_WITH_MAIN_AUDIT",
+      "mainAuditComplete": false,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 600,
+        "covered": 120,
+        "complete": false
+      },
+      "decision": {
+        "source": "PENDING_MAIN_AUDIT",
+        "reason": "AUDIT_NOT_COMPLETE"
+      }
+    },
+    {
+      "operation": "normalize",
+      "component": "target_skill_adherence",
+      "pilotICC": 1,
+      "source": "JUDGE_V2_WITH_MAIN_AUDIT",
+      "mainAuditComplete": false,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 600,
+        "covered": 120,
+        "complete": false
+      },
+      "decision": {
+        "source": "PENDING_MAIN_AUDIT",
+        "reason": "AUDIT_NOT_COMPLETE"
+      }
+    },
+    {
+      "operation": "normalize",
+      "component": "difficulty_fit",
+      "pilotICC": null,
+      "source": "NOT_APPLICABLE",
+      "mainAuditComplete": false,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 600,
+        "covered": 120,
+        "complete": false
+      },
+      "decision": {
+        "source": "NOT_APPLICABLE",
+        "reason": "FROZEN_NOT_APPLICABLE"
+      }
+    },
+    {
+      "operation": "normalize",
+      "component": "response_relevancy",
+      "pilotICC": 0.7912087912087914,
+      "source": "JUDGE_V2_WITH_MAIN_AUDIT",
+      "mainAuditComplete": false,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 600,
+        "covered": 120,
+        "complete": false
+      },
+      "decision": {
+        "source": "PENDING_MAIN_AUDIT",
+        "reason": "AUDIT_NOT_COMPLETE"
+      }
+    },
+    {
+      "operation": "normalize",
+      "component": "profile_alignment",
+      "pilotICC": 1,
+      "source": "JUDGE_V2_WITH_MAIN_AUDIT",
+      "mainAuditComplete": false,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 600,
+        "covered": 120,
+        "complete": false
+      },
+      "decision": {
+        "source": "PENDING_MAIN_AUDIT",
+        "reason": "AUDIT_NOT_COMPLETE"
+      }
+    },
+    {
+      "operation": "normalize",
+      "component": "syllabus_compliance",
+      "pilotICC": null,
+      "source": "MANUAL_ALL_OR_NE",
+      "mainAuditComplete": false,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 600,
+        "covered": 120,
+        "complete": false
+      },
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "recommend",
+      "component": "faithfulness",
+      "pilotICC": 1,
+      "source": "JUDGE_V2_WITH_MAIN_AUDIT",
+      "mainAuditComplete": false,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 600,
+        "covered": 120,
+        "complete": false
+      },
+      "decision": {
+        "source": "PENDING_MAIN_AUDIT",
+        "reason": "AUDIT_NOT_COMPLETE"
+      }
+    },
+    {
+      "operation": "recommend",
+      "component": "answer_correctness",
+      "pilotICC": null,
+      "source": "MANUAL_ALL_OR_NE",
+      "mainAuditComplete": false,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 600,
+        "covered": 120,
+        "complete": false
+      },
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "recommend",
+      "component": "target_skill_adherence",
+      "pilotICC": null,
+      "source": "MANUAL_ALL_OR_NE",
+      "mainAuditComplete": false,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 600,
+        "covered": 120,
+        "complete": false
+      },
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "recommend",
+      "component": "difficulty_fit",
+      "pilotICC": 1,
+      "source": "JUDGE_V2_WITH_MAIN_AUDIT",
+      "mainAuditComplete": false,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 600,
+        "covered": 120,
+        "complete": false
+      },
+      "decision": {
+        "source": "PENDING_MAIN_AUDIT",
+        "reason": "AUDIT_NOT_COMPLETE"
+      }
+    },
+    {
+      "operation": "recommend",
+      "component": "response_relevancy",
+      "pilotICC": null,
+      "source": "MANUAL_ALL_OR_NE",
+      "mainAuditComplete": false,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 600,
+        "covered": 120,
+        "complete": false
+      },
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "recommend",
+      "component": "profile_alignment",
+      "pilotICC": null,
+      "source": "MANUAL_ALL_OR_NE",
+      "mainAuditComplete": false,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 600,
+        "covered": 120,
+        "complete": false
+      },
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "recommend",
+      "component": "syllabus_compliance",
+      "pilotICC": null,
+      "source": "MANUAL_ALL_OR_NE",
+      "mainAuditComplete": false,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 600,
+        "covered": 120,
+        "complete": false
+      },
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    }
+  ],
+  "compositeDecisions": {
+    "Q4": {
+      "source": "PENDING_MAIN_AUDIT",
+      "reason": "AUDIT_NOT_COMPLETE"
+    },
+    "Q3_ONBOARDING": {
+      "source": "PENDING_MAIN_AUDIT",
+      "reason": "AUDIT_NOT_COMPLETE"
+    }
+  },
+  "Q4": null,
+  "Q3_ONBOARDING": null,
+  "instrumentAnalysis": null,
+  "bindings": {
+    "humanFreezeSha256": "2c58c8cbad0607368c7f608347e6e21b9193f3b71ff49aa7bde50d46034c242f",
+    "exportManifestSha256": "84f6e272a4fe0b5cc98e772e388260596642c6699420197130c53f8836867fb8",
+    "privateMappingSha256": "2677861228954f72677e5c8df3e28e2737fd7c44960490d0f9b1db3d01107d2b",
+    "sessionFiles": {
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/178df1def6a6fdb490a9dfeca94dd9ed7f1f86f89547469f63753e42778107ab-normalize.plan.json": "8b10570f73a487a6bb9aa73801809618b805d19f18f9c81b53aa971debbfb3c4",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/178df1def6a6fdb490a9dfeca94dd9ed7f1f86f89547469f63753e42778107ab-normalize.events.jsonl": "a32b7a48c25d39af461640e7136a7fd510b4b4d569595ea7d764cd8986e3d240",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/178df1def6a6fdb490a9dfeca94dd9ed7f1f86f89547469f63753e42778107ab-normalize.stderr.log": "8b263e4eeb743ac69b61a2c3639943d6f00293be85d6edea85868d8ecdddc2ca",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/178df1def6a6fdb490a9dfeca94dd9ed7f1f86f89547469f63753e42778107ab-normalize.result.json": "f7ce9a2d2a28f2d74a3c5deee8b33d4c7cc5682f4baf29f57fa65e45dad726cf",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/178df1def6a6fdb490a9dfeca94dd9ed7f1f86f89547469f63753e42778107ab-normalize.response.json": "09f45d229ad76887b4feb942ba7dc960989ed606281c746db048929a3bd875d5",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/178df1def6a6fdb490a9dfeca94dd9ed7f1f86f89547469f63753e42778107ab-recommend.plan.json": "a5223192f323adb52cae51d0255b00f3149ed5e6c2fb70556b295b2435893a6d",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/178df1def6a6fdb490a9dfeca94dd9ed7f1f86f89547469f63753e42778107ab-recommend.events.jsonl": "2954b6683cff186641896e48208ba4c3b363f16a2bde06df07cebfc2c968794f",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/178df1def6a6fdb490a9dfeca94dd9ed7f1f86f89547469f63753e42778107ab-recommend.stderr.log": "84f190bc4344c56b35a9591b29616deaf2dc7588217a420ca27195b9d26f30b0",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/178df1def6a6fdb490a9dfeca94dd9ed7f1f86f89547469f63753e42778107ab-recommend.result.json": "af12fe9bca3c3d08bfa868c7fcf3e35bddeeead8b875b2ac69751ddfbbf35472",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/178df1def6a6fdb490a9dfeca94dd9ed7f1f86f89547469f63753e42778107ab-recommend.response.json": "7d6add8d93e14caf0593d165e3e2404f3ed0bc7b16705227534eaa0ba176fb1d",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/20b0c3086ba84e21488591fa6f9553b23271a5e45a3f8e072363770457a162f5-evaluate.plan.json": "b18e7ac5c040ade83cb1d7b1830fbd7cd06cee4b5a696694627e54ac1de86634",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/20b0c3086ba84e21488591fa6f9553b23271a5e45a3f8e072363770457a162f5-evaluate.events.jsonl": "e2570c5c84e4b30eccf7823749d8d74a3abee4d5b480bdbb5b8af5905bcc662b",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/20b0c3086ba84e21488591fa6f9553b23271a5e45a3f8e072363770457a162f5-evaluate.stderr.log": "48ff112b599269feb11a8ae7b50fbd6d5b4e52ed4174e230272dd137c75dbcda",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/20b0c3086ba84e21488591fa6f9553b23271a5e45a3f8e072363770457a162f5-evaluate.result.json": "3083ce9df6b93975bccd748f38d00ba6545cfcc4bda74ab820d6cd1df9788ae2",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/20b0c3086ba84e21488591fa6f9553b23271a5e45a3f8e072363770457a162f5-evaluate.response.json": "a8917634e7669d33baaaa93a19979dc218d4bf8a2b4df53435907c38f9471ff3",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1340e63df1d155b3e6b94b5af630b37577602640683492f11d81c641fb699447-normalize.plan.json": "33fadb715bdc755f53d8720b2d48897525a6072a9b944f219e5f5f0812c9f4fd",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1340e63df1d155b3e6b94b5af630b37577602640683492f11d81c641fb699447-normalize.events.jsonl": "a0aa87e3353c61bdc9ddace38d1c7a71b6b15e84a29ee8932e4787d49fe52d4b",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1340e63df1d155b3e6b94b5af630b37577602640683492f11d81c641fb699447-normalize.stderr.log": "6cd8a1a25043b4ccd00f83bb4c1533b7a342bd4fb39b5678a5ecad358b94c2f9",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1340e63df1d155b3e6b94b5af630b37577602640683492f11d81c641fb699447-normalize.result.json": "4bd8242ded9ed9fb0f51856ef45acd3f99d99be098999528182cc4227a00d4ed",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1340e63df1d155b3e6b94b5af630b37577602640683492f11d81c641fb699447-normalize.response.json": "d7ba646d674db1299affcdad8adc02c8108141f9cacb0083c02938ba6a67c89c",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1340e63df1d155b3e6b94b5af630b37577602640683492f11d81c641fb699447-recommend.plan.json": "717e9a1bcb59828abbf7f3d998fc6a41be8237b55b898c81a04a011e4914bb29",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1340e63df1d155b3e6b94b5af630b37577602640683492f11d81c641fb699447-recommend.events.jsonl": "05e9adb853699e9efcc02b870e883f6227665e757f63695182ac603fd31b607b",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1340e63df1d155b3e6b94b5af630b37577602640683492f11d81c641fb699447-recommend.stderr.log": "bc46107477c65fb24361cfe1a07fdced3a0b0c136138b242d02a98d3af27f899",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1340e63df1d155b3e6b94b5af630b37577602640683492f11d81c641fb699447-recommend.result.json": "36ceb44918865f9248dfc8618fcf48c1e0d3195a2516b8887c8143fc52bca6d1",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1340e63df1d155b3e6b94b5af630b37577602640683492f11d81c641fb699447-recommend.response.json": "b643ef49936ff8a1f86bb9c1d9cd39166962345ad197c843a6d156079a5a02bb",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/03fcbcb62a061fa2a685b722e33de0f6a23a0acca80edd9c67652ad0cbecf7df-normalize.plan.json": "4e7752f22b4615b135e147889544004489d78328d0c6d3bac9be46f4852e9333",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/03fcbcb62a061fa2a685b722e33de0f6a23a0acca80edd9c67652ad0cbecf7df-normalize.events.jsonl": "c8fd95bd93935743adee0e3d25a6199e55fbe261938a609db30081535acedb7e",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/03fcbcb62a061fa2a685b722e33de0f6a23a0acca80edd9c67652ad0cbecf7df-normalize.stderr.log": "d1f20b7dc5276d8ce165f555b0feeb41881527d6e389817a7fc158fa2fb5ff1e",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/03fcbcb62a061fa2a685b722e33de0f6a23a0acca80edd9c67652ad0cbecf7df-normalize.result.json": "64b55127becf29c69864e2fbf8cc2c7458e238592d0a57c2f931b2e045524b50",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/03fcbcb62a061fa2a685b722e33de0f6a23a0acca80edd9c67652ad0cbecf7df-normalize.response.json": "e4dfbc8c2120eb70807471740881bfa2fe176dcb2af49ec7531f35604a68ca64",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/03fcbcb62a061fa2a685b722e33de0f6a23a0acca80edd9c67652ad0cbecf7df-recommend.plan.json": "a55b75bd1a626a9f4c80cec381359410d381752af3813a21098b98efb027489d",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/03fcbcb62a061fa2a685b722e33de0f6a23a0acca80edd9c67652ad0cbecf7df-recommend.events.jsonl": "312743792b96aaccb83c2e00953305e4af82890f24ec7ea00e099471277dc9cd",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/03fcbcb62a061fa2a685b722e33de0f6a23a0acca80edd9c67652ad0cbecf7df-recommend.stderr.log": "cae92e8880ebbe1cd680bc34a864e89288dbc4295c23c368b02ab987da4ebe23",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/03fcbcb62a061fa2a685b722e33de0f6a23a0acca80edd9c67652ad0cbecf7df-recommend.result.json": "01faa8027e429df1504081ab1dcc0093a01fafd2a6ce8605f5cf347842b3b94f",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/03fcbcb62a061fa2a685b722e33de0f6a23a0acca80edd9c67652ad0cbecf7df-recommend.response.json": "b1a81f714a5f3fc229773a282d94c800b9a4ba21dfbdff4bf05009c1947b7eb5",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/157f87201399dd8e20ec91a8fb6c00eb80c0c6326b3f42544f32efb5df587b7b-generate.plan.json": "ce2ca7135ff576feff5aa0e6b441383cdd690baccfb8730e0d4ca39a720c9767",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/157f87201399dd8e20ec91a8fb6c00eb80c0c6326b3f42544f32efb5df587b7b-generate.events.jsonl": "f2379042d0099642a24a51f41b39fe588dcfbf64dfe68ef2f5d41b9aed5bf1c1",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/157f87201399dd8e20ec91a8fb6c00eb80c0c6326b3f42544f32efb5df587b7b-generate.stderr.log": "9c354ce802aacd6817d86ba2f6faeacf7c6c4f0f9453580f03924b609fd02f72",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/157f87201399dd8e20ec91a8fb6c00eb80c0c6326b3f42544f32efb5df587b7b-generate.result.json": "fad0791a5b9fb45f3abe1332d2c7d9e42b37c014337e72cba49e24548af72041",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/157f87201399dd8e20ec91a8fb6c00eb80c0c6326b3f42544f32efb5df587b7b-generate.response.json": "f27539ab04c83e29d5bfbc50f1065c96e10ba46889a1551bd704a1212a0c5cfe",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/07de6c67ede2f71a2aea83097e5153d2406e149cfc465209fb81f2c26cb9f756-generate.plan.json": "d259d22fa12b1b5b98afc3f403f045d8e365d6667d0f775d78b0bbb381b9b758",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/07de6c67ede2f71a2aea83097e5153d2406e149cfc465209fb81f2c26cb9f756-generate.events.jsonl": "f72eb82e72814bbb8ec139ab32597c115f921cc10f1b017332845662230c853b",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/07de6c67ede2f71a2aea83097e5153d2406e149cfc465209fb81f2c26cb9f756-generate.stderr.log": "e4c8b4713aa78316aeaffbc05aaeab74eb9931bea738650e10c8da63ddd10632",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/07de6c67ede2f71a2aea83097e5153d2406e149cfc465209fb81f2c26cb9f756-generate.result.json": "d2b51aef93df49942741aa7610957e3b0947fb44fff780c18aaef498a9d7c839",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/07de6c67ede2f71a2aea83097e5153d2406e149cfc465209fb81f2c26cb9f756-generate.response.json": "5a04e7b1cefd3b0b1be0e184a9246710078ce592c9fd29c3d1a8383fa067ece5",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0b1a8223686ecd60c6248463ed6db158910e7d08791ae698580d984454e2bcad-generate.plan.json": "e0e582875c0c2b9fa86d94b15d9cf66d19537b45bb9c96386dc805104a16e5ed",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0b1a8223686ecd60c6248463ed6db158910e7d08791ae698580d984454e2bcad-generate.events.jsonl": "30206604b600f1e8c8b73b157f7a8e514fc34be7b3b818bb8bb5ec66be4bc3ea",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0b1a8223686ecd60c6248463ed6db158910e7d08791ae698580d984454e2bcad-generate.stderr.log": "461df1038a770ccadf10faf140f4372b4c3498485b6e87312b78e7dd38d062fb",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0b1a8223686ecd60c6248463ed6db158910e7d08791ae698580d984454e2bcad-generate.result.json": "8528950deaa879c62a6a18443621196957e69eb5d40e87533ee12738d0b446f1",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0b1a8223686ecd60c6248463ed6db158910e7d08791ae698580d984454e2bcad-generate.response.json": "a1ebf943121af71c8a5d5013be0f4fb0173ab3290323952aed208a8722604e76",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1e88bea8298ab4b37d6b5490d0150967cb8cf2f0937b276cc93ff7112da32c24-evaluate.plan.json": "e7619eb2a38b1d81109707e51826d3d5cfcdb207a646d03b5cba3a9d3abc4cb4",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1e88bea8298ab4b37d6b5490d0150967cb8cf2f0937b276cc93ff7112da32c24-evaluate.events.jsonl": "a6329fd7cabfb1cea42e9f19df3b7249b9d1b71236f2461f7d169d2b5566061f",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1e88bea8298ab4b37d6b5490d0150967cb8cf2f0937b276cc93ff7112da32c24-evaluate.stderr.log": "c2f0ea0e1437886c4087694d608415939ab107ae255a068a28b15b176640a0d7",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1e88bea8298ab4b37d6b5490d0150967cb8cf2f0937b276cc93ff7112da32c24-evaluate.result.json": "f71d236c645af6a48019c263f2092322642e8c6dd870f3f5a3e2bdae18725b3e",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1e88bea8298ab4b37d6b5490d0150967cb8cf2f0937b276cc93ff7112da32c24-evaluate.response.json": "072382753a6a7302b486382a80015ac22437c1376e0836d90dca2dc45d315a2f",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1769b46fa43f16d189aaed690c506f0debf5bf93f3ef89262d39685f63c64116-normalize.plan.json": "854789fad6cfb7c2061c5fb82dbd708bff91069938e7391ec0cc079dec80eae5",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1769b46fa43f16d189aaed690c506f0debf5bf93f3ef89262d39685f63c64116-normalize.events.jsonl": "5024006166e848b71f243580cc032d1db86bf924efd644d7bb0b712c3e2f3678",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1769b46fa43f16d189aaed690c506f0debf5bf93f3ef89262d39685f63c64116-normalize.stderr.log": "fc227f4bc7eb987585c8f2ac6c274d720f0550237c9a5570dfa6fe4321f0a80c",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1769b46fa43f16d189aaed690c506f0debf5bf93f3ef89262d39685f63c64116-normalize.result.json": "ac90978737a6c519161f87457f974083fc31b681b0d4dbb724ca5d5727f3cfd3",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1769b46fa43f16d189aaed690c506f0debf5bf93f3ef89262d39685f63c64116-normalize.response.json": "e3b3fe48e92d1b5680a4557bc94a56a4b7ce69584540968c3d2ee9c7cd5bc81f",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1769b46fa43f16d189aaed690c506f0debf5bf93f3ef89262d39685f63c64116-recommend.plan.json": "00bcc39ea384cde14bc1fbb8820a2a1758e421eb2bf04d1fa62d26d379548bc3",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1769b46fa43f16d189aaed690c506f0debf5bf93f3ef89262d39685f63c64116-recommend.events.jsonl": "d27c6b8986b553f33eae453c5c7d6f985bd863d9bbaf15b25b73234c14fcf846",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1769b46fa43f16d189aaed690c506f0debf5bf93f3ef89262d39685f63c64116-recommend.stderr.log": "c896ffe52669111e9c128d772a282100e20d237eeaaaf72df2234d73b8cf66e3",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1769b46fa43f16d189aaed690c506f0debf5bf93f3ef89262d39685f63c64116-recommend.result.json": "2469477698b25a01962cc95a1f12b859c96d8a5c193cb63993b93b262a8680f1",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1769b46fa43f16d189aaed690c506f0debf5bf93f3ef89262d39685f63c64116-recommend.response.json": "90714a7b28632e567129f4ed5742f1bd75e12d3f440c8a8726dd489d7caa509d",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/18aa51b17543f244a164c48f19e22f15f51197082a64f147c87a8f6647e568eb-evaluate.plan.json": "64b07bb396e8bd6bc4550f5f5113d991f9fd773950c6035a116bd745494d25d6",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/18aa51b17543f244a164c48f19e22f15f51197082a64f147c87a8f6647e568eb-evaluate.events.jsonl": "eb230dfccc4b8810e2d0a8c8d112e11828ad69ea53ecaa8d0c83a2ba9b4e3bd6",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/18aa51b17543f244a164c48f19e22f15f51197082a64f147c87a8f6647e568eb-evaluate.stderr.log": "bd89bc8ffd2c480cae4d308de88d354d0d30f40ed2e590c237d79217c2caed10",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/18aa51b17543f244a164c48f19e22f15f51197082a64f147c87a8f6647e568eb-evaluate.result.json": "70062e7387661f98d1807e2923f07125845a7ef89b8f4491d08a1d8aa6c9db2b",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/18aa51b17543f244a164c48f19e22f15f51197082a64f147c87a8f6647e568eb-evaluate.response.json": "8458bb61934ae60914ac6e31af327c51da1e5aa8d8672524848ffb43c08f53d9",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1cb621eae617a4ae50c2f770c1770aeb0017debcc1566aadebfb223b2759b4c4-normalize.plan.json": "8cdcb32557c754ee8235edd851df4920df8e250c6a81d9a25eeb4ef307b17097",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1cb621eae617a4ae50c2f770c1770aeb0017debcc1566aadebfb223b2759b4c4-normalize.events.jsonl": "0fa9d6aa848f49ec9a19865968f61a8eeee006f3c53d6b2d6653a8920437a762",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1cb621eae617a4ae50c2f770c1770aeb0017debcc1566aadebfb223b2759b4c4-normalize.stderr.log": "ed6f9814f323d2a5adf1b51cc1359af9e885ef100fe67a5361bd0bf383846219",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1cb621eae617a4ae50c2f770c1770aeb0017debcc1566aadebfb223b2759b4c4-normalize.result.json": "58f23634b60456ec75a62c38d981e9f313e436f901eb2c5a3b04155dac6518b7",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1cb621eae617a4ae50c2f770c1770aeb0017debcc1566aadebfb223b2759b4c4-normalize.response.json": "82b9d58bdfef1bd43086d16f993cd7469b3cc66796e6e9f5efee5d789ff683be",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1cb621eae617a4ae50c2f770c1770aeb0017debcc1566aadebfb223b2759b4c4-recommend.plan.json": "720e4a2bf6baf19ef18f13e48a5d96064d512a6a120be1df379931f9f4719a01",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1cb621eae617a4ae50c2f770c1770aeb0017debcc1566aadebfb223b2759b4c4-recommend.events.jsonl": "ff1aa709c5e3cd1a2508be8beb6f032137ffbe8873051b5dc56f3af9026fc681",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1cb621eae617a4ae50c2f770c1770aeb0017debcc1566aadebfb223b2759b4c4-recommend.stderr.log": "516435c7073bea8d925b115a369a29a56d424cda9bd5926ede2484824434f41d",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1cb621eae617a4ae50c2f770c1770aeb0017debcc1566aadebfb223b2759b4c4-recommend.result.json": "08ea19adb5e2aa579390e5947f8a96d619304990f2dc5c18c3e7875aaf6be2ff",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1cb621eae617a4ae50c2f770c1770aeb0017debcc1566aadebfb223b2759b4c4-recommend.response.json": "f69e08ccd995c2d3e9935200f84926d828627bb9b1caad4fce9cb9da368800ea",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1c7360a721c637797ca6935b8ff46fe466803466ebe575771a11180397fe107b-normalize.plan.json": "93d873b525c23459fecd893691fe9dfe83b2742fb57e8a5f708ced77dca4c96b",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1c7360a721c637797ca6935b8ff46fe466803466ebe575771a11180397fe107b-normalize.events.jsonl": "eb621256a16f89ce3bcade5f0d1b4b2179a9ea72b39317afba1fc7dcfac8901c",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1c7360a721c637797ca6935b8ff46fe466803466ebe575771a11180397fe107b-normalize.stderr.log": "363778f44b05ea8595c6de27c9712b02489f5396854af37d3c0dd0d8e69dd931",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1c7360a721c637797ca6935b8ff46fe466803466ebe575771a11180397fe107b-normalize.result.json": "12ba8e7991c7d23e764f67582c87e6c889ea7b2afd6740ff96f7eccae782a352",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1c7360a721c637797ca6935b8ff46fe466803466ebe575771a11180397fe107b-normalize.response.json": "07049048bcd703fd06dc22a9dd41f4c30b4f270fe1792a8b56a2fcf705452014",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1c7360a721c637797ca6935b8ff46fe466803466ebe575771a11180397fe107b-recommend.plan.json": "a3ea4529ee0df709ec992e8ea0a3cbca381caaf1f3f14c5da539d19da4e9d414",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1c7360a721c637797ca6935b8ff46fe466803466ebe575771a11180397fe107b-recommend.events.jsonl": "263893c98305b258ffeec8f3135989389ec188fe3b1459773266b7e9a645218f",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1c7360a721c637797ca6935b8ff46fe466803466ebe575771a11180397fe107b-recommend.stderr.log": "5719c457834f22f1612069150a2acdd0aba1c3dbac0ee7979fc57044eeb35c07",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1c7360a721c637797ca6935b8ff46fe466803466ebe575771a11180397fe107b-recommend.result.json": "b14bd46a7d6200a09ea607233dce3058361859b818b69ac94d85bba9e523e0b2",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1c7360a721c637797ca6935b8ff46fe466803466ebe575771a11180397fe107b-recommend.response.json": "499438de934f502a01f170259a7a8b37092b23b8b16042cd6997e64656da66aa",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/073a8d04b0612b77e28365240f8642dedadd12b74f3a41b49049a900a379b18c-evaluate.plan.json": "a7404ef7c465d58fcb641130b05281ef0e47b97392665fe0c9b4caa0c9476311",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/073a8d04b0612b77e28365240f8642dedadd12b74f3a41b49049a900a379b18c-evaluate.events.jsonl": "15b0babb1b93192dee8da7c9ded0553bf51c296128497898486be37f8fa1eadc",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/073a8d04b0612b77e28365240f8642dedadd12b74f3a41b49049a900a379b18c-evaluate.stderr.log": "a8b8f41afa86e4e4eeb8d12c29a54d187fa4d8428593e0e569457e6e4b66f552",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/073a8d04b0612b77e28365240f8642dedadd12b74f3a41b49049a900a379b18c-evaluate.result.json": "1c1d7ad864cc722a8cb8089e2ca388798fcc8b3b87ce5c8fca5235897e6c1f59",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/073a8d04b0612b77e28365240f8642dedadd12b74f3a41b49049a900a379b18c-evaluate.response.json": "14b6896c0017440a2f99e4b8ec874847b538bb1705849b3cb27485f6d26322a2",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/207e0639ac4af7ead6b2800eb8333336469a54b77520f051dc793cada79cd31a-evaluate.plan.json": "ae45ab7c052138a2fff13e894a5f77e06ce8c609a5c17fd6ad44790885c10005",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/207e0639ac4af7ead6b2800eb8333336469a54b77520f051dc793cada79cd31a-evaluate.events.jsonl": "407e74939f7a36ac0f986091889f9c89d367e4feac4577bd598f280acdbab7b8",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/207e0639ac4af7ead6b2800eb8333336469a54b77520f051dc793cada79cd31a-evaluate.stderr.log": "419e7866f27f5b66ec2715d28d936e7e7999e019b830a925991eb7bce2c0cf2d",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/207e0639ac4af7ead6b2800eb8333336469a54b77520f051dc793cada79cd31a-evaluate.result.json": "f9054838cb4a7a42450de097828f2e1d1c686635e6798979bea6a193168e6dab",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/207e0639ac4af7ead6b2800eb8333336469a54b77520f051dc793cada79cd31a-evaluate.response.json": "482f273483ccd38ad55e95e244f5d18893825be20708aa4ab6639179d112419b",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1295b10a84f6856f51eb75877f874b1e42d56762246cb2b65500beab16c5e089-normalize.plan.json": "ed2249539d9ede2886b3d61edc0799479336a0f63e1e00f77aa1a39b8d641224",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1295b10a84f6856f51eb75877f874b1e42d56762246cb2b65500beab16c5e089-normalize.events.jsonl": "50f9df17173a2b7b2d483d2b3c21e18e01be4ada26815a54829321f154a37e75",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1295b10a84f6856f51eb75877f874b1e42d56762246cb2b65500beab16c5e089-normalize.stderr.log": "ac18753103d92d541a07237ecfbcc17baa73af34a4eb1d038eac77ffeccf7896",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1295b10a84f6856f51eb75877f874b1e42d56762246cb2b65500beab16c5e089-normalize.result.json": "3bee9ba4f9d235fea77dac77fc4517a1bbfd37b6ff86142558f499dc234b5702",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1295b10a84f6856f51eb75877f874b1e42d56762246cb2b65500beab16c5e089-normalize.response.json": "4b53d3fd727f127245477a63fa4508f903d8b8b73a1b276c5d203b5f3210f56f",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1295b10a84f6856f51eb75877f874b1e42d56762246cb2b65500beab16c5e089-recommend.plan.json": "cdb31d01f2fa0920dbced42395a413dbea71d78b2a0b0b51741b8b84863129ee",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1295b10a84f6856f51eb75877f874b1e42d56762246cb2b65500beab16c5e089-recommend.events.jsonl": "7905f9cf09dce927c04efac66393e447465b97f70c3cdb702ae07f317d55560f",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1295b10a84f6856f51eb75877f874b1e42d56762246cb2b65500beab16c5e089-recommend.stderr.log": "2a7ed44262bd947084f778e6ce157f5ce1773a2bd6b82090999b4eb67a469a06",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1295b10a84f6856f51eb75877f874b1e42d56762246cb2b65500beab16c5e089-recommend.result.json": "13e972979d3900bcadd27096addbecf8f612703979780a8161ca9d6ba9bb2146",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1295b10a84f6856f51eb75877f874b1e42d56762246cb2b65500beab16c5e089-recommend.response.json": "fbbe9e715bc99d8a9c8f17887907cb10547e6b1e1c378e4dae47f05f93e471e6",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/15987ff036bcf5422b1119bfeaef26d42457c6abc5a3baeda6124fe721941ab6-normalize.plan.json": "06cea5b404857a934443356f8943f3c0d5d1035e670191d775bbdbf3d4d62a25",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/15987ff036bcf5422b1119bfeaef26d42457c6abc5a3baeda6124fe721941ab6-normalize.events.jsonl": "1d7d7192c46c3f80f8ed6ba312372b54b85f9685862f1423e5d9fc3a8db1f7dd",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/15987ff036bcf5422b1119bfeaef26d42457c6abc5a3baeda6124fe721941ab6-normalize.stderr.log": "8ca5cb1e95f86b48a2c07a5612740698bb34be1864585929ee34b9b0db0ce0d3",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/15987ff036bcf5422b1119bfeaef26d42457c6abc5a3baeda6124fe721941ab6-normalize.result.json": "713fa6751e6840b9c0b7c0f3cac96cf59248b273474537828fe0b3a4e11b10da",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/15987ff036bcf5422b1119bfeaef26d42457c6abc5a3baeda6124fe721941ab6-normalize.response.json": "a2a3124ba357879ef7d76b39996b348a03d11d1f481ce4ca46845573fbe65e47",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/15987ff036bcf5422b1119bfeaef26d42457c6abc5a3baeda6124fe721941ab6-recommend.plan.json": "40a46a1fa180561ac75d68260baa941f2b035fff235d6198e7576755894f4f10",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/15987ff036bcf5422b1119bfeaef26d42457c6abc5a3baeda6124fe721941ab6-recommend.events.jsonl": "83cf2ca6e594af494ad0589e8c5123d533838d02f2e3e2dfcae5d3fd8b948343",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/15987ff036bcf5422b1119bfeaef26d42457c6abc5a3baeda6124fe721941ab6-recommend.stderr.log": "dfa5bd5fb6118353155d53ca61354d89b9a03118a6aee0dffa5312dd3f4266d2",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/15987ff036bcf5422b1119bfeaef26d42457c6abc5a3baeda6124fe721941ab6-recommend.result.json": "05421b19a199fbaa20ca59d399234a5b2a754a0ce45802335dc140adc6b184ff",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/15987ff036bcf5422b1119bfeaef26d42457c6abc5a3baeda6124fe721941ab6-recommend.response.json": "eac3b61da97b2a600c9bc6bdec5ad6a3d43847f25828dab4360599e42ccfba0a",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/13b0c48b46088f6b03939ac06b6f9dbd7dd6409af6045a4f8a9da05ca86114d9-evaluate.plan.json": "41ed1b5a2fb6bcb45a4b25dac5f1a1d9d4bde622e6ba4cf702470c96924b6f20",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/13b0c48b46088f6b03939ac06b6f9dbd7dd6409af6045a4f8a9da05ca86114d9-evaluate.events.jsonl": "beac8cb131bb0351df676975ddd2678566cc0a206c240144a46c591bd22bec4d",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/13b0c48b46088f6b03939ac06b6f9dbd7dd6409af6045a4f8a9da05ca86114d9-evaluate.stderr.log": "9a1e4c6e9be5eda1897bca71a97c3f786a33693cdbbb18786013ca510ff33a28",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/13b0c48b46088f6b03939ac06b6f9dbd7dd6409af6045a4f8a9da05ca86114d9-evaluate.result.json": "55a996b1c23e909932c6d9d34c8d6d7d03de1e27c85eaee626b92a7fbc2c5116",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/13b0c48b46088f6b03939ac06b6f9dbd7dd6409af6045a4f8a9da05ca86114d9-evaluate.response.json": "3ac9bd57124151c47cfb01828d8832cf2f063fd83409027dd15e2e3fbc5d2cc6",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/19fa864a3f98e0ec6716e4f9a20dc253202c41dc95f1d05462da996b10f3766a-generate.plan.json": "90be9a8eb770ed079a6c01caabf56ecf5fa40e50788692672ebeed05b515e951",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/19fa864a3f98e0ec6716e4f9a20dc253202c41dc95f1d05462da996b10f3766a-generate.events.jsonl": "7fbfeaf97ab202358e7e61ce1603da253f4c677eb966bd87891d96445ded31c3",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/19fa864a3f98e0ec6716e4f9a20dc253202c41dc95f1d05462da996b10f3766a-generate.stderr.log": "692c2a22b61ae7d43b8987bab14c6a45f8dfe0d6f53898d0e825436957372bb7",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/19fa864a3f98e0ec6716e4f9a20dc253202c41dc95f1d05462da996b10f3766a-generate.result.json": "0c3c2635e0ce4c0155f9597120a6f005a5506d8653b3910f900843067061e171",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/19fa864a3f98e0ec6716e4f9a20dc253202c41dc95f1d05462da996b10f3766a-generate.response.json": "f58f42721a10f4fc20a470a7643300ef624c94839f3bda941eaabdb1852b5eba",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/19e628bdcb3f61a0aca9a802d2d11b58d9265819bd59700089c9ea779d3141d1-generate.plan.json": "5d30fe66ff5af4b2d020caed94a5a31482293d73bbf88fd8d514dedcb7881422",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/19e628bdcb3f61a0aca9a802d2d11b58d9265819bd59700089c9ea779d3141d1-generate.events.jsonl": "cff94b75e085f316e22069ff6370e7c571f5f6968e6a722bd5f5a94b591a0127",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/19e628bdcb3f61a0aca9a802d2d11b58d9265819bd59700089c9ea779d3141d1-generate.stderr.log": "0deca48e94d37903955894cc3b0b52c4f73256393fa475ece255424de7511900",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/19e628bdcb3f61a0aca9a802d2d11b58d9265819bd59700089c9ea779d3141d1-generate.result.json": "0151c415025b2f0aaf8875cdf9e463ab25508ffb628ac36aebae4c4c24f0843e",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/19e628bdcb3f61a0aca9a802d2d11b58d9265819bd59700089c9ea779d3141d1-generate.response.json": "cf2e4b4b87a1624a08fbeb6b84aeb8366c8b25438e90019daad391fbf0cdbb24",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/022cfbc84bec8def82c7548b28ef2b99c736884c7caab1bb25539fc0a1647f1f-generate.plan.json": "f5b9d50c07fb53b7d3d141fdbdd9fc308a3f02120d35ff0ef2584d1b1e4ad0fd",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/022cfbc84bec8def82c7548b28ef2b99c736884c7caab1bb25539fc0a1647f1f-generate.events.jsonl": "b0c40ffe39ea4f6bbebc3a736810515d1cf8af939faf3128b6243b7506aee4b1",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/022cfbc84bec8def82c7548b28ef2b99c736884c7caab1bb25539fc0a1647f1f-generate.stderr.log": "9dcc476311c86893f087719d2cca6784d4875c59433366a4214da852d77c6d89",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/022cfbc84bec8def82c7548b28ef2b99c736884c7caab1bb25539fc0a1647f1f-generate.result.json": "479a914f58481f5b29f5c1fffc5ade7acb908711e4dbd36ff7c7a72673b96196",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/022cfbc84bec8def82c7548b28ef2b99c736884c7caab1bb25539fc0a1647f1f-generate.response.json": "77957454e5e55887f58a3fadc6ca7f46dfb2264bfe5a8843630b0c152187c75b",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/10694a390c2672efd416f29c584403474543d29a5e8c03daf3c0d2d5faff1ef4-evaluate.plan.json": "da61848b73ee129f7312064947b9ee6802ac1823176394eb9dd8086639e62cac",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/10694a390c2672efd416f29c584403474543d29a5e8c03daf3c0d2d5faff1ef4-evaluate.events.jsonl": "b2299d575a5534591dda16a1abcba809b2efea3d2ddf494fad3041d213766c4e",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/10694a390c2672efd416f29c584403474543d29a5e8c03daf3c0d2d5faff1ef4-evaluate.stderr.log": "13361bd3bb827cfceba3def81ec567a5bdeb8cca313830fc45522a3ad5cc2eb6",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/10694a390c2672efd416f29c584403474543d29a5e8c03daf3c0d2d5faff1ef4-evaluate.result.json": "8136ece22f202c5a086bd82c1e496ebf806d771c6ca3273b9ee1399249378df6",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/10694a390c2672efd416f29c584403474543d29a5e8c03daf3c0d2d5faff1ef4-evaluate.response.json": "a6991c796c3aeb5fc17964e8e2e35db72a0009a307a7d6741c7388fd5f158e16",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1ee6cc6d1a0922d5597384135d4068beabc2bb61d59136925f08919599dcc708-evaluate.plan.json": "acc0327c016b6daf25dadce782d1da2d7063553c2ea719782a7193c844f4718e",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1ee6cc6d1a0922d5597384135d4068beabc2bb61d59136925f08919599dcc708-evaluate.events.jsonl": "ea7b72465837ceef3de5d8d7fe2f49c71f9bed182b9f5a8acf333ee5da1ef4c1",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1ee6cc6d1a0922d5597384135d4068beabc2bb61d59136925f08919599dcc708-evaluate.stderr.log": "be6df9e9903f2acaa9d9426aa1c93d11b94727b9b4c6d7f4fccbabd8beda7ef3",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1ee6cc6d1a0922d5597384135d4068beabc2bb61d59136925f08919599dcc708-evaluate.result.json": "d88c29446857d5fd3c7c2d7de45a1a4a732aa2cb168cff2fcc84870913d8fab8",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1ee6cc6d1a0922d5597384135d4068beabc2bb61d59136925f08919599dcc708-evaluate.response.json": "1487fcb6dd1b5f81f837a8af139a888147389dc7c41f21276182416de5d57cb2",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/14d471c0fb7df95f0390091fea4d9ebfc52fb0442e644b23b6a2df3a37aa52e8-normalize.plan.json": "dcd2dd783c44b49782b1bdf235b650bc2b30676bbba6e8bd84d74c083e751b4e",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/14d471c0fb7df95f0390091fea4d9ebfc52fb0442e644b23b6a2df3a37aa52e8-normalize.events.jsonl": "e9b125dfefbe4dd5bb153150f393a6355bdcd494ce53ee55efc04907f91a2e1d",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/14d471c0fb7df95f0390091fea4d9ebfc52fb0442e644b23b6a2df3a37aa52e8-normalize.stderr.log": "2ec95db4bfa2d8b4d29443a022cbca75cde78d40213d319214b95bf5ff80dc60",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/14d471c0fb7df95f0390091fea4d9ebfc52fb0442e644b23b6a2df3a37aa52e8-normalize.result.json": "795d3858a4d566d1e9bf38ba7f4ae3bb6c60404c8cd85605721396d2c61b2318",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/14d471c0fb7df95f0390091fea4d9ebfc52fb0442e644b23b6a2df3a37aa52e8-normalize.response.json": "88d3b20636da0345d24dea57bacfa19990562013a376639abe7bb7b0f34bee2c",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/14d471c0fb7df95f0390091fea4d9ebfc52fb0442e644b23b6a2df3a37aa52e8-recommend.plan.json": "691ecbc291f752c4941dc9b3f2bb56d3cfaac2f60ac043892db47bf09ec35b33",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/14d471c0fb7df95f0390091fea4d9ebfc52fb0442e644b23b6a2df3a37aa52e8-recommend.events.jsonl": "63df5542190a301665dc2451b69d7bdac103a232bbae3133b00a0994b35346e4",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/14d471c0fb7df95f0390091fea4d9ebfc52fb0442e644b23b6a2df3a37aa52e8-recommend.stderr.log": "8ca6f43cf87f1f608fd88f246aeb9ad01b5f704cfc3011d3cb1fbfb7cbfe383f",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/14d471c0fb7df95f0390091fea4d9ebfc52fb0442e644b23b6a2df3a37aa52e8-recommend.result.json": "3ecc38d103cebb9b1bab0efa1920dbe3e343ee9def7cfe05cf9a7e165b239a64",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/14d471c0fb7df95f0390091fea4d9ebfc52fb0442e644b23b6a2df3a37aa52e8-recommend.response.json": "ab76c3b1361f56d812bceeaa67d3e1627cd52e9e1df12855a3cb8791ee24bb51",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0747c024426dcfbbc72b4e7401f03f8ba60a9990eaad9b107300b3cf3d858b40-evaluate.plan.json": "8b023c87cf14372f71f784c15b42d01407fa5a8a7990b986f351e9a06b414b16",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0747c024426dcfbbc72b4e7401f03f8ba60a9990eaad9b107300b3cf3d858b40-evaluate.events.jsonl": "d50b67d4219866cdebe3a44b5985dd336a53c40722ecf96d6ca7b4f716ab7997",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0747c024426dcfbbc72b4e7401f03f8ba60a9990eaad9b107300b3cf3d858b40-evaluate.stderr.log": "e67980d78024eab45d1116dbeb02114f80ad827c94ce17d65777b86d06ec129b",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0747c024426dcfbbc72b4e7401f03f8ba60a9990eaad9b107300b3cf3d858b40-evaluate.result.json": "06dc3ed5813db696d499a7a16b2d21cd41272a3116adef93dfe5f374680bb330",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0747c024426dcfbbc72b4e7401f03f8ba60a9990eaad9b107300b3cf3d858b40-evaluate.response.json": "6af70cb029ad3bceccaef9dc7adc5eb160d24483f7d7cfbc6988f9f58abebf30",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0b5ab90fad368619cc1157dec914cb94f5087f381d1ed90a3d391c0a451063f4-evaluate.plan.json": "62677013b3a9cf228e81a1f41937ae07713a848a5472769167671abf1a541c1e",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0b5ab90fad368619cc1157dec914cb94f5087f381d1ed90a3d391c0a451063f4-evaluate.events.jsonl": "859db7c5eb964142c210c2bb161278961be9d2a2736780040717ab5a93147a9d",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0b5ab90fad368619cc1157dec914cb94f5087f381d1ed90a3d391c0a451063f4-evaluate.stderr.log": "b71080e8b8f9817d9c27b11ff4a48f34302810740758d086474944aac458c9d1",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0b5ab90fad368619cc1157dec914cb94f5087f381d1ed90a3d391c0a451063f4-evaluate.result.json": "546312ef21efbb2e72aaad4142df4e7fcf32d399586901e3d3c9043547deb828",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0b5ab90fad368619cc1157dec914cb94f5087f381d1ed90a3d391c0a451063f4-evaluate.response.json": "333c540c03d5ef6c8966566c6544239b8f72d3d89c97af77519e04d2bab5f574",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1a1c53fb1f22b8bd70ff7e4342140160e8f536aa431eef06c7c7fc5947eda3f6-generate.plan.json": "aadd2a3eb8434dee1ae898f9c6446379fe4ca8066269f22fc4a095c504cfbd8f",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1a1c53fb1f22b8bd70ff7e4342140160e8f536aa431eef06c7c7fc5947eda3f6-generate.events.jsonl": "8209185d75f2bdd68d298272fb0871e620d9f42088b7d16d7385bbc95ee62b86",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1a1c53fb1f22b8bd70ff7e4342140160e8f536aa431eef06c7c7fc5947eda3f6-generate.stderr.log": "54d3f237273794c4ac76dfcb99cd24295563a8c6888f5d04ff4b7fb3b4f6d13c",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1a1c53fb1f22b8bd70ff7e4342140160e8f536aa431eef06c7c7fc5947eda3f6-generate.result.json": "6f8acbcb6a52652d435f8dc339172ceeda3e3933f8d032a79f1fdd0c75aae67e",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1a1c53fb1f22b8bd70ff7e4342140160e8f536aa431eef06c7c7fc5947eda3f6-generate.response.json": "fa9d199e717f224b38bfa2673d8a815b59c66d216a79a54dc3887811c9f705bb",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/008ccc09b2070675703ad2ff798d7268140742b9d980b7c745e20f1a515243a6-normalize.plan.json": "369d0f0ee410d18f541445826e4b6e70f3bd32308266925d9677444ec19e4612",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/008ccc09b2070675703ad2ff798d7268140742b9d980b7c745e20f1a515243a6-normalize.events.jsonl": "3592f5e5953bb60767d81a50dfde85e2666ff74eb843a9315c240bbe55c8e681",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/008ccc09b2070675703ad2ff798d7268140742b9d980b7c745e20f1a515243a6-normalize.stderr.log": "5dcc888864fe4a547ee3b480cab174aa1bd76c3de279e9347c73cd7aab4164eb",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/008ccc09b2070675703ad2ff798d7268140742b9d980b7c745e20f1a515243a6-normalize.result.json": "1068575a09c646d846ebd54ff2be77900a10c1cd5e6bc8c0fdb6bcc7b3476375",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/008ccc09b2070675703ad2ff798d7268140742b9d980b7c745e20f1a515243a6-normalize.response.json": "eb2fbb97ee8cffd50d4e6266ae5a99561693a8141cdf207fb0ed939a5d4d0a2d",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/008ccc09b2070675703ad2ff798d7268140742b9d980b7c745e20f1a515243a6-recommend.plan.json": "f5dfa729ad174c73967633fd3c3ad9d0169f8cef9610ee6ef89c52535697a33d",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/008ccc09b2070675703ad2ff798d7268140742b9d980b7c745e20f1a515243a6-recommend.events.jsonl": "b97dc6acb4f4cb5aead0e562b4ee4a7d2ab0fbd9f59827641083241c77c41438",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/008ccc09b2070675703ad2ff798d7268140742b9d980b7c745e20f1a515243a6-recommend.stderr.log": "a3566014d50b0345c1b6be0fde6653095f37000ef1f14a4d7d009650bccf57e8",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/008ccc09b2070675703ad2ff798d7268140742b9d980b7c745e20f1a515243a6-recommend.result.json": "f7dc8726e9fb34932ce6a5656909da605556bb9b4ba5fb9545a772bac40b7dfe",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/008ccc09b2070675703ad2ff798d7268140742b9d980b7c745e20f1a515243a6-recommend.response.json": "a027979fc62dd246a6988c48eb9297e79714cefdf98f3a8eaae27211b8cd9779",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/058732b34e75f0ca85ee920963456395016613617d9769651266cbd77a5f9022-generate.plan.json": "e27c73336298466befa685d799e59df227243f8cec17394cb4300d1354f58bc0",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/058732b34e75f0ca85ee920963456395016613617d9769651266cbd77a5f9022-generate.events.jsonl": "4b9a8e5a37d4f3ea324fc0ccedb8f2e3a5ef311d6f08c6d43da8f005d96b01aa",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/058732b34e75f0ca85ee920963456395016613617d9769651266cbd77a5f9022-generate.stderr.log": "1c7dbdf50aae7b2f8675d4c6ee7165eb57b14ac74f94aea346dd5ce9821b524f",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/058732b34e75f0ca85ee920963456395016613617d9769651266cbd77a5f9022-generate.result.json": "c9176add6b0c37c45dec4d05cc0067ad662df0bdf4b14be83747bf037f4ed0f2",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/058732b34e75f0ca85ee920963456395016613617d9769651266cbd77a5f9022-generate.response.json": "d76f599bc0d9c5ea5113eae352f913fe9efea3a7547c213090ba0058fc9951b3",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/068a9adb248679855874efe6844f5c37c04d4c8a05da1fe1f35d9f6ecb3a5947-evaluate.plan.json": "4eb407f6e83d782a1908cf5bd8ad830819c5d53281fd8daf9d38934af31e1231",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/068a9adb248679855874efe6844f5c37c04d4c8a05da1fe1f35d9f6ecb3a5947-evaluate.events.jsonl": "10d1188150803d7bf1699188f77d31137633979c85368aebda8fe2ca3bf29849",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/068a9adb248679855874efe6844f5c37c04d4c8a05da1fe1f35d9f6ecb3a5947-evaluate.stderr.log": "df3f70e5e27daa731ef194e37ce9c3e25875c5ee7ebe0e87a3944d81a4095b9b",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/068a9adb248679855874efe6844f5c37c04d4c8a05da1fe1f35d9f6ecb3a5947-evaluate.result.json": "f80bf2d33c9ce2e72444ff2e35b2ebde746cc5514adf4a978c191ab7629408b6",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/068a9adb248679855874efe6844f5c37c04d4c8a05da1fe1f35d9f6ecb3a5947-evaluate.response.json": "7a2127f9ee471b332b6f7cdbcb0c6f1405af0863ad9a4115b212abea4585fa43",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/18c7b2a103466ec78263a546797696d31e33f8daec26b3d638d96bd73b26221a-evaluate.plan.json": "1250f40594319263f80899d8b1cd7ab0d3e610ebc2e6ddcf6cd8e5c8524a9550",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/18c7b2a103466ec78263a546797696d31e33f8daec26b3d638d96bd73b26221a-evaluate.events.jsonl": "a6721b0159421d7d0507a256978d4ad6d22d22dbe56ab02dfc033bc90daeac12",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/18c7b2a103466ec78263a546797696d31e33f8daec26b3d638d96bd73b26221a-evaluate.stderr.log": "504b7bad45dccd8f1c785f7d277d7ce70eb95cdb0d7fe7e90738214949afde8c",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/18c7b2a103466ec78263a546797696d31e33f8daec26b3d638d96bd73b26221a-evaluate.result.json": "6ed44661a0647aad24b3065802c63fb253d031507a31eb345b79257a0d9b8370",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/18c7b2a103466ec78263a546797696d31e33f8daec26b3d638d96bd73b26221a-evaluate.response.json": "0654dbcdf7688f9a2fcebb0e508cd9d77ad66a0834fd7168e63c6677e4433e58",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/14bb36a0033133b5356446f23e4b6d94e13be58ed496aa7d1e16823911b0cdc0-evaluate.plan.json": "00c4ce606ccfb2da9298d9deb33a82e5a6ccb2c5eb9d953608a6e2aff75a2212",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/14bb36a0033133b5356446f23e4b6d94e13be58ed496aa7d1e16823911b0cdc0-evaluate.events.jsonl": "6f8933b2174c5bb1eced8f1e6f85491da49c6617e4c1e3049d24695a719683a1",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/14bb36a0033133b5356446f23e4b6d94e13be58ed496aa7d1e16823911b0cdc0-evaluate.stderr.log": "b6bf8a61fe4972a6152f1a669b71640a93b6cc7b47bd2ccfa966403ec73c3aa4",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/14bb36a0033133b5356446f23e4b6d94e13be58ed496aa7d1e16823911b0cdc0-evaluate.result.json": "14fd4df612c2609b633676ee0012aed588bdeec8089e46d533520c7b5d73c7be",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/14bb36a0033133b5356446f23e4b6d94e13be58ed496aa7d1e16823911b0cdc0-evaluate.response.json": "56f9e0e819257469153e85a74ac7581d4b9c19fb7fad22ef6747405a95e4e0bc",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1a1703a72af2540be7e10c6e7c670f6d515765499f101527d8d8591355e00c49-evaluate.plan.json": "15535b7126bf1f5f57c01dcece24bd3f2662a6710917e2f1a9e3f48a0f6e90fd",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1a1703a72af2540be7e10c6e7c670f6d515765499f101527d8d8591355e00c49-evaluate.events.jsonl": "9ca2aec35ca167beea845d5285f67c81761a2989d49b33e934a0ee68b14075be",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1a1703a72af2540be7e10c6e7c670f6d515765499f101527d8d8591355e00c49-evaluate.stderr.log": "8fd45d1bb8908daeb7deacdb035a77acbfa2a89d788f71cd41019c1c19547f68",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1a1703a72af2540be7e10c6e7c670f6d515765499f101527d8d8591355e00c49-evaluate.result.json": "3d3c68bd869eeae70a45614e652e4204bb1114fae45a027a76df7d3587760842",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1a1703a72af2540be7e10c6e7c670f6d515765499f101527d8d8591355e00c49-evaluate.response.json": "c544e07315b89e15886ada00007989cf74c952a1252383623efae62461c2bf6a",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0b59f14896979f61f145721016019d9cb5004ed17ead26ea720ef2f73aacc45c-normalize.plan.json": "3fce436bf88360afecddb2081cab213e2871f01d646e3ed7af8f2cfe9367852a",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0b59f14896979f61f145721016019d9cb5004ed17ead26ea720ef2f73aacc45c-normalize.events.jsonl": "bc7705187574893ab236b17416a485c932f3fe15ad964affb83f97a21d8acb00",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0b59f14896979f61f145721016019d9cb5004ed17ead26ea720ef2f73aacc45c-normalize.stderr.log": "c762c695db80b8233b9b0cd547ddcbdc659de7407aaf4d6c00086ad31fb2d9f7",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0b59f14896979f61f145721016019d9cb5004ed17ead26ea720ef2f73aacc45c-normalize.result.json": "7c9e99a23f204c8b0950f01a699a91c6037bf297eb80804bdaf4cdbfe0b30001",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0b59f14896979f61f145721016019d9cb5004ed17ead26ea720ef2f73aacc45c-normalize.response.json": "0eacb569154310e40628ee3570447030e664294274fd43618138771971232b79",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0b59f14896979f61f145721016019d9cb5004ed17ead26ea720ef2f73aacc45c-recommend.plan.json": "3e1b9dfa33bca0aaaba5db78c5573edeb9525e966a598cced8419411a55503dd",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0b59f14896979f61f145721016019d9cb5004ed17ead26ea720ef2f73aacc45c-recommend.events.jsonl": "04a6b74b25df42450530542923d6fcdd79e74b39ea23cc19a9131266ef83b030",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0b59f14896979f61f145721016019d9cb5004ed17ead26ea720ef2f73aacc45c-recommend.stderr.log": "92df2fc049354441a71363744b3603532e65c16b301899549f6e8cdb394fdce9",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0b59f14896979f61f145721016019d9cb5004ed17ead26ea720ef2f73aacc45c-recommend.result.json": "c7dc62c421b8887b959205fcdc94113f2a1cc9ebc4c2d363a8d23987a8d6e5af",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0b59f14896979f61f145721016019d9cb5004ed17ead26ea720ef2f73aacc45c-recommend.response.json": "e6a9e0e7a866143cfa1fa1463c655fa83882cd5144428b85ad1a54915cfcc1d4",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/14b8235bc586f69fe40efcf332e22604c025fc1c8129ed634ad0fde5b75efbdb-generate.plan.json": "536cd185f2376cf8145507fe66b7a2bd04a751539520a4f812de3312645e3947",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/14b8235bc586f69fe40efcf332e22604c025fc1c8129ed634ad0fde5b75efbdb-generate.events.jsonl": "d739c3494fb3c3379e8fb7cf59af2990f4803486ef91c348282e74db3a597e6c",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/14b8235bc586f69fe40efcf332e22604c025fc1c8129ed634ad0fde5b75efbdb-generate.stderr.log": "b41c736ff2afc1be834c848239dd21080d86cf16cbda02aea97b99ebcd5d80a8",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/14b8235bc586f69fe40efcf332e22604c025fc1c8129ed634ad0fde5b75efbdb-generate.result.json": "d147f1cd9c287aca80cd62d1e8d6b03aafc419ea4a42dc507a9a87062ed60948",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/14b8235bc586f69fe40efcf332e22604c025fc1c8129ed634ad0fde5b75efbdb-generate.response.json": "0035ce8c151c8738501de75160eaa4f6958f0c488f1d58506b4e4dd671fcf404",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1e5bceadf6ab91de97f0917fc97e7644201f41ac16fa8eb5b84b72d854d9d7d2-normalize.plan.json": "69f93715da9280499a9605f577472eac18bb85d06c2a3fa1b85ad6d8ff1a314b",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1e5bceadf6ab91de97f0917fc97e7644201f41ac16fa8eb5b84b72d854d9d7d2-normalize.events.jsonl": "e354d80a62962937d20e0b3bbdf85687f8e9909c6405ed8dfb471a63073aae8d",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1e5bceadf6ab91de97f0917fc97e7644201f41ac16fa8eb5b84b72d854d9d7d2-normalize.stderr.log": "64333cc59dd8d082424c54b71d4b651d6119801fb4b2e09e1e69015fed1fa9b0",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1e5bceadf6ab91de97f0917fc97e7644201f41ac16fa8eb5b84b72d854d9d7d2-normalize.result.json": "251f9c6c6721186260236121b9eaba4159e1eea6d1f15a62dec14762f5e7792b",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1e5bceadf6ab91de97f0917fc97e7644201f41ac16fa8eb5b84b72d854d9d7d2-normalize.response.json": "f8293ce274bd6289469bdec1ceb4b7a4c13dfa2f67b0b0f294923bc25136985a",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1e5bceadf6ab91de97f0917fc97e7644201f41ac16fa8eb5b84b72d854d9d7d2-recommend.plan.json": "a164d7927963ef21a02c28823245a72ba0cb162c3f7b743052e75d39c97c648d",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1e5bceadf6ab91de97f0917fc97e7644201f41ac16fa8eb5b84b72d854d9d7d2-recommend.events.jsonl": "e12e14e739b41aea3d7345b77549c51ffdc6479ff06e4a43bf015c80022de87b",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1e5bceadf6ab91de97f0917fc97e7644201f41ac16fa8eb5b84b72d854d9d7d2-recommend.stderr.log": "ae9d5a6bf8c34984a6eb3b5694a8e7011c0775609d1504855958208fe6a85a42",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1e5bceadf6ab91de97f0917fc97e7644201f41ac16fa8eb5b84b72d854d9d7d2-recommend.result.json": "bf0dec0622754de10472f148283d2da04c04bb5520eefd9648d49a5be3267f1f",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1e5bceadf6ab91de97f0917fc97e7644201f41ac16fa8eb5b84b72d854d9d7d2-recommend.response.json": "9b2394276040ccd9016597d6a9d6138cbc7ac4cae50fd606a94edeb44ac39e6d",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0c9b3d59ab7ded0f8548e7bab5845e07111db82f068b59b86af84ca00f4418f7-generate.plan.json": "938f923a908aff4b9c935b18bb6ccae451dd6ac83913ca84bde36d34dc4802e1",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0c9b3d59ab7ded0f8548e7bab5845e07111db82f068b59b86af84ca00f4418f7-generate.events.jsonl": "0097d2f739cdb980d5579a40423530f424b0101ad0ecb627820c36057ef7e62f",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0c9b3d59ab7ded0f8548e7bab5845e07111db82f068b59b86af84ca00f4418f7-generate.stderr.log": "58c426fdc69e8f3827916ecbb97b3d163f23b6e15f771a28f0ed5459850cc54b",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0c9b3d59ab7ded0f8548e7bab5845e07111db82f068b59b86af84ca00f4418f7-generate.result.json": "a129112dcc215d4879732fa84f85dc519a0f673ced20becf1629c5cd2e69cbef",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0c9b3d59ab7ded0f8548e7bab5845e07111db82f068b59b86af84ca00f4418f7-generate.response.json": "388d37ac824daf92037af1162900d186b026a4fc40446a7e4306d1eaae86c2e1",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/210a0e8e48602487a67662cf318aa3ca42c7118cec0e52d37af201ea06eee1f2-evaluate.plan.json": "ee908e03d31cf46a7cb9bd1eb5eda18847d2406445e5da7a029bc933c114c60e",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/210a0e8e48602487a67662cf318aa3ca42c7118cec0e52d37af201ea06eee1f2-evaluate.events.jsonl": "272f3b908a378cd64c39fb24000f8ba653a9ed3c8427f9c032818a78169f6719",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/210a0e8e48602487a67662cf318aa3ca42c7118cec0e52d37af201ea06eee1f2-evaluate.stderr.log": "5b251ce8c1788ca020d3742e1197402ff6725b174b66199046d5c9d35962b8e8",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/210a0e8e48602487a67662cf318aa3ca42c7118cec0e52d37af201ea06eee1f2-evaluate.result.json": "5a9842d9b6a6946c6622f52c7c7d52017d44e93afb2db95fd49a3af5f70fff26",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/210a0e8e48602487a67662cf318aa3ca42c7118cec0e52d37af201ea06eee1f2-evaluate.response.json": "a18a382be26cdbec5630eb2468d6e2734261dc1aa99124c9c7ee4bc784583374",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0be8ce79903554be90905a2094c52ce2bfb6733bd68e5339e14da9bf72246e7c-evaluate.plan.json": "722eb6fba2d27e2ed52796c3d9959d6e642d5bf02695b64398aa086111369ce7",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0be8ce79903554be90905a2094c52ce2bfb6733bd68e5339e14da9bf72246e7c-evaluate.events.jsonl": "c53d875fdee4deb03ae6f23a57f0255f67ca0faa6d2aa583ca4afa377b22d2f6",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0be8ce79903554be90905a2094c52ce2bfb6733bd68e5339e14da9bf72246e7c-evaluate.stderr.log": "a7719d415fcbaa8bb57caff2e42e70299afc55dd4e9963a2febb7003a54d5c3b",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0be8ce79903554be90905a2094c52ce2bfb6733bd68e5339e14da9bf72246e7c-evaluate.result.json": "1ec496c1881dc00eccb03a43e780cc98b102ff8e4d170d19fbf36f41700ecfc4",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0be8ce79903554be90905a2094c52ce2bfb6733bd68e5339e14da9bf72246e7c-evaluate.response.json": "051eab29f1d67d78ae86ef4b705ab5717c2365980984a703f39e04f6522cfa7a",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/131420218fd640a42434a7f262b0a0c72820bf6e9e982d46dd32f18ae6330536-normalize.plan.json": "216e7dfac4d83e8c6fe1138296a38fdc3c428315e7710dfafa5bf085bf6257fb",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/131420218fd640a42434a7f262b0a0c72820bf6e9e982d46dd32f18ae6330536-normalize.events.jsonl": "cf19c68ac0733fb0affca532ea8131ec9e09dace5c5d06114d1e1f2e0c9b9bc6",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/131420218fd640a42434a7f262b0a0c72820bf6e9e982d46dd32f18ae6330536-normalize.stderr.log": "71ecc45bcd92d0c861302cdcf9a2e5bb3d592d6e1f3843ee0e69102191006698",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/131420218fd640a42434a7f262b0a0c72820bf6e9e982d46dd32f18ae6330536-normalize.result.json": "adb0d7718e8d03e0bf08142f632ad9579e73013ca8978765439ef5e9219ebcca",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/131420218fd640a42434a7f262b0a0c72820bf6e9e982d46dd32f18ae6330536-normalize.response.json": "40f015c77d07d00cc277a0d0392065457edb5445070dd1b6d673801ca7b9aede",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/131420218fd640a42434a7f262b0a0c72820bf6e9e982d46dd32f18ae6330536-recommend.plan.json": "2d534c9e894a0529a804d359dc3c4a2fecf07981bcbf757253a4c96ac676b5fa",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/131420218fd640a42434a7f262b0a0c72820bf6e9e982d46dd32f18ae6330536-recommend.events.jsonl": "567f6949419612b278c9934e111a08096ab763b44836618f160d3884e0868db4",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/131420218fd640a42434a7f262b0a0c72820bf6e9e982d46dd32f18ae6330536-recommend.stderr.log": "2191b84eb22a9335de018344c1e600acf44e36b19d4f901e81a7f499749417d3",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/131420218fd640a42434a7f262b0a0c72820bf6e9e982d46dd32f18ae6330536-recommend.result.json": "abb86ca896e8a49cd65f367eee7bac7f2be75c90a30bf77197f08478618f3f2f",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/131420218fd640a42434a7f262b0a0c72820bf6e9e982d46dd32f18ae6330536-recommend.response.json": "b540d57d6ca3385e6362150273f8f2a97500a612dd23e96ecfe5e5bcce443626",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0faf4659fa0ffb3be5ff1afd9f77e93851d613834b338fb2bb1e0deec07b4398-generate.plan.json": "ec2ba674a95a912afc92040e53a554b7f352b2ce05602609ab1972e2692d5f7d",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0faf4659fa0ffb3be5ff1afd9f77e93851d613834b338fb2bb1e0deec07b4398-generate.events.jsonl": "43ee879d9e43285e3543fb3580fe1054d459a9e700377b26be4eeef0255cf59a",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0faf4659fa0ffb3be5ff1afd9f77e93851d613834b338fb2bb1e0deec07b4398-generate.stderr.log": "221f9e0cc21ccb50f57502b49779eb08b2ce1f395a58f589cd2c391004974bdc",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0faf4659fa0ffb3be5ff1afd9f77e93851d613834b338fb2bb1e0deec07b4398-generate.result.json": "01420f3594c994614dca095590b6236156abef84b073ec8d35520486390970c0",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0faf4659fa0ffb3be5ff1afd9f77e93851d613834b338fb2bb1e0deec07b4398-generate.response.json": "ec906327e1c4db0bab2e8229801e87404a3b1166da4f2c1b22218f2ceab7956a",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0182f197a5bf4788d5c33b21c8449812dbc2453385dafaff47ebc7ad4b102c42-generate.plan.json": "3c2c50588729e988231a960e37107540886ebe363a2405f28cb61cfcc47eddc2",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0182f197a5bf4788d5c33b21c8449812dbc2453385dafaff47ebc7ad4b102c42-generate.events.jsonl": "44b6b83e2277944b8dcdfb2b37c1555feaa50f39e54fa41e1d68479337a5f4f0",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0182f197a5bf4788d5c33b21c8449812dbc2453385dafaff47ebc7ad4b102c42-generate.stderr.log": "c2aac897f3ca340d3466ac77b0420076f9079212cd7b82eaaa1f89b08cf1450c",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0182f197a5bf4788d5c33b21c8449812dbc2453385dafaff47ebc7ad4b102c42-generate.result.json": "d3397c77b7d92d4cfe02ca29ca3b80e05651a47dfb31f5a5f66fc1d6f9fab3fa",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0182f197a5bf4788d5c33b21c8449812dbc2453385dafaff47ebc7ad4b102c42-generate.response.json": "2fad884bb04ce082ff3173c5e302b5d1bbd8f19954c6bb4855be1778f839bbc9",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1d963343689d81a430258076cf28821c930acb47f34444c8de06199002b72048-evaluate.plan.json": "153414833c4b0a5ea6e2877cad9c677b090cac6607fbbcfe2a9ff2fcd2f5f535",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1d963343689d81a430258076cf28821c930acb47f34444c8de06199002b72048-evaluate.events.jsonl": "fae670d408ec4e97f5abaa2cc666da7445cfa768b1d5cd5629a8090777f2e550",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1d963343689d81a430258076cf28821c930acb47f34444c8de06199002b72048-evaluate.stderr.log": "8b79a5000268e1ea723ca6901fb038ae2a861f82c6cd1e987640f8b8fa496700",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1d963343689d81a430258076cf28821c930acb47f34444c8de06199002b72048-evaluate.result.json": "320383973cb100fb1cbee56fa588b258b3dfc6801fa0e8abc9380215199fe4ba",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/1d963343689d81a430258076cf28821c930acb47f34444c8de06199002b72048-evaluate.response.json": "8744a7e5b6c842d7f65d69d587b7ce7e5caa9cf1f94371e95f54632de79555ba",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0683ad0c3bc98455580f5c7c50c30cb3dea224972994df1b1d89fc31154adf52-normalize.plan.json": "5417bf38a7a03d30a492c14c5d4494741d053bd39bfdd053d1f19544674c961d",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0683ad0c3bc98455580f5c7c50c30cb3dea224972994df1b1d89fc31154adf52-normalize.events.jsonl": "d6b4e9812b96e9dfc57e0e3d58097d13609aa258d39fb34f44073d4374f17fe2",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0683ad0c3bc98455580f5c7c50c30cb3dea224972994df1b1d89fc31154adf52-normalize.stderr.log": "691d86078f39971a6aa31696eefeef9544a9c477e3e77f34eced6988913f8add",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0683ad0c3bc98455580f5c7c50c30cb3dea224972994df1b1d89fc31154adf52-normalize.result.json": "2abdf1d7c2a76482950f6cf21a0af2bedfb97f449b6effd4ae293f99b05e31f9",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0683ad0c3bc98455580f5c7c50c30cb3dea224972994df1b1d89fc31154adf52-normalize.response.json": "90aaa6538091ce1f56c151e443d6f4f5130a3d57047031b7a2c1e9fffde568c4",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0683ad0c3bc98455580f5c7c50c30cb3dea224972994df1b1d89fc31154adf52-recommend.plan.json": "64cfcfeea4356dadb9ada5070cd6a6c9619482228892e38dfbcda32c505051b5",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0683ad0c3bc98455580f5c7c50c30cb3dea224972994df1b1d89fc31154adf52-recommend.events.jsonl": "bddaaa8fa82fc6bece9b3d8960236b2c9648e88d1c982ee8419ff38b411d6263",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0683ad0c3bc98455580f5c7c50c30cb3dea224972994df1b1d89fc31154adf52-recommend.stderr.log": "912dbaf48f4c58f2c4804d51c76e2ad5614888ebc019085db2d32694f12cd90d",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0683ad0c3bc98455580f5c7c50c30cb3dea224972994df1b1d89fc31154adf52-recommend.result.json": "a854eb947b0e1d9b3ac8886ef923e41d703c6ead201c25607a850b6ef02cd72b",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0683ad0c3bc98455580f5c7c50c30cb3dea224972994df1b1d89fc31154adf52-recommend.response.json": "6518fbdbe316681c625360a643c0b93c64eb6623f13fed83437c79bc6e84cbed",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/230d3265baf19f077bcf566060fc3730c5f6ff8cdce1e94f664bd9b5fe8dea63-evaluate.plan.json": "620856c1620a8578cd8b50feafdcc307da72332a294eba75f442a47d50c244e7",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/230d3265baf19f077bcf566060fc3730c5f6ff8cdce1e94f664bd9b5fe8dea63-evaluate.events.jsonl": "f733f3f290551031bd5c54fa38040944348d0904c17f7bb9bc40da91985aede8",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/230d3265baf19f077bcf566060fc3730c5f6ff8cdce1e94f664bd9b5fe8dea63-evaluate.stderr.log": "da2d8e4a2019f58fe2f5695c71af98e8d731f60da86c89274e0530d0332a5fe4",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/230d3265baf19f077bcf566060fc3730c5f6ff8cdce1e94f664bd9b5fe8dea63-evaluate.result.json": "7b98289c2ad670b4595eaecad205464a384c5547b8982511e5f8dee2f9f24e25",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/230d3265baf19f077bcf566060fc3730c5f6ff8cdce1e94f664bd9b5fe8dea63-evaluate.response.json": "8a6b5ecbf6c37be8ab92af8fe42414e11cb9e0ff77cb2f890b96b88220ce9e6e",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/004ac8695ef98d556ed52ada4e5507bd9a8eead237704880e8daaacc516993cc-evaluate.plan.json": "85eb9532b2076e4ce25fcc98f72a76bcc9f6fb1bd3f81267f1e62d5ecc62ddf3",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/004ac8695ef98d556ed52ada4e5507bd9a8eead237704880e8daaacc516993cc-evaluate.events.jsonl": "00dfd42c656e91a15e2923156728ba524b2ed00dc8f02d121113e5e3f41f1b7c",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/004ac8695ef98d556ed52ada4e5507bd9a8eead237704880e8daaacc516993cc-evaluate.stderr.log": "3027e96157fa083718e318619a431c1f1f8ccf62c025c3a4c7b2fd3f196a6d14",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/004ac8695ef98d556ed52ada4e5507bd9a8eead237704880e8daaacc516993cc-evaluate.result.json": "9340dec637b01def4eaad41d92c7a08e32075684a8e1c7d5974f51676ff720e4",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/004ac8695ef98d556ed52ada4e5507bd9a8eead237704880e8daaacc516993cc-evaluate.response.json": "d8be1edca3e1b2d8b9835e14feb825022a20e491710075404ee0dbaf3dfbb5ac"
+    }
+  },
+  "usage": null,
+  "costUsd": null,
+  "providerCallsByAnalyzer": 0,
+  "exp03Complete": false
+}

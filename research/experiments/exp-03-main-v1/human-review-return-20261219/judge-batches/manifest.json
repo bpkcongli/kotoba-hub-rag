@@ -1,0 +1,188 @@
+{
+  "schemaVersion": "exp-03-judge-batch-plan-v1",
+  "recordedAt": "2026-12-18T23:39:47.744Z",
+  "authority": "EXPLICIT_USER_REQUEST_100_SESSIONS_NOW_REMAINING_100_PER_BATCH_ON_REQUEST",
+  "status": "QUEUED_NOT_AUTOMATICALLY_DISPATCHED",
+  "batchSize": 100,
+  "totalTasks": 2333,
+  "totalBatches": 24,
+  "sampledAuditTasks": 467,
+  "auditFirst": true,
+  "exportManifestPath": "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/export/manifest.json",
+  "exportManifestSha256": "84f6e272a4fe0b5cc98e772e388260596642c6699420197130c53f8836867fb8",
+  "batches": [
+    {
+      "batch": 1,
+      "file": "batch-01.json",
+      "sessions": 100,
+      "sampledAuditSessions": 100
+    },
+    {
+      "batch": 2,
+      "file": "batch-02.json",
+      "sessions": 100,
+      "sampledAuditSessions": 100
+    },
+    {
+      "batch": 3,
+      "file": "batch-03.json",
+      "sessions": 100,
+      "sampledAuditSessions": 100
+    },
+    {
+      "batch": 4,
+      "file": "batch-04.json",
+      "sessions": 100,
+      "sampledAuditSessions": 100
+    },
+    {
+      "batch": 5,
+      "file": "batch-05.json",
+      "sessions": 100,
+      "sampledAuditSessions": 67
+    },
+    {
+      "batch": 6,
+      "file": "batch-06.json",
+      "sessions": 100,
+      "sampledAuditSessions": 0
+    },
+    {
+      "batch": 7,
+      "file": "batch-07.json",
+      "sessions": 100,
+      "sampledAuditSessions": 0
+    },
+    {
+      "batch": 8,
+      "file": "batch-08.json",
+      "sessions": 100,
+      "sampledAuditSessions": 0
+    },
+    {
+      "batch": 9,
+      "file": "batch-09.json",
+      "sessions": 100,
+      "sampledAuditSessions": 0
+    },
+    {
+      "batch": 10,
+      "file": "batch-10.json",
+      "sessions": 100,
+      "sampledAuditSessions": 0
+    },
+    {
+      "batch": 11,
+      "file": "batch-11.json",
+      "sessions": 100,
+      "sampledAuditSessions": 0
+    },
+    {
+      "batch": 12,
+      "file": "batch-12.json",
+      "sessions": 100,
+      "sampledAuditSessions": 0
+    },
+    {
+      "batch": 13,
+      "file": "batch-13.json",
+      "sessions": 100,
+      "sampledAuditSessions": 0
+    },
+    {
+      "batch": 14,
+      "file": "batch-14.json",
+      "sessions": 100,
+      "sampledAuditSessions": 0
+    },
+    {
+      "batch": 15,
+      "file": "batch-15.json",
+      "sessions": 100,
+      "sampledAuditSessions": 0
+    },
+    {
+      "batch": 16,
+      "file": "batch-16.json",
+      "sessions": 100,
+      "sampledAuditSessions": 0
+    },
+    {
+      "batch": 17,
+      "file": "batch-17.json",
+      "sessions": 100,
+      "sampledAuditSessions": 0
+    },
+    {
+      "batch": 18,
+      "file": "batch-18.json",
+      "sessions": 100,
+      "sampledAuditSessions": 0
+    },
+    {
+      "batch": 19,
+      "file": "batch-19.json",
+      "sessions": 100,
+      "sampledAuditSessions": 0
+    },
+    {
+      "batch": 20,
+      "file": "batch-20.json",
+      "sessions": 100,
+      "sampledAuditSessions": 0
+    },
+    {
+      "batch": 21,
+      "file": "batch-21.json",
+      "sessions": 100,
+      "sampledAuditSessions": 0
+    },
+    {
+      "batch": 22,
+      "file": "batch-22.json",
+      "sessions": 100,
+      "sampledAuditSessions": 0
+    },
+    {
+      "batch": 23,
+      "file": "batch-23.json",
+      "sessions": 100,
+      "sampledAuditSessions": 0
+    },
+    {
+      "batch": 24,
+      "file": "batch-24.json",
+      "sessions": 33,
+      "sampledAuditSessions": 0
+    }
+  ],
+  "files": {
+    "batch-01.json": "fc372b840f1284f1aa78e02c957954fae271b13038012abbd080c5c3b7f806c7",
+    "batch-02.json": "036e0be089b8e230b635e12e3fc3723d64412bafb7203587b27960a11ff71a61",
+    "batch-03.json": "81ed00043094408e205846b5f3b8fef76f8207bc220d9ee3bfabf0b25179f859",
+    "batch-04.json": "34a18fe17597559facb1b0fd68350bbef817c93cb06dcae3524bdb9e64c87895",
+    "batch-05.json": "bbae2178d9e7372e6b786873d2f92675b8f6c84a97bf18a04bbb37d4570a44fa",
+    "batch-06.json": "6d95be73628e3e225925f26bcc313d39b26c747644a36e5ba86c568d15984756",
+    "batch-07.json": "53d11c7e165588ead34fe132a535b5902b30ae0830a57f696acc3d5e9ece48fa",
+    "batch-08.json": "55f7b74814d223df928467bf85b7289a7a7f84af36efaca6df091922eb7f1925",
+    "batch-09.json": "a0d308dd93f37c9c39070f08f84dd19998d5ad25078ef488ce04676784a9b997",
+    "batch-10.json": "0e0103c6af0f38bfbcd7b18bc69a45067e589390e9eafd53b0e45add81cae478",
+    "batch-11.json": "dfcba645067e8d04e63ded7130ac25626d6c90d551adb01ae61361ea381d27f1",
+    "batch-12.json": "61f4c52d6119f7c37e0cdce4bcabe927345a1d7d950e793c6c4d42468b19a43c",
+    "batch-13.json": "c6b34bb58896ec6d2e9c180d67b2694c9451fa4e918aad1ae80e3762a73509c8",
+    "batch-14.json": "fd03754e95f2de75c826fc0a983b2e1679f863c7a2a31d9145ad5c7584c196ad",
+    "batch-15.json": "52a4d9750a341710c357580296b84f4a575035033ba1f8ff9b8cd39f8f926815",
+    "batch-16.json": "539c50ec8b45f145527c484ddf725f077ad0ade00ff71da8bffa3c2b9cdd2b9a",
+    "batch-17.json": "e73a85158b27f7dc100241026d774a7b6cbadd31f3e8eb7fb009a4fa14050549",
+    "batch-18.json": "dc6179c50150ed83c1754ed6895a578c9e3216e7914ad02613ea6cf59188f809",
+    "batch-19.json": "ab9b234b9df971c50b42daf5bfbda73e023b6f50f2cc541bac42d244706612f5",
+    "batch-20.json": "da50d9ba91709e3f20671f9eef6230c83e31a8d206498b8ea3e976d5d3098d5c",
+    "batch-21.json": "b7c74bf75942c55f002f2cdf691fab923e99c52bf44426ef651436982ce7f3f8",
+    "batch-22.json": "2c1c4014df36743eaef066c956c55fca853563b1f701bef6dfc87d7ce8781008",
+    "batch-23.json": "93255e3de30c71ca500d260e258726dd3c485b78b5d7ef7822f15bcf5652feb2",
+    "batch-24.json": "cd4bd7079d01edca622f7786aa553ea2cb94c519b245abd2b5c87f5812b5ff31"
+  },
+  "futureDispatchAuthorizedByPlanAlone": false,
+  "operatorRetries": 0,
+  "purchasedJudgeCreditsAllowed": false
+}

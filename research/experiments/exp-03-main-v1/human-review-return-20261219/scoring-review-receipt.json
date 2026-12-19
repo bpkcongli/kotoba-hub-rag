@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "exp-03-scoring-review-receipt-v1",
+  "recordedAt": "2026-12-18T23:54:31.312515+00:00",
+  "reviewer": "code-reviewer /root/review_exp03_scoring",
+  "independentHumanValidation": false,
+  "scope": [
+    "run-batch dispatch",
+    "attempt inventory and orphan handling",
+    "checkpoint/result/request/prompt bindings",
+    "partial audit gates and score-source policy",
+    "retirement of legacy collect importer"
+  ],
+  "access": "READ_ONLY_NO_INFERENCE",
+  "initialFindings": [
+    {
+      "severity": "P1",
+      "issue": "Result/log without checkpoint could be redispatched",
+      "resolution": "All-attempt inventory guard and awaited exclusive log opens before spawn"
+    },
+    {
+      "severity": "P2",
+      "issue": "Analyzer ignored orphan/foreign artifacts and omitted checkpoint binding",
+      "resolution": "Inventory/state checks and checkpoint/result binding, hashes for terminal artifacts"
+    },
+    {
+      "severity": "P2",
+      "issue": "Legacy collect bypassed hardened analyzer",
+      "resolution": "collect action and branch removed; main import through audit only"
+    }
+  ],
+  "finalOpenFindings": [],
+  "verificationLimits": "Targeted code review; reviewer did not rerun inference or tests in final pass. Not a human semantic rating."
+}

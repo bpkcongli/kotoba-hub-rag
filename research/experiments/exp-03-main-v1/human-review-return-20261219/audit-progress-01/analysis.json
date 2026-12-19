@@ -1,0 +1,580 @@
+{
+  "schemaVersion": "exp-03-main-judge-audit-v1",
+  "recordedAt": "2026-12-18T23:25:55.909Z",
+  "status": "MAIN_AUDIT_INCOMPLETE",
+  "primaryAnalysisVersion": "exp-03-amended-primary-v1",
+  "humanFrozenAt": "2026-12-18T23:16:25.268014+00:00",
+  "humanRaterId": "ADR",
+  "independentHumanBlindingClaimed": false,
+  "auditComplete": false,
+  "scheduledMainChildren": 2400,
+  "sampledChildren": 480,
+  "recordedSessions": 13,
+  "statuses": {
+    "NOT_EXECUTED": 2317,
+    "OUTPUT_UNAVAILABLE": 67,
+    "SCORED": 13,
+    "IN_FLIGHT_OR_UNRESOLVED_CHECKPOINT": 3
+  },
+  "sampleTerminalChildren": 26,
+  "sampleStatusCounts": {
+    "NOT_EXECUTED": 451,
+    "OUTPUT_UNAVAILABLE": 13,
+    "SCORED": 13,
+    "IN_FLIGHT_OR_UNRESOLVED_CHECKPOINT": 3
+  },
+  "groups": [
+    {
+      "operation": "generate",
+      "component": "faithfulness",
+      "pilotICC": 0.8589010227075748,
+      "source": "JUDGE_V2_WITH_MAIN_AUDIT",
+      "mainAuditComplete": false,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 572,
+        "covered": 114,
+        "complete": false
+      },
+      "decision": {
+        "source": "PENDING_MAIN_AUDIT",
+        "reason": "AUDIT_NOT_COMPLETE"
+      }
+    },
+    {
+      "operation": "generate",
+      "component": "answer_correctness",
+      "pilotICC": 0.8076923076923076,
+      "source": "JUDGE_V2_WITH_MAIN_AUDIT",
+      "mainAuditComplete": false,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 572,
+        "covered": 114,
+        "complete": false
+      },
+      "decision": {
+        "source": "PENDING_MAIN_AUDIT",
+        "reason": "AUDIT_NOT_COMPLETE"
+      }
+    },
+    {
+      "operation": "generate",
+      "component": "target_skill_adherence",
+      "pilotICC": 0.5876288659793814,
+      "source": "MANUAL_ALL_OR_NE",
+      "mainAuditComplete": false,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 572,
+        "covered": 114,
+        "complete": false
+      },
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "generate",
+      "component": "difficulty_fit",
+      "pilotICC": 0.6,
+      "source": "MANUAL_ALL_OR_NE",
+      "mainAuditComplete": false,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 572,
+        "covered": 114,
+        "complete": false
+      },
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "generate",
+      "component": "response_relevancy",
+      "pilotICC": -9.714451465470112e-17,
+      "source": "MANUAL_ALL_OR_NE",
+      "mainAuditComplete": false,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 572,
+        "covered": 114,
+        "complete": false
+      },
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "generate",
+      "component": "profile_alignment",
+      "pilotICC": 0.361702127659575,
+      "source": "MANUAL_ALL_OR_NE",
+      "mainAuditComplete": false,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 572,
+        "covered": 114,
+        "complete": false
+      },
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "generate",
+      "component": "syllabus_compliance",
+      "pilotICC": -1.4571677198205177e-16,
+      "source": "MANUAL_ALL_OR_NE",
+      "mainAuditComplete": false,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 572,
+        "covered": 114,
+        "complete": false
+      },
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "evaluate",
+      "component": "faithfulness",
+      "pilotICC": 0.5014603457092769,
+      "source": "MANUAL_ALL_OR_NE",
+      "mainAuditComplete": false,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 561,
+        "covered": 113,
+        "complete": false
+      },
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "evaluate",
+      "component": "answer_correctness",
+      "pilotICC": null,
+      "source": "MANUAL_ALL_OR_NE",
+      "mainAuditComplete": false,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 561,
+        "covered": 113,
+        "complete": false
+      },
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "evaluate",
+      "component": "target_skill_adherence",
+      "pilotICC": null,
+      "source": "MANUAL_ALL_OR_NE",
+      "mainAuditComplete": false,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 561,
+        "covered": 113,
+        "complete": false
+      },
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "evaluate",
+      "component": "difficulty_fit",
+      "pilotICC": null,
+      "source": "MANUAL_ALL_OR_NE",
+      "mainAuditComplete": false,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 561,
+        "covered": 113,
+        "complete": false
+      },
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "evaluate",
+      "component": "response_relevancy",
+      "pilotICC": null,
+      "source": "MANUAL_ALL_OR_NE",
+      "mainAuditComplete": false,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 561,
+        "covered": 113,
+        "complete": false
+      },
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "evaluate",
+      "component": "profile_alignment",
+      "pilotICC": null,
+      "source": "MANUAL_ALL_OR_NE",
+      "mainAuditComplete": false,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 561,
+        "covered": 113,
+        "complete": false
+      },
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "evaluate",
+      "component": "syllabus_compliance",
+      "pilotICC": null,
+      "source": "MANUAL_ALL_OR_NE",
+      "mainAuditComplete": false,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 561,
+        "covered": 113,
+        "complete": false
+      },
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "normalize",
+      "component": "faithfulness",
+      "pilotICC": 0.8275862068965516,
+      "source": "JUDGE_V2_WITH_MAIN_AUDIT",
+      "mainAuditComplete": false,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 600,
+        "covered": 120,
+        "complete": false
+      },
+      "decision": {
+        "source": "PENDING_MAIN_AUDIT",
+        "reason": "AUDIT_NOT_COMPLETE"
+      }
+    },
+    {
+      "operation": "normalize",
+      "component": "answer_correctness",
+      "pilotICC": 0.9364548494983277,
+      "source": "JUDGE_V2_WITH_MAIN_AUDIT",
+      "mainAuditComplete": false,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 600,
+        "covered": 120,
+        "complete": false
+      },
+      "decision": {
+        "source": "PENDING_MAIN_AUDIT",
+        "reason": "AUDIT_NOT_COMPLETE"
+      }
+    },
+    {
+      "operation": "normalize",
+      "component": "target_skill_adherence",
+      "pilotICC": 1,
+      "source": "JUDGE_V2_WITH_MAIN_AUDIT",
+      "mainAuditComplete": false,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 600,
+        "covered": 120,
+        "complete": false
+      },
+      "decision": {
+        "source": "PENDING_MAIN_AUDIT",
+        "reason": "AUDIT_NOT_COMPLETE"
+      }
+    },
+    {
+      "operation": "normalize",
+      "component": "difficulty_fit",
+      "pilotICC": null,
+      "source": "NOT_APPLICABLE",
+      "mainAuditComplete": false,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 600,
+        "covered": 120,
+        "complete": false
+      },
+      "decision": {
+        "source": "NOT_APPLICABLE",
+        "reason": "FROZEN_NOT_APPLICABLE"
+      }
+    },
+    {
+      "operation": "normalize",
+      "component": "response_relevancy",
+      "pilotICC": 0.7912087912087914,
+      "source": "JUDGE_V2_WITH_MAIN_AUDIT",
+      "mainAuditComplete": false,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 600,
+        "covered": 120,
+        "complete": false
+      },
+      "decision": {
+        "source": "PENDING_MAIN_AUDIT",
+        "reason": "AUDIT_NOT_COMPLETE"
+      }
+    },
+    {
+      "operation": "normalize",
+      "component": "profile_alignment",
+      "pilotICC": 1,
+      "source": "JUDGE_V2_WITH_MAIN_AUDIT",
+      "mainAuditComplete": false,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 600,
+        "covered": 120,
+        "complete": false
+      },
+      "decision": {
+        "source": "PENDING_MAIN_AUDIT",
+        "reason": "AUDIT_NOT_COMPLETE"
+      }
+    },
+    {
+      "operation": "normalize",
+      "component": "syllabus_compliance",
+      "pilotICC": null,
+      "source": "MANUAL_ALL_OR_NE",
+      "mainAuditComplete": false,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 600,
+        "covered": 120,
+        "complete": false
+      },
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "recommend",
+      "component": "faithfulness",
+      "pilotICC": 1,
+      "source": "JUDGE_V2_WITH_MAIN_AUDIT",
+      "mainAuditComplete": false,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 600,
+        "covered": 120,
+        "complete": false
+      },
+      "decision": {
+        "source": "PENDING_MAIN_AUDIT",
+        "reason": "AUDIT_NOT_COMPLETE"
+      }
+    },
+    {
+      "operation": "recommend",
+      "component": "answer_correctness",
+      "pilotICC": null,
+      "source": "MANUAL_ALL_OR_NE",
+      "mainAuditComplete": false,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 600,
+        "covered": 120,
+        "complete": false
+      },
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "recommend",
+      "component": "target_skill_adherence",
+      "pilotICC": null,
+      "source": "MANUAL_ALL_OR_NE",
+      "mainAuditComplete": false,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 600,
+        "covered": 120,
+        "complete": false
+      },
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "recommend",
+      "component": "difficulty_fit",
+      "pilotICC": 1,
+      "source": "JUDGE_V2_WITH_MAIN_AUDIT",
+      "mainAuditComplete": false,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 600,
+        "covered": 120,
+        "complete": false
+      },
+      "decision": {
+        "source": "PENDING_MAIN_AUDIT",
+        "reason": "AUDIT_NOT_COMPLETE"
+      }
+    },
+    {
+      "operation": "recommend",
+      "component": "response_relevancy",
+      "pilotICC": null,
+      "source": "MANUAL_ALL_OR_NE",
+      "mainAuditComplete": false,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 600,
+        "covered": 120,
+        "complete": false
+      },
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "recommend",
+      "component": "profile_alignment",
+      "pilotICC": null,
+      "source": "MANUAL_ALL_OR_NE",
+      "mainAuditComplete": false,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 600,
+        "covered": 120,
+        "complete": false
+      },
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "recommend",
+      "component": "syllabus_compliance",
+      "pilotICC": null,
+      "source": "MANUAL_ALL_OR_NE",
+      "mainAuditComplete": false,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 600,
+        "covered": 120,
+        "complete": false
+      },
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    }
+  ],
+  "compositeDecisions": {
+    "Q4": {
+      "source": "PENDING_MAIN_AUDIT",
+      "reason": "AUDIT_NOT_COMPLETE"
+    },
+    "Q3_ONBOARDING": {
+      "source": "PENDING_MAIN_AUDIT",
+      "reason": "AUDIT_NOT_COMPLETE"
+    }
+  },
+  "Q4": null,
+  "Q3_ONBOARDING": null,
+  "instrumentAnalysis": null,
+  "bindings": {
+    "humanFreezeSha256": "2c58c8cbad0607368c7f608347e6e21b9193f3b71ff49aa7bde50d46034c242f",
+    "exportManifestSha256": "84f6e272a4fe0b5cc98e772e388260596642c6699420197130c53f8836867fb8",
+    "privateMappingSha256": "2677861228954f72677e5c8df3e28e2737fd7c44960490d0f9b1db3d01107d2b",
+    "sessionFiles": {
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/03fcbcb62a061fa2a685b722e33de0f6a23a0acca80edd9c67652ad0cbecf7df-normalize.events.jsonl": "c8fd95bd93935743adee0e3d25a6199e55fbe261938a609db30081535acedb7e",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/03fcbcb62a061fa2a685b722e33de0f6a23a0acca80edd9c67652ad0cbecf7df-normalize.stderr.log": "d1f20b7dc5276d8ce165f555b0feeb41881527d6e389817a7fc158fa2fb5ff1e",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/03fcbcb62a061fa2a685b722e33de0f6a23a0acca80edd9c67652ad0cbecf7df-normalize.result.json": "64b55127becf29c69864e2fbf8cc2c7458e238592d0a57c2f931b2e045524b50",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/03fcbcb62a061fa2a685b722e33de0f6a23a0acca80edd9c67652ad0cbecf7df-normalize.response.json": "e4dfbc8c2120eb70807471740881bfa2fe176dcb2af49ec7531f35604a68ca64",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/03fcbcb62a061fa2a685b722e33de0f6a23a0acca80edd9c67652ad0cbecf7df-recommend.events.jsonl": "312743792b96aaccb83c2e00953305e4af82890f24ec7ea00e099471277dc9cd",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/03fcbcb62a061fa2a685b722e33de0f6a23a0acca80edd9c67652ad0cbecf7df-recommend.stderr.log": "cae92e8880ebbe1cd680bc34a864e89288dbc4295c23c368b02ab987da4ebe23",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/03fcbcb62a061fa2a685b722e33de0f6a23a0acca80edd9c67652ad0cbecf7df-recommend.result.json": "01faa8027e429df1504081ab1dcc0093a01fafd2a6ce8605f5cf347842b3b94f",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/03fcbcb62a061fa2a685b722e33de0f6a23a0acca80edd9c67652ad0cbecf7df-recommend.response.json": "b1a81f714a5f3fc229773a282d94c800b9a4ba21dfbdff4bf05009c1947b7eb5",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/073a8d04b0612b77e28365240f8642dedadd12b74f3a41b49049a900a379b18c-evaluate.events.jsonl": "15b0babb1b93192dee8da7c9ded0553bf51c296128497898486be37f8fa1eadc",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/073a8d04b0612b77e28365240f8642dedadd12b74f3a41b49049a900a379b18c-evaluate.stderr.log": "a8b8f41afa86e4e4eeb8d12c29a54d187fa4d8428593e0e569457e6e4b66f552",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/073a8d04b0612b77e28365240f8642dedadd12b74f3a41b49049a900a379b18c-evaluate.result.json": "1c1d7ad864cc722a8cb8089e2ca388798fcc8b3b87ce5c8fca5235897e6c1f59",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/073a8d04b0612b77e28365240f8642dedadd12b74f3a41b49049a900a379b18c-evaluate.response.json": "14b6896c0017440a2f99e4b8ec874847b538bb1705849b3cb27485f6d26322a2",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/022cfbc84bec8def82c7548b28ef2b99c736884c7caab1bb25539fc0a1647f1f-generate.events.jsonl": "b0c40ffe39ea4f6bbebc3a736810515d1cf8af939faf3128b6243b7506aee4b1",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/022cfbc84bec8def82c7548b28ef2b99c736884c7caab1bb25539fc0a1647f1f-generate.stderr.log": "9dcc476311c86893f087719d2cca6784d4875c59433366a4214da852d77c6d89",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/022cfbc84bec8def82c7548b28ef2b99c736884c7caab1bb25539fc0a1647f1f-generate.result.json": "479a914f58481f5b29f5c1fffc5ade7acb908711e4dbd36ff7c7a72673b96196",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/022cfbc84bec8def82c7548b28ef2b99c736884c7caab1bb25539fc0a1647f1f-generate.response.json": "77957454e5e55887f58a3fadc6ca7f46dfb2264bfe5a8843630b0c152187c75b",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0747c024426dcfbbc72b4e7401f03f8ba60a9990eaad9b107300b3cf3d858b40-evaluate.events.jsonl": "d50b67d4219866cdebe3a44b5985dd336a53c40722ecf96d6ca7b4f716ab7997",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0747c024426dcfbbc72b4e7401f03f8ba60a9990eaad9b107300b3cf3d858b40-evaluate.stderr.log": "e67980d78024eab45d1116dbeb02114f80ad827c94ce17d65777b86d06ec129b",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0747c024426dcfbbc72b4e7401f03f8ba60a9990eaad9b107300b3cf3d858b40-evaluate.result.json": "06dc3ed5813db696d499a7a16b2d21cd41272a3116adef93dfe5f374680bb330",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0747c024426dcfbbc72b4e7401f03f8ba60a9990eaad9b107300b3cf3d858b40-evaluate.response.json": "6af70cb029ad3bceccaef9dc7adc5eb160d24483f7d7cfbc6988f9f58abebf30",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/008ccc09b2070675703ad2ff798d7268140742b9d980b7c745e20f1a515243a6-normalize.events.jsonl": "3592f5e5953bb60767d81a50dfde85e2666ff74eb843a9315c240bbe55c8e681",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/008ccc09b2070675703ad2ff798d7268140742b9d980b7c745e20f1a515243a6-normalize.stderr.log": "5dcc888864fe4a547ee3b480cab174aa1bd76c3de279e9347c73cd7aab4164eb",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/008ccc09b2070675703ad2ff798d7268140742b9d980b7c745e20f1a515243a6-normalize.result.json": "1068575a09c646d846ebd54ff2be77900a10c1cd5e6bc8c0fdb6bcc7b3476375",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/008ccc09b2070675703ad2ff798d7268140742b9d980b7c745e20f1a515243a6-normalize.response.json": "eb2fbb97ee8cffd50d4e6266ae5a99561693a8141cdf207fb0ed939a5d4d0a2d",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/008ccc09b2070675703ad2ff798d7268140742b9d980b7c745e20f1a515243a6-recommend.events.jsonl": "b97dc6acb4f4cb5aead0e562b4ee4a7d2ab0fbd9f59827641083241c77c41438",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/008ccc09b2070675703ad2ff798d7268140742b9d980b7c745e20f1a515243a6-recommend.stderr.log": "a3566014d50b0345c1b6be0fde6653095f37000ef1f14a4d7d009650bccf57e8",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/008ccc09b2070675703ad2ff798d7268140742b9d980b7c745e20f1a515243a6-recommend.result.json": "f7dc8726e9fb34932ce6a5656909da605556bb9b4ba5fb9545a772bac40b7dfe",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/008ccc09b2070675703ad2ff798d7268140742b9d980b7c745e20f1a515243a6-recommend.response.json": "a027979fc62dd246a6988c48eb9297e79714cefdf98f3a8eaae27211b8cd9779",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/058732b34e75f0ca85ee920963456395016613617d9769651266cbd77a5f9022-generate.events.jsonl": "4b9a8e5a37d4f3ea324fc0ccedb8f2e3a5ef311d6f08c6d43da8f005d96b01aa",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/058732b34e75f0ca85ee920963456395016613617d9769651266cbd77a5f9022-generate.stderr.log": "1c7dbdf50aae7b2f8675d4c6ee7165eb57b14ac74f94aea346dd5ce9821b524f",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/058732b34e75f0ca85ee920963456395016613617d9769651266cbd77a5f9022-generate.result.json": "c9176add6b0c37c45dec4d05cc0067ad662df0bdf4b14be83747bf037f4ed0f2",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/058732b34e75f0ca85ee920963456395016613617d9769651266cbd77a5f9022-generate.response.json": "d76f599bc0d9c5ea5113eae352f913fe9efea3a7547c213090ba0058fc9951b3",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/068a9adb248679855874efe6844f5c37c04d4c8a05da1fe1f35d9f6ecb3a5947-evaluate.events.jsonl": "10d1188150803d7bf1699188f77d31137633979c85368aebda8fe2ca3bf29849",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/068a9adb248679855874efe6844f5c37c04d4c8a05da1fe1f35d9f6ecb3a5947-evaluate.stderr.log": "df3f70e5e27daa731ef194e37ce9c3e25875c5ee7ebe0e87a3944d81a4095b9b",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/068a9adb248679855874efe6844f5c37c04d4c8a05da1fe1f35d9f6ecb3a5947-evaluate.result.json": "f80bf2d33c9ce2e72444ff2e35b2ebde746cc5514adf4a978c191ab7629408b6",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/068a9adb248679855874efe6844f5c37c04d4c8a05da1fe1f35d9f6ecb3a5947-evaluate.response.json": "7a2127f9ee471b332b6f7cdbcb0c6f1405af0863ad9a4115b212abea4585fa43",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0182f197a5bf4788d5c33b21c8449812dbc2453385dafaff47ebc7ad4b102c42-generate.events.jsonl": "44b6b83e2277944b8dcdfb2b37c1555feaa50f39e54fa41e1d68479337a5f4f0",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0182f197a5bf4788d5c33b21c8449812dbc2453385dafaff47ebc7ad4b102c42-generate.stderr.log": "c2aac897f3ca340d3466ac77b0420076f9079212cd7b82eaaa1f89b08cf1450c",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0182f197a5bf4788d5c33b21c8449812dbc2453385dafaff47ebc7ad4b102c42-generate.result.json": "d3397c77b7d92d4cfe02ca29ca3b80e05651a47dfb31f5a5f66fc1d6f9fab3fa",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0182f197a5bf4788d5c33b21c8449812dbc2453385dafaff47ebc7ad4b102c42-generate.response.json": "2fad884bb04ce082ff3173c5e302b5d1bbd8f19954c6bb4855be1778f839bbc9",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0683ad0c3bc98455580f5c7c50c30cb3dea224972994df1b1d89fc31154adf52-normalize.events.jsonl": "d6b4e9812b96e9dfc57e0e3d58097d13609aa258d39fb34f44073d4374f17fe2",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0683ad0c3bc98455580f5c7c50c30cb3dea224972994df1b1d89fc31154adf52-normalize.stderr.log": "691d86078f39971a6aa31696eefeef9544a9c477e3e77f34eced6988913f8add",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0683ad0c3bc98455580f5c7c50c30cb3dea224972994df1b1d89fc31154adf52-normalize.result.json": "2abdf1d7c2a76482950f6cf21a0af2bedfb97f449b6effd4ae293f99b05e31f9",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0683ad0c3bc98455580f5c7c50c30cb3dea224972994df1b1d89fc31154adf52-normalize.response.json": "90aaa6538091ce1f56c151e443d6f4f5130a3d57047031b7a2c1e9fffde568c4",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0683ad0c3bc98455580f5c7c50c30cb3dea224972994df1b1d89fc31154adf52-recommend.events.jsonl": "bddaaa8fa82fc6bece9b3d8960236b2c9648e88d1c982ee8419ff38b411d6263",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0683ad0c3bc98455580f5c7c50c30cb3dea224972994df1b1d89fc31154adf52-recommend.stderr.log": "912dbaf48f4c58f2c4804d51c76e2ad5614888ebc019085db2d32694f12cd90d",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0683ad0c3bc98455580f5c7c50c30cb3dea224972994df1b1d89fc31154adf52-recommend.result.json": "a854eb947b0e1d9b3ac8886ef923e41d703c6ead201c25607a850b6ef02cd72b",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/0683ad0c3bc98455580f5c7c50c30cb3dea224972994df1b1d89fc31154adf52-recommend.response.json": "6518fbdbe316681c625360a643c0b93c64eb6623f13fed83437c79bc6e84cbed",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/004ac8695ef98d556ed52ada4e5507bd9a8eead237704880e8daaacc516993cc-evaluate.events.jsonl": "00dfd42c656e91a15e2923156728ba524b2ed00dc8f02d121113e5e3f41f1b7c",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/004ac8695ef98d556ed52ada4e5507bd9a8eead237704880e8daaacc516993cc-evaluate.stderr.log": "3027e96157fa083718e318619a431c1f1f8ccf62c025c3a4c7b2fd3f196a6d14",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/004ac8695ef98d556ed52ada4e5507bd9a8eead237704880e8daaacc516993cc-evaluate.result.json": "9340dec637b01def4eaad41d92c7a08e32075684a8e1c7d5974f51676ff720e4",
+      "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/004ac8695ef98d556ed52ada4e5507bd9a8eead237704880e8daaacc516993cc-evaluate.response.json": "d8be1edca3e1b2d8b9835e14feb825022a20e491710075404ee0dbaf3dfbb5ac"
+    }
+  },
+  "usage": null,
+  "costUsd": null,
+  "providerCallsByAnalyzer": 0,
+  "exp03Complete": false
+}

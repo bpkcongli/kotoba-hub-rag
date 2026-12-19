@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "exp-03-judge-failure-reconciliation-v1",
+  "recordedAt": "2026-12-18T23:40:24.826313+00:00",
+  "exportManifestSha256": "84f6e272a4fe0b5cc98e772e388260596642c6699420197130c53f8836867fb8",
+  "terminalFailures": {
+    "207e0639ac4af7ead6b2800eb8333336469a54b77520f051dc793cada79cd31a-evaluate": "f9054838cb4a7a42450de097828f2e1d1c686635e6798979bea6a193168e6dab"
+  },
+  "classification": "INVALID_RESPONSE_TASK_ID_TRUNCATED",
+  "expectedTaskId": "207e0639ac4af7ead6b2800eb8333336469a54b77520f051dc793cada79cd31a-evaluate",
+  "actualTaskId": "207e0639ac4af7ead6b280eb8333336469a54b77520f051dc793cada79cd31a-evaluate",
+  "disposition": "RETAIN_FAILED_NO_SEMANTIC_SCORES",
+  "retryAuthorized": false,
+  "continueUnattemptedOnly": true,
+  "continuationAuthority": "USER_REQUEST_UP_TO_100_SESSIONS_TOTAL",
+  "currentTerminalSessions": 57,
+  "remainingUnattemptedInBatch01": 43,
+  "originalResponseModified": false
+}

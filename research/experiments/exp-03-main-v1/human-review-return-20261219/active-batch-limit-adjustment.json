@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "exp-03-active-batch-limit-adjustment-v1",
+  "recordedAt": "2026-12-18T23:33:57.526Z",
+  "pid": 805349,
+  "authority": "EXPLICIT_USER_REQUEST_STOP_AT_100_TOTAL_JUDGE_SESSIONS",
+  "previousCompletedStandaloneSessions": 1,
+  "activeInvocationOriginalLimit": 466,
+  "activeInvocationAdjustedLimit": 99,
+  "totalSessionLimit": 100,
+  "adjustment": {
+    "before": 466,
+    "after": 99,
+    "cursor": 48,
+    "stopped": false
+  },
+  "method": "NODE_DEBUGGER_SCHEDULER_BOUNDARY_SELECTED_ARRAY_LENGTH_ONLY",
+  "sourceFileModified": false,
+  "schedulerScriptSha256": "d76bd4ef0f3ad1c979b5af5777ddd60048c6b52fecf836f9f0a9c131917f782c",
+  "modelSessionsInterrupted": false,
+  "ratingOrPacketModified": false
+}

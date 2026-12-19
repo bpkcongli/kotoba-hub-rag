@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "exp-03-human-attestation-v1",
+  "recordedAt": "2026-12-18T23:15:45.237697+00:00",
+  "source": "EXPLICIT_USER_REPLY_IN_CHAT",
+  "statementVerbatim": "(1) ADR, (2) 2026-12-19T06:00:00+07:00, (3) Belum, (4) Belum, (5) Belum ada",
+  "rater": {
+    "humanRaterId": "ADR",
+    "completedAt": "2026-12-19T06:00:00+07:00",
+    "mainJudgeResultsSeen": false,
+    "modeOrRunArtifactsSeen": false,
+    "exposureStatement": "Penilai menyatakan belum melihat hasil judge eksperimen utama maupun identitas mode atau artefak run sebelum/selama penilaian; paparan lain: belum ada.",
+    "priorPilotJudgeExposure": "Pernyataan penilai pada 19 Desember 2026: Belum ada."
+  },
+  "historicalExposureDiscrepancy": {
+    "source": "docs/research/EXP-02-final-decisions.md",
+    "historicalStatement": "Paparan penilai terhadap skor judge v1 tetap membatasi generalisasi/independensi validasi.",
+    "resolution": "LATEST_SELF_REPORT_PRESERVED_WITH_HISTORICAL_LIMITATION_NO_INDEPENDENT_BLINDING_CLAIM"
+  }
+}
