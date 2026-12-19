@@ -1,0 +1,284 @@
+{
+  "schemaVersion": "exp-03-judge-queue-state-v1",
+  "recordedAt": "2026-12-19T12:29:11.872522+00:00",
+  "batchManifestSha256": "ff50efd3c505ad65c7b4aedd7cb2cfdbf551af6e8214d50efa7502f5754b810a",
+  "completedBatches": 7,
+  "completedSessions": 700,
+  "strictValidResponses": 697,
+  "failedResponses": 3,
+  "remainingSessions": 1633,
+  "remainingBatches": 17,
+  "nextBatch": 8,
+  "automaticDispatch": false,
+  "executionTrigger": "EXPLICIT_USER_CONTINUE_REQUEST",
+  "reconciliationPath": "research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batch-07-orbit-20261219/failure-reconciliation-02.json",
+  "batches": [
+    {
+      "batch": 1,
+      "file": "batch-01.json",
+      "sessions": 100,
+      "sampledAuditSessions": 100,
+      "status": "TERMINAL_WITH_ONE_RETAINED_FAILURE"
+    },
+    {
+      "batch": 2,
+      "file": "batch-02.json",
+      "sessions": 100,
+      "sampledAuditSessions": 100,
+      "status": "TERMINAL_WITH_ONE_RETAINED_FAILURE_MIXED_PROVIDER_COHORTS",
+      "terminalSessions": 100,
+      "strictValidResponses": 99,
+      "failedResponses": 1,
+      "notExecutedSessions": 0,
+      "unknownSessions": 0,
+      "inFlightSessions": 0,
+      "judgeCohorts": {
+        "exp-03-judge-chatgpt-login-v1": 92,
+        "exp-03-judge-orbit-v1": 8
+      }
+    },
+    {
+      "batch": 3,
+      "file": "batch-03.json",
+      "sessions": 100,
+      "sampledAuditSessions": 100,
+      "status": "TERMINAL_ALL_VALID_AFTER_EXPLICIT_MANUAL_RECOVERY",
+      "terminalSessions": 100,
+      "strictValidResponses": 100,
+      "failedResponses": 0,
+      "notExecutedSessions": 0,
+      "unknownSessions": 0,
+      "inFlightSessions": 0,
+      "judgeCohorts": {
+        "exp-03-judge-orbit-v1": 100
+      },
+      "actualSessionAttempts": 103,
+      "preservedHistoricalFailedAttempts": 3,
+      "manualRetries": 3
+    },
+    {
+      "batch": 4,
+      "file": "batch-04.json",
+      "sessions": 100,
+      "sampledAuditSessions": 100,
+      "status": "COMPLETED_WITH_RETAINED_FAILURE",
+      "terminalSessions": 100,
+      "strictValidResponses": 99,
+      "failedResponses": 1,
+      "notExecutedSessions": 0,
+      "unknownSessions": 0,
+      "inFlightSessions": 0,
+      "actualSessionAttempts": 100,
+      "judgeCohorts": {
+        "exp-03-judge-orbit-v1": 100
+      }
+    },
+    {
+      "batch": 5,
+      "file": "batch-05.json",
+      "sessions": 100,
+      "sampledAuditSessions": 67,
+      "status": "TERMINAL_ALL_VALID_AFTER_EXPLICIT_MANUAL_RECOVERY",
+      "terminalSessions": 100,
+      "strictValidResponses": 100,
+      "failedResponses": 0,
+      "notExecutedSessions": 0,
+      "unknownSessions": 0,
+      "inFlightSessions": 0,
+      "actualSessionAttempts": 106,
+      "judgeCohorts": {
+        "exp-03-judge-orbit-v1": 100
+      },
+      "preservedHistoricalFailedAttempts": 6,
+      "manualRetries": 6
+    },
+    {
+      "batch": 6,
+      "file": "batch-06.json",
+      "sessions": 100,
+      "sampledAuditSessions": 0,
+      "status": "COMPLETED",
+      "terminalSessions": 100,
+      "strictValidResponses": 100,
+      "failedResponses": 0,
+      "notExecutedSessions": 0,
+      "unknownSessions": 0,
+      "inFlightSessions": 0,
+      "actualSessionAttempts": 100,
+      "judgeCohorts": {
+        "exp-03-judge-orbit-v1": 100
+      }
+    },
+    {
+      "batch": 7,
+      "file": "batch-07.json",
+      "sessions": 100,
+      "sampledAuditSessions": 0,
+      "status": "TERMINAL_ALL_VALID_AFTER_EXPLICIT_MANUAL_RECOVERY",
+      "terminalSessions": 100,
+      "strictValidResponses": 100,
+      "failedResponses": 0,
+      "notExecutedSessions": 0,
+      "unknownSessions": 0,
+      "inFlightSessions": 0,
+      "actualSessionAttempts": 102,
+      "judgeCohorts": {
+        "exp-03-judge-orbit-v1": 100
+      },
+      "preservedHistoricalFailedAttempts": 2,
+      "manualRetries": 2
+    },
+    {
+      "batch": 8,
+      "file": "batch-08.json",
+      "sessions": 100,
+      "sampledAuditSessions": 0,
+      "status": "WAIT_USER_CONTINUE"
+    },
+    {
+      "batch": 9,
+      "file": "batch-09.json",
+      "sessions": 100,
+      "sampledAuditSessions": 0,
+      "status": "WAIT_USER_CONTINUE"
+    },
+    {
+      "batch": 10,
+      "file": "batch-10.json",
+      "sessions": 100,
+      "sampledAuditSessions": 0,
+      "status": "WAIT_USER_CONTINUE"
+    },
+    {
+      "batch": 11,
+      "file": "batch-11.json",
+      "sessions": 100,
+      "sampledAuditSessions": 0,
+      "status": "WAIT_USER_CONTINUE"
+    },
+    {
+      "batch": 12,
+      "file": "batch-12.json",
+      "sessions": 100,
+      "sampledAuditSessions": 0,
+      "status": "WAIT_USER_CONTINUE"
+    },
+    {
+      "batch": 13,
+      "file": "batch-13.json",
+      "sessions": 100,
+      "sampledAuditSessions": 0,
+      "status": "WAIT_USER_CONTINUE"
+    },
+    {
+      "batch": 14,
+      "file": "batch-14.json",
+      "sessions": 100,
+      "sampledAuditSessions": 0,
+      "status": "WAIT_USER_CONTINUE"
+    },
+    {
+      "batch": 15,
+      "file": "batch-15.json",
+      "sessions": 100,
+      "sampledAuditSessions": 0,
+      "status": "WAIT_USER_CONTINUE"
+    },
+    {
+      "batch": 16,
+      "file": "batch-16.json",
+      "sessions": 100,
+      "sampledAuditSessions": 0,
+      "status": "WAIT_USER_CONTINUE"
+    },
+    {
+      "batch": 17,
+      "file": "batch-17.json",
+      "sessions": 100,
+      "sampledAuditSessions": 0,
+      "status": "WAIT_USER_CONTINUE"
+    },
+    {
+      "batch": 18,
+      "file": "batch-18.json",
+      "sessions": 100,
+      "sampledAuditSessions": 0,
+      "status": "WAIT_USER_CONTINUE"
+    },
+    {
+      "batch": 19,
+      "file": "batch-19.json",
+      "sessions": 100,
+      "sampledAuditSessions": 0,
+      "status": "WAIT_USER_CONTINUE"
+    },
+    {
+      "batch": 20,
+      "file": "batch-20.json",
+      "sessions": 100,
+      "sampledAuditSessions": 0,
+      "status": "WAIT_USER_CONTINUE"
+    },
+    {
+      "batch": 21,
+      "file": "batch-21.json",
+      "sessions": 100,
+      "sampledAuditSessions": 0,
+      "status": "WAIT_USER_CONTINUE"
+    },
+    {
+      "batch": 22,
+      "file": "batch-22.json",
+      "sessions": 100,
+      "sampledAuditSessions": 0,
+      "status": "WAIT_USER_CONTINUE"
+    },
+    {
+      "batch": 23,
+      "file": "batch-23.json",
+      "sessions": 100,
+      "sampledAuditSessions": 0,
+      "status": "WAIT_USER_CONTINUE"
+    },
+    {
+      "batch": 24,
+      "file": "batch-24.json",
+      "sessions": 33,
+      "sampledAuditSessions": 0,
+      "status": "WAIT_USER_CONTINUE"
+    }
+  ],
+  "holdReason": null,
+  "currentBatchRemainingSessions": 0,
+  "latestBatchReceiptPath": "research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batch-07-recovery-v1-20261219/receipt.json",
+  "latestBatchReceiptSha256": "2bf3a4b603f2b18d36f1ff574574a2c2173aabb771c4b37f196357cea4486508",
+  "reconciliationSha256": "f226922ea4fcd70a572499810ae5a656ee5b04956808e54bc0b21a01f921ba86",
+  "latestContinuationReceiptPath": "research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batch-07-recovery-v1-20261219/receipt.json",
+  "latestContinuationReceiptSha256": "2bf3a4b603f2b18d36f1ff574574a2c2173aabb771c4b37f196357cea4486508",
+  "latestQuotaCheckPath": "research/experiments/exp-03-main-v1/human-review-return-20261219/batch-02-continuation-01/quota-check.json",
+  "primaryResetsAtWib": "2026-12-19T11:22:10+07:00",
+  "judgeProvider": "orbit",
+  "judgeCohortId": "exp-03-judge-orbit-v1",
+  "judgeProviderAmendmentPath": "research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batch-07-recovery-v1-20261219/authorization.json",
+  "judgeProviderAmendmentSha256": "76e1b7d98a74e656d3c7d2bacf642edd6ead67ea9b4355cc0c62bb8a34d7208d",
+  "judgeCohorts": {
+    "exp-03-judge-orbit-v1": 508,
+    "exp-03-judge-chatgpt-login-v1": 192
+  },
+  "iccHoldReason": "MIXED_JUDGE_PROVIDER_COHORTS_NOT_CALIBRATED",
+  "nextBatchProviderAuthorization": "WAIT_EXPLICIT_USER_CONTINUE_REQUEST",
+  "actualSessionAttempts": 711,
+  "actualFailedAttempts": 14,
+  "manualRetries": 11,
+  "activeScoringWorkspacePath": "artifacts/exp-03/exp-03-main-v1-scoring-batch07-recovery-v1-20261219",
+  "recoveryCohortId": "exp-03-judge-orbit-batch07-recovery-v1",
+  "sampleTerminalComplete": true,
+  "failureDiagnosticPath": "research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batch-07-orbit-20261219/failure-diagnostic-02.json",
+  "failureDiagnosticSha256": "d8b82386033e9d83058792d755f1762d4cc7fa52fb13ea538e86fc3ee4910ebf",
+  "continuationRequiresExplicitDecision": false,
+  "newRetriesAuthorized": 0,
+  "latestRecoveryReceiptPath": "research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batch-07-recovery-v1-20261219/receipt.json",
+  "latestRecoveryReceiptSha256": "2bf3a4b603f2b18d36f1ff574574a2c2173aabb771c4b37f196357cea4486508",
+  "recoveryMetadataPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch07-recovery-v1-20261219/recovery.json",
+  "recoveryMetadataSha256": "07548e658ad420e028e448567c169ddc9edb1c97ba0c0fe0f7a014734ef087e3"
+}

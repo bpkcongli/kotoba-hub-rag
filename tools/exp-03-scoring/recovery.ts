@@ -34,7 +34,7 @@ export async function verifyRecovery(
 ): Promise<Recovery | null> {
   const directory = resolve(scoringDirectory);
   assert.ok(!ancestors.has(directory), 'Cyclic recovery lineage');
-  assert.ok(ancestors.size < 3, 'Only the three authorized recovery layers are supported');
+  assert.ok(ancestors.size < 4, 'Only the four authorized recovery layers are supported');
   const path = resolve(scoringDirectory, 'recovery.json');
   let bytes: Buffer;
 
@@ -46,8 +46,10 @@ export async function verifyRecovery(
   }
 
   const metadata = object(JSON.parse(bytes.toString('utf8')));
+  const batch07 = metadata.schemaVersion === 'exp-03-judge-recovery-workspace-v4';
   const latest = metadata.schemaVersion === 'exp-03-judge-recovery-workspace-v3';
-  const nested = latest || metadata.schemaVersion === 'exp-03-judge-recovery-workspace-v2';
+  const nested =
+    batch07 || latest || metadata.schemaVersion === 'exp-03-judge-recovery-workspace-v2';
   assert.ok(nested || metadata.schemaVersion === 'exp-03-judge-recovery-workspace-v1');
   assert.equal(metadata.exportManifestSha256, exportManifestSha256);
   const authorityPath = String(metadata.authorizationPath);
@@ -62,16 +64,18 @@ export async function verifyRecovery(
   assert.equal(taskIds.length, authority.maximumNewSessions);
   const retry = manualRetryScope(authority.manualRetry, taskIds);
   assert.ok(retry);
-  assert.equal(authority.operatorRetries, 3);
-  assert.equal(authority.batch, nested ? 5 : 3);
+  assert.equal(authority.operatorRetries, batch07 ? 2 : 3);
+  assert.equal(authority.batch, batch07 ? 7 : nested ? 5 : 3);
   assert.equal(retry.batch, authority.batch);
   assert.equal(
     retry.cohortId,
-    latest
-      ? 'exp-03-judge-orbit-batch05-recovery-v2'
-      : nested
-        ? 'exp-03-judge-orbit-batch05-recovery-v1'
-        : 'exp-03-judge-orbit-batch03-recovery-v1',
+    batch07
+      ? 'exp-03-judge-orbit-batch07-recovery-v1'
+      : latest
+        ? 'exp-03-judge-orbit-batch05-recovery-v2'
+        : nested
+          ? 'exp-03-judge-orbit-batch05-recovery-v1'
+          : 'exp-03-judge-orbit-batch03-recovery-v1',
   );
 
   const previousRecovery = nested
@@ -85,7 +89,11 @@ export async function verifyRecovery(
     assert.ok(previousRecovery, 'Batch05 recovery must retain batch03 recovery lineage');
     assert.equal(
       previousRecovery.cohortId,
-      latest ? 'exp-03-judge-orbit-batch05-recovery-v1' : 'exp-03-judge-orbit-batch03-recovery-v1',
+      batch07
+        ? 'exp-03-judge-orbit-batch05-recovery-v2'
+        : latest
+          ? 'exp-03-judge-orbit-batch05-recovery-v1'
+          : 'exp-03-judge-orbit-batch03-recovery-v1',
     );
     assert.equal(previousRecovery.sha256, metadata.previousRecoverySha256);
   }
@@ -178,7 +186,7 @@ export async function verifyRecovery(
     });
   }
 
-  assert.equal(retries.size, 3);
+  assert.equal(retries.size, batch07 ? 2 : 3);
   const expectedBaseline = originalNames.filter(
     (name) => ![...retries.keys()].some((id) => name.startsWith(`${id}.`)),
   );
@@ -224,6 +232,26 @@ export function assertAuthorizedRetryOriginal(
   assert.ok(audit.sessionReference);
   assert.equal(audit.externalToolEvents, 0);
   assert.equal(messages.length, audit.errorEvents);
+
+  if (cohortId === 'exp-03-judge-orbit-batch07-recovery-v1') {
+    assert.equal(result.retry, false);
+    assert.equal(result.attemptNumber, undefined);
+    assert.equal(result.exitCode, 0);
+    assert.equal(audit.completedTurns, 1);
+    assert.match(String(result.responseSha256), /^[a-f0-9]{64}$/u);
+
+    if (audit.errorEvents === 0) {
+      assert.equal(result.strictImportError, 'Response Codex tidak sesuai schema strict');
+    } else {
+      assert.equal(audit.errorEvents, 1);
+      assert.equal(result.strictImportError, null);
+      assert.deepEqual(messages, [
+        'Reconnecting... waiting for network (Connection failed: error sending request)',
+      ]);
+    }
+
+    return;
+  }
 
   if (latest) {
     assert.equal(result.attemptNumber, 1);

@@ -129,3 +129,51 @@ await test('A complete human sample does not authorize pooling ChatGPT-login and
   assert.equal(judgeCohortReadiness(true, new Set()).complete, false);
   assert.equal(judgeCohortReadiness(true, new Set(['exp-03-judge-orbit-v1'])).complete, true);
 });
+
+await test('Batch07 recovery authorizes exactly two bound retries within 51 tasks and rejects scope drift', () => {
+  const taskIds = Array.from(
+    { length: 51 },
+    (_, index) => `${String(index).padStart(64, '0')}-evaluate`,
+  );
+  const originalResults = Object.fromEntries(taskIds.slice(0, 2).map((id) => [id, 'd'.repeat(64)]));
+  const recovery = {
+    ...amendment,
+    batch: 7,
+    maximumNewSessions: 51,
+    operatorRetries: 2,
+    authorizedTaskIds: taskIds,
+    manualRetry: {
+      schemaVersion: 'exp-03-manual-retry-authorization-v1',
+      recoveryCohortId: 'exp-03-judge-orbit-batch07-recovery-v1',
+      maximumAttemptsPerRetriedTask: 2,
+      preserveOriginalArtifacts: true,
+      automaticRetries: 0,
+      selectionPolicy: 'LATEST_EXPLICITLY_AUTHORIZED_ATTEMPT',
+      originalResults,
+    },
+  };
+
+  const execution = orbitExecution(recovery);
+
+  assert.equal(execution.batch, 7);
+  assert.equal(Object.keys(execution.manualRetry!.originals).length, 2);
+  assert.equal(execution.taskIds.length, 51);
+  for (const changed of [
+    { batch: 5 },
+    { operatorRetries: 3 },
+    { authorizedTaskIds: taskIds.slice(1), maximumNewSessions: 50 },
+    { manualRetry: { ...recovery.manualRetry, maximumAttemptsPerRetriedTask: 3 } },
+    { manualRetry: { ...recovery.manualRetry, automaticRetries: 1 } },
+    {
+      manualRetry: { ...recovery.manualRetry, originalResults: { [taskIds[0]!]: 'd'.repeat(64) } },
+    },
+    {
+      manualRetry: {
+        ...recovery.manualRetry,
+        originalResults: { ...originalResults, [taskIds[2]!]: 'e'.repeat(64) },
+      },
+    },
+  ]) {
+    assert.throws(() => orbitExecution({ ...recovery, ...changed }));
+  }
+});
