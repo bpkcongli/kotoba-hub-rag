@@ -78,6 +78,22 @@ pada ledger asli. Pemeriksaan artefak tetap menolak pengiriman ulang serta
 checkpoint yang belum selesai. Accounting menambahkan attempt batch berikutnya
 tanpa menghitung ulang salinan baseline atau menghilangkan tiga kegagalan asli.
 
+[Batch 05](../../docs/research/EXP-03-judge-batch-05.md) memakai workspace baru
+yang menyalin 400 outcome sebelumnya dan metadata recovery. Hash config global
+aktual berbeda dari batch 04; launcher tetap menetapkan Orbit, endpoint, model,
+reasoning dan retry secara eksplisit dengan `--ignore-user-config`. Eksekusi
+HOLD setelah 41 valid/tiga gagal timeout transport dengan exit code 1. Guard
+yang tersedia hanya menerima batas kuota untuk kelanjutan exit code 1;
+56 task belum dicoba pada segmen awal.
+
+[Dua putaran pemulihan batch 05](../../docs/research/EXP-03-judge-batch-05-recovery-v2.md)
+kemudian diotorisasi peneliti. Putaran pertama menutup tiga retry dan 33 attempt
+pertama, lalu berhenti karena tiga failure baru. Putaran kedua menjalankan satu
+retry per failure baru ditambah 23 task tersisa. Recovery v3 memverifikasi tiga
+lapisan otorisasi/audit dan menolak siklus atau attempt ketiga. Seluruh sembilan
+failure asli pemulihan tetap masuk accounting; hasil terpilih memakai attempt
+terbaru yang diotorisasi. Batch 06 menunggu permintaan peneliti.
+
 ```sh
 node --import tsx tools/exp-03-scoring/cli.ts batches /tmp/new-exp03-scoring /tmp/new-exp03-batches
 ```

@@ -13,7 +13,12 @@ import { verifyHumanFreeze, writeJson } from './export.ts';
 import { componentEligibility, judgeCohortReadiness, judgeEligibility } from './policy.ts';
 import { auditEvents } from './session-audit.ts';
 import { assertPlanBinding, attemptState, validateAttemptInventory } from './attempts.ts';
-import { assertRecoveryPlan, recoveryAttemptCounts, verifyRecovery } from './recovery.ts';
+import {
+  assertRecoveryPlan,
+  preservedRecoveryAttempts,
+  recoveryAttemptCounts,
+  verifyRecovery,
+} from './recovery.ts';
 
 export async function analyzeMain(
   frozenDirectory: string,
@@ -300,7 +305,7 @@ export async function analyzeMain(
             authorizationSha256: recovery.authoritySha256,
             selectionPolicy: 'LATEST_EXPLICITLY_AUTHORIZED_ATTEMPT',
             ...recoveryAttemptCounts(recovery, sessionFiles),
-            preservedPriorFailedAttempts: [...recovery.retries.values()],
+            preservedPriorFailedAttempts: preservedRecoveryAttempts(recovery),
             usage: null,
             costUsd: null,
           },

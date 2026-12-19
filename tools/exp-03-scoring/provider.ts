@@ -2,12 +2,23 @@ import assert from 'node:assert/strict';
 
 import { object } from '../exp-03-human-review/sources.ts';
 
+export function recoveryBatch(cohortId: unknown) {
+  assert.ok(
+    cohortId === 'exp-03-judge-orbit-batch03-recovery-v1' ||
+      cohortId === 'exp-03-judge-orbit-batch05-recovery-v1' ||
+      cohortId === 'exp-03-judge-orbit-batch05-recovery-v2',
+    'An explicitly supported recovery cohort is required',
+  );
+
+  return cohortId === 'exp-03-judge-orbit-batch03-recovery-v1' ? 3 : 5;
+}
+
 export function manualRetryScope(raw: unknown, authorizedTaskIds: readonly string[]) {
   if (raw === undefined) return null;
 
   const retry = object(raw);
   assert.equal(retry.schemaVersion, 'exp-03-manual-retry-authorization-v1');
-  assert.equal(retry.recoveryCohortId, 'exp-03-judge-orbit-batch03-recovery-v1');
+  const batch = recoveryBatch(retry.recoveryCohortId);
   assert.equal(retry.maximumAttemptsPerRetriedTask, 2);
   assert.equal(retry.preserveOriginalArtifacts, true);
   assert.equal(retry.automaticRetries, 0);
@@ -21,7 +32,7 @@ export function manualRetryScope(raw: unknown, authorizedTaskIds: readonly strin
     assert.match(String(originals[id]), /^[a-f0-9]{64}$/u);
   }
 
-  return { cohortId: String(retry.recoveryCohortId), originals };
+  return { cohortId: String(retry.recoveryCohortId), batch, originals };
 }
 
 export function orbitExecution(raw: unknown) {
@@ -68,7 +79,7 @@ export function orbitExecution(raw: unknown) {
   assert.equal(new Set(taskIds).size, taskIds.length);
   const manualRetry = manualRetryScope(amendment.manualRetry, taskIds);
   assert.equal(amendment.operatorRetries, manualRetry ? 3 : 0);
-  if (manualRetry) assert.equal(amendment.batch, 3);
+  if (manualRetry) assert.equal(amendment.batch, manualRetry.batch);
 
   return {
     batch: Number(amendment.batch),

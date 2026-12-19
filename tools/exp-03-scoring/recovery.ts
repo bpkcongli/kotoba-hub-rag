@@ -5,10 +5,36 @@ import { hash, readJson } from '@eval02/package';
 
 import { object } from '../exp-03-human-review/sources.ts';
 import { attemptSuffixes } from './attempts.ts';
-import { auditEvents } from './session-audit.ts';
+import { auditEvents, type inspectEvents } from './session-audit.ts';
 import { manualRetryScope, orbitExecution } from './provider.ts';
 
-export async function verifyRecovery(scoringDirectory: string, exportManifestSha256: string) {
+interface PreservedAttempt {
+  readonly path: string;
+  readonly sha256: string;
+  readonly sessionReference: string;
+}
+
+export interface Recovery {
+  readonly path: string;
+  readonly sha256: string;
+  readonly authorityPath: string;
+  readonly authoritySha256: string;
+  readonly taskIds: string[];
+  readonly cohortId: string;
+  readonly originalDirectory: string;
+  readonly originalResults: Map<string, Record<string, unknown>>;
+  readonly retries: Map<string, PreservedAttempt>;
+  readonly previousRecovery: Recovery | null;
+}
+
+export async function verifyRecovery(
+  scoringDirectory: string,
+  exportManifestSha256: string,
+  ancestors: ReadonlySet<string> = new Set(),
+): Promise<Recovery | null> {
+  const directory = resolve(scoringDirectory);
+  assert.ok(!ancestors.has(directory), 'Cyclic recovery lineage');
+  assert.ok(ancestors.size < 3, 'Only the three authorized recovery layers are supported');
   const path = resolve(scoringDirectory, 'recovery.json');
   let bytes: Buffer;
 
@@ -20,7 +46,9 @@ export async function verifyRecovery(scoringDirectory: string, exportManifestSha
   }
 
   const metadata = object(JSON.parse(bytes.toString('utf8')));
-  assert.equal(metadata.schemaVersion, 'exp-03-judge-recovery-workspace-v1');
+  const latest = metadata.schemaVersion === 'exp-03-judge-recovery-workspace-v3';
+  const nested = latest || metadata.schemaVersion === 'exp-03-judge-recovery-workspace-v2';
+  assert.ok(nested || metadata.schemaVersion === 'exp-03-judge-recovery-workspace-v1');
   assert.equal(metadata.exportManifestSha256, exportManifestSha256);
   const authorityPath = String(metadata.authorizationPath);
   const authorityBytes = await readFile(authorityPath);
@@ -35,11 +63,39 @@ export async function verifyRecovery(scoringDirectory: string, exportManifestSha
   const retry = manualRetryScope(authority.manualRetry, taskIds);
   assert.ok(retry);
   assert.equal(authority.operatorRetries, 3);
-  assert.equal(authority.batch, 3);
+  assert.equal(authority.batch, nested ? 5 : 3);
+  assert.equal(retry.batch, authority.batch);
+  assert.equal(
+    retry.cohortId,
+    latest
+      ? 'exp-03-judge-orbit-batch05-recovery-v2'
+      : nested
+        ? 'exp-03-judge-orbit-batch05-recovery-v1'
+        : 'exp-03-judge-orbit-batch03-recovery-v1',
+  );
+
+  const previousRecovery = nested
+    ? await verifyRecovery(
+        String(metadata.previousScoringDirectory),
+        exportManifestSha256,
+        new Set([...ancestors, directory]),
+      )
+    : null;
+  if (nested) {
+    assert.ok(previousRecovery, 'Batch05 recovery must retain batch03 recovery lineage');
+    assert.equal(
+      previousRecovery.cohortId,
+      latest ? 'exp-03-judge-orbit-batch05-recovery-v1' : 'exp-03-judge-orbit-batch03-recovery-v1',
+    );
+    assert.equal(previousRecovery.sha256, metadata.previousRecoverySha256);
+  }
 
   const originalDirectory = resolve(String(metadata.originalSessionDirectory));
   const sessionDirectory = resolve(scoringDirectory, 'sessions');
   assert.notEqual(originalDirectory, sessionDirectory);
+  if (nested) {
+    assert.equal(originalDirectory, resolve(String(metadata.previousScoringDirectory), 'sessions'));
+  }
   const originalFiles = object(metadata.originalFiles);
   const baselineFiles = object(metadata.baselineFiles);
   const priorReceiptBytes = await readFile(String(authority.priorReceiptPath));
@@ -67,7 +123,7 @@ export async function verifyRecovery(scoringDirectory: string, exportManifestSha
     assert.equal(hash(await readFile(resolve(originalDirectory, name))), digest);
   }
 
-  const retries = new Map<string, { path: string; sha256: string; sessionReference: string }>();
+  const retries = new Map<string, PreservedAttempt>();
   const originalResults = new Map<string, Record<string, unknown>>();
 
   for (const name of originalNames.filter((name) => name.endsWith('.result.json'))) {
@@ -80,14 +136,11 @@ export async function verifyRecovery(scoringDirectory: string, exportManifestSha
 
     assert.equal(originalFiles[name], retry.originals[id]);
     assert.equal(result.status, 'FAILED');
-    assert.equal(result.exitCode, 1);
     assert.equal(result.timedOut, false);
     const audit = await auditEvents(resolve(originalDirectory, `${id}.events.jsonl`));
     assert.equal(audit.threadCount, 1);
     assert.ok(audit.sessionReference);
-    assert.equal(audit.completedTurns, 0);
     assert.equal(audit.externalToolEvents, 0);
-    assert.equal(audit.errorEvents, 2);
     for (const key of [
       'threadCount',
       'sessionReference',
@@ -112,15 +165,11 @@ export async function verifyRecovery(scoringDirectory: string, exportManifestSha
       .filter(Boolean)
       .map((line) => object(JSON.parse(line)));
 
-    for (const event of events.filter((row) =>
-      ['error', 'turn.failed'].includes(String(row.type)),
-    )) {
-      const payload = event.type === 'error' ? event : object(event.error);
-      assert.equal(
-        payload.message,
-        'stream disconnected before completion: Transport error: timeout',
-      );
-    }
+    const messages = events
+      .filter((row) => ['error', 'turn.failed'].includes(String(row.type)))
+      .map((event) => String((event.type === 'error' ? event : object(event.error)).message));
+
+    assertAuthorizedRetryOriginal(result, audit, messages, retry.cohortId);
 
     retries.set(id, {
       path: resolve(originalDirectory, name),
@@ -157,10 +206,73 @@ export async function verifyRecovery(scoringDirectory: string, exportManifestSha
     originalDirectory,
     originalResults,
     retries,
+    previousRecovery,
   };
 }
 
-export type Recovery = NonNullable<Awaited<ReturnType<typeof verifyRecovery>>>;
+export function assertAuthorizedRetryOriginal(
+  result: Record<string, unknown>,
+  audit: ReturnType<typeof inspectEvents>,
+  messages: readonly string[],
+  cohortId: string,
+) {
+  const latest = cohortId === 'exp-03-judge-orbit-batch05-recovery-v2';
+  assert.equal(result.status, 'FAILED');
+  assert.equal(result.timedOut, false);
+  assert.notEqual(result.retry, true, 'An already retried result cannot receive attempt three');
+  assert.equal(audit.threadCount, 1);
+  assert.ok(audit.sessionReference);
+  assert.equal(audit.externalToolEvents, 0);
+  assert.equal(messages.length, audit.errorEvents);
+
+  if (latest) {
+    assert.equal(result.attemptNumber, 1);
+    if (result.exitCode === 0) {
+      assert.equal(audit.completedTurns, 1);
+      assert.equal(audit.errorEvents, 0);
+      assert.equal(result.strictImportError, 'Response Codex tidak sesuai schema strict');
+      assert.match(String(result.responseSha256), /^[a-f0-9]{64}$/u);
+      return;
+    }
+
+    assert.equal(result.exitCode, 1);
+    assert.equal(audit.completedTurns, 0);
+    assert.ok(audit.errorEvents === 2 || audit.errorEvents === 3);
+    assert.equal(
+      messages.filter(
+        (message) => message === 'stream disconnected before completion: error sending request',
+      ).length,
+      2,
+    );
+    assert.ok(
+      messages.every(
+        (message) =>
+          message === 'stream disconnected before completion: error sending request' ||
+          message ===
+            'Reconnecting... waiting for network (Connection failed: error sending request)',
+      ),
+    );
+    return;
+  }
+
+  assert.equal(result.exitCode, 1);
+  assert.equal(audit.completedTurns, 0);
+  assert.equal(audit.errorEvents, 2);
+  assert.ok(
+    messages.every(
+      (message) =>
+        message === 'stream disconnected before completion: Transport error: timeout' ||
+        (cohortId === 'exp-03-judge-orbit-batch05-recovery-v1' && message === 'request timed out'),
+    ),
+  );
+}
+
+export function preservedRecoveryAttempts(recovery: Recovery): PreservedAttempt[] {
+  return [
+    ...(recovery.previousRecovery ? preservedRecoveryAttempts(recovery.previousRecovery) : []),
+    ...recovery.retries.values(),
+  ];
+}
 
 export function assertRecoveryDispatch(
   execution: ReturnType<typeof orbitExecution>,
@@ -190,10 +302,16 @@ export function recoveryAttemptCounts(recovery: Recovery, sessionFiles: Readonly
     return !recovery.originalResults.has(id) || recovery.retries.has(id);
   }).length;
 
+  const additionalHistoricalAttempts = recovery.previousRecovery
+    ? preservedRecoveryAttempts(recovery.previousRecovery).length
+    : 0;
+
   return {
     originalTerminalAttempts: recovery.originalResults.size,
     newTerminalAttempts,
-    actualTerminalAttempts: recovery.originalResults.size + newTerminalAttempts,
+    ...(recovery.previousRecovery ? { additionalHistoricalAttempts } : {}),
+    actualTerminalAttempts:
+      recovery.originalResults.size + newTerminalAttempts + additionalHistoricalAttempts,
   };
 }
 
@@ -219,6 +337,11 @@ export function assertRecoveryPlan(plan: Record<string, unknown>, recovery: Reco
   const id = String(plan.taskId);
 
   if (!recovery?.taskIds.includes(id)) {
+    if (recovery?.previousRecovery) {
+      assertRecoveryPlan(plan, recovery.previousRecovery);
+      return;
+    }
+
     assert.equal(plan.retry, false);
     assert.equal(plan.recoveryCohortId, undefined);
     return;

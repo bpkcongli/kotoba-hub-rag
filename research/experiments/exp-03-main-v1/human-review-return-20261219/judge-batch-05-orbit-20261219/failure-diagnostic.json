@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "exp-03-judge-batch-failure-diagnostic-v1",
+  "recordedAt": "2026-12-19T05:41:43.729Z",
+  "batch": 5,
+  "diagnosticOnly": true,
+  "newReconciliationAuthorityCreated": false,
+  "providerCalls": 0,
+  "failures": [
+    {
+      "taskId": "f2c93c7636537e214054bf563a362a6b8337744b9125a81a533d9d5ac538bf0c-evaluate",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch05-orbit-20261219/sessions/f2c93c7636537e214054bf563a362a6b8337744b9125a81a533d9d5ac538bf0c-evaluate.result.json",
+      "resultSha256": "b6972cce9b951448e413ceae0080af2477bb3649685e269e2fbde320aefd0e3f",
+      "classification": "PROVIDER_TRANSPORT_TIMEOUT",
+      "errorMessages": [
+        "stream disconnected before completion: Transport error: timeout",
+        "stream disconnected before completion: Transport error: timeout"
+      ],
+      "exitCode": 1,
+      "timedOut": false,
+      "responseSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "eventsSha256": "9ebca2d89f1f29b7d48cea0eac16de2829e563d59a2475ebf3c86a5290255633",
+      "stderrSha256": "28d9f15ccf31d96189708abc4a5afab390c88ec75839cb20f2f0a9d0d026b6a2",
+      "audit": {
+        "threadCount": 1,
+        "sessionReference": "01a28ccf-f6b1-7283-aeb0-76a71533d20a",
+        "completedTurns": 0,
+        "externalToolEvents": 0,
+        "errorEvents": 2,
+        "usageLimitReached": false,
+        "observedCliUsage": null
+      },
+      "guardRejected": true,
+      "guardError": "Expected values to be strictly equal:\n+ actual - expected\n\n+ 'PROVIDER_TRANSPORT_TIMEOUT'\n- 'CODEX_USAGE_LIMIT'\n",
+      "retainedAs": "FAILED",
+      "retryAuthorized": false
+    },
+    {
+      "taskId": "f38f7dfa8f4744f44b61e8f8fa3b13420d7c3df311626fc70ca59ad1088b1f5e-normalize",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch05-orbit-20261219/sessions/f38f7dfa8f4744f44b61e8f8fa3b13420d7c3df311626fc70ca59ad1088b1f5e-normalize.result.json",
+      "resultSha256": "5408c46f56b3dddf2bada66e32d0a09f5b318f71b67ac3e114684e5c579b5d0b",
+      "classification": "PROVIDER_TRANSPORT_TIMEOUT",
+      "errorMessages": [
+        "stream disconnected before completion: Transport error: timeout",
+        "stream disconnected before completion: Transport error: timeout"
+      ],
+      "exitCode": 1,
+      "timedOut": false,
+      "responseSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "eventsSha256": "fb039be37194e79fcca1073909a200275b1595d86305aa511b0ac78c13739d57",
+      "stderrSha256": "a45a551182d8409d997a1249a30c210b88ee38385210876e9cd96b2d84797fd7",
+      "audit": {
+        "threadCount": 1,
+        "sessionReference": "01a28cd0-0aee-7022-8616-87b9564a74c1",
+        "completedTurns": 0,
+        "externalToolEvents": 0,
+        "errorEvents": 2,
+        "usageLimitReached": false,
+        "observedCliUsage": null
+      },
+      "guardRejected": true,
+      "guardError": "Expected values to be strictly equal:\n+ actual - expected\n\n+ 'PROVIDER_TRANSPORT_TIMEOUT'\n- 'CODEX_USAGE_LIMIT'\n",
+      "retainedAs": "FAILED",
+      "retryAuthorized": false
+    },
+    {
+      "taskId": "f38f7dfa8f4744f44b61e8f8fa3b13420d7c3df311626fc70ca59ad1088b1f5e-recommend",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch05-orbit-20261219/sessions/f38f7dfa8f4744f44b61e8f8fa3b13420d7c3df311626fc70ca59ad1088b1f5e-recommend.result.json",
+      "resultSha256": "936a65a75fb68d72cec419e43bd99d7b7a9366879265082b2be61d0056b88704",
+      "classification": "PROVIDER_TRANSPORT_TIMEOUT",
+      "errorMessages": [
+        "request timed out",
+        "request timed out"
+      ],
+      "exitCode": 1,
+      "timedOut": false,
+      "responseSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "eventsSha256": "487c54df6002d067c567861162d91ec9dee5f05ea1d6fb8e4002024f83bc1fcd",
+      "stderrSha256": "06384f3e5661f25e42406e79c1dbb8955369fdc5a732f05590e7a9bb60e060d9",
+      "audit": {
+        "threadCount": 1,
+        "sessionReference": "01a28cd0-4b94-7ae1-aedc-1820ae1e1c9b",
+        "completedTurns": 0,
+        "externalToolEvents": 0,
+        "errorEvents": 2,
+        "usageLimitReached": false,
+        "observedCliUsage": null
+      },
+      "guardRejected": true,
+      "guardError": "Expected values to be strictly equal:\n+ actual - expected\n\n+ 'PROVIDER_TRANSPORT_TIMEOUT'\n- 'CODEX_USAGE_LIMIT'\n",
+      "retainedAs": "FAILED",
+      "retryAuthorized": false
+    }
+  ],
+  "holdReason": "TRANSPORT_FAILURE_NOT_ACCEPTED_BY_EXISTING_CONTINUATION_GUARD",
+  "unattemptedTasks": 56,
+  "operatorRetries": 0,
+  "failurePolicyModified": false
+}

@@ -1,0 +1,13 @@
+✔ Recovery binds three preserved failures, marks only their second attempts, and rejects other retries (23.95611ms)
+✔ Batch05 recovery preserves both generations of failed attempts and counts only actual calls (30.546499ms)
+✔ Batch05 recovery rejects mismatched batch, missing lineage, and changed inherited authority (21.04562ms)
+✔ Recovery rejects mutated originals, copied baseline, and authority hash before dispatch (19.356565ms)
+✔ A later batch preserves recovery lineage without extending retry authority (7.037062ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 105.402296

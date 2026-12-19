@@ -1,0 +1,29 @@
+{
+  "providerCalls": 0,
+  "originalFirstAttemptsVerified": [
+    {
+      "taskId": "01a5eaaae5d088856376482e6069cc78c46d41c2d7df013bd6a876af96067201-evaluate",
+      "originalPlanSha256": "c2aa9f23b42991f1a9346b8a2c80480c28d8c3a52742a78fa675c5173af6ff8f",
+      "originalResultSha256": "c72c2d2dd0b67abf3a0949e571ab8614d48bb38978f9b8a326cc989b38dd250a",
+      "originalRetry": false,
+      "originalAttemptNumber": 1,
+      "allPlanFieldsMatchResult": true
+    },
+    {
+      "taskId": "021faa1d8570081e17fc7bd5be6a19a6081dddfb11cc11d5f043c337700216ff-normalize",
+      "originalPlanSha256": "7f1676bf8954a3758a447d38c71b7dd65568ca7e140e924adf27650c27825322",
+      "originalResultSha256": "bde71343f2fddfe08c5f4c13c0b3e867da63da7b9c13b950e0cc231f5acefcb4",
+      "originalRetry": false,
+      "originalAttemptNumber": 1,
+      "allPlanFieldsMatchResult": true
+    },
+    {
+      "taskId": "021faa1d8570081e17fc7bd5be6a19a6081dddfb11cc11d5f043c337700216ff-recommend",
+      "originalPlanSha256": "715adf38838c9249118c2c8a3fc022763f59bd11662cbb13e47270a2624e6af9",
+      "originalResultSha256": "e47a0f03d3af5b1f675bee7c5131645f90aa90513d00f40daefa6a06f9c32632",
+      "originalRetry": false,
+      "originalAttemptNumber": 1,
+      "allPlanFieldsMatchResult": true
+    }
+  ]
+}

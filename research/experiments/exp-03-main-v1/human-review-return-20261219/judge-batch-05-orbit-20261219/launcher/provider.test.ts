@@ -1,0 +1,131 @@
+import assert from 'node:assert/strict';
+import { test } from 'node:test';
+
+import { assertOrbitPlan, orbitExecution } from './provider.ts';
+import { judgeCohortReadiness } from './policy.ts';
+
+const amendment = {
+  schemaVersion: 'exp-03-judge-provider-amendment-v1',
+  cohortId: 'exp-03-judge-orbit-v1',
+  model: 'gpt-6.1-sol',
+  reasoningEffort: 'medium',
+  batch: 2,
+  maximumNewSessions: 8,
+  maximumConcurrentSessions: 3,
+  operatorRetries: 0,
+  clientRequestRetries: 0,
+  clientStreamRetries: 0,
+  modelFallback: false,
+  purchasedCreditsAllowed: false,
+  sourceConfigPath: '/home/user/.codex/config.toml',
+  sourceConfigSha256: 'a'.repeat(64),
+  exportManifestSha256: 'b'.repeat(64),
+  authorizedTaskIds: Array.from(
+    { length: 8 },
+    (_, index) => `${String(index).padStart(64, '0')}-generate`,
+  ),
+  provider: {
+    id: 'orbit',
+    name: 'Mampu Orbit',
+    base_url: 'https://orbit.digitalcommunitylabs.com/api/v1',
+    env_key: 'ORBIT_API_KEY',
+    wire_api: 'responses',
+  },
+};
+
+await test('Orbit arguments pin the requested provider, medium effort, env auth, and zero client retries', () => {
+  const execution = orbitExecution(amendment);
+  const args = Object.entries(execution.settings).flatMap(([key, value]) => [
+    '-c',
+    `${key}=${JSON.stringify(value)}`,
+  ]);
+  const plan = {
+    judgeProvider: 'orbit',
+    judgeCohortId: execution.cohortId,
+    judgeEndpoint: execution.endpoint,
+    providerAmendmentSha256: 'c'.repeat(64),
+    arguments: args,
+  };
+
+  assertOrbitPlan(plan);
+
+  assert.equal(execution.settings.model_reasoning_effort, 'medium');
+  assert.equal(execution.settings['model_providers.orbit.requires_openai_auth'], false);
+  assert.equal(execution.settings['model_providers.orbit.request_max_retries'], 0);
+  assert.equal(execution.settings['model_providers.orbit.stream_max_retries'], 0);
+  assert.throws(() =>
+    assertOrbitPlan({ ...plan, arguments: [...args, 'model_provider="openai"'] }),
+  );
+  assert.throws(() =>
+    assertOrbitPlan({
+      ...plan,
+      arguments: args.filter((value) => !value.startsWith('model_provider=')),
+    }),
+  );
+  assert.throws(() => assertOrbitPlan({ ...plan, judgeEndpoint: 'https://other.example/api' }));
+});
+
+await test('Provider amendments reject model, effort, destination, auth, retry, and task-scope drift', () => {
+  for (const changed of [
+    { model: 'other' },
+    { reasoningEffort: 'high' },
+    { modelFallback: true },
+    { operatorRetries: 1 },
+    { clientRequestRetries: 1 },
+    { clientStreamRetries: 1 },
+    { maximumConcurrentSessions: 4 },
+    { maximumNewSessions: 100 },
+    { maximumNewSessions: 0 },
+    { maximumNewSessions: 101 },
+    { maximumNewSessions: 8.5 },
+    { maximumNewSessions: '8' },
+    { batch: 0 },
+    { batch: 25 },
+    { purchasedCreditsAllowed: true },
+    { authorizedTaskIds: amendment.authorizedTaskIds.slice(1) },
+    { authorizedTaskIds: Array<string>(8).fill(amendment.authorizedTaskIds[0]!) },
+    { provider: { ...amendment.provider, base_url: 'https://other.example/api' } },
+    { provider: { ...amendment.provider, env_key: 'OPENAI_API_KEY' } },
+  ]) {
+    assert.throws(() => orbitExecution({ ...amendment, ...changed }));
+  }
+});
+
+await test('Orbit accepts one explicitly authorized batch of 100 unique tasks and retains the eight-task scope', () => {
+  const batch = {
+    ...amendment,
+    batch: 3,
+    maximumNewSessions: 100,
+    authorizedTaskIds: Array.from(
+      { length: 100 },
+      (_, index) => `${String(index).padStart(64, '0')}-evaluate`,
+    ),
+  };
+
+  const execution = orbitExecution(batch);
+
+  assert.equal(execution.batch, 3);
+  assert.deepEqual(execution.taskIds, batch.authorizedTaskIds);
+  assert.equal(orbitExecution(amendment).taskIds.length, 8);
+  assert.throws(() =>
+    orbitExecution({
+      ...batch,
+      maximumNewSessions: 101,
+      authorizedTaskIds: [...batch.authorizedTaskIds, `${'f'.repeat(64)}-evaluate`],
+    }),
+  );
+});
+
+await test('A complete human sample does not authorize pooling ChatGPT-login and Orbit judge cohorts', () => {
+  const mixed = judgeCohortReadiness(
+    true,
+    new Set(['exp-03-judge-chatgpt-login-v1', 'exp-03-judge-orbit-v1']),
+  );
+  const partial = judgeCohortReadiness(false, new Set(['exp-03-judge-orbit-v1']));
+
+  assert.equal(mixed.complete, false);
+  assert.equal(mixed.reason, 'MIXED_JUDGE_PROVIDER_COHORTS_NOT_CALIBRATED');
+  assert.equal(partial.complete, false);
+  assert.equal(judgeCohortReadiness(true, new Set()).complete, false);
+  assert.equal(judgeCohortReadiness(true, new Set(['exp-03-judge-orbit-v1'])).complete, true);
+});

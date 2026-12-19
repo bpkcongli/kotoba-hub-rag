@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 
 import type { inspectEvents } from './session-audit.ts';
-import { assertOrbitPlan } from './provider.ts';
+import { assertOrbitPlan, recoveryBatch } from './provider.ts';
 
 export const attemptSuffixes = [
   'plan.json',
@@ -49,7 +49,7 @@ export function assertPlanBinding(
   }
   for (const [key, value] of Object.entries(expected)) assert.equal(plan[key], value, key);
   if (plan.retry === true) {
-    assert.equal(plan.recoveryCohortId, 'exp-03-judge-orbit-batch03-recovery-v1');
+    recoveryBatch(plan.recoveryCohortId);
     assert.equal(plan.attemptNumber, 2);
     assert.match(String(plan.priorResultSha256), /^[a-f0-9]{64}$/u);
     assert.match(String(plan.recoveryAuthorizationSha256), /^[a-f0-9]{64}$/u);
