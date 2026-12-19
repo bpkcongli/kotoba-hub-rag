@@ -1,0 +1,213 @@
+{
+  "recordedAt": "2026-12-19T00:33:29.544427+00:00",
+  "nodeVersion": "24.22.3",
+  "scoringTests": {
+    "passed": 8,
+    "failed": 0
+  },
+  "freezeVerification": {
+    "exitCode": 0,
+    "parentUnits": 360,
+    "childSlots": 480,
+    "observedAssessments": 467,
+    "files": 1676
+  },
+  "plan": {
+    "exitCode": 0,
+    "tasks": 2333,
+    "toolingProviderCalls": 0
+  },
+  "previousBatchArtifactsVerified": 500,
+  "queueStateBefore": {
+    "schemaVersion": "exp-03-judge-queue-state-v1",
+    "recordedAt": "2026-12-18T23:53:11.229457+00:00",
+    "batchManifestSha256": "ff50efd3c505ad65c7b4aedd7cb2cfdbf551af6e8214d50efa7502f5754b810a",
+    "completedBatches": 1,
+    "completedSessions": 100,
+    "strictValidResponses": 99,
+    "failedResponses": 1,
+    "remainingSessions": 2233,
+    "remainingBatches": 23,
+    "nextBatch": 2,
+    "automaticDispatch": false,
+    "executionTrigger": "EXPLICIT_USER_CONTINUE_REQUEST",
+    "reconciliationPath": "research/experiments/exp-03-main-v1/human-review-return-20261219/failure-reconciliation-01.json",
+    "batches": [
+      {
+        "batch": 1,
+        "file": "batch-01.json",
+        "sessions": 100,
+        "sampledAuditSessions": 100,
+        "status": "TERMINAL_WITH_ONE_RETAINED_FAILURE"
+      },
+      {
+        "batch": 2,
+        "file": "batch-02.json",
+        "sessions": 100,
+        "sampledAuditSessions": 100,
+        "status": "WAIT_USER_CONTINUE"
+      },
+      {
+        "batch": 3,
+        "file": "batch-03.json",
+        "sessions": 100,
+        "sampledAuditSessions": 100,
+        "status": "WAIT_USER_CONTINUE"
+      },
+      {
+        "batch": 4,
+        "file": "batch-04.json",
+        "sessions": 100,
+        "sampledAuditSessions": 100,
+        "status": "WAIT_USER_CONTINUE"
+      },
+      {
+        "batch": 5,
+        "file": "batch-05.json",
+        "sessions": 100,
+        "sampledAuditSessions": 67,
+        "status": "WAIT_USER_CONTINUE"
+      },
+      {
+        "batch": 6,
+        "file": "batch-06.json",
+        "sessions": 100,
+        "sampledAuditSessions": 0,
+        "status": "WAIT_USER_CONTINUE"
+      },
+      {
+        "batch": 7,
+        "file": "batch-07.json",
+        "sessions": 100,
+        "sampledAuditSessions": 0,
+        "status": "WAIT_USER_CONTINUE"
+      },
+      {
+        "batch": 8,
+        "file": "batch-08.json",
+        "sessions": 100,
+        "sampledAuditSessions": 0,
+        "status": "WAIT_USER_CONTINUE"
+      },
+      {
+        "batch": 9,
+        "file": "batch-09.json",
+        "sessions": 100,
+        "sampledAuditSessions": 0,
+        "status": "WAIT_USER_CONTINUE"
+      },
+      {
+        "batch": 10,
+        "file": "batch-10.json",
+        "sessions": 100,
+        "sampledAuditSessions": 0,
+        "status": "WAIT_USER_CONTINUE"
+      },
+      {
+        "batch": 11,
+        "file": "batch-11.json",
+        "sessions": 100,
+        "sampledAuditSessions": 0,
+        "status": "WAIT_USER_CONTINUE"
+      },
+      {
+        "batch": 12,
+        "file": "batch-12.json",
+        "sessions": 100,
+        "sampledAuditSessions": 0,
+        "status": "WAIT_USER_CONTINUE"
+      },
+      {
+        "batch": 13,
+        "file": "batch-13.json",
+        "sessions": 100,
+        "sampledAuditSessions": 0,
+        "status": "WAIT_USER_CONTINUE"
+      },
+      {
+        "batch": 14,
+        "file": "batch-14.json",
+        "sessions": 100,
+        "sampledAuditSessions": 0,
+        "status": "WAIT_USER_CONTINUE"
+      },
+      {
+        "batch": 15,
+        "file": "batch-15.json",
+        "sessions": 100,
+        "sampledAuditSessions": 0,
+        "status": "WAIT_USER_CONTINUE"
+      },
+      {
+        "batch": 16,
+        "file": "batch-16.json",
+        "sessions": 100,
+        "sampledAuditSessions": 0,
+        "status": "WAIT_USER_CONTINUE"
+      },
+      {
+        "batch": 17,
+        "file": "batch-17.json",
+        "sessions": 100,
+        "sampledAuditSessions": 0,
+        "status": "WAIT_USER_CONTINUE"
+      },
+      {
+        "batch": 18,
+        "file": "batch-18.json",
+        "sessions": 100,
+        "sampledAuditSessions": 0,
+        "status": "WAIT_USER_CONTINUE"
+      },
+      {
+        "batch": 19,
+        "file": "batch-19.json",
+        "sessions": 100,
+        "sampledAuditSessions": 0,
+        "status": "WAIT_USER_CONTINUE"
+      },
+      {
+        "batch": 20,
+        "file": "batch-20.json",
+        "sessions": 100,
+        "sampledAuditSessions": 0,
+        "status": "WAIT_USER_CONTINUE"
+      },
+      {
+        "batch": 21,
+        "file": "batch-21.json",
+        "sessions": 100,
+        "sampledAuditSessions": 0,
+        "status": "WAIT_USER_CONTINUE"
+      },
+      {
+        "batch": 22,
+        "file": "batch-22.json",
+        "sessions": 100,
+        "sampledAuditSessions": 0,
+        "status": "WAIT_USER_CONTINUE"
+      },
+      {
+        "batch": 23,
+        "file": "batch-23.json",
+        "sessions": 100,
+        "sampledAuditSessions": 0,
+        "status": "WAIT_USER_CONTINUE"
+      },
+      {
+        "batch": 24,
+        "file": "batch-24.json",
+        "sessions": 33,
+        "sampledAuditSessions": 0,
+        "status": "WAIT_USER_CONTINUE"
+      }
+    ]
+  },
+  "queueStateBeforeSha256": "cf916d9c86420bda19b7bcce1bc364d91d40f5c414d245d09d558fa318ca287d",
+  "batch2AttemptsBeforeDispatch": 0,
+  "unrelatedWorktreePaths": [
+    "docs/Andrian_41522120004_TA_Draft.docx",
+    "docs/[TRANSCRIPT] Production RAG with LangChain & Vector Databases \u2013 Full Course.txt",
+    "docs/thesis/"
+  ]
+}

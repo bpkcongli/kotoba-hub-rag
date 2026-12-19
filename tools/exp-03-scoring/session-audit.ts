@@ -24,6 +24,21 @@ export function inspectEvents(raw: string) {
     completedTurns: turns.length,
     externalToolEvents: tools.length,
     errorEvents: errors.length,
+    usageLimitReached:
+      errors.length > 0 &&
+      errors.every((row) => {
+        const payload =
+          row.type === 'error'
+            ? row
+            : typeof row.error === 'object' && row.error !== null
+              ? object(row.error)
+              : {};
+
+        return (
+          typeof payload.message === 'string' &&
+          /^You['\u2019]ve hit your usage limit\./u.test(payload.message)
+        );
+      }),
     observedCliUsage: turns.at(-1)?.usage ?? null,
   };
 }

@@ -1,0 +1,11 @@
+{
+  "recordedAt": "2026-12-19T00:33:00.956712+00:00",
+  "batch": 2,
+  "question": "Apakah Anda menyetujui pengiriman 100 paket anonim batch 2 EXP-03 berisi input/output eksperimen, evidence, reference, dan rubric ke layanan Codex/OpenAI untuk penilaian gpt-6.1-sol medium menggunakan kuota Pro, maksimal 3 sesi paralel, tanpa retry atau pembelian kredit?",
+  "answer": "Setuju, kirim dan jalankan batch 2",
+  "destination": "Codex/OpenAI",
+  "maximumSessions": 100,
+  "automaticNextBatchDispatch": false,
+  "priorApprovalReviewRejected": true,
+  "rejectionReason": "Explicit payload/destination consent required; no dispatch occurred before consent."
+}

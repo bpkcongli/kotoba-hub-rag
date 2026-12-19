@@ -1,0 +1,37 @@
+{
+  "recordedAt": "2026-12-19T01:12:22.676930+00:00",
+  "clientVersion": "0.177.3",
+  "documentationUrl": "https://developers.openai.com/codex/app-server",
+  "method": "account/rateLimits/read",
+  "ordinaryUsageAllowed": false,
+  "rateLimits": {
+    "limitId": "codex",
+    "limitName": null,
+    "normalModelSlug": null,
+    "primary": {
+      "usedPercent": 100,
+      "windowDurationMins": 300,
+      "resetsAt": 1797654130
+    },
+    "secondary": {
+      "usedPercent": 17,
+      "windowDurationMins": 10080,
+      "resetsAt": 1798151645
+    },
+    "credits": {
+      "hasCredits": false,
+      "unlimited": false,
+      "balance": "0"
+    },
+    "individualLimit": null,
+    "spendControlReached": false,
+    "planType": "plus",
+    "rateLimitReachedType": "rate_limit_reached"
+  },
+  "modelSessionsCreated": 0,
+  "experimentPacketsSent": 0,
+  "purchasedCredits": false,
+  "resetCreditsConsumed": false,
+  "primaryResetsAtWib": "2026-12-19T11:22:10+07:00",
+  "accountIdOmitted": true
+}

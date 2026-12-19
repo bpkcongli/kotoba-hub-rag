@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "exp-03-judge-failure-reconciliation-v1",
+  "recordedAt": "2026-12-19T01:14:24.696557+00:00",
+  "exportManifestSha256": "84f6e272a4fe0b5cc98e772e388260596642c6699420197130c53f8836867fb8",
+  "terminalFailures": {
+    "207e0639ac4af7ead6b2800eb8333336469a54b77520f051dc793cada79cd31a-evaluate": "f9054838cb4a7a42450de097828f2e1d1c686635e6798979bea6a193168e6dab",
+    "6540c5ab4a34f5c550ed546aa0d496b459043d359224d72165334968ad9a1ae2-evaluate": "1b333f564472cd13a3c21350722d77be5be74ee65bf8ede1a0da86d595719c85"
+  },
+  "failureClassifications": {
+    "6540c5ab4a34f5c550ed546aa0d496b459043d359224d72165334968ad9a1ae2-evaluate": "CODEX_USAGE_LIMIT"
+  },
+  "retryAuthorized": false,
+  "continueUnattemptedOnly": true,
+  "continuationAuthority": "Tolong lanjutkan 8 task yang belum dieksekusi",
+  "originalResponsesModified": false,
+  "disposition": "RETAIN_FAILED_NO_SEMANTIC_SCORES",
+  "authorizedTaskIds": [
+    "664eb6e85773f2deae35f45d6a64f5e9030d892d91c7b9f808479e4465b89cf5-normalize",
+    "664eb6e85773f2deae35f45d6a64f5e9030d892d91c7b9f808479e4465b89cf5-recommend",
+    "66a9d9770bac0fd7e6ae5e24061a1742d29d5cb6c5f7c619275a3ad680b5e23a-normalize",
+    "66a9d9770bac0fd7e6ae5e24061a1742d29d5cb6c5f7c619275a3ad680b5e23a-recommend",
+    "66ae83056fe10b75e817550fed449e0719915543c4697336b4b80280000c132f-evaluate",
+    "678dd643cc2ca0e53061c26345089857194e0578547678983478a0fc9f455d2b-evaluate",
+    "67cb44861e15b676a6f17e49d7a2a11b23dbc82a069b986cd3156b5ec1981c69-normalize",
+    "67cb44861e15b676a6f17e49d7a2a11b23dbc82a069b986cd3156b5ec1981c69-recommend"
+  ],
+  "maximumNewSessions": 8,
+  "priorReconciliationPath": "research/experiments/exp-03-main-v1/human-review-return-20261219/failure-reconciliation-01.json"
+}

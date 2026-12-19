@@ -1,0 +1,200 @@
+{
+  "schemaVersion": "exp-03-judge-queue-state-v1",
+  "recordedAt": "2026-12-19T01:16:31.905696+00:00",
+  "batchManifestSha256": "ff50efd3c505ad65c7b4aedd7cb2cfdbf551af6e8214d50efa7502f5754b810a",
+  "completedBatches": 1,
+  "completedSessions": 192,
+  "strictValidResponses": 190,
+  "failedResponses": 2,
+  "remainingSessions": 2141,
+  "remainingBatches": 23,
+  "nextBatch": 2,
+  "automaticDispatch": false,
+  "executionTrigger": "EXPLICIT_USER_CONTINUE_REQUEST",
+  "reconciliationPath": "research/experiments/exp-03-main-v1/human-review-return-20261219/batch-02-continuation-01/failure-reconciliation.json",
+  "batches": [
+    {
+      "batch": 1,
+      "file": "batch-01.json",
+      "sessions": 100,
+      "sampledAuditSessions": 100,
+      "status": "TERMINAL_WITH_ONE_RETAINED_FAILURE"
+    },
+    {
+      "batch": 2,
+      "file": "batch-02.json",
+      "sessions": 100,
+      "sampledAuditSessions": 100,
+      "status": "PARTIAL_HELD_USAGE_LIMIT",
+      "terminalSessions": 92,
+      "strictValidResponses": 91,
+      "failedResponses": 1,
+      "notExecutedSessions": 8,
+      "unknownSessions": 0,
+      "inFlightSessions": 0
+    },
+    {
+      "batch": 3,
+      "file": "batch-03.json",
+      "sessions": 100,
+      "sampledAuditSessions": 100,
+      "status": "WAIT_USER_CONTINUE"
+    },
+    {
+      "batch": 4,
+      "file": "batch-04.json",
+      "sessions": 100,
+      "sampledAuditSessions": 100,
+      "status": "WAIT_USER_CONTINUE"
+    },
+    {
+      "batch": 5,
+      "file": "batch-05.json",
+      "sessions": 100,
+      "sampledAuditSessions": 67,
+      "status": "WAIT_USER_CONTINUE"
+    },
+    {
+      "batch": 6,
+      "file": "batch-06.json",
+      "sessions": 100,
+      "sampledAuditSessions": 0,
+      "status": "WAIT_USER_CONTINUE"
+    },
+    {
+      "batch": 7,
+      "file": "batch-07.json",
+      "sessions": 100,
+      "sampledAuditSessions": 0,
+      "status": "WAIT_USER_CONTINUE"
+    },
+    {
+      "batch": 8,
+      "file": "batch-08.json",
+      "sessions": 100,
+      "sampledAuditSessions": 0,
+      "status": "WAIT_USER_CONTINUE"
+    },
+    {
+      "batch": 9,
+      "file": "batch-09.json",
+      "sessions": 100,
+      "sampledAuditSessions": 0,
+      "status": "WAIT_USER_CONTINUE"
+    },
+    {
+      "batch": 10,
+      "file": "batch-10.json",
+      "sessions": 100,
+      "sampledAuditSessions": 0,
+      "status": "WAIT_USER_CONTINUE"
+    },
+    {
+      "batch": 11,
+      "file": "batch-11.json",
+      "sessions": 100,
+      "sampledAuditSessions": 0,
+      "status": "WAIT_USER_CONTINUE"
+    },
+    {
+      "batch": 12,
+      "file": "batch-12.json",
+      "sessions": 100,
+      "sampledAuditSessions": 0,
+      "status": "WAIT_USER_CONTINUE"
+    },
+    {
+      "batch": 13,
+      "file": "batch-13.json",
+      "sessions": 100,
+      "sampledAuditSessions": 0,
+      "status": "WAIT_USER_CONTINUE"
+    },
+    {
+      "batch": 14,
+      "file": "batch-14.json",
+      "sessions": 100,
+      "sampledAuditSessions": 0,
+      "status": "WAIT_USER_CONTINUE"
+    },
+    {
+      "batch": 15,
+      "file": "batch-15.json",
+      "sessions": 100,
+      "sampledAuditSessions": 0,
+      "status": "WAIT_USER_CONTINUE"
+    },
+    {
+      "batch": 16,
+      "file": "batch-16.json",
+      "sessions": 100,
+      "sampledAuditSessions": 0,
+      "status": "WAIT_USER_CONTINUE"
+    },
+    {
+      "batch": 17,
+      "file": "batch-17.json",
+      "sessions": 100,
+      "sampledAuditSessions": 0,
+      "status": "WAIT_USER_CONTINUE"
+    },
+    {
+      "batch": 18,
+      "file": "batch-18.json",
+      "sessions": 100,
+      "sampledAuditSessions": 0,
+      "status": "WAIT_USER_CONTINUE"
+    },
+    {
+      "batch": 19,
+      "file": "batch-19.json",
+      "sessions": 100,
+      "sampledAuditSessions": 0,
+      "status": "WAIT_USER_CONTINUE"
+    },
+    {
+      "batch": 20,
+      "file": "batch-20.json",
+      "sessions": 100,
+      "sampledAuditSessions": 0,
+      "status": "WAIT_USER_CONTINUE"
+    },
+    {
+      "batch": 21,
+      "file": "batch-21.json",
+      "sessions": 100,
+      "sampledAuditSessions": 0,
+      "status": "WAIT_USER_CONTINUE"
+    },
+    {
+      "batch": 22,
+      "file": "batch-22.json",
+      "sessions": 100,
+      "sampledAuditSessions": 0,
+      "status": "WAIT_USER_CONTINUE"
+    },
+    {
+      "batch": 23,
+      "file": "batch-23.json",
+      "sessions": 100,
+      "sampledAuditSessions": 0,
+      "status": "WAIT_USER_CONTINUE"
+    },
+    {
+      "batch": 24,
+      "file": "batch-24.json",
+      "sessions": 33,
+      "sampledAuditSessions": 0,
+      "status": "WAIT_USER_CONTINUE"
+    }
+  ],
+  "holdReason": "CODEX_USAGE_LIMIT",
+  "currentBatchRemainingSessions": 8,
+  "latestBatchReceiptPath": "research/experiments/exp-03-main-v1/human-review-return-20261219/batch-02-receipt.json",
+  "latestBatchReceiptSha256": "1c20a422fdefc014faaf158cfcfd1040a4df0efffaad3f5fb621ba997709c4aa",
+  "reconciliationSha256": "5c15711fa1dd4cd8e2584a1a51c38db58aaba14a2b292643b880b22196c598cf",
+  "latestContinuationReceiptPath": "research/experiments/exp-03-main-v1/human-review-return-20261219/batch-02-continuation-01/receipt.json",
+  "latestContinuationReceiptSha256": "4a06e6a327f8424a813763b7d599ad7be95283640b85ed16131115b5088788b7",
+  "latestQuotaCheckPath": "research/experiments/exp-03-main-v1/human-review-return-20261219/batch-02-continuation-01/quota-check.json",
+  "primaryResetsAtWib": "2026-12-19T11:22:10+07:00"
+}

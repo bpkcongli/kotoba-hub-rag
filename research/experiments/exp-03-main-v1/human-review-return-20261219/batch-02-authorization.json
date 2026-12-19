@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "exp-03-judge-batch-authorization-v1",
+  "recordedAt": "2026-12-19T00:31:57.469889+00:00",
+  "task": "EXP-03",
+  "batch": 2,
+  "userRequest": "Tolong jalankan batch 2 untuk penilaian judge EXP-03",
+  "batchPath": "research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batches/batch-02.json",
+  "batchSha256": "036e0be089b8e230b635e12e3fc3723d64412bafb7203587b27960a11ff71a61",
+  "maximumSessions": 100,
+  "maximumConcurrentSessions": 3,
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "medium",
+  "operatorRetries": 0,
+  "modelFallback": false,
+  "judgeIncludedProOnly": true,
+  "purchasedJudgeCreditsAllowed": false,
+  "automaticNextBatchDispatch": false,
+  "launcherSnapshots": {
+    "research/experiments/exp-03-main-v1/human-review-return-20261219/launcher-batch-02/sessions.ts": "060ef3ad07689e6674f9e5153973195ce13e5cdc3683e673a59808973a695d02",
+    "research/experiments/exp-03-main-v1/human-review-return-20261219/launcher-batch-02/attempts.ts": "2791d49f7a3f64285b0152af81e98382cd901685a54c10f471941eff46db3fe5",
+    "research/experiments/exp-03-main-v1/human-review-return-20261219/launcher-batch-02/session-audit.ts": "8bec42d052bed98361ee3b88d43711093ad0afdfaf478c15085505f8f165c803"
+  },
+  "priorBatchReceiptSha256": "ba01af54515da77783f9f476cd4bd8f06651484d63a478b4a62012c9ea2fcc94",
+  "reconciliationPath": "research/experiments/exp-03-main-v1/human-review-return-20261219/failure-reconciliation-01.json"
+}

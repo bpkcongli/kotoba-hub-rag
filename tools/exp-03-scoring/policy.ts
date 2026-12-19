@@ -3,6 +3,17 @@ export interface AuditDecision {
   readonly icc: number | null;
 }
 
+export function judgeCohortReadiness(sampleComplete: boolean, cohorts: ReadonlySet<string>) {
+  if (cohorts.size > 1) {
+    return { complete: false, reason: 'MIXED_JUDGE_PROVIDER_COHORTS_NOT_CALIBRATED' };
+  }
+
+  return {
+    complete: sampleComplete && cohorts.size === 1,
+    reason: sampleComplete && cohorts.size === 1 ? null : 'AUDIT_NOT_COMPLETE',
+  };
+}
+
 export function judgeEligibility(audit: AuditDecision) {
   if (audit.icc !== null && !Number.isFinite(audit.icc)) {
     throw new Error('ICC must be finite or null');

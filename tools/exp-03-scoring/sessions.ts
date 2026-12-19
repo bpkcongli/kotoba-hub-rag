@@ -9,14 +9,16 @@ import type { CodexRequest } from '@eval02/judge';
 import type { Mode, Operation } from '@eval/metric';
 import { object } from '../exp-03-human-review/sources.ts';
 import { auditEvents } from './session-audit.ts';
+import { assertOrbitPlan, orbitExecution } from './provider.ts';
 import {
   assertPlanBinding,
+  assertReconciledFailure,
   attemptState,
   selectUndispatched,
   validateAttemptInventory,
 } from './attempts.ts';
 
-const [action, exportPath, outputPath, batchPath, reconciliationPath, ...extra] =
+const [action, exportPath, outputPath, batchPath, reconciliationPath, providerPath, ...extra] =
   process.argv.slice(2);
 
 assert.ok(
@@ -27,6 +29,14 @@ const binary = '/tmp/exp03-codex-client-0.177.3/node_modules/.bin/codex';
 const input = resolve(exportPath);
 const output = resolve(outputPath);
 const manifest = object(await readJson(`${input}/manifest.json`));
+const execution = providerPath ? orbitExecution(await readJson(providerPath)) : null;
+
+if (action === 'run-batch') {
+  assert.ok(execution && providerPath, 'An explicit Orbit provider amendment is required');
+  assert.equal(hash(await readFile(execution.sourceConfigPath)), execution.sourceConfigSha256);
+  assert.equal(hash(await readFile(`${input}/manifest.json`)), execution.exportManifestSha256);
+  assert.ok(process.env.ORBIT_API_KEY, 'ORBIT_API_KEY must be available; no ChatGPT fallback');
+}
 
 assert.equal(manifest.schemaVersion, 'exp-03-codex-export-v1');
 assert.equal(manifest.maximumSessions, 2333);
@@ -75,6 +85,7 @@ async function exists(path: string) {
 }
 
 async function runTask(task: Record<string, unknown>) {
+  assert.ok(execution && providerPath);
   const id = String(task.taskId);
 
   assert.match(id, /^[a-f0-9]{64}-(generate|evaluate|normalize|recommend)$/u);
@@ -106,7 +117,7 @@ async function runTask(task: Record<string, unknown>) {
     responsePath,
   ];
   const settings = {
-    model_reasoning_effort: 'medium',
+    ...execution.settings,
     project_doc_max_bytes: 0,
     'skills.include_instructions': false,
     'skills.bundled.enabled': false,
@@ -141,11 +152,16 @@ async function runTask(task: Record<string, unknown>) {
     inputSha256: hash(await readFile(`${input}/${id}/prompt.txt`)),
     exportManifestSha256: hash(await readFile(`${input}/manifest.json`)),
     launcherSha256: hash(await readFile('tools/exp-03-scoring/sessions.ts')),
+    judgeProvider: 'orbit',
+    judgeEndpoint: execution.endpoint,
+    judgeCohortId: execution.cohortId,
+    providerAmendmentSha256: hash(await readFile(providerPath)),
     retry: false,
     status: 'CHECKPOINT_BEFORE_DISPATCH',
   };
 
   assert.ok(Date.parse(plan.startedAt) > Date.parse(String(manifest.frozenAt)));
+  assertOrbitPlan(plan);
 
   await write(checkpoint, plan);
 
@@ -267,9 +283,8 @@ if (action === 'plan') {
   assert.ok(batchPath, 'An explicit immutable batch file (at most 100 tasks) is required');
   assert.ok(
     !process.env.OPENAI_API_KEY && !process.env.CODEX_API_KEY,
-    'Use existing ChatGPT login only',
+    'Use the explicitly configured ORBIT_API_KEY only',
   );
-  assert.equal(object(await readJson('/home/user/.codex/auth.json')).auth_mode, 'chatgpt');
   assert.equal(
     execFileSync(binary, ['--version'], { encoding: 'utf8' }).trim(),
     'codex-cli 0.177.3',
@@ -299,6 +314,9 @@ if (action === 'plan') {
   validateAttemptInventory(names, new Set(tasks.map((task) => String(task.taskId))));
   const reconciliation = reconciliationPath ? object(await readJson(reconciliationPath)) : null;
   const failures = reconciliation ? object(reconciliation.terminalFailures) : {};
+  const classifications = reconciliation?.failureClassifications
+    ? object(reconciliation.failureClassifications)
+    : {};
   if (reconciliation) {
     assert.equal(reconciliation.schemaVersion, 'exp-03-judge-failure-reconciliation-v1');
     assert.equal(
@@ -327,13 +345,18 @@ if (action === 'plan') {
       inputSha256: hash(await readFile(`${input}/${id}/prompt.txt`)),
     });
     if (result.status !== 'SCORED_PENDING_STRICT_IMPORT') {
-      assert.equal(result.status, 'FAILED', 'Unknown session requires reconciliation; hold');
-      assert.equal(result.timedOut, false);
-      assert.equal(result.exitCode, 0);
-      assert.equal(
+      assert.equal(result.eventsSha256, hash(await readFile(`${output}/${id}.events.jsonl`)));
+      assert.equal(result.stderrSha256, hash(await readFile(`${output}/${id}.stderr.log`)));
+      if (result.responseSha256 !== null) {
+        assert.equal(result.responseSha256, hash(await readFile(`${output}/${id}.response.json`)));
+      }
+
+      assertReconciledFailure(
+        result,
         failures[id],
         hash(await readFile(resultPath)),
-        `Unreconciled terminal failure: ${id}`,
+        await auditEvents(`${output}/${id}.events.jsonl`),
+        classifications[id],
       );
     }
   }
@@ -341,6 +364,12 @@ if (action === 'plan') {
   const ids = selectUndispatched(
     batchTasks.map((task) => String(task.taskId)),
     names,
+  );
+  assert.ok(execution);
+  assert.ok(ids.length <= execution.taskIds.length);
+  assert.ok(
+    ids.every((id) => execution.taskIds.includes(id)),
+    'Task outside the Orbit amendment',
   );
   const selected = batchTasks.filter((task) => ids.includes(String(task.taskId)));
   let cursor = 0;

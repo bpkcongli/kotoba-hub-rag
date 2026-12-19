@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "exp-03-judge-provider-amendment-v1",
+  "recordedAt": "2026-12-19T01:26:38.099180+00:00",
+  "task": "EXP-03",
+  "batch": 2,
+  "cohortId": "exp-03-judge-orbit-v1",
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "medium",
+  "maximumNewSessions": 8,
+  "maximumConcurrentSessions": 3,
+  "operatorRetries": 0,
+  "clientRequestRetries": 0,
+  "clientStreamRetries": 0,
+  "modelFallback": false,
+  "purchasedCreditsAllowed": false,
+  "sourceConfigPath": "/home/user/.codex/config.toml",
+  "sourceConfigSha256": "843da519eb777167772fac619227faf20e04be070e625252746d515898250fd2",
+  "exportManifestSha256": "84f6e272a4fe0b5cc98e772e388260596642c6699420197130c53f8836867fb8",
+  "provider": {
+    "id": "orbit",
+    "name": "Mampu Orbit",
+    "base_url": "https://orbit.digitalcommunitylabs.com/api/v1",
+    "env_key": "ORBIT_API_KEY",
+    "wire_api": "responses"
+  },
+  "authorizedTaskIds": [
+    "664eb6e85773f2deae35f45d6a64f5e9030d892d91c7b9f808479e4465b89cf5-normalize",
+    "664eb6e85773f2deae35f45d6a64f5e9030d892d91c7b9f808479e4465b89cf5-recommend",
+    "66a9d9770bac0fd7e6ae5e24061a1742d29d5cb6c5f7c619275a3ad680b5e23a-normalize",
+    "66a9d9770bac0fd7e6ae5e24061a1742d29d5cb6c5f7c619275a3ad680b5e23a-recommend",
+    "66ae83056fe10b75e817550fed449e0719915543c4697336b4b80280000c132f-evaluate",
+    "678dd643cc2ca0e53061c26345089857194e0578547678983478a0fc9f455d2b-evaluate",
+    "67cb44861e15b676a6f17e49d7a2a11b23dbc82a069b986cd3156b5ec1981c69-normalize",
+    "67cb44861e15b676a6f17e49d7a2a11b23dbc82a069b986cd3156b5ec1981c69-recommend"
+  ],
+  "authorization": {
+    "continueRequest": "Tolong lanjutkan 8 task yang belum dieksekusi",
+    "providerCorrection": "Sepertinya kamu menggunakan akun yang salah untuk penilaian judge. Apakah kamu menggunakan account andrian8367@gmail.com? Kalau iya, tolong ganti agar menggunakan model provider orbit, lihat /home/user/.codex/config.toml. Jenis model masih sama yaitu GPT 6.1 Sol Medium",
+    "scope": "Delapan task batch 02 yang belum pernah dicoba; memakai kredensial Orbit existing; tidak membeli kredit atau mengotorisasi batch 03."
+  },
+  "supersedesForTheseTasks": [
+    "ChatGPT-login-only authentication",
+    "judgeIncludedProOnly"
+  ],
+  "retainedHistoricalCohort": "exp-03-judge-chatgpt-login-v1",
+  "historicalSessions": 192,
+  "historicalArtifactsSha256": "84d3f715c7a708ecfc67dd2e23defa1cb70ce53f39a2886e7c40995104171f36",
+  "policy": "Model, reasoning, prompt, rubric, assessment, human ratings, dan export frozen dipertahankan. Perubahan provider dicatat sebagai cohort baru; ICC lintas provider ditahan sampai ada keputusan/kalibrasi terpisah.",
+  "sourceConfigEffort": "high",
+  "effectiveEffortOverride": "medium",
+  "actualProviderAccountIdentity": null,
+  "servedModelRevision": null,
+  "providerInternalRetries": null,
+  "usage": null,
+  "costUsd": null,
+  "billingNote": "Tarif, kuota, dan settlement Orbit belum terverifikasi; tidak mengklaim memakai kuota ChatGPT Pro atau biaya nol.",
+  "secretsStored": false,
+  "globalConfigModified": false
+}

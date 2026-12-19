@@ -1,3 +1,8 @@
+import assert from 'node:assert/strict';
+
+import type { inspectEvents } from './session-audit.ts';
+import { assertOrbitPlan } from './provider.ts';
+
 export const attemptSuffixes = [
   'plan.json',
   'result.json',
@@ -28,8 +33,6 @@ export function validateAttemptInventory(names: ReadonlySet<string>, taskIds: Re
     if (!taskIds.has(id)) throw new Error(`Unknown task artifact: ${name}`);
   }
 }
-import assert from 'node:assert/strict';
-
 export function assertPlanBinding(
   plan: Record<string, unknown>,
   result: Record<string, unknown>,
@@ -51,6 +54,47 @@ export function assertPlanBinding(
   const args = plan.arguments as unknown[];
   assert.equal(args[args.indexOf('--model') + 1], 'gpt-6.1-sol');
   assert.ok(args.includes('model_reasoning_effort="medium"'));
+
+  if (plan.judgeProvider !== undefined) assertOrbitPlan(plan);
+}
+
+export function assertReconciledFailure(
+  result: Record<string, unknown>,
+  reconciledSha256: unknown,
+  actualSha256: string,
+  audit: ReturnType<typeof inspectEvents>,
+  classification: unknown,
+) {
+  assert.equal(result.status, 'FAILED', 'Unknown session requires reconciliation; hold');
+  assert.equal(result.timedOut, false);
+  assert.equal(
+    reconciledSha256,
+    actualSha256,
+    `Unreconciled terminal failure: ${String(result.taskId)}`,
+  );
+
+  for (const key of [
+    'threadCount',
+    'sessionReference',
+    'completedTurns',
+    'externalToolEvents',
+    'errorEvents',
+  ] as const) {
+    assert.equal(result[key], audit[key], `Failure event mismatch: ${key}`);
+  }
+  assert.equal(audit.threadCount, 1);
+  assert.ok(audit.sessionReference);
+  assert.equal(audit.externalToolEvents, 0);
+
+  if (result.exitCode === 0) {
+    assert.equal(audit.completedTurns, 1);
+    assert.equal(audit.errorEvents, 0);
+  } else {
+    assert.equal(result.exitCode, 1, 'Only an explicit usage-limit failure may continue');
+    assert.equal(classification, 'CODEX_USAGE_LIMIT');
+    assert.equal(audit.usageLimitReached, true);
+    assert.equal(audit.completedTurns, 0);
+  }
 }
 
 export function selectUndispatched(taskIds: readonly string[], names: ReadonlySet<string>) {

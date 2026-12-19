@@ -26,10 +26,20 @@ Reference memakai DS-02 aktual; overlay reference pilot tidak diterapkan ulang.
 Launcher diadaptasi dari `tools/eval-02/v2-sessions.ts`; source pilot tidak
 diubah. Client tetap Codex 0.177.3, model `gpt-6.1-sol`, reasoning `medium`.
 Client sementara dipasang di `/tmp/exp03-codex-client-0.177.3`, tanpa
-instalasi global. Hanya login ChatGPT yang diterima. API key, pembelian kredit,
-model fallback dan retry aplikasi ditolak. Keputusan anggaran yang berlaku
-adalah amendemen EXP-03 pada 16 Desember 2026, termasuk batas Pro-only judge;
-pengeluaran dan usage yang tidak tersedia tetap null.
+instalasi global. Sesi historis memakai login ChatGPT. Koreksi peneliti pada
+19 Desember 2026 memilih provider `orbit` dari `/home/user/.codex/config.toml`
+untuk delapan task sisa batch 02. Launcher kini mewajibkan amendemen provider
+eksplisit dan `ORBIT_API_KEY`; reasoning tetap `medium` meskipun konfigurasi
+global memakai `high`. Config global tidak diubah dan nilai key tidak dicatat.
+Pembelian kredit, model fallback, retry aplikasi serta retry request/stream
+client dinonaktifkan. Pengeluaran dan usage yang tidak tersedia tetap null;
+Orbit tidak diklaim memakai kuota ChatGPT Pro atau memiliki biaya nol.
+
+[Amendemen Orbit](../../research/experiments/exp-03-main-v1/human-review-return-20261219/judge-orbit-v1-20261219/amendment.json)
+mengikat endpoint, hash config sumber, export frozen, dan delapan ID task.
+Kebijakan autentikasi ChatGPT/Pro-only pada manifest historis digantikan
+khusus scope tersebut, tanpa menulis ulang manifest. Cohort Orbit
+`exp-03-judge-orbit-v1` terpisah dari `exp-03-judge-chatgpt-login-v1`.
 
 ```sh
 node --import tsx tools/exp-03-scoring/cli.ts batches /tmp/new-exp03-scoring /tmp/new-exp03-batches
@@ -46,7 +56,7 @@ Batch setelah 100 sesi pertama hanya dijalankan saat peneliti meminta lanjut.
 Untuk menjalankan satu batch yang sudah diotorisasi, gunakan file batch tersebut:
 
 ```sh
-node --import tsx tools/exp-03-scoring/sessions.ts run-batch artifacts/exp-03/exp-03-main-v1-scoring-20261219/export artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batches/batch-02.json research/experiments/exp-03-main-v1/human-review-return-20261219/failure-reconciliation-01.json
+node --import tsx tools/exp-03-scoring/sessions.ts run-batch artifacts/exp-03/exp-03-main-v1-scoring-20261219/export artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batches/batch-02.json research/experiments/exp-03-main-v1/human-review-return-20261219/batch-02-continuation-01/failure-reconciliation.json research/experiments/exp-03-main-v1/human-review-return-20261219/judge-orbit-v1-20261219/amendment.json
 ```
 
 `run-batch` hanya memilih task pada file batch yang belum memiliki artefak attempt.
@@ -54,7 +64,7 @@ Task terminal dilewati, sehingga melanjutkan batch yang sama tidak mengirim ulan
 Sesi baru memakai direktori kosong, konteks repository dan tool dinonaktifkan,
 dengan maksimum tiga sesi bersamaan. Event JSONL diaudit untuk session ID,
 turn selesai, error dan pemakaian tool. Output langsung divalidasi terhadap
-request dan assessment frozen. Bukti pemilihan model berasal dari argumen
+request dan assessment frozen. Bukti pemilihan model/provider berasal dari argumen
 client; served revision dan retry internal provider tidak terverifikasi.
 
 Checkpoint ditulis dan kedua log dibuka secara eksklusif sebelum dispatch.
@@ -63,6 +73,21 @@ artefak tanpa checkpoint, dan task asing menahan kelanjutan. Jangan menghapus
 checkpoint untuk mengulangi task. Riwayat kegagalan terminal harus direkonsiliasi
 dengan hash result sebelum melanjutkan task lain. Receipt tersebut tidak
 mengizinkan retry. `UNKNOWN` tetap menahan eksekusi.
+
+Kegagalan proses exit code 1 dapat direkonsiliasi hanya untuk
+`failureClassifications[taskId] = "CODEX_USAGE_LIMIT"` yang terikat hash result.
+Launcher memeriksa ulang hash log/response dan event: satu thread, nol turn
+selesai, tanpa tool eksternal, dan seluruh error menyatakan batas penggunaan.
+Timeout, UNKNOWN, error proses lain, atau hash yang berbeda tetap menahan
+eksekusi. Task gagal tetap terminal; hanya task tanpa artefak attempt dipilih.
+
+Pemeriksaan kelanjutan batch 02 pada 19 Desember 2026 masih menemukan kuota
+100% dan `ordinaryUsageAllowed=false`, sehingga tidak ada sesi baru.
+Receipt rekonsiliasi yang sudah diverifikasi berada pada
+`research/experiments/exp-03-main-v1/human-review-return-20261219/batch-02-continuation-01/failure-reconciliation.json`.
+Pemeriksaan kuota melalui `account/rateLimits/read` tersebut berlaku untuk
+login ChatGPT historis. Kelanjutan Orbit memakai amendemen provider tersendiri;
+status kuota ChatGPT tidak membuktikan ketersediaan atau billing Orbit.
 
 Sesi awal memakai launcher sebelum pembatasan batch; salinan source historisnya
 disimpan pada `launcher-before-batches/` dalam evidence pengembalian. Batas
@@ -80,8 +105,9 @@ node --import tsx tools/exp-03-scoring/cli.ts audit artifacts/exp-03/exp-03-main
 Command ini membuat snapshot import, pasangan manusia/judge, serta laporan.
 Snapshot parsial mencatat task belum dieksekusi dan checkpoint belum selesai;
 ICC serta keputusan judge ditahan sampai seluruh sampel mencapai status
-terminal. Gagal dan unknown tidak menjadi nol. Tidak ada inference pada
-command audit.
+terminal. Audit juga menahan pooling ICC ketika terdapat lebih dari satu
+cohort provider, dengan alasan `MIXED_JUDGE_PROVIDER_COHORTS_NOT_CALIBRATED`.
+Gagal dan unknown tidak menjadi nol. Tidak ada inference pada command audit.
 
 Audit lengkap memakai ICC(A,1), ambang point estimate 0,75, bootstrap cluster
 kasus berstrata 10.000 kali dan seed instrumen frozen. Q4 generate/evaluate
@@ -99,6 +125,8 @@ seluruh outcome dan biaya, serta bukti handoff yang dapat diverifikasi.
 
 ```sh
 node --import tsx tools/exp-03-scoring/scoring.test.ts
+node --import tsx tools/exp-03-scoring/reconciliation.test.ts
+node --import tsx tools/exp-03-scoring/provider.test.ts
 node node_modules/typescript/bin/tsc -p tools/exp-03-scoring/tsconfig.json --noEmit
 node node_modules/eslint/bin/eslint.js --config tools/exp-03-scoring/eslint.config.mjs tools/exp-03-scoring/*.ts
 node node_modules/prettier/bin/prettier.cjs --check tools/exp-03-scoring

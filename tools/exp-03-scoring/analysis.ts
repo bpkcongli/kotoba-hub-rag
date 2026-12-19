@@ -10,7 +10,7 @@ import { hash, readJson } from '@eval02/package';
 import { analyzeQ3Agreement } from '../exp-02/q3-agreement.ts';
 import { array, frozenRoot, instrumentRoot, object, text } from '../exp-03-human-review/sources.ts';
 import { verifyHumanFreeze, writeJson } from './export.ts';
-import { componentEligibility, judgeEligibility } from './policy.ts';
+import { componentEligibility, judgeCohortReadiness, judgeEligibility } from './policy.ts';
 import { auditEvents } from './session-audit.ts';
 import { assertPlanBinding, attemptState, validateAttemptInventory } from './attempts.ts';
 
@@ -51,6 +51,7 @@ export async function analyzeMain(
   const sourceBindings: Record<string, string> = {};
   const imported: Record<string, unknown>[] = [];
   const ratingsByKey = new Map<string, Ratings>();
+  const judgeCohorts = new Map<string, number>();
 
   for (const row of mapping) {
     const key = `${text(row.reviewId)}-${text(row.operation)}`;
@@ -58,6 +59,7 @@ export async function analyzeMain(
     let validationError: string | null = null;
     let ratings: Ratings | null = null;
     let sessionReference: string | null = null;
+    let judgeCohortId: string | null = null;
 
     if (row.taskId) {
       const id = text(row.taskId);
@@ -66,6 +68,11 @@ export async function analyzeMain(
       if (state === 'TERMINAL_CANDIDATE') {
         const resultPath = `${sessionDirectory}/${resultName}`;
         const result = object(await readJson(resultPath));
+        judgeCohortId =
+          result.judgeCohortId === undefined
+            ? 'exp-03-judge-chatgpt-login-v1'
+            : text(result.judgeCohortId);
+        judgeCohorts.set(judgeCohortId, (judgeCohorts.get(judgeCohortId) ?? 0) + 1);
         const planPath = `${sessionDirectory}/${id}.plan.json`;
         assertPlanBinding(object(await readJson(planPath)), result, {
           taskId: id,
@@ -150,7 +157,14 @@ export async function analyzeMain(
         qualityComponents.map((component) => [component, absent(`JUDGE_${status}`)]),
       ) as Ratings);
     ratingsByKey.set(key, resolved);
-    imported.push({ ...row, status, validationError, sessionReference, ratings: resolved });
+    imported.push({
+      ...row,
+      status,
+      validationError,
+      sessionReference,
+      judgeCohortId,
+      ratings: resolved,
+    });
   }
 
   const sample = imported.filter((row) => row.sampledForHumanAudit);
@@ -158,7 +172,12 @@ export async function analyzeMain(
     !['NOT_EXECUTED', 'IN_FLIGHT_OR_UNRESOLVED_CHECKPOINT', 'ORPHAN_ARTIFACTS'].includes(
       text(row.status),
     );
-  const auditComplete = sample.length === 480 && sample.every(terminal);
+  const sampleTerminalComplete = sample.length === 480 && sample.every(terminal);
+  const cohortReadiness = judgeCohortReadiness(
+    sampleTerminalComplete,
+    new Set(judgeCohorts.keys()),
+  );
+  const auditComplete = cohortReadiness.complete;
   const dataset = array(object(await readJson('research/datasets/ds-02-v2/main.json')).cases).map(
     object,
   );
@@ -256,6 +275,9 @@ export async function analyzeMain(
     humanRaterId: human.freeze.humanRaterId,
     independentHumanBlindingClaimed: false,
     auditComplete,
+    sampleTerminalComplete,
+    judgeCohorts: Object.fromEntries(judgeCohorts),
+    judgeCohortReadiness: cohortReadiness,
     scheduledMainChildren: 2400,
     sampledChildren: sample.length,
     recordedSessions: sessions.size,

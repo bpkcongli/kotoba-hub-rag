@@ -1,17 +1,17 @@
 {
   "schemaVersion": "exp-03-judge-queue-state-v1",
-  "recordedAt": "2026-12-18T23:53:11.229457+00:00",
+  "recordedAt": "2026-12-19T01:29:54.536283+00:00",
   "batchManifestSha256": "ff50efd3c505ad65c7b4aedd7cb2cfdbf551af6e8214d50efa7502f5754b810a",
-  "completedBatches": 1,
-  "completedSessions": 100,
-  "strictValidResponses": 99,
-  "failedResponses": 1,
-  "remainingSessions": 2233,
-  "remainingBatches": 23,
-  "nextBatch": 2,
+  "completedBatches": 2,
+  "completedSessions": 200,
+  "strictValidResponses": 198,
+  "failedResponses": 2,
+  "remainingSessions": 2133,
+  "remainingBatches": 22,
+  "nextBatch": 3,
   "automaticDispatch": false,
   "executionTrigger": "EXPLICIT_USER_CONTINUE_REQUEST",
-  "reconciliationPath": "research/experiments/exp-03-main-v1/human-review-return-20261219/failure-reconciliation-01.json",
+  "reconciliationPath": "research/experiments/exp-03-main-v1/human-review-return-20261219/batch-02-continuation-01/failure-reconciliation.json",
   "batches": [
     {
       "batch": 1,
@@ -25,7 +25,17 @@
       "file": "batch-02.json",
       "sessions": 100,
       "sampledAuditSessions": 100,
-      "status": "WAIT_USER_CONTINUE"
+      "status": "TERMINAL_WITH_ONE_RETAINED_FAILURE_MIXED_PROVIDER_COHORTS",
+      "terminalSessions": 100,
+      "strictValidResponses": 99,
+      "failedResponses": 1,
+      "notExecutedSessions": 0,
+      "unknownSessions": 0,
+      "inFlightSessions": 0,
+      "judgeCohorts": {
+        "exp-03-judge-chatgpt-login-v1": 92,
+        "exp-03-judge-orbit-v1": 8
+      }
     },
     {
       "batch": 3,
@@ -181,5 +191,24 @@
       "sampledAuditSessions": 0,
       "status": "WAIT_USER_CONTINUE"
     }
-  ]
+  ],
+  "holdReason": null,
+  "currentBatchRemainingSessions": 0,
+  "latestBatchReceiptPath": "research/experiments/exp-03-main-v1/human-review-return-20261219/judge-orbit-v1-20261219/receipt.json",
+  "latestBatchReceiptSha256": "ecd947b20c78dbd5d83f4d6e3705d4ed03d2b4eb222ba4edbe2b9730077271ef",
+  "reconciliationSha256": "5c15711fa1dd4cd8e2584a1a51c38db58aaba14a2b292643b880b22196c598cf",
+  "latestContinuationReceiptPath": "research/experiments/exp-03-main-v1/human-review-return-20261219/judge-orbit-v1-20261219/receipt.json",
+  "latestContinuationReceiptSha256": "ecd947b20c78dbd5d83f4d6e3705d4ed03d2b4eb222ba4edbe2b9730077271ef",
+  "latestQuotaCheckPath": "research/experiments/exp-03-main-v1/human-review-return-20261219/batch-02-continuation-01/quota-check.json",
+  "primaryResetsAtWib": "2026-12-19T11:22:10+07:00",
+  "judgeProvider": "orbit",
+  "judgeCohortId": "exp-03-judge-orbit-v1",
+  "judgeProviderAmendmentPath": "research/experiments/exp-03-main-v1/human-review-return-20261219/judge-orbit-v1-20261219/amendment.json",
+  "judgeProviderAmendmentSha256": "10d65907aa1af472315870a7f7fabafd9f1ec0965dc35921bd0c086c5e78dc90",
+  "judgeCohorts": {
+    "exp-03-judge-orbit-v1": 8,
+    "exp-03-judge-chatgpt-login-v1": 192
+  },
+  "iccHoldReason": "MIXED_JUDGE_PROVIDER_COHORTS_NOT_CALIBRATED",
+  "nextBatchProviderAuthorization": "NOT_AUTHORIZED_BY_EIGHT_TASK_AMENDMENT"
 }

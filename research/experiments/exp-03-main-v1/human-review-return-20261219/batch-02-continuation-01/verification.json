@@ -1,0 +1,33 @@
+{
+  "recordedAt": "2026-12-19T01:16:31.905696+00:00",
+  "status": "VERIFIED_QUOTA_HOLD_NO_NEW_SESSIONS",
+  "testsPassed": 11,
+  "testsFailed": 0,
+  "typecheckExitCode": 0,
+  "lintExitCode": 0,
+  "formatExitCode": 0,
+  "gitDiffCheckExitCode": 0,
+  "readOnlyAuditExitCode": 0,
+  "auditReproducedExceptTimestamp": true,
+  "strictImportsAndPairedUnitsByteIdentical": true,
+  "previousArtifactHashesVerified": 960,
+  "priorQueueStateSha256": "6c8b9df7351470cb720d2ab4d557a0b0dabd0258b4022d8be5202313ad79b0e0",
+  "modelSessionsCreated": 0,
+  "externalPacketsSent": 0,
+  "evidenceFiles": {
+    "research/experiments/exp-03-main-v1/human-review-return-20261219/batch-02-continuation-01/authorization.json": "da55258c337be8ea4bac27d11111fe2767b545bfad3d9ad6ca8fc8e619c3a74e",
+    "research/experiments/exp-03-main-v1/human-review-return-20261219/batch-02-continuation-01/failure-reconciliation.json": "5c15711fa1dd4cd8e2584a1a51c38db58aaba14a2b292643b880b22196c598cf",
+    "research/experiments/exp-03-main-v1/human-review-return-20261219/batch-02-continuation-01/receipt.json": "4a06e6a327f8424a813763b7d599ad7be95283640b85ed16131115b5088788b7",
+    "research/experiments/exp-03-main-v1/human-review-return-20261219/batch-02-continuation-01/preflight.json": "f57abf0b60130e428bd12211c220102c95ed2db804c9efe9461e7a30ae05b4d4",
+    "research/experiments/exp-03-main-v1/human-review-return-20261219/batch-02-continuation-01/quota-check.json": "c7268486d2bd027d9a427afda4a97678f2182f81d3bf3672eb8b3b5bd7993dd5",
+    "research/experiments/exp-03-main-v1/human-review-return-20261219/batch-02-continuation-01/queue-state.json": "800d63a077714c65a4942b8e6055d8bfa4ed4afefe2ccadf1acfae7410a2b46e",
+    "research/experiments/exp-03-main-v1/human-review-return-20261219/batch-02-continuation-01/prepared-launcher/sessions.ts": "e2cac4a9688dfeb09f79a149bbfdf25c0c710dd095744ddaa14a712939940a69",
+    "research/experiments/exp-03-main-v1/human-review-return-20261219/batch-02-continuation-01/prepared-launcher/session-audit.ts": "fe91cf9d7383cca7621a7eb17b1dd68190dbdaaba77aa6310b4065c831f650aa",
+    "research/experiments/exp-03-main-v1/human-review-return-20261219/batch-02-continuation-01/prepared-launcher/reconciliation.test.ts": "f9cf0b0592b27f590297357df9bb586f5897fc4f1f40841ee514246950399b48",
+    "research/experiments/exp-03-main-v1/human-review-return-20261219/batch-02-continuation-01/prepared-launcher/attempts.ts": "4cfc14fceb7600e17662c2b3b9f1fac3a365e4f8493948143d8a7eaadbc48705",
+    "research/experiments/exp-03-main-v1/human-review-return-20261219/queue-state.json": "800d63a077714c65a4942b8e6055d8bfa4ed4afefe2ccadf1acfae7410a2b46e",
+    "tools/exp-03-scoring/README.md": "31e2044655a62249e5a887acc1b705c2ad3be09578de9ad05dc8abbd93a803c1",
+    "docs/research/EXP-03-judge-batch-02.md": "90998ba449e0dfe893b3ee40bd77e9a2824289fbee693250bfb44169b50b8d6b",
+    "docs/research/EXP-03-human-review-results.md": "115a24b32b0f13467d0f415552476bb87bf505395aaac920c7afcbdf90391a63"
+  }
+}

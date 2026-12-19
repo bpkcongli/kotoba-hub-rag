@@ -1,0 +1,30 @@
+{
+  "recordedAt": "2026-12-19T01:14:24.696715+00:00",
+  "task": "EXP-03",
+  "batch": 2,
+  "userRequest": "Tolong lanjutkan 8 task yang belum dieksekusi",
+  "destination": "Codex/OpenAI",
+  "payload": "Same anonymous experiment input/output, evidence, reference, rubric authorized for batch 02",
+  "priorExternalConsentPath": "research/experiments/exp-03-main-v1/human-review-return-20261219/batch-02-external-consent.json",
+  "priorExternalConsentSha256": "1e769d865b840c4379b261e28d6a8bb97b4fda90db5bd3f299ac290d19c8e1d7",
+  "batchPath": "research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batches/batch-02.json",
+  "batchSha256": "036e0be089b8e230b635e12e3fc3723d64412bafb7203587b27960a11ff71a61",
+  "maximumNewSessions": 8,
+  "authorizedTaskIds": [
+    "664eb6e85773f2deae35f45d6a64f5e9030d892d91c7b9f808479e4465b89cf5-normalize",
+    "664eb6e85773f2deae35f45d6a64f5e9030d892d91c7b9f808479e4465b89cf5-recommend",
+    "66a9d9770bac0fd7e6ae5e24061a1742d29d5cb6c5f7c619275a3ad680b5e23a-normalize",
+    "66a9d9770bac0fd7e6ae5e24061a1742d29d5cb6c5f7c619275a3ad680b5e23a-recommend",
+    "66ae83056fe10b75e817550fed449e0719915543c4697336b4b80280000c132f-evaluate",
+    "678dd643cc2ca0e53061c26345089857194e0578547678983478a0fc9f455d2b-evaluate",
+    "67cb44861e15b676a6f17e49d7a2a11b23dbc82a069b986cd3156b5ec1981c69-normalize",
+    "67cb44861e15b676a6f17e49d7a2a11b23dbc82a069b986cd3156b5ec1981c69-recommend"
+  ],
+  "operatorRetries": 0,
+  "maximumConcurrentSessions": 3,
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "medium",
+  "purchasedJudgeCreditsAllowed": false,
+  "modelFallback": false,
+  "automaticNextBatchDispatch": false
+}
