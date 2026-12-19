@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "exp-03-judge-predispatch-diagnostic-v1",
+  "recordedAt": "2026-12-19T21:50:37.512139+00:00",
+  "batch": 16,
+  "dispatchRecord": "dispatch-01.json",
+  "dispatchRecordSha256": "e85342ad0e8911c042cfec70a265d30aa67f3a9e92807b20c54de7236613c107",
+  "status": "NO_TASK_DISPATCH",
+  "failure": "EPERM during execFileSync(client, [--version]); stdout reported codex-cli 0.177.3, spawnSync flagged EPERM.",
+  "newTaskPlansAtFailure": 0,
+  "newTaskResultsAtFailure": 0,
+  "modelCallsAtFailure": 0,
+  "continuation": "Same authorized 100 unattempted tasks using sandbox escalation, no task retry, no source/config mutation.",
+  "independentRepositoryReviewPerformed": false,
+  "independentReviewLimitation": "Read-only reviewer could not access filesystem tools in its session; main agent verifies directly."
+}

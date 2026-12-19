@@ -1,0 +1,59 @@
+✔ Batches cover every task once, prioritize audit tasks, and cap each dispatch at 100 (14.448007ms)
+✔ Orphan artifacts and unfinished checkpoints prevent dispatch; terminal tasks never repeat (1.337232ms)
+✔ Terminal results must retain the exact checkpoint and frozen task/prompt/model bindings (0.55701ms)
+✔ An isolated completed session retains actual session ID and observable CLI usage (0.272725ms)
+✔ Tool use, errors, repeated sessions and unfinished turns remain visible (0.262168ms)
+✔ Main audit uses the frozen point threshold and withholds incomplete/undefined decisions (0.184828ms)
+✔ A favorable sample ICC cannot replace missing all-output manual coverage (0.238308ms)
+✔ A changed frozen rating is rejected before export or scoring can proceed (5.00223ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 25.441597
+✔ A hash-bound usage-limit failure permits only previously unattempted tasks (1.10824ms)
+✔ Reconciliation rejects unknown, timeout, tool-use, mismatched, and unclassified failures (2.427181ms)
+✔ Completed invalid responses remain reconcilable without enabling process-failure fallback (0.227179ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 8.519411
+✔ Orbit arguments pin the requested provider, medium effort, env auth, and zero client retries (3.244626ms)
+✔ Provider amendments reject model, effort, destination, auth, retry, and task-scope drift (2.966812ms)
+✔ Orbit accepts one explicitly authorized batch of 100 unique tasks and retains the eight-task scope (0.320004ms)
+✔ A complete human sample does not authorize pooling ChatGPT-login and Orbit judge cohorts (0.132862ms)
+✔ Batch07 recovery authorizes exactly two bound retries within 51 tasks and rejects scope drift (1.16271ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 12.487024
+✔ Recovery binds three preserved failures, marks only their second attempts, and rejects other retries (18.314792ms)
+✔ Batch05 recovery preserves both generations of failed attempts and counts only actual calls (28.684089ms)
+✔ Batch05 recovery rejects mismatched batch, missing lineage, and changed inherited authority (21.606165ms)
+✔ The second batch05 recovery accepts only its bound first-attempt validation/network failures (0.678272ms)
+✔ Three recovery generations preserve nine original failures without counting copied baseline again (27.744641ms)
+✔ Recovery rejects mutated originals, copied baseline, and authority hash before dispatch (12.329271ms)
+✔ A later batch preserves recovery lineage without extending retry authority (10.239171ms)
+✔ Batch07 fourth recovery layer preserves eleven failures and accounts for 711 actual attempts (96.582442ms)
+✔ Batch07 retry classification stays specific and does not relax ordinary continuation (1.054351ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 221.756895
+Checking formatting...
+All matched files use Prettier code style!
