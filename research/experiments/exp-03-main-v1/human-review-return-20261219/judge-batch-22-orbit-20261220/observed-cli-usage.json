@@ -1,0 +1,1327 @@
+{
+  "schemaVersion": "exp-03-observed-cli-usage-summary-v1",
+  "recordedAt": "2026-12-20T02:12:17.180243+00:00",
+  "task": "EXP-03",
+  "batch": 22,
+  "scope": "Actual sessions from this authorization only; baseline copies and prior attempts excluded.",
+  "source": "Codex turn.completed.usage; raw client observation, not verified Orbit invoice or billable usage.",
+  "actualSessions": 100,
+  "sessionsWithObservedCliUsage": 100,
+  "sessionsWithoutObservedCliUsage": 0,
+  "coverage": 1.0,
+  "observedKnownSubtotal": {
+    "input_tokens": 1924117,
+    "cached_input_tokens": 832000,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 206585,
+    "reasoning_output_tokens": 17608
+  },
+  "completeForAuthorizedSessions": true,
+  "subsetAccounting": "Cached/cache-write tokens are subsets of input; reasoning tokens are a subset of output. Do not add them to their parent totals.",
+  "verifiedProviderBillableUsage": null,
+  "costUsd": null,
+  "priceVersion": null,
+  "additionalProviderCalls": 0,
+  "rows": [
+    {
+      "taskId": "dd95d2de74acd2c4dea3537f19b7bae727b96cf9bcfa89d2932c4c0a97d411ed-evaluate",
+      "sessionReference": "01a2911e-a02a-77e0-b3e1-7dcb3c8f00e9",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/dd95d2de74acd2c4dea3537f19b7bae727b96cf9bcfa89d2932c4c0a97d411ed-evaluate.result.json",
+      "resultSha256": "401d03bc59063b918814aa21dbfb10c5205abc9d2e71d6b49a2c87f3912b8f84",
+      "observedCliUsage": {
+        "input_tokens": 19920,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1901,
+        "reasoning_output_tokens": 300
+      }
+    },
+    {
+      "taskId": "ddb22963edec52cdf31c3aee64d1df1e20966d4eebf1fd23dcc8a2bb145c8cf0-generate",
+      "sessionReference": "01a2911e-9fe0-70b1-955f-2dc82517bb02",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/ddb22963edec52cdf31c3aee64d1df1e20966d4eebf1fd23dcc8a2bb145c8cf0-generate.result.json",
+      "resultSha256": "135428d634c0dfd839baf02232384ad1fb1b6a1717e3c5caf006c36d89dc7f1f",
+      "observedCliUsage": {
+        "input_tokens": 21596,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 7284,
+        "reasoning_output_tokens": 314
+      }
+    },
+    {
+      "taskId": "ddd18d7884baf323ecfc2689682a1f28a6bb43b4bb4f993226f5465ef87aaba2-generate",
+      "sessionReference": "01a2911e-9fd9-7f90-a6ed-99c375fb8a23",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/ddd18d7884baf323ecfc2689682a1f28a6bb43b4bb4f993226f5465ef87aaba2-generate.result.json",
+      "resultSha256": "3eb0f84b8f887c1cd3b39dbcba02e511bb96e08eb20582e75dbad4abb17a5dd2",
+      "observedCliUsage": {
+        "input_tokens": 18481,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3751,
+        "reasoning_output_tokens": 391
+      }
+    },
+    {
+      "taskId": "de0a61d58d12ebb929f6e1e80f11272c3a51d770fddba6325e2632c7facfc237-evaluate",
+      "sessionReference": "01a2911f-55b2-77d2-9180-46073f1fb498",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/de0a61d58d12ebb929f6e1e80f11272c3a51d770fddba6325e2632c7facfc237-evaluate.result.json",
+      "resultSha256": "df55cef08ca10ec00435548050d326f4d04d0c6be800cb27e3ad1f5fdb71f57a",
+      "observedCliUsage": {
+        "input_tokens": 19701,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1895,
+        "reasoning_output_tokens": 120
+      }
+    },
+    {
+      "taskId": "deba22e7d1711f094bf7a8d32c4c1f1a50931579700e69cf25a7ceb6b3ebc424-evaluate",
+      "sessionReference": "01a2911f-e8ba-7042-bc8a-a17c5d2674a0",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/deba22e7d1711f094bf7a8d32c4c1f1a50931579700e69cf25a7ceb6b3ebc424-evaluate.result.json",
+      "resultSha256": "e7f110bf062d0a51a36f0260df46658734cde53b2f1ce9d887c7f61e7711e521",
+      "observedCliUsage": {
+        "input_tokens": 20121,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1642,
+        "reasoning_output_tokens": 75
+      }
+    },
+    {
+      "taskId": "debb537befa6edb436f9e644ae06cb19a1b2a024e754f9f267bec9cd854c8b6b-normalize",
+      "sessionReference": "01a29120-0b14-7822-b22a-3f2979df8605",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/debb537befa6edb436f9e644ae06cb19a1b2a024e754f9f267bec9cd854c8b6b-normalize.result.json",
+      "resultSha256": "0a589e8a413969675baaab6e91e249d48b663480f2f8f0567c2a191c4a8f5f95",
+      "observedCliUsage": {
+        "input_tokens": 19321,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1309,
+        "reasoning_output_tokens": 44
+      }
+    },
+    {
+      "taskId": "debb537befa6edb436f9e644ae06cb19a1b2a024e754f9f267bec9cd854c8b6b-recommend",
+      "sessionReference": "01a29120-8d39-7672-86ba-dbe8ff6d81ff",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/debb537befa6edb436f9e644ae06cb19a1b2a024e754f9f267bec9cd854c8b6b-recommend.result.json",
+      "resultSha256": "4b942e3bc48b053c00d7d27e7593a6c65a02ff29e8d44dff00670b84f6ba6838",
+      "observedCliUsage": {
+        "input_tokens": 19128,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1319,
+        "reasoning_output_tokens": 72
+      }
+    },
+    {
+      "taskId": "df0184a07128457ee758af95ac68210f630d4ba0edf519e08252b0c003a3857a-generate",
+      "sessionReference": "01a29120-93ef-7840-a2a4-ad4ca0e160a7",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/df0184a07128457ee758af95ac68210f630d4ba0edf519e08252b0c003a3857a-generate.result.json",
+      "resultSha256": "8cbd0c2386bdd26059f91c64237dbddae91f122be1e4fe5f69ea7a403c41b484",
+      "observedCliUsage": {
+        "input_tokens": 18172,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2592,
+        "reasoning_output_tokens": 258
+      }
+    },
+    {
+      "taskId": "df7a89df29b3048afd208eba0de27b2c2dbc72561146d789a6a2c32e162f8c25-generate",
+      "sessionReference": "01a29120-fcfb-79d2-aaf1-95d0db5b229d",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/df7a89df29b3048afd208eba0de27b2c2dbc72561146d789a6a2c32e162f8c25-generate.result.json",
+      "resultSha256": "d471c8fd9037cecd4a56cafa92954fca49a76da7921ca36312e47c8b8ec65e17",
+      "observedCliUsage": {
+        "input_tokens": 19714,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2817,
+        "reasoning_output_tokens": 142
+      }
+    },
+    {
+      "taskId": "df883a6cb3d1002c16443301fdf1b225359236d5a7eb411561b0f28b94ec3914-evaluate",
+      "sessionReference": "01a29121-199f-7d80-a7f3-a4df91f2b680",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/df883a6cb3d1002c16443301fdf1b225359236d5a7eb411561b0f28b94ec3914-evaluate.result.json",
+      "resultSha256": "d0cd0cb4de9697dd0fc5cc8e2c741450556ae0547d505901babc840b4dc5ea82",
+      "observedCliUsage": {
+        "input_tokens": 19660,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1607,
+        "reasoning_output_tokens": 81
+      }
+    },
+    {
+      "taskId": "dff196a8107dfb6f8605a8145dd4297ee69accc91e8d48a08ecddac12465c4f5-generate",
+      "sessionReference": "01a29121-82a5-7592-a11a-8facdeed6ecd",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/dff196a8107dfb6f8605a8145dd4297ee69accc91e8d48a08ecddac12465c4f5-generate.result.json",
+      "resultSha256": "daf9ba580080500917f3ea9d238202a14bb85212a95a59a8a8df2e3e8ceae620",
+      "observedCliUsage": {
+        "input_tokens": 20075,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3061,
+        "reasoning_output_tokens": 380
+      }
+    },
+    {
+      "taskId": "e00e15d7b1d52b8e1e3074c824c9a3f4fc95f22a6d4d7dfbafa544c79f95199a-generate",
+      "sessionReference": "01a29121-bbbd-7b31-bf76-056a22fe447a",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e00e15d7b1d52b8e1e3074c824c9a3f4fc95f22a6d4d7dfbafa544c79f95199a-generate.result.json",
+      "resultSha256": "52bd9f87d0d5e0d26e6a8a04d95c0ca06727b7c4f4369b454a4168a683ebe950",
+      "observedCliUsage": {
+        "input_tokens": 19522,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2356,
+        "reasoning_output_tokens": 149
+      }
+    },
+    {
+      "taskId": "e016fec7ac22b2206f2b37be48983740910da88b366021f8b6bd1da073795d9f-generate",
+      "sessionReference": "01a29122-000a-7810-bd9e-2a4213e86ff2",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e016fec7ac22b2206f2b37be48983740910da88b366021f8b6bd1da073795d9f-generate.result.json",
+      "resultSha256": "aa6e8d0e81258f8b5bbdc36f456dae1cdacd1f12873972389d03ae2e70014b78",
+      "observedCliUsage": {
+        "input_tokens": 19789,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2443,
+        "reasoning_output_tokens": 258
+      }
+    },
+    {
+      "taskId": "e03fa75b882f9453577f74277d70babe8a917745a9375497dbf8d949d5daada2-evaluate",
+      "sessionReference": "01a29122-95ef-7011-81ee-c53f32731107",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e03fa75b882f9453577f74277d70babe8a917745a9375497dbf8d949d5daada2-evaluate.result.json",
+      "resultSha256": "319c154463afecb5ed3d2ad67673949148987c99acd25f3aa4c52d57ea73a0c9",
+      "observedCliUsage": {
+        "input_tokens": 18859,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1753,
+        "reasoning_output_tokens": 80
+      }
+    },
+    {
+      "taskId": "e0623ebc2b522f97b73e0fafdc13086810f7d8fd7c022cf398da60131b535bdf-evaluate",
+      "sessionReference": "01a29122-9e44-7bc2-8665-09a1a731deee",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e0623ebc2b522f97b73e0fafdc13086810f7d8fd7c022cf398da60131b535bdf-evaluate.result.json",
+      "resultSha256": "5d213e0c471e036e5a239de563dfc8396e8b7a961921657a0468413214e876bb",
+      "observedCliUsage": {
+        "input_tokens": 18861,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1760,
+        "reasoning_output_tokens": 217
+      }
+    },
+    {
+      "taskId": "e12aa3fc3a7c17c21722736021270b35892821935e4fb5faa259e8895d67a873-generate",
+      "sessionReference": "01a29122-e494-7530-97c5-694f02d8522a",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e12aa3fc3a7c17c21722736021270b35892821935e4fb5faa259e8895d67a873-generate.result.json",
+      "resultSha256": "3fc85566ad90ff3a58b7e25c1fc388a749f0741dd303fb7a45619eb5f02904d4",
+      "observedCliUsage": {
+        "input_tokens": 18244,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3007,
+        "reasoning_output_tokens": 395
+      }
+    },
+    {
+      "taskId": "e12dbb83856ab0f82bcb530d39d62325273f27e76801d57e3a9a2c59e2dd53fb-generate",
+      "sessionReference": "01a29123-4447-7ce2-bdec-a9118ea90b82",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e12dbb83856ab0f82bcb530d39d62325273f27e76801d57e3a9a2c59e2dd53fb-generate.result.json",
+      "resultSha256": "087a2bc13e777c4b692da943814aada346b8ac4f322ec79aa57e58340fa500a9",
+      "observedCliUsage": {
+        "input_tokens": 19362,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3040,
+        "reasoning_output_tokens": 796
+      }
+    },
+    {
+      "taskId": "e1957cff22dafdb31fe851eb22fc40f5148f58a861e81ccefd07f9347c5c33f5-generate",
+      "sessionReference": "01a29123-57bc-73c3-988e-b45e91ce7203",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e1957cff22dafdb31fe851eb22fc40f5148f58a861e81ccefd07f9347c5c33f5-generate.result.json",
+      "resultSha256": "7a6b82b1c539e3e6b9f83ec80b80e06835b30d47f1fd085cccc9dfed1cf1bdd9",
+      "observedCliUsage": {
+        "input_tokens": 17840,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2001,
+        "reasoning_output_tokens": 192
+      }
+    },
+    {
+      "taskId": "e1d167e5f78c2120b8aebd1feba6a7a8e20ffacf230035343480458d56e591f6-evaluate",
+      "sessionReference": "01a29123-f48f-7421-80c5-92cae1aa12b8",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e1d167e5f78c2120b8aebd1feba6a7a8e20ffacf230035343480458d56e591f6-evaluate.result.json",
+      "resultSha256": "064beeba9b4c1fc30037be3f5e9b3d7031174423cae02cde9aae21ccc0a954cc",
+      "observedCliUsage": {
+        "input_tokens": 18510,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1653,
+        "reasoning_output_tokens": 111
+      }
+    },
+    {
+      "taskId": "e1ffd9cdce5c187f6b6ffaa0695865ff01ac2648936dc8e612affc49271fc948-generate",
+      "sessionReference": "01a29124-186f-70f1-bd54-499a60078560",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e1ffd9cdce5c187f6b6ffaa0695865ff01ac2648936dc8e612affc49271fc948-generate.result.json",
+      "resultSha256": "e6b87d298fe5baa3eda6b13d73fb4acaf7c7b18c7e68f82bf687cb9ab2a3498d",
+      "observedCliUsage": {
+        "input_tokens": 17910,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2296,
+        "reasoning_output_tokens": 295
+      }
+    },
+    {
+      "taskId": "e256b150a9c0bda966dd97d14b41005cdf4c0f442af312416f43bbfe5f23c285-generate",
+      "sessionReference": "01a29124-53b1-7752-9f28-e2cb6f505ab2",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e256b150a9c0bda966dd97d14b41005cdf4c0f442af312416f43bbfe5f23c285-generate.result.json",
+      "resultSha256": "fb3f142430e1155c8f59bebe59eb1ff635e23e0cbe7219f6dc76660b3c47ae47",
+      "observedCliUsage": {
+        "input_tokens": 19777,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3042,
+        "reasoning_output_tokens": 290
+      }
+    },
+    {
+      "taskId": "e29279015873b525d3c68ecb36e4fcfa512d9de8d5ff1e9610eca90972ed613d-evaluate",
+      "sessionReference": "01a29124-a50c-7be3-8f70-07bb7c97a6ef",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e29279015873b525d3c68ecb36e4fcfa512d9de8d5ff1e9610eca90972ed613d-evaluate.result.json",
+      "resultSha256": "8948e74f855ca966672b52da7b8bf7e14b76bcf97ee2ea57a26d29e390c6788b",
+      "observedCliUsage": {
+        "input_tokens": 19918,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1729,
+        "reasoning_output_tokens": 153
+      }
+    },
+    {
+      "taskId": "e2b4ea8c9da960577b73f4867a0f25564c2fd8f979e1ac203e2a62590a068171-generate",
+      "sessionReference": "01a29124-f170-71d3-8eb8-3277e80d4de9",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e2b4ea8c9da960577b73f4867a0f25564c2fd8f979e1ac203e2a62590a068171-generate.result.json",
+      "resultSha256": "a391c48c30a5d62d357c1b93347ccc73a54f247c6724398ce5724e0b489a1815",
+      "observedCliUsage": {
+        "input_tokens": 19718,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3234,
+        "reasoning_output_tokens": 218
+      }
+    },
+    {
+      "taskId": "e2c48a916461e2c85f80ab8b94c17c571f45bfd97bd4db699ace54b91a0f1e71-normalize",
+      "sessionReference": "01a29125-4f43-7183-bf68-c95961929e70",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e2c48a916461e2c85f80ab8b94c17c571f45bfd97bd4db699ace54b91a0f1e71-normalize.result.json",
+      "resultSha256": "d1aa40e8a5d0a8d8c27de903da274535e2a399953a2b706d17cfcb7b8a6b8fb8",
+      "observedCliUsage": {
+        "input_tokens": 19169,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1326,
+        "reasoning_output_tokens": 58
+      }
+    },
+    {
+      "taskId": "e2c48a916461e2c85f80ab8b94c17c571f45bfd97bd4db699ace54b91a0f1e71-recommend",
+      "sessionReference": "01a29125-645f-7a81-88ee-037747cee995",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e2c48a916461e2c85f80ab8b94c17c571f45bfd97bd4db699ace54b91a0f1e71-recommend.result.json",
+      "resultSha256": "f21a34274859df07efb96d0c999ae2a533c5ca05339a6a07827175da5d5e085a",
+      "observedCliUsage": {
+        "input_tokens": 19217,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1298,
+        "reasoning_output_tokens": 80
+      }
+    },
+    {
+      "taskId": "e2eecfcfa769e9fb6b121537c86126c16a17886fd53a60e5a159039f36f168ba-generate",
+      "sessionReference": "01a29125-db15-72c1-96ed-2d47bd4da584",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e2eecfcfa769e9fb6b121537c86126c16a17886fd53a60e5a159039f36f168ba-generate.result.json",
+      "resultSha256": "e52e7d3fdbe1943046954237cb2ce55153bf9bca21f1d8b9aa2a3d48503ce18d",
+      "observedCliUsage": {
+        "input_tokens": 19781,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2708,
+        "reasoning_output_tokens": 164
+      }
+    },
+    {
+      "taskId": "e3076a03f2a3497e3ff6c2decf659c65e95102dc913bd4e5edbee3d4c8c19ea0-evaluate",
+      "sessionReference": "01a29125-ee16-76a1-9544-c0109aa651fe",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e3076a03f2a3497e3ff6c2decf659c65e95102dc913bd4e5edbee3d4c8c19ea0-evaluate.result.json",
+      "resultSha256": "2779460a03051f8426909eb953f8314fe3913641d7839d04dccc953e92f8cf41",
+      "observedCliUsage": {
+        "input_tokens": 20310,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1813,
+        "reasoning_output_tokens": 128
+      }
+    },
+    {
+      "taskId": "e3221160b56caf4ccaf4e2279b42f88963622ff22baea8fd141f041ca66f4baf-normalize",
+      "sessionReference": "01a29126-123c-7ba0-9d40-bf618bff8355",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e3221160b56caf4ccaf4e2279b42f88963622ff22baea8fd141f041ca66f4baf-normalize.result.json",
+      "resultSha256": "8fc5717caa72a829d60722fedcef359143b29d78d1524ddd6b3215b613f8f1c4",
+      "observedCliUsage": {
+        "input_tokens": 19326,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1354,
+        "reasoning_output_tokens": 56
+      }
+    },
+    {
+      "taskId": "e3221160b56caf4ccaf4e2279b42f88963622ff22baea8fd141f041ca66f4baf-recommend",
+      "sessionReference": "01a29126-a10c-7272-98d2-530902ed3e75",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e3221160b56caf4ccaf4e2279b42f88963622ff22baea8fd141f041ca66f4baf-recommend.result.json",
+      "resultSha256": "d0ebdf7868eea388c6d4e1eae60f035dad6cc24b200fce7eeb458fdb0044f236",
+      "observedCliUsage": {
+        "input_tokens": 19419,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1308,
+        "reasoning_output_tokens": 62
+      }
+    },
+    {
+      "taskId": "e3503118385fa4ddd75415d3c4d92374d7054775faa1aa2744fa3c53705ba9c6-generate",
+      "sessionReference": "01a29126-a106-7443-a496-9415c92d187b",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e3503118385fa4ddd75415d3c4d92374d7054775faa1aa2744fa3c53705ba9c6-generate.result.json",
+      "resultSha256": "8b739de696d0a1db333b99dcb45f6f4e8f256575840d0298b9fd0f0e647ec631",
+      "observedCliUsage": {
+        "input_tokens": 19686,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2735,
+        "reasoning_output_tokens": 203
+      }
+    },
+    {
+      "taskId": "e389e44d531fb084dda61ddaf7a4ab0189b7469fd85a721073f724d7cfe2f4a5-evaluate",
+      "sessionReference": "01a29126-d023-7d32-b0d4-69ab45d60111",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e389e44d531fb084dda61ddaf7a4ab0189b7469fd85a721073f724d7cfe2f4a5-evaluate.result.json",
+      "resultSha256": "375b0f2cb118837eb71b6f50dfe7bc5503731756690f4c901b9d622e5daf50a8",
+      "observedCliUsage": {
+        "input_tokens": 20247,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1629,
+        "reasoning_output_tokens": 86
+      }
+    },
+    {
+      "taskId": "e3f4f7ba91ad4df34ab67cdd835104f6f7d997ccb242d73f49fdb4dc498c293f-evaluate",
+      "sessionReference": "01a29127-277f-70f2-8113-e60f763b05db",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e3f4f7ba91ad4df34ab67cdd835104f6f7d997ccb242d73f49fdb4dc498c293f-evaluate.result.json",
+      "resultSha256": "e32007a4e1534945155804cec2e602438cacfa0843fa6d5a2f79ee33453f4189",
+      "observedCliUsage": {
+        "input_tokens": 19737,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1606,
+        "reasoning_output_tokens": 81
+      }
+    },
+    {
+      "taskId": "e431cb066db0b681e2e666a6b4e5cb70a6a14541df980c27a41b1aaa41601771-generate",
+      "sessionReference": "01a29127-8509-7140-b62c-d8c73ccfea65",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e431cb066db0b681e2e666a6b4e5cb70a6a14541df980c27a41b1aaa41601771-generate.result.json",
+      "resultSha256": "1486b4e1512433a1d19943986dd6d0b2fde3a7569e63a9d7b2572a5e49050989",
+      "observedCliUsage": {
+        "input_tokens": 19716,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3093,
+        "reasoning_output_tokens": 187
+      }
+    },
+    {
+      "taskId": "e465db9890763638482c3bfea82e87ec08d48f8cb30896ed61fe7d1c5e5e85ed-normalize",
+      "sessionReference": "01a29127-98b9-71f0-8597-dcdd6b277941",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e465db9890763638482c3bfea82e87ec08d48f8cb30896ed61fe7d1c5e5e85ed-normalize.result.json",
+      "resultSha256": "1a5aa01496ca4ff1de8bb9206088bd333d07184b82e3afe33dd5d9d6138e3124",
+      "observedCliUsage": {
+        "input_tokens": 17447,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1236,
+        "reasoning_output_tokens": 38
+      }
+    },
+    {
+      "taskId": "e465db9890763638482c3bfea82e87ec08d48f8cb30896ed61fe7d1c5e5e85ed-recommend",
+      "sessionReference": "01a29127-c3ca-7bf0-ba9c-0552013ec6bd",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e465db9890763638482c3bfea82e87ec08d48f8cb30896ed61fe7d1c5e5e85ed-recommend.result.json",
+      "resultSha256": "04ff37df3f7050744b33c33fabb78b0e20e54e52026697932203c3a8a49d159a",
+      "observedCliUsage": {
+        "input_tokens": 17531,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1191,
+        "reasoning_output_tokens": 55
+      }
+    },
+    {
+      "taskId": "e49cfc36b4d958967ae64474b896e3ef5444c652322b45a2fc90141599d03811-evaluate",
+      "sessionReference": "01a29128-200f-79a3-898a-52cd6520ae8f",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e49cfc36b4d958967ae64474b896e3ef5444c652322b45a2fc90141599d03811-evaluate.result.json",
+      "resultSha256": "d21b6cfa0ac2187da01e45824bf1aac8ede305ae2a8935d85dd8b62c19a1610c",
+      "observedCliUsage": {
+        "input_tokens": 19925,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1698,
+        "reasoning_output_tokens": 164
+      }
+    },
+    {
+      "taskId": "e5261b8cc8dda435324a9b606c8e0fb7f7f68ab23dde2de46cc6cbdb84cf2a3a-normalize",
+      "sessionReference": "01a29128-40c7-7d63-8e46-5522e164fbcf",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e5261b8cc8dda435324a9b606c8e0fb7f7f68ab23dde2de46cc6cbdb84cf2a3a-normalize.result.json",
+      "resultSha256": "a02a79304481412429d56375cc816bd27504ee70cd421b43d8c9788ec4df38c7",
+      "observedCliUsage": {
+        "input_tokens": 19323,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1316,
+        "reasoning_output_tokens": 49
+      }
+    },
+    {
+      "taskId": "e5261b8cc8dda435324a9b606c8e0fb7f7f68ab23dde2de46cc6cbdb84cf2a3a-recommend",
+      "sessionReference": "01a29128-9d1e-7263-93f6-6dcb767d6f22",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e5261b8cc8dda435324a9b606c8e0fb7f7f68ab23dde2de46cc6cbdb84cf2a3a-recommend.result.json",
+      "resultSha256": "143a7f9b7409685cd2f1057bfe94ad7224878afe6345f0a0e4a7a5aa7456f665",
+      "observedCliUsage": {
+        "input_tokens": 19133,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1371,
+        "reasoning_output_tokens": 73
+      }
+    },
+    {
+      "taskId": "e567a0f8025e99ab424124602236269b39ca48be3d665177a5b453cd69715e41-evaluate",
+      "sessionReference": "01a29128-c4a4-7fe2-9a2b-1739188a0539",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e567a0f8025e99ab424124602236269b39ca48be3d665177a5b453cd69715e41-evaluate.result.json",
+      "resultSha256": "82b279b144a22073188dc7927680dde133542ee7254456469e618246cb5dcc9f",
+      "observedCliUsage": {
+        "input_tokens": 19782,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1526,
+        "reasoning_output_tokens": 55
+      }
+    },
+    {
+      "taskId": "e56a4a32b7f7d7532c6bf07b03cad1cb5c9271c1c979b2a388e035465505aa1e-evaluate",
+      "sessionReference": "01a29128-ce90-7bf0-946c-16a4beca20aa",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e56a4a32b7f7d7532c6bf07b03cad1cb5c9271c1c979b2a388e035465505aa1e-evaluate.result.json",
+      "resultSha256": "38f8d43ff92b5c6c288f66b0648af6e1b25a4132b9b3280b14ea6ab4203d6711",
+      "observedCliUsage": {
+        "input_tokens": 20205,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1453,
+        "reasoning_output_tokens": 96
+      }
+    },
+    {
+      "taskId": "e57f374a71756619711f84be396512efa7c2eed59423301762c69d370e92a76f-generate",
+      "sessionReference": "01a29129-2cc6-7ab2-8069-11d4f408f712",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e57f374a71756619711f84be396512efa7c2eed59423301762c69d370e92a76f-generate.result.json",
+      "resultSha256": "3c5903449d7d9ab43e1f1e95b35edda41d9df244589162a0bd03d2db62c25664",
+      "observedCliUsage": {
+        "input_tokens": 21699,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 6370,
+        "reasoning_output_tokens": 353
+      }
+    },
+    {
+      "taskId": "e5a53443a70ea4b5e3ae314d644a7ff38957c2abab6201647434e0b85ab5fd52-evaluate",
+      "sessionReference": "01a29129-5e1e-7711-940c-3649e0ff204c",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e5a53443a70ea4b5e3ae314d644a7ff38957c2abab6201647434e0b85ab5fd52-evaluate.result.json",
+      "resultSha256": "808f0a4f69f9a85175d508f5f0464290066c0fdddc46b6819462e43b5d9918f1",
+      "observedCliUsage": {
+        "input_tokens": 20004,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1534,
+        "reasoning_output_tokens": 68
+      }
+    },
+    {
+      "taskId": "e5ba77de687eaa127792b3732811f5174f399922cb84dd46c78f3f60381ada1b-normalize",
+      "sessionReference": "01a29129-63ed-7241-886f-2f33ab449c40",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e5ba77de687eaa127792b3732811f5174f399922cb84dd46c78f3f60381ada1b-normalize.result.json",
+      "resultSha256": "b17ea1324bfc37f0fc76821a14aaf1e67a6313606457dfb33b9d20d237a00b43",
+      "observedCliUsage": {
+        "input_tokens": 17466,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 840,
+        "reasoning_output_tokens": 26
+      }
+    },
+    {
+      "taskId": "e5ba77de687eaa127792b3732811f5174f399922cb84dd46c78f3f60381ada1b-recommend",
+      "sessionReference": "01a29129-c6e9-7a00-9ae8-d35143424f07",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e5ba77de687eaa127792b3732811f5174f399922cb84dd46c78f3f60381ada1b-recommend.result.json",
+      "resultSha256": "261170348b7951fb3d9d7203df1ff8fd6bee62417fad137a3108eb6b564aa086",
+      "observedCliUsage": {
+        "input_tokens": 17537,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1436,
+        "reasoning_output_tokens": 118
+      }
+    },
+    {
+      "taskId": "e60488c1f6c01edd37ee4b6d2491c610f47facb0fd200f5bcdb6c7178594a77a-normalize",
+      "sessionReference": "01a29129-f5c9-7b31-822f-e5a16f772a45",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e60488c1f6c01edd37ee4b6d2491c610f47facb0fd200f5bcdb6c7178594a77a-normalize.result.json",
+      "resultSha256": "56d3f5287a6120a1cb6722a5efd55a9329888861e066223f8f7a652ce27e66eb",
+      "observedCliUsage": {
+        "input_tokens": 17644,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1755,
+        "reasoning_output_tokens": 127
+      }
+    },
+    {
+      "taskId": "e60488c1f6c01edd37ee4b6d2491c610f47facb0fd200f5bcdb6c7178594a77a-recommend",
+      "sessionReference": "01a2912a-58f2-71a0-9fcf-6fd2fd61ea1c",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e60488c1f6c01edd37ee4b6d2491c610f47facb0fd200f5bcdb6c7178594a77a-recommend.result.json",
+      "resultSha256": "c12a1553feee6a8d83798ead877ce51d5d766587c789135f05349d7635e5842c",
+      "observedCliUsage": {
+        "input_tokens": 17717,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1340,
+        "reasoning_output_tokens": 74
+      }
+    },
+    {
+      "taskId": "e6743907f5d56f9a2ca94592b7ae9b8af6e43e5e84a36990ee7ffa4e0ae0164c-evaluate",
+      "sessionReference": "01a2912a-a3a9-7a10-b51a-c5f586e3b4b4",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e6743907f5d56f9a2ca94592b7ae9b8af6e43e5e84a36990ee7ffa4e0ae0164c-evaluate.result.json",
+      "resultSha256": "7c2294f4073adad754660a0a5d91eaa1716ec788b3a9f2b76b92c19d84a4e4b9",
+      "observedCliUsage": {
+        "input_tokens": 18464,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1506,
+        "reasoning_output_tokens": 68
+      }
+    },
+    {
+      "taskId": "e6fec7b5ba0616e1a8031e1c240c3f13e6aa41c5daa5b22aa089f416af3e311f-generate",
+      "sessionReference": "01a2912a-e297-74b3-a16d-817060c2b148",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e6fec7b5ba0616e1a8031e1c240c3f13e6aa41c5daa5b22aa089f416af3e311f-generate.result.json",
+      "resultSha256": "b703c3aed10f14ccf213f891d2fd07d28e7d303a521fc28337092388a8225b10",
+      "observedCliUsage": {
+        "input_tokens": 20011,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3317,
+        "reasoning_output_tokens": 756
+      }
+    },
+    {
+      "taskId": "e7135466c318b2b1f69f7206a333eee9c87321ff3b0dd6292c9cac631b3f48fd-normalize",
+      "sessionReference": "01a2912b-3b2f-77d3-8ceb-d71ff8394a19",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e7135466c318b2b1f69f7206a333eee9c87321ff3b0dd6292c9cac631b3f48fd-normalize.result.json",
+      "resultSha256": "82f00718451794539ac56cbbc6d4c919361436d088957f7a87d4c5e006e5fe15",
+      "observedCliUsage": {
+        "input_tokens": 17686,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1271,
+        "reasoning_output_tokens": 54
+      }
+    },
+    {
+      "taskId": "e7135466c318b2b1f69f7206a333eee9c87321ff3b0dd6292c9cac631b3f48fd-recommend",
+      "sessionReference": "01a2912b-3fe3-7f53-b994-385983ed9dc4",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e7135466c318b2b1f69f7206a333eee9c87321ff3b0dd6292c9cac631b3f48fd-recommend.result.json",
+      "resultSha256": "be70c5429f8aa1e954b08f9e1f2f929624847a0fd83ab558d002b3ecbb9f8b93",
+      "observedCliUsage": {
+        "input_tokens": 17715,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1266,
+        "reasoning_output_tokens": 68
+      }
+    },
+    {
+      "taskId": "e764a401492649e637ce76b05e3d3b5fac72d17b0b4551f2ee3da292230d9032-normalize",
+      "sessionReference": "01a2912b-c1a6-7ea2-9280-9a9a36e985ab",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e764a401492649e637ce76b05e3d3b5fac72d17b0b4551f2ee3da292230d9032-normalize.result.json",
+      "resultSha256": "18d0e9f205e3e7a1f7fff8047a988c79f35c6295d07c4646a0a7e9cdf62199d2",
+      "observedCliUsage": {
+        "input_tokens": 19108,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1229,
+        "reasoning_output_tokens": 54
+      }
+    },
+    {
+      "taskId": "e764a401492649e637ce76b05e3d3b5fac72d17b0b4551f2ee3da292230d9032-recommend",
+      "sessionReference": "01a2912b-c566-7a02-b3b7-1a85749ec496",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e764a401492649e637ce76b05e3d3b5fac72d17b0b4551f2ee3da292230d9032-recommend.result.json",
+      "resultSha256": "9a339b71d59e0252cf6678544bd0643bbb4580d34076f21254292f4431e9c282",
+      "observedCliUsage": {
+        "input_tokens": 19166,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1393,
+        "reasoning_output_tokens": 50
+      }
+    },
+    {
+      "taskId": "e7c35ffe375c064f60dcb57dba63845a84a764247fd66c78e6734a2c9c738a8b-normalize",
+      "sessionReference": "01a2912c-0619-7a41-bbf9-5543a0d8672d",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e7c35ffe375c064f60dcb57dba63845a84a764247fd66c78e6734a2c9c738a8b-normalize.result.json",
+      "resultSha256": "da62649db4643a993d10712f11b1e453e9779f538be2d58ea6ee06e041c41fe5",
+      "observedCliUsage": {
+        "input_tokens": 17424,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1296,
+        "reasoning_output_tokens": 81
+      }
+    },
+    {
+      "taskId": "e7c35ffe375c064f60dcb57dba63845a84a764247fd66c78e6734a2c9c738a8b-recommend",
+      "sessionReference": "01a2912c-42a7-7473-89b1-0ccef0132266",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e7c35ffe375c064f60dcb57dba63845a84a764247fd66c78e6734a2c9c738a8b-recommend.result.json",
+      "resultSha256": "2933cf59837d0b08aa742a67e7e9e0ff3e06ac8423f9156a52ca6b8269716222",
+      "observedCliUsage": {
+        "input_tokens": 17504,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1277,
+        "reasoning_output_tokens": 51
+      }
+    },
+    {
+      "taskId": "e7db4b92d3d3df62ea6aeaf54dcc8f7c0d0fa6a7b0fd5ed53684e330362b7b8f-generate",
+      "sessionReference": "01a2912c-59c8-72a0-9cdd-28cfea5d9cbb",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e7db4b92d3d3df62ea6aeaf54dcc8f7c0d0fa6a7b0fd5ed53684e330362b7b8f-generate.result.json",
+      "resultSha256": "0ce900a55695b38447e9c4ae824abbdb2135bb4614df44e2ec50e518c4b77105",
+      "observedCliUsage": {
+        "input_tokens": 19406,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1826,
+        "reasoning_output_tokens": 155
+      }
+    },
+    {
+      "taskId": "e7feb5145a22a51aec83a915a69ce591841e414a58e65a8e51e396f360cbb57a-normalize",
+      "sessionReference": "01a2912c-8d78-7273-be8f-5dbf51e76f77",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e7feb5145a22a51aec83a915a69ce591841e414a58e65a8e51e396f360cbb57a-normalize.result.json",
+      "resultSha256": "1ba66220369b9aef985d994063e77af7f3b0d3d881e7b7c829011c2f23913a62",
+      "observedCliUsage": {
+        "input_tokens": 19011,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1321,
+        "reasoning_output_tokens": 59
+      }
+    },
+    {
+      "taskId": "e7feb5145a22a51aec83a915a69ce591841e414a58e65a8e51e396f360cbb57a-recommend",
+      "sessionReference": "01a2912c-c9dc-7900-91a4-82ecb5952689",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e7feb5145a22a51aec83a915a69ce591841e414a58e65a8e51e396f360cbb57a-recommend.result.json",
+      "resultSha256": "1d979e4d5fee44c67c52819a97d744d62c4f84dda5e799c4017e6235f5f6ffb9",
+      "observedCliUsage": {
+        "input_tokens": 19016,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1277,
+        "reasoning_output_tokens": 71
+      }
+    },
+    {
+      "taskId": "e8396c211201c7f2dadaf349dc1faf45e00319b75be34f77233f9471f17bc156-generate",
+      "sessionReference": "01a2912d-0b68-7222-a77d-16264448985e",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e8396c211201c7f2dadaf349dc1faf45e00319b75be34f77233f9471f17bc156-generate.result.json",
+      "resultSha256": "62b99f15b9f820b48c57d0d1df0f162816d66d53a52ed8f19878a86ef19dbdc6",
+      "observedCliUsage": {
+        "input_tokens": 20262,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1538,
+        "reasoning_output_tokens": 690
+      }
+    },
+    {
+      "taskId": "e83ac378587f7f857bbf2f15ad6117292c52a44e11adf86a7419d2c6bbce46db-normalize",
+      "sessionReference": "01a2912d-1ac9-7c61-86e2-859e950cfc81",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e83ac378587f7f857bbf2f15ad6117292c52a44e11adf86a7419d2c6bbce46db-normalize.result.json",
+      "resultSha256": "aeda78b1e314d0d907e3749fa784181f011047ed982c9bfffd61a8f01ad0cd51",
+      "observedCliUsage": {
+        "input_tokens": 19269,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1226,
+        "reasoning_output_tokens": 54
+      }
+    },
+    {
+      "taskId": "e83ac378587f7f857bbf2f15ad6117292c52a44e11adf86a7419d2c6bbce46db-recommend",
+      "sessionReference": "01a2912d-5594-7130-bde1-e49b50fee553",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e83ac378587f7f857bbf2f15ad6117292c52a44e11adf86a7419d2c6bbce46db-recommend.result.json",
+      "resultSha256": "141932e2ec1ef38d78ffead4dd8cbdc51486b4b72657fe6d86f23f45b1160704",
+      "observedCliUsage": {
+        "input_tokens": 19320,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1604,
+        "reasoning_output_tokens": 73
+      }
+    },
+    {
+      "taskId": "e895521a35e16e6e51455463a1fd98b9d07c985acba4ef744d5332e70386eba7-evaluate",
+      "sessionReference": "01a2912d-9ca6-7100-94fd-bf3c4573704d",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e895521a35e16e6e51455463a1fd98b9d07c985acba4ef744d5332e70386eba7-evaluate.result.json",
+      "resultSha256": "68f7f0ab96aabc63b9702dda22244f79895ca49eb991a930d0b743e963e82609",
+      "observedCliUsage": {
+        "input_tokens": 20355,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1761,
+        "reasoning_output_tokens": 128
+      }
+    },
+    {
+      "taskId": "e8c71c8bebae91acfccdd5054079edb6cd348d6a19bc16071b33cb9ab2ac74af-generate",
+      "sessionReference": "01a2912d-a958-7a01-8eb1-aff5c0af65c5",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e8c71c8bebae91acfccdd5054079edb6cd348d6a19bc16071b33cb9ab2ac74af-generate.result.json",
+      "resultSha256": "fdf94a3cbbe92cdb0c07e42eb660563408aae9b6a1a43a84c6cdba64e62c3fa3",
+      "observedCliUsage": {
+        "input_tokens": 20063,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3420,
+        "reasoning_output_tokens": 440
+      }
+    },
+    {
+      "taskId": "e8cf769b981b206913ed4520d8e3036961bccd1377d143e5ed8d225cf67604e2-evaluate",
+      "sessionReference": "01a2912d-f561-7693-9143-b2b2418f9919",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e8cf769b981b206913ed4520d8e3036961bccd1377d143e5ed8d225cf67604e2-evaluate.result.json",
+      "resultSha256": "2f49b4d58cf937815158d9f4f36036ce93fdee2951f88fc849615d441c44c6cb",
+      "observedCliUsage": {
+        "input_tokens": 18414,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1678,
+        "reasoning_output_tokens": 126
+      }
+    },
+    {
+      "taskId": "e8fb8ff7ea53a017b1e222e45a061c82bb3d1fea1990ec17142b717982ce56cd-generate",
+      "sessionReference": "01a2912e-4d42-71f2-a9ed-7a86cfe45190",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e8fb8ff7ea53a017b1e222e45a061c82bb3d1fea1990ec17142b717982ce56cd-generate.result.json",
+      "resultSha256": "542a60e69e62f273b9ec0aa4bda66eab03a72f031f1786daa1d2a24d7c24975a",
+      "observedCliUsage": {
+        "input_tokens": 17851,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1946,
+        "reasoning_output_tokens": 156
+      }
+    },
+    {
+      "taskId": "e8feeb91802806e542ae16157dc275ac9935472bcebb329351d993de52a01cb6-generate",
+      "sessionReference": "01a2912e-9fd5-75a1-af61-e4a32892e65e",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e8feeb91802806e542ae16157dc275ac9935472bcebb329351d993de52a01cb6-generate.result.json",
+      "resultSha256": "e776a2703e7adfdf57a1376c86e98d6ac74d0e2122505d17d1c6e8bf19597cfb",
+      "observedCliUsage": {
+        "input_tokens": 19559,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3545,
+        "reasoning_output_tokens": 355
+      }
+    },
+    {
+      "taskId": "e9000d8d1d23cb08cc9fbc0cf05edda50c1325a8d0177891e57d0f5c3ade8bd2-normalize",
+      "sessionReference": "01a2912e-d8bd-7ae2-9d60-a0331059203c",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e9000d8d1d23cb08cc9fbc0cf05edda50c1325a8d0177891e57d0f5c3ade8bd2-normalize.result.json",
+      "resultSha256": "6734383cb1d9e3180cdb013e152a824b588ce41d6d06825ea53458366674d924",
+      "observedCliUsage": {
+        "input_tokens": 17735,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1178,
+        "reasoning_output_tokens": 32
+      }
+    },
+    {
+      "taskId": "e9000d8d1d23cb08cc9fbc0cf05edda50c1325a8d0177891e57d0f5c3ade8bd2-recommend",
+      "sessionReference": "01a2912f-0a23-78d0-9b23-35ef13da600e",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e9000d8d1d23cb08cc9fbc0cf05edda50c1325a8d0177891e57d0f5c3ade8bd2-recommend.result.json",
+      "resultSha256": "f864c571ea5ca769d23e31ca9f36348eebff968b927b3f23026454fc5e3edb2a",
+      "observedCliUsage": {
+        "input_tokens": 17638,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1183,
+        "reasoning_output_tokens": 55
+      }
+    },
+    {
+      "taskId": "e90f157cc47a3642d56a1d19278814db2bfb9aeadbf22ec61edb48a27ceb1288-evaluate",
+      "sessionReference": "01a2912f-5bc7-7f31-9f48-9ef0532bebcb",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e90f157cc47a3642d56a1d19278814db2bfb9aeadbf22ec61edb48a27ceb1288-evaluate.result.json",
+      "resultSha256": "b50621316a4409197d023de2fa7dcb54746649a943b1aae76457fdb134750d63",
+      "observedCliUsage": {
+        "input_tokens": 20296,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2109,
+        "reasoning_output_tokens": 304
+      }
+    },
+    {
+      "taskId": "e930100f3786dd1970f53521006b8a4a2b72c290d0f90ee32025ea892cbe037c-evaluate",
+      "sessionReference": "01a2912f-8d12-75c2-850f-0f97f8ac847e",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e930100f3786dd1970f53521006b8a4a2b72c290d0f90ee32025ea892cbe037c-evaluate.result.json",
+      "resultSha256": "c5fe82dab53cb908926ed0294802c4ce69799348dae1b59ca746776a83c239e6",
+      "observedCliUsage": {
+        "input_tokens": 18642,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1856,
+        "reasoning_output_tokens": 310
+      }
+    },
+    {
+      "taskId": "e96b002dc4bff045466f140531442ec085ae2c3df0b359a9549655c4fd9d30c6-normalize",
+      "sessionReference": "01a2912f-d71f-72e0-a1b4-cbb3576c4ee0",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e96b002dc4bff045466f140531442ec085ae2c3df0b359a9549655c4fd9d30c6-normalize.result.json",
+      "resultSha256": "2fce8ae35b86eca545efe38e85b90887a42abf7b85e8d28c524ff0d03d63707c",
+      "observedCliUsage": {
+        "input_tokens": 17618,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1211,
+        "reasoning_output_tokens": 65
+      }
+    },
+    {
+      "taskId": "e96b002dc4bff045466f140531442ec085ae2c3df0b359a9549655c4fd9d30c6-recommend",
+      "sessionReference": "01a29130-2522-7772-8dee-55da56c6f646",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e96b002dc4bff045466f140531442ec085ae2c3df0b359a9549655c4fd9d30c6-recommend.result.json",
+      "resultSha256": "95f29eb6a1c86d17496c390b065e50c800271e84a93013e987e14bc6c2e19975",
+      "observedCliUsage": {
+        "input_tokens": 17686,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1673,
+        "reasoning_output_tokens": 62
+      }
+    },
+    {
+      "taskId": "e9c72a0a96c6f03cfe94c2acbf3e800e4ccf354d094618651d8459b3553bfba6-evaluate",
+      "sessionReference": "01a29130-409b-7bd3-830a-7cff9923b76d",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e9c72a0a96c6f03cfe94c2acbf3e800e4ccf354d094618651d8459b3553bfba6-evaluate.result.json",
+      "resultSha256": "7bb77ee1e181d3334ed0379b8a72a261d23d7da1c37fe65ccb11aa0808867084",
+      "observedCliUsage": {
+        "input_tokens": 19733,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1772,
+        "reasoning_output_tokens": 233
+      }
+    },
+    {
+      "taskId": "e9c78c7f5331896d8d8154f6174c8d69da6af628d6844f73812782c8d457f5c1-generate",
+      "sessionReference": "01a29130-56eb-7c03-a728-b87d11c5c20e",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/e9c78c7f5331896d8d8154f6174c8d69da6af628d6844f73812782c8d457f5c1-generate.result.json",
+      "resultSha256": "ef44bc10a2d35ade07b13f5ed5cdf42d5a437146e7583c2dec9ded716ee0a5f5",
+      "observedCliUsage": {
+        "input_tokens": 20005,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2942,
+        "reasoning_output_tokens": 443
+      }
+    },
+    {
+      "taskId": "eab204db7b4c41836e86b148bf96a2bdcb0123f47d5857e9fa682450330f4229-evaluate",
+      "sessionReference": "01a29130-d1e9-7791-9eb9-a1fdf13846ae",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/eab204db7b4c41836e86b148bf96a2bdcb0123f47d5857e9fa682450330f4229-evaluate.result.json",
+      "resultSha256": "17ad56c48210ddcc8aa0fbe07a0fe9712fddcc7bf3528e0ad168a4e630143850",
+      "observedCliUsage": {
+        "input_tokens": 20091,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1987,
+        "reasoning_output_tokens": 256
+      }
+    },
+    {
+      "taskId": "ead58d4f4222ff0294de6f004914ec137c618ddc658f229962fef0ee78125684-normalize",
+      "sessionReference": "01a29130-ec08-7102-8be0-2282da3f68ee",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/ead58d4f4222ff0294de6f004914ec137c618ddc658f229962fef0ee78125684-normalize.result.json",
+      "resultSha256": "33282cc6e55fd0830b371ffd28a029d9547390045263003f89275fe5161d11bb",
+      "observedCliUsage": {
+        "input_tokens": 19566,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1406,
+        "reasoning_output_tokens": 52
+      }
+    },
+    {
+      "taskId": "ead58d4f4222ff0294de6f004914ec137c618ddc658f229962fef0ee78125684-recommend",
+      "sessionReference": "01a29131-6460-7e63-bca8-b6a377e4b1f1",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/ead58d4f4222ff0294de6f004914ec137c618ddc658f229962fef0ee78125684-recommend.result.json",
+      "resultSha256": "ca8851548585442fcc7ffb772d17612f796bc76819beb3dc6a3479762ba01b5f",
+      "observedCliUsage": {
+        "input_tokens": 19517,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1354,
+        "reasoning_output_tokens": 100
+      }
+    },
+    {
+      "taskId": "eae207ae59afc0335847b61648fcd21138441e879dfbf9a3e027b6358b7f8f13-normalize",
+      "sessionReference": "01a29131-81df-7400-933b-0f5ba6954fcd",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/eae207ae59afc0335847b61648fcd21138441e879dfbf9a3e027b6358b7f8f13-normalize.result.json",
+      "resultSha256": "547d6d8d3acb3240d3d4c7d4569458626264f3b0c4bfe64b7fa0f047d0da73ad",
+      "observedCliUsage": {
+        "input_tokens": 19545,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1625,
+        "reasoning_output_tokens": 154
+      }
+    },
+    {
+      "taskId": "eae207ae59afc0335847b61648fcd21138441e879dfbf9a3e027b6358b7f8f13-recommend",
+      "sessionReference": "01a29131-903b-7313-9cc8-56ca7f050003",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/eae207ae59afc0335847b61648fcd21138441e879dfbf9a3e027b6358b7f8f13-recommend.result.json",
+      "resultSha256": "a8488aeec63e61c57021a65c6cc64b1c10d131445aee1157e49b01b3737ea6ac",
+      "observedCliUsage": {
+        "input_tokens": 19598,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1486,
+        "reasoning_output_tokens": 51
+      }
+    },
+    {
+      "taskId": "eafc454811f2b151b2e187e35dfc37df60107b4fa7e6c5ddc0daa67d88b23b1e-normalize",
+      "sessionReference": "01a29131-ffab-7f71-ac3d-6036a8359106",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/eafc454811f2b151b2e187e35dfc37df60107b4fa7e6c5ddc0daa67d88b23b1e-normalize.result.json",
+      "resultSha256": "99bd23b0cc73b11806b7ea00e1ca192f71354c4a9abc944c13367c1b8dfc9bb6",
+      "observedCliUsage": {
+        "input_tokens": 19010,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1291,
+        "reasoning_output_tokens": 111
+      }
+    },
+    {
+      "taskId": "eafc454811f2b151b2e187e35dfc37df60107b4fa7e6c5ddc0daa67d88b23b1e-recommend",
+      "sessionReference": "01a29132-24dc-7bc1-a11c-66e87bb65d81",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/eafc454811f2b151b2e187e35dfc37df60107b4fa7e6c5ddc0daa67d88b23b1e-recommend.result.json",
+      "resultSha256": "8feaee8a08aa7cde5a9bbb08584c9059bee2eeef747f05ec1bd774772cd0f3ed",
+      "observedCliUsage": {
+        "input_tokens": 19073,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1244,
+        "reasoning_output_tokens": 76
+      }
+    },
+    {
+      "taskId": "eb04f33d7138230ce4b0dad5d0183ad0960604339cea7d0b70c83e76bcc89f1e-normalize",
+      "sessionReference": "01a29132-2603-7561-a9f9-a00c56fb57b2",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/eb04f33d7138230ce4b0dad5d0183ad0960604339cea7d0b70c83e76bcc89f1e-normalize.result.json",
+      "resultSha256": "0c0dc7ad163f41d6ad37e043a6d46d378d065a2a5710fab948ebfbc91dc26da4",
+      "observedCliUsage": {
+        "input_tokens": 19276,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1346,
+        "reasoning_output_tokens": 44
+      }
+    },
+    {
+      "taskId": "eb04f33d7138230ce4b0dad5d0183ad0960604339cea7d0b70c83e76bcc89f1e-recommend",
+      "sessionReference": "01a29132-871c-7c21-a88c-7ba5ba650451",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/eb04f33d7138230ce4b0dad5d0183ad0960604339cea7d0b70c83e76bcc89f1e-recommend.result.json",
+      "resultSha256": "96d361fe1001b3e1fcde55cdeda64934963fbe09eb23a8b2ded0cb5632036eab",
+      "observedCliUsage": {
+        "input_tokens": 19276,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1304,
+        "reasoning_output_tokens": 55
+      }
+    },
+    {
+      "taskId": "eb06fa8bfd7cee9f2313ddceb1aa5b47f0c0b39bd3b64992dec7eebee97323ea-evaluate",
+      "sessionReference": "01a29132-a85c-7073-b131-7e3f961d51df",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/eb06fa8bfd7cee9f2313ddceb1aa5b47f0c0b39bd3b64992dec7eebee97323ea-evaluate.result.json",
+      "resultSha256": "04cc393066d16289ff749b039771a3f6c313a3eaa85a431a717789db2e58543f",
+      "observedCliUsage": {
+        "input_tokens": 20072,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2225,
+        "reasoning_output_tokens": 258
+      }
+    },
+    {
+      "taskId": "eb0f05da034e1bdc81c849b77eda0163e14c4fde6f5f44cd10139e2b64b3dc58-evaluate",
+      "sessionReference": "01a29132-b29e-7b11-881d-ede41a6e13bd",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/eb0f05da034e1bdc81c849b77eda0163e14c4fde6f5f44cd10139e2b64b3dc58-evaluate.result.json",
+      "resultSha256": "f80adbc76c8ccba5f48682e3e476e17beb66ef752457daa8d669e4dd8f00488e",
+      "observedCliUsage": {
+        "input_tokens": 20195,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1716,
+        "reasoning_output_tokens": 141
+      }
+    },
+    {
+      "taskId": "eb1cc5689489373b689f69b088b2b6bbbfaf9aeb3ef61d1cefa9b7a0b786b43e-generate",
+      "sessionReference": "01a29133-0eac-71a2-ae2a-e6484cc03b37",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/eb1cc5689489373b689f69b088b2b6bbbfaf9aeb3ef61d1cefa9b7a0b786b43e-generate.result.json",
+      "resultSha256": "121b44d645365902a645217b7ea8cb1b5097b45b2946826b175282d3b3724695",
+      "observedCliUsage": {
+        "input_tokens": 21691,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 6073,
+        "reasoning_output_tokens": 516
+      }
+    },
+    {
+      "taskId": "eb28c66e6ec968c9df3d313efffccc4039b3ceb3278f7c4d16e21a8c34d6d193-normalize",
+      "sessionReference": "01a29133-5c5c-74c1-a6ca-6f5322da7df7",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/eb28c66e6ec968c9df3d313efffccc4039b3ceb3278f7c4d16e21a8c34d6d193-normalize.result.json",
+      "resultSha256": "eff7cab51c4169ba31ca2e0e7044cc2416337a51ab7cdd1fb74ef9582fa2a03f",
+      "observedCliUsage": {
+        "input_tokens": 19373,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1442,
+        "reasoning_output_tokens": 48
+      }
+    },
+    {
+      "taskId": "eb28c66e6ec968c9df3d313efffccc4039b3ceb3278f7c4d16e21a8c34d6d193-recommend",
+      "sessionReference": "01a29133-77f1-7fc3-8673-d60e1ad9693b",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/eb28c66e6ec968c9df3d313efffccc4039b3ceb3278f7c4d16e21a8c34d6d193-recommend.result.json",
+      "resultSha256": "4d84ace46a571f0d124351e7ada4027dfa354f4c36ced29e5002439825c716f3",
+      "observedCliUsage": {
+        "input_tokens": 19243,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1682,
+        "reasoning_output_tokens": 106
+      }
+    },
+    {
+      "taskId": "eb35d7c776051426e12d94067b5e9232b9f61208c87b7b2d4eb833df1c3a478b-normalize",
+      "sessionReference": "01a29133-ecf6-78d3-aeaa-d46c77d29757",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/eb35d7c776051426e12d94067b5e9232b9f61208c87b7b2d4eb833df1c3a478b-normalize.result.json",
+      "resultSha256": "977237aa96dc92167c25246dc826790c31168342368bff69b55f42ed403eca4c",
+      "observedCliUsage": {
+        "input_tokens": 19197,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1362,
+        "reasoning_output_tokens": 56
+      }
+    },
+    {
+      "taskId": "eb35d7c776051426e12d94067b5e9232b9f61208c87b7b2d4eb833df1c3a478b-recommend",
+      "sessionReference": "01a29134-1d1e-75f2-97fc-3e800797952b",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/eb35d7c776051426e12d94067b5e9232b9f61208c87b7b2d4eb833df1c3a478b-recommend.result.json",
+      "resultSha256": "b077145b2a5903ef1170666f447fa904169584170da922ddd871cc3b34f58504",
+      "observedCliUsage": {
+        "input_tokens": 19255,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1264,
+        "reasoning_output_tokens": 63
+      }
+    },
+    {
+      "taskId": "ebe93d3a86812c81eba2da33f6b87cb62216025df34637a32b703e9a89452e35-generate",
+      "sessionReference": "01a29134-7985-7830-b2ed-74e58fd3f279",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/ebe93d3a86812c81eba2da33f6b87cb62216025df34637a32b703e9a89452e35-generate.result.json",
+      "resultSha256": "3d573c387275e5c4a35a88a61b4186695f70a93bd022088755bb704a8c7589eb",
+      "observedCliUsage": {
+        "input_tokens": 21898,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 6837,
+        "reasoning_output_tokens": 675
+      }
+    },
+    {
+      "taskId": "ec6603b1eeab537d200b5dde2d43556a51074b905bbc7f8e363fb2d142be4aae-normalize",
+      "sessionReference": "01a29134-a16f-7eb3-94c0-34ae87453270",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/ec6603b1eeab537d200b5dde2d43556a51074b905bbc7f8e363fb2d142be4aae-normalize.result.json",
+      "resultSha256": "41d5fd8fe477f131071f26d5a68835aeabaa3972a204b923954ff3f92c0cf069",
+      "observedCliUsage": {
+        "input_tokens": 19454,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1559,
+        "reasoning_output_tokens": 148
+      }
+    },
+    {
+      "taskId": "ec6603b1eeab537d200b5dde2d43556a51074b905bbc7f8e363fb2d142be4aae-recommend",
+      "sessionReference": "01a29135-08f0-7980-8593-e80c972c69d7",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/ec6603b1eeab537d200b5dde2d43556a51074b905bbc7f8e363fb2d142be4aae-recommend.result.json",
+      "resultSha256": "0a39a9ac753822dc5229e4d15dc3f722a4962e4e997b1fae26ef0582c7a8fb01",
+      "observedCliUsage": {
+        "input_tokens": 19535,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1585,
+        "reasoning_output_tokens": 74
+      }
+    },
+    {
+      "taskId": "ec82f35d23b68b4e11a3968ce373819de312ea54b79cb1b29b0dfd7836cd6078-evaluate",
+      "sessionReference": "01a29135-3de1-7d51-abdb-bba4610ec5b1",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/ec82f35d23b68b4e11a3968ce373819de312ea54b79cb1b29b0dfd7836cd6078-evaluate.result.json",
+      "resultSha256": "99ed10ccbbf69eee8ea6d9914193e9dfc267e1a737bc44229ac36b16ed33b5c1",
+      "observedCliUsage": {
+        "input_tokens": 18425,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1613,
+        "reasoning_output_tokens": 227
+      }
+    },
+    {
+      "taskId": "ecac6c9466ae394f68e741d765d4066077bd18a2d933ce2c0b59a03112751eeb-generate",
+      "sessionReference": "01a29135-aa82-7123-9c60-0bb51c8ee041",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/ecac6c9466ae394f68e741d765d4066077bd18a2d933ce2c0b59a03112751eeb-generate.result.json",
+      "resultSha256": "13288e2fffbb3ed21131b0b42499ba0b14d819e70fe2ab874aac43fb151fd65a",
+      "observedCliUsage": {
+        "input_tokens": 21743,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 7600,
+        "reasoning_output_tokens": 732
+      }
+    },
+    {
+      "taskId": "ecf43cfe9677aad7ae76984739fc719bdee66642d7175c87b50382661543707e-generate",
+      "sessionReference": "01a29135-de87-7671-84f7-6b8e4a11bf14",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/ecf43cfe9677aad7ae76984739fc719bdee66642d7175c87b50382661543707e-generate.result.json",
+      "resultSha256": "3cde80cf69c9e37b3c170c31e3c969217834ddd99124ca81ab4fb3f60db1607a",
+      "observedCliUsage": {
+        "input_tokens": 20017,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2707,
+        "reasoning_output_tokens": 253
+      }
+    },
+    {
+      "taskId": "ecf5ad49beaa2d62fde502ff5710df673072dc2e269f44761ab695a634cf402e-evaluate",
+      "sessionReference": "01a29136-b167-7351-95ea-9b93a384c4a9",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/ecf5ad49beaa2d62fde502ff5710df673072dc2e269f44761ab695a634cf402e-evaluate.result.json",
+      "resultSha256": "c7d17da68ed6cdbe84e0e2038228bc12613024ce2cdbad9d86b51d0cf02c3c52",
+      "observedCliUsage": {
+        "input_tokens": 19984,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1612,
+        "reasoning_output_tokens": 65
+      }
+    },
+    {
+      "taskId": "ecfb9e8017da358977057cfcc693e90cdd7b6a75713b994ee2726e0bd13e24d1-evaluate",
+      "sessionReference": "01a29136-d1af-73e3-ba3b-1e195e7ed4b2",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/ecfb9e8017da358977057cfcc693e90cdd7b6a75713b994ee2726e0bd13e24d1-evaluate.result.json",
+      "resultSha256": "f1613a55b6ab0fe02db0d064743fbf8a25dae1991d00e7e1e4fa5f1d4d63ce3f",
+      "observedCliUsage": {
+        "input_tokens": 18813,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1905,
+        "reasoning_output_tokens": 324
+      }
+    },
+    {
+      "taskId": "ed81e863d3d258aeb0a9efa365dd0dd8dc3c596545c9ba1a03663c3504ae6609-generate",
+      "sessionReference": "01a29137-53c5-77b1-9e0b-bdc6e6fa7d62",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/ed81e863d3d258aeb0a9efa365dd0dd8dc3c596545c9ba1a03663c3504ae6609-generate.result.json",
+      "resultSha256": "290d29f33bf9c4b7a12077ce671349513ba4a9e3967650c8d57df1812ea35753",
+      "observedCliUsage": {
+        "input_tokens": 19675,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 2735,
+        "reasoning_output_tokens": 145
+      }
+    },
+    {
+      "taskId": "eda5b34115206ba028581eab60515aa9de535bca5c050ead352da51823056eb9-normalize",
+      "sessionReference": "01a29137-87db-7ee3-afff-b69e3d9a5596",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/eda5b34115206ba028581eab60515aa9de535bca5c050ead352da51823056eb9-normalize.result.json",
+      "resultSha256": "1ebac00f6ea7e571a9505f9f290b61672f2f96e0c427b6c1351077611111c8b6",
+      "observedCliUsage": {
+        "input_tokens": 17756,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1208,
+        "reasoning_output_tokens": 51
+      }
+    },
+    {
+      "taskId": "eda5b34115206ba028581eab60515aa9de535bca5c050ead352da51823056eb9-recommend",
+      "sessionReference": "01a29138-0967-74b1-8228-0f1a2ec1a0d1",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch22-orbit-20261220/sessions/eda5b34115206ba028581eab60515aa9de535bca5c050ead352da51823056eb9-recommend.result.json",
+      "resultSha256": "f5ceea517726f921a1c87abf5593f2b0f9df92eba7a61d673628bb9125d51d0a",
+      "observedCliUsage": {
+        "input_tokens": 17662,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1368,
+        "reasoning_output_tokens": 102
+      }
+    }
+  ]
+}

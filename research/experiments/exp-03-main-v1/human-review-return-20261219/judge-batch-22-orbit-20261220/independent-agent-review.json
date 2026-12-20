@@ -1,0 +1,11 @@
+{
+  "recordedAt": "2026-12-20T01:44:14.552396+00:00",
+  "task": "EXP-03",
+  "batch": 22,
+  "requestedRole": "code-reviewer",
+  "status": "NOT_PERFORMED_TOOL_ACCESS_UNAVAILABLE",
+  "findings": null,
+  "reason": "Subagent reported no filesystem or shell tools and could not inspect source, skills, or artifacts. This is not a no-findings review.",
+  "terminalResultsIndependentlyVerified": false,
+  "primaryAgentVerificationRequired": true
+}

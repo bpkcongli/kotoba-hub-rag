@@ -1,0 +1,11 @@
+✔ A hash-bound usage-limit failure permits only previously unattempted tasks (1.193376ms)
+✔ Reconciliation rejects unknown, timeout, tool-use, mismatched, and unclassified failures (2.427627ms)
+✔ Completed invalid responses remain reconcilable without enabling process-failure fallback (0.244317ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 8.650202

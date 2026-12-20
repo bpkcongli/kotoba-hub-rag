@@ -243,5 +243,14 @@ otorisasi batch 21 dicatat di bawah. Sampel manusia 480/480 terminal dan pooling
 99 valid/1 gagal dari 100 sesi baru Orbit, tanpa retry operator. Workspace
 menyalin 2000 outcome terpilih dan 10000 artefak baseline dengan lineage v6.
 Audit memisahkan 2100 outcome terpilih dari 2113 attempt aktual, termasuk
-13 failure asli recovery. Sebanyak 233 task belum dicoba; batch 22 belum
+13 failure asli recovery. Sebanyak 233 task belum dicoba pada penutupan batch 21;
+otorisasi batch 22 dicatat di bawah. Sampel manusia 480/480 terminal dan pooling ICC tetap tertahan.
+
+## Batch 22
+
+[Batch 22](../../docs/research/EXP-03-judge-batch-22.md) terminal dengan
+100 valid/0 gagal dari 100 sesi baru Orbit, tanpa retry operator. Workspace
+menyalin 2100 outcome terpilih dan 10500 artefak baseline dengan lineage v6.
+Audit memisahkan 2200 outcome terpilih dari 2213 attempt aktual, termasuk
+13 failure asli recovery. Sebanyak 133 task belum dicoba; batch 23 belum
 diotorisasi. Sampel manusia 480/480 terminal dan pooling ICC tetap tertahan.
