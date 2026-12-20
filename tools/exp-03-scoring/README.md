@@ -261,5 +261,19 @@ otorisasi batch 23 dicatat di bawah. Sampel manusia 480/480 terminal dan pooling
 100 valid/0 gagal dari 100 sesi baru Orbit, tanpa retry operator. Workspace
 menyalin 2200 outcome terpilih dan 11000 artefak baseline dengan lineage v6.
 Audit memisahkan 2300 outcome terpilih dari 2313 attempt aktual, termasuk
-13 failure asli recovery. Sebanyak 33 task belum dicoba; batch 24 belum
-diotorisasi. Sampel manusia 480/480 terminal dan pooling ICC tetap tertahan.
+13 failure asli recovery. Sebanyak 33 task belum dicoba pada penutupan batch 23; status persiapan
+batch 24 dicatat di bawah. Sampel manusia 480/480 terminal dan pooling ICC tetap tertahan.
+
+## Batch 24
+
+[Batch 24](../../docs/research/EXP-03-judge-batch-24.md) terminal dengan
+32 valid/1 gagal dari 33 sesi baru Orbit setelah persetujuan
+payload/biaya eksplisit peneliti. Workspace menyalin 2300 outcome dan 11500
+artefak baseline dengan lineage v6. Satu failure schema requestSha256 berisi
+65 karakter dipertahankan; kelanjutan hanya 30 task belum dicoba, tanpa retry.
+Audit memisahkan 2333 outcome terpilih dari
+2346 attempt aktual, termasuk 13 failure asli recovery.
+Seluruh 24 batch terminal; 0 task belum dicoba, `nextBatch=null` dan
+`automaticDispatch=false`. Sampel manusia 480/480 terminal; pooling ICC
+lintas provider tertahan. EXP-03 tetap terbuka untuk keputusan sumber skor/NE
+dan rekonsiliasi akhir. Biaya Orbit yang belum terverifikasi tetap null.

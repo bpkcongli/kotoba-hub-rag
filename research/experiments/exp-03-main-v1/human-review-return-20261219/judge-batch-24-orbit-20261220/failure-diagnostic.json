@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "exp-03-judge-failure-diagnostic-v1",
+  "recordedAt": "2026-12-20T02:53:20.393Z",
+  "task": "EXP-03",
+  "batch": 24,
+  "taskId": "fada9a3270927d23d6d4b3552b8303d2b52751a34569bd501885b7091ffce9b5-normalize",
+  "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch24-orbit-20261220/sessions/fada9a3270927d23d6d4b3552b8303d2b52751a34569bd501885b7091ffce9b5-normalize.result.json",
+  "resultSha256": "cba1929ed3b8aa2895b5c3c2ce491dcffc387a23c91f0cfc095f1dd2dce2b153",
+  "status": "FAILED",
+  "strictImportError": "Response Codex tidak sesuai schema strict",
+  "schemaErrors": [
+    {
+      "instancePath": "/requestSha256",
+      "schemaPath": "#/properties/requestSha256/pattern",
+      "keyword": "pattern",
+      "params": {
+        "pattern": "^[a-f0-9]{64}$"
+      },
+      "message": "must match pattern \"^[a-f0-9]{64}$\""
+    }
+  ],
+  "eventAudit": {
+    "threadCount": 1,
+    "sessionReference": "01a2915c-d119-7043-8a24-9f64471679b9",
+    "completedTurns": 1,
+    "externalToolEvents": 0,
+    "errorEvents": 0,
+    "usageLimitReached": false,
+    "observedCliUsage": {
+      "input_tokens": 17636,
+      "cached_input_tokens": 8320,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 1220,
+      "reasoning_output_tokens": 96
+    }
+  },
+  "classification": "STRICT_SCHEMA_INVALID_ASSESSMENT",
+  "retryAuthorized": false,
+  "originalResponseModified": false,
+  "disposition": "RETAIN_FAILED_NO_SEMANTIC_SCORES"
+}
