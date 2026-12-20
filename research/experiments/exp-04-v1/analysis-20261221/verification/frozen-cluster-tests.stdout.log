@@ -1,0 +1,24 @@
+✔ exact component sign flip matches hand enumeration with unequal component sizes (1.271755ms)
+✔ exact enumeration matches independent recursive reference including ties and cancellation (2.486083ms)
+✔ all-zero differences yield p=1 and delta=0 while dz remains NE (0.298961ms)
+✔ full-dataset labels survive filtering and case order cannot change results (1.120162ms)
+✔ missing, omitted and nonfinite required inputs retain coverage and withhold inference (0.460534ms)
+✔ assumptions must be explicitly true; descriptive complete-case delta remains (0.342953ms)
+✔ invalid case identities and bounded exact workload never silently change units (0.338496ms)
+✔ dz uses sample SD and rejects degenerate or unavailable differences (0.179908ms)
+✔ Holm keeps exactly three hypotheses, applies monotone adjusted p and strict p<alpha (0.45318ms)
+✔ any NE hypothesis withholds the whole Holm family without synthetic p or reduced family (0.212158ms)
+✔ percentile type 7 matches hand interpolation and leaves input untouched (0.236965ms)
+✔ fixed-seed 10000-draw cluster CI agrees with analytically enumerated two-cluster support (26.540015ms)
+✔ bootstrap samples whole components with multiplicity and case-count weighting (4.77074ms)
+✔ cluster bootstrap matches independent Python statistics and type-7 reference (22.973344ms)
+✔ all-zero bootstrap withholds only effect CI and reports every undefined draw (3.115173ms)
+✔ empty eligible populations are NE and invalid bootstrap controls are rejected (0.254408ms)
+ℹ tests 16
+ℹ suites 0
+ℹ pass 16
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 75.839865

@@ -1,0 +1,26 @@
+{
+  "destination": "/tmp/exp04-final-replay-20261221",
+  "status": "DONE_WITH_DOCUMENTED_LIMITATIONS",
+  "q4CompletePairs": [
+    [
+      "ADAPTIVE-SINGLE_STAGE",
+      53,
+      0.006075605341886532
+    ],
+    [
+      "ADAPTIVE-LLM_ONLY",
+      59,
+      0.09141196754311845
+    ],
+    [
+      "SINGLE_STAGE-LLM_ONLY",
+      58,
+      0.08408587620872106
+    ]
+  ],
+  "overallCriteria": {
+    "status": "NOT_MET",
+    "completeEvaluation": false,
+    "confirmatoryAdaptiveImprovementEstablished": false
+  }
+}

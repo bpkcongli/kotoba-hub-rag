@@ -1,0 +1,496 @@
+[
+  {
+    "field": "useCase",
+    "value": "ANSWER_EVALUATION",
+    "endpoint": "Q4",
+    "eligibleCases": 40,
+    "completeAdaptiveSinglePairs": 32,
+    "pairedDelta": -0.003703497023809524,
+    "byMode": [
+      {
+        "mode": "LLM_ONLY",
+        "completeCases": 36,
+        "mean": 0.8207153880070547
+      },
+      {
+        "mode": "SINGLE_STAGE",
+        "completeCases": 34,
+        "mean": 0.9194450280112046
+      },
+      {
+        "mode": "ADAPTIVE",
+        "completeCases": 33,
+        "mean": 0.9100577200577202
+      }
+    ],
+    "role": "EXPLORATORY_DESCRIPTIVE_NO_MULTIPLE_SUBGROUP_TESTS"
+  },
+  {
+    "field": "useCase",
+    "value": "ONBOARDING",
+    "endpoint": "Q3_ONBOARDING",
+    "eligibleCases": 40,
+    "completeAdaptiveSinglePairs": 31,
+    "pairedDelta": 0.0018817204301075203,
+    "byMode": [
+      {
+        "mode": "LLM_ONLY",
+        "completeCases": 32,
+        "mean": 0.8332465277777773
+      },
+      {
+        "mode": "SINGLE_STAGE",
+        "completeCases": 32,
+        "mean": 0.8334201388888886
+      },
+      {
+        "mode": "ADAPTIVE",
+        "completeCases": 33,
+        "mean": 0.824410774410774
+      }
+    ],
+    "role": "EXPLORATORY_DESCRIPTIVE_NO_MULTIPLE_SUBGROUP_TESTS"
+  },
+  {
+    "field": "useCase",
+    "value": "PRACTICE_GENERATION",
+    "endpoint": "Q4",
+    "eligibleCases": 40,
+    "completeAdaptiveSinglePairs": 21,
+    "pairedDelta": 0.020977094661042424,
+    "byMode": [
+      {
+        "mode": "LLM_ONLY",
+        "completeCases": 32,
+        "mean": 0.6543673528439152
+      },
+      {
+        "mode": "SINGLE_STAGE",
+        "completeCases": 27,
+        "mean": 0.7233577674897117
+      },
+      {
+        "mode": "ADAPTIVE",
+        "completeCases": 29,
+        "mean": 0.7331838561317147
+      }
+    ],
+    "role": "EXPLORATORY_DESCRIPTIVE_NO_MULTIPLE_SUBGROUP_TESTS"
+  },
+  {
+    "field": "complexity",
+    "value": "AMBIGUOUS",
+    "endpoint": "Q4",
+    "eligibleCases": 20,
+    "completeAdaptiveSinglePairs": 11,
+    "pairedDelta": 0.022398989898989887,
+    "byMode": [
+      {
+        "mode": "LLM_ONLY",
+        "completeCases": 14,
+        "mean": 0.7481292517006802
+      },
+      {
+        "mode": "SINGLE_STAGE",
+        "completeCases": 13,
+        "mean": 0.8261645299145299
+      },
+      {
+        "mode": "ADAPTIVE",
+        "completeCases": 12,
+        "mean": 0.8290909900284898
+      }
+    ],
+    "role": "EXPLORATORY_DESCRIPTIVE_NO_MULTIPLE_SUBGROUP_TESTS"
+  },
+  {
+    "field": "complexity",
+    "value": "AMBIGUOUS",
+    "endpoint": "Q3_ONBOARDING",
+    "eligibleCases": 10,
+    "completeAdaptiveSinglePairs": 3,
+    "pairedDelta": 0,
+    "byMode": [
+      {
+        "mode": "LLM_ONLY",
+        "completeCases": 5,
+        "mean": 0.45
+      },
+      {
+        "mode": "SINGLE_STAGE",
+        "completeCases": 4,
+        "mean": 0.4548611111111111
+      },
+      {
+        "mode": "ADAPTIVE",
+        "completeCases": 5,
+        "mean": 0.45944444444444443
+      }
+    ],
+    "role": "EXPLORATORY_DESCRIPTIVE_NO_MULTIPLE_SUBGROUP_TESTS"
+  },
+  {
+    "field": "complexity",
+    "value": "COMPLEX",
+    "endpoint": "Q4",
+    "eligibleCases": 20,
+    "completeAdaptiveSinglePairs": 14,
+    "pairedDelta": 0.007908163265306118,
+    "byMode": [
+      {
+        "mode": "LLM_ONLY",
+        "completeCases": 18,
+        "mean": 0.7519708994708995
+      },
+      {
+        "mode": "SINGLE_STAGE",
+        "completeCases": 17,
+        "mean": 0.7896661998132586
+      },
+      {
+        "mode": "ADAPTIVE",
+        "completeCases": 16,
+        "mean": 0.7989682539682541
+      }
+    ],
+    "role": "EXPLORATORY_DESCRIPTIVE_NO_MULTIPLE_SUBGROUP_TESTS"
+  },
+  {
+    "field": "complexity",
+    "value": "COMPLEX",
+    "endpoint": "Q3_ONBOARDING",
+    "eligibleCases": 10,
+    "completeAdaptiveSinglePairs": 10,
+    "pairedDelta": -0.008333333333333337,
+    "byMode": [
+      {
+        "mode": "LLM_ONLY",
+        "completeCases": 9,
+        "mean": 0.9441358024691358
+      },
+      {
+        "mode": "SINGLE_STAGE",
+        "completeCases": 10,
+        "mean": 0.9041666666666668
+      },
+      {
+        "mode": "ADAPTIVE",
+        "completeCases": 10,
+        "mean": 0.8958333333333334
+      }
+    ],
+    "role": "EXPLORATORY_DESCRIPTIVE_NO_MULTIPLE_SUBGROUP_TESTS"
+  },
+  {
+    "field": "complexity",
+    "value": "EXTREME",
+    "endpoint": "Q4",
+    "eligibleCases": 20,
+    "completeAdaptiveSinglePairs": 12,
+    "pairedDelta": -0.005024542015133425,
+    "byMode": [
+      {
+        "mode": "LLM_ONLY",
+        "completeCases": 16,
+        "mean": 0.708459408068783
+      },
+      {
+        "mode": "SINGLE_STAGE",
+        "completeCases": 15,
+        "mean": 0.8282265211640211
+      },
+      {
+        "mode": "ADAPTIVE",
+        "completeCases": 14,
+        "mean": 0.7988600580913369
+      }
+    ],
+    "role": "EXPLORATORY_DESCRIPTIVE_NO_MULTIPLE_SUBGROUP_TESTS"
+  },
+  {
+    "field": "complexity",
+    "value": "EXTREME",
+    "endpoint": "Q3_ONBOARDING",
+    "eligibleCases": 10,
+    "completeAdaptiveSinglePairs": 10,
+    "pairedDelta": 0.01416666666666665,
+    "byMode": [
+      {
+        "mode": "LLM_ONLY",
+        "completeCases": 10,
+        "mean": 0.9427777777777779
+      },
+      {
+        "mode": "SINGLE_STAGE",
+        "completeCases": 10,
+        "mean": 0.9252777777777779
+      },
+      {
+        "mode": "ADAPTIVE",
+        "completeCases": 10,
+        "mean": 0.9394444444444445
+      }
+    ],
+    "role": "EXPLORATORY_DESCRIPTIVE_NO_MULTIPLE_SUBGROUP_TESTS"
+  },
+  {
+    "field": "complexity",
+    "value": "SIMPLE",
+    "endpoint": "Q4",
+    "eligibleCases": 20,
+    "completeAdaptiveSinglePairs": 16,
+    "pairedDelta": 0.001574900793650802,
+    "byMode": [
+      {
+        "mode": "LLM_ONLY",
+        "completeCases": 20,
+        "mean": 0.7570436507936507
+      },
+      {
+        "mode": "SINGLE_STAGE",
+        "completeCases": 16,
+        "mean": 0.8877455357142857
+      },
+      {
+        "mode": "ADAPTIVE",
+        "completeCases": 20,
+        "mean": 0.8688805916305917
+      }
+    ],
+    "role": "EXPLORATORY_DESCRIPTIVE_NO_MULTIPLE_SUBGROUP_TESTS"
+  },
+  {
+    "field": "complexity",
+    "value": "SIMPLE",
+    "endpoint": "Q3_ONBOARDING",
+    "eligibleCases": 10,
+    "completeAdaptiveSinglePairs": 8,
+    "pairedDelta": 0,
+    "byMode": [
+      {
+        "mode": "LLM_ONLY",
+        "completeCases": 8,
+        "mean": 0.8111111111111112
+      },
+      {
+        "mode": "SINGLE_STAGE",
+        "completeCases": 8,
+        "mean": 0.8194444444444445
+      },
+      {
+        "mode": "ADAPTIVE",
+        "completeCases": 8,
+        "mean": 0.8194444444444445
+      }
+    ],
+    "role": "EXPLORATORY_DESCRIPTIVE_NO_MULTIPLE_SUBGROUP_TESTS"
+  },
+  {
+    "field": "level",
+    "value": "JLPT_N4",
+    "endpoint": "Q4",
+    "eligibleCases": 40,
+    "completeAdaptiveSinglePairs": 26,
+    "pairedDelta": 0.007458911011330355,
+    "byMode": [
+      {
+        "mode": "LLM_ONLY",
+        "completeCases": 36,
+        "mean": 0.7438677616108172
+      },
+      {
+        "mode": "SINGLE_STAGE",
+        "completeCases": 31,
+        "mean": 0.8394806067588326
+      },
+      {
+        "mode": "ADAPTIVE",
+        "completeCases": 32,
+        "mean": 0.842909408080905
+      }
+    ],
+    "role": "EXPLORATORY_DESCRIPTIVE_NO_MULTIPLE_SUBGROUP_TESTS"
+  },
+  {
+    "field": "level",
+    "value": "JLPT_N4",
+    "endpoint": "Q3_ONBOARDING",
+    "eligibleCases": 20,
+    "completeAdaptiveSinglePairs": 16,
+    "pairedDelta": 0.022395833333333323,
+    "byMode": [
+      {
+        "mode": "LLM_ONLY",
+        "completeCases": 17,
+        "mean": 0.8274509803921569
+      },
+      {
+        "mode": "SINGLE_STAGE",
+        "completeCases": 16,
+        "mean": 0.8246527777777779
+      },
+      {
+        "mode": "ADAPTIVE",
+        "completeCases": 18,
+        "mean": 0.8041666666666667
+      }
+    ],
+    "role": "EXPLORATORY_DESCRIPTIVE_NO_MULTIPLE_SUBGROUP_TESTS"
+  },
+  {
+    "field": "level",
+    "value": "JLPT_N5",
+    "endpoint": "Q4",
+    "eligibleCases": 40,
+    "completeAdaptiveSinglePairs": 27,
+    "pairedDelta": 0.004743533215755442,
+    "byMode": [
+      {
+        "mode": "LLM_ONLY",
+        "completeCases": 32,
+        "mean": 0.7408209325396825
+      },
+      {
+        "mode": "SINGLE_STAGE",
+        "completeCases": 30,
+        "mean": 0.8255963955026454
+      },
+      {
+        "mode": "ADAPTIVE",
+        "completeCases": 30,
+        "mean": 0.8107045177045177
+      }
+    ],
+    "role": "EXPLORATORY_DESCRIPTIVE_NO_MULTIPLE_SUBGROUP_TESTS"
+  },
+  {
+    "field": "level",
+    "value": "JLPT_N5",
+    "endpoint": "Q3_ONBOARDING",
+    "eligibleCases": 20,
+    "completeAdaptiveSinglePairs": 15,
+    "pairedDelta": -0.020000000000000004,
+    "byMode": [
+      {
+        "mode": "LLM_ONLY",
+        "completeCases": 15,
+        "mean": 0.8398148148148149
+      },
+      {
+        "mode": "SINGLE_STAGE",
+        "completeCases": 16,
+        "mean": 0.8421875000000001
+      },
+      {
+        "mode": "ADAPTIVE",
+        "completeCases": 15,
+        "mean": 0.8487037037037037
+      }
+    ],
+    "role": "EXPLORATORY_DESCRIPTIVE_NO_MULTIPLE_SUBGROUP_TESTS"
+  },
+  {
+    "field": "locale",
+    "value": "en",
+    "endpoint": "Q4",
+    "eligibleCases": 40,
+    "completeAdaptiveSinglePairs": 27,
+    "pairedDelta": 0.014081422692533811,
+    "byMode": [
+      {
+        "mode": "LLM_ONLY",
+        "completeCases": 33,
+        "mean": 0.7310149110149111
+      },
+      {
+        "mode": "SINGLE_STAGE",
+        "completeCases": 30,
+        "mean": 0.8354596560846562
+      },
+      {
+        "mode": "ADAPTIVE",
+        "completeCases": 31,
+        "mean": 0.8360764638587219
+      }
+    ],
+    "role": "EXPLORATORY_DESCRIPTIVE_NO_MULTIPLE_SUBGROUP_TESTS"
+  },
+  {
+    "field": "locale",
+    "value": "en",
+    "endpoint": "Q3_ONBOARDING",
+    "eligibleCases": 20,
+    "completeAdaptiveSinglePairs": 15,
+    "pairedDelta": 0.006666666666666665,
+    "byMode": [
+      {
+        "mode": "LLM_ONLY",
+        "completeCases": 16,
+        "mean": 0.7890625000000001
+      },
+      {
+        "mode": "SINGLE_STAGE",
+        "completeCases": 16,
+        "mean": 0.7743055555555556
+      },
+      {
+        "mode": "ADAPTIVE",
+        "completeCases": 16,
+        "mean": 0.7826388888888889
+      }
+    ],
+    "role": "EXPLORATORY_DESCRIPTIVE_NO_MULTIPLE_SUBGROUP_TESTS"
+  },
+  {
+    "field": "locale",
+    "value": "id",
+    "endpoint": "Q4",
+    "eligibleCases": 40,
+    "completeAdaptiveSinglePairs": 26,
+    "pairedDelta": -0.0022381280607087217,
+    "byMode": [
+      {
+        "mode": "LLM_ONLY",
+        "completeCases": 35,
+        "mean": 0.753200491307634
+      },
+      {
+        "mode": "SINGLE_STAGE",
+        "completeCases": 31,
+        "mean": 0.829935515873016
+      },
+      {
+        "mode": "ADAPTIVE",
+        "completeCases": 31,
+        "mean": 0.8185763293581971
+      }
+    ],
+    "role": "EXPLORATORY_DESCRIPTIVE_NO_MULTIPLE_SUBGROUP_TESTS"
+  },
+  {
+    "field": "locale",
+    "value": "id",
+    "endpoint": "Q3_ONBOARDING",
+    "eligibleCases": 20,
+    "completeAdaptiveSinglePairs": 16,
+    "pairedDelta": -0.0026041666666666782,
+    "byMode": [
+      {
+        "mode": "LLM_ONLY",
+        "completeCases": 16,
+        "mean": 0.8774305555555557
+      },
+      {
+        "mode": "SINGLE_STAGE",
+        "completeCases": 16,
+        "mean": 0.8925347222222223
+      },
+      {
+        "mode": "ADAPTIVE",
+        "completeCases": 17,
+        "mean": 0.8637254901960786
+      }
+    ],
+    "role": "EXPLORATORY_DESCRIPTIVE_NO_MULTIPLE_SUBGROUP_TESTS"
+  }
+]

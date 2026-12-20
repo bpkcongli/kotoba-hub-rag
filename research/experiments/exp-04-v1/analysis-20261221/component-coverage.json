@@ -1,0 +1,933 @@
+[
+  {
+    "operation": "evaluate",
+    "component": "answer_correctness",
+    "mode": "LLM_ONLY",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "evaluate",
+    "component": "answer_correctness",
+    "mode": "SINGLE_STAGE",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "evaluate",
+    "component": "answer_correctness",
+    "mode": "ADAPTIVE",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "evaluate",
+    "component": "difficulty_fit",
+    "mode": "LLM_ONLY",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "evaluate",
+    "component": "difficulty_fit",
+    "mode": "SINGLE_STAGE",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "evaluate",
+    "component": "difficulty_fit",
+    "mode": "ADAPTIVE",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "evaluate",
+    "component": "faithfulness",
+    "mode": "LLM_ONLY",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "evaluate",
+    "component": "faithfulness",
+    "mode": "SINGLE_STAGE",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "evaluate",
+    "component": "faithfulness",
+    "mode": "ADAPTIVE",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "evaluate",
+    "component": "profile_alignment",
+    "mode": "LLM_ONLY",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "evaluate",
+    "component": "profile_alignment",
+    "mode": "SINGLE_STAGE",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "evaluate",
+    "component": "profile_alignment",
+    "mode": "ADAPTIVE",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "evaluate",
+    "component": "response_relevancy",
+    "mode": "LLM_ONLY",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "evaluate",
+    "component": "response_relevancy",
+    "mode": "SINGLE_STAGE",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "evaluate",
+    "component": "response_relevancy",
+    "mode": "ADAPTIVE",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "evaluate",
+    "component": "syllabus_compliance",
+    "mode": "LLM_ONLY",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "evaluate",
+    "component": "syllabus_compliance",
+    "mode": "SINGLE_STAGE",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "evaluate",
+    "component": "syllabus_compliance",
+    "mode": "ADAPTIVE",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "evaluate",
+    "component": "target_skill_adherence",
+    "mode": "LLM_ONLY",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "evaluate",
+    "component": "target_skill_adherence",
+    "mode": "SINGLE_STAGE",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "evaluate",
+    "component": "target_skill_adherence",
+    "mode": "ADAPTIVE",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "generate",
+    "component": "answer_correctness",
+    "mode": "LLM_ONLY",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "generate",
+    "component": "answer_correctness",
+    "mode": "SINGLE_STAGE",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "generate",
+    "component": "answer_correctness",
+    "mode": "ADAPTIVE",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "generate",
+    "component": "difficulty_fit",
+    "mode": "LLM_ONLY",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "generate",
+    "component": "difficulty_fit",
+    "mode": "SINGLE_STAGE",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "generate",
+    "component": "difficulty_fit",
+    "mode": "ADAPTIVE",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "generate",
+    "component": "faithfulness",
+    "mode": "LLM_ONLY",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "generate",
+    "component": "faithfulness",
+    "mode": "SINGLE_STAGE",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "generate",
+    "component": "faithfulness",
+    "mode": "ADAPTIVE",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "generate",
+    "component": "profile_alignment",
+    "mode": "LLM_ONLY",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "generate",
+    "component": "profile_alignment",
+    "mode": "SINGLE_STAGE",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "generate",
+    "component": "profile_alignment",
+    "mode": "ADAPTIVE",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "generate",
+    "component": "response_relevancy",
+    "mode": "LLM_ONLY",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "generate",
+    "component": "response_relevancy",
+    "mode": "SINGLE_STAGE",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "generate",
+    "component": "response_relevancy",
+    "mode": "ADAPTIVE",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "generate",
+    "component": "syllabus_compliance",
+    "mode": "LLM_ONLY",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "generate",
+    "component": "syllabus_compliance",
+    "mode": "SINGLE_STAGE",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "generate",
+    "component": "syllabus_compliance",
+    "mode": "ADAPTIVE",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "generate",
+    "component": "target_skill_adherence",
+    "mode": "LLM_ONLY",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "generate",
+    "component": "target_skill_adherence",
+    "mode": "SINGLE_STAGE",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "generate",
+    "component": "target_skill_adherence",
+    "mode": "ADAPTIVE",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "normalize",
+    "component": "answer_correctness",
+    "mode": "LLM_ONLY",
+    "scheduledChildren": 200,
+    "numericScores": 199,
+    "meanOnAvailableScores": 0.7688442211055276,
+    "statuses": {
+      "NOT_EVALUABLE": 1,
+      "OK": 199
+    }
+  },
+  {
+    "operation": "normalize",
+    "component": "answer_correctness",
+    "mode": "SINGLE_STAGE",
+    "scheduledChildren": 200,
+    "numericScores": 200,
+    "meanOnAvailableScores": 0.71,
+    "statuses": {
+      "OK": 200
+    }
+  },
+  {
+    "operation": "normalize",
+    "component": "answer_correctness",
+    "mode": "ADAPTIVE",
+    "scheduledChildren": 200,
+    "numericScores": 200,
+    "meanOnAvailableScores": 0.7175,
+    "statuses": {
+      "OK": 200
+    }
+  },
+  {
+    "operation": "normalize",
+    "component": "difficulty_fit",
+    "mode": "LLM_ONLY",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_APPLICABLE": 200
+    }
+  },
+  {
+    "operation": "normalize",
+    "component": "difficulty_fit",
+    "mode": "SINGLE_STAGE",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_APPLICABLE": 200
+    }
+  },
+  {
+    "operation": "normalize",
+    "component": "difficulty_fit",
+    "mode": "ADAPTIVE",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_APPLICABLE": 200
+    }
+  },
+  {
+    "operation": "normalize",
+    "component": "faithfulness",
+    "mode": "LLM_ONLY",
+    "scheduledChildren": 200,
+    "numericScores": 175,
+    "meanOnAvailableScores": 0.72,
+    "statuses": {
+      "NOT_EVALUABLE": 25,
+      "OK": 175
+    }
+  },
+  {
+    "operation": "normalize",
+    "component": "faithfulness",
+    "mode": "SINGLE_STAGE",
+    "scheduledChildren": 200,
+    "numericScores": 182,
+    "meanOnAvailableScores": 0.679945054945055,
+    "statuses": {
+      "NOT_EVALUABLE": 18,
+      "OK": 182
+    }
+  },
+  {
+    "operation": "normalize",
+    "component": "faithfulness",
+    "mode": "ADAPTIVE",
+    "scheduledChildren": 200,
+    "numericScores": 181,
+    "meanOnAvailableScores": 0.6961325966850829,
+    "statuses": {
+      "NOT_EVALUABLE": 19,
+      "OK": 181
+    }
+  },
+  {
+    "operation": "normalize",
+    "component": "profile_alignment",
+    "mode": "LLM_ONLY",
+    "scheduledChildren": 200,
+    "numericScores": 199,
+    "meanOnAvailableScores": 0.8065326633165829,
+    "statuses": {
+      "NOT_EVALUABLE": 1,
+      "OK": 199
+    }
+  },
+  {
+    "operation": "normalize",
+    "component": "profile_alignment",
+    "mode": "SINGLE_STAGE",
+    "scheduledChildren": 200,
+    "numericScores": 200,
+    "meanOnAvailableScores": 0.74,
+    "statuses": {
+      "OK": 200
+    }
+  },
+  {
+    "operation": "normalize",
+    "component": "profile_alignment",
+    "mode": "ADAPTIVE",
+    "scheduledChildren": 200,
+    "numericScores": 200,
+    "meanOnAvailableScores": 0.7425,
+    "statuses": {
+      "OK": 200
+    }
+  },
+  {
+    "operation": "normalize",
+    "component": "response_relevancy",
+    "mode": "LLM_ONLY",
+    "scheduledChildren": 200,
+    "numericScores": 199,
+    "meanOnAvailableScores": 0.7713567839195979,
+    "statuses": {
+      "NOT_EVALUABLE": 1,
+      "OK": 199
+    }
+  },
+  {
+    "operation": "normalize",
+    "component": "response_relevancy",
+    "mode": "SINGLE_STAGE",
+    "scheduledChildren": 200,
+    "numericScores": 200,
+    "meanOnAvailableScores": 0.7125,
+    "statuses": {
+      "OK": 200
+    }
+  },
+  {
+    "operation": "normalize",
+    "component": "response_relevancy",
+    "mode": "ADAPTIVE",
+    "scheduledChildren": 200,
+    "numericScores": 200,
+    "meanOnAvailableScores": 0.7175,
+    "statuses": {
+      "OK": 200
+    }
+  },
+  {
+    "operation": "normalize",
+    "component": "syllabus_compliance",
+    "mode": "LLM_ONLY",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "normalize",
+    "component": "syllabus_compliance",
+    "mode": "SINGLE_STAGE",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "normalize",
+    "component": "syllabus_compliance",
+    "mode": "ADAPTIVE",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "normalize",
+    "component": "target_skill_adherence",
+    "mode": "LLM_ONLY",
+    "scheduledChildren": 200,
+    "numericScores": 199,
+    "meanOnAvailableScores": 0.7688442211055276,
+    "statuses": {
+      "NOT_EVALUABLE": 1,
+      "OK": 199
+    }
+  },
+  {
+    "operation": "normalize",
+    "component": "target_skill_adherence",
+    "mode": "SINGLE_STAGE",
+    "scheduledChildren": 200,
+    "numericScores": 200,
+    "meanOnAvailableScores": 0.71,
+    "statuses": {
+      "OK": 200
+    }
+  },
+  {
+    "operation": "normalize",
+    "component": "target_skill_adherence",
+    "mode": "ADAPTIVE",
+    "scheduledChildren": 200,
+    "numericScores": 200,
+    "meanOnAvailableScores": 0.7175,
+    "statuses": {
+      "OK": 200
+    }
+  },
+  {
+    "operation": "recommend",
+    "component": "answer_correctness",
+    "mode": "LLM_ONLY",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "recommend",
+    "component": "answer_correctness",
+    "mode": "SINGLE_STAGE",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "recommend",
+    "component": "answer_correctness",
+    "mode": "ADAPTIVE",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "recommend",
+    "component": "difficulty_fit",
+    "mode": "LLM_ONLY",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "recommend",
+    "component": "difficulty_fit",
+    "mode": "SINGLE_STAGE",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "recommend",
+    "component": "difficulty_fit",
+    "mode": "ADAPTIVE",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "recommend",
+    "component": "faithfulness",
+    "mode": "LLM_ONLY",
+    "scheduledChildren": 200,
+    "numericScores": 200,
+    "meanOnAvailableScores": 0.6812500000000008,
+    "statuses": {
+      "OK": 200
+    }
+  },
+  {
+    "operation": "recommend",
+    "component": "faithfulness",
+    "mode": "SINGLE_STAGE",
+    "scheduledChildren": 200,
+    "numericScores": 200,
+    "meanOnAvailableScores": 0.6812500000000008,
+    "statuses": {
+      "OK": 200
+    }
+  },
+  {
+    "operation": "recommend",
+    "component": "faithfulness",
+    "mode": "ADAPTIVE",
+    "scheduledChildren": 200,
+    "numericScores": 200,
+    "meanOnAvailableScores": 0.6812500000000008,
+    "statuses": {
+      "OK": 200
+    }
+  },
+  {
+    "operation": "recommend",
+    "component": "profile_alignment",
+    "mode": "LLM_ONLY",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "recommend",
+    "component": "profile_alignment",
+    "mode": "SINGLE_STAGE",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "recommend",
+    "component": "profile_alignment",
+    "mode": "ADAPTIVE",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "recommend",
+    "component": "response_relevancy",
+    "mode": "LLM_ONLY",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "recommend",
+    "component": "response_relevancy",
+    "mode": "SINGLE_STAGE",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "recommend",
+    "component": "response_relevancy",
+    "mode": "ADAPTIVE",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "recommend",
+    "component": "syllabus_compliance",
+    "mode": "LLM_ONLY",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "recommend",
+    "component": "syllabus_compliance",
+    "mode": "SINGLE_STAGE",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "recommend",
+    "component": "syllabus_compliance",
+    "mode": "ADAPTIVE",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "recommend",
+    "component": "target_skill_adherence",
+    "mode": "LLM_ONLY",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "recommend",
+    "component": "target_skill_adherence",
+    "mode": "SINGLE_STAGE",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  },
+  {
+    "operation": "recommend",
+    "component": "target_skill_adherence",
+    "mode": "ADAPTIVE",
+    "scheduledChildren": 200,
+    "numericScores": 0,
+    "meanOnAvailableScores": null,
+    "statuses": {
+      "NOT_EVALUABLE": 200
+    }
+  }
+]

@@ -1,0 +1,14 @@
+✔ one missing repetition withholds case mean and uses all five slots in bounds (0.88497ms)
+✔ duplicates, absent schedule positions, wrong endpoint and invalid scores fail closed (5.60266ms)
+✔ five repetitions remain one case, full graph labels retained and Q3 never enters Q4 (49.700902ms)
+✔ paired delta compares the same complete cases, not differences of available marginal means (22.02179ms)
+✔ Q3 has descriptive intervals but no sign-flip, Holm or significance thresholds (15.726581ms)
+✔ latency percentiles retain EVAL-01 type7 and missing ratios never become zero (0.25609ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 104.407263

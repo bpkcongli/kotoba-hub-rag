@@ -1,0 +1,17 @@
+✔ retrieval: hitungan manual precision, recall, CP, nDCG dan MRR memisahkan initial/selected (1.137123ms)
+✔ retrieval: tie pada k=1 tidak memilih gain berdasarkan ejaan source ID (0.985359ms)
+✔ retrieval: tie lengkap memberi expected CP 3/4 dan IDCG memakai positive yang belum ditemukan (0.174938ms)
+✔ retrieval: tie terpotong memakai E[AP]=5/6, bukan rasio ekspektasi 7/8 (0.158728ms)
+✔ retrieval: semua enam urutan mengonfirmasi tie-aware CP, termasuk tie setelah prefix (0.651723ms)
+✔ retrieval: sumber overlap hanya mendapat kredit sekali dan guidance tidak menjadi silabus (0.240311ms)
+✔ retrieval: LLM_ONLY/abstention N/A, provisional/unjudged NE, explicit empty ranking bernilai nol (0.21311ms)
+✔ retrieval: IDCG nol dan multiple primary tidak dianggap sukses (0.162676ms)
+✔ retrieval: unknown chunk/corpus, rank invalid, mapping duplikat dan unknown source tidak disembunyikan (0.567995ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 13.421568

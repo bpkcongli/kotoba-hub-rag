@@ -1,0 +1,106 @@
+{
+  "schemaVersion": "exp-04-support-diagnostics-v1",
+  "python": "3.14.4",
+  "numpy": "2.3.5",
+  "scipy": "1.16.3",
+  "comparisons": [
+    {
+      "comparison": "ADAPTIVE-SINGLE_STAGE",
+      "diagnostics": {
+        "status": "NE",
+        "reason": "case_independence_not_defensible",
+        "pValue": null,
+        "scope": "conditional_case_level_support_only",
+        "independenceDefensible": false,
+        "alpha": 0.05,
+        "numpyVersion": "2.3.5",
+        "scipyVersion": "1.16.3",
+        "shapiroWilk": {
+          "statistic": 0.908823877448572,
+          "pValue": 0.0006549054725036614,
+          "normalityNotRejected": false
+        },
+        "adjustedFisherPearsonSkewness": -0.09893317051046639,
+        "test": null,
+        "statistic": null,
+        "rankBiserial": null,
+        "effectRole": "dz_descriptive_no_quality_threshold_transfer",
+        "n": 53,
+        "meanDelta": 0.006075605341886532,
+        "sampleSd": 0.04584347258071087,
+        "dz": 0.1325293438709289
+      }
+    },
+    {
+      "comparison": "ADAPTIVE-LLM_ONLY",
+      "diagnostics": {
+        "status": "NE",
+        "reason": "case_independence_not_defensible",
+        "pValue": null,
+        "scope": "conditional_case_level_support_only",
+        "independenceDefensible": false,
+        "alpha": 0.05,
+        "numpyVersion": "2.3.5",
+        "scipyVersion": "1.16.3",
+        "shapiroWilk": {
+          "statistic": 0.9651641209728608,
+          "pValue": 0.08916726260699666,
+          "normalityNotRejected": true
+        },
+        "adjustedFisherPearsonSkewness": 0.07696497722803045,
+        "test": null,
+        "statistic": null,
+        "rankBiserial": null,
+        "effectRole": "dz_descriptive_no_quality_threshold_transfer",
+        "n": 59,
+        "meanDelta": 0.09141196754311845,
+        "sampleSd": 0.0865646678867315,
+        "dz": 1.055996283180218
+      }
+    },
+    {
+      "comparison": "SINGLE_STAGE-LLM_ONLY",
+      "diagnostics": {
+        "status": "NE",
+        "reason": "case_independence_not_defensible",
+        "pValue": null,
+        "scope": "conditional_case_level_support_only",
+        "independenceDefensible": false,
+        "alpha": 0.05,
+        "numpyVersion": "2.3.5",
+        "scipyVersion": "1.16.3",
+        "shapiroWilk": {
+          "statistic": 0.9789733483015204,
+          "pValue": 0.4093898221273873,
+          "normalityNotRejected": true
+        },
+        "adjustedFisherPearsonSkewness": 0.1354768225747153,
+        "test": null,
+        "statistic": null,
+        "rankBiserial": null,
+        "effectRole": "dz_descriptive_no_quality_threshold_transfer",
+        "n": 58,
+        "meanDelta": 0.08408587620872104,
+        "sampleSd": 0.0869953286914031,
+        "dz": 0.9665562217368854
+      }
+    }
+  ],
+  "omnibus": {
+    "status": "NE",
+    "reason": "case_independence_not_defensible",
+    "pValue": null,
+    "scope": "conditional_case_level_omnibus_only",
+    "independenceDefensible": false,
+    "parametricAssumptionsDefensible": false,
+    "branchSelection": "predeclared_residual_normality_else_friedman",
+    "numpyVersion": "2.3.5",
+    "scipyVersion": "1.16.3",
+    "test": null,
+    "n": 52,
+    "modeCount": 3
+  },
+  "caseTestsReplacePrimary": false,
+  "posthocFamilyExecuted": false,
+  "primaryArithmeticCrosscheck": "PASSED"
+}

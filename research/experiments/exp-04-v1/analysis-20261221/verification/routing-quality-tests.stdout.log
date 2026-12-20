@@ -1,0 +1,30 @@
+✔ quality: Q berbobot empat komponen tetap; metrik sekunder tidak mengubah Q (0.749146ms)
+✔ quality: faithfulness adalah supported/assessable; kosong tidak diberi 1 (0.135143ms)
+▶ quality: applicability empat operasi × tiga mode menjaga normalize N/A dan baseline supplied context
+  ✔ generate/LLM_ONLY (0.204754ms)
+  ✔ evaluate/LLM_ONLY (0.09575ms)
+  ✔ normalize/LLM_ONLY (0.083858ms)
+  ✔ recommend/LLM_ONLY (0.057458ms)
+  ✔ generate/SINGLE_STAGE (0.113032ms)
+  ✔ evaluate/SINGLE_STAGE (0.107922ms)
+  ✔ normalize/SINGLE_STAGE (0.067887ms)
+  ✔ recommend/SINGLE_STAGE (0.091551ms)
+  ✔ generate/ADAPTIVE (0.072486ms)
+  ✔ evaluate/ADAPTIVE (0.099967ms)
+  ✔ normalize/ADAPTIVE (0.054633ms)
+  ✔ recommend/ADAPTIVE (0.065183ms)
+✔ quality: applicability empat operasi × tiga mode menjaga normalize N/A dan baseline supplied context (2.253728ms)
+✔ quality: expected rejection N/A dan failure/missing NE tidak menjadi semantic zero (0.22359ms)
+✔ quality: onboarding mean anak setara untuk komponen tersedia, Q null tanpa reweight (0.42124ms)
+✔ paired: lima repetition menjadi satu mean kasus; missing per pasangan tidak dihapus dari family (0.99153ms)
+✔ routing: missing decision adalah FN kelas benar; macro-F1 berbeda dari F1 DEEP (0.491993ms)
+✔ routing: escalation memerlukan evidence memadai DAN domain valid, termasuk semua kegagalan (0.152055ms)
+✔ operational helpers: type-7 p95, missing coverage dan denominator nol tetap eksplisit (0.300173ms)
+ℹ tests 21
+ℹ suites 0
+ℹ pass 21
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 16.524798

@@ -1,0 +1,246 @@
+{
+  "task": "EXP-04",
+  "date": "2026-12-21",
+  "checks": [
+    {
+      "name": "quality-tests",
+      "command": [
+        "/tmp/exp04-node/node_modules/node/bin/node",
+        "--import",
+        "tsx",
+        "tools/exp-04/quality.test.ts"
+      ],
+      "startedAt": "2026-12-20T21:41:09.329394+00:00",
+      "exitCode": 0,
+      "stdout": "verification/quality-tests.stdout.log",
+      "stderr": "verification/quality-tests.stderr.log"
+    },
+    {
+      "name": "frozen-cluster-tests",
+      "command": [
+        "/tmp/exp04-node/node_modules/node/bin/node",
+        "--import",
+        "tsx",
+        "tools/exp-02/cluster-statistics.test.ts"
+      ],
+      "startedAt": "2026-12-20T21:41:09.330656+00:00",
+      "exitCode": 0,
+      "stdout": "verification/frozen-cluster-tests.stdout.log",
+      "stderr": "verification/frozen-cluster-tests.stderr.log"
+    },
+    {
+      "name": "frozen-python-tests",
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tools/exp-02",
+        "-p",
+        "test_support_statistics.py",
+        "-v"
+      ],
+      "startedAt": "2026-12-20T21:41:09.331376+00:00",
+      "exitCode": 0,
+      "stdout": "verification/frozen-python-tests.stdout.log",
+      "stderr": "verification/frozen-python-tests.stderr.log"
+    },
+    {
+      "name": "verifier-failure-tests",
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tools/exp-04",
+        "-p",
+        "test_*.py",
+        "-v"
+      ],
+      "startedAt": "2026-12-20T21:41:09.491233+00:00",
+      "exitCode": 0,
+      "stdout": "verification/verifier-failure-tests.stdout.log",
+      "stderr": "verification/verifier-failure-tests.stderr.log"
+    },
+    {
+      "name": "retrieval-tests",
+      "command": [
+        "/tmp/exp04-node/node_modules/node/bin/node",
+        "--import",
+        "tsx",
+        "tests/unit/evaluation/retrieval.test.ts"
+      ],
+      "startedAt": "2026-12-20T21:41:09.799263+00:00",
+      "exitCode": 0,
+      "stdout": "verification/retrieval-tests.stdout.log",
+      "stderr": "verification/retrieval-tests.stderr.log"
+    },
+    {
+      "name": "routing-quality-tests",
+      "command": [
+        "/tmp/exp04-node/node_modules/node/bin/node",
+        "--import",
+        "tsx",
+        "tests/unit/evaluation/quality-routing.test.ts"
+      ],
+      "startedAt": "2026-12-20T21:41:09.955736+00:00",
+      "exitCode": 0,
+      "stdout": "verification/routing-quality-tests.stdout.log",
+      "stderr": "verification/routing-quality-tests.stderr.log"
+    },
+    {
+      "name": "analysis-typecheck",
+      "command": [
+        "/tmp/exp04-node/node_modules/node/bin/node",
+        "node_modules/typescript/bin/tsc",
+        "-p",
+        "tools/exp-04/tsconfig.json",
+        "--noEmit"
+      ],
+      "startedAt": "2026-12-20T21:41:10.064871+00:00",
+      "exitCode": 0,
+      "stdout": "verification/analysis-typecheck.stdout.log",
+      "stderr": "verification/analysis-typecheck.stderr.log"
+    },
+    {
+      "name": "project-typecheck",
+      "command": [
+        "/tmp/exp04-node/node_modules/node/bin/node",
+        "node_modules/typescript/bin/tsc",
+        "--noEmit"
+      ],
+      "startedAt": "2026-12-20T21:41:10.102128+00:00",
+      "exitCode": 0,
+      "stdout": "verification/project-typecheck.stdout.log",
+      "stderr": "verification/project-typecheck.stderr.log"
+    },
+    {
+      "name": "analysis-lint",
+      "command": [
+        "/tmp/exp04-node/node_modules/node/bin/node",
+        "node_modules/eslint/bin/eslint.js",
+        "--config",
+        "tools/exp-04/eslint.config.mjs",
+        "tools/exp-04/analyze.ts",
+        "tools/exp-04/sources.ts",
+        "tools/exp-04/operational.ts",
+        "tools/exp-04/quality.ts",
+        "tools/exp-04/quality.test.ts"
+      ],
+      "startedAt": "2026-12-20T21:41:10.103239+00:00",
+      "exitCode": 0,
+      "stdout": "verification/analysis-lint.stdout.log",
+      "stderr": "verification/analysis-lint.stderr.log"
+    },
+    {
+      "name": "format",
+      "command": [
+        "/tmp/exp04-node/node_modules/node/bin/node",
+        "node_modules/prettier/bin/prettier.cjs",
+        "--check",
+        "tools/exp-04",
+        "docs/research/EXP-04-statistical-analysis.md"
+      ],
+      "startedAt": "2026-12-20T21:41:11.935894+00:00",
+      "exitCode": 0,
+      "stdout": "verification/format.stdout.log",
+      "stderr": "verification/format.stderr.log"
+    },
+    {
+      "name": "architecture",
+      "command": [
+        "/tmp/exp04-node/node_modules/node/bin/node",
+        "tools/ref-01/check-boundaries.mjs"
+      ],
+      "startedAt": "2026-12-20T21:41:12.342972+00:00",
+      "exitCode": 0,
+      "stdout": "verification/architecture.stdout.log",
+      "stderr": "verification/architecture.stderr.log"
+    },
+    {
+      "name": "numerical-verification",
+      "command": [
+        "python3",
+        "tools/exp-04/verify.py",
+        "research/experiments/exp-04-v1/analysis-20261221"
+      ],
+      "startedAt": "2026-12-20T21:41:12.556913+00:00",
+      "exitCode": 0,
+      "stdout": "verification/numerical-verification.stdout.log",
+      "stderr": "verification/numerical-verification.stderr.log"
+    },
+    {
+      "name": "diff-check",
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "startedAt": "2026-12-20T21:41:12.765719+00:00",
+      "exitCode": 0,
+      "stdout": "verification/diff-check.stdout.log",
+      "stderr": "verification/diff-check.stderr.log"
+    },
+    {
+      "name": "replay-analysis",
+      "command": [
+        "/tmp/exp04-node/node_modules/node/bin/node",
+        "--import",
+        "tsx",
+        "tools/exp-04/analyze.ts",
+        "/tmp/exp04-final-replay-20261221"
+      ],
+      "startedAt": "2026-12-20T21:42:08.040649+00:00",
+      "exitCode": 0,
+      "stdout": "verification/replay-analysis.stdout.log",
+      "stderr": "verification/replay-analysis.stderr.log"
+    },
+    {
+      "name": "replay-support",
+      "command": [
+        "python3",
+        "tools/exp-04/support.py",
+        "/tmp/exp04-final-replay-20261221"
+      ],
+      "startedAt": "2026-12-20T21:42:14.705332+00:00",
+      "exitCode": 0,
+      "stdout": "verification/replay-support.stdout.log",
+      "stderr": "verification/replay-support.stderr.log"
+    }
+  ],
+  "allPassed": true,
+  "providerCalls": 0,
+  "newHumanRatings": 0,
+  "globalLintAndFormatClaimed": false,
+  "separateAgentReviewCompleted": false,
+  "separateAgentReviewLimitation": "Subagent reported no filesystem or terminal tools; main agent performed checks with separate Python numerics implementation.",
+  "deterministicReplay": {
+    "status": "PASSED",
+    "outputPayloadsIdentical": true,
+    "manifestOnlyDifference": "generatedAt",
+    "comparedFiles": [
+      "analysis.json",
+      "case-means.json",
+      "original-case-means.json",
+      "retrieval-children.json",
+      "subgroups.json",
+      "component-coverage.json",
+      "support-input.json",
+      "support-diagnostics.json"
+    ]
+  },
+  "testSummary": {
+    "passed": 73,
+    "failed": 0,
+    "skipped": 0
+  },
+  "environment": {
+    "node": "24.22.3",
+    "python": "3.14.4",
+    "numpy": "2.3.5",
+    "scipy": "1.16.3"
+  },
+  "formatScope": "tools/exp-04 per .prettierignore; docs/research and root Markdown excluded by project formatter"
+}
