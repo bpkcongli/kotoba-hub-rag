@@ -1,0 +1,20 @@
+✔ Recovery binds three preserved failures, marks only their second attempts, and rejects other retries (15.858852ms)
+✔ Batch05 recovery preserves both generations of failed attempts and counts only actual calls (31.69888ms)
+✔ Batch05 recovery rejects mismatched batch, missing lineage, and changed inherited authority (22.22871ms)
+✔ The second batch05 recovery accepts only its bound first-attempt validation/network failures (0.608597ms)
+✔ Three recovery generations preserve nine original failures without counting copied baseline again (24.513561ms)
+✔ Recovery rejects mutated originals, copied baseline, and authority hash before dispatch (12.019237ms)
+✔ A later batch preserves recovery lineage without extending retry authority (9.922165ms)
+✔ Batch07 fourth recovery layer preserves eleven failures and accounts for 711 actual attempts (95.624422ms)
+✔ Batch07 retry classification stays specific and does not relax ordinary continuation (1.227904ms)
+✔ Batch18 fifth recovery layer binds seven tasks, preserves twelve failures, and rejects tampering (147.535296ms)
+✔ Batch18 accepts only the authorized response-body transport failure and preserves the ordinary guard (0.852919ms)
+✔ Batch18 sixth layer binds one first-attempt failure, preserves thirteen originals, and rejects attempt three (160.490678ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 527.799655

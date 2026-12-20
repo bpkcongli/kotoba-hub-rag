@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "exp-03-observed-cli-usage-summary-v1",
+  "recordedAt": "2026-12-20T00:22:50.948598+00:00",
+  "task": "EXP-03",
+  "batch": 18,
+  "scope": "Actual sessions from this authorization only; baseline copies and prior attempts excluded.",
+  "source": "Codex turn.completed.usage; raw client observation, not verified Orbit invoice or billable usage.",
+  "actualSessions": 1,
+  "sessionsWithObservedCliUsage": 1,
+  "sessionsWithoutObservedCliUsage": 0,
+  "coverage": 1.0,
+  "observedKnownSubtotal": {
+    "input_tokens": 19996,
+    "cached_input_tokens": 8320,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 1569,
+    "reasoning_output_tokens": 85
+  },
+  "completeForAuthorizedSessions": true,
+  "subsetAccounting": "Cached/cache-write tokens are subsets of input; reasoning tokens are a subset of output. Do not add them to their parent totals.",
+  "verifiedProviderBillableUsage": null,
+  "costUsd": null,
+  "priceVersion": null,
+  "additionalProviderCalls": 0,
+  "rows": [
+    {
+      "taskId": "abd417440405fab8f31ae191485541bd16587f17245816bcb76b1838b64234a6-evaluate",
+      "sessionReference": "01a290c5-88ee-7fe1-9ce6-6cb597341c6f",
+      "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch18-recovery-v2-20261220/sessions/abd417440405fab8f31ae191485541bd16587f17245816bcb76b1838b64234a6-evaluate.result.json",
+      "resultSha256": "ef96bb76eea6c8773fec4434ebb579f366e32f7759686e5ad024c0e0b1c435b2",
+      "observedCliUsage": {
+        "input_tokens": 19996,
+        "cached_input_tokens": 8320,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1569,
+        "reasoning_output_tokens": 85
+      }
+    }
+  ]
+}

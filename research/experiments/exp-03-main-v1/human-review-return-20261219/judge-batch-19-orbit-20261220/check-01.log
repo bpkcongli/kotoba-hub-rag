@@ -1,0 +1,16 @@
+✔ Batches cover every task once, prioritize audit tasks, and cap each dispatch at 100 (14.465838ms)
+✔ Orphan artifacts and unfinished checkpoints prevent dispatch; terminal tasks never repeat (1.719912ms)
+✔ Terminal results must retain the exact checkpoint and frozen task/prompt/model bindings (0.630728ms)
+✔ An isolated completed session retains actual session ID and observable CLI usage (0.336647ms)
+✔ Tool use, errors, repeated sessions and unfinished turns remain visible (0.418575ms)
+✔ Main audit uses the frozen point threshold and withholds incomplete/undefined decisions (0.224064ms)
+✔ A favorable sample ICC cannot replace missing all-output manual coverage (0.150682ms)
+✔ A changed frozen rating is rejected before export or scoring can proceed (4.715966ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 25.989301

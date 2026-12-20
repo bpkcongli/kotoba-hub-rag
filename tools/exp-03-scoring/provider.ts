@@ -8,11 +8,13 @@ export function recoveryBatch(cohortId: unknown) {
       cohortId === 'exp-03-judge-orbit-batch05-recovery-v1' ||
       cohortId === 'exp-03-judge-orbit-batch05-recovery-v2' ||
       cohortId === 'exp-03-judge-orbit-batch07-recovery-v1' ||
-      cohortId === 'exp-03-judge-orbit-batch18-recovery-v1',
+      cohortId === 'exp-03-judge-orbit-batch18-recovery-v1' ||
+      cohortId === 'exp-03-judge-orbit-batch18-recovery-v2',
     'An explicitly supported recovery cohort is required',
   );
 
-  return cohortId === 'exp-03-judge-orbit-batch18-recovery-v1'
+  return cohortId === 'exp-03-judge-orbit-batch18-recovery-v1' ||
+    cohortId === 'exp-03-judge-orbit-batch18-recovery-v2'
     ? 18
     : cohortId === 'exp-03-judge-orbit-batch07-recovery-v1'
       ? 7
@@ -34,7 +36,12 @@ export function manualRetryScope(raw: unknown, authorizedTaskIds: readonly strin
   const originals = object(retry.originalResults);
   const ids = Object.keys(originals);
   assert.equal(ids.length, batch === 18 ? 1 : batch === 7 ? 2 : 3);
-  if (batch === 18) assert.equal(authorizedTaskIds.length, 7);
+  if (batch === 18) {
+    assert.equal(
+      authorizedTaskIds.length,
+      retry.recoveryCohortId === 'exp-03-judge-orbit-batch18-recovery-v2' ? 1 : 7,
+    );
+  }
 
   for (const id of ids) {
     assert.ok(authorizedTaskIds.includes(id), 'Retry outside the authorized scope');

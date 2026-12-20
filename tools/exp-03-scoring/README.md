@@ -211,3 +211,19 @@ node node_modules/typescript/bin/tsc -p tools/exp-03-scoring/tsconfig.json --noE
 node node_modules/eslint/bin/eslint.js --config tools/exp-03-scoring/eslint.config.mjs tools/exp-03-scoring/*.ts
 node node_modules/prettier/bin/prettier.cjs --check tools/exp-03-scoring
 ```
+
+## Pemulihan kedua batch 18 dan batch 19
+
+[Pemulihan kedua batch 18](../../docs/research/EXP-03-judge-batch-18-recovery-v2.md)
+diotorisasi untuk tepat satu failure baru pada attempt pertama dari pemulihan
+sebelumnya. Workspace v6 menambah lapisan keenam, mengikat otorisasi/hash failure
+serta lineage v5. Satu retry berhasil; batch 18 memiliki 100 valid terpilih dari
+102 attempt aktual. Scope tujuh sesi pada recovery v1 tetap dipertahankan.
+Guard kelanjutan biasa tidak berubah; siklus, lapisan ketujuh dan attempt ketiga
+ditolak. Seluruh 13 failure asli recovery masuk accounting.
+
+[Batch 19](../../docs/research/EXP-03-judge-batch-19.md) kemudian selesai dengan
+100 valid/0 gagal dari 100 sesi baru Orbit, tanpa retry operator. Kumulatif
+1900 outcome terpilih dibedakan dari 1913 attempt aktual. Sebanyak 433 task
+belum dicoba; batch 20 belum diotorisasi. Sampel manusia tetap 480/480 terminal,
+dan pooling ICC lintas provider masih tertahan.
