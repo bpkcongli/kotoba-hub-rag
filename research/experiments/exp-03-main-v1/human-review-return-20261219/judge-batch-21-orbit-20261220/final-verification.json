@@ -1,0 +1,103 @@
+{
+  "recordedAt": "2026-12-20T01:40:09.343234+00:00",
+  "status": "COMPLETED_WITH_RETAINED_FAILURE",
+  "checks": [
+    {
+      "arguments": [
+        "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+        "--import",
+        "tsx",
+        "tools/exp-03-scoring/scoring.test.ts"
+      ],
+      "exitCode": 0,
+      "logSha256": "2cc8efb6d1d868bad7ffac0180eaba6f6d228e2d36a48d896229a5a27201a787"
+    },
+    {
+      "arguments": [
+        "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+        "--import",
+        "tsx",
+        "tools/exp-03-scoring/reconciliation.test.ts"
+      ],
+      "exitCode": 0,
+      "logSha256": "9bc017e5ca73ed1110df789e961e60ab79c3551a91c7bcd0a0ab081acfd70211"
+    },
+    {
+      "arguments": [
+        "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+        "--import",
+        "tsx",
+        "tools/exp-03-scoring/provider.test.ts"
+      ],
+      "exitCode": 0,
+      "logSha256": "c1c049e047d21419eda01dc025501a44c945e988b5215b68de2989a4aa155203"
+    },
+    {
+      "arguments": [
+        "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+        "--import",
+        "tsx",
+        "tools/exp-03-scoring/recovery.test.ts"
+      ],
+      "exitCode": 0,
+      "logSha256": "41913e92b8b0b94558a4ee4db2c1d766bd1f47bc5ca10b1c9ff7b58c9b708d2b"
+    },
+    {
+      "arguments": [
+        "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+        "node_modules/typescript/bin/tsc",
+        "-p",
+        "tools/exp-03-scoring/tsconfig.json",
+        "--noEmit"
+      ],
+      "exitCode": 0,
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "arguments": [
+        "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+        "node_modules/eslint/bin/eslint.js",
+        "--config",
+        "tools/exp-03-scoring/eslint.config.mjs",
+        "tools/exp-03-scoring/analysis.ts",
+        "tools/exp-03-scoring/attempts.ts",
+        "tools/exp-03-scoring/batches.ts",
+        "tools/exp-03-scoring/cli.ts",
+        "tools/exp-03-scoring/export.ts",
+        "tools/exp-03-scoring/policy.ts",
+        "tools/exp-03-scoring/provider.test.ts",
+        "tools/exp-03-scoring/provider.ts",
+        "tools/exp-03-scoring/reconciliation.test.ts",
+        "tools/exp-03-scoring/recovery.test.ts",
+        "tools/exp-03-scoring/recovery.ts",
+        "tools/exp-03-scoring/scoring.test.ts",
+        "tools/exp-03-scoring/session-audit.ts",
+        "tools/exp-03-scoring/sessions.ts"
+      ],
+      "exitCode": 0,
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "arguments": [
+        "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+        "node_modules/prettier/bin/prettier.cjs",
+        "--check",
+        "tools/exp-03-scoring"
+      ],
+      "exitCode": 0,
+      "logSha256": "17aa973d3f004560237d9a95171210b0671deff23d61628eecf7322ff5938f20"
+    }
+  ],
+  "actualUniqueSessionIdsVerified": 2113,
+  "preservedHistoricalFailedAttempts": 13,
+  "sourceMatchesDispatchSnapshot": true,
+  "originalArtifactsUnchanged": 10000,
+  "copiedBaselineArtifactsUnchanged": 10000,
+  "onlyAuthorizedTaskRowsChanged": true,
+  "changedImportRows": 100,
+  "humanFreezeVerified": true,
+  "usage": null,
+  "costUsd": null,
+  "reviewBasis": "Agent utama memeriksa source, test dan binding artefak. Review subagent hanya atas cuplikan prosedur dari parent, tanpa akses filesystem atau verifikasi hasil terminal independen.",
+  "exp03Complete": false
+}

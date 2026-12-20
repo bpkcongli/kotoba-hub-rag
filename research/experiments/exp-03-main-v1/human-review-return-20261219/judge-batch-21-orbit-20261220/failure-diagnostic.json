@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "exp-03-judge-failure-diagnostic-v1",
+  "recordedAt": "2026-12-20T01:17:14.375Z",
+  "task": "EXP-03",
+  "batch": 21,
+  "taskId": "cec3197fe2c1ce000ff411f3af8419e66d4160d4668162ca6ff81fc33108b3c1-generate",
+  "resultPath": "artifacts/exp-03/exp-03-main-v1-scoring-batch21-orbit-20261220/sessions/cec3197fe2c1ce000ff411f3af8419e66d4160d4668162ca6ff81fc33108b3c1-generate.result.json",
+  "resultSha256": "5826657512d39781593299eb6531e53f32890870fa792cf4fe6ca6ff5fef5b44",
+  "status": "FAILED",
+  "strictImportError": "Response Codex tidak sesuai schema strict",
+  "schemaErrors": [
+    {
+      "instancePath": "/assessment/ratings/syllabus_compliance",
+      "schemaPath": "#/properties/assessment/properties/ratings/properties/syllabus_compliance/required",
+      "keyword": "required",
+      "params": {
+        "missingProperty": "reason"
+      },
+      "message": "must have required property 'reason'"
+    }
+  ],
+  "eventAudit": {
+    "threadCount": 1,
+    "sessionReference": "01a29104-4c8f-7e23-9bf0-4fa0b51f82df",
+    "completedTurns": 1,
+    "externalToolEvents": 0,
+    "errorEvents": 0,
+    "usageLimitReached": false,
+    "observedCliUsage": {
+      "input_tokens": 19684,
+      "cached_input_tokens": 8320,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 2727,
+      "reasoning_output_tokens": 516
+    }
+  },
+  "classification": "STRICT_SCHEMA_INVALID_ASSESSMENT",
+  "retryAuthorized": false,
+  "originalResponseModified": false,
+  "disposition": "RETAIN_FAILED_NO_SEMANTIC_SCORES"
+}

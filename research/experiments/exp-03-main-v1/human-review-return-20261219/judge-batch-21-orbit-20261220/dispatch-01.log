@@ -1,0 +1,35 @@
+{"taskId":"cc94849aa3d6a3c6aa450219a7e7b7762c68310af45a300ff80e62ac0f1b8bb8-recommend","status":"SCORED_PENDING_STRICT_IMPORT","finishedAt":"2026-12-20T01:11:18.327Z"}
+{"taskId":"cc94849aa3d6a3c6aa450219a7e7b7762c68310af45a300ff80e62ac0f1b8bb8-normalize","status":"SCORED_PENDING_STRICT_IMPORT","finishedAt":"2026-12-20T01:11:19.763Z"}
+{"taskId":"cbe07d7a070922cadfef1b3b0868626c6a1517c3633b9afcd600d0a2efd7987f-recommend","status":"SCORED_PENDING_STRICT_IMPORT","finishedAt":"2026-12-20T01:11:21.357Z"}
+{"taskId":"cd36e61a5039f59633e0404aeed6f4ded927e3f08c194d2038c3849a72128bcc-evaluate","status":"SCORED_PENDING_STRICT_IMPORT","finishedAt":"2026-12-20T01:12:00.272Z"}
+{"taskId":"ccb1f9f76188fc8b985df8ad260494628ad3222b73a9fd6e8255272768327d40-evaluate","status":"SCORED_PENDING_STRICT_IMPORT","finishedAt":"2026-12-20T01:12:02.931Z"}
+{"taskId":"cd0326ea13158fdcc8ef1e4a7f5a9b8a07e4dd9975c78333a553befe4cc6d63b-generate","status":"SCORED_PENDING_STRICT_IMPORT","finishedAt":"2026-12-20T01:12:11.429Z"}
+{"taskId":"cd4fbb2448a22b28b67bc7bcab96eb8912a28e1d59e77526af7cc04621abdb5c-recommend","status":"SCORED_PENDING_STRICT_IMPORT","finishedAt":"2026-12-20T01:12:40.715Z"}
+{"taskId":"cd4fbb2448a22b28b67bc7bcab96eb8912a28e1d59e77526af7cc04621abdb5c-normalize","status":"SCORED_PENDING_STRICT_IMPORT","finishedAt":"2026-12-20T01:12:41.334Z"}
+{"taskId":"cdee13e3283d3457c7521b64b75c5c4e05d0735f2da2db6eb665cd7d0a782efc-normalize","status":"SCORED_PENDING_STRICT_IMPORT","finishedAt":"2026-12-20T01:13:15.737Z"}
+{"taskId":"cdd89cd4de72f378c06d9f38769340aa131d9547b57a8c301cbbf18ed77f6847-generate","status":"SCORED_PENDING_STRICT_IMPORT","finishedAt":"2026-12-20T01:13:29.973Z"}
+{"taskId":"cdee13e3283d3457c7521b64b75c5c4e05d0735f2da2db6eb665cd7d0a782efc-recommend","status":"SCORED_PENDING_STRICT_IMPORT","finishedAt":"2026-12-20T01:13:50.761Z"}
+{"taskId":"cd519eab68b497d11e9ca985a318a8a8269c3764f37bc83726c8c5b649629a0c-generate","status":"SCORED_PENDING_STRICT_IMPORT","finishedAt":"2026-12-20T01:14:08.323Z"}
+{"taskId":"ce02a85a2ad1398d83618b3c58d885fb701405dd89152d6a5bb5d69bc40a5e0c-evaluate","status":"SCORED_PENDING_STRICT_IMPORT","finishedAt":"2026-12-20T01:14:16.159Z"}
+{"taskId":"ce2089748b8a4f099800e75f6cf3472844dfe5620b50b7434849a6290846631e-normalize","status":"SCORED_PENDING_STRICT_IMPORT","finishedAt":"2026-12-20T01:14:28.243Z"}
+{"taskId":"ce2089748b8a4f099800e75f6cf3472844dfe5620b50b7434849a6290846631e-recommend","status":"SCORED_PENDING_STRICT_IMPORT","finishedAt":"2026-12-20T01:14:47.185Z"}
+{"taskId":"ce8b2ff11c3b80c6392bc3b19dcd75afe7ee8e1515a16c728c10b5fa6b61146d-normalize","status":"SCORED_PENDING_STRICT_IMPORT","finishedAt":"2026-12-20T01:15:01.520Z"}
+{"taskId":"ce8b2ff11c3b80c6392bc3b19dcd75afe7ee8e1515a16c728c10b5fa6b61146d-recommend","status":"SCORED_PENDING_STRICT_IMPORT","finishedAt":"2026-12-20T01:15:23.741Z"}
+{"taskId":"cec3197fe2c1ce000ff411f3af8419e66d4160d4668162ca6ff81fc33108b3c1-generate","status":"FAILED","finishedAt":"2026-12-20T01:16:05.003Z"}
+{"taskId":"ce4270839defcc33df0c95738d5148207d0c67e33baf4d3cdc5125f72b89b499-generate","status":"SCORED_PENDING_STRICT_IMPORT","finishedAt":"2026-12-20T01:16:08.176Z"}
+{"taskId":"cecc9f7fcd5e6cfb31f330ded4a5ce26437204e784837ea0bc6747ce6c5f31f0-generate","status":"SCORED_PENDING_STRICT_IMPORT","finishedAt":"2026-12-20T01:16:32.439Z"}
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Stopped after failed/unknown process; no automatic retry
+    at <anonymous> (/home/user/Testing/kotoba-hub-rag/tools/exp-03-scoring/sessions.ts:408:10) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v24.22.3

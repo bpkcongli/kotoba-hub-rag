@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "exp-03-judge-explicit-dispatch-consent-v1",
+  "recordedAt": "2026-12-20T01:10:02.175110+00:00",
+  "task": "EXP-03",
+  "batch": 21,
+  "request": "Tolong jalankan batch 21 untuk penilaian judge EXP-03 menggunakan provider Orbit. Saya menyetujui eksekusi dijalankan.",
+  "originalBatch21Request": "Tolong jalankan batch 21 untuk penilaian judge EXP-03 menggunakan provider Orbit. Saya menyetujui eksekusi dijalankan.",
+  "provider": "orbit",
+  "endpoint": "https://orbit.digitalcommunitylabs.com/api/v1",
+  "maximumNewSessions": 100,
+  "operatorRetries": 0,
+  "maximumConcurrentSessions": 3,
+  "purchasedCreditsAllowed": false,
+  "modelFallback": false,
+  "authorizationPath": "research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batch-21-orbit-20261220/authorization.json",
+  "authorizationSha256": "36ee64a93658def57164e752ffa2e9402ae08f94d39f505d23a5e51632f04c2e",
+  "usage": null,
+  "costUsd": null
+}
