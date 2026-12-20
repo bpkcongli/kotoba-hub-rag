@@ -1,0 +1,184 @@
+{
+  "schemaVersion": "exp-04-retry-1887-accounting-v1",
+  "postMainAmendment": true,
+  "authorization": "USER_REQUEST_TO_USE_SUCCESSFUL_RETRY_USAGE_AND_OPENAI_COST_FOR_POSITION_1887",
+  "accountingScope": "SELECTED_PRIMARY_OPENAI_ATTEMPT_ONLY_AT_POSITION_1887; ALL_OTHER_POSITIONS_KEEP_ALL_ACTUAL_ONLINE_OPENAI_CALLS",
+  "interpretation": "POST_MAIN_SLOT_SUBSTITUTION_AT_POSITION_1887; NOT_ALL_ATTEMPT_RESOURCE_CONSUMPTION",
+  "denominator": "600_SCHEDULED_PARENTS_PER_MODE_INCLUDING_FAILED_PARENTS",
+  "providerCalls": 0,
+  "rawUsageImputed": false,
+  "costImputed": false,
+  "substitution": {
+    "position": 1887,
+    "caseId": "main-100",
+    "operation": "recommend",
+    "mode": "SINGLE_STAGE",
+    "repetition": 4,
+    "originalExecutionId": "e52b0d87-49cb-4973-a597-6dedde18fdd1",
+    "excludedAttemptIds": [
+      "ba542cc5-fb75-47ae-954c-b1321174dddb",
+      "f7fd4f25-f132-4da6-b951-54c10b8ab028"
+    ],
+    "originalUsage": null,
+    "originalCostUsd": null,
+    "retryExecutionId": "fdca3d36-d27c-423d-8251-b61ba5ef4619",
+    "includedRetryAttemptId": "7f6758d0-d9e4-44ce-9996-4da002650778",
+    "retryUsage": {
+      "inputTokens": 2365,
+      "cachedInputTokens": 0,
+      "cacheWriteInputTokens": 2362,
+      "outputTokens": 117,
+      "reasoningTokens": 31,
+      "totalTokens": 2482
+    },
+    "retryOpenaiCostUsd": "0.007315",
+    "retryCountedOnce": true,
+    "excludedHistoricalSecondaryRetry": {
+      "executionId": "00d8d345-d65c-4fa8-92be-2b9c6fa4ac2d",
+      "attemptId": "f7fd4f25-f132-4da6-b951-54c10b8ab028",
+      "usage": {
+        "inputTokens": 2365,
+        "cachedInputTokens": 2362,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 125,
+        "reasoningTokens": 39,
+        "totalTokens": 2490
+      },
+      "costUsd": "0.0019784",
+      "reason": "SECONDARY_POST_RETRY_NOT_PRIMARY_REPLACEMENT"
+    }
+  },
+  "excludedCalls": 2,
+  "allActualAttempts": [
+    {
+      "mode": "LLM_ONLY",
+      "scheduledParents": 600,
+      "calls": 803,
+      "tokens": {
+        "knownSubtotal": 1097171,
+        "unknownCalls": 2,
+        "total": null,
+        "meanPerScheduledParent": null
+      },
+      "cost": {
+        "knownSubtotal": 3.8686435000000015,
+        "unknownCalls": 2,
+        "total": null,
+        "meanPerScheduledParent": null
+      }
+    },
+    {
+      "mode": "SINGLE_STAGE",
+      "scheduledParents": 600,
+      "calls": 802,
+      "tokens": {
+        "knownSubtotal": 2553746,
+        "unknownCalls": 1,
+        "total": null,
+        "meanPerScheduledParent": null
+      },
+      "cost": {
+        "knownSubtotal": 5.211586790000005,
+        "unknownCalls": 1,
+        "total": null,
+        "meanPerScheduledParent": null
+      }
+    },
+    {
+      "mode": "ADAPTIVE",
+      "scheduledParents": 600,
+      "calls": 800,
+      "tokens": {
+        "knownSubtotal": 2543033,
+        "unknownCalls": 0,
+        "total": 2543033,
+        "meanPerScheduledParent": 4238.388333333333
+      },
+      "cost": {
+        "knownSubtotal": 5.139568430000006,
+        "unknownCalls": 0,
+        "total": 5.139568430000006,
+        "meanPerScheduledParent": 0.008565947383333343
+      }
+    }
+  ],
+  "amended": [
+    {
+      "mode": "LLM_ONLY",
+      "scheduledParents": 600,
+      "calls": 803,
+      "tokens": {
+        "knownSubtotal": 1097171,
+        "unknownCalls": 2,
+        "total": null,
+        "meanPerScheduledParent": null
+      },
+      "cost": {
+        "knownSubtotal": 3.8686435000000015,
+        "unknownCalls": 2,
+        "total": null,
+        "meanPerScheduledParent": null
+      }
+    },
+    {
+      "mode": "SINGLE_STAGE",
+      "scheduledParents": 600,
+      "calls": 800,
+      "tokens": {
+        "knownSubtotal": 2551256,
+        "unknownCalls": 0,
+        "total": 2551256,
+        "meanPerScheduledParent": 4252.093333333333
+      },
+      "cost": {
+        "knownSubtotal": 5.209608390000005,
+        "unknownCalls": 0,
+        "total": 5.209608390000005,
+        "meanPerScheduledParent": 0.008682680650000009
+      }
+    },
+    {
+      "mode": "ADAPTIVE",
+      "scheduledParents": 600,
+      "calls": 800,
+      "tokens": {
+        "knownSubtotal": 2543033,
+        "unknownCalls": 0,
+        "total": 2543033,
+        "meanPerScheduledParent": 4238.388333333333
+      },
+      "cost": {
+        "knownSubtotal": 5.139568430000006,
+        "unknownCalls": 0,
+        "total": 5.139568430000006,
+        "meanPerScheduledParent": 0.008565947383333343
+      }
+    }
+  ],
+  "criteria": [
+    {
+      "name": "MEAN_LLM_TOKEN_RATIO",
+      "value": 0.9967768816614249,
+      "limit": 1.4,
+      "status": "MET"
+    },
+    {
+      "name": "MEAN_RECORDED_OPENAI_COST_RATIO",
+      "value": 0.9865556190107412,
+      "limit": 1.4,
+      "status": "MET"
+    }
+  ],
+  "unchanged": [
+    "FAILURE_COUNTS",
+    "QUALITY",
+    "RETRIEVAL",
+    "ROUTING",
+    "LATENCY",
+    "OTHER_ATTEMPTS",
+    "HF_UNKNOWN_COSTS",
+    "HISTORICAL_ALL_ATTEMPT_ENDPOINTS"
+  ],
+  "allInclusiveCostUsd": null,
+  "overallCriteria": "NOT_MET_AS_IN_EXP04_V1"
+}

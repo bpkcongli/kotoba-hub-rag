@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "exp-04-retry-1887-verification-v1",
+  "status": "PASS",
+  "date": "2026-12-21",
+  "tests": {
+    "newAccountingBehaviorTests": 4,
+    "existingQualityRegressionTests": 6,
+    "failed": 0
+  },
+  "toolingTypecheck": "PASS",
+  "projectTypecheck": "PASS",
+  "targetedEslint": "PASS",
+  "targetedToolingPrettier": "PASS",
+  "architectureBoundary": "PASS_161_TYPESCRIPT_FILES",
+  "gitDiffCheck": "PASS",
+  "numericalCrosscheck": {
+    "implementation": "SEPARATE_PYTHON3_STDLIB_DECIMAL_FROM_ARCHIVED_COMBINED_ACCOUNTING",
+    "allActualOpenaiCalls": 2405,
+    "amendedOpenaiCalls": 2403,
+    "excludedOriginalAndSecondary": 2,
+    "primaryRetryCount": 1,
+    "ratioExactDecimal": [
+      "0.9967768816614248040964920808",
+      "0.9865556190107410357575840744"
+    ],
+    "checks": [
+      "ALL_MODES_ALL_ATTEMPT_AND_AMENDED_TOTALS",
+      "UNKNOWN_REMAINS_NULL",
+      "600_SCHEDULED_PARENTS_PER_MODE",
+      "OTHER_MODES_UNCHANGED",
+      "SINGLE_STAGE_800_CALLS",
+      "NO_USAGE_OR_COST_IMPUTATION"
+    ]
+  },
+  "manifestHashChecks": {
+    "inputs": 66,
+    "implementation": 6,
+    "outputs": 1
+  },
+  "historicalExp04SealedFilesUnchanged": 55,
+  "deterministicReplay": {
+    "analysisPayloadByteIdentical": true,
+    "manifestGeneratedAtMayDiffer": true
+  },
+  "review": {
+    "type": "AI_READ_ONLY_CODE_REVIEW",
+    "findings": 0,
+    "humanValidation": false
+  },
+  "providerCalls": 0,
+  "newHumanRatings": 0,
+  "commands": [
+    "node --import tsx tools/exp-04/retry-accounting.test.ts",
+    "node --import tsx tools/exp-04/quality.test.ts",
+    "node node_modules/typescript/bin/tsc -p tools/exp-04/tsconfig.json --noEmit",
+    "node node_modules/typescript/bin/tsc --noEmit",
+    "node node_modules/eslint/bin/eslint.js --config tools/exp-04/eslint.config.mjs tools/exp-04/retry-accounting.ts tools/exp-04/retry-accounting.test.ts",
+    "node tools/ref-01/check-boundaries.mjs",
+    "git diff --check"
+  ]
+}

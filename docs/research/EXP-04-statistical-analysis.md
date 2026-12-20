@@ -6,6 +6,14 @@ Analisis offline selesai pada handoff EXP-03. Kriteria keberhasilan gabungan
 keunggulan ADAPTIVE atas SINGLE_STAGE. Tidak ada inference, sesi judge,
 penilaian manusia, tuning atau ablation baru.
 
+**Amendemen accounting, 21 Desember 2026:** atas permintaan peneliti,
+[versi posisi 1887](EXP-04-retry-1887-accounting-amendment.md) memakai retry
+sukses primer sekali dan mengecualikan panggilan OpenAI awal serta retry
+sekunder posisi tersebut hanya untuk endpoint token/biaya. Rasio mean token
+**0,996777** dan mean biaya OpenAI **0,986556**, keduanya **MET pada cakupan amendemen**. Angka/NE v1
+di bawah tetap hasil accounting seluruh attempt, yang cakupannya berbeda.
+Kriteria gabungan tetap NOT_MET; tidak ada perubahan pada analisis kualitas.
+
 Pada 53 pasangan kasus Q4 lengkap, delta ADAPTIVE–SINGLE_STAGE adalah
 **+0,006076** dengan **d_z=0,132529**. Kedua estimasi deskriptif berada di
 bawah target +0,05 dan 0,30. P-value konfirmatori, Holm aktual dan CI

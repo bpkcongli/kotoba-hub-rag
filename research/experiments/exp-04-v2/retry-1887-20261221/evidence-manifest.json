@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "exp-04-retry-1887-evidence-v1",
+  "date": "2026-12-21",
+  "files": {
+    "analysis.json": "2cb75cf3baaf09c40465698c9087f8ce408b47ea9ce8fa5292780ab027416f1e",
+    "manifest.json": "7f0f1af758dbf99ebf8b8af3aefde20b8c2eaeb42c66979f58bf9eef577992c0",
+    "report.md": "c5bf3a1199ac11ca953fb0da322dc9347ae347e7068cb9bb5caa52091e60fe81",
+    "source-snapshots/retry-accounting.test.ts": "0b772fec5edb81a481f087a4ba0d8c827ed63475df0da0ef2c3b0f95cc1d799a",
+    "source-snapshots/retry-accounting.ts": "7d84a9fe333af57789414f8a9ee68a8c34550643f239e6595c1e9120adc66674",
+    "verification.json": "a93143dd3869d5ed7ebe43f75a70fa47f361d9b57ab00b59fe299adaac71607f"
+  },
+  "sourceSnapshots": {
+    "docs/research/EXP-04-retry-1887-accounting-amendment.md": "report.md",
+    "tools/exp-04/retry-accounting.ts": "source-snapshots/retry-accounting.ts",
+    "tools/exp-04/retry-accounting.test.ts": "source-snapshots/retry-accounting.test.ts"
+  },
+  "providerCalls": 0,
+  "historicalArtifactsModified": false,
+  "scope": "POST_MAIN_PRIMARY_RETRY_ONLY_AT_POSITION_1887_FOR_TWO_ENDPOINTS"
+}

@@ -1,5 +1,19 @@
 # Analisis EXP-04
 
+Amendemen pasca-main posisi 1887 tersedia pada
+`tools/exp-04/retry-accounting.ts`, terpisah dari analyzer v1. Atas permintaan
+peneliti, endpoint token/biaya baru memakai hanya retry primer sukses untuk
+posisi 1887; panggilan OpenAI awal dan retry sekundernya dikeluarkan. Semua
+posisi lain serta denominator 600 parent per mode tetap. Hasil ini bukan
+total konsumsi seluruh actual attempt. Unknown awal dan analisis v1 tidak
+ditulis ulang. Lihat
+[laporan amendemen](../../docs/research/EXP-04-retry-1887-accounting-amendment.md).
+
+```sh
+node --import tsx tools/exp-04/retry-accounting.ts /tmp/exp04-retry-1887-replay
+node --import tsx tools/exp-04/retry-accounting.test.ts
+```
+
 Tooling ini membaca handoff EXP-03, dataset dan rencana analisis frozen,
 primer asli/amendemen, trace setiap eksekusi serta accounting actual calls.
 Tidak ada client provider, dispatch, rating atau mutasi runtime.
