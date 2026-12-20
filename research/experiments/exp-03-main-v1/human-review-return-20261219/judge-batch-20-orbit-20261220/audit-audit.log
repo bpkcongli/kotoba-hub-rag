@@ -1,0 +1,133 @@
+{
+  "schemaVersion": "exp-03-main-judge-audit-v1",
+  "recordedAt": "2026-12-20T01:07:47.613Z",
+  "status": "MAIN_AUDIT_INCOMPLETE",
+  "primaryAnalysisVersion": "exp-03-amended-primary-v1",
+  "humanFrozenAt": "2026-12-18T23:16:25.268014+00:00",
+  "humanRaterId": "ADR",
+  "independentHumanBlindingClaimed": false,
+  "auditComplete": false,
+  "sampleTerminalComplete": true,
+  "judgeCohorts": {
+    "exp-03-judge-orbit-v1": 1808,
+    "exp-03-judge-chatgpt-login-v1": 192
+  },
+  "judgeCohortReadiness": {
+    "complete": false,
+    "reason": "MIXED_JUDGE_PROVIDER_COHORTS_NOT_CALIBRATED"
+  },
+  "scheduledMainChildren": 2400,
+  "sampledChildren": 480,
+  "recordedSessions": 2000,
+  "recovery": {
+    "cohortId": "exp-03-judge-orbit-batch18-recovery-v2",
+    "workspacePath": "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-batch20-orbit-20261220/recovery.json",
+    "workspaceSha256": "e8beb7b7c9df922a31285ddcc42e8ad2ecab73b6dbab8074b4819a060a6654ce",
+    "authorizationPath": "research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batch-18-recovery-v2-20261220/authorization.json",
+    "authorizationSha256": "1643fa2869067e2cb9e8c3e0497577fb79b8cd3974d8b98d7e2afcd824dc3978",
+    "selectionPolicy": "LATEST_EXPLICITLY_AUTHORIZED_ATTEMPT",
+    "originalTerminalAttempts": 1800,
+    "newTerminalAttempts": 201,
+    "additionalHistoricalAttempts": 12,
+    "actualTerminalAttempts": 2013,
+    "preservedPriorFailedAttempts": [
+      {
+        "path": "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/74b6b23addec9907e7f6ac68548912fde119af0ae26eecaa31ef12433dca152b-generate.result.json",
+        "sha256": "23deede6a2dd738dd0119282a800d996682038781ab6930d5c75448a305964e7",
+        "sessionReference": "01a28bfc-6837-7431-aa6f-014b25f6c0ac"
+      },
+      {
+        "path": "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/76aacb54d33490629abb51329ed74a48f4fee8775e33f9556b05f60dd444afcf-generate.result.json",
+        "sha256": "24748ccee98043c53f058aa6cef4a278bc01856e69da4010b89866e2d48aaa9a",
+        "sessionReference": "01a28bfd-5a0f-7c80-a94d-acd567d64ae3"
+      },
+      {
+        "path": "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-20261219/sessions/770fb57c21bc416e2060f3b21eade9c899799fff65573073f0c40bdf8e7063ea-evaluate.result.json",
+        "sha256": "b8831794be6ed0104385eeb95d9ba93b1e7c6a56187b7983ad9639527d9e3427",
+        "sessionReference": "01a28bfd-a2a9-71c1-afc4-261797852e2a"
+      },
+      {
+        "path": "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-batch05-orbit-20261219/sessions/f2c93c7636537e214054bf563a362a6b8337744b9125a81a533d9d5ac538bf0c-evaluate.result.json",
+        "sha256": "b6972cce9b951448e413ceae0080af2477bb3649685e269e2fbde320aefd0e3f",
+        "sessionReference": "01a28ccf-f6b1-7283-aeb0-76a71533d20a"
+      },
+      {
+        "path": "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-batch05-orbit-20261219/sessions/f38f7dfa8f4744f44b61e8f8fa3b13420d7c3df311626fc70ca59ad1088b1f5e-normalize.result.json",
+        "sha256": "5408c46f56b3dddf2bada66e32d0a09f5b318f71b67ac3e114684e5c579b5d0b",
+        "sessionReference": "01a28cd0-0aee-7022-8616-87b9564a74c1"
+      },
+      {
+        "path": "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-batch05-orbit-20261219/sessions/f38f7dfa8f4744f44b61e8f8fa3b13420d7c3df311626fc70ca59ad1088b1f5e-recommend.result.json",
+        "sha256": "936a65a75fb68d72cec419e43bd99d7b7a9366879265082b2be61d0056b88704",
+        "sessionReference": "01a28cd0-4b94-7ae1-aedc-1820ae1e1c9b"
+      },
+      {
+        "path": "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-batch05-recovery-v1-20261219/sessions/01a5eaaae5d088856376482e6069cc78c46d41c2d7df013bd6a876af96067201-evaluate.result.json",
+        "sha256": "c72c2d2dd0b67abf3a0949e571ab8614d48bb38978f9b8a326cc989b38dd250a",
+        "sessionReference": "01a28cea-3c64-76c0-8e9c-bd60fece0b69"
+      },
+      {
+        "path": "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-batch05-recovery-v1-20261219/sessions/021faa1d8570081e17fc7bd5be6a19a6081dddfb11cc11d5f043c337700216ff-normalize.result.json",
+        "sha256": "bde71343f2fddfe08c5f4c13c0b3e867da63da7b9c13b950e0cc231f5acefcb4",
+        "sessionReference": "01a28ceb-3be9-7be2-b44b-3175438f9f2c"
+      },
+      {
+        "path": "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-batch05-recovery-v1-20261219/sessions/021faa1d8570081e17fc7bd5be6a19a6081dddfb11cc11d5f043c337700216ff-recommend.result.json",
+        "sha256": "e47a0f03d3af5b1f675bee7c5131645f90aa90513d00f40daefa6a06f9c32632",
+        "sessionReference": "01a28ceb-4350-7a43-a43d-ab63d82a1977"
+      },
+      {
+        "path": "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-batch07-orbit-20261219/sessions/1ae034ba1a8565a1ae47ce0322ff983c03a3ca5555b8f5d2d18d04e72e45e320-recommend.result.json",
+        "sha256": "dc578ae2bb9634c9e020166d86e77db9903987d54244aa035dab82d071980668",
+        "sessionReference": "01a28e26-dc87-7ee2-b724-71f12824b84f"
+      },
+      {
+        "path": "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-batch07-orbit-20261219/sessions/1bf10b70e506bd73c6a4cef9d66ea2abdc9d0f4df11f87143087c5f43c9053af-evaluate.result.json",
+        "sha256": "8c6f5cb53eda180f16fa9bb2b15cbf7f6ffd09565840d8a32e4d920207395418",
+        "sessionReference": "01a28e2a-6c4d-7851-8bd9-3933e29ae838"
+      },
+      {
+        "path": "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-batch18-orbit-20261220/sessions/aade1292e4cc0fc4f454c693f84d84df3f1b8bacbaff23958bdd4fb4183d33af-generate.result.json",
+        "sha256": "ebd013ab8dd7fbb0f50643b8b0c6da7bcc1f14e4a99f549dfe89334af9c37d95",
+        "sessionReference": "01a290a8-2f08-7080-bbdf-760bffcd9f0c"
+      },
+      {
+        "path": "/home/user/Testing/kotoba-hub-rag/artifacts/exp-03/exp-03-main-v1-scoring-batch18-recovery-v1-20261220/sessions/abd417440405fab8f31ae191485541bd16587f17245816bcb76b1838b64234a6-evaluate.result.json",
+        "sha256": "ecd90fa7594314692329f80fbe33ff4fe7c7d787b7971a5e382f8190f7e6baa3",
+        "sessionReference": "01a290b4-969e-7070-82d2-b9ff2e423a31"
+      }
+    ],
+    "usage": null,
+    "costUsd": null
+  },
+  "statuses": {
+    "SCORED": 1994,
+    "NOT_EXECUTED": 333,
+    "FAILED": 6,
+    "OUTPUT_UNAVAILABLE": 67
+  },
+  "sampleTerminalChildren": 480,
+  "sampleStatusCounts": {
+    "SCORED": 464,
+    "OUTPUT_UNAVAILABLE": 13,
+    "FAILED": 3
+  },
+  "groups": 28,
+  "compositeDecisions": {
+    "Q4": {
+      "source": "PENDING_MAIN_AUDIT",
+      "reason": "AUDIT_NOT_COMPLETE"
+    },
+    "Q3_ONBOARDING": {
+      "source": "PENDING_MAIN_AUDIT",
+      "reason": "AUDIT_NOT_COMPLETE"
+    }
+  },
+  "Q4": null,
+  "Q3_ONBOARDING": null,
+  "instrumentAnalysis": null,
+  "usage": null,
+  "costUsd": null,
+  "providerCallsByAnalyzer": 0,
+  "exp03Complete": false
+}

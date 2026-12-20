@@ -225,5 +225,14 @@ ditolak. Seluruh 13 failure asli recovery masuk accounting.
 [Batch 19](../../docs/research/EXP-03-judge-batch-19.md) kemudian selesai dengan
 100 valid/0 gagal dari 100 sesi baru Orbit, tanpa retry operator. Kumulatif
 1900 outcome terpilih dibedakan dari 1913 attempt aktual. Sebanyak 433 task
-belum dicoba; batch 20 belum diotorisasi. Sampel manusia tetap 480/480 terminal,
+belum dicoba pada penutupan batch 19; otorisasi batch 20 dicatat di bawah. Sampel manusia tetap 480/480 terminal,
 dan pooling ICC lintas provider masih tertahan.
+
+## Batch 20
+
+[Batch 20](../../docs/research/EXP-03-judge-batch-20.md) selesai dengan
+100 valid/0 gagal dari 100 sesi baru Orbit, tanpa retry operator. Workspace
+menyalin 1900 outcome terpilih dan 9500 artefak baseline dengan lineage v6.
+Audit memisahkan 2000 outcome terpilih dari 2013 attempt aktual, termasuk
+13 failure asli recovery. Sebanyak 333 task belum dicoba; batch 21 belum
+diotorisasi. Sampel manusia 480/480 terminal dan pooling ICC tetap tertahan.
