@@ -1,0 +1,52 @@
+{
+  "schemaVersion": "exp-03-reconciliation-verification-v1",
+  "recordedAt": "2026-12-20T17:05:32.689536+00:00",
+  "status": "RECONCILIATION_PASS_SOURCE_DECISION_PENDING",
+  "checks": [
+    {
+      "arguments": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tools/exp-03-closure",
+        "-p",
+        "test_*.py",
+        "-v"
+      ],
+      "exitCode": 0,
+      "log": "check-01.log",
+      "logSha256": "1e84e74c2bb9c7a71029782e7121867630940960947dee6d49bba0fd91afa028"
+    },
+    {
+      "arguments": [
+        "node_modules/.bin/prettier",
+        "--check",
+        "tools/exp-03-closure/README.md"
+      ],
+      "exitCode": 0,
+      "log": "check-02.log",
+      "logSha256": "17aa973d3f004560237d9a95171210b0671deff23d61628eecf7322ff5938f20"
+    },
+    {
+      "arguments": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "exitCode": 0,
+      "log": "check-03.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "testsPassed": 10,
+  "offlineAuditReplayIdenticalExceptRecordedAt": true,
+  "originalPrimaryMatchesFirstAttemptArchive": true,
+  "uniqueActualOperationExecutions": 2411,
+  "uniqueActualJudgeSessionIds": 2346,
+  "providerCalls": 0,
+  "independentSubagentReviewCompleted": false,
+  "exp03Complete": false,
+  "limitation": "Keputusan kalibrasi/manual/NE belum diberikan; tidak ada audit ICC baru atau keputusan kualitas."
+}

@@ -1,10 +1,17 @@
 # EXP-03: hasil penilaian manusia dan audit judge main
 
-Tanggal: 20 Desember 2026. Penilaian manusia sudah diterima, divalidasi dan
-dikunci. Batch judge 01–24 telah terminal, termasuk pemulihan batch 03, 05, 07 dan 18.
+Tanggal: 21 Desember 2026. **EXP-03 DONE_WITH_DOCUMENTED_LIMITATIONS** menurut
+[laporan penutupan](EXP-03-closure.md). Penilaian manusia sudah diterima,
+divalidasi dan dikunci. Batch judge 01–24 telah terminal, termasuk pemulihan batch 03, 05, 07 dan 18.
 Pemulihan kedua batch 18 berhasil: 100 valid terpilih dari 102 attempt aktual.
 Batch 24 terminal dengan 32 respons valid dan 1 respons gagal dari 33 sesi baru.
-Audit judge dan EXP-03 masih terbuka.
+
+Peneliti menerima asumsi kesetaraan ChatGPT login dan Orbit berdasarkan
+model/reasoning yang sama. Audit gabungan offline memenuhi gate komposit:
+ICC Q4 0,845967 dan Q3 onboarding 0,996191. Kesetaraan provider tetap
+asumsi yang diterima, belum dibuktikan secara empiris. Rekonsiliasi serta
+keputusan sumber skor selesai; enam kelompok komponen memakai judge,
+21 NE dan satu N/A. Paket skor sudah disiapkan untuk EXP-04.
 
 Laporan ini melanjutkan [persiapan penilaian manusia](EXP-03-human-review.md).
 Dasarnya tetap primer `exp-03-amended-primary-v1`, instrumen EVAL-02 v2,
@@ -300,31 +307,45 @@ aktual unik; seluruh ledger lama dan lineage enam lapisan dipertahankan.
 
 ## Keputusan sumber skor
 
-Seluruh sampel sudah mencapai status terminal; penggunaan ICC sebagai gate
-masih tertahan oleh cohort provider campuran. Audit memakai ICC(A,1), ambang point estimate 0,75, bootstrap kasus
+Seluruh sampel sudah mencapai status terminal. Audit memakai ICC(A,1), ambang point estimate 0,75, bootstrap kasus
 berstrata 10.000 kali dan seed frozen. Q4 generate/evaluate serta Q3 onboarding
 diaudit terpisah. Bootstrap kasus tidak menyelesaikan ketergantungan antarkasus
 yang berbagi lesson; batas ini tetap dilaporkan.
 
 Sebanyak 2141 hasil task terpilih Orbit masuk cohort `exp-03-judge-orbit-v1`,
 terpisah dari 192 hasil `exp-03-judge-chatgpt-login-v1`. Dengan tiga belas attempt
-gagal yang telah diulang, riwayat aktual Orbit mencakup 2154 attempt. Analyzer
+gagal yang telah diulang, riwayat aktual Orbit mencakup 2154 attempt. Analyzer historis
 menahan pooling ICC lintas provider dengan alasan `MIXED_JUDGE_PROVIDER_COHORTS_NOT_CALIBRATED`.
-Meskipun sampel telah terminal, penggunaan skor Orbit memerlukan keputusan atau
-kalibrasi provider tersendiri; model alias yang sama tidak membuktikan backend
-identik. Biaya, identitas akun Orbit dan served revision tetap tidak terverifikasi.
+Pada 21 Desember peneliti menerima asumsi kesetaraan model/reasoning dan
+audit gabungan dijalankan pada paket baru. [Keputusan provider](../../research/experiments/exp-03-main-v1/closure-20261221/provider-assumption-decision.json)
+direkam sebelum perhitungan ICC gabungan; metadata cohort dan audit historis
+tetap disimpan. Model alias sama belum membuktikan backend identik.
+Biaya, identitas akun Orbit dan served revision tetap tidak terverifikasi.
 
 Delapan belas kelompok manual-all-or-NE belum memiliki penilaian seluruh output
 main. Sampel 20% tidak memenuhi cakupan tersebut, sehingga kebijakan frozen
-mengarahkannya ke NE. Sembilan kelompok judge masih memerlukan audit main.
+mengarahkannya ke NE. Dari sembilan kelompok kandidat judge, enam memenuhi
+gate dan tiga NE karena ICC main di bawah 0,75: generate faithfulness
+0,747220, generate answer correctness 0,749840, dan recommend difficulty fit
+0,187528. Jadi keputusan akhir adalah enam JUDGE_V2, 21 NE dan satu N/A.
 Normalize difficulty tetap N/A. Komposit tidak dicampur dari komponen manual
 dan judge; audit komposit gagal/NE memerlukan manual seluruh endpoint atau NE.
 
+Gate komposit Q4 dan Q3 lolos pada audit gabungan dengan asumsi provider
+yang diterima. Q4 memiliki 224 pasangan lengkap dari 240 parent sampel,
+ICC 0,845967 dan CI95% [0,786063; 0,894112]. Q3 memiliki 108 pasangan dari
+120 parent sampel, ICC 0,996191 dan CI95% [0,989452; 1,000000]. Kedua CI
+memakai 10.000 bootstrap valid. Kelayakan komposit tidak mengubah keputusan
+NE per komponen; scope komposit dinilai tersendiri sesuai EXP-02.
+
 ## Status EXP-03
 
-Pengumpulan dan penguncian sampel manusia sudah selesai. Penutupan EXP-03
-masih memerlukan audit judge lengkap, keputusan sumber skor/NE dan cakupannya,
-serta rekonsiliasi akhir seluruh hasil dan biaya untuk handoff EXP-04.
+EXP-03 selesai untuk pengumpulan, penilaian dan rekonsiliasi dengan
+keterbatasan yang dicatat. [Paket penutupan](EXP-03-closure.md) memuat audit
+baru dan handoff, sementara primer asli, amendemen pasca-main, seluruh
+failure serta audit historis `MAIN_AUDIT_INCOMPLETE` tetap dipertahankan.
+Pada jadwal main, Q4 memiliki 1.116 skor tersedia dari 1.200 parent, dan Q3
+538 dari 600 parent. Sebanyak 146 parent tetap NE, termasuk 67 failure operasi.
 Analisis statistik berpasangan, CI/effect size akhir dan pembahasan trade-off
 tetap berada di EXP-04. Checklist dokumen frozen belum diubah.
 

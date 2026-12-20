@@ -1,0 +1,350 @@
+{
+  "status": "COMPUTED_UNDER_RESEARCHER_ACCEPTED_PROVIDER_EQUIVALENCE_ASSUMPTION",
+  "compositeDecisions": {
+    "Q4": {
+      "source": "JUDGE_V2",
+      "reason": null
+    },
+    "Q3_ONBOARDING": {
+      "source": "JUDGE_V2",
+      "reason": null
+    }
+  },
+  "Q4": {
+    "form": "TWO_WAY_MIXED_ABSOLUTE_AGREEMENT_SINGLE_ICC_A1",
+    "point": {
+      "value": 0.845966571998265,
+      "reason": null,
+      "meanSquares": {
+        "rows": 0.04885825035253051,
+        "columns": 0.006253580002785529,
+        "error": 0.004067947504041648
+      }
+    },
+    "scheduledUnits": 240,
+    "completePairs": 224,
+    "excludedUnits": 16,
+    "cases": 80,
+    "completeCases": 80,
+    "missing": {
+      "human": 13,
+      "judge": 16,
+      "notApplicable": 0,
+      "notEvaluable": 16
+    },
+    "meanJudgeMinusHuman": -0.007472317962931977,
+    "meanAbsoluteDifference": 0.048769414841300825,
+    "bootstrap": {
+      "method": "STRATIFIED_CASE_CLUSTER_PERCENTILE_TYPE7",
+      "seed": "eval-02-v1-icc-bootstrap-proposed-20261130",
+      "requested": 10000,
+      "attempted": 10000,
+      "valid": 10000,
+      "undefined": 0,
+      "confidence": 0.95,
+      "interval": [
+        0.7860633574007405,
+        0.8941124070437151
+      ],
+      "reason": null
+    },
+    "pointMeetsThreshold": true,
+    "finalCalibrationApproved": false
+  },
+  "Q3": {
+    "form": "TWO_WAY_MIXED_ABSOLUTE_AGREEMENT_SINGLE_ICC_A1",
+    "point": {
+      "value": 0.9961908491380462,
+      "reason": null,
+      "meanSquares": {
+        "rows": 0.10109076333602575,
+        "columns": 0.00012860082304525013,
+        "error": 0.00019350217299334677
+      }
+    },
+    "scheduledUnits": 120,
+    "completePairs": 108,
+    "excludedUnits": 12,
+    "cases": 40,
+    "completeCases": 37,
+    "missing": {
+      "human": 12,
+      "judge": 12,
+      "notApplicable": 0,
+      "notEvaluable": 12
+    },
+    "meanJudgeMinusHuman": -0.0015432098765432096,
+    "meanAbsoluteDifference": 0.00308641975308642,
+    "bootstrap": {
+      "method": "STRATIFIED_CASE_CLUSTER_PERCENTILE_TYPE7",
+      "seed": "eval-02-v1-icc-bootstrap-proposed-20261130",
+      "requested": 10000,
+      "attempted": 10000,
+      "valid": 10000,
+      "undefined": 0,
+      "confidence": 0.95,
+      "interval": [
+        0.9894518358783454,
+        1
+      ],
+      "reason": null
+    },
+    "pointMeetsThreshold": true,
+    "finalCalibrationApproved": false
+  },
+  "groupDecisions": [
+    {
+      "operation": "generate",
+      "component": "faithfulness",
+      "mainAuditICC": 0.7472201639898708,
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MAIN_AUDIT_ICC_BELOW_0_75"
+      }
+    },
+    {
+      "operation": "generate",
+      "component": "answer_correctness",
+      "mainAuditICC": 0.7498404594767067,
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MAIN_AUDIT_ICC_BELOW_0_75"
+      }
+    },
+    {
+      "operation": "generate",
+      "component": "target_skill_adherence",
+      "mainAuditICC": 0.5553202752779255,
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "generate",
+      "component": "difficulty_fit",
+      "mainAuditICC": 0.8535425582501193,
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "generate",
+      "component": "response_relevancy",
+      "mainAuditICC": 0.38909090909091465,
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "generate",
+      "component": "profile_alignment",
+      "mainAuditICC": 0.6118462507876502,
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "generate",
+      "component": "syllabus_compliance",
+      "mainAuditICC": 0.5625000000000021,
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "evaluate",
+      "component": "faithfulness",
+      "mainAuditICC": 0.6703281817827518,
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "evaluate",
+      "component": "answer_correctness",
+      "mainAuditICC": 1,
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "evaluate",
+      "component": "target_skill_adherence",
+      "mainAuditICC": 1,
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "evaluate",
+      "component": "difficulty_fit",
+      "mainAuditICC": 1.444157293750693e-15,
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "evaluate",
+      "component": "response_relevancy",
+      "mainAuditICC": null,
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "evaluate",
+      "component": "profile_alignment",
+      "mainAuditICC": 1.444157293750693e-15,
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "evaluate",
+      "component": "syllabus_compliance",
+      "mainAuditICC": null,
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "normalize",
+      "component": "faithfulness",
+      "mainAuditICC": 0.9661713563073032,
+      "decision": {
+        "source": "JUDGE_V2",
+        "reason": null
+      }
+    },
+    {
+      "operation": "normalize",
+      "component": "answer_correctness",
+      "mainAuditICC": 1,
+      "decision": {
+        "source": "JUDGE_V2",
+        "reason": null
+      }
+    },
+    {
+      "operation": "normalize",
+      "component": "target_skill_adherence",
+      "mainAuditICC": 1,
+      "decision": {
+        "source": "JUDGE_V2",
+        "reason": null
+      }
+    },
+    {
+      "operation": "normalize",
+      "component": "difficulty_fit",
+      "mainAuditICC": null,
+      "decision": {
+        "source": "NOT_APPLICABLE",
+        "reason": "FROZEN_NOT_APPLICABLE"
+      }
+    },
+    {
+      "operation": "normalize",
+      "component": "response_relevancy",
+      "mainAuditICC": 1,
+      "decision": {
+        "source": "JUDGE_V2",
+        "reason": null
+      }
+    },
+    {
+      "operation": "normalize",
+      "component": "profile_alignment",
+      "mainAuditICC": 0.9053921339381753,
+      "decision": {
+        "source": "JUDGE_V2",
+        "reason": null
+      }
+    },
+    {
+      "operation": "normalize",
+      "component": "syllabus_compliance",
+      "mainAuditICC": null,
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "recommend",
+      "component": "faithfulness",
+      "mainAuditICC": 1,
+      "decision": {
+        "source": "JUDGE_V2",
+        "reason": null
+      }
+    },
+    {
+      "operation": "recommend",
+      "component": "answer_correctness",
+      "mainAuditICC": null,
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "recommend",
+      "component": "target_skill_adherence",
+      "mainAuditICC": null,
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "recommend",
+      "component": "difficulty_fit",
+      "mainAuditICC": 0.18752844788347683,
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MAIN_AUDIT_ICC_BELOW_0_75"
+      }
+    },
+    {
+      "operation": "recommend",
+      "component": "response_relevancy",
+      "mainAuditICC": null,
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "recommend",
+      "component": "profile_alignment",
+      "mainAuditICC": null,
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "recommend",
+      "component": "syllabus_compliance",
+      "mainAuditICC": null,
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    }
+  ],
+  "providerCalls": 0
+}

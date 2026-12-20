@@ -1,0 +1,170 @@
+{
+  "recordedAt": "2026-12-20T17:23:19.139811+00:00",
+  "status": "FAIL",
+  "checks": [
+    {
+      "name": "pooling-tests",
+      "arguments": [
+        "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+        "--import",
+        "tsx",
+        "tools/exp-03-closure/pooled-audit.test.ts"
+      ],
+      "exitCode": 0,
+      "testsExpected": 6,
+      "log": "pooling-tests.log",
+      "logSha256": "713b0c9c931fe6b632a89dd516ef1e0a8b8b860c96ef29d7bab1dc2529753c73"
+    },
+    {
+      "name": "handoff-tests",
+      "arguments": [
+        "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+        "--import",
+        "tsx",
+        "tools/exp-03-closure/handoff.test.ts"
+      ],
+      "exitCode": 0,
+      "testsExpected": 4,
+      "log": "handoff-tests.log",
+      "logSha256": "f306157d764f55ce315d89661a92e4041ee998d0ed8df03cd769164ea023fdde"
+    },
+    {
+      "name": "reconciliation-tests",
+      "arguments": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tools/exp-03-closure",
+        "-p",
+        "test_*.py",
+        "-v"
+      ],
+      "exitCode": 0,
+      "testsExpected": 10,
+      "log": "reconciliation-tests.log",
+      "logSha256": "91d7f79e748b804e46462bf2cc8e694ce5212763fac7e0ad40aad670bac5968f"
+    },
+    {
+      "name": "icc-kernel-tests",
+      "arguments": [
+        "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+        "--import",
+        "tsx",
+        "tests/unit/evaluation/calibration.test.ts"
+      ],
+      "exitCode": 0,
+      "testsExpected": 15,
+      "log": "icc-kernel-tests.log",
+      "logSha256": "66eb5bf9166c7a051d5901a53f097717ea820f2834dbc0a6b363d5b5f892fde1"
+    },
+    {
+      "name": "q3-kernel-tests",
+      "arguments": [
+        "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+        "--import",
+        "tsx",
+        "tools/exp-02/q3-agreement.test.ts"
+      ],
+      "exitCode": 0,
+      "testsExpected": 6,
+      "log": "q3-kernel-tests.log",
+      "logSha256": "a6bbd1dd21a72e033fb9cfab71b12d913fcfc03dce891ff7206f59c6029179fa"
+    },
+    {
+      "name": "closure-typecheck",
+      "arguments": [
+        "node_modules/.bin/tsc",
+        "--noEmit",
+        "-p",
+        "tools/exp-03-closure/tsconfig.json"
+      ],
+      "exitCode": 0,
+      "testsExpected": 0,
+      "log": "closure-typecheck.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "project-typecheck",
+      "arguments": [
+        "npm",
+        "run",
+        "typecheck"
+      ],
+      "exitCode": 0,
+      "testsExpected": 0,
+      "log": "project-typecheck.log",
+      "logSha256": "15aad52618d9e2ed18984ff05780bdd0c217d5eb9254d51656da475b06c2c66c"
+    },
+    {
+      "name": "closure-lint",
+      "arguments": [
+        "node_modules/.bin/eslint",
+        "-c",
+        "tools/exp-03-closure/eslint.config.mjs",
+        "tools/exp-03-closure/pooled-audit.ts",
+        "tools/exp-03-closure/pooled-audit.test.ts",
+        "tools/exp-03-closure/handoff.ts",
+        "tools/exp-03-closure/handoff.test.ts"
+      ],
+      "exitCode": 0,
+      "testsExpected": 0,
+      "log": "closure-lint.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "project-lint",
+      "arguments": [
+        "npm",
+        "run",
+        "lint"
+      ],
+      "exitCode": 134,
+      "testsExpected": 0,
+      "log": "project-lint.log",
+      "logSha256": "fb1ac7e402102026be44c02546f7f2531b45ac6421f4fb7e9beec9d7a5d1f3cf"
+    },
+    {
+      "name": "format",
+      "arguments": [
+        "npm",
+        "run",
+        "format:check"
+      ],
+      "exitCode": 1,
+      "testsExpected": 0,
+      "log": "format.log",
+      "logSha256": "32b082e879b23605ed507cea62cf1d9b9b74a08261cd42aa82c513091d576dd3"
+    },
+    {
+      "name": "independent-numerics",
+      "arguments": [
+        "python3",
+        "/home/user/Testing/kotoba-hub-rag/research/experiments/exp-03-main-v1/closure-20261221/verify-numerics.py"
+      ],
+      "exitCode": 0,
+      "testsExpected": 0,
+      "log": "independent-numerics.log",
+      "logSha256": "9fa948278a8b045bebeafa2db12430e2b227c2fc3da833b7d32cdcaacd80025b"
+    },
+    {
+      "name": "diff",
+      "arguments": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "exitCode": 0,
+      "testsExpected": 0,
+      "log": "diff.log",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "testsPassed": null,
+  "failedChecks": [
+    "project-lint",
+    "format"
+  ],
+  "providerCalls": 0
+}

@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "independentlyRecomputedIccGroups": 28,
+  "independentlyRecomputedCompositeIcc": 2,
+  "childScoresVerified": 2400,
+  "parentScoresVerified": 1800,
+  "parentMissingBreakdown": [
+    {
+      "endpoint": "Q3_ONBOARDING",
+      "reason": "JUDGE_FAILED",
+      "count": 1
+    },
+    {
+      "endpoint": "Q3_ONBOARDING",
+      "reason": "REQUIRED_RAW_JUDGE_COMPONENT_NOT_EVALUABLE",
+      "count": 61
+    },
+    {
+      "endpoint": "Q4",
+      "reason": "JUDGE_FAILED",
+      "count": 7
+    },
+    {
+      "endpoint": "Q4",
+      "reason": "MAIN_OPERATION_FAILED",
+      "count": 67
+    },
+    {
+      "endpoint": "Q4",
+      "reason": "REQUIRED_RAW_JUDGE_COMPONENT_NOT_EVALUABLE",
+      "count": 10
+    }
+  ],
+  "providerCalls": 0
+}

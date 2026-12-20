@@ -1,0 +1,15 @@
+test_binding_tamper_is_rejected (test_reconcile.ReconciliationTests.test_binding_tamper_is_rejected) ... ok
+test_duplicate_operation_cannot_replace_a_missing_identity (test_reconcile.ReconciliationTests.test_duplicate_operation_cannot_replace_a_missing_identity) ... ok
+test_historical_retry_cannot_disappear_from_accounting (test_reconcile.ReconciliationTests.test_historical_retry_cannot_disappear_from_accounting) ... ok
+test_imputation_cannot_target_a_different_call (test_reconcile.ReconciliationTests.test_imputation_cannot_target_a_different_call) ... ok
+test_model_call_cannot_be_counted_twice (test_reconcile.ReconciliationTests.test_model_call_cannot_be_counted_twice) ... ok
+test_original_selected_and_actual_executions_remain_distinct (test_reconcile.ReconciliationTests.test_original_selected_and_actual_executions_remain_distinct) ... ok
+test_output_unavailable_cannot_receive_a_judge_score (test_reconcile.ReconciliationTests.test_output_unavailable_cannot_receive_a_judge_score) ... ok
+test_selected_judge_session_cannot_be_reused (test_reconcile.ReconciliationTests.test_selected_judge_session_cannot_be_reused) ... ok
+test_selected_result_must_match_authorized_attempt (test_reconcile.ReconciliationTests.test_selected_result_must_match_authorized_attempt) ... ok
+test_unknown_cost_stays_null_while_estimate_is_separate (test_reconcile.ReconciliationTests.test_unknown_cost_stays_null_while_estimate_is_separate) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 2.772s
+
+OK

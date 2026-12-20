@@ -1,0 +1,777 @@
+{
+  "schemaVersion": "exp-03-closure-v1",
+  "recordedAt": "2026-12-20T17:16:40.542Z",
+  "task": "EXP-03",
+  "status": "DONE_WITH_DOCUMENTED_LIMITATIONS",
+  "exp03Complete": true,
+  "primaryAnalysisVersion": "exp-03-amended-primary-v1",
+  "providerAssumption": {
+    "path": "/home/user/Testing/kotoba-hub-rag/research/experiments/exp-03-main-v1/closure-20261221/provider-assumption-decision.json",
+    "sha256": "87151adfead9ffce7befa220d54c0747574581f49521fde5c35f4b8050437d74",
+    "empiricalEquivalenceVerified": false,
+    "postMainAnalysisAmendment": true
+  },
+  "audit": {
+    "path": "/home/user/Testing/kotoba-hub-rag/research/experiments/exp-03-main-v1/closure-20261221/pooled-audit/analysis.json",
+    "sha256": "e8d7b286a7f3228b3d729698e192336c4c819121e709981afca967cacc937c38"
+  },
+  "reconciliation": {
+    "path": "research/experiments/exp-03-main-v1/reconciliation-20261221/reconciliation.json",
+    "sha256": "dbf8b2ae1ba2d6bf8818b49b69a73801eb50b87741800c43c2d32be7bef95081"
+  },
+  "operations": {
+    "cases": 120,
+    "scheduledParents": 1800,
+    "scheduledOperations": 2400,
+    "originalOperationOutcomes": {
+      "DOMAIN_VALID_SUCCESS": 2324,
+      "FAILED": 70,
+      "TIMEOUT": 6
+    },
+    "originalParentOutcomes": {
+      "DOMAIN_VALID_SUCCESS": 1725,
+      "FAILED": 70,
+      "TIMEOUT": 5
+    },
+    "amendedOperationOutcomes": {
+      "DOMAIN_VALID_SUCCESS": 2333,
+      "FAILED": 67
+    },
+    "amendedParentOutcomes": {
+      "DOMAIN_VALID_SUCCESS": 1733,
+      "FAILED": 67
+    },
+    "actualOperationExecutions": 2411,
+    "newPrimaryRetries": 9,
+    "historicalSecondaryRetries": 2,
+    "selectedPositions": [
+      201,
+      229,
+      247,
+      1887,
+      2171,
+      2177,
+      2247,
+      2248,
+      2250
+    ],
+    "selectionPolicy": "NEW_TERMINAL_UNCONDITIONAL",
+    "postMainPrimarySelectionAmendment": true
+  },
+  "judgeExecutionSnapshot": {
+    "selectedOutcomes": 2333,
+    "selectedStatuses": {
+      "SCORED": 2325,
+      "FAILED": 8,
+      "OUTPUT_UNAVAILABLE": 67
+    },
+    "actualSessionAttempts": 2346,
+    "retainedFailedOutcomes": 8,
+    "preservedRecoveredFailures": 13,
+    "actualFailedAttempts": 21,
+    "selectedCohorts": {
+      "exp-03-judge-orbit-v1": 2141,
+      "exp-03-judge-chatgpt-login-v1": 192
+    },
+    "sampleTerminalChildren": 480,
+    "sampleStatuses": {
+      "SCORED": 464,
+      "OUTPUT_UNAVAILABLE": 13,
+      "FAILED": 3
+    },
+    "manualCoverage": [
+      {
+        "operation": "generate",
+        "requiredOutputs": 572,
+        "humanRatedOutputs": 114,
+        "additionalFullManualOutputs": 458
+      },
+      {
+        "operation": "evaluate",
+        "requiredOutputs": 561,
+        "humanRatedOutputs": 113,
+        "additionalFullManualOutputs": 448
+      },
+      {
+        "operation": "normalize",
+        "requiredOutputs": 600,
+        "humanRatedOutputs": 120,
+        "additionalFullManualOutputs": 480
+      },
+      {
+        "operation": "recommend",
+        "requiredOutputs": 600,
+        "humanRatedOutputs": 120,
+        "additionalFullManualOutputs": 480
+      }
+    ],
+    "existingPairsByOperationAndProvider": [
+      {
+        "operation": "generate",
+        "judgeCohortId": "exp-03-judge-chatgpt-login-v1",
+        "pairedOutputs": 37,
+        "distinctCases": 26,
+        "byMode": {
+          "LLM_ONLY": 9,
+          "SINGLE_STAGE": 15,
+          "ADAPTIVE": 13
+        }
+      },
+      {
+        "operation": "generate",
+        "judgeCohortId": "exp-03-judge-orbit-v1",
+        "pairedOutputs": 76,
+        "distinctCases": 39,
+        "byMode": {
+          "LLM_ONLY": 31,
+          "SINGLE_STAGE": 21,
+          "ADAPTIVE": 24
+        }
+      },
+      {
+        "operation": "evaluate",
+        "judgeCohortId": "exp-03-judge-chatgpt-login-v1",
+        "pairedOutputs": 55,
+        "distinctCases": 33,
+        "byMode": {
+          "SINGLE_STAGE": 21,
+          "ADAPTIVE": 17,
+          "LLM_ONLY": 17
+        }
+      },
+      {
+        "operation": "evaluate",
+        "judgeCohortId": "exp-03-judge-orbit-v1",
+        "pairedOutputs": 56,
+        "distinctCases": 33,
+        "byMode": {
+          "LLM_ONLY": 21,
+          "SINGLE_STAGE": 16,
+          "ADAPTIVE": 19
+        }
+      },
+      {
+        "operation": "normalize",
+        "judgeCohortId": "exp-03-judge-chatgpt-login-v1",
+        "pairedOutputs": 49,
+        "distinctCases": 31,
+        "byMode": {
+          "ADAPTIVE": 21,
+          "LLM_ONLY": 13,
+          "SINGLE_STAGE": 15
+        }
+      },
+      {
+        "operation": "normalize",
+        "judgeCohortId": "exp-03-judge-orbit-v1",
+        "pairedOutputs": 71,
+        "distinctCases": 36,
+        "byMode": {
+          "LLM_ONLY": 27,
+          "SINGLE_STAGE": 25,
+          "ADAPTIVE": 19
+        }
+      },
+      {
+        "operation": "recommend",
+        "judgeCohortId": "exp-03-judge-chatgpt-login-v1",
+        "pairedOutputs": 49,
+        "distinctCases": 31,
+        "byMode": {
+          "ADAPTIVE": 21,
+          "LLM_ONLY": 13,
+          "SINGLE_STAGE": 15
+        }
+      },
+      {
+        "operation": "recommend",
+        "judgeCohortId": "exp-03-judge-orbit-v1",
+        "pairedOutputs": 71,
+        "distinctCases": 36,
+        "byMode": {
+          "LLM_ONLY": 27,
+          "SINGLE_STAGE": 25,
+          "ADAPTIVE": 19
+        }
+      }
+    ],
+    "pairCountsDoNotEstablishCalibration": true,
+    "sourcePolicyDecisions": {
+      "PENDING_MAIN_AUDIT": 9,
+      "NOT_EVALUABLE": 18,
+      "NOT_APPLICABLE": 1
+    },
+    "compositeDecisions": {
+      "Q4": {
+        "source": "PENDING_MAIN_AUDIT",
+        "reason": "AUDIT_NOT_COMPLETE"
+      },
+      "Q3_ONBOARDING": {
+        "source": "PENDING_MAIN_AUDIT",
+        "reason": "AUDIT_NOT_COMPLETE"
+      }
+    },
+    "auditStatus": "MAIN_AUDIT_INCOMPLETE",
+    "cohortReadiness": {
+      "complete": false,
+      "reason": "MIXED_JUDGE_PROVIDER_COHORTS_NOT_CALIBRATED"
+    }
+  },
+  "judgeSnapshotInterpretation": "HISTORICAL_PRE_DECISION_INVENTORY; final source decisions are sourceDecisions and endpointAvailability",
+  "costs": {
+    "uniqueModelCalls": 4438,
+    "providerCoverage": {
+      "hf-inference": {
+        "calls": 2033,
+        "knownCostCalls": 0,
+        "unknownCostCalls": 2033
+      },
+      "openai": {
+        "calls": 2405,
+        "knownCostCalls": 2402,
+        "unknownCostCalls": 3
+      }
+    },
+    "researchEndpoint": "OPENAI_LLM_ONLINE_INFERENCE_ONLY",
+    "recordedOpenaiTotalUsd": null,
+    "knownOpenaiSubtotalUsd": "14.21979872",
+    "estimatedOpenaiTotalUsd": "14.302339702814",
+    "estimateStatus": "ESTIMATED_WITH_IMPUTATION",
+    "imputedCallCount": 3,
+    "actualUnknownOpenaiCallCount": 3,
+    "judgeCostUsd": null,
+    "hostingCostUsd": null,
+    "allInclusiveResearchCostUsd": null,
+    "allInclusiveBudgetComplianceVerified": false
+  },
+  "resolvedGroupCounts": {
+    "JUDGE_V2": 6,
+    "NOT_EVALUABLE": 21,
+    "NOT_APPLICABLE": 1
+  },
+  "sourceDecisions": [
+    {
+      "operation": "generate",
+      "component": "faithfulness",
+      "pilotICC": 0.8589010227075748,
+      "source": "JUDGE_V2_WITH_MAIN_AUDIT",
+      "mainAuditComplete": true,
+      "mainAuditICC": 0.7472201639898708,
+      "fullManualCoverage": {
+        "required": 572,
+        "covered": 114,
+        "complete": false
+      },
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MAIN_AUDIT_ICC_BELOW_0_75"
+      }
+    },
+    {
+      "operation": "generate",
+      "component": "answer_correctness",
+      "pilotICC": 0.8076923076923076,
+      "source": "JUDGE_V2_WITH_MAIN_AUDIT",
+      "mainAuditComplete": true,
+      "mainAuditICC": 0.7498404594767067,
+      "fullManualCoverage": {
+        "required": 572,
+        "covered": 114,
+        "complete": false
+      },
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MAIN_AUDIT_ICC_BELOW_0_75"
+      }
+    },
+    {
+      "operation": "generate",
+      "component": "target_skill_adherence",
+      "pilotICC": 0.5876288659793814,
+      "source": "MANUAL_ALL_OR_NE",
+      "mainAuditComplete": true,
+      "mainAuditICC": 0.5553202752779255,
+      "fullManualCoverage": {
+        "required": 572,
+        "covered": 114,
+        "complete": false
+      },
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "generate",
+      "component": "difficulty_fit",
+      "pilotICC": 0.6,
+      "source": "MANUAL_ALL_OR_NE",
+      "mainAuditComplete": true,
+      "mainAuditICC": 0.8535425582501193,
+      "fullManualCoverage": {
+        "required": 572,
+        "covered": 114,
+        "complete": false
+      },
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "generate",
+      "component": "response_relevancy",
+      "pilotICC": -9.714451465470112e-17,
+      "source": "MANUAL_ALL_OR_NE",
+      "mainAuditComplete": true,
+      "mainAuditICC": 0.38909090909091465,
+      "fullManualCoverage": {
+        "required": 572,
+        "covered": 114,
+        "complete": false
+      },
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "generate",
+      "component": "profile_alignment",
+      "pilotICC": 0.361702127659575,
+      "source": "MANUAL_ALL_OR_NE",
+      "mainAuditComplete": true,
+      "mainAuditICC": 0.6118462507876502,
+      "fullManualCoverage": {
+        "required": 572,
+        "covered": 114,
+        "complete": false
+      },
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "generate",
+      "component": "syllabus_compliance",
+      "pilotICC": -1.4571677198205177e-16,
+      "source": "MANUAL_ALL_OR_NE",
+      "mainAuditComplete": true,
+      "mainAuditICC": 0.5625000000000021,
+      "fullManualCoverage": {
+        "required": 572,
+        "covered": 114,
+        "complete": false
+      },
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "evaluate",
+      "component": "faithfulness",
+      "pilotICC": 0.5014603457092769,
+      "source": "MANUAL_ALL_OR_NE",
+      "mainAuditComplete": true,
+      "mainAuditICC": 0.6703281817827518,
+      "fullManualCoverage": {
+        "required": 561,
+        "covered": 113,
+        "complete": false
+      },
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "evaluate",
+      "component": "answer_correctness",
+      "pilotICC": null,
+      "source": "MANUAL_ALL_OR_NE",
+      "mainAuditComplete": true,
+      "mainAuditICC": 1,
+      "fullManualCoverage": {
+        "required": 561,
+        "covered": 113,
+        "complete": false
+      },
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "evaluate",
+      "component": "target_skill_adherence",
+      "pilotICC": null,
+      "source": "MANUAL_ALL_OR_NE",
+      "mainAuditComplete": true,
+      "mainAuditICC": 1,
+      "fullManualCoverage": {
+        "required": 561,
+        "covered": 113,
+        "complete": false
+      },
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "evaluate",
+      "component": "difficulty_fit",
+      "pilotICC": null,
+      "source": "MANUAL_ALL_OR_NE",
+      "mainAuditComplete": true,
+      "mainAuditICC": 1.444157293750693e-15,
+      "fullManualCoverage": {
+        "required": 561,
+        "covered": 113,
+        "complete": false
+      },
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "evaluate",
+      "component": "response_relevancy",
+      "pilotICC": null,
+      "source": "MANUAL_ALL_OR_NE",
+      "mainAuditComplete": true,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 561,
+        "covered": 113,
+        "complete": false
+      },
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "evaluate",
+      "component": "profile_alignment",
+      "pilotICC": null,
+      "source": "MANUAL_ALL_OR_NE",
+      "mainAuditComplete": true,
+      "mainAuditICC": 1.444157293750693e-15,
+      "fullManualCoverage": {
+        "required": 561,
+        "covered": 113,
+        "complete": false
+      },
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "evaluate",
+      "component": "syllabus_compliance",
+      "pilotICC": null,
+      "source": "MANUAL_ALL_OR_NE",
+      "mainAuditComplete": true,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 561,
+        "covered": 113,
+        "complete": false
+      },
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "normalize",
+      "component": "faithfulness",
+      "pilotICC": 0.8275862068965516,
+      "source": "JUDGE_V2_WITH_MAIN_AUDIT",
+      "mainAuditComplete": true,
+      "mainAuditICC": 0.9661713563073032,
+      "fullManualCoverage": {
+        "required": 600,
+        "covered": 120,
+        "complete": false
+      },
+      "decision": {
+        "source": "JUDGE_V2",
+        "reason": null
+      }
+    },
+    {
+      "operation": "normalize",
+      "component": "answer_correctness",
+      "pilotICC": 0.9364548494983277,
+      "source": "JUDGE_V2_WITH_MAIN_AUDIT",
+      "mainAuditComplete": true,
+      "mainAuditICC": 1,
+      "fullManualCoverage": {
+        "required": 600,
+        "covered": 120,
+        "complete": false
+      },
+      "decision": {
+        "source": "JUDGE_V2",
+        "reason": null
+      }
+    },
+    {
+      "operation": "normalize",
+      "component": "target_skill_adherence",
+      "pilotICC": 1,
+      "source": "JUDGE_V2_WITH_MAIN_AUDIT",
+      "mainAuditComplete": true,
+      "mainAuditICC": 1,
+      "fullManualCoverage": {
+        "required": 600,
+        "covered": 120,
+        "complete": false
+      },
+      "decision": {
+        "source": "JUDGE_V2",
+        "reason": null
+      }
+    },
+    {
+      "operation": "normalize",
+      "component": "difficulty_fit",
+      "pilotICC": null,
+      "source": "NOT_APPLICABLE",
+      "mainAuditComplete": true,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 600,
+        "covered": 120,
+        "complete": false
+      },
+      "decision": {
+        "source": "NOT_APPLICABLE",
+        "reason": "FROZEN_NOT_APPLICABLE"
+      }
+    },
+    {
+      "operation": "normalize",
+      "component": "response_relevancy",
+      "pilotICC": 0.7912087912087914,
+      "source": "JUDGE_V2_WITH_MAIN_AUDIT",
+      "mainAuditComplete": true,
+      "mainAuditICC": 1,
+      "fullManualCoverage": {
+        "required": 600,
+        "covered": 120,
+        "complete": false
+      },
+      "decision": {
+        "source": "JUDGE_V2",
+        "reason": null
+      }
+    },
+    {
+      "operation": "normalize",
+      "component": "profile_alignment",
+      "pilotICC": 1,
+      "source": "JUDGE_V2_WITH_MAIN_AUDIT",
+      "mainAuditComplete": true,
+      "mainAuditICC": 0.9053921339381753,
+      "fullManualCoverage": {
+        "required": 600,
+        "covered": 120,
+        "complete": false
+      },
+      "decision": {
+        "source": "JUDGE_V2",
+        "reason": null
+      }
+    },
+    {
+      "operation": "normalize",
+      "component": "syllabus_compliance",
+      "pilotICC": null,
+      "source": "MANUAL_ALL_OR_NE",
+      "mainAuditComplete": true,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 600,
+        "covered": 120,
+        "complete": false
+      },
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "recommend",
+      "component": "faithfulness",
+      "pilotICC": 1,
+      "source": "JUDGE_V2_WITH_MAIN_AUDIT",
+      "mainAuditComplete": true,
+      "mainAuditICC": 1,
+      "fullManualCoverage": {
+        "required": 600,
+        "covered": 120,
+        "complete": false
+      },
+      "decision": {
+        "source": "JUDGE_V2",
+        "reason": null
+      }
+    },
+    {
+      "operation": "recommend",
+      "component": "answer_correctness",
+      "pilotICC": null,
+      "source": "MANUAL_ALL_OR_NE",
+      "mainAuditComplete": true,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 600,
+        "covered": 120,
+        "complete": false
+      },
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "recommend",
+      "component": "target_skill_adherence",
+      "pilotICC": null,
+      "source": "MANUAL_ALL_OR_NE",
+      "mainAuditComplete": true,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 600,
+        "covered": 120,
+        "complete": false
+      },
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "recommend",
+      "component": "difficulty_fit",
+      "pilotICC": 1,
+      "source": "JUDGE_V2_WITH_MAIN_AUDIT",
+      "mainAuditComplete": true,
+      "mainAuditICC": 0.18752844788347683,
+      "fullManualCoverage": {
+        "required": 600,
+        "covered": 120,
+        "complete": false
+      },
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MAIN_AUDIT_ICC_BELOW_0_75"
+      }
+    },
+    {
+      "operation": "recommend",
+      "component": "response_relevancy",
+      "pilotICC": null,
+      "source": "MANUAL_ALL_OR_NE",
+      "mainAuditComplete": true,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 600,
+        "covered": 120,
+        "complete": false
+      },
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "recommend",
+      "component": "profile_alignment",
+      "pilotICC": null,
+      "source": "MANUAL_ALL_OR_NE",
+      "mainAuditComplete": true,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 600,
+        "covered": 120,
+        "complete": false
+      },
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    },
+    {
+      "operation": "recommend",
+      "component": "syllabus_compliance",
+      "pilotICC": null,
+      "source": "MANUAL_ALL_OR_NE",
+      "mainAuditComplete": true,
+      "mainAuditICC": null,
+      "fullManualCoverage": {
+        "required": 600,
+        "covered": 120,
+        "complete": false
+      },
+      "decision": {
+        "source": "NOT_EVALUABLE",
+        "reason": "MANUAL_GROUP_COVERAGE_INCOMPLETE"
+      }
+    }
+  ],
+  "endpointAvailability": [
+    {
+      "endpoint": "Q4",
+      "scheduledParents": 1200,
+      "scoreSource": {
+        "source": "JUDGE_V2",
+        "reason": null
+      },
+      "scoredParents": 1116,
+      "notEvaluableParents": 84,
+      "notApplicableParents": 0,
+      "operationalFailuresRetained": 67
+    },
+    {
+      "endpoint": "Q3_ONBOARDING",
+      "scheduledParents": 600,
+      "scoreSource": {
+        "source": "JUDGE_V2",
+        "reason": null
+      },
+      "scoredParents": 538,
+      "notEvaluableParents": 62,
+      "notApplicableParents": 0,
+      "operationalFailuresRetained": 0
+    }
+  ],
+  "handoff": {
+    "childScores": "quality-children.json",
+    "parentScores": "quality-parents.json",
+    "acceptedCompositeScoresUseRawJudgeComponents": true,
+    "selectiveComponentMix": false,
+    "allScheduledFailuresRetained": true,
+    "caseAggregationPendingExp04": true,
+    "originalPrimarySensitivityRequired": true,
+    "lessonDependenceRetained": true
+  },
+  "statisticalAnalysisComplete": false,
+  "qualityEffectivenessConclusion": null,
+  "independentHumanValidationClaimed": false,
+  "providerCalls": 0,
+  "newHumanRatings": 0,
+  "limitations": [
+    "Model alias dan reasoning sama belum membuktikan identitas backend, served revision, precision, atau prompt internal provider.",
+    "Provider mengikuti urutan dispatch; data bukan randomisasi provider pada output identik.",
+    "ICC gabungan menguji kesesuaian terhadap rating ADR bersyarat pada asumsi ini, bukan uji ekuivalensi provider.",
+    "Terdapat amendemen primer pasca-main dan keterbatasan blinding manusia yang tetap dilaporkan."
+  ]
+}

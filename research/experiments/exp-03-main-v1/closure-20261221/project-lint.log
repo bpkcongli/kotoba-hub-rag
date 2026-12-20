@@ -1,0 +1,28 @@
+
+> kotoba-hub-rag@0.1.0 lint
+> eslint .
+
+
+<--- Last few GCs --->
+
+[291:0xf2bd3e0]    25726 ms: Scavenge 2024.3 (2075.0) -> 2020.6 (2076.5) MB, 4.78 / 0.00 ms  (average mu = 0.714, current mu = 0.466) allocation failure; 
+[291:0xf2bd3e0]    25749 ms: Scavenge 2025.4 (2076.5) -> 2022.0 (2078.8) MB, 7.29 / 0.00 ms  (average mu = 0.714, current mu = 0.466) allocation failure; 
+[291:0xf2bd3e0]    25914 ms: Scavenge 2031.8 (2082.4) -> 2028.4 (2100.1) MB, 152.56 / 0.00 ms  (average mu = 0.714, current mu = 0.466) allocation failure; 
+
+
+<--- JS stacktrace --->
+
+FATAL ERROR: Reached heap limit Allocation failed - JavaScript heap out of memory
+----- Native stack trace -----
+
+ 1: 0xb76db1 node::OOMErrorHandler(char const*, v8::OOMDetails const&) [node]
+ 2: 0xee62f0 v8::Utils::ReportOOMFailure(v8::internal::Isolate*, char const*, v8::OOMDetails const&) [node]
+ 3: 0xee65d7 v8::internal::V8::FatalProcessOutOfMemory(v8::internal::Isolate*, char const*, v8::OOMDetails const&) [node]
+ 4: 0x10f82d5  [node]
+ 5: 0x1110158 v8::internal::Heap::CollectGarbage(v8::internal::AllocationSpace, v8::internal::GarbageCollectionReason, v8::GCCallbackFlags) [node]
+ 6: 0x10e6271 v8::internal::HeapAllocator::AllocateRawWithLightRetrySlowPath(int, v8::internal::AllocationType, v8::internal::AllocationOrigin, v8::internal::AllocationAlignment) [node]
+ 7: 0x10e7405 v8::internal::HeapAllocator::AllocateRawWithRetryOrFailSlowPath(int, v8::internal::AllocationType, v8::internal::AllocationOrigin, v8::internal::AllocationAlignment) [node]
+ 8: 0x10c4a56 v8::internal::Factory::NewFillerObject(int, v8::internal::AllocationAlignment, v8::internal::AllocationType, v8::internal::AllocationOrigin) [node]
+ 9: 0x1520596 v8::internal::Runtime_AllocateInYoungGeneration(int, unsigned long*, v8::internal::Isolate*) [node]
+10: 0x759f37699ef6 
+Aborted (core dumped)

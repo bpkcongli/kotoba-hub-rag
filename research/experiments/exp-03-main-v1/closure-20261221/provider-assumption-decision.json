@@ -1,0 +1,86 @@
+{
+  "schemaVersion": "exp-03-provider-equivalence-assumption-v1",
+  "recordedAt": "2026-12-20T17:10:48.826565+00:00",
+  "decisionDateWib": "2026-12-21",
+  "task": "EXP-03",
+  "operator": "ADR",
+  "instructionVerbatim": "Menurut saya, karena kedua provider sama-sama menggunakan jenis model yang sama yaitu GPT 6.1 Sol medium, harunys tidak masalah dan keduanya setara walau beda provider.",
+  "interpretation": "Terima asumsi kesetaraan provider untuk audit gabungan atas data judge yang sudah tersedia; tetap pertahankan kedua cohort dan syarat ICC frozen.",
+  "scope": "POOL_EXISTING_JUDGE_COHORTS_FOR_MAIN_HUMAN_AGREEMENT_AUDIT",
+  "accepted": true,
+  "basis": "RESEARCHER_ACCEPTED_MODEL_ALIAS_AND_REASONING_EQUIVALENCE_ASSUMPTION",
+  "empiricalProviderEquivalenceVerified": false,
+  "model": "gpt-6.1-sol",
+  "reasoningEffort": "medium",
+  "judgeCohortIds": [
+    "exp-03-judge-chatgpt-login-v1",
+    "exp-03-judge-orbit-v1"
+  ],
+  "postMainAnalysisAmendment": true,
+  "pooledMainIccComputedAtDecision": false,
+  "threshold": 0.75,
+  "bootstrapReplicates": 10000,
+  "bootstrapSeed": "eval-02-v1-icc-bootstrap-proposed-20261130",
+  "preserveFrozenManualAllOrNe": true,
+  "preserveCompositeFallback": "ENTIRE_ENDPOINT_MANUAL_OR_NE",
+  "noProviderSelectionByScore": true,
+  "historicalAuditPreserved": true,
+  "providerCallsAuthorized": 0,
+  "additionalHumanRatingsRequiredByThisDecision": 0,
+  "servedModelRevision": null,
+  "backendEquivalence": "ASSUMED_NOT_EMPIRICALLY_VERIFIED",
+  "limitations": [
+    "Model alias dan reasoning sama belum membuktikan identitas backend, served revision, precision, atau prompt internal provider.",
+    "Provider mengikuti urutan dispatch; data bukan randomisasi provider pada output identik.",
+    "ICC gabungan menguji kesesuaian terhadap rating ADR bersyarat pada asumsi ini, bukan uji ekuivalensi provider.",
+    "Terdapat amendemen primer pasca-main dan keterbatasan blinding manusia yang tetap dilaporkan."
+  ],
+  "inputs": {
+    "research/experiments/exp-03-main-v1/reconciliation-20261221/reconciliation.json": "dbf8b2ae1ba2d6bf8818b49b69a73801eb50b87741800c43c2d32be7bef95081",
+    "research/experiments/exp-03-main-v1/reconciliation-20261221/evidence-manifest.json": "af6f1a9ca28a06cd19af0021772281b9e998e61c544763b337ba2d7aa62c102f",
+    "research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batch-24-orbit-20261220/audit/analysis.json": "d8b69c2db6a49156349a41db93d30704d9781d979a1fa262939f71e945a4f716",
+    "research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batch-24-orbit-20261220/audit/judge-import.json": "98747c49c8d5d3bc1aabbba25643cc6ee2b73768fb909672e239171df17a90b0",
+    "research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batch-24-orbit-20261220/audit/paired-units.json": "180fad2bededc64b4d59cb57071220c8f1513bafd7f941c98c9268d593e77188",
+    "research/experiments/exp-02-v1/frozen-20261216/scoreSourcePolicy.json": "9f8dd4d803aa41e7d0a4c26a0005b907e4475a286677b95d7892a8551385fd70",
+    "research/evaluation/eval-02-v2/protocol.json": "d2bf91b95d8cd3b60bb4ed018b77292d293c6734af1646daa4bb561d30cc34f4",
+    "tools/eval-02/icc.ts": "f69f1e2f6edb8ed8e6e4c18c51e31fd54d359b67fc5d289812ee6c3c9a4708bf",
+    "tools/eval-02/calibration-analysis.ts": "309cc5d5fd78b67af3196061e7cefe7ad3620a1f32cad8588f32d4f6e600508d",
+    "tools/exp-02/q3-agreement.ts": "ebf3e071ad427470ffee2dccb28b0ec4838d6aa984a39784ea6b4d717dffff06",
+    "tools/exp-03-scoring/policy.ts": "5b0bc2b50b3fec3be5623d4c966ee5bebb7455a025ba1aa4fcb73a245c6a7090",
+    "tools/exp-03-scoring/analysis.ts": "4e7d3c0009048fbbc8b5c27572c15e6d92a0a8039ed5901ec65ba8c77c0bd547"
+  },
+  "priorExternalSnapshots": {
+    "tools/exp-03-closure/reconcile.py": {
+      "snapshot": "research/experiments/exp-03-main-v1/closure-20261221/prior-external-snapshots/tools/exp-03-closure/reconcile.py",
+      "sha256": "2d186285c361a6279c1dfc880db96168cc90695d281320890d4286f6ce778841"
+    },
+    "tools/exp-03-closure/test_reconcile.py": {
+      "snapshot": "research/experiments/exp-03-main-v1/closure-20261221/prior-external-snapshots/tools/exp-03-closure/test_reconcile.py",
+      "sha256": "75e60a878d403911ba5ef84146d133145350cbb6074595db4f07dce34d2f024e"
+    },
+    "tools/exp-03-closure/README.md": {
+      "snapshot": "research/experiments/exp-03-main-v1/closure-20261221/prior-external-snapshots/tools/exp-03-closure/README.md",
+      "sha256": "fea1a687a7fd23f8667e9624599552dd0b0023be5471a71f5cd4edac65392f34"
+    },
+    "docs/research/EXP-03-reconciliation-and-calibration-plan.md": {
+      "snapshot": "research/experiments/exp-03-main-v1/closure-20261221/prior-external-snapshots/docs/research/EXP-03-reconciliation-and-calibration-plan.md",
+      "sha256": "cc923c8d773edc94482cacb54de295b037e02bb8647d14ff352716650d41981d"
+    },
+    "docs/research/EXP-03-human-review-results.md": {
+      "snapshot": "research/experiments/exp-03-main-v1/closure-20261221/prior-external-snapshots/docs/research/EXP-03-human-review-results.md",
+      "sha256": "3778278df9582985e976a73636f5f91f9e1fc8d88931429e38b7dbae953d7c0d"
+    },
+    "PRD.md": {
+      "snapshot": "research/experiments/exp-03-main-v1/closure-20261221/prior-external-snapshots/PRD.md",
+      "sha256": "9cca9e1440fe1696e22c2c450ccc35967fc5acf580c3dc234bd9146739540863"
+    },
+    "ARCHITECTURE.md": {
+      "snapshot": "research/experiments/exp-03-main-v1/closure-20261221/prior-external-snapshots/ARCHITECTURE.md",
+      "sha256": "7024547282faddbe39ee972122aa706febe0220d2dd99417d2b789165c7230ef"
+    },
+    "TASK_BREAKDOWN.md": {
+      "snapshot": "research/experiments/exp-03-main-v1/closure-20261221/prior-external-snapshots/TASK_BREAKDOWN.md",
+      "sha256": "91adaa962497a55c50f176264f061bd984859e11b376f603cf20298b5c4c0120"
+    }
+  }
+}

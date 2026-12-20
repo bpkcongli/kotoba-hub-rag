@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "exp-03-pooled-audit-implementation-v1",
+  "recordedAt": "2026-12-20T17:13:33.239803+00:00",
+  "pooledIccComputed": false,
+  "decisionSha256": "87151adfead9ffce7befa220d54c0747574581f49521fde5c35f4b8050437d74",
+  "bindings": {
+    "tools/exp-03-closure/pooled-audit.ts": "2f111dab7d8fe7665eeaaf7aa5335439b453512cc60a827c2e88dc1aae00fa03",
+    "tools/exp-03-closure/pooled-audit.test.ts": "747e5d367d4385361288b1e326b6a97d1d4f1b4eeb7077f8e69ec9a390b03710",
+    "tools/exp-03-closure/tsconfig.json": "7e367c19158fa90e77d59ff08828c0b1b5c19eecb1138f34b47d43ebd76db9ce",
+    "tools/exp-03-closure/eslint.config.mjs": "70df2c23dd4d511200ab268c7414110dcd2ddfdc655b68ee480a691ec2a3ad30"
+  },
+  "preAuditTestsPassed": 6,
+  "providerCalls": 0
+}

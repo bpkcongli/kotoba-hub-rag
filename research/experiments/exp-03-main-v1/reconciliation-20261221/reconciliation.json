@@ -1,0 +1,385 @@
+{
+  "schemaVersion": "exp-03-closure-reconciliation-v1",
+  "recordedAt": "2026-12-20T17:04:42.760208+00:00",
+  "status": "RECONCILED_SOURCE_DECISION_PENDING",
+  "primaryAnalysisVersion": "exp-03-amended-primary-v1",
+  "operations": {
+    "cases": 120,
+    "scheduledParents": 1800,
+    "scheduledOperations": 2400,
+    "originalOperationOutcomes": {
+      "DOMAIN_VALID_SUCCESS": 2324,
+      "FAILED": 70,
+      "TIMEOUT": 6
+    },
+    "originalParentOutcomes": {
+      "DOMAIN_VALID_SUCCESS": 1725,
+      "FAILED": 70,
+      "TIMEOUT": 5
+    },
+    "amendedOperationOutcomes": {
+      "DOMAIN_VALID_SUCCESS": 2333,
+      "FAILED": 67
+    },
+    "amendedParentOutcomes": {
+      "DOMAIN_VALID_SUCCESS": 1733,
+      "FAILED": 67
+    },
+    "actualOperationExecutions": 2411,
+    "newPrimaryRetries": 9,
+    "historicalSecondaryRetries": 2,
+    "selectedPositions": [
+      201,
+      229,
+      247,
+      1887,
+      2171,
+      2177,
+      2247,
+      2248,
+      2250
+    ],
+    "selectionPolicy": "NEW_TERMINAL_UNCONDITIONAL",
+    "postMainPrimarySelectionAmendment": true
+  },
+  "costs": {
+    "uniqueModelCalls": 4438,
+    "providerCoverage": {
+      "hf-inference": {
+        "calls": 2033,
+        "knownCostCalls": 0,
+        "unknownCostCalls": 2033
+      },
+      "openai": {
+        "calls": 2405,
+        "knownCostCalls": 2402,
+        "unknownCostCalls": 3
+      }
+    },
+    "researchEndpoint": "OPENAI_LLM_ONLINE_INFERENCE_ONLY",
+    "recordedOpenaiTotalUsd": null,
+    "knownOpenaiSubtotalUsd": "14.21979872",
+    "estimatedOpenaiTotalUsd": "14.302339702814",
+    "estimateStatus": "ESTIMATED_WITH_IMPUTATION",
+    "imputedCallCount": 3,
+    "actualUnknownOpenaiCallCount": 3,
+    "judgeCostUsd": null,
+    "hostingCostUsd": null,
+    "allInclusiveResearchCostUsd": null,
+    "allInclusiveBudgetComplianceVerified": false
+  },
+  "judge": {
+    "selectedOutcomes": 2333,
+    "selectedStatuses": {
+      "SCORED": 2325,
+      "FAILED": 8,
+      "OUTPUT_UNAVAILABLE": 67
+    },
+    "actualSessionAttempts": 2346,
+    "retainedFailedOutcomes": 8,
+    "preservedRecoveredFailures": 13,
+    "actualFailedAttempts": 21,
+    "selectedCohorts": {
+      "exp-03-judge-orbit-v1": 2141,
+      "exp-03-judge-chatgpt-login-v1": 192
+    },
+    "sampleTerminalChildren": 480,
+    "sampleStatuses": {
+      "SCORED": 464,
+      "OUTPUT_UNAVAILABLE": 13,
+      "FAILED": 3
+    },
+    "manualCoverage": [
+      {
+        "operation": "generate",
+        "requiredOutputs": 572,
+        "humanRatedOutputs": 114,
+        "additionalFullManualOutputs": 458
+      },
+      {
+        "operation": "evaluate",
+        "requiredOutputs": 561,
+        "humanRatedOutputs": 113,
+        "additionalFullManualOutputs": 448
+      },
+      {
+        "operation": "normalize",
+        "requiredOutputs": 600,
+        "humanRatedOutputs": 120,
+        "additionalFullManualOutputs": 480
+      },
+      {
+        "operation": "recommend",
+        "requiredOutputs": 600,
+        "humanRatedOutputs": 120,
+        "additionalFullManualOutputs": 480
+      }
+    ],
+    "existingPairsByOperationAndProvider": [
+      {
+        "operation": "generate",
+        "judgeCohortId": "exp-03-judge-chatgpt-login-v1",
+        "pairedOutputs": 37,
+        "distinctCases": 26,
+        "byMode": {
+          "LLM_ONLY": 9,
+          "SINGLE_STAGE": 15,
+          "ADAPTIVE": 13
+        }
+      },
+      {
+        "operation": "generate",
+        "judgeCohortId": "exp-03-judge-orbit-v1",
+        "pairedOutputs": 76,
+        "distinctCases": 39,
+        "byMode": {
+          "LLM_ONLY": 31,
+          "SINGLE_STAGE": 21,
+          "ADAPTIVE": 24
+        }
+      },
+      {
+        "operation": "evaluate",
+        "judgeCohortId": "exp-03-judge-chatgpt-login-v1",
+        "pairedOutputs": 55,
+        "distinctCases": 33,
+        "byMode": {
+          "SINGLE_STAGE": 21,
+          "ADAPTIVE": 17,
+          "LLM_ONLY": 17
+        }
+      },
+      {
+        "operation": "evaluate",
+        "judgeCohortId": "exp-03-judge-orbit-v1",
+        "pairedOutputs": 56,
+        "distinctCases": 33,
+        "byMode": {
+          "LLM_ONLY": 21,
+          "SINGLE_STAGE": 16,
+          "ADAPTIVE": 19
+        }
+      },
+      {
+        "operation": "normalize",
+        "judgeCohortId": "exp-03-judge-chatgpt-login-v1",
+        "pairedOutputs": 49,
+        "distinctCases": 31,
+        "byMode": {
+          "ADAPTIVE": 21,
+          "LLM_ONLY": 13,
+          "SINGLE_STAGE": 15
+        }
+      },
+      {
+        "operation": "normalize",
+        "judgeCohortId": "exp-03-judge-orbit-v1",
+        "pairedOutputs": 71,
+        "distinctCases": 36,
+        "byMode": {
+          "LLM_ONLY": 27,
+          "SINGLE_STAGE": 25,
+          "ADAPTIVE": 19
+        }
+      },
+      {
+        "operation": "recommend",
+        "judgeCohortId": "exp-03-judge-chatgpt-login-v1",
+        "pairedOutputs": 49,
+        "distinctCases": 31,
+        "byMode": {
+          "ADAPTIVE": 21,
+          "LLM_ONLY": 13,
+          "SINGLE_STAGE": 15
+        }
+      },
+      {
+        "operation": "recommend",
+        "judgeCohortId": "exp-03-judge-orbit-v1",
+        "pairedOutputs": 71,
+        "distinctCases": 36,
+        "byMode": {
+          "LLM_ONLY": 27,
+          "SINGLE_STAGE": 25,
+          "ADAPTIVE": 19
+        }
+      }
+    ],
+    "pairCountsDoNotEstablishCalibration": true,
+    "sourcePolicyDecisions": {
+      "PENDING_MAIN_AUDIT": 9,
+      "NOT_EVALUABLE": 18,
+      "NOT_APPLICABLE": 1
+    },
+    "compositeDecisions": {
+      "Q4": {
+        "source": "PENDING_MAIN_AUDIT",
+        "reason": "AUDIT_NOT_COMPLETE"
+      },
+      "Q3_ONBOARDING": {
+        "source": "PENDING_MAIN_AUDIT",
+        "reason": "AUDIT_NOT_COMPLETE"
+      }
+    },
+    "auditStatus": "MAIN_AUDIT_INCOMPLETE",
+    "cohortReadiness": {
+      "complete": false,
+      "reason": "MIXED_JUDGE_PROVIDER_COHORTS_NOT_CALIBRATED"
+    }
+  },
+  "retainedJudgeFailures": [
+    {
+      "position": 725,
+      "taskId": "207e0639ac4af7ead6b2800eb8333336469a54b77520f051dc793cada79cd31a-evaluate",
+      "operation": "evaluate",
+      "sampledForHumanAudit": true,
+      "sessionReference": "01a28b82-6e90-7781-ae76-7d22ff8bebb1",
+      "judgeCohortId": "exp-03-judge-chatgpt-login-v1",
+      "validationError": "Response Codex tidak sesuai schema strict",
+      "batch": 1
+    },
+    {
+      "position": 972,
+      "taskId": "6540c5ab4a34f5c550ed546aa0d496b459043d359224d72165334968ad9a1ae2-evaluate",
+      "operation": "evaluate",
+      "sampledForHumanAudit": true,
+      "sessionReference": "01a28bc9-3b3e-72b1-b5d1-d7b753b8f6f9",
+      "judgeCohortId": "exp-03-judge-chatgpt-login-v1",
+      "validationError": null,
+      "batch": 2
+    },
+    {
+      "position": 2150,
+      "taskId": "a35defd7906d87e725b824621689a245f44537c2c9b9b141fd25b23053200f0a-generate",
+      "operation": "generate",
+      "sampledForHumanAudit": true,
+      "sessionReference": "01a28c8e-342d-7963-85bb-bc5962c59dc5",
+      "judgeCohortId": "exp-03-judge-orbit-v1",
+      "validationError": "Faithfulness judge tidak cocok dengan claim inventory",
+      "batch": 4
+    },
+    {
+      "position": 184,
+      "taskId": "3e8d99fe511ce9df0f30e56bbdee7635f4b96e3fe3e3cbc445d7ae6eea93184e-generate",
+      "operation": "generate",
+      "sampledForHumanAudit": false,
+      "sessionReference": "01a28f67-8177-7453-b50a-64faaed4912f",
+      "judgeCohortId": "exp-03-judge-orbit-v1",
+      "validationError": "Response Codex tidak sesuai schema strict",
+      "batch": 10
+    },
+    {
+      "position": 86,
+      "taskId": "7d3c7035fa74bb9e70497d04f217d1c4df75d8a9c1c833c197ee534fd4829b7c-evaluate",
+      "operation": "evaluate",
+      "sampledForHumanAudit": false,
+      "sessionReference": "01a2902d-dcd9-75e2-a311-9e8aa7c91028",
+      "judgeCohortId": "exp-03-judge-orbit-v1",
+      "validationError": "Response Codex tidak sesuai schema strict",
+      "batch": 15
+    },
+    {
+      "position": 247,
+      "taskId": "979376a63e2ee7f2ce4e9d52bcf8433df9dbabb5dd7ffdc6b446338bca6041f4-generate",
+      "operation": "generate",
+      "sampledForHumanAudit": false,
+      "sessionReference": "01a29076-3cbf-74c1-9a3b-d539d321fefd",
+      "judgeCohortId": "exp-03-judge-orbit-v1",
+      "validationError": "Response Codex tidak sesuai schema strict",
+      "batch": 17
+    },
+    {
+      "position": 1410,
+      "taskId": "cec3197fe2c1ce000ff411f3af8419e66d4160d4668162ca6ff81fc33108b3c1-generate",
+      "operation": "generate",
+      "sampledForHumanAudit": false,
+      "sessionReference": "01a29104-4c8f-7e23-9bf0-4fa0b51f82df",
+      "judgeCohortId": "exp-03-judge-orbit-v1",
+      "validationError": "Response Codex tidak sesuai schema strict",
+      "batch": 21
+    },
+    {
+      "position": 406,
+      "taskId": "fada9a3270927d23d6d4b3552b8303d2b52751a34569bd501885b7091ffce9b5-normalize",
+      "operation": "normalize",
+      "sampledForHumanAudit": false,
+      "sessionReference": "01a2915c-d119-7043-8a24-9f64471679b9",
+      "judgeCohortId": "exp-03-judge-orbit-v1",
+      "validationError": "Response Codex tidak sesuai schema strict",
+      "batch": 24
+    }
+  ],
+  "verifiedBindingInventories": {
+    "frozen": {
+      "currentBindingsVerified": 580,
+      "historicalStatusDocuments": {
+        "ARCHITECTURE.md": {
+          "frozenSha256": "324f5870448d4e2c73184ed2c150168664094b7f4b45ca29637f2b8fca772ec5",
+          "historicalGitRevision": "cd491eab9488bd39534a72b05d4fa89fc44795e7",
+          "liveSha256AtReconciliation": "7024547282faddbe39ee972122aa706febe0220d2dd99417d2b789165c7230ef",
+          "interpretation": "LIVE_PROGRESS_DOCUMENT; frozen content verified separately"
+        },
+        "PRD.md": {
+          "frozenSha256": "b5b9538b8d42772856c597332d9d2ae5831ac5bce11b5f55e029f5995374dd3f",
+          "historicalGitRevision": "cd491eab9488bd39534a72b05d4fa89fc44795e7",
+          "liveSha256AtReconciliation": "9cca9e1440fe1696e22c2c450ccc35967fc5acf580c3dc234bd9146739540863",
+          "interpretation": "LIVE_PROGRESS_DOCUMENT; frozen content verified separately"
+        },
+        "TASK_BREAKDOWN.md": {
+          "frozenSha256": "fa4869db1f4fccf1aa5d9e3fd1f7d6b000f0b56754d1198a863b7777126a1ec4",
+          "historicalGitRevision": "cd491eab9488bd39534a72b05d4fa89fc44795e7",
+          "liveSha256AtReconciliation": "91adaa962497a55c50f176264f061bd984859e11b376f603cf20298b5c4c0120",
+          "interpretation": "LIVE_PROGRESS_DOCUMENT; frozen content verified separately"
+        }
+      }
+    },
+    "primary-retry-v1-20261218/files": 168,
+    "primary-retry-v1-20261218/externalBindings": 1,
+    "primary-retry-v1-20261218/protectedBindings": 3798,
+    "cost-imputation-v1-20261218/files": 4,
+    "cost-imputation-v1-20261218/externalBindings": 1,
+    "judge-batch-24-orbit-20261220/files": 70,
+    "judge/sessionFiles": 11665
+  },
+  "offlineAuditReplayIdentical": true,
+  "originalPrimaryMatchesFirstAttemptArchive": true,
+  "replayedAudit": {
+    "analysis.json": {
+      "originalSha256": "d8b69c2db6a49156349a41db93d30704d9781d979a1fa262939f71e945a4f716",
+      "replayedSha256": "b15afec35c7cad0c9a9bbc559433056f7582f67b55ebf5f9a7651b8ac410ea3b",
+      "payloadIdentical": true,
+      "ignoredFields": [
+        "recordedAt"
+      ]
+    },
+    "judge-import.json": {
+      "originalSha256": "98747c49c8d5d3bc1aabbba25643cc6ee2b73768fb909672e239171df17a90b0",
+      "replayedSha256": "98747c49c8d5d3bc1aabbba25643cc6ee2b73768fb909672e239171df17a90b0",
+      "payloadIdentical": true,
+      "ignoredFields": []
+    },
+    "paired-units.json": {
+      "originalSha256": "180fad2bededc64b4d59cb57071220c8f1513bafd7f941c98c9268d593e77188",
+      "replayedSha256": "180fad2bededc64b4d59cb57071220c8f1513bafd7f941c98c9268d593e77188",
+      "payloadIdentical": true,
+      "ignoredFields": []
+    }
+  },
+  "sourceScoreDecisionMadeByReconciler": false,
+  "providerCalls": 0,
+  "exp03Complete": false,
+  "reviewBasis": "Agent utama; review independen subagent tidak terlaksana karena alat filesystem/terminal tidak tersedia.",
+  "inputs": {
+    "research/experiments/exp-02-v1/frozen-20261216/manifest.json": "7bc030a1b0542469200457f79ebba1a67518bf0157d6badea39ebaa977772066",
+    "research/experiments/exp-03-main-v1/primary-retry-v1-20261218/evidence-manifest.json": "ead3a5186e635cfe142f6c2405203e9992eeb7530e1a4025b7f60cc58207e616",
+    "research/experiments/exp-03-main-v1/primary-retry-v1-20261218/manifest.json": "2929c70f238b3e1fa3369751b74040c3d71e63e07f82995206aff97475f1fbc4",
+    "research/experiments/exp-03-main-v1/cost-imputation-v1-20261218/evidence-manifest.json": "7f7509dc9306463150ed9c7bac1590a0ed89274911ddcec3fef4ce4c766a7cef",
+    "research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batch-24-orbit-20261220/completion-evidence-manifest.json": "fe70bf7fe7e0fa513a5bebdc04a6230801a8dafd1348d73325d7d0912ac28488",
+    "research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batch-24-orbit-20261220/audit/analysis.json": "d8b69c2db6a49156349a41db93d30704d9781d979a1fa262939f71e945a4f716",
+    "research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batch-24-orbit-20261220/audit/judge-import.json": "98747c49c8d5d3bc1aabbba25643cc6ee2b73768fb909672e239171df17a90b0",
+    "research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batch-24-orbit-20261220/audit/paired-units.json": "180fad2bededc64b4d59cb57071220c8f1513bafd7f941c98c9268d593e77188",
+    "research/experiments/exp-03-main-v1/batch-24-20261218/report.json": "d8e9a22fc447bfd6a33faacb1e0216f76875eacb12cbfdd2bec317a470d589fb",
+    "research/experiments/exp-03-main-v1/human-review-return-20261219/queue-state.json": "77df32ea5556f1cd1dfad72859bc0b6b74e8e0d2e143d73ee0bf21b7a14ad1c4"
+  },
+  "toolSha256": "2d186285c361a6279c1dfc880db96168cc90695d281320890d4286f6ce778841"
+}

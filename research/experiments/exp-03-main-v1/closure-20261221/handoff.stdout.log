@@ -1,0 +1,36 @@
+{
+  "status": "DONE_WITH_DOCUMENTED_LIMITATIONS",
+  "resolvedGroupCounts": {
+    "JUDGE_V2": 6,
+    "NOT_EVALUABLE": 21,
+    "NOT_APPLICABLE": 1
+  },
+  "endpointAvailability": [
+    {
+      "endpoint": "Q4",
+      "scheduledParents": 1200,
+      "scoreSource": {
+        "source": "JUDGE_V2",
+        "reason": null
+      },
+      "scoredParents": 1116,
+      "notEvaluableParents": 84,
+      "notApplicableParents": 0,
+      "operationalFailuresRetained": 67
+    },
+    {
+      "endpoint": "Q3_ONBOARDING",
+      "scheduledParents": 600,
+      "scoreSource": {
+        "source": "JUDGE_V2",
+        "reason": null
+      },
+      "scoredParents": 538,
+      "notEvaluableParents": 62,
+      "notApplicableParents": 0,
+      "operationalFailuresRetained": 0
+    }
+  ],
+  "exp03Complete": true,
+  "providerCalls": 0
+}

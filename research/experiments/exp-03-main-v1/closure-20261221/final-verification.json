@@ -1,0 +1,248 @@
+{
+  "schemaVersion": "exp-03-final-verification-v1",
+  "recordedAt": "2026-12-20T17:28:56.355598+00:00",
+  "status": "PASS_WITH_GLOBAL_CHECK_LIMITATIONS",
+  "taskStatus": "DONE_WITH_DOCUMENTED_LIMITATIONS",
+  "testsPassed": 41,
+  "testsFailed": 0,
+  "testsSkipped": 0,
+  "testChecks": [
+    {
+      "name": "pooling-tests",
+      "arguments": [
+        "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+        "--import",
+        "tsx",
+        "tools/exp-03-closure/pooled-audit.test.ts"
+      ],
+      "exitCode": 0,
+      "testsExpected": 6,
+      "log": "pooling-tests.log",
+      "logSha256": "713b0c9c931fe6b632a89dd516ef1e0a8b8b860c96ef29d7bab1dc2529753c73"
+    },
+    {
+      "name": "handoff-tests",
+      "arguments": [
+        "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+        "--import",
+        "tsx",
+        "tools/exp-03-closure/handoff.test.ts"
+      ],
+      "exitCode": 0,
+      "testsExpected": 4,
+      "log": "handoff-tests.log",
+      "logSha256": "f306157d764f55ce315d89661a92e4041ee998d0ed8df03cd769164ea023fdde"
+    },
+    {
+      "name": "reconciliation-tests",
+      "arguments": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tools/exp-03-closure",
+        "-p",
+        "test_*.py",
+        "-v"
+      ],
+      "exitCode": 0,
+      "testsExpected": 10,
+      "log": "reconciliation-tests.log",
+      "logSha256": "91d7f79e748b804e46462bf2cc8e694ce5212763fac7e0ad40aad670bac5968f"
+    },
+    {
+      "name": "icc-kernel-tests",
+      "arguments": [
+        "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+        "--import",
+        "tsx",
+        "tests/unit/evaluation/calibration.test.ts"
+      ],
+      "exitCode": 0,
+      "testsExpected": 15,
+      "log": "icc-kernel-tests.log",
+      "logSha256": "66eb5bf9166c7a051d5901a53f097717ea820f2834dbc0a6b363d5b5f892fde1"
+    },
+    {
+      "name": "q3-kernel-tests",
+      "arguments": [
+        "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+        "--import",
+        "tsx",
+        "tools/exp-02/q3-agreement.test.ts"
+      ],
+      "exitCode": 0,
+      "testsExpected": 6,
+      "log": "q3-kernel-tests.log",
+      "logSha256": "a6bbd1dd21a72e033fb9cfab71b12d913fcfc03dce891ff7206f59c6029179fa"
+    }
+  ],
+  "pinnedNodeChecks": [
+    {
+      "name": "closure-typecheck-node24",
+      "arguments": [
+        "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+        "node_modules/typescript/bin/tsc",
+        "--noEmit",
+        "-p",
+        "tools/exp-03-closure/tsconfig.json"
+      ],
+      "exitCode": 0,
+      "log": "closure-typecheck-node24.log"
+    },
+    {
+      "name": "project-typecheck-node24",
+      "arguments": [
+        "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+        "node_modules/typescript/bin/tsc",
+        "--noEmit"
+      ],
+      "exitCode": 0,
+      "log": "project-typecheck-node24.log"
+    },
+    {
+      "name": "closure-lint-node24",
+      "arguments": [
+        "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+        "node_modules/eslint/bin/eslint.js",
+        "-c",
+        "tools/exp-03-closure/eslint.config.mjs",
+        "tools/exp-03-closure/pooled-audit.ts",
+        "tools/exp-03-closure/pooled-audit.test.ts",
+        "tools/exp-03-closure/handoff.ts",
+        "tools/exp-03-closure/handoff.test.ts"
+      ],
+      "exitCode": 0,
+      "log": "closure-lint-node24.log"
+    },
+    {
+      "name": "closure-format-node24",
+      "arguments": [
+        "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+        "node_modules/prettier/bin/prettier.cjs",
+        "--check",
+        "tools/exp-03-closure/README.md",
+        "tools/exp-03-closure/pooled-audit.ts",
+        "tools/exp-03-closure/pooled-audit.test.ts",
+        "tools/exp-03-closure/handoff.ts",
+        "tools/exp-03-closure/handoff.test.ts",
+        "tools/exp-03-closure/eslint.config.mjs"
+      ],
+      "exitCode": 0,
+      "log": "closure-format-node24.log"
+    }
+  ],
+  "independentArithmeticVerification": {
+    "status": "PASS",
+    "independentlyRecomputedIccGroups": 28,
+    "independentlyRecomputedCompositeIcc": 2,
+    "childScoresVerified": 2400,
+    "parentScoresVerified": 1800,
+    "parentMissingBreakdown": [
+      {
+        "endpoint": "Q3_ONBOARDING",
+        "reason": "JUDGE_FAILED",
+        "count": 1
+      },
+      {
+        "endpoint": "Q3_ONBOARDING",
+        "reason": "REQUIRED_RAW_JUDGE_COMPONENT_NOT_EVALUABLE",
+        "count": 61
+      },
+      {
+        "endpoint": "Q4",
+        "reason": "JUDGE_FAILED",
+        "count": 7
+      },
+      {
+        "endpoint": "Q4",
+        "reason": "MAIN_OPERATION_FAILED",
+        "count": 67
+      },
+      {
+        "endpoint": "Q4",
+        "reason": "REQUIRED_RAW_JUDGE_COMPONENT_NOT_EVALUABLE",
+        "count": 10
+      }
+    ],
+    "providerCalls": 0
+  },
+  "integrity": {
+    "decisionInputBindings": 12,
+    "preAuditImplementationBindings": 4,
+    "priorReconciliationArtifactBindings": 8,
+    "reconciliationInputBindings": 10,
+    "priorExternalBindingsVerifiedViaSnapshots": 8,
+    "frozenCurrentBindings": 580,
+    "frozenStatusDocumentsVerifiedViaHistoricalGit": 3,
+    "primary-retry-v1-20261218/files": 168,
+    "primary-retry-v1-20261218/externalBindings": 1,
+    "primary-retry-v1-20261218/protectedBindings": 3798,
+    "cost-imputation-v1-20261218/files": 4,
+    "cost-imputation-v1-20261218/externalBindings": 1,
+    "judge-batch-24-orbit-20261220/files": 70,
+    "judgeSessionFiles": 11665,
+    "strictReplayIdenticalExceptRecordedAt": true,
+    "closureInputBindings": 3
+  },
+  "localMarkdownFileLinksChecked": 434,
+  "linkAnchorValidationIncluded": false,
+  "gitDiffCheckExitCode": 0,
+  "globalChecks": [
+    {
+      "name": "project-lint",
+      "exitCode": 134,
+      "log": "project-lint.log",
+      "reason": "NODE20_HEAP_OUT_OF_MEMORY"
+    },
+    {
+      "name": "project-lint-node24",
+      "exitCode": 134,
+      "arguments": [
+        "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+        "--max-old-space-size=4096",
+        "node_modules/eslint/bin/eslint.js",
+        "."
+      ],
+      "log": "project-lint-node24.log",
+      "reason": "NODE24_HEAP_OUT_OF_MEMORY"
+    },
+    {
+      "name": "format",
+      "exitCode": 1,
+      "log": "format.log",
+      "reason": "TWO_UNMODIFIED_FILES_OUTSIDE_TASK_SCOPE",
+      "findings": [
+        {
+          "path": ".github/modernize/.runtime/agent-hooks/guardModernizeDelegation.mjs",
+          "trackedInHead": false,
+          "workingCopyMatchesHead": null,
+          "currentSha256": "1eff2874b10f2dd4e3e4b568f85061e60c1cb13692397e469ad3c953601c1bcf",
+          "headSha256": null,
+          "formatDifferenceAlreadyPresent": true,
+          "modifiedByThisTask": false
+        },
+        {
+          "path": "tools/exp-02/main-runtime.test.ts",
+          "trackedInHead": true,
+          "workingCopyMatchesHead": true,
+          "currentSha256": "6c1b5b5128a567947ec70170c3e75644111ef32027d2acf36fd269a54b72ddb0",
+          "headSha256": "6c1b5b5128a567947ec70170c3e75644111ef32027d2acf36fd269a54b72ddb0",
+          "formatDifferenceAlreadyPresent": true,
+          "modifiedByThisTask": false
+        }
+      ]
+    }
+  ],
+  "allProjectChecksPassed": false,
+  "independentSubagentReviewCompleted": false,
+  "independentHumanValidationClaimed": false,
+  "reviewLimitation": "Verifikasi oleh agent utama; pemeriksa Python adalah implementasi aritmetika terpisah. Review subagent tidak terlaksana karena alat filesystem/terminal tidak tersedia.",
+  "providerEquivalence": "RESEARCHER_ACCEPTED_ASSUMPTION_NOT_EMPIRICAL_PROOF",
+  "providerCalls": 0,
+  "newJudgeSessions": 0,
+  "newHumanRatings": 0,
+  "statisticalEffectivenessAnalysisCompleted": false,
+  "nextTask": "EXP-04"
+}

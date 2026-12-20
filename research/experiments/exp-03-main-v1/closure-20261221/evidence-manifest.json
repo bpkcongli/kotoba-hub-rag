@@ -1,0 +1,165 @@
+{
+  "schemaVersion": "exp-03-closure-evidence-v1",
+  "recordedAt": "2026-12-20T17:28:56.394127+00:00",
+  "task": "EXP-03",
+  "status": "DONE_WITH_DOCUMENTED_LIMITATIONS",
+  "exp03Complete": true,
+  "files": {
+    "checks.json": "090843d5c5833ee605bec1b131cf1fb01fcaa22a077b77471ba70d1ff13b112a",
+    "closure-format-node24.log": "17aa973d3f004560237d9a95171210b0671deff23d61628eecf7322ff5938f20",
+    "closure-lint-node24.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "closure-lint.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "closure-typecheck-node24.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "closure-typecheck.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "closure.json": "d092bd05e7201e946b46c10419b85b38f0af8e464e739838fd498fb816425057",
+    "diff.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "environment-and-format-verification.json": "9a3e8b8b5a300091e9a944dbdc2f89dbd57fee4422931b656c10bdb21a5038fb",
+    "final-diff-check.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "final-source-snapshots/ARCHITECTURE.md": "93acfd40583c776e9db396c3ec50897742ce8c052af975521be0534123a22111",
+    "final-source-snapshots/PRD.md": "7a673b4722cc9211be4a83ce4c7cc512040280eeabfba30545b86b0731872ea2",
+    "final-source-snapshots/TASK_BREAKDOWN.md": "136768d14c629839d09445e35aa3205822ed8aafbe32475191b44b44643a6f5e",
+    "final-source-snapshots/docs/research/EXP-03-closure.md": "d96abe7c289d2beb29c22b0b2860b0e097bc6a5f07a8bcbcf157f377fe44e707",
+    "final-source-snapshots/docs/research/EXP-03-human-review-results.md": "2ba7550efccc0920508bcbc5a2d5497303c3fef82f6b4e2fcaef3150c1cfcd99",
+    "final-source-snapshots/docs/research/EXP-03-reconciliation-and-calibration-plan.md": "5f02e6cd3f2cff9e0d97330e8d7a0abf2be86a6690a04dc111e0bc7ff23ecee4",
+    "final-source-snapshots/tools/exp-03-closure/README.md": "4ac86b4ec3458f7c750f393c9059af5a91582b6a0fc6b41cff46ced9018395f1",
+    "final-source-snapshots/tools/exp-03-closure/eslint.config.mjs": "70df2c23dd4d511200ab268c7414110dcd2ddfdc655b68ee480a691ec2a3ad30",
+    "final-source-snapshots/tools/exp-03-closure/handoff.test.ts": "ca4fd8496ad0a823fae6cfa7c98f7c2e2082ee6f5c40fe75285f9a230dd03932",
+    "final-source-snapshots/tools/exp-03-closure/handoff.ts": "00002dd5f944930c99a09ec752f690a5de445cde61cf882383cda88b65f7ebe3",
+    "final-source-snapshots/tools/exp-03-closure/pooled-audit.test.ts": "747e5d367d4385361288b1e326b6a97d1d4f1b4eeb7077f8e69ec9a390b03710",
+    "final-source-snapshots/tools/exp-03-closure/pooled-audit.ts": "2f111dab7d8fe7665eeaaf7aa5335439b453512cc60a827c2e88dc1aae00fa03",
+    "final-source-snapshots/tools/exp-03-closure/reconcile.py": "2d186285c361a6279c1dfc880db96168cc90695d281320890d4286f6ce778841",
+    "final-source-snapshots/tools/exp-03-closure/test_reconcile.py": "75e60a878d403911ba5ef84146d133145350cbb6074595db4f07dce34d2f024e",
+    "final-source-snapshots/tools/exp-03-closure/tsconfig.json": "7e367c19158fa90e77d59ff08828c0b1b5c19eecb1138f34b47d43ebd76db9ce",
+    "final-verification.json": "0efadeec8498e9a19e1300b817de39261ce2d0376160479fdeb620d0979b23f4",
+    "format.log": "32b082e879b23605ed507cea62cf1d9b9b74a08261cd42aa82c513091d576dd3",
+    "handoff-tests.log": "f306157d764f55ce315d89661a92e4041ee998d0ed8df03cd769164ea023fdde",
+    "handoff.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "handoff.stdout.log": "db328d3a427259b1eebe347df58b4f042803878290f960b880fe45b5be0c1a75",
+    "icc-kernel-tests.log": "66eb5bf9166c7a051d5901a53f097717ea820f2834dbc0a6b363d5b5f892fde1",
+    "independent-numerics.log": "9fa948278a8b045bebeafa2db12430e2b227c2fc3da833b7d32cdcaacd80025b",
+    "numerical-verification.json": "9fa948278a8b045bebeafa2db12430e2b227c2fc3da833b7d32cdcaacd80025b",
+    "pooled-audit/analysis.json": "e8d7b286a7f3228b3d729698e192336c4c819121e709981afca967cacc937c38",
+    "pooled-audit/instrument-analysis.json": "524a9758df9538fe244bdce0b96a48ee96f6939219c7717079e262daf3cf1b96",
+    "pooled-audit/strict-audit/analysis.json": "911340c5edbd7ca66e0aafbc90cb96328d3415e07f13b642121f3436a8857649",
+    "pooled-audit/strict-audit/judge-import.json": "98747c49c8d5d3bc1aabbba25643cc6ee2b73768fb909672e239171df17a90b0",
+    "pooled-audit/strict-audit/paired-units.json": "180fad2bededc64b4d59cb57071220c8f1513bafd7f941c98c9268d593e77188",
+    "pooled-audit.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "pooled-audit.stdout.log": "5be7edaa89d46b2c89074f2d14a65019227178f9f53939a8b1eb3cf0a4bbef5c",
+    "pooling-tests.log": "713b0c9c931fe6b632a89dd516ef1e0a8b8b860c96ef29d7bab1dc2529753c73",
+    "pre-audit-implementation.json": "038856fc2f61f0f4011db6a00336e63841986be6d167e8226580fad62a757836",
+    "prior-external-snapshots/ARCHITECTURE.md": "7024547282faddbe39ee972122aa706febe0220d2dd99417d2b789165c7230ef",
+    "prior-external-snapshots/PRD.md": "9cca9e1440fe1696e22c2c450ccc35967fc5acf580c3dc234bd9146739540863",
+    "prior-external-snapshots/TASK_BREAKDOWN.md": "91adaa962497a55c50f176264f061bd984859e11b376f603cf20298b5c4c0120",
+    "prior-external-snapshots/docs/research/EXP-03-human-review-results.md": "3778278df9582985e976a73636f5f91f9e1fc8d88931429e38b7dbae953d7c0d",
+    "prior-external-snapshots/docs/research/EXP-03-reconciliation-and-calibration-plan.md": "cc923c8d773edc94482cacb54de295b037e02bb8647d14ff352716650d41981d",
+    "prior-external-snapshots/tools/exp-03-closure/README.md": "fea1a687a7fd23f8667e9624599552dd0b0023be5471a71f5cd4edac65392f34",
+    "prior-external-snapshots/tools/exp-03-closure/reconcile.py": "2d186285c361a6279c1dfc880db96168cc90695d281320890d4286f6ce778841",
+    "prior-external-snapshots/tools/exp-03-closure/test_reconcile.py": "75e60a878d403911ba5ef84146d133145350cbb6074595db4f07dce34d2f024e",
+    "project-lint-node24.log": "cbc4def8e397f39c530f4682744abe127524dbb9c0404fba74c707750e8d8761",
+    "project-lint.log": "fb1ac7e402102026be44c02546f7f2531b45ac6421f4fb7e9beec9d7a5d1f3cf",
+    "project-typecheck-node24.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "project-typecheck.log": "15aad52618d9e2ed18984ff05780bdd0c217d5eb9254d51656da475b06c2c66c",
+    "provider-assumption-decision.json": "87151adfead9ffce7befa220d54c0747574581f49521fde5c35f4b8050437d74",
+    "q3-kernel-tests.log": "a6bbd1dd21a72e033fb9cfab71b12d913fcfc03dce891ff7206f59c6029179fa",
+    "quality-children.json": "9811bb38192b59790db6c01b6813c53165be3f463643d04bbed3d25ab20d25f5",
+    "quality-parents.json": "82c7f3007aee017b6bf696ac86bc22ac29d89dcf4778847ba1897cdbeea75e55",
+    "reconciliation-tests.log": "91d7f79e748b804e46462bf2cc8e694ce5212763fac7e0ad40aad670bac5968f",
+    "run-checks.py": "3a8df8f8046dccb4014fe3c15bddc2ce64c31e69b8650989983cacc65df9a4c8",
+    "verify-numerics.py": "1e71c14f62e6bd4777c4e498c02a714ba373961704bcdf70285f787853dbf97d"
+  },
+  "finalSourceSnapshots": {
+    "PRD.md": {
+      "snapshot": "research/experiments/exp-03-main-v1/closure-20261221/final-source-snapshots/PRD.md",
+      "sha256": "7a673b4722cc9211be4a83ce4c7cc512040280eeabfba30545b86b0731872ea2"
+    },
+    "ARCHITECTURE.md": {
+      "snapshot": "research/experiments/exp-03-main-v1/closure-20261221/final-source-snapshots/ARCHITECTURE.md",
+      "sha256": "93acfd40583c776e9db396c3ec50897742ce8c052af975521be0534123a22111"
+    },
+    "TASK_BREAKDOWN.md": {
+      "snapshot": "research/experiments/exp-03-main-v1/closure-20261221/final-source-snapshots/TASK_BREAKDOWN.md",
+      "sha256": "136768d14c629839d09445e35aa3205822ed8aafbe32475191b44b44643a6f5e"
+    },
+    "docs/research/EXP-03-human-review-results.md": {
+      "snapshot": "research/experiments/exp-03-main-v1/closure-20261221/final-source-snapshots/docs/research/EXP-03-human-review-results.md",
+      "sha256": "2ba7550efccc0920508bcbc5a2d5497303c3fef82f6b4e2fcaef3150c1cfcd99"
+    },
+    "docs/research/EXP-03-reconciliation-and-calibration-plan.md": {
+      "snapshot": "research/experiments/exp-03-main-v1/closure-20261221/final-source-snapshots/docs/research/EXP-03-reconciliation-and-calibration-plan.md",
+      "sha256": "5f02e6cd3f2cff9e0d97330e8d7a0abf2be86a6690a04dc111e0bc7ff23ecee4"
+    },
+    "docs/research/EXP-03-closure.md": {
+      "snapshot": "research/experiments/exp-03-main-v1/closure-20261221/final-source-snapshots/docs/research/EXP-03-closure.md",
+      "sha256": "d96abe7c289d2beb29c22b0b2860b0e097bc6a5f07a8bcbcf157f377fe44e707"
+    },
+    "tools/exp-03-closure/README.md": {
+      "snapshot": "research/experiments/exp-03-main-v1/closure-20261221/final-source-snapshots/tools/exp-03-closure/README.md",
+      "sha256": "4ac86b4ec3458f7c750f393c9059af5a91582b6a0fc6b41cff46ced9018395f1"
+    },
+    "tools/exp-03-closure/eslint.config.mjs": {
+      "snapshot": "research/experiments/exp-03-main-v1/closure-20261221/final-source-snapshots/tools/exp-03-closure/eslint.config.mjs",
+      "sha256": "70df2c23dd4d511200ab268c7414110dcd2ddfdc655b68ee480a691ec2a3ad30"
+    },
+    "tools/exp-03-closure/handoff.test.ts": {
+      "snapshot": "research/experiments/exp-03-main-v1/closure-20261221/final-source-snapshots/tools/exp-03-closure/handoff.test.ts",
+      "sha256": "ca4fd8496ad0a823fae6cfa7c98f7c2e2082ee6f5c40fe75285f9a230dd03932"
+    },
+    "tools/exp-03-closure/handoff.ts": {
+      "snapshot": "research/experiments/exp-03-main-v1/closure-20261221/final-source-snapshots/tools/exp-03-closure/handoff.ts",
+      "sha256": "00002dd5f944930c99a09ec752f690a5de445cde61cf882383cda88b65f7ebe3"
+    },
+    "tools/exp-03-closure/pooled-audit.test.ts": {
+      "snapshot": "research/experiments/exp-03-main-v1/closure-20261221/final-source-snapshots/tools/exp-03-closure/pooled-audit.test.ts",
+      "sha256": "747e5d367d4385361288b1e326b6a97d1d4f1b4eeb7077f8e69ec9a390b03710"
+    },
+    "tools/exp-03-closure/pooled-audit.ts": {
+      "snapshot": "research/experiments/exp-03-main-v1/closure-20261221/final-source-snapshots/tools/exp-03-closure/pooled-audit.ts",
+      "sha256": "2f111dab7d8fe7665eeaaf7aa5335439b453512cc60a827c2e88dc1aae00fa03"
+    },
+    "tools/exp-03-closure/reconcile.py": {
+      "snapshot": "research/experiments/exp-03-main-v1/closure-20261221/final-source-snapshots/tools/exp-03-closure/reconcile.py",
+      "sha256": "2d186285c361a6279c1dfc880db96168cc90695d281320890d4286f6ce778841"
+    },
+    "tools/exp-03-closure/test_reconcile.py": {
+      "snapshot": "research/experiments/exp-03-main-v1/closure-20261221/final-source-snapshots/tools/exp-03-closure/test_reconcile.py",
+      "sha256": "75e60a878d403911ba5ef84146d133145350cbb6074595db4f07dce34d2f024e"
+    },
+    "tools/exp-03-closure/tsconfig.json": {
+      "snapshot": "research/experiments/exp-03-main-v1/closure-20261221/final-source-snapshots/tools/exp-03-closure/tsconfig.json",
+      "sha256": "7e367c19158fa90e77d59ff08828c0b1b5c19eecb1138f34b47d43ebd76db9ce"
+    }
+  },
+  "sourceSnapshotInterpretation": "Snapshot penutupan dipakai untuk verifikasi historis; dokumen progres live boleh berubah pada task berikutnya.",
+  "upstreamBindings": {
+    "research/experiments/exp-03-main-v1/reconciliation-20261221/reconciliation.json": "dbf8b2ae1ba2d6bf8818b49b69a73801eb50b87741800c43c2d32be7bef95081",
+    "research/experiments/exp-03-main-v1/reconciliation-20261221/evidence-manifest.json": "af6f1a9ca28a06cd19af0021772281b9e998e61c544763b337ba2d7aa62c102f",
+    "research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batch-24-orbit-20261220/audit/analysis.json": "d8b69c2db6a49156349a41db93d30704d9781d979a1fa262939f71e945a4f716",
+    "research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batch-24-orbit-20261220/audit/judge-import.json": "98747c49c8d5d3bc1aabbba25643cc6ee2b73768fb909672e239171df17a90b0",
+    "research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batch-24-orbit-20261220/audit/paired-units.json": "180fad2bededc64b4d59cb57071220c8f1513bafd7f941c98c9268d593e77188",
+    "research/experiments/exp-02-v1/frozen-20261216/scoreSourcePolicy.json": "9f8dd4d803aa41e7d0a4c26a0005b907e4475a286677b95d7892a8551385fd70",
+    "research/evaluation/eval-02-v2/protocol.json": "d2bf91b95d8cd3b60bb4ed018b77292d293c6734af1646daa4bb561d30cc34f4",
+    "tools/eval-02/icc.ts": "f69f1e2f6edb8ed8e6e4c18c51e31fd54d359b67fc5d289812ee6c3c9a4708bf",
+    "tools/eval-02/calibration-analysis.ts": "309cc5d5fd78b67af3196061e7cefe7ad3620a1f32cad8588f32d4f6e600508d",
+    "tools/exp-02/q3-agreement.ts": "ebf3e071ad427470ffee2dccb28b0ec4838d6aa984a39784ea6b4d717dffff06",
+    "tools/exp-03-scoring/policy.ts": "5b0bc2b50b3fec3be5623d4c966ee5bebb7455a025ba1aa4fcb73a245c6a7090",
+    "tools/exp-03-scoring/analysis.ts": "4e7d3c0009048fbbc8b5c27572c15e6d92a0a8039ed5901ec65ba8c77c0bd547",
+    "research/experiments/exp-02-v1/frozen-20261216/manifest.json": "7bc030a1b0542469200457f79ebba1a67518bf0157d6badea39ebaa977772066",
+    "research/experiments/exp-03-main-v1/primary-retry-v1-20261218/evidence-manifest.json": "ead3a5186e635cfe142f6c2405203e9992eeb7530e1a4025b7f60cc58207e616",
+    "research/experiments/exp-03-main-v1/primary-retry-v1-20261218/manifest.json": "2929c70f238b3e1fa3369751b74040c3d71e63e07f82995206aff97475f1fbc4",
+    "research/experiments/exp-03-main-v1/cost-imputation-v1-20261218/evidence-manifest.json": "7f7509dc9306463150ed9c7bac1590a0ed89274911ddcec3fef4ce4c766a7cef",
+    "research/experiments/exp-03-main-v1/human-review-return-20261219/judge-batch-24-orbit-20261220/completion-evidence-manifest.json": "fe70bf7fe7e0fa513a5bebdc04a6230801a8dafd1348d73325d7d0912ac28488",
+    "research/experiments/exp-03-main-v1/batch-24-20261218/report.json": "d8e9a22fc447bfd6a33faacb1e0216f76875eacb12cbfdd2bec317a470d589fb",
+    "research/experiments/exp-03-main-v1/human-review-return-20261219/queue-state.json": "77df32ea5556f1cd1dfad72859bc0b6b74e8e0d2e143d73ee0bf21b7a14ad1c4"
+  },
+  "preAuditImplementationBindings": {
+    "tools/exp-03-closure/pooled-audit.ts": "2f111dab7d8fe7665eeaaf7aa5335439b453512cc60a827c2e88dc1aae00fa03",
+    "tools/exp-03-closure/pooled-audit.test.ts": "747e5d367d4385361288b1e326b6a97d1d4f1b4eeb7077f8e69ec9a390b03710",
+    "tools/exp-03-closure/tsconfig.json": "7e367c19158fa90e77d59ff08828c0b1b5c19eecb1138f34b47d43ebd76db9ce",
+    "tools/exp-03-closure/eslint.config.mjs": "70df2c23dd4d511200ab268c7414110dcd2ddfdc655b68ee480a691ec2a3ad30"
+  },
+  "priorExternalBindingsResolvedThrough": "provider-assumption-decision.json#priorExternalSnapshots",
+  "providerCalls": 0,
+  "newHumanRatings": 0,
+  "allProjectChecksPassed": false,
+  "verification": "final-verification.json"
+}

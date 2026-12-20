@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "exp-03-reconciliation-evidence-v1",
+  "recordedAt": "2026-12-20T17:05:32.690649+00:00",
+  "status": "RECONCILED_SOURCE_DECISION_PENDING",
+  "files": {
+    "check-01.log": "1e84e74c2bb9c7a71029782e7121867630940960947dee6d49bba0fd91afa028",
+    "check-02.log": "17aa973d3f004560237d9a95171210b0671deff23d61628eecf7322ff5938f20",
+    "check-03.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "frozen-documents/ARCHITECTURE.md": "324f5870448d4e2c73184ed2c150168664094b7f4b45ca29637f2b8fca772ec5",
+    "frozen-documents/PRD.md": "b5b9538b8d42772856c597332d9d2ae5831ac5bce11b5f55e029f5995374dd3f",
+    "frozen-documents/TASK_BREAKDOWN.md": "fa4869db1f4fccf1aa5d9e3fd1f7d6b000f0b56754d1198a863b7777126a1ec4",
+    "reconciliation.json": "dbf8b2ae1ba2d6bf8818b49b69a73801eb50b87741800c43c2d32be7bef95081",
+    "verification.json": "2b9c221586e52a49cc8cec684ed28eb6e300f47b845a672ac52b98ba3a599171"
+  },
+  "externalBindings": {
+    "tools/exp-03-closure/reconcile.py": "2d186285c361a6279c1dfc880db96168cc90695d281320890d4286f6ce778841",
+    "tools/exp-03-closure/test_reconcile.py": "75e60a878d403911ba5ef84146d133145350cbb6074595db4f07dce34d2f024e",
+    "tools/exp-03-closure/README.md": "fea1a687a7fd23f8667e9624599552dd0b0023be5471a71f5cd4edac65392f34",
+    "docs/research/EXP-03-reconciliation-and-calibration-plan.md": "cc923c8d773edc94482cacb54de295b037e02bb8647d14ff352716650d41981d",
+    "docs/research/EXP-03-human-review-results.md": "3778278df9582985e976a73636f5f91f9e1fc8d88931429e38b7dbae953d7c0d",
+    "PRD.md": "9cca9e1440fe1696e22c2c450ccc35967fc5acf580c3dc234bd9146739540863",
+    "ARCHITECTURE.md": "7024547282faddbe39ee972122aa706febe0220d2dd99417d2b789165c7230ef",
+    "TASK_BREAKDOWN.md": "91adaa962497a55c50f176264f061bd984859e11b376f603cf20298b5c4c0120"
+  },
+  "providerCalls": 0,
+  "exp03Complete": false
+}

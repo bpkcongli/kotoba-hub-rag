@@ -1,0 +1,80 @@
+{
+  "recordedAt": "2026-12-20T17:24:30.764676+00:00",
+  "node": "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+  "checks": [
+    {
+      "name": "closure-typecheck-node24",
+      "arguments": [
+        "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+        "node_modules/typescript/bin/tsc",
+        "--noEmit",
+        "-p",
+        "tools/exp-03-closure/tsconfig.json"
+      ],
+      "exitCode": 0,
+      "log": "closure-typecheck-node24.log"
+    },
+    {
+      "name": "project-typecheck-node24",
+      "arguments": [
+        "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+        "node_modules/typescript/bin/tsc",
+        "--noEmit"
+      ],
+      "exitCode": 0,
+      "log": "project-typecheck-node24.log"
+    },
+    {
+      "name": "closure-lint-node24",
+      "arguments": [
+        "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+        "node_modules/eslint/bin/eslint.js",
+        "-c",
+        "tools/exp-03-closure/eslint.config.mjs",
+        "tools/exp-03-closure/pooled-audit.ts",
+        "tools/exp-03-closure/pooled-audit.test.ts",
+        "tools/exp-03-closure/handoff.ts",
+        "tools/exp-03-closure/handoff.test.ts"
+      ],
+      "exitCode": 0,
+      "log": "closure-lint-node24.log"
+    },
+    {
+      "name": "closure-format-node24",
+      "arguments": [
+        "/home/user/.nvm/versions/node/v24.22.3/bin/node",
+        "node_modules/prettier/bin/prettier.cjs",
+        "--check",
+        "tools/exp-03-closure/README.md",
+        "tools/exp-03-closure/pooled-audit.ts",
+        "tools/exp-03-closure/pooled-audit.test.ts",
+        "tools/exp-03-closure/handoff.ts",
+        "tools/exp-03-closure/handoff.test.ts",
+        "tools/exp-03-closure/eslint.config.mjs"
+      ],
+      "exitCode": 0,
+      "log": "closure-format-node24.log"
+    }
+  ],
+  "baselineFormatFindings": [
+    {
+      "path": ".github/modernize/.runtime/agent-hooks/guardModernizeDelegation.mjs",
+      "trackedInHead": false,
+      "workingCopyMatchesHead": null,
+      "currentSha256": "1eff2874b10f2dd4e3e4b568f85061e60c1cb13692397e469ad3c953601c1bcf",
+      "headSha256": null,
+      "formatDifferenceAlreadyPresent": true,
+      "modifiedByThisTask": false
+    },
+    {
+      "path": "tools/exp-02/main-runtime.test.ts",
+      "trackedInHead": true,
+      "workingCopyMatchesHead": true,
+      "currentSha256": "6c1b5b5128a567947ec70170c3e75644111ef32027d2acf36fd269a54b72ddb0",
+      "headSha256": "6c1b5b5128a567947ec70170c3e75644111ef32027d2acf36fd269a54b72ddb0",
+      "formatDifferenceAlreadyPresent": true,
+      "modifiedByThisTask": false
+    }
+  ],
+  "filesReformattedOutsideScope": 0
+}

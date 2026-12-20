@@ -1,0 +1,19 @@
+
+<--- Last few GCs --->
+
+[3:0x3876e000]    40063 ms: Mark-Compact 4082.1 (4111.4) -> 4077.2 (4112.2) MB, pooled: 4 MB, 1063.76 / 0.00 ms  (average mu = 0.123, current mu = 0.012) allocation failure; scavenge might not succeed
+[3:0x3876e000]    41146 ms: Mark-Compact 4085.2 (4112.2) -> 4080.7 (4131.4) MB, pooled: 0 MB, 1071.48 / 0.00 ms  (average mu = 0.068, current mu = 0.011) allocation failure; scavenge might not succeed
+
+FATAL ERROR: Ineffective mark-compacts near heap limit Allocation failed - JavaScript heap out of memory
+----- Native stack trace -----
+
+ 1: 0x9434f0  [/home/user/.nvm/versions/node/v24.22.3/bin/node]
+ 2: 0x75f7fa node::OOMErrorHandler(char const*, v8::OOMDetails const&) [/home/user/.nvm/versions/node/v24.22.3/bin/node]
+ 3: 0xc9ba10  [/home/user/.nvm/versions/node/v24.22.3/bin/node]
+ 4: 0xc9baff  [/home/user/.nvm/versions/node/v24.22.3/bin/node]
+ 5: 0xf3fdd5  [/home/user/.nvm/versions/node/v24.22.3/bin/node]
+ 6: 0xf3fe02  [/home/user/.nvm/versions/node/v24.22.3/bin/node]
+ 7: 0xf400fa  [/home/user/.nvm/versions/node/v24.22.3/bin/node]
+ 8: 0xf50dfa  [/home/user/.nvm/versions/node/v24.22.3/bin/node]
+ 9: 0xf551a0  [/home/user/.nvm/versions/node/v24.22.3/bin/node]
+10: 0x19f36b1  [/home/user/.nvm/versions/node/v24.22.3/bin/node]
