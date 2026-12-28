@@ -1,0 +1,410 @@
+{
+  "task_id": "TOOLS-TA-02",
+  "verified_on": "2026-12-29",
+  "timezone": "Asia/Jakarta",
+  "scope": "Tujuh adaptasi skill dan pembaruan instruksi tiga role untuk DOC-01; outline Bab III-V dicatat tanpa penulisan naskah.",
+  "upstream_sources": [
+    {
+      "name": "humanizer-id",
+      "repo": "onesoira/humanizer-bahasa-indonesia",
+      "commit": "43887b856073f753868e281832926b8cc3fc7fe3",
+      "path": ".agents/skills/humanizer-id/SKILL.md",
+      "source_sha256": "774493fc633d739c76a55c9110625b549e318ba8097f95cd9835710a7b0872ea",
+      "license_path": "LICENSE",
+      "license_sha256": "b93af0770ffe45e3e60d2798b03aec4f3b3201613785310948c20a51bf89891d"
+    },
+    {
+      "name": "citation-management",
+      "repo": "K-Dense-AI/scientific-agent-skills",
+      "commit": "cf1d86a151032053f89089b79f24642240b754cb",
+      "path": "skills/citation-management/SKILL.md",
+      "source_sha256": "dc79fe1e8438dcf598040615d5323360c6a7ed0b868fc3ffc82512c871a1e3ff",
+      "license_path": "LICENSE.md",
+      "license_sha256": "09b02a3c9df3053c55531d503357a9c7cde275970e6c3ceaa1ddf5f0e90b40c1"
+    },
+    {
+      "name": "scientific-critical-thinking",
+      "repo": "K-Dense-AI/scientific-agent-skills",
+      "commit": "cf1d86a151032053f89089b79f24642240b754cb",
+      "path": "skills/scientific-critical-thinking/SKILL.md",
+      "source_sha256": "563af70571b7dcd6a96bf2e303bedfdcba623b4e9f082d58f04aacbc961fdae4",
+      "license_path": "LICENSE.md",
+      "license_sha256": "09b02a3c9df3053c55531d503357a9c7cde275970e6c3ceaa1ddf5f0e90b40c1"
+    },
+    {
+      "name": "peer-review",
+      "repo": "K-Dense-AI/scientific-agent-skills",
+      "commit": "cf1d86a151032053f89089b79f24642240b754cb",
+      "path": "skills/peer-review/SKILL.md",
+      "source_sha256": "a042ccdc76d3399431b9a6c4cd4f98968eab964b1c14baeea4d9e73de82c7d19",
+      "license_path": "LICENSE.md",
+      "license_sha256": "09b02a3c9df3053c55531d503357a9c7cde275970e6c3ceaa1ddf5f0e90b40c1"
+    },
+    {
+      "name": "statistical-analysis",
+      "repo": "K-Dense-AI/scientific-agent-skills",
+      "commit": "cf1d86a151032053f89089b79f24642240b754cb",
+      "path": "skills/statistical-analysis/SKILL.md",
+      "source_sha256": "e112848726b3713267cac65e4e2c15491a0a26ee1ed628db01195f7e43f97997",
+      "license_path": "LICENSE.md",
+      "license_sha256": "09b02a3c9df3053c55531d503357a9c7cde275970e6c3ceaa1ddf5f0e90b40c1"
+    },
+    {
+      "name": "experimental-design",
+      "repo": "K-Dense-AI/scientific-agent-skills",
+      "commit": "cf1d86a151032053f89089b79f24642240b754cb",
+      "path": "skills/experimental-design/SKILL.md",
+      "source_sha256": "db2de0f3d29b7729776a91e923c9c83801298f5ad8e88fe44570045fbefcc248",
+      "license_path": "LICENSE.md",
+      "license_sha256": "09b02a3c9df3053c55531d503357a9c7cde275970e6c3ceaa1ddf5f0e90b40c1"
+    },
+    {
+      "name": "scientific-schematics",
+      "repo": "K-Dense-AI/scientific-agent-skills",
+      "commit": "cf1d86a151032053f89089b79f24642240b754cb",
+      "path": "skills/scientific-schematics/SKILL.md",
+      "source_sha256": "e15d761ef88013c98fd5b19cc144aba7336e20dbadf340db17bd1ba2227d1d69",
+      "license_path": "LICENSE.md",
+      "license_sha256": "09b02a3c9df3053c55531d503357a9c7cde275970e6c3ceaa1ddf5f0e90b40c1"
+    }
+  ],
+  "checks": {
+    "skill_validation": [
+      {
+        "path": "agent-tooling/.agents/skills/humanizer-id",
+        "exit_code": 0,
+        "output": "Skill is valid!",
+        "stderr": ""
+      },
+      {
+        "path": "agent-tooling/.agents/skills/citation-management",
+        "exit_code": 0,
+        "output": "Skill is valid!",
+        "stderr": ""
+      },
+      {
+        "path": "agent-tooling/.agents/skills/scientific-critical-thinking",
+        "exit_code": 0,
+        "output": "Skill is valid!",
+        "stderr": ""
+      },
+      {
+        "path": "agent-tooling/.agents/skills/peer-review",
+        "exit_code": 0,
+        "output": "Skill is valid!",
+        "stderr": ""
+      },
+      {
+        "path": "agent-tooling/.agents/skills/statistical-analysis",
+        "exit_code": 0,
+        "output": "Skill is valid!",
+        "stderr": ""
+      },
+      {
+        "path": "agent-tooling/.agents/skills/experimental-design",
+        "exit_code": 0,
+        "output": "Skill is valid!",
+        "stderr": ""
+      },
+      {
+        "path": "agent-tooling/.agents/skills/scientific-schematics",
+        "exit_code": 0,
+        "output": "Skill is valid!",
+        "stderr": ""
+      },
+      {
+        "path": ".agents/skills/humanizer-id",
+        "exit_code": 0,
+        "output": "Skill is valid!",
+        "stderr": ""
+      },
+      {
+        "path": ".agents/skills/citation-management",
+        "exit_code": 0,
+        "output": "Skill is valid!",
+        "stderr": ""
+      },
+      {
+        "path": ".agents/skills/scientific-critical-thinking",
+        "exit_code": 0,
+        "output": "Skill is valid!",
+        "stderr": ""
+      },
+      {
+        "path": ".agents/skills/peer-review",
+        "exit_code": 0,
+        "output": "Skill is valid!",
+        "stderr": ""
+      },
+      {
+        "path": ".agents/skills/statistical-analysis",
+        "exit_code": 0,
+        "output": "Skill is valid!",
+        "stderr": ""
+      },
+      {
+        "path": ".agents/skills/experimental-design",
+        "exit_code": 0,
+        "output": "Skill is valid!",
+        "stderr": ""
+      },
+      {
+        "path": ".agents/skills/scientific-schematics",
+        "exit_code": 0,
+        "output": "Skill is valid!",
+        "stderr": ""
+      }
+    ],
+    "toml_parsed": [
+      "agent-tooling/.codex/agents/backend-coder.toml",
+      "agent-tooling/.codex/agents/code-reviewer.toml",
+      "agent-tooling/.codex/agents/japanese-content-reviewer.toml",
+      "agent-tooling/.codex/agents/research-evaluator.toml",
+      "agent-tooling/.codex/agents/sdet.toml",
+      "agent-tooling/.codex/agents/thesis-writer.toml",
+      "agent-tooling/.codex/config.toml",
+      ".codex/agents/backend-coder.toml",
+      ".codex/agents/code-reviewer.toml",
+      ".codex/agents/japanese-content-reviewer.toml",
+      ".codex/agents/research-evaluator.toml",
+      ".codex/agents/sdet.toml",
+      ".codex/agents/thesis-writer.toml",
+      ".codex/config.toml"
+    ],
+    "source_active_files": [
+      {
+        "path": ".agents/skills/citation-management/LICENSE",
+        "sha256": "09b02a3c9df3053c55531d503357a9c7cde275970e6c3ceaa1ddf5f0e90b40c1"
+      },
+      {
+        "path": ".agents/skills/citation-management/PROVENANCE.md",
+        "sha256": "98ac2c029378cb2683aa88caeb3777130798c290ef700221fb91caa09ff8723b"
+      },
+      {
+        "path": ".agents/skills/citation-management/SKILL.md",
+        "sha256": "c24a23db13d6c86a56b36b453bbbd19c95ad3f4bf0342ef8edc08a11e55a42ee"
+      },
+      {
+        "path": ".agents/skills/experimental-design/LICENSE",
+        "sha256": "09b02a3c9df3053c55531d503357a9c7cde275970e6c3ceaa1ddf5f0e90b40c1"
+      },
+      {
+        "path": ".agents/skills/experimental-design/PROVENANCE.md",
+        "sha256": "a00e9029e60ac7e5dcfab745170e173cd477d714380a258e2527a1ead9f08973"
+      },
+      {
+        "path": ".agents/skills/experimental-design/SKILL.md",
+        "sha256": "3bfa4aed61092e338e31acef63d00c4388f05b1675aad310205deef9531e552b"
+      },
+      {
+        "path": ".agents/skills/humanizer-id/LICENSE",
+        "sha256": "b93af0770ffe45e3e60d2798b03aec4f3b3201613785310948c20a51bf89891d"
+      },
+      {
+        "path": ".agents/skills/humanizer-id/PROVENANCE.md",
+        "sha256": "f76cb1d03ab8842b7c61f92ebb7686b247abd23a995efe4e7bfc98c091121b70"
+      },
+      {
+        "path": ".agents/skills/humanizer-id/SKILL.md",
+        "sha256": "726589870a173cd5c1f9ebb1044a6aa47c26eb773e33b782e6c1dc792b6287e6"
+      },
+      {
+        "path": ".agents/skills/peer-review/LICENSE",
+        "sha256": "09b02a3c9df3053c55531d503357a9c7cde275970e6c3ceaa1ddf5f0e90b40c1"
+      },
+      {
+        "path": ".agents/skills/peer-review/PROVENANCE.md",
+        "sha256": "1c2bdc6bdf7de18daee274eb82a65e9ee161d682a2cb16a0143f5998ed7773cd"
+      },
+      {
+        "path": ".agents/skills/peer-review/SKILL.md",
+        "sha256": "2bf2c263f5d348a536bc5d595414babf131fa609a0a66876f05347ca236e0a13"
+      },
+      {
+        "path": ".agents/skills/scientific-critical-thinking/LICENSE",
+        "sha256": "09b02a3c9df3053c55531d503357a9c7cde275970e6c3ceaa1ddf5f0e90b40c1"
+      },
+      {
+        "path": ".agents/skills/scientific-critical-thinking/PROVENANCE.md",
+        "sha256": "fd50b6b28f133c9f1e42d0aa742719eb56fb29984c01bf1634a9975d3762f618"
+      },
+      {
+        "path": ".agents/skills/scientific-critical-thinking/SKILL.md",
+        "sha256": "01738da86ef0c6ef02af3467f1cfdb004106a5e115bc52bd68df1fca33c20f5b"
+      },
+      {
+        "path": ".agents/skills/scientific-schematics/LICENSE",
+        "sha256": "09b02a3c9df3053c55531d503357a9c7cde275970e6c3ceaa1ddf5f0e90b40c1"
+      },
+      {
+        "path": ".agents/skills/scientific-schematics/PROVENANCE.md",
+        "sha256": "183404b1b2b14308babd159407177edec96e879b019f73e0a625b5904f494615"
+      },
+      {
+        "path": ".agents/skills/scientific-schematics/SKILL.md",
+        "sha256": "06caa9b2eb10e746cc86fa783aa95b00d52da2ac4579f1455a48da7fb9f7fb90"
+      },
+      {
+        "path": ".agents/skills/statistical-analysis/LICENSE",
+        "sha256": "09b02a3c9df3053c55531d503357a9c7cde275970e6c3ceaa1ddf5f0e90b40c1"
+      },
+      {
+        "path": ".agents/skills/statistical-analysis/PROVENANCE.md",
+        "sha256": "28aac652c53c1f1138a40f5d36bf1a3ae2f5dd29655e8dab55152a366e48ffb4"
+      },
+      {
+        "path": ".agents/skills/statistical-analysis/SKILL.md",
+        "sha256": "b8dcd0e971823622047ca4a6d8bb2751c77f44b2b24e5a6f5597e8eb5ad97c36"
+      },
+      {
+        "path": ".codex/agents/code-reviewer.toml",
+        "sha256": "2fc7f251fff04a3179e0347b5c92fd34f07608397763062be4faa58122d4320b"
+      },
+      {
+        "path": ".codex/agents/research-evaluator.toml",
+        "sha256": "547d23c4ebf3ce5958ebde53836fe77dd699c1c9c9ba2cf89661c1996afde39b"
+      },
+      {
+        "path": ".codex/agents/thesis-writer.toml",
+        "sha256": "8a4a408e423e76f809a7d2328152d0681cd61728dbe6ff5bddc8c988f9ea24ff"
+      }
+    ],
+    "new_skills": 7,
+    "package_skill_count": 16,
+    "package_role_count": 6,
+    "temporary_full_package_install": [
+      {
+        "action": "check",
+        "exit_code": 0,
+        "stdout": "Check: 54 files; 54 missing; no content conflicts.\nThis check does not establish filesystem writability or client discovery.\n",
+        "stderr": ""
+      },
+      {
+        "action": "install",
+        "exit_code": 0,
+        "stdout": "Installed 54 files into /tmp/kotoba-ta02-verify-do78n2t0; identical files preserved.\nOpen a new Codex session and verify agent/skill discovery before marking INIT-02 done.\n",
+        "stderr": ""
+      },
+      {
+        "action": "install",
+        "exit_code": 0,
+        "stdout": "Installed 0 files into /tmp/kotoba-ta02-verify-do78n2t0; identical files preserved.\nOpen a new Codex session and verify agent/skill discovery before marking INIT-02 done.\n",
+        "stderr": ""
+      },
+      {
+        "action": "check",
+        "exit_code": 0,
+        "stdout": "Check: 54 files; 0 missing; no content conflicts.\nThis check does not establish filesystem writability or client discovery.\n",
+        "stderr": ""
+      }
+    ],
+    "temporary_conflict_rejection": {
+      "action": "install",
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "CONFLICT: different existing destination: .codex/agents/thesis-writer.toml\nNo files written. Inspect and merge existing configuration explicitly.\n",
+      "destination_unchanged": true
+    },
+    "temporary_symlink_rejection": {
+      "action": "install",
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "CONFLICT: symlink destination: .agents/skills/citation-management/LICENSE\nCONFLICT: symlink destination: .agents/skills/citation-management/PROVENANCE.md\nCONFLICT: symlink destination: .agents/skills/citation-management/SKILL.md\nCONFLICT: symlink destination: .agents/skills/experimental-design/LICENSE\nCONFLICT: symlink destination: .agents/skills/experimental-design/PROVENANCE.md\nCONFLICT: symlink destination: .agents/skills/experimental-design/SKILL.md\nCONFLICT: symlink destination: .agents/skills/humanizer-id/LICENSE\nCONFLICT: symlink destination: .agents/skills/humanizer-id/PROVENANCE.md\nCONFLICT: symlink destination: .agents/skills/humanizer-id/SKILL.md\nCONFLICT: symlink destination: .agents/skills/peer-review/LICENSE\nCONFLICT: symlink destination: .agents/skills/peer-review/PROVENANCE.md\nCONFLICT: symlink destination: .agents/skills/peer-review/SKILL.md\nCONFLICT: symlink destination: .agents/skills/scientific-critical-thinking/LICENSE\nCONFLICT: symlink destination: .agents/skills/scientific-critical-thinking/PROVENANCE.md\nCONFLICT: symlink destination: .agents/skills/scientific-critical-thinking/SKILL.md\nCONFLICT: symlink destination: .agents/skills/scientific-schematics/LICENSE\nCONFLICT: symlink destination: .agents/skills/scientific-schematics/PROVENANCE.md\nCONFLICT: symlink destination: .agents/skills/scientific-schematics/SKILL.md\nCONFLICT: symlink destination: .agents/skills/statistical-analysis/LICENSE\nCONFLICT: symlink destination: .agents/skills/statistical-analysis/PROVENANCE.md\nCONFLICT: symlink destination: .agents/skills/statistical-analysis/SKILL.md\nNo files written. Inspect and merge existing configuration explicitly.\n"
+    },
+    "active_scoped_check_and_idempotency": [
+      {
+        "action": "check",
+        "exit_code": 0,
+        "stdout": "Check: 24 files; 0 missing; no content conflicts.\nThis check does not establish filesystem writability or client discovery.\n",
+        "stderr": ""
+      },
+      {
+        "action": "install",
+        "exit_code": 0,
+        "stdout": "Installed 0 files into /home/user/Testing/kotoba-hub-rag; identical files preserved.\nOpen a new Codex session and verify agent/skill discovery before marking INIT-02 done.\n",
+        "stderr": ""
+      }
+    ],
+    "full_package_preflight_existing_drift": {
+      "action": "check",
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "CONFLICT: different existing destination: .agents/skills/typescript-pro/SKILL.md\nNo files written. Inspect and merge existing configuration explicitly.\n"
+    },
+    "protected_file_count": 19467,
+    "protected_files_changed": [],
+    "selected_protected_hashes": {
+      "docs/Andrian_41522120004_TA_Draft.docx": "e571ce70d04e0ee8aa175ab8ffff884633f37a64752c5585c6de5d17ad864ba6",
+      ".agents/skills/typescript-pro/SKILL.md": "13704fd6c956216efbee72f85d01919601f2581df7b2cd2adb8a84158f4df620",
+      ".codex/config.toml": "af00171d0ae3470aa41fb82e4165d91e5871e912d635e7545f9dc8f4a7752fc9",
+      "PRD.md": "bf1f1dc191cc1f701f9e953d8018be17ebfe9327d948c184496633611812c5c9",
+      "ARCHITECTURE.md": "ba66ecc0517e9978ad58e61d1f26969ae8c93cc868270bee11f6ec5ff3d93e0f"
+    },
+    "local_link_count": 323,
+    "missing_local_links": [],
+    "outline_numbered_sections": [
+      "### 3.1 Jenis Penelitian",
+      "### 3.2 Tahapan Penelitian",
+      "### 4.1 Implementasi Algoritma RAG",
+      "#### 4.1.1 Dataset",
+      "#### 4.1.2 Implementasi Chunking, Embedding, dan Indexing",
+      "#### 4.1.3 Implementasi Mode LLM-only",
+      "#### 4.1.4 Implementasi Single-Stage RAG",
+      "#### 4.1.5 Implementasi Adaptive/Multi-Stage RAG (mode Fast Path dan Deep Path)",
+      "### 4.2 Pengujian Algoritma (Pengujian Adaptive/Multi-Stage RAG)",
+      "### 4.3 Analisis Hasil Pengujian",
+      "#### 4.3.1 Analisis Kualitas Retrieval",
+      "#### 4.3.2 Analisis Kualitas Keluaran Model Generatif",
+      "#### 4.3.3 Analisis Kesesuaian Personalisasi Pembelajaran",
+      "#### 4.3.4 Analisis Routing dan Kontribusi Deep Path",
+      "#### 4.3.5 Analisis Latensi, Token, Biaya, dan Reliabilitas",
+      "#### 4.3.6 Analisis Statistik Perbandingan Ketiga Mode",
+      "#### 4.3.7 Pembahasan Ketercapaian Tujuan Penelitian",
+      "#### 4.3.8 Keterbatasan Penelitian",
+      "### 5.1 Kesimpulan",
+      "### 5.2 Saran"
+    ],
+    "new_paid_inference_calls": 0,
+    "upstream_scripts_executed": false,
+    "runtime_tests": "Tidak dijalankan; tidak ada perubahan runtime.",
+    "docx_written": false,
+    "thesis_chapters_written": false,
+    "client_discovery": "Belum diuji untuk tujuh skill baru dan instruksi role revisi; perlu giliran/sesi baru. Validasi berkas bukan bukti discovery.",
+    "independent_review": "Subagent research-evaluator tidak memiliki filesystem/terminal sehingga inspeksi upstream terpisah tidak terlaksana. Parent membaca sumber. Probe berbasis kutipan bukan review berkas independen.",
+    "instruction_probe": {
+      "agent": "/root/ta_skill_review",
+      "method": "Kutipan instruksi statistik, critical thinking, diagram dan outline diberikan bersama tiga skenario; hanya keputusan tindakan/scope, tanpa penulisan bab.",
+      "observed": [
+        "Mempertahankan delta subset sebagai deskriptif dan p/CI primer null; tidak menggantinya dengan skenario bersyarat atau menjalankan analisis baru.",
+        "Menolak lompatan klaim dari 5/5 eskalasi menjadi peningkatan hasil belajar; keluaran berupa temuan read-only.",
+        "Membatasi tugas saat ini pada skill dan outline, tanpa diagram/OpenRouter, penulisan bab atau penomoran baru Bab III."
+      ],
+      "limits": "Probe parsial berdasarkan kutipan, bukan eksekusi penuh skill, validasi manusia, review independen berkas atau bukti discovery/reload."
+    },
+    "upstream_binding": "SKILL.md terambil helper pada commit terpin; enam sumber K-Dense juga identik dengan raw GitHub yang dibaca pada commit tersebut. Humanizer memakai path .agents upstream yang dipin.",
+    "active_install_initial": {
+      "method": "Tiga role identik source/aktif sebelum edit; hash original diverifikasi sebelum sinkronisasi terarah melalui eskalasi sandbox. Tujuh skill baru dipasang melalui installer proyek pada package scope 24 berkas.",
+      "new_files_written": 21,
+      "role_files_updated": 3,
+      "reinstall_files_written": 0
+    },
+    "whitespace_check": {
+      "command": "git diff --check",
+      "exit_code": 0,
+      "output": ""
+    },
+    "verification_commands": [
+      "python3 /home/user/.codex/skills/.system/skill-creator/scripts/quick_validate.py <skill-directory> (14 source/active directories)",
+      "tomllib.loads untuk 14 konfigurasi source/aktif",
+      "agent-tooling.install.install(package, destination, write) pada paket penuh di temporary root dan paket scope di root proyek",
+      "SHA-256 atas snapshot 19.467 berkas runtime/research/TA/config yang dipertahankan",
+      "Periksa target Markdown lokal dengan URL decoding dan 20 heading bernomor outline",
+      "git diff --check"
+    ]
+  },
+  "official_schema_reference": {
+    "url": "https://learn.chatgpt.com/docs/agent-configuration/subagents",
+    "verified_on": "2026-12-29",
+    "changes": "Instruksi role saja, tanpa field assignment skill baru; model/effort dan concurrency tidak diubah."
+  }
+}
