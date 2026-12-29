@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="1280" viewBox="0 0 1700 1280">
+<rect width="100%" height="100%" fill="white"/>
+<rect x="40" y="30" width="1620" height="95" rx="10" fill="#f1f6f5" stroke="#25413b" stroke-width="3"/>
+<text x="850.0" y="77.5" dominant-baseline="central" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="27" fill="#162923">Masukan operasi + profil/progres sintetis + batas materi</text>
+<polyline points="290,125 290,180" fill="none" stroke="#25413b" stroke-width="4"/>
+<polygon points="290,180 281,165 299,165" fill="#25413b"/>
+<rect x="60" y="180" width="460" height="70" rx="10" fill="#f1f6f5" stroke="#25413b" stroke-width="3"/>
+<text x="290.0" y="215.0" dominant-baseline="central" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="27" fill="#162923">LLM_ONLY</text>
+<polyline points="850,125 850,180" fill="none" stroke="#25413b" stroke-width="4"/>
+<polygon points="850,180 841,165 859,165" fill="#25413b"/>
+<rect x="620" y="180" width="460" height="70" rx="10" fill="#f1f6f5" stroke="#25413b" stroke-width="3"/>
+<text x="850.0" y="215.0" dominant-baseline="central" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="27" fill="#162923">SINGLE_STAGE</text>
+<polyline points="1410,125 1410,180" fill="none" stroke="#25413b" stroke-width="4"/>
+<polygon points="1410,180 1401,165 1419,165" fill="#25413b"/>
+<rect x="1180" y="180" width="460" height="70" rx="10" fill="#f1f6f5" stroke="#25413b" stroke-width="3"/>
+<text x="1410.0" y="215.0" dominant-baseline="central" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="27" fill="#162923">ADAPTIVE</text>
+<rect x="60" y="335" width="460" height="95" rx="10" fill="#f1f6f5" stroke="#25413b" stroke-width="3"/>
+<text x="290.0" y="364.5" dominant-baseline="central" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="27" fill="#162923">Tanpa pencarian</text>
+<text x="290.0" y="400.5" dominant-baseline="central" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="27" fill="#162923">semantik korpus</text>
+<polyline points="290,250 290,335" fill="none" stroke="#25413b" stroke-width="4"/>
+<polygon points="290,335 281,320 299,320" fill="#25413b"/>
+<rect x="620" y="335" width="1020" height="95" rx="10" fill="#f1f6f5" stroke="#25413b" stroke-width="3"/>
+<text x="1130.0" y="364.5" dominant-baseline="central" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="27" fill="#162923">Retrieval awal bersama: DENSE BGE-M3</text>
+<text x="1130.0" y="400.5" dominant-baseline="central" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="27" fill="#162923">Qdrant; filter wajib; candidate 20; top-k 5</text>
+<polyline points="850,250 850,335" fill="none" stroke="#25413b" stroke-width="4"/>
+<polygon points="850,335 841,320 859,320" fill="#25413b"/>
+<polyline points="1410,250 1410,335" fill="none" stroke="#25413b" stroke-width="4"/>
+<polygon points="1410,335 1401,320 1419,320" fill="#25413b"/>
+<rect x="1180" y="485" width="460" height="95" rx="10" fill="#f1f6f5" stroke="#25413b" stroke-width="3"/>
+<text x="1410.0" y="514.5" dominant-baseline="central" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="27" fill="#162923">Router deterministik</text>
+<text x="1410.0" y="550.5" dominant-baseline="central" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="27" fill="#162923">sinyal input + bukti</text>
+<polyline points="1410,430 1410,485" fill="none" stroke="#25413b" stroke-width="4"/>
+<polygon points="1410,485 1401,470 1419,470" fill="#25413b"/>
+<rect x="1180" y="660" width="460" height="140" rx="10" fill="#f1f6f5" stroke="#25413b" stroke-width="3"/>
+<text x="1410.0" y="694.0" dominant-baseline="central" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="27" fill="#162923">Retrieval tahap kedua</text>
+<text x="1410.0" y="730.0" dominant-baseline="central" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="27" fill="#162923">merge / dedup</text>
+<text x="1410.0" y="766.0" dominant-baseline="central" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="27" fill="#162923">BGE rerank; pool 10</text>
+<polyline points="1490,580 1490,660" fill="none" stroke="#25413b" stroke-width="4"/>
+<polygon points="1490,660 1481,645 1499,645" fill="#25413b"/>
+<text x="1565" y="620" dominant-baseline="central" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="25">DEEP</text>
+<rect x="620" y="900" width="1020" height="110" rx="10" fill="#f1f6f5" stroke="#25413b" stroke-width="3"/>
+<text x="1130.0" y="937.0" dominant-baseline="central" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="27" fill="#162923">Gate bukti akhir + context builder bersama</text>
+<text x="1130.0" y="973.0" dominant-baseline="central" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="27" fill="#162923">evidence cap 8.192 unit utf8-bytes-v1</text>
+<polyline points="1410,800 1410,900" fill="none" stroke="#25413b" stroke-width="4"/>
+<polygon points="1410,900 1401,885 1419,885" fill="#25413b"/>
+<polyline points="1260,580 1100,580 1100,900" fill="none" stroke="#25413b" stroke-width="4"/>
+<polygon points="1100,900 1091,885 1109,885" fill="#25413b"/>
+<text x="1060" y="650" dominant-baseline="central" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="25">FAST</text>
+<polyline points="850,430 850,900" fill="none" stroke="#25413b" stroke-width="4"/>
+<polygon points="850,900 841,885 859,885" fill="#25413b"/>
+<rect x="60" y="1090" width="1580" height="100" rx="10" fill="#f1f6f5" stroke="#25413b" stroke-width="3"/>
+<text x="850.0" y="1122.0" dominant-baseline="central" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="27" fill="#162923">Pembangkit + schema / validator bersama menurut operasi</text>
+<text x="850.0" y="1158.0" dominant-baseline="central" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="27" fill="#162923">Terminal sukses atau gagal + pencatatan semua actual attempt</text>
+<polyline points="290,430 290,1090" fill="none" stroke="#25413b" stroke-width="4"/>
+<polygon points="290,1090 281,1075 299,1075" fill="#25413b"/>
+<polyline points="1130,1010 1130,1090" fill="none" stroke="#25413b" stroke-width="4"/>
+<polygon points="1130,1090 1121,1075 1139,1075" fill="#25413b"/>
+<text x="850" y="1240" dominant-baseline="central" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="25">Maksimal dua tahap retrieval; rewrite OFF; tanpa fallback provider otomatis.</text>
+</svg>

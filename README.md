@@ -1,5 +1,17 @@
 # KotobaHub RAG Service
 
+Status terkini, 29 Desember 2026: EXP-04 selesai dengan keterbatasan; kriteria
+keberhasilan gabungan NOT_MET dan keunggulan ADAPTIVE atas SINGLE_STAGE belum
+terbukti. [Draf DOC-01 Bab III-V](docs/thesis/doc-01-20261229/README.md) sudah
+tersedia dalam Markdown dan DOCX terintegrasi, dengan tabel, diagram,
+pemetaan tujuan 1.3, sumber, manifest artefak, dan verifikasi. DOC-01 tetap
+IN_PROGRESS sampai validasi peneliti serta penyelarasan dokumen penyerahan.
+Hasil seluruh attempt, estimasi imputasi biaya, dan amendemen accounting
+1887 dilaporkan terpisah. [Runbook analisis](tools/exp-04/README.md) dan
+[runbook dokumen](docs/thesis/doc-01-20261229/README.md#reproduksi-dokumen)
+memuat langkah reproduksi; tidak ada inference atau deployment baru pada
+pekerjaan penulisan. Catatan bertanggal lebih lama berikut merupakan riwayat.
+
 Status 28 November 2026: bootstrap BOOT-01, adapter HTTP HF INF-02, Compose/lifecycle Qdrant STORE-01, tooling, kontrak v1 dan protokol penelitian tersedia. Preparation corpus DATA-02 dan ingestion DATA-03 selesai; index candidate penuh 98 point tersimpan pada Qdrant lokal. BASE-01 menyediakan generator OpenAI dan baseline internal LLM_ONLY opt-in, dengan empat smoke nyata berizin berhasil. RAG-01 menyediakan retrieval internal DENSE terfilter dan trace rank/score. RAG-02 menyediakan context builder bersama dengan dedup, coverage, budget dan selected sources. RAG-03 menyediakan runner SINGLE_STAGE internal untuk empat operasi dengan gate evidence dan terminal trace. ADP-01 menyediakan router deterministik; ADP-02 menyediakan runner ADAPTIVE internal FAST/DEEP dengan rewrite opsional, stage 2, merge/dedup, BGE rerank dan gate/terminal. ADP-03 menyediakan lifecycle/deadline/cancellation dan budget provider/schema retry bersama, default nol retry. REF-01 memisahkan runtime ke modul DDD dengan kontrak aplikasi dan pemeriksaan dependency. API-01 menyediakan empat endpoint operasi terautentikasi dengan body camelCase, batas kapasitas/deadline dan replay durable. UC-01 memverifikasi generator/validator soal bersama dan penolakan hasil invalid melalui HTTP serta validator aplikasi aktual. UC-02 menyediakan grading FREE_RESPONSE dengan rubrik approved, retrieval guidance terikat policy, perhitungan skor oleh server dan error UNGRADABLE; dua guidance locale EN/ID lintas skill N5/N4. UC-03 memverifikasi kandidat klaim/rekomendasi dan menyediakan proyeksi parent onboarding read-only dengan accounting tanpa penghitungan ganda. Hasil eksperimen belum tersedia. Adapter HF opt-in, protokol belum freeze.
 
 [Refresh silabus 29 November 2026](docs/data/syllabus-refresh-20261129.md) memperbarui corpus menjadi 76 lesson (36 N5/40 N4), 2.986 dokumen dan 392 chunk, serta corpus evaluasi 394 chunk. Parser mendukung KANJI; DS-01 v2 mempertahankan 24 kasus/32 operasi dan label/reference dengan universe/mapping terbaru. Kedua index candidate 392/394 point telah diisi dan tervalidasi melalui tepat 786 POST HF sesuai budget pengguna; replay menambah nol call. Index lama 98 point dipertahankan; tanpa alias promotion, freeze atau hasil pilot.

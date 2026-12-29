@@ -1,5 +1,13 @@
 # Product Requirements Document — KotobaHub RAG
 
+[Penulisan DOC-01, 29 Desember 2026](docs/thesis/doc-01-20261229/README.md):
+draf Bab III-V dan salinan DOCX terintegrasi tersedia berdasarkan EXP-04
+beserta amendemen. Tujuan 1.3 dipetakan ke bukti implementasi dan evaluasi;
+keunggulan ADAPTIVE belum terbukti dan kriteria gabungan tetap NOT_MET.
+Sumber, runbook dokumen, diagram, manifest, serta hasil verifikasi disertakan.
+DOC-01 IN_PROGRESS, menunggu validasi peneliti dan penyelarasan penyerahan.
+Tidak ada perubahan requirement, protokol, dataset, hasil, atau runtime.
+
 [Amendemen EXP-04 posisi 1887, 21 Desember 2026](docs/research/EXP-04-retry-1887-accounting-amendment.md): atas instruksi peneliti, dua endpoint memakai retry sukses sekali dan mengecualikan panggilan OpenAI awal serta retry sekunder posisi 1887. Rasio mean token ADAPTIVE/SINGLE_STAGE 0,996777 dan mean biaya OpenAI 0,986556, keduanya MET pada cakupan amendemen pasca-main. Denominator tetap 600 parent per mode; accounting seluruh attempt dan NE v1 tetap historis. Kriteria gabungan tetap NOT_MET; hasil ini tidak melengkapi biaya all-inclusive.
 
 [Analisis EXP-04, 21 Desember 2026](docs/research/EXP-04-statistical-analysis.md): **DONE_WITH_DOCUMENTED_LIMITATIONS**. Pada 53/80 pasangan Q4 lengkap, delta ADAPTIVE–SINGLE_STAGE +0,006076 dan d_z 0,132529; inferensi konfirmatori/Holm serta CI aktual tetap NE karena missing dan asumsi komponen lesson belum terverifikasi. Skenario CI/p berasumsi hipotetis dipisahkan dari klaim primer. Q3, primer asli, subgroup dan batas missing dilaporkan terpisah. Delta selected-source nDCG@5 sulit −0,001883 (90 pasangan), macro-F1 routing 0,574176 dan error parent ADAPTIVE 3,83% tidak memenuhi target. Rasio p95 service 1,031973; rasio token/biaya tercatat tetap NE, estimasi imputasi biaya terpisah 0,985062. Kriteria gabungan NOT_MET dengan beberapa endpoint NE; keunggulan ADAPTIVE belum terbukti. Nol inference/rating baru; hasil dan keterbatasan diserahkan ke DOC-01. Catatan EXP-04 terbuka di bawah merupakan riwayat sebelum analisis ini.

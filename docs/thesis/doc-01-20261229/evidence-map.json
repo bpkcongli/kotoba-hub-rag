@@ -1,0 +1,438 @@
+{
+  "task": "DOC-01",
+  "date": "2026-12-29",
+  "purpose": "Keterlacakan penulisan, tanpa reanalisis",
+  "baselineSection1_3Goals": [
+    "Merancang dan menerapkan arsitektur Adaptive/Multi-Stage RAG pada KotobaHub dengan memanfaatkan silabus bahasa Jepang terkurasi, profil pengguna, data progres belajar sebagai sumber pengetahuan, untuk mendukung fitur latihan pertanyaan adaptif, evaluasi jawaban, dan rekomendasi materi.",
+    "Mengevaluasi efektivitas Adaptive/Multi-Stage RAG dalam meningkatkan kualitas retrieval, kualitas keluaran, dan kesesuaian personalisasi dibandingkan pendekatan generatif yang lebih sederhana dengan tetap mempertimbangkan aspek operasional seperti kecepatan respons dan efisiensi biaya."
+  ],
+  "sources": [
+    {
+      "path": "docs/Andrian_41522120004_TA_Draft.docx",
+      "sha256": "e571ce70d04e0ee8aa175ab8ffff884633f37a64752c5585c6de5d17ad864ba6"
+    },
+    {
+      "path": "research/experiments/exp-04-v1/analysis-20261221/analysis.json",
+      "sha256": "785e876be08896c50bcedae384c3ac402a6008f5d18760c218821627feb23513"
+    },
+    {
+      "path": "research/experiments/exp-04-v2/retry-1887-20261221/analysis.json",
+      "sha256": "2cb75cf3baaf09c40465698c9087f8ce408b47ea9ce8fa5292780ab027416f1e"
+    },
+    {
+      "path": "docs/research/DOC-01-outline.md",
+      "sha256": "548f1b63931f96588e15dc1e56b3a7a28961f409543e5ae80d4d79558990e5ce"
+    },
+    {
+      "path": "docs/research/EXP-04-statistical-analysis.md",
+      "sha256": "f89972ba4d9bcd22ac545949eadefb0445a914bce06bd2a12136bd9220d4a3a3"
+    },
+    {
+      "path": "docs/research/EXP-04-retry-1887-accounting-amendment.md",
+      "sha256": "c5bf3a1199ac11ca953fb0da322dc9347ae347e7068cb9bb5caa52091e60fe81"
+    },
+    {
+      "path": "docs/research/EXP-03-closure.md",
+      "sha256": "d96abe7c289d2beb29c22b0b2860b0e097bc6a5f07a8bcbcf157f377fe44e707"
+    },
+    {
+      "path": "docs/research/EXP-02-final-decisions.md",
+      "sha256": "e74dfb9ee3770033f31ccd8e706a74a7f9b8d809428f5dfc64036b34ddd36758"
+    },
+    {
+      "path": "research/experiments/exp-02-v1/analysis-plan-final-20261216.json",
+      "sha256": "b3f345434fa843934cbdfea39c70a4e2896fec9272b68845c1ce8c8e16572de2"
+    },
+    {
+      "path": "research/experiments/exp-02-v1/frozen-20261216/manifest.json",
+      "sha256": "7bc030a1b0542469200457f79ebba1a67518bf0157d6badea39ebaa977772066"
+    },
+    {
+      "path": "research/experiments/exp-02-v1/main-config-approved-20261216.json",
+      "sha256": "b004c59dd4950ca0b182eb86ea76e1a8e3ea431eb5b03e51c5e790fbeafabafb"
+    },
+    {
+      "path": "research/experiments/exp-04-v1/analysis-20261221/component-coverage.json",
+      "sha256": "6b17a1e7dc2d6e5a30813bfeca60c43fc4563b4546e1f3babccea6c76dba676e"
+    },
+    {
+      "path": "research/experiments/exp-04-v1/analysis-20261221/support-diagnostics.json",
+      "sha256": "1742141546fc02d20b5836a753e80ec760ea6911f27676f18663602373b7cc9d"
+    },
+    {
+      "path": "docs/research/DS-02-closure.md",
+      "sha256": "69b034129f9c3eb3a346fd577d170daf32fdca74c9b7956510f8d4b2d4ec562c"
+    },
+    {
+      "path": "docs/research/EXP-01-F4-v3-calibration.md",
+      "sha256": "29b9755765b5f123427b6c7dbcb682c534382a6c2193ba92eb961d14dddfa81e"
+    },
+    {
+      "path": "docs/data/DATA-02-chunking.md",
+      "sha256": "3b17b87a4188e46ec87fa01cc7777fc4cbd52eaa801cc24356c94a5133d947bc"
+    },
+    {
+      "path": "docs/data/syllabus-refresh-20261129.md",
+      "sha256": "f6ba728bd29e969daa2b45d5f9395bd096ce353b4a8e7e9b9c1dac4e3b7204e5"
+    },
+    {
+      "path": "docs/retrieval/RAG-02-context.md",
+      "sha256": "9f88731e6face62e119b865e84a183ebc26ad5b83516356758f8bf41c1648eab"
+    },
+    {
+      "path": "docs/retrieval/RAG-03-single-stage.md",
+      "sha256": "8d86f92af43dd51b6d1802e7706cc48cd84ab95ec7c3dbc832db16655b174c34"
+    },
+    {
+      "path": "docs/adaptive/ADP-02-deep-path.md",
+      "sha256": "4a72319260a36b7bfc0b5faec18e3a3d6b8639ab1086ee6bca683b897b466a28"
+    },
+    {
+      "path": "docs/generation/BASE-01-baseline.md",
+      "sha256": "14ec0342722722bf8b4d870eb552591a813936a01c2dab1cfa816405a10f4c4d"
+    },
+    {
+      "path": "docs/research/RES-01-protocol.md",
+      "sha256": "5a46c8ab75d7006fec980c977244f46f4ea023cf93fbedffb9a503a2b0827cf9"
+    },
+    {
+      "path": "docs/research/RES-03-exp-02-amendment.md",
+      "sha256": "ec6c0dbdd50a07d30b0c083c1412d50d3c7341d1f6c2f55eb6286dd60cc5be9e"
+    }
+  ],
+  "transcribedFacts": [
+    {
+      "path": "research/experiments/exp-04-v1/analysis-20261221/analysis.json",
+      "pointer": "/q4/byMode/0/meanOnCompleteCases",
+      "value": 0.7424339596949892,
+      "rendered": "0,742434"
+    },
+    {
+      "path": "research/experiments/exp-04-v1/analysis-20261221/analysis.json",
+      "pointer": "/q4/byMode/0/completeCases",
+      "value": 68,
+      "rendered": "68/80"
+    },
+    {
+      "path": "research/experiments/exp-04-v1/analysis-20261221/analysis.json",
+      "pointer": "/q4/byMode/1/meanOnCompleteCases",
+      "value": 0.8326523061410357,
+      "rendered": "0,832652"
+    },
+    {
+      "path": "research/experiments/exp-04-v1/analysis-20261221/analysis.json",
+      "pointer": "/q4/byMode/1/completeCases",
+      "value": 61,
+      "rendered": "61/80"
+    },
+    {
+      "path": "research/experiments/exp-04-v1/analysis-20261221/analysis.json",
+      "pointer": "/q4/byMode/2/meanOnCompleteCases",
+      "value": 0.8273263966084593,
+      "rendered": "0,827326"
+    },
+    {
+      "path": "research/experiments/exp-04-v1/analysis-20261221/analysis.json",
+      "pointer": "/q4/byMode/2/completeCases",
+      "value": 62,
+      "rendered": "62/80"
+    },
+    {
+      "path": "research/experiments/exp-04-v1/analysis-20261221/analysis.json",
+      "pointer": "/q4/comparisons/0/meanDelta",
+      "value": 0.006075605341886532,
+      "rendered": "0,006076"
+    },
+    {
+      "path": "research/experiments/exp-04-v1/analysis-20261221/analysis.json",
+      "pointer": "/q4/comparisons/0/dz/value",
+      "value": 0.13252934387092888,
+      "rendered": "0,132529"
+    },
+    {
+      "path": "research/experiments/exp-04-v1/analysis-20261221/analysis.json",
+      "pointer": "/q4/comparisons/0/conditionalCompletePairSensitivity/ci/meanDelta/interval",
+      "value": -0.0011821708589349696,
+      "rendered": "-0,001182"
+    },
+    {
+      "path": "research/experiments/exp-04-v1/analysis-20261221/analysis.json",
+      "pointer": "/q4/comparisons/0/conditionalCompletePairSensitivity/ci/meanDelta/interval",
+      "value": 0.015418135702556884,
+      "rendered": "0,015418"
+    },
+    {
+      "path": "research/experiments/exp-04-v1/analysis-20261221/analysis.json",
+      "pointer": "/q4/comparisons/1/meanDelta",
+      "value": 0.09141196754311845,
+      "rendered": "0,091412"
+    },
+    {
+      "path": "research/experiments/exp-04-v1/analysis-20261221/analysis.json",
+      "pointer": "/q4/comparisons/1/dz/value",
+      "value": 1.0559962831802177,
+      "rendered": "1,055996"
+    },
+    {
+      "path": "research/experiments/exp-04-v1/analysis-20261221/analysis.json",
+      "pointer": "/q4/comparisons/1/conditionalCompletePairSensitivity/ci/meanDelta/interval",
+      "value": 0.06007080374828793,
+      "rendered": "0,060071"
+    },
+    {
+      "path": "research/experiments/exp-04-v1/analysis-20261221/analysis.json",
+      "pointer": "/q4/comparisons/1/conditionalCompletePairSensitivity/ci/meanDelta/interval",
+      "value": 0.1318640400604686,
+      "rendered": "0,131864"
+    },
+    {
+      "path": "research/experiments/exp-04-v1/analysis-20261221/analysis.json",
+      "pointer": "/q4/comparisons/2/meanDelta",
+      "value": 0.08408587620872106,
+      "rendered": "0,084086"
+    },
+    {
+      "path": "research/experiments/exp-04-v1/analysis-20261221/analysis.json",
+      "pointer": "/q4/comparisons/2/dz/value",
+      "value": 0.9665562217368854,
+      "rendered": "0,966556"
+    },
+    {
+      "path": "research/experiments/exp-04-v1/analysis-20261221/analysis.json",
+      "pointer": "/q4/comparisons/2/conditionalCompletePairSensitivity/ci/meanDelta/interval",
+      "value": 0.056101839451058205,
+      "rendered": "0,056102"
+    },
+    {
+      "path": "research/experiments/exp-04-v1/analysis-20261221/analysis.json",
+      "pointer": "/q4/comparisons/2/conditionalCompletePairSensitivity/ci/meanDelta/interval",
+      "value": 0.13118927744708994,
+      "rendered": "0,131189"
+    },
+    {
+      "path": "research/experiments/exp-04-v1/analysis-20261221/analysis.json",
+      "pointer": "/q3/byMode/0/meanOnCompleteCases",
+      "value": 0.8332465277777773,
+      "rendered": "0,833247"
+    },
+    {
+      "path": "research/experiments/exp-04-v1/analysis-20261221/analysis.json",
+      "pointer": "/q3/byMode/0/completeCases",
+      "value": 32,
+      "rendered": "32/40"
+    },
+    {
+      "path": "research/experiments/exp-04-v1/analysis-20261221/analysis.json",
+      "pointer": "/q3/byMode/1/meanOnCompleteCases",
+      "value": 0.8334201388888886,
+      "rendered": "0,833420"
+    },
+    {
+      "path": "research/experiments/exp-04-v1/analysis-20261221/analysis.json",
+      "pointer": "/q3/byMode/1/completeCases",
+      "value": 32,
+      "rendered": "32/40"
+    },
+    {
+      "path": "research/experiments/exp-04-v1/analysis-20261221/analysis.json",
+      "pointer": "/q3/byMode/2/meanOnCompleteCases",
+      "value": 0.824410774410774,
+      "rendered": "0,824411"
+    },
+    {
+      "path": "research/experiments/exp-04-v1/analysis-20261221/analysis.json",
+      "pointer": "/q3/byMode/2/completeCases",
+      "value": 33,
+      "rendered": "33/40"
+    },
+    {
+      "path": "research/experiments/exp-04-v1/analysis-20261221/analysis.json",
+      "pointer": "/q3/comparisons/0/meanDelta",
+      "value": 0.0018817204301075203,
+      "rendered": "0,001882"
+    },
+    {
+      "path": "research/experiments/exp-04-v1/analysis-20261221/analysis.json",
+      "pointer": "/q3/comparisons/1/meanDelta",
+      "value": -0.0021505376344086017,
+      "rendered": "-0,002151"
+    },
+    {
+      "path": "research/experiments/exp-04-v1/analysis-20261221/analysis.json",
+      "pointer": "/q3/comparisons/2/meanDelta",
+      "value": -0.0136111111111111,
+      "rendered": "-0,013611"
+    },
+    {
+      "path": "research/experiments/exp-04-v1/analysis-20261221/analysis.json",
+      "pointer": "/operational/byMode/0/latencyMs/allActualAttemptsSummedPerParent/mean",
+      "value": 5458.470091421662,
+      "rendered": "5,458"
+    },
+    {
+      "path": "research/experiments/exp-04-v1/analysis-20261221/analysis.json",
+      "pointer": "/operational/byMode/0/latencyMs/allActualAttemptsSummedPerParent/p50",
+      "value": 3607.8751849999826,
+      "rendered": "3,608"
+    },
+    {
+      "path": "research/experiments/exp-04-v1/analysis-20261221/analysis.json",
+      "pointer": "/operational/byMode/0/latencyMs/allActualAttemptsSummedPerParent/p95",
+      "value": 19567.148646899946,
+      "rendered": "19,567"
+    },
+    {
+      "path": "research/experiments/exp-04-v1/analysis-20261221/analysis.json",
+      "pointer": "/operational/byMode/0/tokens/totalTokens/knownSubtotal",
+      "value": 1097171,
+      "rendered": "1.097.171"
+    },
+    {
+      "path": "research/experiments/exp-04-v1/analysis-20261221/analysis.json",
+      "pointer": "/operational/byMode/0/cost/knownSubtotalUsd",
+      "value": 3.8686435000000015,
+      "rendered": "3,86864350"
+    },
+    {
+      "path": "research/experiments/exp-04-v1/analysis-20261221/analysis.json",
+      "pointer": "/operational/byMode/1/latencyMs/allActualAttemptsSummedPerParent/mean",
+      "value": 6558.589497598333,
+      "rendered": "6,559"
+    },
+    {
+      "path": "research/experiments/exp-04-v1/analysis-20261221/analysis.json",
+      "pointer": "/operational/byMode/1/latencyMs/allActualAttemptsSummedPerParent/p50",
+      "value": 5122.896437499992,
+      "rendered": "5,123"
+    },
+    {
+      "path": "research/experiments/exp-04-v1/analysis-20261221/analysis.json",
+      "pointer": "/operational/byMode/1/latencyMs/allActualAttemptsSummedPerParent/p95",
+      "value": 19022.089595499976,
+      "rendered": "19,022"
+    },
+    {
+      "path": "research/experiments/exp-04-v1/analysis-20261221/analysis.json",
+      "pointer": "/operational/byMode/1/tokens/totalTokens/knownSubtotal",
+      "value": 2553746,
+      "rendered": "2.553.746"
+    },
+    {
+      "path": "research/experiments/exp-04-v1/analysis-20261221/analysis.json",
+      "pointer": "/operational/byMode/1/cost/knownSubtotalUsd",
+      "value": 5.211586790000005,
+      "rendered": "5,21158679"
+    },
+    {
+      "path": "research/experiments/exp-04-v1/analysis-20261221/analysis.json",
+      "pointer": "/operational/byMode/2/latencyMs/allActualAttemptsSummedPerParent/mean",
+      "value": 7521.466728461667,
+      "rendered": "7,521"
+    },
+    {
+      "path": "research/experiments/exp-04-v1/analysis-20261221/analysis.json",
+      "pointer": "/operational/byMode/2/latencyMs/allActualAttemptsSummedPerParent/p50",
+      "value": 5800.252399999998,
+      "rendered": "5,800"
+    },
+    {
+      "path": "research/experiments/exp-04-v1/analysis-20261221/analysis.json",
+      "pointer": "/operational/byMode/2/latencyMs/allActualAttemptsSummedPerParent/p95",
+      "value": 19630.286070699985,
+      "rendered": "19,630"
+    },
+    {
+      "path": "research/experiments/exp-04-v1/analysis-20261221/analysis.json",
+      "pointer": "/operational/byMode/2/tokens/totalTokens/knownSubtotal",
+      "value": 2543033,
+      "rendered": "2.543.033"
+    },
+    {
+      "path": "research/experiments/exp-04-v1/analysis-20261221/analysis.json",
+      "pointer": "/operational/byMode/2/cost/knownSubtotalUsd",
+      "value": 5.139568430000006,
+      "rendered": "5,13956843"
+    },
+    {
+      "path": "research/experiments/exp-04-v1/analysis-20261221/analysis.json",
+      "pointer": "/routing/macroF1/value",
+      "value": 0.5741758241758241,
+      "rendered": "0,574176"
+    },
+    {
+      "path": "research/experiments/exp-04-v1/analysis-20261221/analysis.json",
+      "pointer": "/routing/accuracy/value",
+      "value": 0.6125,
+      "rendered": "0,612500"
+    },
+    {
+      "path": "research/experiments/exp-04-v1/analysis-20261221/analysis.json",
+      "pointer": "/routing/deepF1/value",
+      "value": 0.44642857142857145,
+      "rendered": "0,446429"
+    },
+    {
+      "path": "research/experiments/exp-04-v1/analysis-20261221/analysis.json",
+      "pointer": "/routing/classes/DEEP/recall/value",
+      "value": 0.28735632183908044,
+      "rendered": "0,287356"
+    },
+    {
+      "path": "research/experiments/exp-04-v1/analysis-20261221/analysis.json",
+      "pointer": "/hardRetrieval/meanDelta",
+      "value": -0.0018825058291311906,
+      "rendered": "-0,001883"
+    },
+    {
+      "path": "research/experiments/exp-04-v1/analysis-20261221/analysis.json",
+      "pointer": "/operational/adaptiveVsSingle/p95LatencyRatio",
+      "value": 1.0319731684653557,
+      "rendered": "1,031973"
+    },
+    {
+      "path": "research/experiments/exp-04-v1/analysis-20261221/analysis.json",
+      "pointer": "/operational/adaptiveVsSingle/estimatedOpenaiCostRatioWithImputation",
+      "value": 0.9850621482237264,
+      "rendered": "0,985062"
+    },
+    {
+      "path": "research/experiments/exp-04-v2/retry-1887-20261221/analysis.json",
+      "pointer": "/criteria/0/value",
+      "value": 0.9967768816614249,
+      "rendered": "0,996776881661"
+    },
+    {
+      "path": "research/experiments/exp-04-v2/retry-1887-20261221/analysis.json",
+      "pointer": "/criteria/1/value",
+      "value": 0.9865556190107412,
+      "rendered": "0,986555619011"
+    },
+    {
+      "path": "research/experiments/exp-04-v2/retry-1887-20261221/analysis.json",
+      "pointer": "/amended/1/tokens/meanPerScheduledParent",
+      "value": 4252.093333333333,
+      "rendered": "4.252,093333"
+    },
+    {
+      "path": "research/experiments/exp-04-v2/retry-1887-20261221/analysis.json",
+      "pointer": "/amended/1/cost/meanPerScheduledParent",
+      "value": 0.008682680650000009,
+      "rendered": "0,008682680650"
+    },
+    {
+      "path": "research/experiments/exp-04-v2/retry-1887-20261221/analysis.json",
+      "pointer": "/amended/2/tokens/meanPerScheduledParent",
+      "value": 4238.388333333333,
+      "rendered": "4.238,388333"
+    },
+    {
+      "path": "research/experiments/exp-04-v2/retry-1887-20261221/analysis.json",
+      "pointer": "/amended/2/cost/meanPerScheduledParent",
+      "value": 0.008565947383333343,
+      "rendered": "0,008565947383"
+    }
+  ],
+  "sectionMappingCompanion": "README.md",
+  "externalReferencesAdded": [],
+  "baselineBibliographyExternallyReverified": false
+}

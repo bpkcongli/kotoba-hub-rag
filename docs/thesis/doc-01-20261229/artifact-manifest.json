@@ -1,0 +1,215 @@
+{
+  "schemaVersion": "doc-01-writing-manifest-v1",
+  "task": "DOC-01",
+  "createdAt": "2026-12-29T02:02:06.137264+00:00",
+  "status": "DRAFT_READY_FOR_RESEARCHER_REVIEW",
+  "researcherValidation": "PENDING",
+  "baseline": {
+    "path": "docs/Andrian_41522120004_TA_Draft.docx",
+    "sha256": "e571ce70d04e0ee8aa175ab8ffff884633f37a64752c5585c6de5d17ad864ba6"
+  },
+  "evidenceInputs": [
+    {
+      "path": "docs/Andrian_41522120004_TA_Draft.docx",
+      "sha256": "e571ce70d04e0ee8aa175ab8ffff884633f37a64752c5585c6de5d17ad864ba6"
+    },
+    {
+      "path": "research/experiments/exp-04-v1/analysis-20261221/analysis.json",
+      "sha256": "785e876be08896c50bcedae384c3ac402a6008f5d18760c218821627feb23513"
+    },
+    {
+      "path": "research/experiments/exp-04-v2/retry-1887-20261221/analysis.json",
+      "sha256": "2cb75cf3baaf09c40465698c9087f8ce408b47ea9ce8fa5292780ab027416f1e"
+    },
+    {
+      "path": "docs/research/DOC-01-outline.md",
+      "sha256": "548f1b63931f96588e15dc1e56b3a7a28961f409543e5ae80d4d79558990e5ce"
+    },
+    {
+      "path": "docs/research/EXP-04-statistical-analysis.md",
+      "sha256": "f89972ba4d9bcd22ac545949eadefb0445a914bce06bd2a12136bd9220d4a3a3"
+    },
+    {
+      "path": "docs/research/EXP-04-retry-1887-accounting-amendment.md",
+      "sha256": "c5bf3a1199ac11ca953fb0da322dc9347ae347e7068cb9bb5caa52091e60fe81"
+    },
+    {
+      "path": "docs/research/EXP-03-closure.md",
+      "sha256": "d96abe7c289d2beb29c22b0b2860b0e097bc6a5f07a8bcbcf157f377fe44e707"
+    },
+    {
+      "path": "docs/research/EXP-02-final-decisions.md",
+      "sha256": "e74dfb9ee3770033f31ccd8e706a74a7f9b8d809428f5dfc64036b34ddd36758"
+    },
+    {
+      "path": "research/experiments/exp-02-v1/analysis-plan-final-20261216.json",
+      "sha256": "b3f345434fa843934cbdfea39c70a4e2896fec9272b68845c1ce8c8e16572de2"
+    },
+    {
+      "path": "research/experiments/exp-02-v1/frozen-20261216/manifest.json",
+      "sha256": "7bc030a1b0542469200457f79ebba1a67518bf0157d6badea39ebaa977772066"
+    },
+    {
+      "path": "research/experiments/exp-02-v1/main-config-approved-20261216.json",
+      "sha256": "b004c59dd4950ca0b182eb86ea76e1a8e3ea431eb5b03e51c5e790fbeafabafb"
+    },
+    {
+      "path": "research/experiments/exp-04-v1/analysis-20261221/component-coverage.json",
+      "sha256": "6b17a1e7dc2d6e5a30813bfeca60c43fc4563b4546e1f3babccea6c76dba676e"
+    },
+    {
+      "path": "research/experiments/exp-04-v1/analysis-20261221/support-diagnostics.json",
+      "sha256": "1742141546fc02d20b5836a753e80ec760ea6911f27676f18663602373b7cc9d"
+    },
+    {
+      "path": "docs/research/DS-02-closure.md",
+      "sha256": "69b034129f9c3eb3a346fd577d170daf32fdca74c9b7956510f8d4b2d4ec562c"
+    },
+    {
+      "path": "docs/research/EXP-01-F4-v3-calibration.md",
+      "sha256": "29b9755765b5f123427b6c7dbcb682c534382a6c2193ba92eb961d14dddfa81e"
+    },
+    {
+      "path": "docs/data/DATA-02-chunking.md",
+      "sha256": "3b17b87a4188e46ec87fa01cc7777fc4cbd52eaa801cc24356c94a5133d947bc"
+    },
+    {
+      "path": "docs/data/syllabus-refresh-20261129.md",
+      "sha256": "f6ba728bd29e969daa2b45d5f9395bd096ce353b4a8e7e9b9c1dac4e3b7204e5"
+    },
+    {
+      "path": "docs/retrieval/RAG-02-context.md",
+      "sha256": "9f88731e6face62e119b865e84a183ebc26ad5b83516356758f8bf41c1648eab"
+    },
+    {
+      "path": "docs/retrieval/RAG-03-single-stage.md",
+      "sha256": "8d86f92af43dd51b6d1802e7706cc48cd84ab95ec7c3dbc832db16655b174c34"
+    },
+    {
+      "path": "docs/adaptive/ADP-02-deep-path.md",
+      "sha256": "4a72319260a36b7bfc0b5faec18e3a3d6b8639ab1086ee6bca683b897b466a28"
+    },
+    {
+      "path": "docs/generation/BASE-01-baseline.md",
+      "sha256": "14ec0342722722bf8b4d870eb552591a813936a01c2dab1cfa816405a10f4c4d"
+    },
+    {
+      "path": "docs/research/RES-01-protocol.md",
+      "sha256": "5a46c8ab75d7006fec980c977244f46f4ea023cf93fbedffb9a503a2b0827cf9"
+    },
+    {
+      "path": "docs/research/RES-03-exp-02-amendment.md",
+      "sha256": "ec6c0dbdd50a07d30b0c083c1412d50d3c7341d1f6c2f55eb6286dd60cc5be9e"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "ARCHITECTURE.md",
+      "bytes": 119604,
+      "sha256": "fbd01ed8a471bff2ce7ab670b49664a7ad0f859de1b3bc64fc376135fc166364"
+    },
+    {
+      "path": "PRD.md",
+      "bytes": 65898,
+      "sha256": "c103db48d3c07decc7c18221adf2a66961eacb9aaf123eca53833c326cd886a8"
+    },
+    {
+      "path": "README.md",
+      "bytes": 54567,
+      "sha256": "46a4bb1666a528162d216c5e0c2239f4123af8f99ec4cc71e52e067a1d6e1df7"
+    },
+    {
+      "path": "TASK_BREAKDOWN.md",
+      "bytes": 79742,
+      "sha256": "80bd7b4af1d29896ece1545cca52b623b372827cb3219ec1280328a27ee0bece"
+    },
+    {
+      "path": "docs/thesis/doc-01-20261229/Andrian_41522120004_TA_DOC-01_Draft.docx",
+      "bytes": 2719328,
+      "sha256": "416a340697d46c35eab4069477a456bea65d8e757d6f9014329c3abff1cb40b8"
+    },
+    {
+      "path": "docs/thesis/doc-01-20261229/BAB_III-V.md",
+      "bytes": 49268,
+      "sha256": "24fb2cb39c4161ee6644746c72ac89f275fed7a44f72b4578c1a1c0a19b07d80"
+    },
+    {
+      "path": "docs/thesis/doc-01-20261229/README.md",
+      "bytes": 10330,
+      "sha256": "cf8c0064a4128d3e9e377f68daecfb04f955beb9d8f7c1cfd22a7f17e5dd96b9"
+    },
+    {
+      "path": "docs/thesis/doc-01-20261229/assemble.py",
+      "bytes": 12802,
+      "sha256": "266e4f4658ba7457304a326833c76e9530458a132becb9b7155a7be3987691a2"
+    },
+    {
+      "path": "docs/thesis/doc-01-20261229/assembly-verification.json",
+      "bytes": 1861,
+      "sha256": "d8b26b272aa583cb0719ac9fd903a4e97b5f24f5570977757885d8341c7a8cc7"
+    },
+    {
+      "path": "docs/thesis/doc-01-20261229/evidence-map.json",
+      "bytes": 16621,
+      "sha256": "52ccd4d95fed661cfbfa64720ee37e19960076a32888166cd1bd9eee234a3c92"
+    },
+    {
+      "path": "docs/thesis/doc-01-20261229/figures/pipeline.png",
+      "bytes": 94746,
+      "sha256": "022dcce373625e5983fe7a72a0c51592155a9e1b9bf3eb2c1f1b431a105a670c"
+    },
+    {
+      "path": "docs/thesis/doc-01-20261229/figures/pipeline.svg",
+      "bytes": 6642,
+      "sha256": "f1a68b0448f5641c9ee27b882e9951b96cc5ee90b7a0d30b31758648c4a222f7"
+    },
+    {
+      "path": "docs/thesis/doc-01-20261229/make_figure.py",
+      "bytes": 4043,
+      "sha256": "cc5a180f7ab29f2cf30aa91b9417fd68d3b82d853f916410d313f5d24d8b544b"
+    },
+    {
+      "path": "docs/thesis/doc-01-20261229/manifest.py",
+      "bytes": 2117,
+      "sha256": "5a54dd11d5bbce2f2e2a4ade0a8cc90cbaa7ec5f8c33bf5b63c23a8e69882348"
+    },
+    {
+      "path": "docs/thesis/doc-01-20261229/review.md",
+      "bytes": 2539,
+      "sha256": "c304f0e616a33f0e41e168ca5e766f1833108b87f1aaceb68c50a82c0bd9b2d1"
+    },
+    {
+      "path": "docs/thesis/doc-01-20261229/verification.json",
+      "bytes": 929,
+      "sha256": "eaa1682d0c64c3e93f042d287e6c0ae4387e95752772a2899c0d71f3ffcdf101"
+    },
+    {
+      "path": "docs/thesis/doc-01-20261229/verify.py",
+      "bytes": 10033,
+      "sha256": "2feb75bcdaa264092d94bf51a881d6f073354e5e46fc0ec16bcb78115c297727"
+    }
+  ],
+  "selfHashExcluded": true,
+  "verification": {
+    "numericalTranscriptionsMatched": 55,
+    "protectedPreexistingFiles": {
+      "performed": true,
+      "files": 20009,
+      "changed": []
+    },
+    "fullDocxVisuallyRendered": false,
+    "diagramPngInspected": true
+  },
+  "assemblyEnvironment": {
+    "python": "3.10.19",
+    "lxml": "6.0.2",
+    "python-docx": "1.1.2"
+  },
+  "observedFigureEnvironment": {
+    "python": "3.14.4",
+    "Pillow": "12.1.1"
+  },
+  "providerCalls": 0,
+  "newHumanRatings": 0,
+  "newStatisticalAnalysis": false
+}

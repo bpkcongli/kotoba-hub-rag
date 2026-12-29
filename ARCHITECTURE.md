@@ -1,5 +1,13 @@
 # Architecture — KotobaHub RAG
 
+[Dokumentasi DOC-01, 29 Desember 2026](docs/thesis/doc-01-20261229/README.md)
+memuat implementasi aktual, diagram tiga mode, serta Bab III-V berdasarkan
+hasil EXP-04. Diagram membedakan LLM_ONLY, retrieval awal bersama kedua
+mode RAG, FAST/DEEP, maksimal dua tahap, dan rewrite OFF pada cohort main.
+Source/ekspor diagram, catatan bukti, runbook, serta manifest disediakan;
+tidak ada perubahan arsitektur runtime atau hasil penelitian. DOC-01 masih
+IN_PROGRESS karena validasi peneliti dan format penyerahan belum selesai.
+
 [Amendemen EXP-04 posisi 1887, 21 Desember 2026](docs/research/EXP-04-retry-1887-accounting-amendment.md): `tools/exp-04/retry-accounting.ts` menghasilkan versi endpoint token/biaya OpenAI offline yang mengecualikan attempt awal serta retry sekunder posisi 1887 dan mempertahankan retry sukses satu kali. Denominator tetap 600 scheduled parent per mode; raw ledger, unknown, hasil all-attempt v1 dan runtime tetap. Manifest baru mengikat input/implementasi/output. Rasio token 0,996777 dan biaya OpenAI 0,986556 memenuhi batas 1,40 pada cakupan amendemen; kriteria gabungan tetap NOT_MET.
 
 [Analisis EXP-04, 21 Desember 2026](docs/research/EXP-04-statistical-analysis.md): `tools/exp-04` membaca handoff, rencana frozen, primer asli/amendemen dan 2411 trace actual secara offline. Tooling memakai kernel statistik EXP-02 serta evaluator retrieval/routing EVAL-01; runtime dan kontrak tidak berubah. Lima repetition wajib lengkap per kasus/mode; Q4 dan Q3 terpisah. Manifest mengikat 66 input, implementasi dan output. Inferensi aktual tetap NE pada missing/asumsi lesson; skenario subset bersyarat, bootstrap dan estimasi imputasi biaya diberi scope tersendiri. Pemeriksa Python terpisah mencocokkan 720 mean kasus dan 12 perbandingan. EXP-04 DONE_WITH_DOCUMENTED_LIMITATIONS; kriteria gabungan NOT_MET, tanpa bukti konfirmatori keunggulan ADAPTIVE. Handoff penulisan akhir berada pada DOC-01; status terbuka pada catatan EXP-03 berikut bersifat historis.
